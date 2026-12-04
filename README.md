@@ -13,3 +13,9 @@ La release `uscite` contiene i post approvati pronti per Meta Business Suite:
 - `AAAA-MM-GG--<account>--<id>.mp4` per i reel, `.zip` con le schede `01.jpg`, `02.jpg`… per i caroselli.
 
 Niente chiavi, password o dati personali in questo repository.
+
+## Calcio di quartiere
+
+La cartella `calcio/` contiene il codice delle rubriche «Tutti al campo» (venerdì) e «La schedina del quartiere»
+(martedì): scarico dei dati LND, scelta delle partite, modelli HyperFrames, render e pacco uscite. Istruzioni in
+`calcio/README.md`.
