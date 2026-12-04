@@ -122,6 +122,11 @@ def main():
             pagine.append((u["account"], u["account"].replace("-", " ").title(), "#555555", u.get("ora", "18:30")))
 
     pacco = {(u["data"], u["account"]): u for u in uscite}
+    in_bs = {}  # (data, account) -> id programmati in Business Suite secondo programmazioni.json
+    for kk, vv in prog.items():
+        if vv.get("stato") == "programmato" and kk.count("|") == 2:
+            i_, d_, a_ = kk.split("|")
+            in_bs.setdefault((d_, a_), []).append(i_)
     slot = {}
     online = {}
     for acc, v in piano.items():
@@ -183,6 +188,10 @@ def main():
                 c = previsto(d, settimana_da, n_pag, ora)
             if d.isoformat() in AVVISI and not (c.get("rubrica") in ("Tutti al campo", "La schedina del quartiere") and c["stato"] != "previsto"):
                 c["avviso"] = AVVISI[d.isoformat()]
+            altri = [i for i in in_bs.get(k, []) if i != c.get("id")]
+            if altri and d >= oggi:
+                testo = "In Business Suite è ancora programmato " + ", ".join(altri) + ": va cancellato" + (" e sostituito con questo." if c.get("id") else ".")
+                c["avviso"] = testo + (" " + c["avviso"] if c.get("avviso") else "")
             celle[acc] = c
             if d >= oggi:
                 conta[c["stato"]] = conta.get(c["stato"], 0) + 1
