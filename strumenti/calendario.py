@@ -52,6 +52,8 @@ AVVISI = {
     "2026-12-11": "Tocca a Tutti al campo (partite del 12-13/12): lo prepara la chat del calcio giovedì 10/12. I post di questo giorno sono passati a sabato 19/12; quelli già programmati in Business Suite vanno cancellati.",
     "2026-12-15": "Prima La schedina (risultati del 12-14/12): la prepara la chat del calcio martedì mattina, uscita dalle 15:00.",
 }
+# Giorni del Piano che la regia ha dato a un'altra rubrica (decisione di Riccardo): il Piano di quel giorno non vale più.
+RUBRICA_GIORNO = {"2026-12-11": "Tutti al campo"}
 NOTA_CALCIO = "Se si gioca: nella pausa invernale della LND o se nel quartiere non ci sono partite, una rubrica di scorta."
 
 
@@ -132,7 +134,7 @@ def main():
         ids = []
         for (data, acc), g in slot.items():
             s = g.get("slot") or {}
-            if acc in note and data >= max(oggi, manuale + dt.timedelta(days=1)).isoformat() and not g.get("chiusa") and s.get("id") and (data, acc) not in pacco:
+            if acc in note and data not in RUBRICA_GIORNO and data >= max(oggi, manuale + dt.timedelta(days=1)).isoformat() and not g.get("chiusa") and s.get("id") and (data, acc) not in pacco:
                 ids.append(s["id"])
                 if s["id"].endswith("-carosello"):
                     ids.append(s["id"][: -len("-carosello")])
@@ -156,6 +158,8 @@ def main():
                      "titolo": titolo_da_didascalia(u.get("didascalia")), "ora": u.get("ora", ora)}
                 if p.get("nota"):
                     c["nota"] = p["nota"]
+            elif d.isoformat() in RUBRICA_GIORNO:
+                c = {"stato": "previsto", "rubrica": RUBRICA_GIORNO[d.isoformat()], "ora": ora}
             elif k in slot and not slot[k].get("chiusa"):
                 g = slot[k]
                 s = g.get("slot") or {}
