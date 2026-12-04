@@ -49,7 +49,7 @@ SETTIMANA_TIPO = {
 }
 # Avvisi per giorno, mostrati in evidenza su ogni casella di quel giorno (decisioni della regia non ancora nel pacco).
 AVVISI = {
-    "2026-12-11": "Diventa Tutti al campo (partite del 12-13/12): lo prepara la chat del calcio giovedì 10/12; questo post slitta a sabato 19/12.",
+    "2026-12-11": "Tocca a Tutti al campo (partite del 12-13/12): lo prepara la chat del calcio giovedì 10/12. I post di questo giorno sono passati a sabato 19/12; quelli già programmati in Business Suite vanno cancellati.",
     "2026-12-15": "Prima La schedina (risultati del 12-14/12): la prepara la chat del calcio martedì mattina, uscita dalle 15:00.",
 }
 NOTA_CALCIO = "Se si gioca: nella pausa invernale della LND o se nel quartiere non ci sono partite, una rubrica di scorta."
