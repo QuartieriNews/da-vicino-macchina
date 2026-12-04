@@ -8,6 +8,7 @@ Unisce quattro fonti e dà a ogni casella (giorno × pagina) uno stato:
   approvato      approvato da Riccardo nella coda ma non ancora nel pacco
   da_modificare  Riccardo ha chiesto una modifica (con la sua nota)
   da_approvare   nel Piano, senza decisione
+  previsto       dal --settimana-da in poi: la rubrica della settimana tipo, contenuto non ancora fatto
   bocciato       bocciato: il giorno va coperto con altro
   vuoto          niente previsto
 
@@ -32,6 +33,33 @@ RUBRICHE = {
     "quiz-quizzone": "Il Quizzone", "quiz-una-e-falsa": "Una è falsa", "il-weekend": "Il weekend",
     "tutti-al-campo": "Tutti al campo", "schedina": "La schedina del quartiere",
 }
+
+
+# Settimana tipo (regia, sezione 6, decisa il 4/12): un'uscita al giorno per pagina, dal 14/12.
+# Lunedì e domenica alternano a settimane: la prima settimana (14-20/12) Una è falsa e Dipinto qui,
+# perché lunedì 7/12 è uscito Il Quizzone e domenica 13/12 Scritto qui.
+SETTIMANA_TIPO = {
+    0: ("Una è falsa", "Il Quizzone"),
+    1: ("La schedina del quartiere",),
+    2: ("Chi era?",),
+    3: ("Il weekend",),
+    4: ("Tutti al campo",),
+    5: ("I VIP del quartiere",),
+    6: ("Dipinto qui", "Scritto qui"),
+}
+NOTA_CALCIO = "Se si gioca: nella pausa invernale della LND o se nel quartiere non ci sono partite, una rubrica di scorta."
+
+
+def previsto(d, da, idx_pagina, ora):
+    giro = (d - da).days // 7
+    scelta = SETTIMANA_TIPO[d.weekday()]
+    rub = scelta[giro % len(scelta)]
+    c = {"stato": "previsto", "rubrica": rub, "ora": ora}
+    if rub == "La schedina del quartiere":  # il pomeriggio, stesso ordine delle pagine dalle 15:00
+        c["ora"] = f"15:{5 * idx_pagina:02d}" if idx_pagina < 12 else f"16:{5 * (idx_pagina - 12):02d}"
+    if rub in ("La schedina del quartiere", "Tutti al campo"):
+        c["nota"] = NOTA_CALCIO
+    return c
 
 
 def rubrica_da_id(i):
@@ -67,11 +95,13 @@ def main():
     a.add_argument("--manuale-fino", default="2026-12-06", help="fino a questa data i post del Piano sono stati programmati a mano")
     a.add_argument("--inizio", default="2026-12-01")
     a.add_argument("--fine", default="2027-01-10")
+    a.add_argument("--settimana-da", default="2026-12-14", help="da questa data le caselle senza contenuto prendono la rubrica della settimana tipo")
     x = a.parse_args()
 
     oggi = dt.date.fromisoformat(x.oggi) if x.oggi else dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date()
     manuale = dt.date.fromisoformat(x.manuale_fino)
     inizio, fine = dt.date.fromisoformat(x.inizio), dt.date.fromisoformat(x.fine)
+    settimana_da = dt.date.fromisoformat(x.settimana_da)
     uscite = json.load(open(x.uscite))
     prog = json.load(open(x.programmazioni))
     piano = json.load(open(x.piano))
@@ -108,7 +138,7 @@ def main():
     d = inizio
     while d <= fine:
         celle = {}
-        for acc, nome, col, ora in pagine:
+        for n_pag, (acc, nome, col, ora) in enumerate(pagine):
             k = (d.isoformat(), acc)
             c = {"stato": "vuoto"}
             if k in pacco:
@@ -140,8 +170,8 @@ def main():
                             c["alternativa"] = "reel della stessa storia già approvato"
                 elif g.get("manca"):
                     c = {"stato": "vuoto", "nota": str(g["manca"])}
-            elif d > fine:
-                pass
+            elif d >= settimana_da:
+                c = previsto(d, settimana_da, n_pag, ora)
             celle[acc] = c
             if d >= oggi:
                 conta[c["stato"]] = conta.get(c["stato"], 0) + 1
