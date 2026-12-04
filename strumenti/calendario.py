@@ -97,7 +97,7 @@ def main():
         ids = []
         for (data, acc), g in slot.items():
             s = g.get("slot") or {}
-            if data >= max(oggi, manuale + dt.timedelta(days=1)).isoformat() and not g.get("chiusa") and s.get("id") and (data, acc) not in pacco:
+            if acc in note and data >= max(oggi, manuale + dt.timedelta(days=1)).isoformat() and not g.get("chiusa") and s.get("id") and (data, acc) not in pacco:
                 ids.append(s["id"])
                 if s["id"].endswith("-carosello"):
                     ids.append(s["id"][: -len("-carosello")])
