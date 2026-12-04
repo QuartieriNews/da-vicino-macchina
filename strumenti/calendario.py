@@ -60,7 +60,9 @@ def main():
     a.add_argument("--programmazioni", required=True)
     a.add_argument("--piano", required=True)
     a.add_argument("--decisioni", default=None)
-    a.add_argument("--out", required=True)
+    a.add_argument("--out", default=None)
+    a.add_argument("--elenca-decisioni", action="store_true",
+                   help="stampa solo gli id del Piano (da oggi) che non sono nel pacco, più i reel delle stesse storie: sono le decisioni da leggere")
     a.add_argument("--oggi", default=None)
     a.add_argument("--manuale-fino", default="2026-12-06", help="fino a questa data i post del Piano sono stati programmati a mano")
     a.add_argument("--inizio", default="2026-12-01")
@@ -90,6 +92,17 @@ def main():
         for g in v.get("giorni", []):
             d = data_piano(g["giorno"], 2026)
             slot[(d.isoformat(), acc)] = g
+
+    if x.elenca_decisioni:
+        ids = []
+        for (data, acc), g in slot.items():
+            s = g.get("slot") or {}
+            if data >= max(oggi, manuale + dt.timedelta(days=1)).isoformat() and not g.get("chiusa") and s.get("id") and (data, acc) not in pacco:
+                ids.append(s["id"])
+                if s["id"].endswith("-carosello"):
+                    ids.append(s["id"][: -len("-carosello")])
+        print(json.dumps(sorted(set(ids))))
+        return
 
     giorni, conta = [], {}
     d = inizio
