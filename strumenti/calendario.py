@@ -1,0 +1,152 @@
+"""Calendario «da vicino»: compone calendario.json per la pagina «Calendario da vicino».
+
+Unisce quattro fonti e dà a ogni casella (giorno × pagina) uno stato:
+  uscito         giorno passato, post programmato o pubblicato
+  programmato    già in Business Suite (programmazioni.json, o a mano fino a --manuale-fino)
+  errore         il turno ha provato e non ci è riuscito (programmazioni.json)
+  pronto         nel pacco uscite: approvato, file pronti, non ancora programmato
+  approvato      approvato da Riccardo nella coda ma non ancora nel pacco
+  da_modificare  Riccardo ha chiesto una modifica (con la sua nota)
+  da_approvare   nel Piano, senza decisione
+  bocciato       bocciato: il giorno va coperto con altro
+  vuoto          niente previsto
+
+  python3 calendario.py --uscite uscite.json --programmazioni programmazioni.json \
+      --piano lancio.json --decisioni decisioni.json --out calendario.json [--oggi AAAA-MM-GG]
+
+decisioni.json: {"<id>": {"esito": "approva|modifica|boccia", "nota": "...", "quando": "..."}} per gli id
+del Piano che non sono nel pacco (e, per un carosello, anche per l'id del reel della stessa storia).
+"""
+import argparse, datetime as dt, json, os, re
+
+PAGINE = [  # ordine e orari come nel registro delle programmazioni (3/12)
+    ("prati", "Prati", "#8E3B46", "18:30"),
+    ("ostia", "Ostia", "#1F6E9C", "18:35"),
+    ("monteverde", "Monteverde", "#2F6B45", "18:40"),
+    ("garbatella", "Garbatella", "#84406F", "18:45"),
+    ("centocelle", "Centocelle", "#6A4C8C", "18:50"),
+    ("montesacro", "Montesacro", "#4F6B3A", "18:55"),
+]
+RUBRICHE = {
+    "chi-era": "Chi era?", "dipinto-qui": "Dipinto qui", "scritto-qui": "Scritto qui", "vip": "I VIP del quartiere",
+    "quiz-quizzone": "Il Quizzone", "quiz-una-e-falsa": "Una è falsa", "il-weekend": "Il weekend",
+    "tutti-al-campo": "Tutti al campo", "schedina": "La schedina del quartiere",
+}
+
+
+def rubrica_da_id(i):
+    for k in sorted(RUBRICHE, key=len, reverse=True):
+        if i.startswith(k):
+            return RUBRICHE[k]
+    return ""
+
+
+def titolo_da_didascalia(t):
+    riga = next((r.strip() for r in (t or "").splitlines() if r.strip()), "")
+    return riga[:90] + ("…" if len(riga) > 90 else "")
+
+
+def data_piano(g, anno_rif):
+    """«mar 8/12» → date; l'anno è quello di riferimento, +1 se il mese è prima di novembre (gennaio)."""
+    m = re.search(r"(\d{1,2})/(\d{1,2})", g)
+    d, mo = int(m.group(1)), int(m.group(2))
+    anno = anno_rif + 1 if mo < 11 and anno_rif == 2026 else anno_rif
+    return dt.date(anno, mo, d)
+
+
+def main():
+    a = argparse.ArgumentParser()
+    a.add_argument("--uscite", required=True)
+    a.add_argument("--programmazioni", required=True)
+    a.add_argument("--piano", required=True)
+    a.add_argument("--decisioni", default=None)
+    a.add_argument("--out", required=True)
+    a.add_argument("--oggi", default=None)
+    a.add_argument("--manuale-fino", default="2026-12-06", help="fino a questa data i post del Piano sono stati programmati a mano")
+    a.add_argument("--inizio", default="2026-12-01")
+    a.add_argument("--fine", default="2027-01-10")
+    x = a.parse_args()
+
+    oggi = dt.date.fromisoformat(x.oggi) if x.oggi else dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date()
+    manuale = dt.date.fromisoformat(x.manuale_fino)
+    inizio, fine = dt.date.fromisoformat(x.inizio), dt.date.fromisoformat(x.fine)
+    uscite = json.load(open(x.uscite))
+    prog = json.load(open(x.programmazioni))
+    piano = json.load(open(x.piano))
+    dec = json.load(open(x.decisioni)) if x.decisioni and os.path.exists(x.decisioni) else {}
+
+    pagine = list(PAGINE)
+    note = {p[0] for p in pagine}
+    for u in uscite:  # account nuovi (gennaio): compaiono da soli
+        if u["account"] not in note:
+            note.add(u["account"])
+            pagine.append((u["account"], u["account"].replace("-", " ").title(), "#555555", u.get("ora", "18:30")))
+
+    pacco = {(u["data"], u["account"]): u for u in uscite}
+    slot = {}
+    online = {}
+    for acc, v in piano.items():
+        online[acc] = v.get("online_dal")
+        for g in v.get("giorni", []):
+            d = data_piano(g["giorno"], 2026)
+            slot[(d.isoformat(), acc)] = g
+
+    giorni, conta = [], {}
+    d = inizio
+    while d <= fine:
+        celle = {}
+        for acc, nome, col, ora in pagine:
+            k = (d.isoformat(), acc)
+            c = {"stato": "vuoto"}
+            if k in pacco:
+                u = pacco[k]
+                p = prog.get(f'{u["id"]}|{u["data"]}|{acc}', {})
+                st = {"programmato": "programmato", "errore": "errore"}.get(p.get("stato"), "pronto")
+                if d < oggi and st == "programmato":
+                    st = "uscito"
+                c = {"stato": st, "id": u["id"], "rubrica": u.get("rubrica") or rubrica_da_id(u["id"]), "formato": u.get("formato", ""),
+                     "titolo": titolo_da_didascalia(u.get("didascalia")), "ora": u.get("ora", ora)}
+                if p.get("nota"):
+                    c["nota"] = p["nota"]
+            elif k in slot and not slot[k].get("chiusa"):
+                g = slot[k]
+                s = g.get("slot") or {}
+                if s.get("id"):
+                    c = {"id": s["id"], "rubrica": s.get("rubrica_nome") or rubrica_da_id(s["id"]), "formato": s.get("formato", ""),
+                         "titolo": s.get("titolo", ""), "ora": ora}
+                    if d <= manuale:
+                        c["stato"] = "uscito" if d < oggi else "programmato"
+                        c["nota"] = "programmato a mano"
+                    else:
+                        e = dec.get(s["id"], {})
+                        c["stato"] = {"approva": "approvato", "modifica": "da_modificare", "boccia": "bocciato"}.get(e.get("esito"), "da_approvare")
+                        if e.get("nota"):
+                            c["nota"] = e["nota"]
+                        base = s["id"][: -len("-carosello")] if s["id"].endswith("-carosello") else None
+                        if base and dec.get(base, {}).get("esito") == "approva" and c["stato"] != "approvato":
+                            c["alternativa"] = "reel della stessa storia già approvato"
+                elif g.get("manca"):
+                    c = {"stato": "vuoto", "nota": str(g["manca"])}
+            elif d > fine:
+                pass
+            celle[acc] = c
+            if d >= oggi:
+                conta[c["stato"]] = conta.get(c["stato"], 0) + 1
+        giorni.append({"data": d.isoformat(), "celle": celle})
+        d += dt.timedelta(days=1)
+
+    out = {
+        "aggiornato": dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime("%Y-%m-%dT%H:%M"),
+        "oggi": oggi.isoformat(),
+        "pagine": [{"id": p[0], "nome": p[1], "colore": p[2], "ora": p[3]} for p in pagine],
+        "conta_da_oggi": conta,
+        "fonti": "Pacco uscite e programmazioni (ramo uscite di QuartieriNews/da-vicino-macchina), Piano e decisioni della pagina-coda; fino al "
+                 + manuale.strftime("%d/%m") + " i post del Piano sono stati programmati a mano.",
+        "giorni": giorni,
+    }
+    json.dump(out, open(x.out, "w"), ensure_ascii=False, separators=(",", ":"))
+    print(json.dumps({"giorni": len(giorni), "conta_da_oggi": conta}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
