@@ -1,0 +1,12 @@
+# generati da strumenti/costruisci.py e strumenti/suoni.py, o scaricati dal magazzino
+puntate/*/index.html
+puntate/*/compositions/
+puntate/*/assets/kit/
+puntate/*/assets/episodio/dati.js
+puntate/*/assets/audio/
+puntate/*/hyperframes.json
+puntate/*/package.json
+puntate/*/meta.json
+puntate/*/.hyperframes/
+kit/sfx/*.wav
+__pycache__/
