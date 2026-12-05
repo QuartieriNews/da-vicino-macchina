@@ -1,0 +1,27 @@
+<template id="{{ID}}-template">
+  <!-- PUNTATA · scena "{{NOME}}" ({{INIZIO}}–{{FINE}} s). File generato da costruisci.py:
+       il disegno sta in assets/episodio/scene.js → QN.scene.{{NOME}} -->
+  <div data-composition-id="{{ID}}" data-width="1080" data-height="1920" data-duration="{{DURATA}}">
+    <div class="qn-scena" id="{{ID}}-box">
+      <svg id="{{ID}}-svg" width="980" height="900" viewBox="0 0 980 900" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+  </div>
+  <style>
+    [data-composition-id="{{ID}}"] { position: absolute; inset: 0; }
+    #{{ID}}-box { position: absolute; left: 50px; top: 340px; width: 980px; height: 900px; border-radius: 34px; overflow: hidden; }
+    #{{ID}}-svg { position: absolute; left: 0; top: 0; }
+  </style>
+  <script>
+    (function () {
+      var INIZIO = {{INIZIO}};
+      var svg = document.getElementById("{{ID}}-svg");
+      var draw = QN.pittoreScena("{{NOME}}", {{INIZIO}}, {{FINE}}, {{PRIMA}});
+      var paint = function (t) { svg.innerHTML = draw(t + INIZIO); };
+      var tl = gsap.timeline({ paused: true, onUpdate: function () { paint(tl.time()); } });
+      tl.to({ p: 0 }, { p: 1, duration: {{DURATA}}, ease: "none" }, 0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["{{ID}}"] = tl;
+      paint(0);
+    })();
+  </script>
+</template>

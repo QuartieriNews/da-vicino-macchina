@@ -1,0 +1,21 @@
+<template id="cornice-template">
+  <!-- KIT · cornice del format "Perché…?" (file generato da costruisci.py) -->
+  <div data-composition-id="cornice" data-width="1080" data-height="1920" data-duration="{{DURATA}}">
+    <svg id="cornice-svg" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div>
+  <style>
+    [data-composition-id="cornice"] { position: absolute; inset: 0; }
+    #cornice-svg { position: absolute; left: 0; top: 0; }
+  </style>
+  <script>
+    (function () {
+      var svg = document.getElementById("cornice-svg");
+      var paint = function (t) { QN.var(); QN.assicuraDefs(); svg.innerHTML = QN.cornice(t); };
+      var tl = gsap.timeline({ paused: true, onUpdate: function () { paint(tl.time()); } });
+      tl.to({ p: 0 }, { p: 1, duration: {{DURATA}}, ease: "none" }, 0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["cornice"] = tl;
+      paint(0);
+    })();
+  </script>
+</template>

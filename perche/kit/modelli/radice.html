@@ -1,0 +1,110 @@
+<!doctype html>
+<!--
+  {{TITOLO}} · Quartieri News
+  FILE GENERATO da strumenti/costruisci.py a partire da puntata.json:
+  non modificarlo a mano (verrebbe sovrascritto). Cambia puntata.json,
+  assets/episodio/scene.js o il kit, poi rilancia costruisci.py.
+-->
+<html lang="it" data-composition-variables='{{VARIABILI}}'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>{{TITOLO}}</title>
+    <script src="assets/kit/gsap.min.js"></script>
+    <script src="assets/episodio/dati.js"></script>
+    <script src="assets/kit/qn-kit.js"></script>
+    <script src="assets/episodio/scene.js"></script>
+    <style>
+      @font-face { font-family: "Osw"; src: url("assets/kit/font/oswald-latin-600-normal.woff2"); font-weight: 600; }
+      @font-face { font-family: "Osw"; src: url("assets/kit/font/oswald-latin-700-normal.woff2"); font-weight: 700; }
+      @font-face { font-family: "Ser"; src: url("assets/kit/font/instrument-serif-latin-400-italic.woff2"); font-style: italic; font-weight: 400; }
+      @font-face { font-family: "Int"; src: url("assets/kit/font/inter-tight-latin-600-normal.woff2"); font-weight: 600; }
+      @font-face { font-family: "Int"; src: url("assets/kit/font/inter-tight-latin-700-normal.woff2"); font-weight: 700; }
+      @font-face { font-family: "Int"; src: url("assets/kit/font/inter-tight-latin-800-normal.woff2"); font-weight: 800; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #f1eadb; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #f1eadb; }
+      /* bordo della cartolina: sopra le scene, sotto le didascalie */
+      #qn-bordo {
+        position: absolute; left: 50px; top: 340px; width: 980px; height: 900px;
+        border: 6px solid #1f1a26; border-radius: 34px; z-index: 40; pointer-events: none;
+      }
+      /* grana di carta su tutto il video */
+      #qn-grana {
+        position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 90; pointer-events: none;
+        background: url("assets/kit/grana.png") 0 0 / 1080px 1920px no-repeat; mix-blend-mode: multiply; opacity: 0.13;
+      }
+      /* carica i caratteri prima del primo fotogramma */
+      #qn-font { position: absolute; left: 0; top: 0; opacity: 0.01; font-size: 10px; color: #f1eadb; z-index: 0; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="{{DURATA}}"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="qn-font" aria-hidden="true">
+        <span style="font-family: Osw; font-weight: 600">Aa</span><span style="font-family: Osw; font-weight: 700">Aa</span>
+        <span style="font-family: Ser; font-style: italic">Aa</span><span style="font-family: Int; font-weight: 600">Aa</span>
+        <span style="font-family: Int; font-weight: 700">Aa</span><span style="font-family: Int; font-weight: 800">Aa</span>
+      </div>
+
+      <!-- KIT · cornice: carta, badge, titolo, periodo, avanzamento, fondo della cartolina -->
+      <div
+        id="cornice"
+        data-composition-id="cornice"
+        data-composition-src="compositions/cornice.html"
+        data-start="0"
+        data-duration="{{DURATA}}"
+        data-track-index="0"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 1"
+      ></div>
+
+      <!-- PUNTATA · scene dentro la cartolina (si alternano su due corsie perché si sovrappongono nelle dissolvenze) -->
+{{SCENE}}
+      <div id="qn-bordo" aria-hidden="true"></div>
+
+      <!-- KIT · didascalie parola per parola -->
+      <div
+        id="didascalie"
+        data-composition-id="didascalie"
+        data-composition-src="compositions/didascalie.html"
+        data-track-kind="captions"
+        data-start="0"
+        data-duration="{{FINE_DIDASCALIE}}"
+        data-track-index="3"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 50"
+      ></div>
+
+      <!-- KIT · chiusura -->
+      <div
+        id="chiusura"
+        data-composition-id="chiusura"
+        data-composition-src="compositions/chiusura.html"
+        data-start="{{INIZIO_CHIUSURA}}"
+        data-duration="{{DURATA_CHIUSURA}}"
+        data-track-index="4"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 60"
+      ></div>
+
+      <div id="qn-grana" aria-hidden="true"></div>
+
+      <!-- AUDIO · voce, musica (con abbassamento automatico sotto la voce), effetti -->
+{{AUDIO}}
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
