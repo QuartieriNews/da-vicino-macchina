@@ -1,0 +1,59 @@
+# Produzione «Perché…?» · 3 puntate per quartiere
+
+Richiesta di Riccardo (5/12/2026, 22:19, poi 22:37): una puntata **finita** all'ora, a rotazione sui 6 quartieri, finché ognuno ne ha 3 (17 puntate, Centocelle n.1 già fatta). Voci Gemini **Umbriel** e **Vindemiatrix** alternate. Non cambiare modello; se mancano strumenti o la qualità cala, fermarsi e scrivere a Riccardo.
+
+Ogni giro: programmare subito il giro dopo (send_later, 60 min) → storia (regola del taglio + controllo doppioni con `project_search`) → `testo.txt` con fonti verificate in `puntata.json` → `voce.py` (target 65–72 s di voce) → `allinea.py` → ancore, scene, effetti → `scene.js` → `costruisci.py` → lint → snapshot guardati → render → misura audio → voce nel magazzino (`voci/perche-<quartiere>-NN.mp3` + catalogo) → codice in `da-vicino-macchina/perche` → riga in `claude/spese-strumenti.md` → video a Riccardo → aggiornare questo file e `claude/rubrica-perche-formato.md`.
+
+Chiave Gemini: solo come variabile d'ambiente `GEMINI_API_KEY` nel comando (dalle istruzioni del progetto), mai in un file.
+
+## Decisioni di Riccardo (5/12, 23:21–23:25) · valgono sopra tutto il resto
+
+- **Una puntata finita all'ora, a rotazione**, fino a 3 per quartiere (circa 18 ore). Niente giri di sole schede: il messaggio «GIRO 2 di 3 delle storie» delle 00:08 è superato, va solo ignorato (non è stato possibile cancellarlo).
+- **Voci Gemini alternate uomo/donna**: Umbriel (uomo) e Vindemiatrix (donna), come nella rotazione qui sotto.
+- **Qualità prima della quantità**: una storia sola per ora, verificata bene. Se un dettaglio non si verifica, si toglie dal copione, senza inventare e senza cambiare metodo.
+- **Ricerche online approvate**: qualsiasi visita a siti web per le ricerche. Per Wikimedia valgono comunque le regole del progetto (API e firma).
+- **Copioni**: Riccardo è offline fino alle 7:30 circa del 6/12. Si va fino al video **senza aspettare la sua approvazione**: i copioni li guarda insieme ai video.
+- **Garbatella**: si fa la storia del bombardamento del 7 marzo 1944, con **tono sobrio**: musica lenta, nessun suono di esplosioni, niente scene cruente.
+- **Consegna: in chat e anche verso la coda di revisione.** I file non possono andare su Drive dal connettore (limite 3 MB), quindi per ogni puntata si prepara anche la cartella-post secondo `claude/post-pronti-compito.md`: `<quartiere>--perche-<seguito>-<slug>--reel/` con `reel.mp4` (1080×1920, faststart), `copertina.jpg` (1080×1920, titolo dentro la zona 4:5) e `didascalia.txt`, e una riga in `/home/claude/consegna/perche-post/elenco-perche.csv`. Le cartelle-post vanno in `/home/claude/consegna/perche-post/`. All'ultimo giro prima del ritorno di Riccardo si fa uno zip (sotto i 380 MB, con `zip -0` per gli mp4) e glielo si manda. Lui lo carica in una cartella «Perché…?» dentro «Da vicino · post pronti» (cartella da creare: non esiste ancora) e dalla regia lo passa alla macchina. Le puntate non vanno né nel pacco uscite né in calendario.
+- **Da sistemare al primo giro**: in `claude/spese-strumenti.md` manca la riga della voce di Montesacro 1 (circa 92 s scartati più 70 s usati, gemini-3.1-flash-tts-preview: circa 4.000 token audio, circa 0,08 $). Va aggiunta insieme a quella della puntata del giro.
+
+**Schede pronte (5/12, 23:30)** nel documento di progetto `claude/rubrica-perche-storie.md`, con copia in `storie/rubrica-perche-storie.md`: domanda, angolo, fatti con le fonti, doppioni, cose da verificare, copione e scene per Ostia (lungomuro), Monteverde (Porta Portese), Prati (Cupolone), Garbatella (11:25) e Centocelle 2 (ville sepolte). Ogni puntata parte dalla sua scheda: prima si chiudono le voci «Da verificare», poi si fanno la voce e il resto. Le storie successive si scelgono a ogni giro con la regola del taglio, e la loro scheda si aggiunge al documento.
+
+## Rotazione
+
+| # | Puntata | Voce | Stato | Storia |
+|---|---|---|---|---|
+| 1 | Montesacro 1 | Umbriel | ✅ consegnata 5/12 ~23:10 | PERCHÉ adesso? I platani di Prati Fiscali: cancro colorato, radici che si saldano, abbattuti anche i vicini, Vallis Clausa. 70,2 s, −16,5 LUFS |
+| 2 | Ostia 1 | Vindemiatrix | da fare | |
+| 3 | Monteverde 1 | Umbriel | da fare | |
+| 4 | Garbatella 1 | Vindemiatrix | da fare | |
+| 5 | Centocelle 2 | Umbriel | da fare | |
+| 6 | Prati 1 | Vindemiatrix | da fare | |
+| 7 | Montesacro 2 | Umbriel | da fare | |
+| 8 | Ostia 2 | Vindemiatrix | da fare | |
+| 9 | Monteverde 2 | Umbriel | da fare | |
+| 10 | Garbatella 2 | Vindemiatrix | da fare | |
+| 11 | Centocelle 3 | Umbriel | da fare | |
+| 12 | Prati 2 | Vindemiatrix | da fare | |
+| 13 | Montesacro 3 | Umbriel | da fare | |
+| 14 | Ostia 3 | Vindemiatrix | da fare | |
+| 15 | Monteverde 3 | Umbriel | da fare | |
+| 16 | Garbatella 3 | Vindemiatrix | da fare | |
+| 17 | Prati 3 | Umbriel | da fare | |
+
+## Piste per le storie (da verificare a ogni giro)
+
+Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: secessione della plebe e Neanderthal di Saccopastore (Chi era?, quiz), Albergo Rosso (Dipinto qui, Una è falsa), Villa Pamphilj tagliata dalla via Olimpica (Quizzone), Palazzaccio (Dipinto qui), difesa del Vascello 1849 (Chi era? via Daverio).
+
+- **Ostia:** il lungomuro e il piano degli arenili (adesso); il caso Pasolini riaperto a novembre 2026 (adesso, delicato); la bonifica con i braccianti ravennati (qui).
+- **Monteverde:** il Vascello comprato in rovina da Giacomo Medici nel 1877, oggi sede del Grande Oriente (qui); il mercato di via Niccolini che trasloca (adesso).
+- **Garbatella:** chi abitava negli «alberghi» (verificare le fonti in disaccordo); ex Mercati Generali fermi (adesso); i bagni pubblici di Sabbatini.
+- **Centocelle:** le ville romane che restano sepolte (adesso); il Forte Prenestino; i parcheggi di scambio della tranvia Togliatti.
+- **Prati:** «dalle strade non si vede il Cupolone» (leggenda o verità); nato da una speculazione e dalle piene del Tevere; il capolinea provvisorio del tram 19.
+- **Montesacro 2-3:** borgata del Tufello (1939-40); amianto misurato dopo la tromba d'aria; ex Detroit al Tufello.
+
+## Note tecniche
+
+- Voce Gemini troppo lunga al primo giro di Montesacro (92 s, scartata): stare intorno a 170 parole.
+- Dal giro 2 `voce.py` porta la voce a −17,5 LUFS (picco −3): il mix dovrebbe uscire intorno a −15,5 LUFS.
+- Il tema `perche-tema-01` si adatta da solo alla durata (`velocita_musica: auto`, tra 0,85 e 1,15).

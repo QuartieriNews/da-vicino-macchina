@@ -1,0 +1,371 @@
+{
+  "numero": 1,
+  "seguito": "adesso",
+  "quartiere": "Ostia",
+  "titolo": "Perché a Ostia, quest'inverno, stanno smontando le cabine?",
+  "durata": 74.8,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Ostia, lungomuro, Campidoglio, arenili, concessionari, Procura, stabilimenti."
+  },
+  "ancore": {
+    "hook": 0,
+    "smontando": "smontando",
+    "cabine": "cabine",
+    "siamo": "siamo",
+    "decenni": "decenni",
+    "fila": "fila",
+    "reti": "reti",
+    "cancelli": "cancelli",
+    "lungomuro": "lungomuro",
+    "mare": "mare",
+    "vede": "vede",
+    "giugno": "giugno",
+    "arenili": "arenili",
+    "varco": "varco",
+    "trecento": "trecento",
+    "meta": "metà",
+    "libera": "libera",
+    "dett": "dettaglio",
+    "migliaia": "migliaia",
+    "stagionali": "stagionali",
+    "estate": "estate",
+    "smontate": "smontate",
+    "ottobre": "ottobre",
+    "concessionari": "concessionari",
+    "rischia": "rischia",
+    "rinnovo": "rinnovo",
+    "novembre": "novembre",
+    "controlli": "controlli",
+    "due": "due",
+    "piedi": "piedi",
+    "procura": "procura",
+    "quelle": "quelle",
+    "tornare": "tornare",
+    "piano2": {
+      "parola": "piano",
+      "dopo": "tornare"
+    },
+    "recinzioni": "recinzioni",
+    "metro": "metro",
+    "meta2": {
+      "parola": "metà",
+      "dopo": "metro"
+    },
+    "fronte": "fronte",
+    "mare3": {
+      "parola": "mare",
+      "dopo": "fronte"
+    },
+    "risp": {
+      "parola": "perché",
+      "dopo": "mare3"
+    },
+    "regola2": {
+      "parola": "regola",
+      "dopo": "risp"
+    },
+    "gia": "già",
+    "aspetta": "aspetta",
+    "via": {
+      "parola": "via",
+      "dopo": "aspetta"
+    },
+    "mare4": {
+      "parola": "mare",
+      "dopo": "via"
+    },
+    "vedere": "vedere",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "vedere"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "piano",
+      "da": "giugno"
+    },
+    {
+      "nome": "stagionali",
+      "da": "dett"
+    },
+    {
+      "nome": "lettera",
+      "da": "ottobre"
+    },
+    {
+      "nome": "controlli",
+      "da": "novembre"
+    },
+    {
+      "nome": "regole",
+      "da": "quelle"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "smontando",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-860",
+      "su": "cabine",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "fila",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-800",
+      "su": "reti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "cancelli",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "lungomuro",
+      "sposta": 0.0,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-940",
+      "su": "vede",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "giugno",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "giugno",
+      "sposta": 0.12,
+      "vol": 0.85
+    },
+    {
+      "suono": "pop-820",
+      "su": "arenili",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-720",
+      "su": "varco",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-780",
+      "su": "trecento",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-980",
+      "su": "meta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "migliaia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "stagionali",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "smontate",
+      "sposta": 0.15,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh",
+      "su": "ottobre",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "concessionari",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "rischia",
+      "sposta": 0.1,
+      "vol": 0.8
+    },
+    {
+      "suono": "whoosh",
+      "su": "novembre",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "due",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-940",
+      "su": "piedi",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "procura",
+      "sposta": 0.0,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh",
+      "su": "quelle",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-720",
+      "su": "tornare",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-800",
+      "su": "piano2",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "recinzioni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-980",
+      "su": "metro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-780",
+      "su": "meta2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "regola2",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "aspetta",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "mare4",
+      "sposta": 0.0,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Agenzia Dire, 16/6/2026: l'Assemblea capitolina approva in via definitiva il PUA; 11,3 km di arenile su 16,8; 57,6% (6,5 km) a pubblica fruizione; un varco almeno ogni 300 m, oltre 38, larghi almeno 3 m, aperti 24 ore su 24; separazioni verso il lungomare non oltre 1,10 m; almeno il 50% del fronte di ogni concessione libero alla vista; poi conferenza dei servizi e approvazione finale — https://www.dire.it/16-06-2026/1248629-addio-al-lungomuro-di-ostia-il-campidoglio-approva-il-nuovo-piano-degli-arenili/",
+    "Roma Capitale, informazioni di servizio: conferenza di servizi decisoria sul PUA avviata il 15 luglio 2026 — https://www.comune.roma.it/web/it/informazioni-di-servizio.page?struttura=dip_lf",
+    "RomaIT, 7/11/2026: comunicazione del Dipartimento Patrimonio del 20 ottobre 2026 ai concessionari; stime della stampa locale di 3.000–4.000 cabine stagionali; chi non rispetta le prescrizioni rischia il rinnovo; i balneari segnalano costi di smontaggio, trasporto e deposito; PUA in attesa di approvazione definitiva — https://www.romait.it/ostia-ruspe-nei-lidi-via-migliaia-di-cabine-e-barriere-il-mare-tornera-visibile-dal-lungomare.html",
+    "Mondo Balneare, 30/10/2026: le strutture autorizzate a carattere stagionale vanno smontate, per le opere non autorizzate il Comune chiede la rimozione; l'inadempimento può ostacolare il rinnovo — https://www.mondobalneare.com/concessioni-balneari-ostia-cabine-rimozione/",
+    "Canale Dieci, 21/11/2026: controlli del 20 novembre (Polizia Locale, Guardia di Finanza, Capitaneria di Porto) sulle 67 concessioni; in due stabilimenti cabine «di facile rimozione» senza permesso di permanenza invernale ancora montate, segnalazione alla Procura — https://canaledieci.it/2026/11/21/controlli-sugli-stabilimenti-a-ostia-lestate-e-finita-ma-in-due-casi-le-strutture-sono-ancora-sulla-sabbia/",
+    "RomaToday, 5/12/2026 (via sintesi): ruspe e operai smontano le cabine; le strutture non definitive potranno essere riutilizzate. L'assessore Zevi: non è una cancellazione definitiva delle cabine autorizzate"
+  ]
+}
