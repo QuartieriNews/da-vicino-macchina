@@ -24,7 +24,7 @@ Chiave Gemini: solo come variabile d'ambiente `GEMINI_API_KEY` nel comando (dall
 | # | Puntata | Voce | Stato | Storia |
 |---|---|---|---|---|
 | 1 | Montesacro 1 | Umbriel | ✅ consegnata 5/12 ~23:10 | PERCHÉ adesso? I platani di Prati Fiscali: cancro colorato, radici che si saldano, abbattuti anche i vicini, Vallis Clausa. 70,2 s, −16,5 LUFS |
-| 2 | Ostia 1 | Vindemiatrix | da fare | |
+| 2 | Ostia 1 | Vindemiatrix | ✅ consegnata 6/12 ~00:40 | PERCHÉ adesso? Le cabine smontate e il lungomuro: cabine stagionali, lettera del 20/10, controlli del 20/11 (2 stabilimenti segnalati alla Procura), recinzioni sotto 1,10 m. 74,8 s, −15,8 LUFS, picco −2,3 dBTP. Cartella-post fatta |
 | 3 | Monteverde 1 | Umbriel | da fare | |
 | 4 | Garbatella 1 | Vindemiatrix | da fare | |
 | 5 | Centocelle 2 | Umbriel | da fare | |
@@ -53,6 +53,17 @@ Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: sec
 - **Montesacro 2-3:** borgata del Tufello (1939-40); amianto misurato dopo la tromba d'aria; ex Detroit al Tufello.
 
 ## Note tecniche
+
+- **Giro 2 (Ostia 1), 6/12 00:00–00:45:** ricerca e verifiche ~20 min, voce 1 sola lettura (72 s), scene ~15 min, render 5 min 40 s. Il messaggio «GIRO 2 di 3 delle storie» è arrivato alle 00:08 ed è stato ignorato, come deciso.
+- **Spese:** le righe di Montesacro 1, Ostia 1, del tema musicale e della voce di Centocelle 1 (stime) sono in `claude/spese-strumenti.md` dal 6/12 00:40. Le righe delle puntate successive si aggiungono **a gruppi** (al giro delle ~04:00 e all'ultimo giro prima delle 7:30), annotandole intanto qui sotto in «Spese da riportare».
+- **Cartelle-post** in `/home/claude/consegna/perche-post/`: Montesacro 1 e Ostia 1 fatte (copertina = fotogramma della domanda completa, ~4,1 s). Centocelle 1 è nell'elenco come esclusa: ha la testata vecchia («PERCHÉ QUI?» tutto in grassetto). Si può ricostruire gratis (stessa voce, `costruisci.py` + render) in un giro con tempo libero.
+- **Regola dei nomi** della macchina «da vicino»: per Prati l'apertura (prima scritta e prima frase della voce) deve dire «quartiere Prati» (vale anche per Trieste-Salario, Cinecittà, Torrino, Marconi, Aurelio, Cassia). Monteverde, Garbatella, Ostia, Montesacro, Centocelle: basta il nome.
+- **Coda finale** del video: la macchina taglia a 2,5 s dopo l'ultima frase; `allinea.py` propone voce + 2,6 s, va bene così.
+
+### Spese da riportare in `claude/spese-strumenti.md`
+
+(nessuna per ora)
+
 
 - Voce Gemini troppo lunga al primo giro di Montesacro (92 s, scartata): stare intorno a 170 parole.
 - Dal giro 2 `voce.py` porta la voce a −17,5 LUFS (picco −3): il mix dovrebbe uscire intorno a −15,5 LUFS.
