@@ -1,0 +1,291 @@
+{
+  "numero": 2,
+  "seguito": "in piazza",
+  "quartiere": "Garbatella",
+  "titolo": "Perché alla Garbatella, per farsi la doccia, si andava in piazza?",
+  "durata": 74.3,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Garbatella, piazza Bartolomeo Romano, teatro Palladium, Moby Dick, Innocenzo Sabbatini, mobilificio."
+  },
+  "ancore": {
+    "hook": 0,
+    "doccia": "doccia",
+    "andava": "andava",
+    "siamo": "siamo",
+    "piazza2": {
+      "parola": "piazza",
+      "dopo": "siamo"
+    },
+    "palladium": "palladium",
+    "mattoni": "mattoni",
+    "biblioteca": "biblioteca",
+    "moby": "moby",
+    "torniamo": "torniamo",
+    "venti": "venti",
+    "sabbatini": "sabbatini",
+    "bagni": "bagni",
+    "famiglie": "famiglie",
+    "doccia2": {
+      "parola": "doccia",
+      "dopo": "famiglie"
+    },
+    "nessuno": "nessuno",
+    "dett": "dettaglio",
+    "rotonda": "rotonda",
+    "colonne": "colonne",
+    "terme": "terme",
+    "vasche": "vasche",
+    "corridoi": "corridoi",
+    "poi": "poi",
+    "sessanta": "sessanta",
+    "mobilificio": "mobilificio",
+    "quarant": "quarant'anni",
+    "mosaici": "mosaici",
+    "nascosti": "nascosti",
+    "anno2014": "2014",
+    "venduto": "venduto",
+    "occupa": "occupa",
+    "biblioteca2": {
+      "parola": "biblioteca",
+      "dopo": "occupa"
+    },
+    "fino": "fino",
+    "novembre": "novembre",
+    "moby2": {
+      "parola": "moby",
+      "dopo": "fino"
+    },
+    "risp": {
+      "parola": "perché",
+      "dopo": "moby2"
+    },
+    "tutti": {
+      "parola": "tutti",
+      "dopo": "risp"
+    },
+    "stesso": "stesso",
+    "libri": "libri",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "libri"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "mobili",
+      "da": "poi"
+    },
+    {
+      "nome": "occupazione",
+      "da": "anno2014"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "doccia",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "andava",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "palladium",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "moby",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "venti",
+      "sposta": 0,
+      "vol": 0.8
+    },
+    {
+      "suono": "pop-760",
+      "su": "bagni",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "nessuno",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "colonne",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "vasche",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "mobilificio",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "nascosti",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "whoosh",
+      "su": "anno2014",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno2014",
+      "sposta": 0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-940",
+      "su": "occupa",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "novembre",
+      "sposta": 0.05,
+      "vol": 0.85
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "tutti",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "libri",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Rerum Romanarum, «Stabilimento dei Bagni Pubblici della Garbatella»: Lotto XIII, progettato nel 1927 e terminato nel 1929; docce nel deambulatorio circolare con colonne tuscaniche, vasche lungo i corridoi laterali; famiglie numerose e bagni delle case popolari insufficienti; aperto come Biblioteca Moby Dick l'8 novembre 2016 — https://www.rerumromanarum.com/2021/05/stabilimento-dei-bagni-pubblici-della.html",
+    "Sovrintendenza Capitolina, percorso alla Garbatella: i bagni pubblici ispirati alle grandi terme romane — https://www.sovraintendenzaroma.it/sites/default/files/storage/original/application/0f36ccbb0888eabefb638e6793308112.pdf",
+    "ArchiDiAP, scheda Garbatella: lotti 12-13, bagni pubblici con residenze e studi per artisti, Innocenzo Sabbatini (1926-1928) — https://archidiap.com/beta/assets/uploads/2018/05/garbatella-1.pdf",
+    "Comune-info (2017): accanto al Palladium; chi non aveva la doccia in casa andava ai bagni; dalla fine degli anni Sessanta affittati a un mobilificio — https://comune-info.net/2017/01/30/pequod-inverta-la-rotta-garbatella/",
+    "Leggere tutti: sede del mobilificio Proietti dagli anni '60 al 2012; il 24 gennaio 2014 un gruppo di attivisti occupa l'edificio, perché l'ATER non lo metta in vendita, chiedendo una biblioteca; inaugurata l'8 novembre — https://leggeretutti.eu/ecco-moby-dick-la-biblioteca-voluta-dai-cittadini-nel-quartiere-garbatella-a-roma/",
+    "Andrea Catarci (7/11/2016): archi e mosaici «sommersi dai mobili» — http://andreacatarci.it/?cat=38",
+    "RomaToday (2016): apertura martedì 8 novembre negli ex Bagni Pubblici di piazza Bartolomeo Romano — https://www.romatoday.it/zone/garbatella/garbatella/garbatella-ex-bagni-pubblici-martedi-apre-biblioteca-moby-dick.html",
+    "Turismo Roma: Moby Dick Biblioteca Hub Culturale, via Edgardo Ferrati 3, biblioteca, emeroteca, sale — https://turismoroma.it/it/luoghi/moby-dick-biblioteca-hub-culturale"
+  ]
+}
