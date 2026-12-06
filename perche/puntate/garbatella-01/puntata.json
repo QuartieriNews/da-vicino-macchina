@@ -1,0 +1,216 @@
+{
+  "numero": 1,
+  "seguito": "alle 11:25",
+  "quartiere": "Garbatella",
+  "titolo": "Perché l'orologio dell'Albergo Rosso è rimasto fermo sulle undici e venticinque?",
+  "durata": 75.6,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": 0.9443,
+    "volume_musica": 0.36,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Garbatella, Albergo Rosso, Albergo Bianco, piazza Eugenio Biffi, Ostiense, maternità, undici e venticinque."
+  },
+  "ancore": {
+    "hook": 0,
+    "albergo": "dell'albergo",
+    "fermo": "fermo",
+    "siamo": "siamo",
+    "biffi": "biffi",
+    "torre": "torre",
+    "rosso2": {
+      "parola": "rosso",
+      "dopo": "torre"
+    },
+    "costruito": "costruito",
+    "famiglie": "famiglie",
+    "torniamo": "torniamo",
+    "marzo": "marzo",
+    "occupata": "occupata",
+    "aerei": "aerei",
+    "scalo": "scalo",
+    "case": "case",
+    "dett": "dettaglio",
+    "ondata": "ondata",
+    "undici2": {
+      "parola": "undici",
+      "dopo": "ondata"
+    },
+    "bianco": "bianco",
+    "maternita": "maternità",
+    "parroco": "parroco",
+    "cinquantina": "cinquantina",
+    "torre2": {
+      "parola": "torre",
+      "dopo": "cinquantina"
+    },
+    "lancette": "lancette",
+    "venticinque2": {
+      "parola": "venticinque",
+      "dopo": "lancette"
+    },
+    "cinquantasei": "cinquantasei",
+    "racconta": "racconta",
+    "poi": "poi",
+    "restaurato": "restaurato",
+    "anno2020": "2020",
+    "cento": "cento",
+    "riaccende": "riaccende",
+    "targa": "targa",
+    "vittime": "vittime",
+    "risp": {
+      "parola": "perché",
+      "dopo": "vittime"
+    },
+    "guerra2": {
+      "parola": "guerra",
+      "dopo": "risp"
+    },
+    "secolo": "secolo",
+    "tutti": "tutti",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "tutti"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "guerra",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "lancette",
+      "da": "torre2"
+    },
+    {
+      "nome": "oggi",
+      "da": "poi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-700",
+      "su": "albergo",
+      "sposta": -0.05,
+      "vol": 0.22
+    },
+    {
+      "suono": "pop-780",
+      "su": "fermo",
+      "sposta": -0.05,
+      "vol": 0.22
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "siamo",
+      "sposta": -0.3,
+      "vol": 0.22
+    },
+    {
+      "suono": "pop-820",
+      "su": "biffi",
+      "sposta": 0.0,
+      "vol": 0.2
+    },
+    {
+      "suono": "pop-760",
+      "su": "rosso2",
+      "sposta": 0.0,
+      "vol": 0.2
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "torniamo",
+      "sposta": -0.3,
+      "vol": 0.22
+    },
+    {
+      "suono": "colpo",
+      "su": "marzo",
+      "sposta": 0.1,
+      "vol": 0.45
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "dett",
+      "sposta": -0.3,
+      "vol": 0.2
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "torre2",
+      "sposta": -0.3,
+      "vol": 0.2
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "poi",
+      "sposta": -0.3,
+      "vol": 0.22
+    },
+    {
+      "suono": "pop-860",
+      "su": "riaccende",
+      "sposta": 0.0,
+      "vol": 0.22
+    },
+    {
+      "suono": "pop-720",
+      "su": "targa",
+      "sposta": 0.0,
+      "vol": 0.2
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "risp",
+      "sposta": -0.3,
+      "vol": 0.22
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.45
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.3
+    }
+  ],
+  "fonti": [
+    "Cara Garbatella (Cosmo Barbato, aprile 2004): il bombardamento del 7 marzo 1944 in due ondate, la seconda poco dopo le 11, sulla zona dello scalo ferroviario dell'Ostiense; molte bombe sulle case; colpiti i lotti 41-44, la Maternità del Lotto 41 (Albergo Bianco); il parroco di Santa Galla, don Teocle Bianchi, stimò circa 50 morti; le lancette dell'orologio dell'Albergo Rosso rimaste ferme alle 11:25 per 56 anni, poi il restauro — https://caragarbatella.it/sessant-anni-fa-le-bombe-oggi-un-impegno-di-pace/",
+    "Cara Garbatella: targa in piazza Eugenio Biffi del 7 marzo 2020 in ricordo del bombardamento che colpì l'Albergo Bianco e il servizio di Maternità — https://caragarbatella.it/scoperta-una-targa-in-ricordo-del-bombardamento-del-7-marzo-1944/",
+    "Il Tempo, 9/3/2020: alle 11:25 l'orologio del Lotto 42, l'Albergo Rosso, si fermò e così restò per decenni; il raid uccise 50 persone — https://www.iltempo.it/roma-capitale/2020/03/09/news/maurizio-buonincontro-amedeo-ciccheri-garbatella-piazza-biffi-bombardamento-76-anni-5a-7-marzo-1944-targa-ricordo-celebrazione-1292738/",
+    "Fanpage, 12/2/2020: l'orologio dell'Albergo Rosso si riaccende per i cento anni della Garbatella; l'Albergo Rosso costruito tra il 1927 e il 1929 da Innocenzo Sabbatini come alloggio di transito per famiglie sfrattate — https://roma.fanpage.it/garbatella-si-riaccende-lorologio-dellalbergo-rosso-simbolo-del-quartiere-che-compie-100-anni/"
+  ]
+}

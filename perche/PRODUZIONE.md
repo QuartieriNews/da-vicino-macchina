@@ -26,7 +26,7 @@ Chiave Gemini: solo come variabile d'ambiente `GEMINI_API_KEY` nel comando (dall
 | 1 | Montesacro 1 | Umbriel | ✅ consegnata 5/12 ~23:10 | PERCHÉ adesso? I platani di Prati Fiscali: cancro colorato, radici che si saldano, abbattuti anche i vicini, Vallis Clausa. 70,2 s, −16,5 LUFS |
 | 2 | Ostia 1 | Vindemiatrix | ✅ consegnata 6/12 ~00:40 | PERCHÉ adesso? Le cabine smontate e il lungomuro: cabine stagionali, lettera del 20/10, controlli del 20/11 (2 stabilimenti segnalati alla Procura), recinzioni sotto 1,10 m. 74,8 s, −15,8 LUFS, picco −2,3 dBTP. Cartella-post fatta |
 | 3 | Monteverde 1 | Umbriel | ✅ consegnata 6/12 ~01:40 | PERCHÉ qui? Porta Portese: nato nel 1945 dal mercato nero di Campo de' Fiori; gli hobbisti senza autorizzazione; albo 2026 (160 banchi 3×3, max 36 domeniche, precedenza all'anzianità), graduatoria di novembre: 144 ammessi. 76,8 s, −16,0 LUFS (alzato di 1,2 dB dopo il render), picco −1,2 dBTP. Cartella-post fatta |
-| 4 | Garbatella 1 | Vindemiatrix | da fare | |
+| 4 | Garbatella 1 | Vindemiatrix | ✅ consegnata 6/12 ~02:40 | PERCHÉ alle 11:25? L'orologio dell'Albergo Rosso: 7 marzo 1944, scalo dell'Ostiense, seconda ondata poco dopo le 11, colpiti l'Albergo Bianco e la maternità (circa 50 morti secondo il parroco), lancette ferme per 56 anni (Cara Garbatella 2004), riacceso nel 2020, targa in piazza Biffi. Tono sobrio: musica `vip-violoncello-sobrio-01` (riuso, velocità 0,944), effetti ridotti, nessuna esplosione. 75,6 s, −15,7 LUFS, picco −2,2. Cartella-post fatta |
 | 5 | Centocelle 2 | Umbriel | da fare | |
 | 6 | Prati 1 | Vindemiatrix | da fare | |
 | 7 | Montesacro 2 | Umbriel | da fare | |
@@ -66,6 +66,7 @@ Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: sec
 ### Spese da riportare in `claude/spese-strumenti.md`
 
 - 6/12, 00:55-01:05 · Monteverde n.1 · Gemini TTS (gemini-3.1-flash-tts-preview) · 2 letture con Umbriel: la prima (80 s) scartata perché Whisper large-v3-turbo sentiva «per chi» al posto di «Perché» due volte e «ammissi»; la seconda (79 s) usata, con le pause oltre 0,52 s accorciate dal codice (74 s). 2.014 + 1.997 = 4.011 token audio (contati dall'API) ≈ 0,08 $ ≈ 0,07 €. Musica, effetti e grafica riusati o dal codice. Voce nel magazzino.
+- 6/12, 02:05-02:15 · Garbatella n.1 · Gemini TTS (gemini-3.1-flash-tts-preview) · 2 letture con Vindemiatrix: la prima (92,8 s) troppo lenta e con «fermano» letto male; la seconda (79,7 s, testo un po' più corto) usata, con le pause oltre 0,58 s accorciate (73 s). 2.337 + 1.998 = 4.335 token audio (contati dall'API) ≈ 0,09 $ ≈ 0,08 €. Musica riusata dalla libreria VIP. Voce nel magazzino.
 
 
 - Voce Gemini troppo lunga al primo giro di Montesacro (92 s, scartata): stare intorno a 170 parole.
