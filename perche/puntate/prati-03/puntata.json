@@ -1,0 +1,269 @@
+{
+  "numero": 3,
+  "seguito": "non più lì",
+  "quartiere": "Prati",
+  "titolo": "Perché nel quartiere Prati il tram 19 tornerà, ma non più a piazza Risorgimento?",
+  "durata": 74.6,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Prati, piazza Risorgimento, tram 19, metro C, stazione Ottaviano, viale delle Milizie."
+  },
+  "ancore": {
+    "hook": 0,
+    "tram1": "tram",
+    "tornera": "tornerà",
+    "risorg1": "risorgimento",
+    "siamo": "siamo",
+    "qui": "qui",
+    "linea": "linea",
+    "lunga": "lunga",
+    "torniamo": "torniamo",
+    "anno2021": "2021",
+    "arriva": "arriva",
+    "sindaco": "sindaco",
+    "dieci": "dieci",
+    "motivo": "motivo",
+    "sottoterra": "sottoterra",
+    "metro1": "metro",
+    "ottaviano": "ottaviano",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "ottaviano"
+    },
+    "anello": "anello",
+    "girava": "girava",
+    "guida": "guida",
+    "binario": "binario",
+    "indietro": "indietro",
+    "cabina": "cabina",
+    "fino": "fino",
+    "luglio": "luglio",
+    "provvisorio": "provvisorio",
+    "milizie": "milizie",
+    "marciapiede": "marciapiede",
+    "ritorno": "ritorno",
+    "anno2027": "2027",
+    "risp": {
+      "parola": "perché",
+      "dopo": "anno2027"
+    },
+    "resta": "resta",
+    "ferma": "ferma",
+    "avanti": "avanti",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "avanti"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "milizie",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "tram1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "risorg1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "qui",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "linea",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno2021",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "sindaco",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "dieci",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "sottoterra",
+      "sposta": 0.0,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-820",
+      "su": "ottaviano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "anello",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "guida",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "binario",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "cabina",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "luglio",
+      "sposta": 0.0,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "milizie",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "ritorno",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "anno2027",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "resta",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "avanti",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Il Foglio, Roma Capoccia, 13/10/2021: piazza Risorgimento capolinea del 19 fino a pochi mesi prima; il sindaco Gualtieri: per almeno dieci anni il tram non percorrerà via Ottaviano e non raggiungerà piazza Risorgimento; il nuovo capolinea in viale delle Milizie funzionerà solo con tram bidirezionali, perché non si potrà fare un capolinea circolare come quello di Risorgimento — https://www.ilfoglio.it/esteri/2021/10/13/news/il-presidente-tagiko-e-in-lotta-con-i-talebani-e-incontra-macron-per-cercare-sostegno-3149626/amp/",
+    "Linea 19 piazza dei Gerani – piazza Risorgimento, 14,4 km, la più lunga della rete (Roma Servizi per la Mobilità, Quaderni del PUMS, tram) — https://romamobilita.it/sites/default/files/01_Quaderni%20del%20PUMS_tram_rev%20B.pdf",
+    "Clean Cities, 2026: piazza Risorgimento esclusa per circa dieci anni per il cantiere della fermata Ottaviano della metro C in via Barletta; ritorno impossibile anche per l'assenza di tram bidirezionali — https://italy.cleancitiescampaign.org/pums-updates/tram-19-via-libera-al-nuovo-capolinea-a-viale-delle-milizie-lavori-dal-2026/ ; La Rotaia: capolinea tronco con croce di comunicazione — https://www.larotaia.it/nuove/tram-19-prati/tram-19-prati.html",
+    "Roma Capitale, 31/7/2026: iniziati i lavori del capolinea provvisorio viale delle Milizie; sede tranviaria di 7 metri accanto al marciapiede; rientro del 19 a Prati stimato nei primi mesi del nuovo anno — https://www.comune.roma.it/web/it/notizia/tram-19-iniziati-i-lavori-capolinea-milizie.page ; RomaToday, 31/7/2026 — https://www.romatoday.it/politica/nuovo-capolinea-prati-tram-19-lavori-partiti.html ; Odissea Quotidiana, 17/9/2026 — https://www.odisseaquotidiana.com/2026/09/tramvia-19-capolinea-delle-milizie-lo-stato-avanzamento-lavori-a-settembre.html"
+  ]
+}
