@@ -1,0 +1,295 @@
+{
+  "numero": 3,
+  "seguito": "qui",
+  "quartiere": "Ostia",
+  "titolo": "Perché a Ostia, accanto alla strada per l'aeroporto, c'è una sinagoga di quasi duemila anni?",
+  "durata": 80.0,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Ostia antica, sinagoga, via Severiana, Fiumicino, Maria Floriani Squarciapino, Plozio Fortunato, Arte in Memoria, diaspora."
+  },
+  "ancore": {
+    "hook": 0,
+    "aeroporto1": "l'aeroporto",
+    "sinagoga1": "sinagoga",
+    "duemila": "duemila",
+    "siamo": "siamo",
+    "scavi1": "scavi",
+    "severiana": "severiana",
+    "mare1": {
+      "parola": "mare",
+      "dopo": "severiana"
+    },
+    "fiumicino": "fiumicino",
+    "torniamo": "torniamo",
+    "anno1961": "1961",
+    "autostrada": "l'autostrada",
+    "aprile": "aprile",
+    "muri": "muri",
+    "archeologa": "l'archeologa",
+    "sinagoga2": {
+      "parola": "sinagoga",
+      "dopo": "archeologa"
+    },
+    "anno1977": "1977",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "anno1977"
+    },
+    "primo": {
+      "parola": "primo",
+      "dopo": "dett"
+    },
+    "occidente": "d'occidente",
+    "anno1969": "1969",
+    "iscrizione": "un'iscrizione",
+    "plozio": "plozio",
+    "fino": {
+      "parola": "fino",
+      "dopo": "plozio"
+    },
+    "arte": {
+      "parola": "arte",
+      "dopo": "fino"
+    },
+    "settembre": "settembre",
+    "risp": {
+      "parola": "perché",
+      "dopo": "settembre"
+    },
+    "porto": {
+      "parola": "porto",
+      "dopo": "risp"
+    },
+    "ebraica": "ebraica",
+    "diaspora": "diaspora",
+    "mare2": {
+      "parola": "mare",
+      "dopo": "diaspora"
+    },
+    "margini": "margini",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "margini"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "aeroporto1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-860",
+      "su": "sinagoga1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "severiana",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "mare1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "fiumicino",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1961",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-780",
+      "su": "autostrada",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "muri",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "archeologa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "sinagoga2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "anno1977",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "primo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "occidente",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1969",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-820",
+      "su": "plozio",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "arte",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "settembre",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "porto",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "ebraica",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "mare2",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "M. Floriani Squarciapino, «La sinagoga di Ostia», Bollettino d'Arte 1961 (pubblicato dal Parco archeologico di Ostia antica): scoperta ai primi di aprile 1961 durante i lavori dell'autostrada per l'aeroporto intercontinentale, tra la riva del mare e la via Severiana — https://ostiaantica.cultura.gov.it/wp-content/uploads/2025/11/Floriani-Squarciapino-1961a.pdf",
+    "M. Floriani Squarciapino 1963: l'edificio stava vicino alla riva, al margine della città, posizione comune alle sinagoghe della diaspora — https://ostiaantica.cultura.gov.it/wp-content/uploads/2025/11/Floriani-Squarciapino-1963b.pdf ; 1961-62: «fiorente comunità ebraica» — https://ostiaantica.cultura.gov.it/wp-content/uploads/2025/11/Floriani-Squarciapino-1961-62.pdf",
+    "Ostia-antica.org: scoperta nel 1961 e scavata da Maria Floriani Squarciapino, fase più antica della metà del I secolo d.C. — https://www.ostia-antica.org/regio4/17/17-1.htm ; scavi dal 1961 al 1977 — https://www.ancient-history-sites.com/?p=231322",
+    "International Catacomb Society: iscrizione di Plotius Fortunatus, archisynagogus, trovata nel 1969 — https://www.catacombsociety.org/?p=52325",
+    "Artribune: Arte in Memoria, rassegna biennale a cura di Adachiara Zevi, opere realizzate apposta per la Sinagoga di Ostia, «la più antica sinagoga d'Occidente»; dal 24 maggio al 27 settembre 2026 — https://www.artribune.com/?p=1234562 ; https://www.artribune.com/mostre-evento-arte/arte-in-memoria/",
+    "Centro Astalli: la sinagoga di Ostia fu rinvenuta nel 1961 durante i lavori della strada per l'aeroporto di Fiumicino — https://www.centroastalli.it/wp-content/uploads/2021/08/13.Sinagoga-di-Ostia-Antica.pdf"
+  ]
+}
