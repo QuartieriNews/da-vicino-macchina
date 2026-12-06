@@ -1,0 +1,276 @@
+{
+  "numero": 2,
+  "seguito": "sottoterra",
+  "quartiere": "Centocelle",
+  "titolo": "Perché le ville romane del parco di Centocelle restano sottoterra?",
+  "durata": 76.9,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Centocelle, Casilina, Villa della Piscina, Villa delle Terme, ad Duas Lauros, allori, vincolo archeologico."
+  },
+  "ancore": {
+    "hook": 0,
+    "parco": "parco",
+    "restano": "restano",
+    "siamo": "siamo",
+    "casilina": "casilina",
+    "prato": "prato",
+    "tre": "tre",
+    "piscina": "piscina",
+    "terme": "terme",
+    "duas": "duas",
+    "allori": "allori",
+    "torniamo": "torniamo",
+    "anno": "1923",
+    "aeroporto": "l'aeroporto",
+    "affiora": "affiora",
+    "abbattuto": "abbattuto",
+    "pista": "pista",
+    "dett": "dettaglio",
+    "foto": "foto",
+    "operai": "operai",
+    "macerie": "macerie",
+    "vasca": "vasca",
+    "anno92": "1992",
+    "vincolo": "vincolo",
+    "novanta": "novanta",
+    "scavi": "scavi",
+    "visitarle": "visitarle",
+    "puo": "può",
+    "per2": {
+      "parola": "per",
+      "dopo": "puo"
+    },
+    "milioni": "milioni",
+    "comitato": "comitato",
+    "a2025": "2025",
+    "altrove": "altrove",
+    "novembre": "novembre",
+    "sindaco": "sindaco",
+    "progetto": "progetto",
+    "risp": {
+      "parola": "perché",
+      "dopo": "progetto"
+    },
+    "costa": "costa",
+    "soldi": "soldi",
+    "sopra": "sopra",
+    "cresce": "cresce",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "cresce"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "aeroporto",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "scavi",
+      "da": "anno92"
+    },
+    {
+      "nome": "soldi",
+      "da": "per2"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "parco",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "restano",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "piscina",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "terme",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "duas",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno",
+      "sposta": 0.0,
+      "vol": 0.8
+    },
+    {
+      "suono": "whoosh-corto",
+      "su": "aeroporto",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-720",
+      "su": "pista",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-780",
+      "su": "macerie",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "anno92",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "vincolo",
+      "sposta": 0.0,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-880",
+      "su": "scavi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "puo",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "per2",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-980",
+      "su": "milioni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-corto",
+      "su": "altrove",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "sindaco",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "soldi",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "cresce",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, Parco archeologico di Centocelle: tre ville di epoca romana (ad duas lauros, della Piscina, delle Terme); vincolo archeologico del 1992 e parco urbano — https://www.turismoroma.it/en/places/parco-archeologico-di-centocelle",
+    "Carteinregola, Il Parco di Centocelle: le parti della villa ad duas lauros emergenti dal suolo abbattute nel 1923 per la pista di atterraggio — https://www.carteinregola.it/il-parco-di-centocelle-cronologia-e-materiali/",
+    "ENEA, presentazione sul Parco archeologico di Centocelle: foto del 1923 con gli operai che riempiono la vasca della Villa della Piscina con i detriti della villa demolita per l'aeroporto; scavo degli anni Novanta — https://ict.enea.it/wp-content/uploads/2020/05/Vedi-presentazione.pdf",
+    "Wikipedia, Parco archeologico di Centocelle: le tre ville riscoperte negli scavi di fine XX secolo — https://it.wikipedia.org/wiki/Parco_archeologico_di_Centocelle",
+    "RomaToday (luglio 2026), parole del comitato: la Sovrintendenza capitolina ha comunicato che i fondi per le ville romane erano stati utilizzati per altro nel 2025; respinta la struttura museale — https://www.romatoday.it/politica/parco-centocelle-nuovi-campi-playground-roma.html",
+    "RomaToday, 30/11/2026 (Giulia Argenti, ripreso da rodolfobosi.it il 1/12): Pac libero e altre sette realtà scrivono al sindaco Gualtieri; circa due milioni previsti per la musealizzazione, «utilizzati per altre attività»; il 6 dicembre inaugurazione della casa del parco — https://www.rodolfobosi.it/approfondimenti/che-fine-ha-fatto-il-progetto-per-le-ville-romane-del-parco-di-centocelle-i-residenti-scrivono-a-gualtieri/",
+    "Artribune, 28/9/2026: riqualificazione del parco inaugurata il 22 settembre 2026 (playground sulla pista, 600 alberi) — https://www.artribune.com/progettazione/2026/09/parco-di-centocelle-roma-riqualificazione-playground/"
+  ]
+}
