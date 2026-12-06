@@ -1,0 +1,323 @@
+{
+  "numero": 2,
+  "seguito": "i cancelli",
+  "quartiere": "Ostia",
+  "titolo": "Perché la spiaggia libera di Castelporziano, accanto a Ostia, tutti la chiamano «i Cancelli»?",
+  "durata": 76.5,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Ostia, Castelporziano, via Litoranea, Giuseppe Saragat, Genio Militare, Vigili del Fuoco, Cancelli."
+  },
+  "ancore": {
+    "hook": 0,
+    "castel": "castelporziano",
+    "chiamano": "chiamano",
+    "siamo": "siamo",
+    "litoranea": "litoranea",
+    "ostia2": {
+      "parola": "ostia",
+      "dopo": "litoranea"
+    },
+    "chilometri": "chilometri",
+    "dune": "dune",
+    "numerati": "numerati",
+    "primo": "primo",
+    "secondo": "secondo",
+    "terzo": "terzo",
+    "torniamo": "torniamo",
+    "boom": "boom",
+    "stabilimenti": "stabilimenti",
+    "pagamento": "pagamento",
+    "turni": "turni",
+    "accanto": {
+      "parola": "accanto",
+      "dopo": "turni"
+    },
+    "vuota": "vuota",
+    "tenuta": "tenuta",
+    "dett": "dettaglio",
+    "romani": "romani",
+    "cesoie": "cesoie",
+    "tagliando": "tagliando",
+    "rete1": {
+      "parola": "rete",
+      "dopo": "tagliando"
+    },
+    "cosi": "così",
+    "saragat": "saragat",
+    "comune1": {
+      "parola": "comune",
+      "dopo": "saragat"
+    },
+    "genio": "genio",
+    "ordigni": "ordigni",
+    "vigili": "vigili",
+    "sette": "sette",
+    "cancelli1": {
+      "parola": "cancelli",
+      "dopo": "sette"
+    },
+    "giorno": "7",
+    "inaug": "l'inaugurazione",
+    "fino": "fino",
+    "abbattere": "abbattere",
+    "cemento": "cemento",
+    "legno": "legno",
+    "spiaggia2": {
+      "parola": "spiaggia",
+      "dopo": "legno"
+    },
+    "risp": {
+      "parola": "perché",
+      "dopo": "spiaggia2"
+    },
+    "rete2": {
+      "parola": "rete",
+      "dopo": "risp"
+    },
+    "cancelli2": {
+      "parola": "cancelli",
+      "dopo": "rete2"
+    },
+    "entrare": "entrare",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "entrare"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "dono",
+      "da": "cosi"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "castel",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "chiamano",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "litoranea",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-780",
+      "su": "chilometri",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-700",
+      "su": "primo",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "secondo",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "terzo",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "boom",
+      "sposta": 0,
+      "vol": 0.8
+    },
+    {
+      "suono": "pop-780",
+      "su": "pagamento",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "turni",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-720",
+      "su": "tenuta",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-940",
+      "su": "cesoie",
+      "sposta": 0,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "cosi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "comune1",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "genio",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "vigili",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "cancelli1",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "giorno",
+      "sposta": 0.05,
+      "vol": 0.85
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "abbattere",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "legno",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "cancelli2",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "entrare",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "castelporziano.com, «Castel Porziano, la storia»: stabilimenti di Ostia a pagamento e a turni; i romani tagliano la recinzione della Tenuta presidenziale; Saragat cede una parte della spiaggia al Comune; il Genio Militare bonifica dagli ordigni bellici; i Vigili del Fuoco fanno la recinzione e i grandi cancelli d'accesso, da cui il nome; inaugurazione il 7 agosto 1965 col sindaco Petrucci; prima stagione il 1° giugno 1966 — https://www.castelporziano.com/castel-porziano-la-storia/",
+    "RomaIT: rete e sette cancelli d'accesso dei Vigili del Fuoco, da qui il nome; Saragat dona la porzione di spiaggia al Comune — https://www.romait.it/capacotta-e-i-cancelli-di-castel-porziano-la-spiaggia-libera-dei-romani.html",
+    "Canale Dieci (13/10/2022): la conquista «passata dalle cesoie» per aprire varchi nella rete della Tenuta — https://canaledieci.it/2022/10/13/cancelli-castelporziano-57-anni-spiaggia-libera-attrezzata-piu-grande-europa/",
+    "Il Messaggero (novembre 2026, solo dai risultati di ricerca: la pagina non si apre): 7 agosto 1965, sette Cancelli, Saragat; piano del Campidoglio con l'abbattimento dei vecchi manufatti in cemento (blocchi servizi e chioschi) per nuovi chioschi eco-compatibili in legno — https://www.ilmessaggero.it/roma/metropoli/roma_spiaggia_libera_castel_porziano-9863418.html",
+    "Canale Dieci (6/6/2026): convenzione del 14 luglio 1965 con la Presidenza della Repubblica; circa 2.000 m di costa sulla via Litoranea; 1,3 milioni di lavori nel 2026; progetto 2027 di demolizione e ricostruzione dei chioschi più vicini alla spiaggia — https://canaledieci.it/2026/06/06/sindaco-gualtieri-lancia-spiaggia-libera-castelporziano-sicura-comoda/",
+    "RomaToday (novembre 2026, solo dai risultati di ricerca): conferenza dei servizi sul restyling dei Cancelli, che potrebbe concludersi con la prossima stagione — https://www.romatoday.it/politica/castel-porziano-via-chioschi-bagni-muratura-il-comune-vuole-ridisegnare-i-cancelli.html"
+  ]
+}

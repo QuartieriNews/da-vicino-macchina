@@ -30,7 +30,7 @@ Chiave Gemini: solo come variabile d'ambiente `GEMINI_API_KEY` nel comando (dall
 | 5 | Centocelle 2 | Umbriel | ✅ consegnata 6/12 ~03:55 | PERCHÉ sottoterra? Le ville romane del parco: tre ville, 1923 abbattuto quello che affiorava per la pista, foto degli operai che riempiono di macerie la vasca della Villa della Piscina (ENEA), vincolo 1992, scavi fine anni '90, circa 2 milioni per la musealizzazione «finiti altrove» nel 2025 secondo il comitato, lettera al sindaco del 30/11. Tolti: la risoluzione dell'11/6 (fonte solo audio, non verificata) e il terreno militare (nessuna fonte aperta). 76,9 s, −15,9 LUFS, picco −2,3. Cartella-post fatta |
 | 6 | Prati 1 | Vindemiatrix | ✅ consegnata 6/12 ~04:15 | PERCHÉ così? Le strade di Prati e il Cupolone: 1873, Roma capitale da tre anni e il Papa che non riconosce lo Stato; la leggenda della Giunta (la riporta il Touring Club); nessun documento mai mostrato (né delibera né verbale); la griglia segue l'ansa e le testate dei ponti, la basilica resta di sbieco; eccezione via Ottaviano → piazza del Risorgimento. Tolta la parte dei nomi delle vie (doppione con «Una è falsa» Prati). 75,0 s, −15,9 LUFS (alzato di 0,5 dB), picco −2,4. Cartella-post fatta |
 | 7 | Montesacro 2 | Umbriel | ✅ consegnata 6/12 ~05:20 | PERCHÉ senza tram? Il Viadotto dei Presidenti (viadotti Gronchi e Saragat): corsia centrale degli anni '90 per un tram mai entrato in esercizio, parte della tranvia tangenziale che passava anche per viale Togliatti; circa trent'anni di abbandono; l'idea della ciclabile da una tesi di due giovani architetti (associazione 2012, proposta 2013); inaugurata il 26/10/2026 (2,7 km, ciclabile, pedonale, atletica, PNRR 2,044 M€); la tranvia Togliatti è in costruzione, verso Fidene il PUMS prevede un filobus. Non detto il motivo dell'abbandono (nessuna fonte solida). 76,1 s, −15,9 LUFS (alzato di 0,4 dB), picco −2,3. Cartella-post fatta |
-| 8 | Ostia 2 | Vindemiatrix | da fare | |
+| 8 | Ostia 2 | Vindemiatrix | ✅ consegnata 6/12 ~06:30 | PERCHÉ i cancelli? La spiaggia libera di Castelporziano: negli anni del boom stabilimenti di Ostia a pagamento e a turni; la spiaggia della tenuta presidenziale raggiunta tagliando la rete con le cesoie; Saragat la cede al Comune (convenzione 14/7/1965); il Genio Militare la bonifica dagli ordigni, i Vigili del Fuoco la recintano con una rete e sette grandi cancelli, da cui il nome; inaugurazione 7/8/1965; oggi il progetto di abbattere chioschi e bagni in cemento e rifarli in legno, più vicini alla spiaggia. Esclusi per doppione: i Ravennati (Chi era?, Una è falsa), l'Idroscalo (Una è falsa), il pontile (Quizzone). 76,5 s, −15,9 LUFS (alzato di 0,9 dB), picco −1,6. Cartella-post fatta |
 | 9 | Monteverde 2 | Umbriel | da fare | |
 | 10 | Garbatella 2 | Vindemiatrix | da fare | |
 | 11 | Centocelle 3 | Umbriel | da fare | |
@@ -45,7 +45,7 @@ Chiave Gemini: solo come variabile d'ambiente `GEMINI_API_KEY` nel comando (dall
 
 Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: secessione della plebe e Neanderthal di Saccopastore (Chi era?, quiz), Albergo Rosso (Dipinto qui, Una è falsa), Villa Pamphilj tagliata dalla via Olimpica (Quizzone), Palazzaccio (Dipinto qui), difesa del Vascello 1849 (Chi era? via Daverio).
 
-- **Ostia:** il lungomuro e il piano degli arenili (adesso); il caso Pasolini riaperto a novembre 2026 (adesso, delicato); la bonifica con i braccianti ravennati (qui).
+- **Ostia 3:** il caso Pasolini riaperto a novembre 2026 (adesso, delicato: meglio evitare). Esclusi per doppione: i Ravennati (Chi era? piazza dei Ravennati, Una è falsa), l'Idroscalo (Una è falsa), il pontile e Castel Fusano (Quizzone), Paolo Orlando e la Roma-Lido (Chi era?, Quizzone). Ostia 1 lungomuro e Ostia 2 Cancelli fatti.
 - **Monteverde:** il Vascello comprato in rovina da Giacomo Medici nel 1877, oggi sede del Grande Oriente (qui); il mercato di via Niccolini che trasloca (adesso).
 - **Garbatella:** chi abitava negli «alberghi» (verificare le fonti in disaccordo); ex Mercati Generali fermi (adesso); i bagni pubblici di Sabbatini.
 - **Centocelle:** le ville romane che restano sepolte (adesso); il Forte Prenestino; i parcheggi di scambio della tranvia Togliatti.
@@ -70,4 +70,5 @@ Riportate il 6/12 alle 04:00 le righe di Monteverde 1, Garbatella 1 e Centocelle
 
 - 6/12 · Gemini TTS · voce Prati 1 (Vindemiatrix, 1 lettura, 1.818 token audio) · circa 0,04 $ ≈ 0,03 €
 - 6/12 · Gemini TTS · voce Montesacro 2 (Umbriel, 1 lettura, 1.970 token audio) · circa 0,04 $ ≈ 0,04 €
+- 6/12 · Gemini TTS · voce Ostia 2 (Vindemiatrix, 1 lettura, 1.975 token audio) · circa 0,04 $ ≈ 0,04 €
 
