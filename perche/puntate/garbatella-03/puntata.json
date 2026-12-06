@@ -1,0 +1,379 @@
+{
+  "numero": 3,
+  "seguito": "una palude",
+  "quartiere": "Garbatella",
+  "titolo": "Perché all'Ostiense, dentro gli ex Mercati Generali, era nata una palude?",
+  "durata": 78.7,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Ostiense, Garbatella, Mercati Generali, Guidonia, Almone, Cibele, WWF, studentato."
+  },
+  "ancore": {
+    "hook": 0,
+    "mercati": "mercati",
+    "palude": "palude",
+    "siamo": "siamo",
+    "via": "via",
+    "garbatella": "garbatella",
+    "ettari": "ettari",
+    "recinzione": "recinzione",
+    "padiglioni": "padiglioni",
+    "torniamo": "torniamo",
+    "anno1922": "1922",
+    "aprono": "aprono",
+    "frutta": "frutta",
+    "verdura": "verdura",
+    "pesce": "pesce",
+    "roma": "roma",
+    "anno2002": "2002",
+    "chiudono": "chiudono",
+    "traslocano": "traslocano",
+    "guidonia": "guidonia",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "guidonia"
+    },
+    "cent": "cent'anni",
+    "almone": "l'almone",
+    "sacro": "sacro",
+    "statua": "statua",
+    "cibele": "cibele",
+    "deviato": "deviato",
+    "nelcant": {
+      "parola": "nel",
+      "dopo": "deviato"
+    },
+    "cantiere": "cantiere",
+    "laghetto": "laghetto",
+    "salici": "salici",
+    "pioppi": "pioppi",
+    "canne": "canne",
+    "fino": "fino",
+    "gennaio": "gennaio",
+    "ruspe": "ruspe",
+    "tagliano": "tagliano",
+    "wwf": "wwf",
+    "umida": "umida",
+    "comune2": {
+      "parola": "comune",
+      "dopo": "umida"
+    },
+    "piovana": "piovana",
+    "intanto": "intanto",
+    "studentato": "studentato",
+    "duemila": "duemila",
+    "americano": "americano",
+    "comitati": "comitati",
+    "contestano": "contestano",
+    "risp": {
+      "parola": "perché",
+      "dopo": "contestano"
+    },
+    "letto": "letto",
+    "fiume2": {
+      "parola": "fiume",
+      "dopo": "letto"
+    },
+    "abbandono2": {
+      "parola": "abbandono",
+      "dopo": "letto"
+    },
+    "tornate": "tornate",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "tornate"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "palude",
+      "da": "nelcant"
+    },
+    {
+      "nome": "ruspe",
+      "da": "fino"
+    },
+    {
+      "nome": "progetto",
+      "da": "intanto"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "mercati",
+      "sposta": -0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "palude",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "via",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "garbatella",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "ettari",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "padiglioni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1922",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-700",
+      "su": "frutta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "verdura",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "pesce",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "anno2002",
+      "sposta": -0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "guidonia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "almone",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "sacro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "cibele",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "deviato",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "nelcant",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "laghetto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "salici",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "pioppi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "canne",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "gennaio",
+      "sposta": 0.0,
+      "vol": 0.5
+    },
+    {
+      "suono": "colpo",
+      "su": "tagliano",
+      "sposta": 0.0,
+      "vol": 0.5
+    },
+    {
+      "suono": "pop-760",
+      "su": "wwf",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "comune2",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "intanto",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "studentato",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "duemila",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "comitati",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "letto",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "tornate",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Archivio Capitolino, Ripartizione XI Annona e Mercati: mercati generali sulla via Ostiense progettati nel 1910 per unificare i mercati all'ingrosso di erbaggi, pesce e pollame, completati tra il 1922 e il 1927 — https://www.archiviocapitolino.it/files/archivio/introduzione_ripartizione_xi.pdf ; padiglioni eretti tra il 1919 e il 1922 (Artribune, febbraio 2026) — https://www.artribune.com/progettazione/architettura/2026/02/rigenerazione-urbana-ex-mercati-generali-roma/",
+    "Internazionale (S. Gainsforth, 1/12/2025): circa 9 ettari; padiglioni inaugurati nel 1922, chiusura nel 2002, gara del 2003; migliaia di salici, pioppi bianchi e cannucce palustri; piana alluvionale attraversata dall'Almone, poi interrato — https://www.internazionale.it/reportage/sarah-gainsforth/2025/12/01/roma-ex-mercati-generali ; trasferimento a Guidonia — https://cookbooks.katieparla.com/cookbooks/rome/i-mercati-generali",
+    "L'Almone nella zona dei Mercati Generali nel 1914 (lettera dei fratelli Marco al Comune, in A. Conia, Sapienza 2015) — https://iris.uniroma1.it/retrieve/e383531a-f6b3-15e8-e053-a505fe0a3de9/Conia_Garbatella_2015.pdf ; «l'Almone, il fiume sacro per i romani», deviato a inizio Novecento (Italia Nostra Roma) — https://www.italianostraroma.org/blog/?ex-mercati-generali-di-via-ostiense--un-economia-basata-sul-cemento%2C-internazionale-------= ; il lavaggio della statua di Cibele nell'Almone: Ovidio, Fasti IV",
+    "Gennaio 2026: intervento antidegrado del Comune, sfalcio della vegetazione e rimozione dei rifiuti su 9 ettari (Abitare a Roma, 16/1/2026) — https://abitarearoma.it/ex-mercati-generali-via-alla-bonifica-ruspe-in-azione-per-cancellare-il-degrado/ ; WWF Roma, 23/1/2026: distrutta una zona umida nata in 15 anni — http://www.wwfroma.it/aggiornamenti-dal-wwf-roma/1454-distrutta-una-zona-umida-urbana-nata-15-anni-fa-dentro-gli-ex-mercati-generali-di-roma-a-via-ostiense ; WWF Roma, 7/2/2026: per l'assessora Segnalini non esiste una zona umida ma un accumulo di acqua piovana — https://www.wwfroma.it/aggiornamenti-dal-wwf-roma/1461-il-progetto-di-roma-capitale-per-gli-ex-mercati-generali-di-via-ostiense-e-obsoleto-e-contro-natura",
+    "Progetto: delibera di pubblico interesse del 24/7/2025 (Roma Capitale) — https://www.comune.roma.it/web/it/notizia/ex-mercati-generali-ok-assemblea-pubblico-interesse.page ; convenzione di novembre 2025 con il fondo Hines, studentato da circa 2.000 posti (RomaToday; Il Post, 27/11/2025) — https://www.ilpost.it/2025/11/27/roma-studentati-privati/ ; diffida dei comitati del 15/4/2026 (Fanpage) — https://www.fanpage.it/roma/ex-mercati-generali-a-roma-diffida-legale-al-comune-no-a-svendita-di-aree-pubbliche-ai-privati/"
+  ]
+}
