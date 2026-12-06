@@ -65,10 +65,5 @@ Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: sec
 
 ### Spese da riportare in `claude/spese-strumenti.md`
 
-- 6/12, 00:55-01:05 · Monteverde n.1 · Gemini TTS (gemini-3.1-flash-tts-preview) · 2 letture con Umbriel: la prima (80 s) scartata perché Whisper large-v3-turbo sentiva «per chi» al posto di «Perché» due volte e «ammissi»; la seconda (79 s) usata, con le pause oltre 0,52 s accorciate dal codice (74 s). 2.014 + 1.997 = 4.011 token audio (contati dall'API) ≈ 0,08 $ ≈ 0,07 €. Musica, effetti e grafica riusati o dal codice. Voce nel magazzino.
-- 6/12, 02:05-02:15 · Garbatella n.1 · Gemini TTS (gemini-3.1-flash-tts-preview) · 2 letture con Vindemiatrix: la prima (92,8 s) troppo lenta e con «fermano» letto male; la seconda (79,7 s, testo un po' più corto) usata, con le pause oltre 0,58 s accorciate (73 s). 2.337 + 1.998 = 4.335 token audio (contati dall'API) ≈ 0,09 $ ≈ 0,08 €. Musica riusata dalla libreria VIP. Voce nel magazzino.
+Riportate il 6/12 alle 04:00 le righe di Monteverde 1, Garbatella 1 e Centocelle 2 (totale settimana 1,49 €). Da qui: annotare qui sotto e riportare all'ultimo giro prima delle 7:30.
 
-
-- Voce Gemini troppo lunga al primo giro di Montesacro (92 s, scartata): stare intorno a 170 parole.
-- Dal giro 2 `voce.py` porta la voce a −17,5 LUFS (picco −3): il mix dovrebbe uscire intorno a −15,5 LUFS.
-- Il tema `perche-tema-01` si adatta da solo alla durata (`velocita_musica: auto`, tra 0,85 e 1,15).
