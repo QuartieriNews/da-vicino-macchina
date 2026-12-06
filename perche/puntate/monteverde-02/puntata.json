@@ -1,0 +1,295 @@
+{
+  "numero": 2,
+  "seguito": "il biscione",
+  "quartiere": "Monteverde",
+  "titolo": "Perché a Monteverde, dentro Villa Sciarra, c'è il biscione di Milano?",
+  "durata": 75.9,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Monteverde, Villa Sciarra, Gianicolo, George Wurts, Henriette Tower, Filadelfia, Visconti, Lombardia, biscione, Satiri, Putti, PNRR."
+  },
+  "ancore": {
+    "hook": 0,
+    "villa": "villa",
+    "biscione": "biscione",
+    "milano": "milano",
+    "siamo": "siamo",
+    "gianicolo": "gianicolo",
+    "fontane": "fontane",
+    "statue1": "statue",
+    "satiri": "satiri",
+    "putti": "putti",
+    "mesi": "mesi",
+    "torniamo": "torniamo",
+    "anno": "1902",
+    "compra": "compra",
+    "americani": "americani",
+    "george": "george",
+    "henriette": "henriette",
+    "filadelfia": "filadelfia",
+    "riempiono": "riempiono",
+    "dett": "dettaglio",
+    "romane": "romane",
+    "visconti": "visconti",
+    "lombardia": "lombardia",
+    "biscione2": {
+      "parola": "biscione",
+      "dopo": "lombardia"
+    },
+    "stemma": "stemma",
+    "fontane2": {
+      "parola": "fontane",
+      "dopo": "stemma"
+    },
+    "satiri2": {
+      "parola": "satiri",
+      "dopo": "fontane2"
+    },
+    "putti2": {
+      "parola": "putti",
+      "dopo": "satiri2"
+    },
+    "morte": "1928",
+    "regala": "regala",
+    "condizione": "condizione",
+    "parco": "parco",
+    "fino": "fino",
+    "comune": "comune",
+    "pnrr": "pnrr",
+    "restauri": "restauri",
+    "risp": {
+      "parola": "perché",
+      "dopo": "restauri"
+    },
+    "lombardia2": {
+      "parola": "lombardia",
+      "dopo": "risp"
+    },
+    "americana": "americana",
+    "tutti": {
+      "parola": "tutti",
+      "dopo": "americana"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "tutti"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "dono",
+      "da": "morte"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "villa",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "biscione",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "satiri",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "putti",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "mesi",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno",
+      "sposta": 0,
+      "vol": 0.8
+    },
+    {
+      "suono": "pop-720",
+      "su": "george",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "henriette",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "lombardia",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "biscione2",
+      "sposta": 0,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-820",
+      "su": "satiri2",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "putti2",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "morte",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "regala",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "parco",
+      "sposta": 0,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "comune",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-860",
+      "su": "restauri",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "lombardia2",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tutti",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "APGI (Associazione Parchi e Giardini d'Italia), scheda Villa Sciarra: statue e fontane provenienti dalla villa Visconti di Brignano d'Adda in Lombardia; il biscione dei Visconti si riconosce nella Fontana dei Satiri e in quella dei Putti; trasformata nel 1902 da Giorgio Wurts; nel 1930 Henrietta Tower la donò a Mussolini ponendo la condizione che fosse destinata a parco pubblico — https://www.apgi.it/wp-content/plugins/custom_garden/ajax/get_pdf_client.php?id=1466",
+    "FAI, Villa Sciarra e parco: statue settecentesche dal Palazzo Visconti di Brignano d'Adda, castelletto neogotico, belvedere; donata con la clausola del parco pubblico — https://fondoambiente.it/luoghi/villa-sciarra-e-parco",
+    "Ministero della Cultura (VIVE), collezione Tower Wurts: George Washington Wurts (1843-1928), diplomatico americano, e Henriette Tower (1856-1933), ereditiera di Filadelfia; morte di Wurts il 25 gennaio 1928 — https://vive.cultura.gov.it/en/tower-wurts-collection",
+    "Turismo Roma: Fontana dei Putti o del Biscione, voluta dai Wurts, proprietari dal 1902 — https://turismoroma.it/en/node/1854",
+    "Artribune (gennaio 2024): dai Barberini agli Sciarra ai Wurts; passaggio di proprietà dal Demanio al Comune di Roma; oltre 11 milioni di fondi PNRR per il restauro — https://www.artribune.com/attualita/2024/01/villa-sciarra-proprieta-comune-roma/",
+    "Commissione europea, progetto Caput Mundi: restauro di 22 sculture di Villa Sciarra (satiri, il ciclo dei dodici mesi, putti), 541.000 € — https://reforms-investments.ec.europa.eu/projects/caput-mundi-villa-sciarra-fountains-and-artistic-furniture-restoration-statues-and-sculptural-groups_en"
+  ]
+}
