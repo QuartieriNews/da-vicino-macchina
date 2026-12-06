@@ -1,0 +1,386 @@
+{
+  "numero": 2,
+  "seguito": "non cattolica",
+  "quartiere": "Prati",
+  "titolo": "Perché nel quartiere Prati, in piazza Cavour, c'è una chiesa che non è cattolica?",
+  "durata": 78.8,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "quartiere Prati, piazza Cavour, tempio valdese, valdesi, Valdo, Lione, Piemonte, Porta Pia, Paolo Paschetto, Villa Torlonia."
+  },
+  "ancore": {
+    "hook": 0,
+    "prati1": "prati",
+    "cavour1": "cavour",
+    "chiesa1": "chiesa",
+    "cattolica1": "cattolica",
+    "siamo": "siamo",
+    "tempio1": {
+      "parola": "tempio",
+      "dopo": "siamo"
+    },
+    "torri": "torri",
+    "mosaico1": {
+      "parola": "mosaico",
+      "dopo": "torri"
+    },
+    "inaugurato": "inaugurato",
+    "anno1914": "1914",
+    "torniamo": "torniamo",
+    "lione": "lione",
+    "anno1170": "1170",
+    "mercante": "mercante",
+    "valdo": "valdo",
+    "vangelo": "vangelo",
+    "scomunicato": "scomunicato",
+    "valdesi1": {
+      "parola": "valdesi",
+      "dopo": "scomunicato"
+    },
+    "perseguitati": "perseguitati",
+    "piemonte": "piemonte",
+    "anno1848": "1848",
+    "civili": "civili",
+    "roma1": {
+      "parola": "roma",
+      "dopo": "civili"
+    },
+    "porta": {
+      "parola": "porta",
+      "dopo": "roma1"
+    },
+    "anno1910": "1910",
+    "scelgono": "scelgono",
+    "vogliono": "vogliono",
+    "riconosca": "riconosca",
+    "chiesa2": {
+      "parola": "chiesa",
+      "dopo": "riconosca"
+    },
+    "cattolica2": {
+      "parola": "cattolica",
+      "dopo": "chiesa2"
+    },
+    "grande": {
+      "parola": "grande",
+      "dopo": "cattolica2"
+    },
+    "piccola": "piccola",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "piccola"
+    },
+    "mosaico2": {
+      "parola": "mosaico",
+      "dopo": "dett"
+    },
+    "vetrate": "vetrate",
+    "paschetto": "paschetto",
+    "emblema1": "dell'emblema",
+    "repubblica": "repubblica",
+    "stella": "stella",
+    "ruota": "ruota",
+    "olivo": "l'olivo",
+    "quercia": "quercia",
+    "fino": "fino",
+    "villa": "villa",
+    "mostra": "mostra",
+    "emblema2": "quell'emblema",
+    "risp": {
+      "parola": "perché",
+      "dopo": "emblema2"
+    },
+    "nascosti": "nascosti",
+    "valdesi3": {
+      "parola": "valdesi",
+      "dopo": "nascosti"
+    },
+    "riconoscere": "riconoscere",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "riconoscere"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "prati",
+      "da": "anno1910"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "cavour1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-860",
+      "su": "cattolica1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "tempio1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "torri",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "mosaico1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1914",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1170",
+      "sposta": 0.0,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-780",
+      "su": "valdo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "vangelo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "scomunicato",
+      "sposta": 0.1,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-820",
+      "su": "perseguitati",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "piemonte",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1848",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "colpo",
+      "su": "porta",
+      "sposta": 0.0,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh",
+      "su": "anno1910",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "scelgono",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "chiesa2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "cattolica2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "grande",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "piccola",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "vetrate",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "paschetto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "stella",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-780",
+      "su": "ruota",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "olivo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "quercia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "villa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "mostra",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "nascosti",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "riconoscere",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, Tempio Valdese di piazza Cavour: inaugurato l'8 febbraio 1914, in stile nazional-protestante «per essere identificato immediatamente come chiesa, ma non cattolica»; architetti Rutelli, Pazzi e Bonci, primo luogo di culto di Roma in cemento armato; facciata con due corpi cilindrici e due campanili; decorazione interna, mosaico della facciata, disegni degli arredi e vetrate di Paolo Antonio Paschetto — https://turismoroma.it/it/luoghi/tempio-valdese-di-piazza-cavour",
+    "Valdesina (Chiesa valdese): i valdesi arrivano a Roma dalle Valli il 20 settembre 1870; nel 1910 si decide di costruire il nuovo tempio a Prati; inaugurazione l'8 febbraio 1914; tempio maestoso per una comunità piccola, finanziato anche da Emma Baker Kennedy — https://valdesina.it/en/?p=803",
+    "Centro Astalli, scheda del tempio valdese di piazza Cavour: Valdo, mercante di Lione, intorno al 1170 lascia i suoi beni, predica, viene scomunicato; valdesi perseguitati, presenti soprattutto nelle valli del Piemonte; diritti civili e politici dal 1848, intesa con lo Stato nel 1984; vetrate di Cesare Picchiarini su cartoni di Paschetto — https://www.centroastalli.it/wp-content/uploads/2021/08/6.Tempio-valdese-di-Piazza-Cavour.pdf",
+    "Emblema della Repubblica: due concorsi (1946 e 1947), scelto il disegno di Paolo Paschetto, approvato dall'Assemblea Costituente il 31 gennaio 1948, D.Lgs. 5 maggio 1948 n. 535 (stella, ruota dentata d'acciaio, rami di olivo e di quercia) — Il Post 31/5/2013 https://www.ilpost.it/2013/05/31/storia-stemma-repubblica-italiana/ ; testo del decreto https://edizionieuropee.it/LAW/HTML/1/zn13_01_006.html",
+    "Turismo Roma, mostra «Sotto una buona stella. L'emblema della Repubblica Italiana nelle carte di Paolo Paschetto», Casina delle Civette, Musei di Villa Torlonia, 27 marzo – 27 settembre 2026, per gli 80 anni dell'elezione della Costituente — https://www.turismoroma.it/it/eventi/sotto-una-buona-stella-lemblema-della-repubblica-italiana-nelle-carte-di-paolo-paschetto"
+  ]
+}
