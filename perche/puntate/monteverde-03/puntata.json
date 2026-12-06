@@ -1,0 +1,327 @@
+{
+  "numero": 3,
+  "seguito": "chiuso",
+  "quartiere": "Monteverde",
+  "titolo": "Perché tra Monteverde e il Portuense c'è un ospedale enorme, chiuso da più di dieci anni?",
+  "durata": 75.3,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Monteverde, Portuense, Forlanini, San Camillo, sanatorio, tubercolosi, Regione Lazio."
+  },
+  "ancore": {
+    "hook": 0,
+    "portuense": "portuense",
+    "ospedale1": "ospedale",
+    "chiuso1": "chiuso",
+    "siamo": "siamo",
+    "forlanini1": {
+      "parola": "forlanini",
+      "dopo": "siamo"
+    },
+    "camillo": "camillo",
+    "corridoi": "corridoi",
+    "chiesa": "chiesa",
+    "aula": "un'aula",
+    "mq": "centosettantamila",
+    "chiusi": "chiusi",
+    "torniamo": "torniamo",
+    "anno1934": "1934",
+    "dicembre": "dicembre",
+    "tubercolosi": "tubercolosi",
+    "avanguardia": "all'avanguardia",
+    "istituto": "istituto",
+    "mussolini": "mussolini",
+    "carlo": "carlo",
+    "nel2008": "2008",
+    "legge": "legge",
+    "sanita1": {
+      "parola": "sanità",
+      "dopo": "nel2008"
+    },
+    "dett": {
+      "parola": "c'è",
+      "dopo": "sanita1"
+    },
+    "giugno": "giugno",
+    "anno2015": "2015",
+    "rame": "rame",
+    "corrente": "corrente",
+    "accelera": "accelera",
+    "estate": "estate",
+    "reparti": "reparti",
+    "poi": {
+      "parola": "poi",
+      "dopo": "reparti"
+    },
+    "agenzia": "un'agenzia",
+    "cittadella": "cittadella",
+    "anno2025": "2025",
+    "decreto": "decreto",
+    "stato": {
+      "parola": "stato",
+      "dopo": "decreto"
+    },
+    "aprile": "aprile",
+    "governo": "governo",
+    "interventi": "interventi",
+    "risp": {
+      "parola": "perché",
+      "dopo": "interventi"
+    },
+    "lasciato": "lasciato",
+    "nessun": "nessun",
+    "partito": "partito",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "partito"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    },
+    "dieci": "dieci",
+    "grande": "grande",
+    "ildopo": {
+      "parola": "dopo",
+      "dopo": "lasciato"
+    },
+    "regione": "regione"
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "legge",
+      "da": "nel2008"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "poi",
+      "da": "poi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "ospedale1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-860",
+      "su": "chiuso1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "camillo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "corridoi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "chiesa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "aula",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusi",
+      "sposta": 0.0,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1934",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-820",
+      "su": "tubercolosi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "avanguardia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "mussolini",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "carlo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "nel2008",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "sanita1",
+      "sposta": 0.0,
+      "vol": 0.55
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "rame",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "corrente",
+      "sposta": 0.0,
+      "vol": 0.5
+    },
+    {
+      "suono": "pop-880",
+      "su": "reparti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "agenzia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "cittadella",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "decreto",
+      "sposta": 0.0,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-820",
+      "su": "interventi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "lasciato",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "partito",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "L'Espresso, 30/5/2024: complesso di 170 mila metri quadri tra Monteverde e Portuense, chiuso e abbandonato dal 2015; reparti, corridoi, chiesa e aula magna senza manutenzione; vicino al San Camillo — https://lespresso.it/c/attualita/2024/5/30/lo-scandalo-del-museo-anatomico-di-roma-un-capolavoro-abbandonato-allincuria-che-stiamo-per-perdere/51124",
+    "Sapienza (iris): l'Istituto Forlanini, inaugurato il 1° dicembre 1934, costruito in cemento armato e muratura, considerato all'avanguardia — https://iris.uniroma1.it/handle/11573/1182750 ; nato come Istituto Sanitario «B. Mussolini», oggi C. Forlanini — https://research.uniroma1.it/node/27615 ; https://publicacions.iec.cat/repository/pdf/00000263\\00000015.pdf",
+    "Quotidiano Sanità: nel 2008 una riga della legge regionale di assestamento del bilancio («Forlanini non più destinato a attività sanitarie»); chiusura formale nel 2015; nel 2016 la DGR 766 lo rende disponibile per la dismissione — https://www.quotidianosanita.it/?p=97528",
+    "Quotidiano Sanità, giugno 2015: il 10 giugno un furto di rame interrompe l'energia elettrica, la direzione del San Camillo accelera la chiusura — https://www.quotidianosanita.it/?p=32592 ; ultimi reparti trasferiti nell'estate 2015 — https://www.quotidianosanita.it/?p=32673 , https://www.quotidianosanita.it/?p=55524",
+    "Regione Lazio, DGR 72 del 9/2/2021: atto d'indirizzo per il Forlanini come sede dell'Agenzia europea della ricerca biomedica — https://regione.lazio.it/sites/default/files/documentazione/DEM-DGR-72-09-02-2021.pdf ; Cittadella della pubblica amministrazione (DGR 766) — https://www.quotidianosanita.it/?p=51990",
+    "Quotidiano Sanità, 17/4/2026: passaggio dalla Regione allo Stato con il decreto-legge 156 del 2025; la viceministra Bellucci: «Nei decreti finora adottati non è stato previsto alcun intervento relativo all'ex ospedale Forlanini» — https://www.quotidianosanita.it/?p=150283"
+  ]
+}
