@@ -1,0 +1,331 @@
+{
+  "numero": 3,
+  "seguito": "l'aria",
+  "quartiere": "Montesacro",
+  "titolo": "Perché a Montesacro, dopo il tornado di giugno, hanno controllato l'aria?",
+  "durata": 70.2,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Montesacro, Conca d'Oro, via Val Maggia, via Valsavaranche, supercella, Terzo Municipio, Asl, amianto."
+  },
+  "ancore": {
+    "hook": 0,
+    "montesacro1": "montesacro",
+    "tornado1": "tornado",
+    "giugno1": "giugno",
+    "aria1": "l'aria",
+    "siamo": "siamo",
+    "conca": "conca",
+    "maggia1": "maggia",
+    "valsava": "valsavaranche",
+    "g3a": "3",
+    "nove": "nove",
+    "tornado2": {
+      "parola": "tornado",
+      "dopo": "nove"
+    },
+    "torniamo": "torniamo",
+    "anno1645": "1645",
+    "mare": "mare",
+    "centro": "centro",
+    "enormi": "enormi",
+    "solito": "solito",
+    "litorale": "litorale",
+    "g3b": {
+      "parola": "3",
+      "dopo": "litorale"
+    },
+    "invece": "invece",
+    "supercella": "supercella",
+    "municipio": "municipio",
+    "alberi": "alberi",
+    "banchi": "banchi",
+    "travolti": "travolti",
+    "tetti1": "tetti",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "tetti1"
+    },
+    "detriti": "detriti",
+    "amianto1": {
+      "parola": "amianto",
+      "dopo": "detriti"
+    },
+    "coperture": "coperture",
+    "sigilla": "sigilla",
+    "asl": "asl",
+    "centraline": "centraline",
+    "tre": {
+      "parola": "tre",
+      "dopo": "centraline"
+    },
+    "scuola": "scuola",
+    "poi": {
+      "parola": "poi",
+      "dopo": "scuola"
+    },
+    "calamita": "calamità",
+    "regione": "regione",
+    "risp": {
+      "parola": "perché",
+      "dopo": "regione"
+    },
+    "prudenza": "prudenza",
+    "tetti2": {
+      "parola": "tetti",
+      "dopo": "prudenza"
+    },
+    "controllata": "controllata",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "controllata"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "giugno",
+      "da": "g3b"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "poi",
+      "da": "poi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "tornado1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-860",
+      "su": "aria1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "conca",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "valsava",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "g3a",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-940",
+      "su": "nove",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1645",
+      "sposta": 0.0,
+      "vol": 0.7
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "mare",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "enormi",
+      "sposta": 0.0,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-820",
+      "su": "litorale",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "g3b",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "supercella",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "municipio",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "alberi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "banchi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tetti1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "amianto1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "sigilla",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "asl",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "centraline",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "scuola",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "regione",
+      "sposta": 0.0,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "prudenza",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "controllata",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Il Foglio, 3/6/2026: verso le nove una tromba d'aria colpisce la zona tra via dei Prati Fiscali, largo Valtournanche, via di Ponte Salario e via Conca d'Oro — https://ilfoglio.it/cronaca/2026/06/03/news/ce-stata-una-tromba-daria-a-roma-nord--399967",
+    "Il Meteo (Meteored), 3/6/2026: tornado generato da una supercella, nel quadrante nord-est, soprattutto nel III Municipio; a Roma i tornado restano di solito sul litorale; nel 1645 un tornado dalla costa arrivò al centro con danni enormi — https://www.ilmeteo.net/notizie/attualita/tornado-da-supercella-a-roma-evento-rarissimo-in-citta-ecco-perche-colpisce-quasi-sempre-il-litorale.html",
+    "Dire, 3/6/2026: circa 60 alberi caduti, molti pini; colpiti tutti i 26 banchi del mercato locale di Conca d'Oro — https://www.dire.it/03-06-2026/1245138-video-maltempo-tromba-daria-a-roma-travolto-il-mercato-rionale-di-conca-doro/",
+    "Sky TG24, 3/6/2026: scoperchiati i tetti di alcune case al Nuovo Salario — https://tg24.sky.it/cronaca/2026/06/03/meteo-roma-tornado",
+    "MeteoWeb, 10/6/2026 (nota del Municipio III): frammenti di amianto dalle coperture di alcuni edifici danneggiati, su strade e aree pubbliche; incapsulamento e rimozione in sicurezza da ditte specializzate; Asl Roma 1 con il Centro Regionale Amianto della Asl Viterbo installa quattro centraline, con finalità esclusivamente cautelative, in via Valsavaranche, via Val Pusteria, via Val Maggia e presso il plesso scolastico di via Val Maggia — https://www.meteoweb.eu/2026/06/maltempo-tornado-a-roma-continuano-gli-interventi-straordinari-di-pulizia-e-messa-sicurezza/1001943709/",
+    "LaPresse, 5/6/2026: Gualtieri annuncia la richiesta alla Regione Lazio dello stato di calamità naturale — https://www.lapresse.it/cronaca/2026/06/05/tornado-a-roma-gualtieri-chiederemo-la-calamita-naturale-sui-danni-ancora-cifre-da-stimare/"
+  ]
+}
