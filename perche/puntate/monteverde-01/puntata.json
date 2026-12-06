@@ -1,0 +1,321 @@
+{
+  "numero": 1,
+  "seguito": "qui",
+  "quartiere": "Monteverde",
+  "titolo": "Perché il mercato delle pulci più grande di Roma sta proprio qui?",
+  "durata": 76.8,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Porta Portese, Monteverde Vecchio, piazza Ippolito Nievo, Campo de' Fiori, hobbisti, seicentesca, centoquarantaquattro."
+  },
+  "ancore": {
+    "hook": 0,
+    "grande": "grande",
+    "proprio": "proprio",
+    "siamo": "siamo",
+    "portese": "portese",
+    "monteverde": "monteverde",
+    "domenica": "domenica",
+    "nievo": "nievo",
+    "distesa": "distesa",
+    "torniamo": "torniamo",
+    "anno": "1945",
+    "guerra": "guerra",
+    "baratta": "baratta",
+    "nero": "nero",
+    "campo": "campo",
+    "sposta": "sposta",
+    "spiazzo": "spiazzo",
+    "seicentesca": "seicentesca",
+    "da1": {
+      "parola": "da",
+      "dopo": "seicentesca"
+    },
+    "domenica2": {
+      "parola": "domenica",
+      "dopo": "da1"
+    },
+    "dett": "dettaglio",
+    "decenni": "decenni",
+    "hobbisti": "hobbisti",
+    "cantina": "cantina",
+    "collezionisti": "collezionisti",
+    "vintage": "vintage",
+    "autorizzazione": "autorizzazione",
+    "nel": "nel",
+    "albo": "albo",
+    "centosessanta": "centosessanta",
+    "tre": "tre",
+    "trentasei": "trentasei",
+    "precedenza": "precedenza",
+    "anni": "anni",
+    "novembre": "novembre",
+    "graduatoria": "graduatoria",
+    "ammessi": "ammessi",
+    "risp": {
+      "parola": "perché",
+      "dopo": "ammessi"
+    },
+    "ricominciare": "ricominciare",
+    "ottanta": "ottant'anni",
+    "regola": "regola",
+    "fatto": "fatto",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "fatto"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "dopoguerra",
+      "da": "torniamo"
+    },
+    {
+      "nome": "domeniche",
+      "da": "da1"
+    },
+    {
+      "nome": "hobbisti",
+      "da": "dett"
+    },
+    {
+      "nome": "albo",
+      "da": "nel"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "grande",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-860",
+      "su": "proprio",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "portese",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "monteverde",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "nievo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-780",
+      "su": "distesa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno",
+      "sposta": 0.0,
+      "vol": 0.8
+    },
+    {
+      "suono": "pop-720",
+      "su": "baratta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-corto",
+      "su": "sposta",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "seicentesca",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "da1",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-980",
+      "su": "domenica2",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "hobbisti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "cantina",
+      "sposta": 0.0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-860",
+      "su": "collezionisti",
+      "sposta": 0.0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "vintage",
+      "sposta": 0.0,
+      "vol": 0.28
+    },
+    {
+      "suono": "colpo",
+      "su": "autorizzazione",
+      "sposta": 0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "whoosh",
+      "su": "nel",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-720",
+      "su": "albo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-800",
+      "su": "centosessanta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "trentasei",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-780",
+      "su": "precedenza",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "ammessi",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "ricominciare",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "ottanta",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "regola",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, Mercato di Porta Portese: il più famoso e grande della città; nasce intorno al 1945, in continuità con la borsa nera che si teneva prima nella zona di Campo de' Fiori; si estende fino a piazza Ippolito Nievo — https://www.turismoroma.it/it/luoghi/mercato-di-porta-portese",
+    "Turismo Roma, Porta Portese: la porta è seicentesca (mura gianicolensi di Urbano VIII); il mercato si tiene ogni domenica dal dopoguerra nello spiazzo fuori dalla porta — https://www.turismoroma.it/it/luoghi/porta-portese",
+    "Radio Roma, 30/6/2026: il Municipio XII istituisce il primo albo degli hobbisti, via di regolarizzazione per espositori storicamente non autorizzati; 160 banchi da 3×3 m in via Parboni e piazza Ippolito Nievo — https://www.radioroma.it/2026/06/30/porta-portese-nasce-lalbo-degli-hobbisti-riorganizzati-spazi-e-banchi/",
+    "RomaToday, 30/6/2026 (ripreso da rodolfobosi.it): massimo 36 domeniche l'anno; punteggio basato soprattutto sull'anzianità documentata; 680 banchi da 4×3 m per i professionali; domande entro il 6 agosto — https://www.rodolfobosi.it/approfondimenti/porta-portese-nasce-lalbo-per-gli-hobbisti-piu-di-160-saranno-regolarizzati/",
+    "RomaToday, 10/11/2026: graduatoria ufficiale, 144 ammessi sui 160 posteggi; bando generale per tutti i banchi entro il 31/12/2026, in vigore dal 2027 — https://www.romatoday.it/zone/monteverde/monteverde/hobbisti-porta-portese.html",
+    "Roma Capitale, bandi: graduatoria definitiva (D.D. CQ/2268 del 16/11/2026) e rettifica (D.D. CQ 2325 del 23/11/2026) — https://www.comune.roma.it/web/it/bandi-e-concorsi.page?tipo=tipologia_bec_bando"
+  ]
+}

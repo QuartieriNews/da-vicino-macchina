@@ -25,7 +25,7 @@ Chiave Gemini: solo come variabile d'ambiente `GEMINI_API_KEY` nel comando (dall
 |---|---|---|---|---|
 | 1 | Montesacro 1 | Umbriel | ✅ consegnata 5/12 ~23:10 | PERCHÉ adesso? I platani di Prati Fiscali: cancro colorato, radici che si saldano, abbattuti anche i vicini, Vallis Clausa. 70,2 s, −16,5 LUFS |
 | 2 | Ostia 1 | Vindemiatrix | ✅ consegnata 6/12 ~00:40 | PERCHÉ adesso? Le cabine smontate e il lungomuro: cabine stagionali, lettera del 20/10, controlli del 20/11 (2 stabilimenti segnalati alla Procura), recinzioni sotto 1,10 m. 74,8 s, −15,8 LUFS, picco −2,3 dBTP. Cartella-post fatta |
-| 3 | Monteverde 1 | Umbriel | da fare | |
+| 3 | Monteverde 1 | Umbriel | ✅ consegnata 6/12 ~01:40 | PERCHÉ qui? Porta Portese: nato nel 1945 dal mercato nero di Campo de' Fiori; gli hobbisti senza autorizzazione; albo 2026 (160 banchi 3×3, max 36 domeniche, precedenza all'anzianità), graduatoria di novembre: 144 ammessi. 76,8 s, −16,0 LUFS (alzato di 1,2 dB dopo il render), picco −1,2 dBTP. Cartella-post fatta |
 | 4 | Garbatella 1 | Vindemiatrix | da fare | |
 | 5 | Centocelle 2 | Umbriel | da fare | |
 | 6 | Prati 1 | Vindemiatrix | da fare | |
@@ -58,11 +58,14 @@ Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: sec
 - **Spese:** le righe di Montesacro 1, Ostia 1, del tema musicale e della voce di Centocelle 1 (stime) sono in `claude/spese-strumenti.md` dal 6/12 00:40. Le righe delle puntate successive si aggiungono **a gruppi** (al giro delle ~04:00 e all'ultimo giro prima delle 7:30), annotandole intanto qui sotto in «Spese da riportare».
 - **Cartelle-post** in `/home/claude/consegna/perche-post/`: Montesacro 1 e Ostia 1 fatte (copertina = fotogramma della domanda completa, ~4,1 s). Centocelle 1 è nell'elenco come esclusa: ha la testata vecchia («PERCHÉ QUI?» tutto in grassetto). Si può ricostruire gratis (stessa voce, `costruisci.py` + render) in un giro con tempo libero.
 - **Regola dei nomi** della macchina «da vicino»: per Prati l'apertura (prima scritta e prima frase della voce) deve dire «quartiere Prati» (vale anche per Trieste-Salario, Cinecittà, Torrino, Marconi, Aurelio, Cassia). Monteverde, Garbatella, Ostia, Montesacro, Centocelle: basta il nome.
+- **Controllo della voce** (dal giro 3): trascrivere con Whisper `large-v3-turbo` le frasi chiave (domanda iniziale, «Perché qui/adesso, allora?», chiusura). Se una parola chiave è letta male, rifare la lettura (circa 4 centesimi): con Umbriel a Monteverde la prima lettura diceva «per chi» invece di «Perché».
+- **Durata:** se la voce supera i 76 s, accorciare prima le pause lunghe (oltre 0,52 s) col codice, gratis, invece di rileggere o accelerare.
+- **Volume:** se il video esce sotto −16,5 LUFS, alzare l'audio con `ffmpeg -c:v copy -af volume=…` tenendo il picco sotto −1 dBTP.
 - **Coda finale** del video: la macchina taglia a 2,5 s dopo l'ultima frase; `allinea.py` propone voce + 2,6 s, va bene così.
 
 ### Spese da riportare in `claude/spese-strumenti.md`
 
-(nessuna per ora)
+- 6/12, 00:55-01:05 · Monteverde n.1 · Gemini TTS (gemini-3.1-flash-tts-preview) · 2 letture con Umbriel: la prima (80 s) scartata perché Whisper large-v3-turbo sentiva «per chi» al posto di «Perché» due volte e «ammissi»; la seconda (79 s) usata, con le pause oltre 0,52 s accorciate dal codice (74 s). 2.014 + 1.997 = 4.011 token audio (contati dall'API) ≈ 0,08 $ ≈ 0,07 €. Musica, effetti e grafica riusati o dal codice. Voce nel magazzino.
 
 
 - Voce Gemini troppo lunga al primo giro di Montesacro (92 s, scartata): stare intorno a 170 parole.
