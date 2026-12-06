@@ -1,0 +1,272 @@
+{
+  "numero": 1,
+  "seguito": "così",
+  "quartiere": "Prati",
+  "titolo": "Perché nel quartiere Prati, a due passi da San Pietro, le strade non guardano il Cupolone?",
+  "durata": 75.0,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "quartiere Prati, Cupolone, San Pietro, Vaticano, Touring Club, via Ottaviano, piazza del Risorgimento, Tevere."
+  },
+  "ancore": {
+    "hook": 0,
+    "strade": "strade",
+    "cupolone": "cupolone?",
+    "siamo": "siamo",
+    "vaticano": "vaticano",
+    "dritte": "dritte",
+    "cupola": "cupola",
+    "davanti": "davanti",
+    "torniamo": "torniamo",
+    "anno": "1873",
+    "papa": "papa",
+    "stato": "stato",
+    "prati2": {
+      "parola": "prati",
+      "dopo": "stato"
+    },
+    "nasce": "nasce",
+    "racconta": "racconta",
+    "giunta": "giunta",
+    "tracciate": "tracciate",
+    "touring": "touring",
+    "dett": "dettaglio",
+    "documento": "documento",
+    "delibera": "delibera",
+    "verbale": "verbale",
+    "ansa": "l'ansa",
+    "ponti": "ponti",
+    "basilica": "basilica",
+    "sbieco": "sbieco",
+    "eccezione": "un'eccezione",
+    "ottaviano": "ottaviano",
+    "risorgimento": "risorgimento",
+    "spunta": "spunta",
+    "risp": {
+      "parola": "perché",
+      "dopo": "spunta"
+    },
+    "leggenda": "leggenda",
+    "quasi2": {
+      "parola": "quasi",
+      "dopo": "leggenda"
+    },
+    "apposta2": {
+      "parola": "apposta",
+      "dopo": "quasi2"
+    },
+    "provato": "provato",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "provato"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "leggenda",
+      "da": "racconta"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "eccezione",
+      "da": "eccezione"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "strade",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-860",
+      "su": "cupolone",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "vaticano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "dritte",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno",
+      "sposta": 0.0,
+      "vol": 0.8
+    },
+    {
+      "suono": "pop-780",
+      "su": "papa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "nasce",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "racconta",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "racconta",
+      "sposta": 0.1,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-720",
+      "su": "touring",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "delibera",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "verbale",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "ponti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-980",
+      "su": "sbieco",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "eccezione",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "ottaviano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "spunta",
+      "sposta": 0.0,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "leggenda",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "provato",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Touring Club, «A Roma alla scoperta dei segreti del rione Prati»: la Giunta comunale avrebbe dettato l'indicazione di evitare la visuale prospettica della cupola di San Pietro, nel clima dei rapporti tesi fra Chiesa e Stato; deroga del 1873, piano regolatore del 1883; a piazza del Risorgimento si vede per la prima volta il Cupolone — https://inviaggio.touringclub.it/consigli-di-viaggio/a-roma-alla-scoperta-dei-segreti-del-rione-prati",
+    "Estate Romana, «Prati e Borgo, cosa vedere»: nessuno ha mai esibito il documento (né delibera, né verbale di Giunta, né relazione di piano); la griglia segue l'ansa del Tevere fra ponte Cavour e ponte Regina Margherita e le testate dei ponti; la basilica sta a sud-ovest; eccezione: arrivando a piazza del Risorgimento da via Ottaviano — https://www.estateromana.com/proposte/prati-e-borgo-cosa-vedere/",
+    "Doppiozero (A. Pomella, 2015): la versione corrente della leggenda, «da nessuna delle vie si possa scorgere la vicina cupola» — https://doppiozero.com/print/pdf/node/5824"
+  ]
+}
