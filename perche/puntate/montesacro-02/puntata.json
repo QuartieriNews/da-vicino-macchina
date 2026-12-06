@@ -1,0 +1,337 @@
+{
+  "numero": 2,
+  "seguito": "senza tram",
+  "quartiere": "Montesacro",
+  "titolo": "Perché a Montesacro, sul Viadotto dei Presidenti, il tram non è mai passato?",
+  "durata": 76.1,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Montesacro, Viadotto dei Presidenti, Gronchi, Saragat, Talenti, Tufello, Vigne Nuove, Serpentara, viale Palmiro Togliatti, Ponte Mammolo, Fidene, filobus."
+  },
+  "ancore": {
+    "hook": 0,
+    "viadotto": "viadotto",
+    "tram1": "tram",
+    "siamo": "siamo",
+    "talenti": "talenti",
+    "tufello": "tufello",
+    "vigne": "vigne",
+    "serpentara": "serpentara",
+    "viadotti": "viadotti",
+    "gronchi": "gronchi",
+    "saragat": "saragat",
+    "auto": "auto",
+    "mezzo": "mezzo",
+    "vuota": "vuota",
+    "torniamo": "torniamo",
+    "novanta": "novanta",
+    "tram2": {
+      "parola": "tram",
+      "dopo": "novanta"
+    },
+    "girava": "girava",
+    "togliatti1": "togliatti",
+    "quassu": "quassù",
+    "binari": "binari",
+    "arrivati": "arrivati",
+    "trentanni": "trent'anni",
+    "erbacce": "erbacce",
+    "dett": "dettaglio",
+    "idea": "l'idea",
+    "comune": "comune",
+    "tesi": "tesi",
+    "architetti": "architetti",
+    "dieci": "dieci",
+    "fino": "fino",
+    "giorno": "26",
+    "chilometri": "chilometri",
+    "ciclabile2": {
+      "parola": "ciclabile",
+      "dopo": "fino"
+    },
+    "pedonale": "pedonale",
+    "atletica": "atletica",
+    "etram": {
+      "parola": "tram",
+      "dopo": "atletica"
+    },
+    "pezzo": "pezzo",
+    "adesso": "adesso",
+    "togliatti2": {
+      "parola": "togliatti",
+      "dopo": "adesso"
+    },
+    "mammolo": "mammolo",
+    "fidene": "fidene",
+    "filobus": "filobus",
+    "risp": {
+      "parola": "perché",
+      "dopo": "filobus"
+    },
+    "meta": "metà",
+    "binari2": {
+      "parola": "binari",
+      "dopo": "meta"
+    },
+    "pedala": "pedala",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "pedala"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "tram",
+      "da": "etram"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "viadotto",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "tram1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "talenti",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-780",
+      "su": "tufello",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-860",
+      "su": "vigne",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "serpentara",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-720",
+      "su": "gronchi",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "saragat",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "vuota",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "novanta",
+      "sposta": 0,
+      "vol": 0.8
+    },
+    {
+      "suono": "pop-820",
+      "su": "togliatti1",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "arrivati",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "comune",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "tesi",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "architetti",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "giorno",
+      "sposta": 0.1,
+      "vol": 0.85
+    },
+    {
+      "suono": "pop-760",
+      "su": "chilometri",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "ciclabile2",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "pedonale",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "atletica",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "whoosh",
+      "su": "etram",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "adesso",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "filobus",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "meta",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "pedala",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Roma Servizi per la Mobilità, «Inaugurato il nuovo itinerario ciclopedonale Viadotto dei Presidenti» e scheda del progetto: inaugurazione il 26/10/2026, 2,7 km (ciclabile, percorso pedonale, percorso atletico) sulla sede predisposta negli anni '90 per una linea tranviaria mai entrata in esercizio sui viadotti Giovanni Gronchi e Saragat — https://romamobilita.it/piani-e-progetti/ciclabile-viadotto-dei-presidenti/",
+    "Roma si trasforma, scheda PNRR: 2.044.000 €, bonifica di rifiuti e materiali, collegamenti Parco delle Sabine–Parco Talenti, Jonio, Fidene — https://www.romasitrasforma.it/en/intervento/sustainability/urban-cycle-path-viadotto-dei-presidenti",
+    "Roma Report (27/10/2026): idea del recupero del 2013, da una proposta di due giovani architetti; «progetto partito dal basso» (Marchionne); più di dieci anni e le scadenze del PNRR; alberi e ponti del Parco delle Sabine ancora da fare — https://www.romareport.it/viadotto-dei-presidenti-dopo-trentanni-apre-la-ciclabile-di-27-km-sulla-tranvia-mai-nata/",
+    "Associazione Parco Ciclabile Viadotto dei Presidenti (Greenapsi): nata nel 2012 dalla tesi di laurea di due architetti romani; viadotto dei primi anni '90 tra Talenti, Tufello, Vigne Nuove e Serpentara — https://www.parcoviadotto.it/",
+    "Il Faro in Rete (27/11/2026): circa trent'anni di abbandono — https://www.ilfaroinrete.it/2026/11/27/viadotto-dei-presidenti-dalla-sede-del-tram-al-parco-lineare/",
+    "Il Messaggero (2015): il tram doveva collegare Serpentara, Talenti, Vigne Nuove, Fidene, Colle Salario e passare per la Palmiro Togliatti — https://www.ilmessaggero.it/roma/cronaca/viadotto_dei_presidenti_nuovo_salario_degrado_baraccopoli-1736166.html",
+    "Odissea Quotidiana (11/2025): il viadotto era sul tracciato della tramvia tangenziale; una parte è in costruzione con la tranvia Togliatti Ponte Mammolo–Subaugusta; a nord di Ponte Mammolo il PUMS prevede bus o filobus — https://www.odisseaquotidiana.com/2025/11/ciclabile-viadotto-presidenti-lavori-costruzione.html",
+    "Roma Servizi per la Mobilità, Linee guida PUMS: nuova linea filobus Ponte Mammolo–Fidene–Sant'Andrea; tranvia Togliatti 8 km, 19 fermate, in costruzione nel 2026 — https://romamobilita.it/sites/default/files/Linee_Guida_PUMS.pdf"
+  ]
+}

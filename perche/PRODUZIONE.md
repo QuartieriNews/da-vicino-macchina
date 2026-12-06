@@ -29,7 +29,7 @@ Chiave Gemini: solo come variabile d'ambiente `GEMINI_API_KEY` nel comando (dall
 | 4 | Garbatella 1 | Vindemiatrix | ✅ consegnata 6/12 ~02:40 | PERCHÉ alle 11:25? L'orologio dell'Albergo Rosso: 7 marzo 1944, scalo dell'Ostiense, seconda ondata poco dopo le 11, colpiti l'Albergo Bianco e la maternità (circa 50 morti secondo il parroco), lancette ferme per 56 anni (Cara Garbatella 2004), riacceso nel 2020, targa in piazza Biffi. Tono sobrio: musica `vip-violoncello-sobrio-01` (riuso, velocità 0,944), effetti ridotti, nessuna esplosione. 75,6 s, −15,7 LUFS, picco −2,2. Cartella-post fatta |
 | 5 | Centocelle 2 | Umbriel | ✅ consegnata 6/12 ~03:55 | PERCHÉ sottoterra? Le ville romane del parco: tre ville, 1923 abbattuto quello che affiorava per la pista, foto degli operai che riempiono di macerie la vasca della Villa della Piscina (ENEA), vincolo 1992, scavi fine anni '90, circa 2 milioni per la musealizzazione «finiti altrove» nel 2025 secondo il comitato, lettera al sindaco del 30/11. Tolti: la risoluzione dell'11/6 (fonte solo audio, non verificata) e il terreno militare (nessuna fonte aperta). 76,9 s, −15,9 LUFS, picco −2,3. Cartella-post fatta |
 | 6 | Prati 1 | Vindemiatrix | ✅ consegnata 6/12 ~04:15 | PERCHÉ così? Le strade di Prati e il Cupolone: 1873, Roma capitale da tre anni e il Papa che non riconosce lo Stato; la leggenda della Giunta (la riporta il Touring Club); nessun documento mai mostrato (né delibera né verbale); la griglia segue l'ansa e le testate dei ponti, la basilica resta di sbieco; eccezione via Ottaviano → piazza del Risorgimento. Tolta la parte dei nomi delle vie (doppione con «Una è falsa» Prati). 75,0 s, −15,9 LUFS (alzato di 0,5 dB), picco −2,4. Cartella-post fatta |
-| 7 | Montesacro 2 | Umbriel | da fare | |
+| 7 | Montesacro 2 | Umbriel | ✅ consegnata 6/12 ~05:45 | PERCHÉ senza tram? Il Viadotto dei Presidenti (viadotti Gronchi e Saragat): corsia centrale degli anni '90 per un tram mai entrato in esercizio, parte della tranvia tangenziale che passava anche per viale Togliatti; circa trent'anni di abbandono; l'idea della ciclabile da una tesi di due giovani architetti (associazione 2012, proposta 2013); inaugurata il 26/10/2026 (2,7 km, ciclabile, pedonale, atletica, PNRR 2,044 M€); la tranvia Togliatti è in costruzione, verso Fidene il PUMS prevede un filobus. Non detto il motivo dell'abbandono (nessuna fonte solida). 76,1 s, −15,9 LUFS (alzato di 0,4 dB), picco −2,3. Cartella-post fatta |
 | 8 | Ostia 2 | Vindemiatrix | da fare | |
 | 9 | Monteverde 2 | Umbriel | da fare | |
 | 10 | Garbatella 2 | Vindemiatrix | da fare | |
@@ -50,10 +50,11 @@ Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: sec
 - **Garbatella:** chi abitava negli «alberghi» (verificare le fonti in disaccordo); ex Mercati Generali fermi (adesso); i bagni pubblici di Sabbatini.
 - **Centocelle:** le ville romane che restano sepolte (adesso); il Forte Prenestino; i parcheggi di scambio della tranvia Togliatti.
 - **Prati:** «dalle strade non si vede il Cupolone» (leggenda o verità); nato da una speculazione e dalle piene del Tevere; il capolinea provvisorio del tram 19.
-- **Montesacro 2-3:** borgata del Tufello (1939-40); amianto misurato dopo la tromba d'aria; ex Detroit al Tufello.
+- **Montesacro 3:** borgata del Tufello (1939-40; attenzione: «Una è falsa» ha già usato il nome dal tufillo); amianto misurato dopo la tromba d'aria; ex Detroit al Tufello. (Montesacro 2 fatto: Viadotto dei Presidenti.)
 
 ## Note tecniche
 
+- **Zip delle cartelle-post:** i giri partono alle ~06:03 e ~07:03 di Roma. Il giro delle 07:03 è l'ultimo prima delle 7:30: mandare lo zip **all'inizio** di quel giro (con le puntate fatte fino lì), poi la puntata nuova con la sua cartella a parte.
 - **Giro 2 (Ostia 1), 6/12 00:00–00:45:** ricerca e verifiche ~20 min, voce 1 sola lettura (72 s), scene ~15 min, render 5 min 40 s. Il messaggio «GIRO 2 di 3 delle storie» è arrivato alle 00:08 ed è stato ignorato, come deciso.
 - **Spese:** le righe di Montesacro 1, Ostia 1, del tema musicale e della voce di Centocelle 1 (stime) sono in `claude/spese-strumenti.md` dal 6/12 00:40. Le righe delle puntate successive si aggiungono **a gruppi** (al giro delle ~04:00 e all'ultimo giro prima delle 7:30), annotandole intanto qui sotto in «Spese da riportare».
 - **Cartelle-post** in `/home/claude/consegna/perche-post/`: Montesacro 1 e Ostia 1 fatte (copertina = fotogramma della domanda completa, ~4,1 s). Centocelle 1 è nell'elenco come esclusa: ha la testata vecchia («PERCHÉ QUI?» tutto in grassetto). Si può ricostruire gratis (stessa voce, `costruisci.py` + render) in un giro con tempo libero.
@@ -68,4 +69,5 @@ Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: sec
 Riportate il 6/12 alle 04:00 le righe di Monteverde 1, Garbatella 1 e Centocelle 2 (totale settimana 1,49 €). Da qui: annotare qui sotto e riportare all'ultimo giro prima delle 7:30.
 
 - 6/12 · Gemini TTS · voce Prati 1 (Vindemiatrix, 1 lettura, 1.818 token audio) · circa 0,04 $ ≈ 0,03 €
+- 6/12 · Gemini TTS · voce Montesacro 2 (Umbriel, 1 lettura, 1.970 token audio) · circa 0,04 $ ≈ 0,04 €
 
