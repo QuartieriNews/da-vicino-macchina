@@ -1,0 +1,262 @@
+{
+  "numero": 3,
+  "seguito": "senza fili",
+  "quartiere": "Centocelle",
+  "titolo": "Perché a Centocelle il nuovo tram, sotto l'acquedotto, passerà senza fili?",
+  "durata": 73.7,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Centocelle, viale Palmiro Togliatti, Acquedotto Alessandrino, tranvia, Ponte Mammolo, Subaugusta, Alessandro Severo."
+  },
+  "ancore": {
+    "hook": 0,
+    "centocelle": "centocelle",
+    "tram1": "tram",
+    "acquedotto1": "l'acquedotto",
+    "fili1": "fili",
+    "siamo": "siamo",
+    "viale": "viale",
+    "alessandrino": "alessandrino",
+    "cantieri": "cantieri",
+    "otto": "otto",
+    "mammolo1": "mammolo",
+    "subaugusta": "subaugusta",
+    "torniamo": "torniamo",
+    "anno": "226",
+    "imperatore": "l'imperatore",
+    "mille": "milleottocento",
+    "arcate": "arcate",
+    "traffico": "traffico",
+    "dett": "dettaglio",
+    "binari": "binari",
+    "vibrazioni": "vibrazioni",
+    "tram2": {
+      "parola": "tram",
+      "dopo": "vibrazioni"
+    },
+    "testa": "testa",
+    "batterie": "batterie",
+    "ricaricano": "ricaricano",
+    "capolinea": "capolinea",
+    "fino": "fino",
+    "prima": {
+      "parola": "prima",
+      "dopo": "fino"
+    },
+    "dicembre": "dicembre",
+    "primavera": "primavera",
+    "anno2027": "2027",
+    "risp": {
+      "parola": "perché",
+      "dopo": "anno2027"
+    },
+    "delicati": "delicati",
+    "monumento": "monumento",
+    "fili3": {
+      "parola": "fili",
+      "dopo": "monumento"
+    },
+    "metterli": "metterli",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "metterli"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "acquedotto1",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-860",
+      "su": "fili1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "alessandrino",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "cantieri",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "otto",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "anno",
+      "sposta": 0,
+      "vol": 0.8
+    },
+    {
+      "suono": "pop-760",
+      "su": "imperatore",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "mille",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "vibrazioni",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "batterie",
+      "sposta": 0,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "capolinea",
+      "sposta": 0,
+      "vol": 0.28
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "dicembre",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "primavera",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "anno2027",
+      "sposta": 0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "delicati",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "fili3",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Roma si trasforma, Tranvia viale Palmiro Togliatti: circa 8 km, 19 fermate, da Subaugusta a Ponte Mammolo; 20 tram a batterie per le tratte prive di catenaria — https://www.romasitrasforma.it/intervento/sostenibilita/tranvia-viale-palmiro-togliatti",
+    "Roma Servizi per la Mobilità (ottobre 2024): aperti i primi cantieri della tranvia — https://romamobilita.it/wp-content/uploads/2024/10/TM1_22-ottobre_merged-1.pdf",
+    "Canale Dieci (27/12/2025): trazione bimodale, pantografo dove c'è la rete aerea, batterie o supercapacitori nelle tratte senza; ricarica nei tratti con rete aerea e ai capolinea — https://canaledieci.it/2025/12/27/nuova-tranvia-togliatti-partiti-i-lavori-al-via-la-posa-dei-binari-nel-quadrante-est-di-roma/",
+    "RomaIT (3/8/2026): nell'area dell'Acquedotto Alessandrino sottostruttura completata con soluzioni ad alto assorbimento delle vibrazioni e tratti alimentati a batteria; batterie per evitare la linea aerea in punti particolarmente delicati — https://www.romait.it/tramvia-togliatti-il-cantiere-accelera-binari-quasi-completati-tra-ponte-mammolo-e-casilina.html",
+    "La Rotaia, scheda della tranvia Togliatti: dopo l'acquedotto la linea è senza catenaria fino a poco oltre il monumento — https://www.larotaia.it/nuove/tranvia-togliatti/tranvia-togliatti.html",
+    "Comitato Metro X Roma (2014): difficoltà tecniche per il passaggio sotto i portici dell'Acquedotto Alessandrino, tratti senza catenaria — https://www.metroxroma.it/2014/02/metro-tram-sulla-togliatti-riparte-la-speranza/",
+    "Odissea Quotidiana (26/11/2026, Patanè): prima tratta Ponte Mammolo–via Ostuni, fine lavori civili a dicembre 2026, servizio previsto in primavera 2027; linea intera a fine 2027 — https://www.odisseaquotidiana.com/2026/11/tramvia-togliatti-prima-tratta-pronta-entro-fine-anno-e-completamento-entro-il-2027.html",
+    "Acquedotto Alessandrino: costruito sotto Alessandro Severo nel 226 d.C. (dato storico noto)"
+  ]
+}
