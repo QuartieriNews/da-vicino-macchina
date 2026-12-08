@@ -86,6 +86,23 @@ loro, capitato il 2 e il 4 dicembre 2026): riprovare più tardi con `--riprendi 
 3. leggere `lndParte(0)`, `lndParte(1)`… fino a una stringa vuota, unire i pezzi in un file e lanciare
    `python3 lnd_importa.py <file>`; poi `quartieri_dati.py` come sempre.
 
+## Piano B senza gare.lnd.it: i comunicati ufficiali
+
+Dal 7/12/2026 gare.lnd.it non risponde alle nostre connessioni (server e PC di Riccardo); non si aggira. Per «Tutti
+al campo» basta il programma ufficiale del weekend, che CR Lazio e Delegazione di Roma pubblicano il martedì prima
+(campo, data, ora, indirizzo), più le variazioni del giovedì o venerdì, tutto su https://comunicatilazio.it:
+
+```bash
+python3 cu_programma.py --dal 2026-12-11 --al 2026-12-14 --storico <cartella degli scarichi LND vecchi>
+python3 quartieri_dati.py --venerdi 2026-12-11
+python3 lotto_calcio.py --solo venerdi && bash render_lotto.sh venerdi
+```
+
+Il campionato e il girone di ogni partita si riconoscono dalle due squadre (scarichi LND vecchi, che danno anche
+gli stemmi). I comunicati non hanno classifiche: senza scarichi LND recenti le schede escono senza posizione
+(«IN CASA») e il motivo viene dalle regole senza classifica. Per «La schedina» i risultati ufficiali escono nei
+comunicati del giovedì (Prima, Seconda, giovanili regionali; Eccellenza e Promozione il martedì o mercoledì).
+
 ## Ogni tanto
 
 - **Elenco dei gironi** (inizio mese, seconde fasi, coppe): `python3 lnd_scarica.py --tutti --dal … --al …` (lento),
@@ -102,7 +119,8 @@ loro, capitato il 2 e il 4 dicembre 2026): riprovare più tardi con `--riprendi 
 | --- | --- |
 | `config.py` | cartelle, firma delle richieste, finestre venerdì-lunedì |
 | `lnd_scarica.py` | scarico da gare.lnd.it (giornate nella finestra, classifiche, calendario) |
-| `lnd_browser.js`, `lnd_importa.py` | piano B dal Chrome di Riccardo |
+| `lnd_browser.js`, `lnd_importa.py` | scarico dal Chrome di Riccardo (solo se la LND lo permette) |
+| `cu_programma.py` | piano B: partite del weekend dai programmi gare ufficiali (comunicati) |
 | `lnd.py` | lettura degli scarichi, nomi LND, municipio del campo |
 | `nomi.py` | nomi leggibili, etichette delle categorie |
 | `geocodifica.py` | campi nuovi in `dati/geocache.json` (OpenStreetMap, ODbL) |
