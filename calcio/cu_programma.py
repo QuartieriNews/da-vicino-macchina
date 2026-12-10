@@ -187,6 +187,10 @@ def main():
                               isPlayed=False, isRest=False, resultState=0, homeGoals=None, awayGoals=None, fonte=nome)
         # variazioni: aggiornano data, ora, città e indirizzo di una partita già letta (stessa casa e ospite in testa)
         for v in righe_variazioni(t):
+            # solo variazioni che restano vicino al weekend: le stesse squadre si incontrano anche in altre categorie e date
+            vicino = (config.data(a.dal) - dt.timedelta(3)).isoformat() <= v['data'] <= (config.data(a.al) + dt.timedelta(3)).isoformat()
+            if not vicino:
+                continue
             testa = re.sub(r'\s+', ' ', v['testa']).upper()
             for k, p in partite.items():
                 if testa.startswith(re.sub(r'\s+', ' ', p['home'][:18]).upper()) and re.sub(r'\s+', ' ', p['away'][:14]).upper() in testa:
