@@ -39,6 +39,7 @@ def main():
     ap.add_argument('--data', required=True, help='giorno di uscita (AAAA-MM-GG)')
     ap.add_argument('--approvato', required=True, help='giorno del sì di Riccardo (AAAA-MM-GG)')
     ap.add_argument('--clone', required=True, help='clone del ramo uscite (con uscite.json)')
+    ap.add_argument('--inizio', help='ora del primo post (HH:MM), se diversa da quella della rubrica')
     a = ap.parse_args()
     R = RUBRICHE[a.rubrica]
     clone = os.path.expanduser(a.clone)
@@ -50,7 +51,7 @@ def main():
     uscite_f = os.path.join(clone, 'uscite.json')
     uscite = json.load(open(uscite_f))
     gia = {(x['id'], x['data'], x['account']) for x in uscite}
-    h0, m0 = R['inizio']
+    h0, m0 = (int(x) for x in a.inizio.split(':')) if a.inizio else R['inizio']
     nuove = []
     for i, acc in enumerate(ORDINE):
         pid = f"{R['prefisso']}-{acc}-{a.data}"
