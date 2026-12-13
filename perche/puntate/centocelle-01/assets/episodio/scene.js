@@ -16,7 +16,8 @@
 
   // etichetta del periodo accanto al badge (null = nessuna)
   QN.periodo = function (t) {
-    if (t >= A.torniamo && t < A.fino) return { testo: "1909", colore: C.qd };
+    if (t >= A.torniamo && t < A.poi) return { testo: "1909", colore: C.qd };
+    if (t >= A.poi && t < A.fino) return null;
     return { testo: "OGGI", colore: C.tree2 };
   };
 

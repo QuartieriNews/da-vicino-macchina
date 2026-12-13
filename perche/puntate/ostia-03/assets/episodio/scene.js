@@ -136,7 +136,7 @@
       var a = rovine(490, 760, 0.9);
       a += popG(t, A.primo - 0.1, 490, 190, tag("I SECOLO DOPO CRISTO", C.card, C.qd, 50, 22, -3), 0.35);
       var oc = popT(t, A.occidente - 0.9, 0.4);
-      if (oc.o > 0) a += '<g opacity="' + oc.o + '" transform="translate(490,330) rotate(2) scale(' + oc.s + ')"><rect x="-370" y="-55" width="740" height="100" rx="18" fill="#FBF7EE" stroke="' + C.ink + '" stroke-width="5"/>' + T(0, 18, "LA PIÙ ANTICA D'OCCIDENTE", { size: 50, anchor: "middle", ls: 2, fill: C.q }) + '</g>';
+      if (oc.o > 0) a += '<g opacity="' + oc.o + '" transform="translate(490,330) rotate(2) scale(' + oc.s + ')"><rect x="-420" y="-55" width="840" height="100" rx="18" fill="#FBF7EE" stroke="' + C.ink + '" stroke-width="5"/>' + T(0, 15, "CONSIDERATA LA PIÙ ANTICA D'OCCIDENTE", { size: 40, anchor: "middle", ls: 1, fill: C.q }) + '</g>';
       o += '<g opacity="' + fa + '">' + a + '</g>';
     }
     var fb = P(t, cut, 0.35);
@@ -152,7 +152,8 @@
         b += T(0, 100, "ARCHISYNAG · · ·", { f: "Ser", size: 52, anchor: "middle", fill: "#6E5940", ls: 5 }) + '</g>';
       }
       b += popG(t, A.anno1969 - 0.2, 260, 200, tag("1969", C.card, C.qd, 64, 26, -4), 0.35);
-      b += popG(t, A.plozio - 0.1, 650, 820, tag("PLOZIO FORTUNATO, CAPO DELLA COMUNITÀ", C.card, C.ink, 32, 16, 2), 0.35);
+      b += popG(t, A.plozio - 0.1, 600, 790, tag("PLOZIO FORTUNATO, CAPO DELLA COMUNITÀ", C.card, C.ink, 34, 16, 2), 0.35);
+      b += popG(t, A.plozio + 0.3, 600, 868, T(0, 0, "su una lapide da una necropoli vicina", { f: "Ser", size: 38, anchor: "middle", fill: C.qd }), 0.35);
       o += '<g opacity="' + fb + '">' + b + '</g>';
     }
     return o;

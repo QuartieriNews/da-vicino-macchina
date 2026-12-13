@@ -10,7 +10,7 @@
 
   QN.periodo = function (t) {
     if (t >= A.torniamo && t < A.dett) return { testo: "ANNI '90", colore: C.qd };
-    if (t >= A.dett && t < A.fino) return { testo: "2013", colore: C.qd };
+    if (t >= A.dett && t < A.fino) return null;
     return { testo: "OGGI", colore: C.tree2 };
   };
 
@@ -253,7 +253,7 @@
     if (km.o > 0) o += '<g opacity="' + km.o + '" transform="translate(640,160) rotate(3) scale(' + km.s + ')"><rect x="-190" y="-90" width="380" height="170" rx="24" fill="' + C.card + '" stroke="' + C.ink + '" stroke-width="6"/>' + T(0, 44, '2,7 <tspan font-size="70">km</tspan>', { size: 120, anchor: "middle", fill: C.q }) + '</g>';
     o += popG(t, A.ciclabile2 - 0.15, 200, 430, tag("PISTA CICLABILE", C.card, BICI, 38, 16, -3), 0.35);
     o += popG(t, A.pedonale - 0.15, 490, 330, tag("PERCORSO PEDONALE", C.ink, C.card, 36, 16, 2), 0.35);
-    o += popG(t, A.atletica - 0.15, 780, 430, tag("PISTA DI ATLETICA", C.card, PISTA, 36, 16, 3), 0.35);
+    o += popG(t, A.atletica - 0.15, 780, 430, tag("PERCORSO ATLETICO", C.card, PISTA, 36, 16, 3), 0.35);
     return o;
   };
 

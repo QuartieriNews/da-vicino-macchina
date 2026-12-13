@@ -9,7 +9,7 @@
   var T = QN.T, G = QN.G, popT = QN.popT, popG = QN.popG, tag = QN.tag;
 
   QN.periodo = function (t) {
-    if (t >= A.torniamo && t < A.dett) return { testo: "2021", colore: C.qd };
+    if (t >= A.torniamo && t < A.dett) return { testo: "2024", colore: C.qd };
     if (t >= A.dett && t < A.fino) return { testo: "PRIMA", colore: C.qd };
     if (t >= A.fino && t < A.risp) return { testo: "2026", colore: C.qd };
     return { testo: "OGGI", colore: C.tree2 };
@@ -63,7 +63,7 @@
     var o = '<g opacity="' + (op === undefined ? 1 : op) + '"><rect width="' + CW + '" height="' + CH + '" fill="#EEF0E2"/>';
     o += '<path d="M 0 300 L 130 300 L 130 900 L 0 900 Z" fill="' + MURA + '" stroke="' + C.ink + '" stroke-width="4"/>';
     for (var k = 310; k < 900; k += 40) o += '<rect x="122" y="' + k + '" width="16" height="20" fill="' + MURA + '" stroke="' + C.ink + '" stroke-width="2"/>';
-    o += T(65, 870, "Vaticano", { f: "Ser", size: 34, anchor: "middle", fill: "#7A6A48" });
+    o += '<g transform="translate(64,640) rotate(-90)">' + T(0, 14, "Vaticano", { f: "Ser", size: 44, anchor: "middle", fill: "#6A5A3A" }) + '</g>';
     // strade
     [PERCORSO, "M 300 560 L 300 900", "M 390 640 L 1000 640"].forEach(function (d) { o += '<path d="' + d + '" fill="none" stroke="#FBF7EE" stroke-width="44" stroke-linejoin="round"/>'; });
     o += '<circle cx="300" cy="640" r="105" fill="' + PIAZZA + '" stroke="' + C.ink + '" stroke-width="4"/>';
@@ -88,7 +88,7 @@
     o += '<g transform="translate(40,40) rotate(-2)">' +
       '<rect width="900" height="' + th + '" rx="26" fill="' + C.card + '" stroke="' + C.ink + '" stroke-width="5" opacity="' + l1.o + '"/>' +
       G(T(36, 88, "PERCHÉ NEL QUARTIERE PRATI", { size: 60 }), "", l1.o) +
-      G(T(36, 172, "IL TRAM 19 TORNA", { size: 64 }), "", l2.o) +
+      G(T(36, 172, "IL TRAM 19 TORNERÀ", { size: 64 }), "", l2.o) +
       G(T(36, 268, 'ma non più a Risorgimento<tspan fill="' + C.acc + '">?</tspan>', { f: "Ser", size: 64, fill: C.q }), "", l3.o) + "</g>";
     return o;
   };
@@ -125,7 +125,7 @@
   // ---------- 3 · 2021: il tram non arriva più, e il perché sottoterra ----------
   QN.scene.storia = function (t) {
     var o = QN.sfondoEpoca(t, false);
-    o += QN.timbroSbatte(t, A.anno2021 - 0.1, "", "", "2021", C.qd);
+    o += QN.timbroSbatte(t, A.anno2021 - 0.1, "", "", "2024", C.qd);
     var cut = A.motivo - 0.35;
     var fa = P(t, A.arriva - 0.4, 0.4) * (1 - P(t, cut, 0.3));
     if (fa > 0) {

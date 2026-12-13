@@ -176,7 +176,7 @@
     o += '<line x1="120" y1="200" x2="' + lerp(120, 360, pt) + '" y2="200" stroke="' + TRAM + '" stroke-width="26" stroke-linecap="round"/>';
     o += T(120, 150, "Ponte Mammolo", { f: "Ser", size: 38, anchor: "start", fill: C.ink }) + T(860, 150, "Subaugusta", { f: "Ser", size: 38, anchor: "end", fill: C.ink });
     o += popG(t, A.prima - 0.1, 240, 270, tag("PRIMA TRATTA", C.card, TRAM, 36, 14, -2), 0.35);
-    var R = [[A.dicembre, "DICEMBRE 2026", "fine lavori della prima tratta"], [A.primavera, "PRIMAVERA 2027", "i primi passeggeri"], [A.anno2027, "FINE 2027", "la linea intera"]];
+    var R = [[A.dicembre, "DICEMBRE 2026", "prevista: fine lavori prima tratta"], [A.primavera, "PRIMAVERA 2027", "previsti i primi passeggeri"], [A.anno2027, "FINE 2027", "prevista la linea intera"]];
     R.forEach(function (r, i) {
       var q = popT(t, r[0] - 0.35, 0.4);
       if (q.o <= 0) return;

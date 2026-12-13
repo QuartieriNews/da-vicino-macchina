@@ -3,7 +3,7 @@
   "seguito": "non più lì",
   "quartiere": "Prati",
   "titolo": "Perché nel quartiere Prati il tram 19 tornerà, ma non più a piazza Risorgimento?",
-  "durata": 74.6,
+  "durata": 71.6,
   "audio": {
     "voce": "assets/audio/voce.mp3",
     "musica": "assets/audio/musica.mp3",
@@ -22,8 +22,14 @@
     "qui": "qui",
     "linea": "linea",
     "lunga": "lunga",
-    "torniamo": "torniamo",
-    "anno2021": "2021",
+    "torniamo": {
+      "parola": "il",
+      "dopo": "lunga"
+    },
+    "anno2021": {
+      "parola": "tram",
+      "dopo": "lunga"
+    },
     "arriva": "arriva",
     "sindaco": "sindaco",
     "dieci": "dieci",

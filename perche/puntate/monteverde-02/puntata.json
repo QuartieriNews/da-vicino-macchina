@@ -3,7 +3,7 @@
   "seguito": "il biscione",
   "quartiere": "Monteverde",
   "titolo": "Perché a Monteverde, dentro Villa Sciarra, c'è il biscione di Milano?",
-  "durata": 75.9,
+  "durata": 74.7,
   "audio": {
     "voce": "assets/audio/voce.mp3",
     "musica": "assets/audio/musica.mp3",
@@ -82,6 +82,10 @@
     "cta": {
       "parola": "quale",
       "dopo": "chiusura"
+    },
+    "dueanni": {
+      "parola": "due",
+      "dopo": "morte"
     }
   },
   "scene": [

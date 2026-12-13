@@ -172,7 +172,7 @@
       o += '<g opacity="' + clamp(q * 2) + '" transform="translate(0,' + lerp(-60, 0, eo(q)) + ')">' + mobile(x, y, 1.1, i % 3) + '</g>';
     }
     // la facciata in alto con l'insegna
-    o += popG(t, A.mobilificio - 0.1, 490, 110, tag("MOBILIFICIO", C.card, LEGNO2, 64, 26, -2), 0.35);
+    o += popG(t, A.mobilificio - 0.1, 490, 110, tag("MOBILIFICIO PROIETTI", C.card, LEGNO2, 54, 24, -2), 0.35);
     var y40 = popT(t, A.quarant - 0.3, 0.4);
     if (y40.o > 0) o += '<g opacity="' + y40.o + '" transform="translate(790,230) rotate(6) scale(' + y40.s + ')"><circle r="86" fill="' + C.card + '" stroke="' + C.acc + '" stroke-width="7"/>' + T(0, 14, "40+", { size: 64, anchor: "middle", fill: C.acc }) + T(0, 52, "anni", { f: "Ser", size: 30, anchor: "middle", fill: C.acc }) + '</g>';
     o += popG(t, A.mosaici - 0.2, 250, 230, tag("archi e mosaici", C.qd, C.card, 44, 18, -2, "Ser"), 0.35);

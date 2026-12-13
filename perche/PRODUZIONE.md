@@ -62,7 +62,7 @@ Già usate in altre rubriche, quindi **escluse** salvo angolo davvero nuovo: sec
 - **Controllo della voce** (dal giro 3): trascrivere con Whisper `large-v3-turbo` le frasi chiave (domanda iniziale, «Perché qui/adesso, allora?», chiusura). Se una parola chiave è letta male, rifare la lettura (circa 4 centesimi): con Umbriel a Monteverde la prima lettura diceva «per chi» invece di «Perché».
 - **Durata:** se la voce supera i 76 s, accorciare prima le pause lunghe (oltre 0,52 s) col codice, gratis, invece di rileggere o accelerare.
 - **Volume:** se il video esce sotto −16,5 LUFS, alzare l'audio con `ffmpeg -c:v copy -af volume=…` tenendo il picco sotto −1 dBTP.
-- **Coda finale** del video: la macchina taglia a 2,5 s dopo l'ultima frase; `allinea.py` propone voce + 2,6 s, va bene così.
+- **Coda finale** del video (aggiornato il 13/12 dopo la revisione): `durata` = fine della voce + 1,4 s, cioè circa 1,2 s di schermo dopo «da vicino». `allinea.py` propone ancora voce + 2,6 s: va accorciato a mano.
 
 ### Spese da riportare in `claude/spese-strumenti.md`
 
@@ -93,3 +93,12 @@ Riportate il 6/12 alle 04:00 le righe di Monteverde 1, Garbatella 1 e Centocelle
 
 - **Zip mandato a Riccardo il 6/12 alle 07:05** (`Perche_post_pronti_6dic.zip`, 8 cartelle + elenco, 257 MB), con le istruzioni per la cartella «Perché…?» in «Da vicino · post pronti». Monteverde 2 mandato a parte alle 07:20 (`Perche_post_Monteverde_02.zip`, con l'elenco aggiornato). Le cartelle successive si mandano una per una o in un nuovo zip.
 - **Taglio delle pause (6/12, Ostia 3):** tagliare al centro della pausa può mangiare la coda delle parole (Whisper dà la fine troppo presto): meglio lasciare almeno 0,3 s dopo la fine della parola e 0,14 s prima della successiva.
+
+
+## Revisione e correzioni (13/12)
+
+- Revisione indipendente del 7/12 (tre revisori, voti in `revisione/voti-*.json`, sintesi nel documento di progetto `claude/rubrica-perche-revisione.md`). Richiesta di Riccardo del 13/12 alle 22:05: «fai le correzioni necessarie così poi possono caricarli».
+- **Voce:** la generazione Gemini è stata bloccata dalla modalità automatica, quindi nessuna voce nuova. Correzioni col montaggio (`strumenti/monta_voce.py`, originali in `puntate/<ep>/scartate/voce-pre-revisione.mp3`): Monteverde 1 e Prati 3 senza la frase «Torniamo al…» con l'anno sbagliato; Centocelle 2 senza «Qui si costruisce l'aerto» e con la chiusura di Centocelle 3; Prati 2 con «conoscono in pochi» preso da Prati 1. Tutte ricontrollate con Whisper.
+- **Scene:** Centocelle 1 (fonti, data in alto), Centocelle 3 (date «previste»), Montesacro 2 («PERCORSO ATLETICO», niente «2013»), Ostia 2 («DA LÌ IL NOME»), Ostia 3 («CONSIDERATA…», lapide dalla necropoli), Monteverde 2 («1930»), Garbatella 1 (apertura e anni), Garbatella 2 («MOBILIFICIO PROIETTI»), Prati 3 («TORNERÀ», «2024», «Vaticano» in verticale).
+- **Tutte e 18:** durata = voce + 1,4 s, rifatte con `strumenti/render-tutti.sh` (riprende da dove si ferma; i video vecchi in `scartate/video-pre-revisione.mp4`), poi `strumenti/finitura.py` (volume a −15,5 LUFS, picco sotto −1 dB, copertina al fotogramma della domanda completa, `reel.mp4` nella cartella-post).
+- **Didascalie** aggiornate (balneari, esiti del monitoraggio, Comune sugli ex Mercati, ottavo cancello, date di Prati 3, datazione della sinagoga, domande per i commenti) e cartella-post nuova per Centocelle 1. Nessuna spesa.

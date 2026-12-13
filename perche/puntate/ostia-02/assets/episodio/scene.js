@@ -238,7 +238,7 @@
     o += '<rect y="430" width="' + CW + '" height="470" fill="' + C.card + '" opacity=".97"/><line x1="0" y1="430" x2="' + CW + '" y2="430" stroke="' + C.ink + '" stroke-width="5"/>';
     o += popG(t, A.risp - 0.05, 490, 545, QN.marchio(0, 0, 100, { anchor: "middle", maxW: 880 }), 0.35);
     o += popG(t, A.rete2 - 0.3, 490, 650, T(0, 0, "prima la rete tagliata", { f: "Ser", size: 64, fill: "#6E5940", anchor: "middle" }), 0.35);
-    o += popG(t, A.cancelli2 - 0.3, 490, 752, T(0, 0, "POI I CANCELLI", { size: 72, anchor: "middle", ls: 2 }), 0.35);
+    o += popG(t, A.cancelli2 - 0.3, 490, 752, T(0, 0, "I CANCELLI: DA LÌ IL NOME", { size: 62, anchor: "middle", ls: 1 }), 0.35);
     o += popG(t, A.entrare - 0.25, 490, 850, T(0, 0, "per far entrare tutti", { f: "Ser", size: 64, fill: C.q, anchor: "middle" }), 0.35);
     return o;
   };

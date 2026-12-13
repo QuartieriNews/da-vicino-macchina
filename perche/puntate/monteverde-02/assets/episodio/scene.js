@@ -10,7 +10,8 @@
 
   QN.periodo = function (t) {
     if (t >= A.torniamo && t < A.morte) return { testo: "1902", colore: C.qd };
-    if (t >= A.morte && t < A.fino) return { testo: "1930", colore: C.qd };
+    if (t >= A.morte && t < A.dueanni - 0.2) return { testo: "1928", colore: C.qd };
+    if (t >= A.dueanni - 0.2 && t < A.fino) return { testo: "1930", colore: C.qd };
     return { testo: "OGGI", colore: C.tree2 };
   };
 
@@ -163,7 +164,7 @@
   QN.scene.dono = function (t) {
     var o = QN.sfondoEpoca(t);
     var m = popT(t, A.morte - 0.25, 0.4), mf = 1 - P(t, A.regala - 0.4, 0.35);
-    if (m.o > 0 && mf > 0) o += '<g opacity="' + m.o * mf + '" transform="translate(490,420) scale(' + m.s + ')"><rect x="-220" y="-110" width="440" height="200" rx="24" fill="' + C.card + '" stroke="' + C.ink + '" stroke-width="6"/>' + T(0, 40, "1928", { size: 150, anchor: "middle", fill: "#6E5940", ls: 6 }) + '</g>';
+    if (m.o > 0 && mf > 0) o += '<g opacity="' + m.o * mf + '" transform="translate(490,420) scale(' + m.s + ')"><rect x="-220" y="-110" width="440" height="200" rx="24" fill="' + C.card + '" stroke="' + C.ink + '" stroke-width="6"/>' + T(0, 40, (t >= A.dueanni - 0.2 ? "1930" : "1928"), { size: 150, anchor: "middle", fill: "#6E5940", ls: 6 }) + '</g>';
     var g = popT(t, A.regala - 0.3, 0.45), gf = 1 - P(t, A.parco - 0.5, 0.4);
     if (g.o > 0 && gf > 0) {
       var D = '<rect x="-200" y="-150" width="400" height="300" rx="10" fill="#FFFDF7" stroke="' + C.ink + '" stroke-width="5"/>' + T(0, -86, "LA VILLA", { size: 50, anchor: "middle", fill: C.ink, ls: 3 }) + T(0, -36, "allo Stato", { f: "Ser", size: 48, anchor: "middle", fill: C.qd });

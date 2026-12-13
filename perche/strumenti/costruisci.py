@@ -321,6 +321,17 @@ def main():
         vol = float(au.get("volume_musica", 0.42))
         print("calcolo la curva della musica sotto la voce…")
         curva = curva_musica(voce, os.path.join(P, au["musica"]), vel, vol, durata)
+        # "abbassa_musica": [[da, a, fattore], ...] abbassa ancora la musica dove una parola si capisce male
+        for da, a_, f in au.get("abbassa_musica", []):
+            def gi(t, c=curva):
+                for (t0, g0), (t1, g1) in zip(c, c[1:]):
+                    if t0 <= t <= t1:
+                        return g0 + (g1 - g0) * (t - t0) / max(t1 - t0, 1e-6)
+                return c[-1][1]
+            fuori = [(t, g) for t, g in curva if t < da - 0.2 or t > a_ + 0.2]
+            dentro = [(t, g * f) for t, g in curva if da <= t <= a_]
+            bordi = [(da - 0.2, gi(da - 0.2)), (da, gi(da) * f), (a_, gi(a_) * f), (a_ + 0.2, gi(a_ + 0.2))]
+            curva = sorted(fuori + dentro + bordi)
         mm = guad * fattore_mono(os.path.join(P, au["musica"]))
         auto = {"version": 1, "lanes": [{"target": "volume", "points": [{"t": t, "v": round(vol * mm * g, 4)} for t, g in curva]}]}
         righe.append(f'''      <audio

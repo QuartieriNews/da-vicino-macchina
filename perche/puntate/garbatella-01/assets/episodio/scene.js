@@ -11,8 +11,8 @@
 
   QN.periodo = function (t) {
     if (t >= A.torniamo && t < A.torre2) return { testo: "1944", colore: C.qd };
-    if (t >= A.torre2 && t < A.poi) return { testo: "1944–2000", colore: C.qd };
-    if (t >= A.poi && t < A.risp) return { testo: "2020", colore: C.qd };
+    if (t >= A.torre2 && t < A.anno2020 - 0.3) return { testo: "1944–2000", colore: C.qd };
+    if (t >= A.anno2020 - 0.3 && t < A.risp) return { testo: "2020", colore: C.qd };
     return { testo: "OGGI", colore: C.tree2 };
   };
 
@@ -84,7 +84,7 @@
       '<rect width="900" height="' + th + '" rx="26" fill="' + C.card + '" stroke="' + C.ink + '" stroke-width="5" opacity="' + l1.o + '"/>' +
       G(T(36, 92, "PERCHÉ L'OROLOGIO", { size: 74 }), "", l1.o) +
       G(T(36, 180, "DELL'ALBERGO ROSSO", { size: 74 }), "", l2.o) +
-      G(T(36, 280, 'è fermo sulle 11:25<tspan fill="' + C.acc + '">?</tspan>', { f: "Ser", size: 90, fill: C.q }), "", l3.o) + "</g>";
+      G(T(36, 280, 'segnava le 11:25<tspan fill="' + C.acc + '">?</tspan>', { f: "Ser", size: 90, fill: C.q }), "", l3.o) + "</g>";
     return o;
   };
 
