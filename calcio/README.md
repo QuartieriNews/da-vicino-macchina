@@ -102,6 +102,14 @@ Il campionato e il girone di ogni partita si riconoscono dalle due squadre (scar
 gli stemmi). I comunicati non hanno classifiche: senza scarichi LND recenti le schede escono senza posizione
 («IN CASA») e il motivo viene dalle regole senza classifica. Per «La schedina» i risultati ufficiali escono nei
 comunicati del giovedì (Prima, Seconda, giovanili regionali; Eccellenza e Promozione il martedì o mercoledì).
+`cu_risultati.py` li legge (tabelle «RISULTATI UFFICIALI GARE DEL …» a due colonne e quelle del calcio a 5) e li scrive
+come partite giocate (resultState 4); provato sul weekend 27-30/11: 802 risultati su 805 uguali a quelli LND.
+
+```bash
+python3 cu_risultati.py --dal 2026-12-11 --al 2026-12-14 --storico <cartella degli scarichi LND vecchi>
+python3 quartieri_dati.py --martedi 2026-12-11
+python3 lotto_calcio.py --solo martedi && bash render_lotto.sh martedi
+```
 
 ## Ogni tanto
 
@@ -121,6 +129,7 @@ comunicati del giovedì (Prima, Seconda, giovanili regionali; Eccellenza e Promo
 | `lnd_scarica.py` | scarico da gare.lnd.it (giornate nella finestra, classifiche, calendario) |
 | `lnd_browser.js`, `lnd_importa.py` | scarico dal Chrome di Riccardo (solo se la LND lo permette) |
 | `cu_programma.py` | piano B: partite del weekend dai programmi gare ufficiali (comunicati) |
+| `cu_risultati.py` | piano B: risultati ufficiali dai comunicati |
 | `lnd.py` | lettura degli scarichi, nomi LND, municipio del campo |
 | `nomi.py` | nomi leggibili, etichette delle categorie |
 | `geocodifica.py` | campi nuovi in `dati/geocache.json` (OpenStreetMap, ODbL) |

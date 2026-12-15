@@ -42,7 +42,7 @@ def scarica(url, dest=None):
     return r.stdout
 
 
-def elenco(pub_dal, pub_al):
+def elenco(pub_dal, pub_al, filtro=r'programma|variazion|recuper'):
     out = []
     for dep, sub in SEZIONI:
         for page in range(1, 10):
@@ -52,7 +52,7 @@ def elenco(pub_dal, pub_al):
             if not m:
                 break
             c = json.loads(m.group(1))['props']['communications']
-            out += [x for x in c['data'] if re.search(r'programma|variazion|recuper', x['summary'] or '', re.I)]
+            out += [x for x in c['data'] if re.search(filtro, x['summary'] or '', re.I)]
             if page >= c['meta']['last_page']:
                 break
     return out
@@ -129,20 +129,9 @@ def indirizzo_lnd(ind, citta):
     return f'{ind}, {base}'
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--dal', required=True)
-    ap.add_argument('--al', required=True)
-    ap.add_argument('--pubblicati-dal', help='primo giorno di pubblicazione dei comunicati da guardare (default: 12 giorni prima)')
-    ap.add_argument('--storico', default=config.LND, help='cartella degli scarichi LND precedenti (gironi e stemmi)')
-    a = ap.parse_args()
-    pub_dal = a.pubblicati_dal or (config.data(a.dal) - dt.timedelta(12)).isoformat()
-    pub_al = dt.date.today().isoformat()
-    lavoro = os.path.join(config.LAVORO, 'comunicati')
-    os.makedirs(lavoro, exist_ok=True)
-
-    # gironi e stemmi noti dagli scarichi LND precedenti
-    vecchie, _, _ = lnd.carica(a.storico)
+def contesto(storico):
+    """Gironi noti dagli scarichi LND precedenti: chiave(nome), dove(riga) -> (campionato, girone), stemmi, nomi."""
+    vecchie, _, _ = lnd.carica(storico)
     can = lnd.canonico(lnd.pulisci(lnd.squadra(m.get(s))[0]) for m in vecchie for s in ('home', 'away') if m.get(s))
     chiave = lambda n: (lambda k: (can.get(k, k), lnd.squadra(n)[1]))(lnd.pulisci(lnd.squadra(n)[0]))
     gironi = collections.defaultdict(set)
@@ -166,6 +155,23 @@ def main():
             parole = set(re.findall(r'[A-Z0-9]{2,}', r['sezione'].upper())) - {'CAMPIONATO', 'REG', 'PROV', 'RM'}
             cand.sort(key=lambda g: -len(parole & set(re.findall(r'[A-Z0-9]{2,}', nomi[g].upper()))))
         return cand[0] if cand else None
+
+    return chiave, dove, stemma, nomi
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--dal', required=True)
+    ap.add_argument('--al', required=True)
+    ap.add_argument('--pubblicati-dal', help='primo giorno di pubblicazione dei comunicati da guardare (default: 12 giorni prima)')
+    ap.add_argument('--storico', default=config.LND, help='cartella degli scarichi LND precedenti (gironi e stemmi)')
+    a = ap.parse_args()
+    pub_dal = a.pubblicati_dal or (config.data(a.dal) - dt.timedelta(12)).isoformat()
+    pub_al = dt.date.today().isoformat()
+    lavoro = os.path.join(config.LAVORO, 'comunicati')
+    os.makedirs(lavoro, exist_ok=True)
+
+    chiave, dove, stemma, nomi = contesto(a.storico)
 
     comunicati = sorted(elenco(pub_dal, pub_al), key=lambda x: (x['publication_date'], x['id']))
     partite, senza, fonti = {}, [], []
