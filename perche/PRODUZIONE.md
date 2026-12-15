@@ -102,3 +102,8 @@ Riportate il 6/12 alle 04:00 le righe di Monteverde 1, Garbatella 1 e Centocelle
 - **Scene:** Centocelle 1 (fonti, data in alto), Centocelle 3 (date «previste»), Montesacro 2 («PERCORSO ATLETICO», niente «2013»), Ostia 2 («DA LÌ IL NOME»), Ostia 3 («CONSIDERATA…», lapide dalla necropoli), Monteverde 2 («1930»), Garbatella 1 (apertura e anni), Garbatella 2 («MOBILIFICIO PROIETTI»), Prati 3 («TORNERÀ», «2024», «Vaticano» in verticale).
 - **Tutte e 18:** durata = voce + 1,4 s, rifatte con `strumenti/render-tutti.sh` (riprende da dove si ferma; i video vecchi in `scartate/video-pre-revisione.mp4`), poi `strumenti/finitura.py` (volume a −15,5 LUFS, picco sotto −1 dB, copertina al fotogramma della domanda completa, `reel.mp4` nella cartella-post).
 - **Didascalie** aggiornate (balneari, esiti del monitoraggio, Comune sugli ex Mercati, ottavo cancello, date di Prati 3, datazione della sinagoga, domande per i commenti) e cartella-post nuova per Centocelle 1. Nessuna spesa.
+
+## Frasi rifatte (15/12)
+
+- Via libera di Riccardo (15/12, 17:04). 5 frasi generate a parte con `strumenti/voce.py` (cartelle temporanee con il solo testo della frase), pause oltre 0,4 s accorciate, velocità +15% (Umbriel) e +12% (Garbatella 1, più lenta sulla data) per stare al passo della voce intorno, poi messe al posto della frase vecchia nella voce già corretta (copia in `scartate/voce-pre-frasi.mp3`). Testo, ancore, durata (voce + 1,4 s) aggiornati; Garbatella 1 con `abbassa_musica` sulla nuova posizione della data.
+- Rifatti i 5 video, finitura come il 13/12, consegnati in `Perche_frasi_rifatte_15dic.zip`. Spesa: circa 0,02 € (registrata).

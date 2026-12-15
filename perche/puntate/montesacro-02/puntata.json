@@ -3,7 +3,7 @@
   "seguito": "senza tram",
   "quartiere": "Montesacro",
   "titolo": "Perché a Montesacro, sul Viadotto dei Presidenti, il tram non è mai passato?",
-  "durata": 74.9,
+  "durata": 75.1,
   "audio": {
     "voce": "assets/audio/voce.mp3",
     "musica": "assets/audio/musica.mp3",
@@ -55,7 +55,7 @@
       "dopo": "fino"
     },
     "pedonale": "pedonale",
-    "atletica": "atletica",
+    "atletica": "atletico",
     "etram": {
       "parola": "tram",
       "dopo": "atletica"
