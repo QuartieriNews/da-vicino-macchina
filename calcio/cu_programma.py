@@ -149,6 +149,8 @@ def contesto(storico):
     def dove(r):
         h, w = chiave(r['home']), chiave(r['away'])
         cand = [g for g, sq in gironi.items() if h in sq and w in sq]
+        if r.get('codice'):   # il comunicato dice il campionato (calcio a 5): niente scambi con un altro campionato
+            cand = [g for g in cand if g[0] == r['codice']]
         if len(cand) > 1:
             cand = [g for g in cand if g[1] == r['girone']] or cand
         if len(cand) > 1:

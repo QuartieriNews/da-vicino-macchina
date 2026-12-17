@@ -20,7 +20,7 @@ import re
 import config
 from cu_programma import contesto, elenco, testo
 
-RIS = r'(\d{1,2}\s?[-–]\s?\d{1,2}|N\.D\.I\.C\.|PR\.RIC\.|V\.D\.G\.S\.|N\.P\.|RINV\.?|SOSP\.?)'
+RIS = r'(\d{1,2}\s?[-–]\s?\d{1,2}|N\.D\.I\.C\.|PR\.RIC\.|V\.D\.G\.S\.|N\.P\.|RINV\.?|SOSP\.?|-\s{2,}U\b)'   # «-   U»: gara sospesa, risultato da definire
 DATA = re.compile(r'GARE DEL\s+(\d{1,2})/(\d{1,2})/(\d{4})')
 
 
@@ -35,6 +35,7 @@ def dividi(lato):
         return None
     _, i, j = max(trattini, key=lambda t: (t[0], t[1]))
     casa, ospite = re.sub(r'^\(\d+\)\s*', '', corpo[:i].strip()), corpo[j:].strip()   # «(1)» = nota a piè di pagina
+    casa, ospite = casa.lstrip('*').strip(), ospite.lstrip('*').strip()                 # «*SQUADRA»: nota del comunicato
     return (casa, ospite, ris) if casa and ospite else None
 
 
@@ -43,9 +44,13 @@ C5 = re.compile(r'^\s*(?:(\d{1,2})/(\d{1,2})/(\d{2})\s+\d+/[AR]\s+)?(\S.*?)\s{2,
 
 
 def righe_risultati(t):
-    sezione, data, gironi, data_c5, girone_c5 = '', None, ['', ''], None, ''
+    sezione, data, gironi, data_c5, girone_c5, codice_c5 = '', None, ['', ''], None, '', None
     for l in t.split('\n'):
         s = l.strip()
+        cc = re.match(r'^\s*CAMPIONATO:\s*(\S+)\s+(.*\S)', l)      # calcio a 5: «CAMPIONATO: E5 C5 MASC SERIE "C1"»
+        if cc:
+            codice_c5, sezione = cc.group(1), cc.group(2)
+            continue
         gc = re.match(r'^\s*GIRONE:\s*(\S+)', l)
         if gc:
             girone_c5 = gc.group(1)
@@ -56,8 +61,8 @@ def righe_risultati(t):
             if c.group(1):
                 data_c5 = f'{2000 + int(c.group(3))}-{int(c.group(2)):02d}-{int(c.group(1)):02d}'
             if data_c5:
-                yield dict(sezione=sezione, girone=girone_c5, data=data_c5, home=c.group(4).strip(), away=c.group(5).strip(),
-                           ris=re.sub(r'\s+', '', c.group(6)))
+                yield dict(sezione=sezione, girone=girone_c5, data=data_c5, home=c.group(4).lstrip('*').strip(), away=c.group(5).lstrip('*').strip(),
+                           ris=re.sub(r'\s+', '', c.group(6)), codice=codice_c5)
             continue
         d = DATA.search(l)
         if d:
