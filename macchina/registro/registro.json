@@ -1100,6 +1100,52 @@
    "reel": 8.0
   }
  },
+ "chi-era-centocelle-7": {
+  "account": "centocelle",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-centocelle-7/chi-era-centocelle-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-centocelle-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "centocelle--chi-era--via-di-acqua-bullicante",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:34:24+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:34:24+00:00"
+   }
+  ],
+  "titolo": "Centocelle 7 - Via di Acqua Bullicante"
+ },
  "chi-era-cinecitta-1": {
   "account": "cinecitta",
   "file": {
@@ -1848,6 +1894,52 @@
    "reel": 8.0
   }
  },
+ "chi-era-garbatella-7": {
+  "account": "garbatella",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-garbatella-7/chi-era-garbatella-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-garbatella-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "garbatella--chi-era--via-giovannipoli",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:34:09+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:34:09+00:00"
+   }
+  ],
+  "titolo": "Garbatella 7 - Via Giovannipoli"
+ },
  "chi-era-marconi-1": {
   "account": "marconi",
   "confermato_il": "2026-11-23T10:28:18.865Z",
@@ -2572,6 +2664,52 @@
    "contenuto": 5.5,
    "reel": 8.0
   }
+ },
+ "chi-era-montesacro-7": {
+  "account": "montesacro",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-montesacro-7/chi-era-montesacro-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-montesacro-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "montesacro--chi-era--via-villa-di-faonte",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:34:55+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:34:55+00:00"
+   }
+  ],
+  "titolo": "Montesacro 7 - Via Villa di Faonte"
  },
  "chi-era-monteverde-1": {
   "account": "monteverde",
@@ -3382,6 +3520,52 @@
    "reel": 7.0
   }
  },
+ "chi-era-ostia-7": {
+  "account": "ostia",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-ostia-7/chi-era-ostia-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-ostia-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "ostia--chi-era--piazza-cesario-console",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:34:39+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:34:39+00:00"
+   }
+  ],
+  "titolo": "Ostia 7 - Piazza Cesario Console"
+ },
  "chi-era-pietralata-1": {
   "account": "pietralata",
   "file": {
@@ -4144,6 +4328,98 @@
    "contenuto": 6.5,
    "reel": 7.0
   }
+ },
+ "chi-era-prati-7": {
+  "account": "prati",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-7/chi-era-prati-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-prati-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "prati--chi-era--viale-delle-milizie",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:33:37+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:33:37+00:00"
+   }
+  ],
+  "titolo": "Prati 7 - Viale delle Milizie"
+ },
+ "chi-era-prati-8": {
+  "account": "prati",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-8/chi-era-prati-8.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-prati-8",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "prati--chi-era--piazza-dei-tribunali",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:33:52+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:33:52+00:00"
+   }
+  ],
+  "titolo": "Prati 8 - Piazza dei Tribunali"
  },
  "chi-era-primavalle-1": {
   "account": "primavalle",

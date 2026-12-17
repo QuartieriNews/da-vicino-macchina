@@ -7,7 +7,7 @@
   "kind": "Via",
   "name": "di Acqua Bullicante"
  },
- "narration": "A Centocelle c'è una via con un nome che ribolle. È via di Acqua Bullicante. Ma che cosa vuol dire? Bullicante significa che ribolle: il nome ricorda antiche risalite di acqua e gas di origine vulcanica, e la tenuta di Acqua Bollicante stava proprio qui vicino. Nel 1992, all'ex SNIA Viscosa sulla Prenestina, le ruspe scavavano per un centro commerciale con i parcheggi sotterranei. A circa dieci metri trovarono una falda d'acqua che viene dal vulcano dei Colli Albani. Lo scavo si riempì, e provando a pompare l'acqua nelle fogne si allagò largo Preneste. Da allora lì c'è un lago di circa diecimila metri quadrati. E tu, lo sapevi che il lago dell'ex SNIA è nato da un'acqua che il nome della via ricordava già?",
+ "narration": "Al Pigneto c'è una via con un nome che ribolle. È via di Acqua Bullicante. Ma che cosa vuol dire? Bullicante significa che ribolle: il nome ricorda antiche risalite di acqua e gas di origine vulcanica, e la tenuta di Acqua Bollicante stava proprio qui vicino. Nel 1992, all'ex SNIA Viscosa sulla Prenestina, le ruspe scavavano per un centro commerciale con i parcheggi sotterranei. A circa dieci metri trovarono una falda d'acqua che viene dal vulcano dei Colli Albani. Lo scavo si riempì, e provando a pompare l'acqua nelle fogne si allagò largo Preneste. Da allora lì c'è un lago di circa diecimila metri quadrati. E tu, lo sapevi che il lago dell'ex SNIA è nato da un'acqua che il nome della via ricordava già?",
  "music": "/home/claude/davicino/music/otto_3.mp3",
  "fonti": "Significato di «bullicante», risalite di acqua e gas vulcanici, tenuta Acqua Bollicante, scavi del 1992 all'ex SNIA Viscosa, falda a circa 10 metri dei depositi dei Colli Albani, allagamento di largo Preneste, lago di circa 10.000 metri quadrati: studio geologico sull'ex SNIA (FIDAF), AGI. Scheda «Soggetti da vicino» centocelle--chi-era--via-di-acqua-bullicante (verifica: confermato).",
  "question_cue": "@Ma che cosa vuol dire?",
@@ -19,7 +19,7 @@
    1.08
   ],
   "dark": 0.35,
-  "zone": "Centocelle",
+  "zone": "Pigneto",
   "text": [
    "L'acqua che ribolle",
    "e il lago nato da uno scavo"
@@ -30,7 +30,7 @@
    "type": "plaque",
    "cue": "@È via di Acqua Bullicante",
    "file": "/home/claude/davicino/data/maps/centocelle_7.png",
-   "zone": "Centocelle · Municipio V",
+   "zone": "Pigneto · Municipio V",
    "credit": "© OpenStreetMap"
   },
   {
