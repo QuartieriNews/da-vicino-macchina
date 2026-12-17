@@ -34,7 +34,7 @@ NOMI2 = {'ATL. Play Selva Candida': 'Atletico Play Selva Candida', 'Castel S.ELI
          'La Pisana Calcioa 5': 'La Pisana Calcio a 5', 'La Sbofarda Fc': 'La Sbofarda FC', 'Magnitudo Fccg': 'Magnitudo FCCG', 'Mysp': 'MYSP',
          'O.I.R': 'OIR', 'Pol.atletico Diritti': 'Polisportiva Atletico Diritti', 'REAL100CELLE': 'Real100celle', 'Rome City Ssd a R. L': 'Rome City',
          'Spes Mundial F.C': 'Spes Mundial FC', 'Vis Bracciano F.C': 'Vis Bracciano FC', 'Virtus Santa Maria a': 'Virtus Santa Maria',
-         'Fiumicino S.C. 1926': 'Fiumicino SC 1926', 'Accademy Giovannicastello': 'Accademy Giovanni Castello', 'R. Morandi': 'R. Morandi'}
+         'Fiumicino S.C. 1926': 'Fiumicino SC 1926', 'Ac Fregene': 'AC Fregene', 'Accademy Giovannicastello': 'Accademy Giovanni Castello', 'R. Morandi': 'R. Morandi'}
 
 
 def bello(n):
