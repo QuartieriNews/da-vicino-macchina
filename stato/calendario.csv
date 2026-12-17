@@ -1,0 +1,427 @@
+data,giorno,pagina,posto,ora,rubrica_prevista,stato,id,rubrica,titolo,nota
+2026-12-01,mar,prati,principale,18:30,Chi era?,uscito,chi-era-prati-3-carosello,Chi era?,"Chi era? Via Crescenzio, quartiere Prati",programmato a mano
+2026-12-01,mar,ostia,principale,18:35,Chi era?,uscito,chi-era-ostia-3-carosello,Chi era?,"Chi era? Viale Paolo Orlando, Ostia",programmato a mano
+2026-12-01,mar,monteverde,principale,18:40,Chi era?,uscito,chi-era-monteverde-3-carosello,Chi era?,"Chi era? Via Camillo de Lellis, Monteverde",programmato a mano
+2026-12-01,mar,garbatella,principale,18:45,Chi era?,uscito,chi-era-garbatella-4-carosello,Chi era?,"Chi era? Largo Alvaro Amici, Garbatella",programmato a mano
+2026-12-01,mar,centocelle,principale,18:50,Chi era?,uscito,chi-era-centocelle-3-carosello,Chi era?,"Chi era? Via dei Gordiani, Centocelle",programmato a mano
+2026-12-01,mar,montesacro,principale,18:55,Chi era?,uscito,chi-era-montesacro-3-carosello,Chi era?,"Chi era? Via di Sacco Pastore, Montesacro",programmato a mano
+2026-12-02,mer,prati,principale,18:30,Dipinto qui,uscito,dipinto-qui-prati-ponte-regina-margherita,Dipinto qui,Ponte Regina Margherita,programmato a mano
+2026-12-02,mer,ostia,principale,18:35,Dipinto qui,uscito,dipinto-qui-ostia-regina-pacis,Dipinto qui,Regina Pacis,programmato a mano
+2026-12-02,mer,monteverde,principale,18:40,Dipinto qui,uscito,dipinto-qui-monteverde-fontana-acqua-paola,Dipinto qui,Fontana Acqua Paola,programmato a mano
+2026-12-02,mer,garbatella,principale,18:45,Dipinto qui,uscito,dipinto-qui-garbatella-fontana-della-carlotta,Dipinto qui,Fontana Della Carlotta,programmato a mano
+2026-12-02,mer,centocelle,principale,18:50,Dipinto qui,uscito,dipinto-qui-centocelle-acquedotto-alessandrino,Dipinto qui,Acquedotto Alessandrino,programmato a mano
+2026-12-02,mer,montesacro,principale,18:55,Dipinto qui,uscito,dipinto-qui-montesacro-ponte-nomentano,Dipinto qui,Ponte Nomentano,programmato a mano
+2026-12-03,gio,prati,principale,18:30,scorta (al posto di Il weekend),uscito,il-weekend-prati-2026-12-05-carosello,Il weekend,Il weekend del 5-6 dicembre,programmato a mano
+2026-12-03,gio,ostia,principale,18:35,scorta (al posto di Il weekend),uscito,il-weekend-ostia-2026-12-05-carosello,Il weekend,Il weekend del 5-6 dicembre,programmato a mano
+2026-12-03,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),uscito,il-weekend-monteverde-2026-12-05-carosello,Il weekend,Il weekend del 5-6 dicembre,programmato a mano
+2026-12-03,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),uscito,il-weekend-garbatella-2026-12-05-carosello,Il weekend,Il weekend del 5-6 dicembre,programmato a mano
+2026-12-03,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),uscito,il-weekend-centocelle-2026-12-05-carosello,Il weekend,Il weekend del 5-6 dicembre,programmato a mano
+2026-12-03,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),uscito,quiz-quizzone-montesacro-1-carosello,Il Quizzone,"In una cava sull'Aniene, a Saccopastore, salta fuori un cranio antichissimo. Di …",programmato a mano
+2026-12-04,ven,prati,principale,18:30,I VIP del quartiere,uscito,chi-era-prati-5,Chi era?,Prati 5 - Via Federico Cesi,programmato a mano
+2026-12-04,ven,ostia,principale,18:35,I VIP del quartiere,uscito,vip-ostia-matteo-miceli,I VIP del quartiere,Matteo Miceli,programmato a mano
+2026-12-04,ven,monteverde,principale,18:40,I VIP del quartiere,uscito,dipinto-qui-monteverde-porta-san-pancrazio,Dipinto qui,Porta San Pancrazio,programmato a mano
+2026-12-04,ven,garbatella,principale,18:45,I VIP del quartiere,uscito,dipinto-qui-garbatella-piazza-sant-eurosia,Dipinto qui,Piazza Sant Eurosia,programmato a mano
+2026-12-04,ven,centocelle,principale,18:50,I VIP del quartiere,uscito,vip-centocelle-tazio-secchiaroli,I VIP del quartiere,Tazio Secchiaroli,programmato a mano
+2026-12-04,ven,montesacro,principale,18:55,I VIP del quartiere,uscito,vip-montesacro-giorgio-bassani,I VIP del quartiere,Giorgio Bassani,programmato a mano
+2026-12-05,sab,prati,principale,18:30,Una è falsa,uscito,quiz-una-e-falsa-prati-2,Una è falsa,"Della Valle e i gatti d'Angora · Prati, dagli orti dei frati · Il Mamiani, del 1…",
+2026-12-05,sab,ostia,principale,18:35,Una è falsa,uscito,quiz-una-e-falsa-ostia-2,Una è falsa,"Santa Monica, morta a Ostia · Il castello del futuro Giulio II · La Roma-Lido, d…",
+2026-12-05,sab,monteverde,principale,18:40,Una è falsa,uscito,quiz-una-e-falsa-monteverde-3,Una è falsa,"Villa Sciarra, i pavoni bianchi · Forlanini e il bacillo · La stazione che si è …",
+2026-12-05,sab,garbatella,principale,18:45,Una è falsa,uscito,quiz-una-e-falsa-garbatella-1,Una è falsa,"Case per i lavoratori del porto · La prima pietra di Mussolini · Palladium, 1927…",
+2026-12-05,sab,centocelle,principale,18:50,Una è falsa,uscito,quiz-una-e-falsa-centocelle-2-carosello,Una è falsa,"Perfino via delle Mandragore · Via di Centocelle, la via principale · Accattone …",
+2026-12-05,sab,montesacro,principale,18:55,Una è falsa,uscito,quiz-una-e-falsa-montesacro-3,Una è falsa,"Il Tufello, dal tufillo · Piazza Talenti, per il costruttore · Talenti, le pecor…",
+2026-12-06,dom,prati,principale,18:30,Scritto qui,uscito,chi-era-prati-2,Chi era?,Prati 2 - Via Pietro della Valle,programmato a mano
+2026-12-06,dom,ostia,principale,18:35,Scritto qui,uscito,scritto-qui-ostia-05-la-meta-di-sophia,Scritto qui,La meta di sophia,programmato a mano
+2026-12-06,dom,monteverde,principale,18:40,Scritto qui,uscito,scritto-qui-monteverde-05-roma-zola,Scritto qui,Roma zola,programmato a mano
+2026-12-06,dom,garbatella,principale,18:45,Scritto qui,uscito,dipinto-qui-garbatella-san-paolo-fuori-le-mura,Dipinto qui,San Paolo Fuori Le Mura,programmato a mano
+2026-12-06,dom,centocelle,principale,18:50,Scritto qui,uscito,scritto-qui-centocelle-01-teorema-incompletezza,Scritto qui,Teorema incompletezza,programmato a mano
+2026-12-06,dom,montesacro,principale,18:55,Scritto qui,uscito,scritto-qui-montesacro-04-fuga,Scritto qui,Fuga,programmato a mano
+2026-12-07,lun,prati,principale,18:30,Il Quizzone,uscito,quiz-quizzone-prati-4,Il Quizzone,4,
+2026-12-07,lun,ostia,principale,18:35,Il Quizzone,uscito,quiz-quizzone-ostia-1,Il Quizzone,Sul lungomare di Ostia si inaugura un simbolo della città. Quale?,
+2026-12-07,lun,monteverde,principale,18:40,Il Quizzone,uscito,quiz-quizzone-monteverde-1,Il Quizzone,Villa Pamphilj viene tagliata in due. Da cosa?,
+2026-12-07,lun,garbatella,principale,18:45,Il Quizzone,uscito,quiz-quizzone-garbatella-4,Il Quizzone,4,
+2026-12-07,lun,centocelle,principale,18:50,Il Quizzone,uscito,quiz-quizzone-centocelle-1,Il Quizzone,Un pioniere del volo arriva a Centocelle con il suo aereo. Chi è?,
+2026-12-07,lun,montesacro,principale,18:55,Il Quizzone,uscito,quiz-quizzone-montesacro-3,Il Quizzone,In piazza Sempione apre la chiesa dei Santi Angeli Custodi. Il nome ricorda una …,
+2026-12-08,mar,prati,principale,18:30,Chi era?,uscito,chi-era-prati-6,Chi era?,Prati 6 - Via Muzio Clementi,
+2026-12-08,mar,ostia,principale,18:35,Chi era?,uscito,chi-era-ostia-5,Chi era?,Ostia 5 - Piazza dei Ravennati,
+2026-12-08,mar,monteverde,principale,18:40,Chi era?,uscito,chi-era-monteverde-5,Chi era?,Monteverde 5 - Via di San Pancrazio,
+2026-12-08,mar,garbatella,principale,18:45,Chi era?,uscito,chi-era-garbatella-1,Chi era?,Garbatella 1 - Piazza Benedetto Brin,
+2026-12-08,mar,centocelle,principale,18:50,Chi era?,uscito,chi-era-centocelle-4,Chi era?,Centocelle 4 - Via di San Marcellino,
+2026-12-08,mar,montesacro,principale,18:55,Chi era?,uscito,chi-era-montesacro-4,Chi era?,03 montesacro 4 piazza pier carlo talenti,
+2026-12-09,mer,prati,principale,18:30,Dipinto qui,uscito,dipinto-qui-prati-palazzo-di-giustizia-carosello,Dipinto qui,"Palazzo di Giustizia, il «Palazzaccio», alla maniera di Seurat",
+2026-12-09,mer,ostia,principale,18:35,Dipinto qui,uscito,dipinto-qui-ostia-castello-di-giulio-ii,Dipinto qui,Castello Di Giulio Ii,
+2026-12-09,mer,monteverde,principale,18:40,Dipinto qui,uscito,dipinto-qui-monteverde-casino-del-bel-respiro,Dipinto qui,Casino Del Bel Respiro,
+2026-12-09,mer,garbatella,principale,18:45,Dipinto qui,uscito,dipinto-qui-garbatella-albergo-rosso,Dipinto qui,Albergo Rosso,
+2026-12-09,mer,centocelle,principale,18:50,Dipinto qui,uscito,dipinto-qui-centocelle-chiesa-dio-padre-misericordioso,Dipinto qui,Chiesa Dio Padre Misericordioso,
+2026-12-09,mer,montesacro,principale,18:55,Dipinto qui,uscito,dipinto-qui-montesacro-parco-delle-valli,Dipinto qui,Parco Delle Valli,
+2026-12-10,gio,prati,principale,18:30,scorta (al posto di Il weekend),uscito,il-weekend-prati-2026-12-12-reel,Il weekend,Il weekend nel quartiere Prati e dintorni: 12-13 dicembre,
+2026-12-10,gio,ostia,principale,18:35,scorta (al posto di Il weekend),uscito,quiz-quizzone-ostia-4,Il Quizzone,4,
+2026-12-10,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),uscito,il-weekend-monteverde-2026-12-12-reel,Il weekend,Il weekend a Monteverde e dintorni: 12-13 dicembre,
+2026-12-10,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),uscito,il-weekend-garbatella-2026-12-12-reel,Il weekend,Il weekend alla Garbatella e dintorni: 12-13 dicembre,
+2026-12-10,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),uscito,il-weekend-centocelle-2026-12-12-reel,Il weekend,Il weekend a Centocelle e dintorni: 12-13 dicembre,
+2026-12-10,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),uscito,il-weekend-montesacro-2026-12-12-reel,Il weekend,Il weekend a Montesacro: 12-13 dicembre,
+2026-12-11,ven,prati,principale,18:30,I VIP del quartiere,saltato,,,,il contenuto del Piano (vip-prati-marco-lombardo-radice) è nel pacco il sab 19/12
+2026-12-11,ven,ostia,principale,18:35,I VIP del quartiere,saltato,,,,il contenuto del Piano (vip-ostia-laura-adriani) è nel pacco il sab 19/12
+2026-12-11,ven,monteverde,principale,18:40,I VIP del quartiere,saltato,,,,il contenuto del Piano (vip-monteverde-carlo-emilio-gadda) è nel pacco il sab 19/12
+2026-12-11,ven,garbatella,principale,18:45,I VIP del quartiere,saltato,,,,il contenuto del Piano (chi-era-garbatella-5) è nel pacco il sab 19/12
+2026-12-11,ven,centocelle,principale,18:50,I VIP del quartiere,saltato,,,,il contenuto del Piano (vip-centocelle-pasquale-panella) è nel pacco il sab 19/12
+2026-12-11,ven,montesacro,principale,18:55,I VIP del quartiere,saltato,,,,il contenuto del Piano (vip-montesacro-ennio-flaiano) è nel pacco il sab 19/12
+2026-12-12,sab,prati,calcio,10:00,Tutti al campo,non_segnato,tutti-al-campo-prati-2026-12-12,Tutti al campo,"Tutti al campo · le partite in casa a Prati questo weekend, 12-13 dicembre.",
+2026-12-12,sab,prati,principale,18:30,Una è falsa,uscito,quiz-quizzone-prati-2,Il Quizzone,"In via Col di Lana, Della Vittoria, a due passi da Prati, un vecchio teatro dive…",
+2026-12-12,sab,ostia,calcio,10:05,Tutti al campo,non_segnato,tutti-al-campo-ostia-2026-12-12,Tutti al campo,"Tutti al campo · le partite in casa a Ostia questo weekend, 12-13 dicembre.",
+2026-12-12,sab,ostia,principale,18:35,Una è falsa,uscito,quiz-quizzone-ostia-2,Il Quizzone,"La nuova borgata sul mare cambia nome, per non confondersi con l'antica Ostia. Q…",
+2026-12-12,sab,monteverde,calcio,10:10,Tutti al campo,non_segnato,tutti-al-campo-monteverde-2026-12-12,Tutti al campo,"Tutti al campo · le partite in casa a Monteverde questo weekend, 12-13 dicembre.",
+2026-12-12,sab,monteverde,principale,18:40,Una è falsa,uscito,quiz-una-e-falsa-monteverde-2,Una è falsa,"Donna Olimpia, sorella del papa · Jenner e il vaccino · San Camillo, ex giocator…",
+2026-12-12,sab,garbatella,calcio,10:15,Tutti al campo,non_segnato,tutti-al-campo-garbatella-2026-12-12,Tutti al campo,"Tutti al campo · le partite in casa a Garbatella questo weekend, 12-13 dicembre.",
+2026-12-12,sab,garbatella,principale,18:45,Una è falsa,uscito,quiz-una-e-falsa-garbatella-2,Una è falsa,"Dalla «garbata ostella» · Alberghi Rosso, Bianco, Giallo, Beige · Le Sgarbatelle…",
+2026-12-12,sab,centocelle,calcio,10:20,Tutti al campo,non_segnato,tutti-al-campo-centocelle-2026-12-12,Tutti al campo,"Tutti al campo · le partite in casa a Centocelle questo weekend, 12-13 dicembre.",
+2026-12-12,sab,centocelle,principale,18:50,Una è falsa,uscito,quiz-una-e-falsa-centocelle-3,Una è falsa,"Panaroli e le piante del Colosseo · Tor Pignattara, dalle pignatte · Marcellino,…",
+2026-12-12,sab,montesacro,calcio,10:25,Tutti al campo,non_segnato,tutti-al-campo-montesacro-2026-12-12,Tutti al campo,"Tutti al campo · le partite in casa a Montesacro questo weekend, 12-13 dicembre.",
+2026-12-12,sab,montesacro,principale,18:55,Una è falsa,uscito,dipinto-qui-montesacro-santa-gemma-galgani,Dipinto qui,Santa Gemma Galgani,
+2026-12-13,dom,prati,principale,18:30,Scritto qui,uscito,dipinto-qui-prati-sacro-cuore-del-suffragio,Dipinto qui,Sacro Cuore Del Suffragio,
+2026-12-13,dom,ostia,principale,18:35,Scritto qui,uscito,scritto-qui-ostia-01-sulla-spiaggia-di-ostia,Scritto qui,Sulla spiaggia di ostia,
+2026-12-13,dom,monteverde,principale,18:40,Scritto qui,uscito,scritto-qui-monteverde-04-il-forlanini,Scritto qui,Il forlanini,
+2026-12-13,dom,garbatella,principale,18:45,Scritto qui,uscito,scritto-qui-garbatella-01-una-vita-violenta,Scritto qui,Una vita violenta,
+2026-12-13,dom,centocelle,principale,18:50,Scritto qui,uscito,scritto-qui-centocelle-02-delitto-sul-lago,Scritto qui,Delitto sul lago,
+2026-12-13,dom,montesacro,principale,18:55,Scritto qui,uscito,scritto-qui-montesacro-02-aracoeli,Scritto qui,Aracoeli,
+2026-12-14,lun,prati,principale,18:30,Una è falsa,uscito,vip-prati-altiero-spinelli,I VIP del quartiere,Altiero Spinelli,
+2026-12-14,lun,ostia,principale,18:35,Una è falsa,uscito,chi-era-ostia-2,Chi era?,Ostia 2 - Piazza Giuliano della Rovere,
+2026-12-14,lun,monteverde,principale,18:40,Una è falsa,uscito,chi-era-monteverde-4,Chi era?,Monteverde 4 - Via Francesco Daverio,
+2026-12-14,lun,garbatella,principale,18:45,Una è falsa,uscito,chi-era-garbatella-3,Chi era?,Garbatella 3 - Via di Sant'Adautto,
+2026-12-14,lun,centocelle,principale,18:50,Una è falsa,uscito,quiz-una-e-falsa-centocelle-1,Una è falsa,Forte dei papi contro i Saraceni · Il nome da una villa romana · Una scena della…,
+2026-12-14,lun,montesacro,principale,18:55,Una è falsa,uscito,quiz-quizzone-montesacro-2,Il Quizzone,"Vicino a Ponte Tazio, un grande regista gira alcune scene di un capolavoro. Qual…",
+2026-12-15,mar,prati,calcio,15:00,La schedina del quartiere,saltato,,La schedina del quartiere,,La schedina spostata a venerdì 18/12: quel giorno non è uscito niente
+2026-12-15,mar,ostia,calcio,15:05,La schedina del quartiere,saltato,,La schedina del quartiere,,La schedina spostata a venerdì 18/12: quel giorno non è uscito niente
+2026-12-15,mar,monteverde,calcio,15:10,La schedina del quartiere,saltato,,La schedina del quartiere,,La schedina spostata a venerdì 18/12: quel giorno non è uscito niente
+2026-12-15,mar,garbatella,calcio,15:15,La schedina del quartiere,saltato,,La schedina del quartiere,,La schedina spostata a venerdì 18/12: quel giorno non è uscito niente
+2026-12-15,mar,centocelle,calcio,15:20,La schedina del quartiere,saltato,,La schedina del quartiere,,La schedina spostata a venerdì 18/12: quel giorno non è uscito niente
+2026-12-15,mar,montesacro,calcio,15:25,La schedina del quartiere,saltato,,La schedina del quartiere,,La schedina spostata a venerdì 18/12: quel giorno non è uscito niente
+2026-12-16,mer,prati,principale,18:30,Perché…?,uscito,perche-prati-01,Perché…?,"Perché nel quartiere Prati, a due passi da San Pietro, le strade non guardano il…",
+2026-12-16,mer,ostia,principale,18:35,Perché…?,uscito,perche-ostia-01,Perché…?,"Perché a Ostia, quest'inverno, stanno smontando le cabine?",
+2026-12-16,mer,monteverde,principale,18:40,Perché…?,uscito,perche-monteverde-02,Perché…?,"Perché a Monteverde, dentro Villa Sciarra, c'è il biscione di Milano?",
+2026-12-16,mer,garbatella,principale,18:45,Perché…?,uscito,perche-garbatella-03,Perché…?,"Perché all'Ostiense, dentro gli ex Mercati Generali, era nata una palude?",
+2026-12-16,mer,centocelle,principale,18:50,Perché…?,uscito,perche-centocelle-03,Perché…?,"Perché a Centocelle il nuovo tram, sotto l'acquedotto, passerà senza fili?",
+2026-12-16,mer,montesacro,principale,18:55,Perché…?,uscito,perche-montesacro-01,Perché…?,Perché a Prati Fiscali possono abbattere platani che sembrano sani?,
+2026-12-17,gio,prati,principale,18:30,scorta (al posto di Il weekend),programmato,dipinto-qui-prati-ponte-cavour,Dipinto qui,Ponte Cavour,
+2026-12-17,gio,ostia,principale,18:35,scorta (al posto di Il weekend),programmato,scritto-qui-ostia-02-la-bambina-magica,Scritto qui,La bambina magica,
+2026-12-17,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),programmato,quiz-quizzone-monteverde-2,Il Quizzone,"Ogni giorno a mezzogiorno, dal Gianicolo, spara un cannone. Chi aveva voluto la …",
+2026-12-17,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),programmato,scritto-qui-garbatella-04-il-condominio-degli-amori-segreti,Scritto qui,Il condominio degli amori segreti,
+2026-12-17,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),programmato,chi-era-centocelle-2,Chi era?,Centocelle 2 - Via Domenico Panaroli,
+2026-12-17,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),programmato,scritto-qui-montesacro-05-il-piacere,Scritto qui,Il piacere,
+2026-12-18,ven,prati,calcio,18:30,Tutti al campo,programmato,tutti-al-campo-prati-2026-12-18,Tutti al campo,"Tutti al campo · le partite in casa a Prati questo weekend, 19-20 dicembre.",
+2026-12-18,ven,prati,calcio,15:00,La schedina del quartiere,in_produzione,,La schedina del quartiere,,"unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
+2026-12-18,ven,ostia,calcio,18:35,Tutti al campo,programmato,tutti-al-campo-ostia-2026-12-18,Tutti al campo,"Tutti al campo · le partite in casa a Ostia questo weekend, 19-20 dicembre.",
+2026-12-18,ven,ostia,calcio,15:05,La schedina del quartiere,in_produzione,,La schedina del quartiere,,"unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
+2026-12-18,ven,monteverde,calcio,18:40,Tutti al campo,programmato,tutti-al-campo-monteverde-2026-12-18,Tutti al campo,"Tutti al campo · le partite in casa a Monteverde questo weekend, 18-20 dicembre.",
+2026-12-18,ven,monteverde,calcio,15:10,La schedina del quartiere,in_produzione,,La schedina del quartiere,,"unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
+2026-12-18,ven,garbatella,calcio,18:45,Tutti al campo,programmato,tutti-al-campo-garbatella-2026-12-18,Tutti al campo,"Tutti al campo · le partite in casa a Garbatella questo weekend, 19-20 dicembre.",
+2026-12-18,ven,garbatella,calcio,15:15,La schedina del quartiere,in_produzione,,La schedina del quartiere,,"unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
+2026-12-18,ven,centocelle,calcio,18:50,Tutti al campo,programmato,tutti-al-campo-centocelle-2026-12-18,Tutti al campo,"Tutti al campo · le partite in casa a Centocelle questo weekend, 19-20 dicembre.",
+2026-12-18,ven,centocelle,calcio,15:20,La schedina del quartiere,in_produzione,,La schedina del quartiere,,"unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
+2026-12-18,ven,montesacro,calcio,18:55,Tutti al campo,programmato,tutti-al-campo-montesacro-2026-12-18,Tutti al campo,"Tutti al campo · le partite in casa a Montesacro questo weekend, 19-20 dicembre.",
+2026-12-18,ven,montesacro,calcio,15:25,La schedina del quartiere,in_produzione,,La schedina del quartiere,,"unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
+2026-12-19,sab,prati,principale,18:30,I VIP del quartiere,approvato,vip-prati-marco-lombardo-radice,I VIP del quartiere,Marco Lombardo Radice,
+2026-12-19,sab,ostia,principale,18:35,I VIP del quartiere,approvato,vip-ostia-laura-adriani,I VIP del quartiere,Laura Adriani,
+2026-12-19,sab,monteverde,principale,18:40,I VIP del quartiere,approvato,vip-monteverde-carlo-emilio-gadda,I VIP del quartiere,Carlo Emilio Gadda,
+2026-12-19,sab,garbatella,principale,18:45,I VIP del quartiere,approvato,chi-era-garbatella-5,Chi era?,Garbatella 5 - Via delle Sette Chiese,
+2026-12-19,sab,centocelle,principale,18:50,I VIP del quartiere,approvato,vip-centocelle-pasquale-panella,I VIP del quartiere,Pasquale Panella,
+2026-12-19,sab,montesacro,principale,18:55,I VIP del quartiere,approvato,vip-montesacro-ennio-flaiano,I VIP del quartiere,Ennio Flaiano,
+2026-12-20,dom,prati,principale,18:30,Dipinto qui,approvato,dipinto-qui-prati-san-gioacchino,Dipinto qui,San Gioacchino,
+2026-12-20,dom,ostia,principale,18:35,Dipinto qui,approvato,dipinto-qui-ostia-villini-anco-marzio,Dipinto qui,Villini Anco Marzio,
+2026-12-20,dom,monteverde,principale,18:40,Dipinto qui,approvato,dipinto-qui-monteverde-san-pancrazio,Dipinto qui,San Pancrazio,
+2026-12-20,dom,garbatella,principale,18:45,Dipinto qui,approvato,dipinto-qui-garbatella-teatro-palladium,Dipinto qui,Teatro Palladium,
+2026-12-20,dom,centocelle,principale,18:50,Dipinto qui,approvato,dipinto-qui-centocelle-mausoleo-di-elena,Dipinto qui,Mausoleo Di Elena,
+2026-12-20,dom,montesacro,principale,18:55,Dipinto qui,approvato,dipinto-qui-montesacro-piazza-sempione,Dipinto qui,Piazza Sempione,
+2026-12-21,lun,prati,principale,18:30,Il Quizzone,approvato,vip-prati-errico-malatesta,I VIP del quartiere,Errico Malatesta,
+2026-12-21,lun,ostia,principale,18:35,Il Quizzone,approvato,quiz-quizzone-ostia-3,Il Quizzone,"L'ingegnere di viale Paolo Orlando vuole Roma città di mare, e fonda un comitato…",
+2026-12-21,lun,monteverde,principale,18:40,Il Quizzone,approvato,quiz-quizzone-monteverde-3,Il Quizzone,"Un boato scuote Roma, e il sismografo del Collegio Romano lo registra come un te…",
+2026-12-21,lun,garbatella,principale,18:45,Il Quizzone,approvato,quiz-una-e-falsa-garbatella-4,Una è falsa,4,
+2026-12-21,lun,centocelle,principale,18:50,Il Quizzone,approvato,quiz-quizzone-centocelle-3,Il Quizzone,"Il primo dei Gordiani, che avevano una villa sulla Prenestina, diventa imperator…",
+2026-12-21,lun,montesacro,principale,18:55,Il Quizzone,approvato,chi-era-montesacro-1,Chi era?,Montesacro 1 - Piazza Menenio Agrippa,
+2026-12-22,mar,prati,principale,18:30,scorta (niente schedina),da_approvare,scritto-qui-prati-03-amicissimi,Scritto qui,Amicissimi,"in coda, aspetta il sì di Riccardo"
+2026-12-22,mar,ostia,principale,18:35,scorta (niente schedina),da_approvare,chi-era-ostia-6,Chi era?,Ostia 6 - Lungomare Duilio,"in coda, aspetta il sì di Riccardo; sotto la soglia dei revisori"
+2026-12-22,mar,monteverde,principale,18:40,scorta (niente schedina),da_approvare,vip-monteverde-frida-giannini,I VIP del quartiere,Frida Giannini,"in coda, aspetta il sì di Riccardo; sotto la soglia dei revisori"
+2026-12-22,mar,garbatella,principale,18:45,scorta (niente schedina),da_approvare,scritto-qui-garbatella-03-le-luci-nelle-case-degli-altri,Scritto qui,Le luci nelle case degli altri,"in coda, aspetta il sì di Riccardo"
+2026-12-22,mar,centocelle,principale,18:50,scorta (niente schedina),da_approvare,scritto-qui-centocelle-03-dove-finisce-roma,Scritto qui,Dove finisce roma,"in coda, aspetta il sì di Riccardo; sotto la soglia dei revisori"
+2026-12-22,mar,montesacro,principale,18:55,scorta (niente schedina),da_approvare,scritto-qui-montesacro-01-primavera-di-bellezza,Scritto qui,Primavera di bellezza,"in coda, aspetta il sì di Riccardo"
+2026-12-23,mer,prati,principale,18:30,Perché…?,approvato,perche-prati-02,Perché…?,"Perché nel quartiere Prati, in piazza Cavour, c'è una chiesa che non è cattolica…",
+2026-12-23,mer,ostia,principale,18:35,Perché…?,approvato,perche-ostia-02,Perché…?,"Perché la spiaggia libera di Castelporziano, accanto a Ostia, tutti la chiamano …",
+2026-12-23,mer,monteverde,principale,18:40,Perché…?,approvato,perche-monteverde-03,Perché…?,"Perché tra Monteverde e il Portuense c'è un ospedale enorme, chiuso da più di di…",
+2026-12-23,mer,garbatella,principale,18:45,Perché…?,approvato,perche-garbatella-02,Perché…?,"Perché alla Garbatella, per farsi la doccia, si andava in piazza?",
+2026-12-23,mer,centocelle,principale,18:50,Perché…?,approvato,perche-centocelle-01,Perché…?,Perché a Centocelle si gioca a basket su una pista d'aereo?,
+2026-12-23,mer,montesacro,principale,18:55,Perché…?,approvato,perche-montesacro-03,Perché…?,"Perché a Montesacro, dopo il tornado di giugno, hanno controllato l'aria?",
+2026-12-24,gio,prati,principale,18:30,scorta (al posto di Il weekend),da_approvare,scritto-qui-prati-05-roma-zola,Scritto qui,Roma zola,"in coda, aspetta il sì di Riccardo"
+2026-12-24,gio,ostia,principale,18:35,scorta (al posto di Il weekend),approvato,scritto-qui-ostia-04-il-compagno,Scritto qui,Il compagno,
+2026-12-24,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),approvato,scritto-qui-monteverde-01-ragazzi-di-vita,Scritto qui,Ragazzi di vita,
+2026-12-24,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),approvato,quiz-una-e-falsa-garbatella-3,Una è falsa,"Commodilla, la scritta in volgare · Adautto, «l'aggiunto» · Alvaro Amici, disco …",
+2026-12-24,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),approvato,chi-era-centocelle-6,Chi era?,Centocelle 6 - Via Prenestina,
+2026-12-24,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),approvato,vip-montesacro-alessandro-michele,I VIP del quartiere,Alessandro Michele,
+2026-12-25,ven,prati,principale,18:30,scorta (niente calcio),da_approvare,vip-prati-francesco-saverio-nitti,I VIP del quartiere,Francesco Saverio Nitti,"in coda, aspetta il sì di Riccardo"
+2026-12-25,ven,ostia,principale,18:35,scorta (niente calcio),approvato,vip-ostia-federica-angeli,I VIP del quartiere,Federica Angeli,
+2026-12-25,ven,monteverde,principale,18:40,scorta (niente calcio),approvato,vip-monteverde-massimiliano-fuksas,I VIP del quartiere,Massimiliano Fuksas,
+2026-12-25,ven,garbatella,principale,18:45,scorta (niente calcio),approvato,vip-garbatella-enzo-staiola,I VIP del quartiere,Enzo Staiola,
+2026-12-25,ven,centocelle,principale,18:50,scorta (niente calcio),approvato,dipinto-qui-centocelle-san-felice-da-cantalice,Dipinto qui,San Felice Da Cantalice,
+2026-12-25,ven,montesacro,principale,18:55,scorta (niente calcio),approvato,chi-era-montesacro-2,Chi era?,Montesacro 2 - Via Jacopo Sannazzaro,
+2026-12-26,sab,prati,principale,18:30,I VIP del quartiere,da_approvare,scritto-qui-prati-04-distrazione,Scritto qui,Distrazione,"in coda, aspetta il sì di Riccardo"
+2026-12-26,sab,ostia,principale,18:35,I VIP del quartiere,approvato,scritto-qui-ostia-03-arrivederci-roma,Scritto qui,Arrivederci roma,
+2026-12-26,sab,monteverde,principale,18:40,I VIP del quartiere,approvato,dipinto-qui-monteverde-fontana-villa-sciarra,Dipinto qui,Fontana Villa Sciarra,
+2026-12-26,sab,garbatella,principale,18:45,I VIP del quartiere,approvato,scritto-qui-garbatella-02-ras-tafari-e-il-fiore-reciso,Scritto qui,Ras tafari e il fiore reciso,
+2026-12-26,sab,centocelle,principale,18:50,I VIP del quartiere,approvato,scritto-qui-centocelle-05-daniele-cortis,Scritto qui,Daniele cortis,
+2026-12-26,sab,montesacro,principale,18:55,I VIP del quartiere,approvato,vip-montesacro-peppino-de-filippo,I VIP del quartiere,Peppino De Filippo,
+2026-12-27,dom,prati,principale,18:30,Scritto qui,da_approvare,chi-era-prati-7,Chi era?,Prati 7 - Viale delle Milizie,"in coda, aspetta il sì di Riccardo"
+2026-12-27,dom,ostia,principale,18:35,Scritto qui,approvato,dipinto-qui-ostia-pontile,Dipinto qui,Pontile,
+2026-12-27,dom,monteverde,principale,18:40,Scritto qui,approvato,scritto-qui-monteverde-02-come-delfini-tra-pescecani,Scritto qui,Come delfini tra pescecani,
+2026-12-27,dom,garbatella,principale,18:45,Scritto qui,approvato,vip-garbatella-max-mariola,I VIP del quartiere,Max Mariola,
+2026-12-27,dom,centocelle,principale,18:50,Scritto qui,approvato,scritto-qui-centocelle-04-centocelle,Scritto qui,Centocelle,
+2026-12-27,dom,montesacro,principale,18:55,Scritto qui,approvato,scritto-qui-montesacro-03-le-dirimpettaie,Scritto qui,Le dirimpettaie,
+2026-12-28,lun,prati,principale,18:30,Una è falsa,da_fare,,,,
+2026-12-28,lun,ostia,principale,18:35,Una è falsa,approvato,vip-ostia-micaela-ramazzotti,I VIP del quartiere,Micaela Ramazzotti,
+2026-12-28,lun,monteverde,principale,18:40,Una è falsa,approvato,vip-monteverde-maurits-cornelis-escher,I VIP del quartiere,Maurits Cornelis Escher,
+2026-12-28,lun,garbatella,principale,18:45,Una è falsa,da_approvare,chi-era-garbatella-7,Chi era?,Garbatella 7 - Via Giovannipoli,"in coda, aspetta il sì di Riccardo"
+2026-12-28,lun,centocelle,principale,18:50,Una è falsa,da_approvare,chi-era-centocelle-7,Chi era?,Centocelle 7 - Via di Acqua Bullicante,"in coda, aspetta il sì di Riccardo"
+2026-12-28,lun,montesacro,principale,18:55,Una è falsa,approvato,vip-montesacro-silvio-piola,I VIP del quartiere,Silvio Piola,
+2026-12-29,mar,prati,principale,18:30,scorta (niente calcio),da_approvare,chi-era-prati-8,Chi era?,Prati 8 - Piazza dei Tribunali,"in coda, aspetta il sì di Riccardo"
+2026-12-29,mar,ostia,principale,18:35,scorta (niente calcio),da_approvare,chi-era-ostia-7,Chi era?,Ostia 7 - Piazza Cesario Console,"in coda, aspetta il sì di Riccardo"
+2026-12-29,mar,monteverde,principale,18:40,scorta (niente calcio),approvato,dipinto-qui-monteverde-monumento-a-garibaldi,Dipinto qui,Monumento A Garibaldi,
+2026-12-29,mar,garbatella,principale,18:45,scorta (niente calcio),da_approvare,vip-garbatella-maurizio-arena,I VIP del quartiere,Maurizio Arena,"in coda, aspetta il sì di Riccardo"
+2026-12-29,mar,centocelle,principale,18:50,scorta (niente calcio),da_fare,,,,
+2026-12-29,mar,montesacro,principale,18:55,scorta (niente calcio),da_approvare,chi-era-montesacro-7,Chi era?,Montesacro 7 - Via Villa di Faonte,"in coda, aspetta il sì di Riccardo"
+2026-12-30,mer,prati,principale,18:30,Perché…?,approvato,perche-prati-03,Perché…?,"Perché nel quartiere Prati il tram 19 tornerà, ma non più a piazza Risorgimento?",
+2026-12-30,mer,ostia,principale,18:35,Perché…?,approvato,perche-ostia-03,Perché…?,"Perché a Ostia, accanto alla strada per l'aeroporto, c'è una sinagoga di quasi d…",
+2026-12-30,mer,monteverde,principale,18:40,Perché…?,approvato,perche-monteverde-01,Perché…?,Perché il mercato delle pulci più grande di Roma sta proprio qui?,
+2026-12-30,mer,garbatella,principale,18:45,Perché…?,approvato,perche-garbatella-01,Perché…?,Perché l'orologio dell'Albergo Rosso è rimasto fermo sulle undici e venticinque?,
+2026-12-30,mer,centocelle,principale,18:50,Perché…?,approvato,perche-centocelle-02,Perché…?,Perché le ville romane del parco di Centocelle restano sottoterra?,
+2026-12-30,mer,montesacro,principale,18:55,Perché…?,approvato,perche-montesacro-02,Perché…?,"Perché a Montesacro, sul Viadotto dei Presidenti, il tram non è mai passato?",
+2026-12-31,gio,prati,principale,18:30,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2026-12-31,gio,ostia,principale,18:35,scorta (al posto di Il weekend),approvato,chi-era-ostia-1,Chi era?,Ostia 1 - Piazza Anco Marzio,
+2026-12-31,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),approvato,scritto-qui-monteverde-03-una-storia-quasi-solo-d-amore,Scritto qui,Una storia quasi solo d amore,
+2026-12-31,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),da_approvare,vip-garbatella-francesco-zizola,I VIP del quartiere,Francesco Zizola,"in coda, aspetta il sì di Riccardo"
+2026-12-31,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),approvato,dipinto-qui-centocelle-villa-gordiani,Dipinto qui,Villa Gordiani,
+2026-12-31,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),approvato,chi-era-montesacro-6,Chi era?,Montesacro 6 - Piazza Sempione,
+2027-01-01,ven,prati,principale,18:30,scorta (niente calcio),da_fare,,,,
+2027-01-01,ven,ostia,principale,18:35,scorta (niente calcio),da_fare,,,,
+2027-01-01,ven,monteverde,principale,18:40,scorta (niente calcio),da_fare,,,,
+2027-01-01,ven,garbatella,principale,18:45,scorta (niente calcio),da_fare,,,,
+2027-01-01,ven,centocelle,principale,18:50,scorta (niente calcio),da_fare,,,,
+2027-01-01,ven,montesacro,principale,18:55,scorta (niente calcio),da_fare,,,,
+2027-01-02,sab,prati,principale,18:30,I VIP del quartiere,da_fare,,,,
+2027-01-02,sab,ostia,principale,18:35,I VIP del quartiere,approvato,dipinto-qui-ostia-via-severiana,Dipinto qui,Via Severiana,
+2027-01-02,sab,monteverde,principale,18:40,I VIP del quartiere,da_fare,,,,
+2027-01-02,sab,garbatella,principale,18:45,I VIP del quartiere,da_approvare,vip-garbatella-agostino-di-bartolomei,I VIP del quartiere,Agostino Di Bartolomei,"in coda, aspetta il sì di Riccardo"
+2027-01-02,sab,centocelle,principale,18:50,I VIP del quartiere,da_fare,,,,
+2027-01-02,sab,montesacro,principale,18:55,I VIP del quartiere,da_fare,,,,
+2027-01-03,dom,prati,principale,18:30,Dipinto qui,da_fare,,,,
+2027-01-03,dom,ostia,principale,18:35,Dipinto qui,da_fare,,,,
+2027-01-03,dom,monteverde,principale,18:40,Dipinto qui,da_fare,,,,
+2027-01-03,dom,garbatella,principale,18:45,Dipinto qui,da_fare,,,,
+2027-01-03,dom,centocelle,principale,18:50,Dipinto qui,da_fare,,,,
+2027-01-03,dom,montesacro,principale,18:55,Dipinto qui,da_fare,,,,
+2027-01-04,lun,prati,principale,18:30,Il Quizzone,da_fare,,,,
+2027-01-04,lun,ostia,principale,18:35,Il Quizzone,da_fare,,,,
+2027-01-04,lun,monteverde,principale,18:40,Il Quizzone,da_fare,,,,
+2027-01-04,lun,garbatella,principale,18:45,Il Quizzone,da_fare,,,,
+2027-01-04,lun,centocelle,principale,18:50,Il Quizzone,approvato,quiz-quizzone-centocelle-2,Il Quizzone,"Il frate della piazza girava Roma a chiedere l'elemosina, ripetendo sempre due p…",
+2027-01-04,lun,montesacro,principale,18:55,Il Quizzone,da_fare,,,,
+2027-01-05,mar,prati,principale,18:30,scorta (niente calcio),da_fare,,,,
+2027-01-05,mar,ostia,principale,18:35,scorta (niente calcio),da_fare,,,,
+2027-01-05,mar,monteverde,principale,18:40,scorta (niente calcio),da_fare,,,,
+2027-01-05,mar,garbatella,principale,18:45,scorta (niente calcio),da_fare,,,,
+2027-01-05,mar,centocelle,principale,18:50,scorta (niente calcio),da_fare,,,,
+2027-01-05,mar,montesacro,principale,18:55,scorta (niente calcio),da_fare,,,,
+2027-01-06,mer,prati,principale,18:30,Chi era?,da_fare,,,,
+2027-01-06,mer,ostia,principale,18:35,Chi era?,da_fare,,,,
+2027-01-06,mer,monteverde,principale,18:40,Chi era?,da_fare,,,,
+2027-01-06,mer,garbatella,principale,18:45,Chi era?,da_fare,,,,
+2027-01-06,mer,centocelle,principale,18:50,Chi era?,da_fare,,,,
+2027-01-06,mer,montesacro,principale,18:55,Chi era?,da_fare,,,,
+2027-01-07,gio,prati,principale,18:30,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-07,gio,ostia,principale,18:35,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-07,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-07,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-07,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-07,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-08,ven,prati,calcio,18:30,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-08,ven,prati,riserva,13:00,Chi era?,da_fare,,,,
+2027-01-08,ven,ostia,calcio,18:35,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-08,ven,ostia,riserva,13:05,Chi era?,da_fare,,,,
+2027-01-08,ven,monteverde,calcio,18:40,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-08,ven,monteverde,riserva,13:10,Chi era?,da_fare,,,,
+2027-01-08,ven,garbatella,calcio,18:45,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-08,ven,garbatella,riserva,13:15,Chi era?,da_fare,,,,
+2027-01-08,ven,centocelle,calcio,18:50,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-08,ven,centocelle,riserva,13:20,Chi era?,da_fare,,,,
+2027-01-08,ven,montesacro,calcio,18:55,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-08,ven,montesacro,riserva,13:25,Chi era?,da_fare,,,,
+2027-01-09,sab,prati,principale,18:30,I VIP del quartiere,da_fare,,,,
+2027-01-09,sab,ostia,principale,18:35,I VIP del quartiere,approvato,vip-ostia-guido-calza,I VIP del quartiere,Guido Calza,
+2027-01-09,sab,monteverde,principale,18:40,I VIP del quartiere,approvato,quiz-una-e-falsa-monteverde-4,Una è falsa,4,
+2027-01-09,sab,garbatella,principale,18:45,I VIP del quartiere,da_fare,,,,
+2027-01-09,sab,centocelle,principale,18:50,I VIP del quartiere,approvato,chi-era-centocelle-5,Chi era?,Centocelle 5 - Via di Centocelle,
+2027-01-09,sab,montesacro,principale,18:55,I VIP del quartiere,da_fare,,,,
+2027-01-10,dom,prati,principale,18:30,Scritto qui,da_fare,,,,
+2027-01-10,dom,ostia,principale,18:35,Scritto qui,approvato,quiz-una-e-falsa-ostia-1,Una è falsa,420 braccianti da Ravenna · La battaglia di Ostia di Raffaello · Ostia fondata d…,
+2027-01-10,dom,monteverde,principale,18:40,Scritto qui,da_fare,,,,
+2027-01-10,dom,garbatella,principale,18:45,Scritto qui,da_fare,,,,
+2027-01-10,dom,centocelle,principale,18:50,Scritto qui,approvato,dipinto-qui-centocelle-parco-archeologico,Dipinto qui,Parco Archeologico,
+2027-01-10,dom,montesacro,principale,18:55,Scritto qui,da_fare,,,,
+2027-01-11,lun,prati,principale,18:30,Una è falsa,da_fare,,,,
+2027-01-11,lun,ostia,principale,18:35,Una è falsa,da_fare,,,,
+2027-01-11,lun,monteverde,principale,18:40,Una è falsa,da_fare,,,,
+2027-01-11,lun,garbatella,principale,18:45,Una è falsa,da_fare,,,,
+2027-01-11,lun,centocelle,principale,18:50,Una è falsa,da_fare,,,,
+2027-01-11,lun,montesacro,principale,18:55,Una è falsa,da_fare,,,,
+2027-01-12,mar,prati,calcio,15:00,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-12,mar,prati,riserva,18:30,Il Quizzone,da_fare,,,,
+2027-01-12,mar,ostia,calcio,15:05,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-12,mar,ostia,riserva,18:35,Il Quizzone,da_fare,,,,
+2027-01-12,mar,monteverde,calcio,15:10,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-12,mar,monteverde,riserva,18:40,Il Quizzone,da_fare,,,,
+2027-01-12,mar,garbatella,calcio,15:15,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-12,mar,garbatella,riserva,18:45,Il Quizzone,da_fare,,,,
+2027-01-12,mar,centocelle,calcio,15:20,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-12,mar,centocelle,riserva,18:50,Il Quizzone,da_fare,,,,
+2027-01-12,mar,montesacro,calcio,15:25,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-12,mar,montesacro,riserva,18:55,Il Quizzone,da_fare,,,,
+2027-01-13,mer,prati,principale,18:30,Chi era?,da_fare,,,,
+2027-01-13,mer,ostia,principale,18:35,Chi era?,da_fare,,,,
+2027-01-13,mer,monteverde,principale,18:40,Chi era?,da_fare,,,,
+2027-01-13,mer,garbatella,principale,18:45,Chi era?,da_fare,,,,
+2027-01-13,mer,centocelle,principale,18:50,Chi era?,da_fare,,,,
+2027-01-13,mer,montesacro,principale,18:55,Chi era?,da_fare,,,,
+2027-01-14,gio,prati,principale,18:30,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-14,gio,ostia,principale,18:35,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-14,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-14,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-14,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-14,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-15,ven,prati,calcio,18:30,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-15,ven,prati,riserva,13:00,Chi era?,da_fare,,,,
+2027-01-15,ven,ostia,calcio,18:35,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-15,ven,ostia,riserva,13:05,Chi era?,da_fare,,,,
+2027-01-15,ven,monteverde,calcio,18:40,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-15,ven,monteverde,riserva,13:10,Chi era?,da_fare,,,,
+2027-01-15,ven,garbatella,calcio,18:45,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-15,ven,garbatella,riserva,13:15,Chi era?,da_fare,,,,
+2027-01-15,ven,centocelle,calcio,18:50,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-15,ven,centocelle,riserva,13:20,Chi era?,da_fare,,,,
+2027-01-15,ven,montesacro,calcio,18:55,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-15,ven,montesacro,riserva,13:25,Chi era?,da_fare,,,,
+2027-01-16,sab,prati,principale,18:30,I VIP del quartiere,da_fare,,,,
+2027-01-16,sab,ostia,principale,18:35,I VIP del quartiere,da_fare,,,,
+2027-01-16,sab,monteverde,principale,18:40,I VIP del quartiere,da_fare,,,,
+2027-01-16,sab,garbatella,principale,18:45,I VIP del quartiere,da_fare,,,,
+2027-01-16,sab,centocelle,principale,18:50,I VIP del quartiere,da_fare,,,,
+2027-01-16,sab,montesacro,principale,18:55,I VIP del quartiere,da_fare,,,,
+2027-01-17,dom,prati,principale,18:30,Dipinto qui,da_fare,,,,
+2027-01-17,dom,ostia,principale,18:35,Dipinto qui,da_fare,,,,
+2027-01-17,dom,monteverde,principale,18:40,Dipinto qui,da_fare,,,,
+2027-01-17,dom,garbatella,principale,18:45,Dipinto qui,da_fare,,,,
+2027-01-17,dom,centocelle,principale,18:50,Dipinto qui,da_fare,,,,
+2027-01-17,dom,montesacro,principale,18:55,Dipinto qui,da_fare,,,,
+2027-01-18,lun,prati,principale,18:30,Il Quizzone,da_fare,,,,
+2027-01-18,lun,ostia,principale,18:35,Il Quizzone,da_fare,,,,
+2027-01-18,lun,monteverde,principale,18:40,Il Quizzone,da_fare,,,,
+2027-01-18,lun,garbatella,principale,18:45,Il Quizzone,da_fare,,,,
+2027-01-18,lun,centocelle,principale,18:50,Il Quizzone,da_fare,,,,
+2027-01-18,lun,montesacro,principale,18:55,Il Quizzone,da_fare,,,,
+2027-01-19,mar,prati,calcio,15:00,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-19,mar,prati,riserva,18:30,Una è falsa,da_fare,,,,
+2027-01-19,mar,ostia,calcio,15:05,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-19,mar,ostia,riserva,18:35,Una è falsa,da_fare,,,,
+2027-01-19,mar,monteverde,calcio,15:10,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-19,mar,monteverde,riserva,18:40,Una è falsa,da_fare,,,,
+2027-01-19,mar,garbatella,calcio,15:15,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-19,mar,garbatella,riserva,18:45,Una è falsa,da_fare,,,,
+2027-01-19,mar,centocelle,calcio,15:20,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-19,mar,centocelle,riserva,18:50,Una è falsa,da_fare,,,,
+2027-01-19,mar,montesacro,calcio,15:25,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-19,mar,montesacro,riserva,18:55,Una è falsa,da_fare,,,,
+2027-01-20,mer,prati,principale,18:30,Chi era?,da_fare,,,,
+2027-01-20,mer,ostia,principale,18:35,Chi era?,da_fare,,,,
+2027-01-20,mer,monteverde,principale,18:40,Chi era?,da_fare,,,,
+2027-01-20,mer,garbatella,principale,18:45,Chi era?,da_fare,,,,
+2027-01-20,mer,centocelle,principale,18:50,Chi era?,da_fare,,,,
+2027-01-20,mer,montesacro,principale,18:55,Chi era?,da_fare,,,,
+2027-01-21,gio,prati,principale,18:30,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-21,gio,ostia,principale,18:35,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-21,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-21,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-21,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-21,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-22,ven,prati,calcio,18:30,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-22,ven,prati,riserva,13:00,Chi era?,da_fare,,,,
+2027-01-22,ven,ostia,calcio,18:35,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-22,ven,ostia,riserva,13:05,Chi era?,da_fare,,,,
+2027-01-22,ven,monteverde,calcio,18:40,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-22,ven,monteverde,riserva,13:10,Chi era?,da_fare,,,,
+2027-01-22,ven,garbatella,calcio,18:45,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-22,ven,garbatella,riserva,13:15,Chi era?,da_fare,,,,
+2027-01-22,ven,centocelle,calcio,18:50,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-22,ven,centocelle,riserva,13:20,Chi era?,da_fare,,,,
+2027-01-22,ven,montesacro,calcio,18:55,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-22,ven,montesacro,riserva,13:25,Chi era?,da_fare,,,,
+2027-01-23,sab,prati,principale,18:30,I VIP del quartiere,da_fare,,,,
+2027-01-23,sab,ostia,principale,18:35,I VIP del quartiere,da_fare,,,,
+2027-01-23,sab,monteverde,principale,18:40,I VIP del quartiere,da_fare,,,,
+2027-01-23,sab,garbatella,principale,18:45,I VIP del quartiere,da_fare,,,,
+2027-01-23,sab,centocelle,principale,18:50,I VIP del quartiere,da_fare,,,,
+2027-01-23,sab,montesacro,principale,18:55,I VIP del quartiere,da_fare,,,,
+2027-01-24,dom,prati,principale,18:30,Scritto qui,da_fare,,,,
+2027-01-24,dom,ostia,principale,18:35,Scritto qui,da_fare,,,,
+2027-01-24,dom,monteverde,principale,18:40,Scritto qui,da_fare,,,,
+2027-01-24,dom,garbatella,principale,18:45,Scritto qui,da_fare,,,,
+2027-01-24,dom,centocelle,principale,18:50,Scritto qui,da_fare,,,,
+2027-01-24,dom,montesacro,principale,18:55,Scritto qui,da_fare,,,,
+2027-01-25,lun,prati,principale,18:30,Una è falsa,da_fare,,,,
+2027-01-25,lun,ostia,principale,18:35,Una è falsa,da_fare,,,,
+2027-01-25,lun,monteverde,principale,18:40,Una è falsa,da_fare,,,,
+2027-01-25,lun,garbatella,principale,18:45,Una è falsa,da_fare,,,,
+2027-01-25,lun,centocelle,principale,18:50,Una è falsa,da_fare,,,,
+2027-01-25,lun,montesacro,principale,18:55,Una è falsa,da_fare,,,,
+2027-01-26,mar,prati,calcio,15:00,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-26,mar,prati,riserva,18:30,Il Quizzone,da_fare,,,,
+2027-01-26,mar,ostia,calcio,15:05,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-26,mar,ostia,riserva,18:35,Il Quizzone,da_fare,,,,
+2027-01-26,mar,monteverde,calcio,15:10,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-26,mar,monteverde,riserva,18:40,Il Quizzone,da_fare,,,,
+2027-01-26,mar,garbatella,calcio,15:15,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-26,mar,garbatella,riserva,18:45,Il Quizzone,da_fare,,,,
+2027-01-26,mar,centocelle,calcio,15:20,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-26,mar,centocelle,riserva,18:50,Il Quizzone,da_fare,,,,
+2027-01-26,mar,montesacro,calcio,15:25,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-01-26,mar,montesacro,riserva,18:55,Il Quizzone,da_fare,,,,
+2027-01-27,mer,prati,principale,18:30,Chi era?,da_fare,,,,
+2027-01-27,mer,ostia,principale,18:35,Chi era?,da_fare,,,,
+2027-01-27,mer,monteverde,principale,18:40,Chi era?,da_fare,,,,
+2027-01-27,mer,garbatella,principale,18:45,Chi era?,da_fare,,,,
+2027-01-27,mer,centocelle,principale,18:50,Chi era?,da_fare,,,,
+2027-01-27,mer,montesacro,principale,18:55,Chi era?,da_fare,,,,
+2027-01-28,gio,prati,principale,18:30,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-28,gio,ostia,principale,18:35,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-28,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-28,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-28,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-28,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-01-29,ven,prati,calcio,18:30,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-29,ven,prati,riserva,13:00,Chi era?,da_fare,,,,
+2027-01-29,ven,ostia,calcio,18:35,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-29,ven,ostia,riserva,13:05,Chi era?,da_fare,,,,
+2027-01-29,ven,monteverde,calcio,18:40,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-29,ven,monteverde,riserva,13:10,Chi era?,da_fare,,,,
+2027-01-29,ven,garbatella,calcio,18:45,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-29,ven,garbatella,riserva,13:15,Chi era?,da_fare,,,,
+2027-01-29,ven,centocelle,calcio,18:50,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-29,ven,centocelle,riserva,13:20,Chi era?,da_fare,,,,
+2027-01-29,ven,montesacro,calcio,18:55,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-01-29,ven,montesacro,riserva,13:25,Chi era?,da_fare,,,,
+2027-01-30,sab,prati,principale,18:30,I VIP del quartiere,da_fare,,,,
+2027-01-30,sab,ostia,principale,18:35,I VIP del quartiere,da_fare,,,,
+2027-01-30,sab,monteverde,principale,18:40,I VIP del quartiere,da_fare,,,,
+2027-01-30,sab,garbatella,principale,18:45,I VIP del quartiere,da_fare,,,,
+2027-01-30,sab,centocelle,principale,18:50,I VIP del quartiere,da_fare,,,,
+2027-01-30,sab,montesacro,principale,18:55,I VIP del quartiere,da_fare,,,,
+2027-01-31,dom,prati,principale,18:30,Dipinto qui,da_fare,,,,
+2027-01-31,dom,ostia,principale,18:35,Dipinto qui,da_fare,,,,
+2027-01-31,dom,monteverde,principale,18:40,Dipinto qui,da_fare,,,,
+2027-01-31,dom,garbatella,principale,18:45,Dipinto qui,da_fare,,,,
+2027-01-31,dom,centocelle,principale,18:50,Dipinto qui,da_fare,,,,
+2027-01-31,dom,montesacro,principale,18:55,Dipinto qui,da_fare,,,,
