@@ -1,12 +1,48 @@
 {
   "_cosa_e": "Le regole del calendario «da vicino». Le legge strumenti/stato.py. Per cambiare una regola si cambia qui, non nel codice.",
   "pagine": [
-    {"id": "prati", "nome": "Prati", "ora": "18:30", "ora_schedina": "15:00", "ora_seconda_uscita": "13:00"},
-    {"id": "ostia", "nome": "Ostia", "ora": "18:35", "ora_schedina": "15:05", "ora_seconda_uscita": "13:05"},
-    {"id": "monteverde", "nome": "Monteverde", "ora": "18:40", "ora_schedina": "15:10", "ora_seconda_uscita": "13:10"},
-    {"id": "garbatella", "nome": "Garbatella", "ora": "18:45", "ora_schedina": "15:15", "ora_seconda_uscita": "13:15"},
-    {"id": "centocelle", "nome": "Centocelle", "ora": "18:50", "ora_schedina": "15:20", "ora_seconda_uscita": "13:20"},
-    {"id": "montesacro", "nome": "Montesacro", "ora": "18:55", "ora_schedina": "15:25", "ora_seconda_uscita": "13:25"}
+    {
+      "id": "prati",
+      "nome": "Prati",
+      "ora": "18:30",
+      "ora_schedina": "15:00",
+      "ora_seconda_uscita": "13:00"
+    },
+    {
+      "id": "ostia",
+      "nome": "Ostia",
+      "ora": "18:35",
+      "ora_schedina": "15:05",
+      "ora_seconda_uscita": "13:05"
+    },
+    {
+      "id": "monteverde",
+      "nome": "Monteverde",
+      "ora": "18:40",
+      "ora_schedina": "15:10",
+      "ora_seconda_uscita": "13:10"
+    },
+    {
+      "id": "garbatella",
+      "nome": "Garbatella",
+      "ora": "18:45",
+      "ora_schedina": "15:15",
+      "ora_seconda_uscita": "13:15"
+    },
+    {
+      "id": "centocelle",
+      "nome": "Centocelle",
+      "ora": "18:50",
+      "ora_schedina": "15:20",
+      "ora_seconda_uscita": "13:20"
+    },
+    {
+      "id": "montesacro",
+      "nome": "Montesacro",
+      "ora": "18:55",
+      "ora_schedina": "15:25",
+      "ora_seconda_uscita": "13:25"
+    }
   ],
   "obiettivi": {
     "caricamento_giorni": 7,
@@ -15,31 +51,76 @@
   },
   "settimana_tipo": {
     "da": "2026-12-14",
-    "lun": ["Una è falsa", "Il Quizzone"],
-    "mar": ["La schedina del quartiere"],
-    "mer": ["Chi era?"],
-    "gio": ["Il weekend"],
-    "ven": ["Tutti al campo"],
-    "sab": ["I VIP del quartiere"],
-    "dom": ["Dipinto qui", "Scritto qui"],
+    "lun": [
+      "Una è falsa",
+      "Il Quizzone"
+    ],
+    "mar": [
+      "La schedina del quartiere"
+    ],
+    "mer": [
+      "Chi era?"
+    ],
+    "gio": [
+      "Il weekend"
+    ],
+    "ven": [
+      "Tutti al campo"
+    ],
+    "sab": [
+      "I VIP del quartiere"
+    ],
+    "dom": [
+      "Dipinto qui",
+      "Scritto qui"
+    ],
     "_nota": "Regia, sezione 6 (decisa il 4/12). Dove ci sono due rubriche si alternano a settimane."
   },
   "calcio": {
-    "rubriche": ["La schedina del quartiere", "Tutti al campo"],
-    "senza_calcio": ["2026-12-22", "2026-12-25", "2026-12-29", "2027-01-01", "2027-01-05"],
+    "rubriche": [
+      "La schedina del quartiere",
+      "Tutti al campo"
+    ],
+    "senza_calcio": [
+      "2026-12-22",
+      "2026-12-25",
+      "2026-12-29",
+      "2027-01-01",
+      "2027-01-05"
+    ],
     "_nota_pausa": "Pausa invernale LND: si riparte con Tutti al campo venerdì 8/1 e La schedina martedì 12/1. Nei giorni senza calcio esce una rubrica di scorta.",
     "doppia_uscita_dal": "2027-01-08",
-    "riserva": {"mar": ["Il Quizzone", "Una è falsa"], "ven": ["Chi era?"]},
+    "riserva": {
+      "mar": [
+        "Il Quizzone",
+        "Una è falsa"
+      ],
+      "ven": [
+        "Chi era?"
+      ]
+    },
     "_nota_doppia": "Decisa da Riccardo il 17/12: nei giorni del calcio esce anche una rubrica di scorta, programmata in anticipo, e resta anche quando il calcio arriva in tempo. Rubrica e orario della riserva sono una proposta di Claude: il venerdì Chi era? all'ora di pranzo (Tutti al campo resta la sera), il martedì l'altro quiz all'ora solita (La schedina resta alle 15), perché il mercoledì è già di Chi era?."
   },
   "non_in_produzione": {
     "Il weekend": "nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
   },
   "uscite_extra": [
-    {"data": "2026-12-18", "slot": "calcio", "rubrica": "La schedina del quartiere", "ora": "ora_schedina", "stato": "in_produzione",
-     "nota": "unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"}
+    {
+      "data": "2026-12-18",
+      "slot": "calcio",
+      "rubrica": "La schedina del quartiere",
+      "ora": "ora_schedina",
+      "stato": "in_produzione",
+      "nota": "unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
+    }
   ],
   "note_giorno": {
     "2026-12-15": "La schedina spostata a venerdì 18/12: quel giorno non è uscito niente"
-  }
+  },
+  "avvisi": [
+    "Sabato 19/12: secondo il registro del turno di programmazione (documento di progetto claude/pubblicazione-manuale-business-suite.md) i 6 post sono stati programmati il 17/12 tra le 13:50 e le 14:05. Qui sotto risultano solo «approvati» perché il turno non riesce a scrivere programmazioni.json nel repository. Da ricontrollare in Business Suite.",
+    "Edge del PC PERSONALE era fuori da Facebook il 17/12 alle 23:30: finché Riccardo non rientra, il turno non programma niente.",
+    "Questi avvisi si tolgono da regole.json quando non sono più veri."
+  ],
+  "_avvisi": "Righe mostrate in cima a STATO.md: cose vere adesso che le fonti non sanno dire. Vanno tolte quando non servono più."
 }

@@ -12,6 +12,10 @@ Non decide niente e non sposta niente: mette insieme le fonti che esistono già.
   --registro, --usciti         macchina/registro/registro.json e macchina/lavoro/usciti.json
   --soggetti                   (facoltativo) cartella con i file dati/<pagina>-chi-era.json e -vip.json della ricerca
   --regole                     stato/regole.json: settimana tipo, calcio, doppia uscita, obiettivi
+  --programmazioni-db          (facoltativo) le programmazioni che il turno ha segnato nel database della pagina-coda
+                               (collezione `programmazioni`, un documento per post con id, data, account, stato, quando,
+                               nota): un file {chiave: {...}} oppure la cartella con un file per documento. Si sommano a
+                               programmazioni.json, che il turno non riesce a scrivere nel repository.
 
 Stati di una riga:
   uscito          giorno passato, post programmato
@@ -111,6 +115,7 @@ def main():
     a.add_argument("--coda", default=None)
     a.add_argument("--decisioni", default=None)
     a.add_argument("--soggetti", default=None)
+    a.add_argument("--programmazioni-db", default=None)
     a.add_argument("--regole", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "stato", "regole.json"))
     a.add_argument("--out-dir", required=True)
     a.add_argument("--oggi", default=None)
@@ -132,6 +137,11 @@ def main():
     usciti = json.load(open(x.usciti))
     coda = json.load(open(x.coda)) if x.coda and os.path.exists(x.coda) else []
     dec = leggi_decisioni(x.decisioni)
+    for d_ in leggi_decisioni(x.programmazioni_db).values():  # stessa forma: un documento per post
+        if d_.get("id") and d_.get("data") and d_.get("account"):
+            k = f'{d_["id"]}|{d_["data"]}|{d_["account"]}'
+            if prog.get(k, {}).get("stato") != "programmato":
+                prog[k] = {"stato": d_.get("stato", ""), "quando": d_.get("quando", ""), "nota": d_.get("nota", "")}
 
     pagine = regole["pagine"]
     ids_pagine = [p["id"] for p in pagine]
@@ -365,9 +375,17 @@ def main():
     w = L.append
     w("# Stato «da vicino»")
     w("")
-    w(f"Aggiornato {gma(oggi)} alle {ora.strftime('%H:%M')}. File generato da `strumenti/stato.py`: non si corregge a mano. "
+    quando = f"Aggiornato {gma(oggi)} alle {ora.strftime('%H:%M')}" if oggi == ora.date() else \
+        f"Generato {gma(ora.date())} alle {ora.strftime('%H:%M')}, calcolato come se fosse {gma(oggi)}"
+    w(quando + ". File generato da `strumenti/stato.py`: non si corregge a mano. "
       "Le righe complete sono in `calendario.csv`, le regole in `regole.json`.")
     w("")
+    if regole.get("avvisi"):
+        w("## Avvisi")
+        w("")
+        for t in regole["avvisi"]:
+            w("- " + t)
+        w("")
     w("## Anticipo, pagina per pagina")
     w("")
     w(f"Obiettivi: post **programmati** per i prossimi {ob['caricamento_giorni']} giorni, contenuti **approvati** per i prossimi "

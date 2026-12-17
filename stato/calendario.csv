@@ -101,12 +101,12 @@ data,giorno,pagina,posto,ora,rubrica_prevista,stato,id,rubrica,titolo,nota
 2026-12-16,mer,garbatella,principale,18:45,Perché…?,uscito,perche-garbatella-03,Perché…?,"Perché all'Ostiense, dentro gli ex Mercati Generali, era nata una palude?",
 2026-12-16,mer,centocelle,principale,18:50,Perché…?,uscito,perche-centocelle-03,Perché…?,"Perché a Centocelle il nuovo tram, sotto l'acquedotto, passerà senza fili?",
 2026-12-16,mer,montesacro,principale,18:55,Perché…?,uscito,perche-montesacro-01,Perché…?,Perché a Prati Fiscali possono abbattere platani che sembrano sani?,
-2026-12-17,gio,prati,principale,18:30,scorta (al posto di Il weekend),programmato,dipinto-qui-prati-ponte-cavour,Dipinto qui,Ponte Cavour,
-2026-12-17,gio,ostia,principale,18:35,scorta (al posto di Il weekend),programmato,scritto-qui-ostia-02-la-bambina-magica,Scritto qui,La bambina magica,
-2026-12-17,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),programmato,quiz-quizzone-monteverde-2,Il Quizzone,"Ogni giorno a mezzogiorno, dal Gianicolo, spara un cannone. Chi aveva voluto la …",
-2026-12-17,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),programmato,scritto-qui-garbatella-04-il-condominio-degli-amori-segreti,Scritto qui,Il condominio degli amori segreti,
-2026-12-17,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),programmato,chi-era-centocelle-2,Chi era?,Centocelle 2 - Via Domenico Panaroli,
-2026-12-17,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),programmato,scritto-qui-montesacro-05-il-piacere,Scritto qui,Il piacere,
+2026-12-17,gio,prati,principale,18:30,scorta (al posto di Il weekend),uscito,dipinto-qui-prati-ponte-cavour,Dipinto qui,Ponte Cavour,
+2026-12-17,gio,ostia,principale,18:35,scorta (al posto di Il weekend),uscito,scritto-qui-ostia-02-la-bambina-magica,Scritto qui,La bambina magica,
+2026-12-17,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),uscito,quiz-quizzone-monteverde-2,Il Quizzone,"Ogni giorno a mezzogiorno, dal Gianicolo, spara un cannone. Chi aveva voluto la …",
+2026-12-17,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),uscito,scritto-qui-garbatella-04-il-condominio-degli-amori-segreti,Scritto qui,Il condominio degli amori segreti,
+2026-12-17,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),uscito,chi-era-centocelle-2,Chi era?,Centocelle 2 - Via Domenico Panaroli,
+2026-12-17,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),uscito,scritto-qui-montesacro-05-il-piacere,Scritto qui,Il piacere,
 2026-12-18,ven,prati,calcio,18:30,Tutti al campo,programmato,tutti-al-campo-prati-2026-12-18,Tutti al campo,"Tutti al campo · le partite in casa a Prati questo weekend, 19-20 dicembre.",
 2026-12-18,ven,prati,calcio,15:00,La schedina del quartiere,in_produzione,,La schedina del quartiere,,"unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
 2026-12-18,ven,ostia,calcio,18:35,Tutti al campo,programmato,tutti-al-campo-ostia-2026-12-18,Tutti al campo,"Tutti al campo · le partite in casa a Ostia questo weekend, 19-20 dicembre.",
@@ -425,3 +425,57 @@ data,giorno,pagina,posto,ora,rubrica_prevista,stato,id,rubrica,titolo,nota
 2027-01-31,dom,garbatella,principale,18:45,Dipinto qui,da_fare,,,,
 2027-01-31,dom,centocelle,principale,18:50,Dipinto qui,da_fare,,,,
 2027-01-31,dom,montesacro,principale,18:55,Dipinto qui,da_fare,,,,
+2027-02-01,lun,prati,principale,18:30,Il Quizzone,da_fare,,,,
+2027-02-01,lun,ostia,principale,18:35,Il Quizzone,da_fare,,,,
+2027-02-01,lun,monteverde,principale,18:40,Il Quizzone,da_fare,,,,
+2027-02-01,lun,garbatella,principale,18:45,Il Quizzone,da_fare,,,,
+2027-02-01,lun,centocelle,principale,18:50,Il Quizzone,da_fare,,,,
+2027-02-01,lun,montesacro,principale,18:55,Il Quizzone,da_fare,,,,
+2027-02-02,mar,prati,calcio,15:00,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-02-02,mar,prati,riserva,18:30,Una è falsa,da_fare,,,,
+2027-02-02,mar,ostia,calcio,15:05,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-02-02,mar,ostia,riserva,18:35,Una è falsa,da_fare,,,,
+2027-02-02,mar,monteverde,calcio,15:10,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-02-02,mar,monteverde,riserva,18:40,Una è falsa,da_fare,,,,
+2027-02-02,mar,garbatella,calcio,15:15,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-02-02,mar,garbatella,riserva,18:45,Una è falsa,da_fare,,,,
+2027-02-02,mar,centocelle,calcio,15:20,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-02-02,mar,centocelle,riserva,18:50,Una è falsa,da_fare,,,,
+2027-02-02,mar,montesacro,calcio,15:25,La schedina del quartiere,attesa_dati,,La schedina del quartiere,,"si prepara a ridosso, con i dati LND"
+2027-02-02,mar,montesacro,riserva,18:55,Una è falsa,da_fare,,,,
+2027-02-03,mer,prati,principale,18:30,Chi era?,da_fare,,,,
+2027-02-03,mer,ostia,principale,18:35,Chi era?,da_fare,,,,
+2027-02-03,mer,monteverde,principale,18:40,Chi era?,da_fare,,,,
+2027-02-03,mer,garbatella,principale,18:45,Chi era?,da_fare,,,,
+2027-02-03,mer,centocelle,principale,18:50,Chi era?,da_fare,,,,
+2027-02-03,mer,montesacro,principale,18:55,Chi era?,da_fare,,,,
+2027-02-04,gio,prati,principale,18:30,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-02-04,gio,ostia,principale,18:35,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-02-04,gio,monteverde,principale,18:40,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-02-04,gio,garbatella,principale,18:45,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-02-04,gio,centocelle,principale,18:50,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-02-04,gio,montesacro,principale,18:55,scorta (al posto di Il weekend),da_fare,,,,"nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+2027-02-05,ven,prati,calcio,18:30,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-02-05,ven,prati,riserva,13:00,Chi era?,da_fare,,,,
+2027-02-05,ven,ostia,calcio,18:35,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-02-05,ven,ostia,riserva,13:05,Chi era?,da_fare,,,,
+2027-02-05,ven,monteverde,calcio,18:40,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-02-05,ven,monteverde,riserva,13:10,Chi era?,da_fare,,,,
+2027-02-05,ven,garbatella,calcio,18:45,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-02-05,ven,garbatella,riserva,13:15,Chi era?,da_fare,,,,
+2027-02-05,ven,centocelle,calcio,18:50,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-02-05,ven,centocelle,riserva,13:20,Chi era?,da_fare,,,,
+2027-02-05,ven,montesacro,calcio,18:55,Tutti al campo,attesa_dati,,Tutti al campo,,"si prepara a ridosso, con i dati LND"
+2027-02-05,ven,montesacro,riserva,13:25,Chi era?,da_fare,,,,
+2027-02-06,sab,prati,principale,18:30,I VIP del quartiere,da_fare,,,,
+2027-02-06,sab,ostia,principale,18:35,I VIP del quartiere,da_fare,,,,
+2027-02-06,sab,monteverde,principale,18:40,I VIP del quartiere,da_fare,,,,
+2027-02-06,sab,garbatella,principale,18:45,I VIP del quartiere,da_fare,,,,
+2027-02-06,sab,centocelle,principale,18:50,I VIP del quartiere,da_fare,,,,
+2027-02-06,sab,montesacro,principale,18:55,I VIP del quartiere,da_fare,,,,
+2027-02-07,dom,prati,principale,18:30,Scritto qui,da_fare,,,,
+2027-02-07,dom,ostia,principale,18:35,Scritto qui,da_fare,,,,
+2027-02-07,dom,monteverde,principale,18:40,Scritto qui,da_fare,,,,
+2027-02-07,dom,garbatella,principale,18:45,Scritto qui,da_fare,,,,
+2027-02-07,dom,centocelle,principale,18:50,Scritto qui,da_fare,,,,
+2027-02-07,dom,montesacro,principale,18:55,Scritto qui,da_fare,,,,

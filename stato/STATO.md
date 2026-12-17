@@ -1,22 +1,28 @@
 # Stato «da vicino»
 
-Aggiornato gio 17/12 alle 11:08. File generato da `strumenti/stato.py`: non si corregge a mano. Le righe complete sono in `calendario.csv`, le regole in `regole.json`.
+Generato gio 17/12 alle 23:39, calcolato come se fosse ven 18/12. File generato da `strumenti/stato.py`: non si corregge a mano. Le righe complete sono in `calendario.csv`, le regole in `regole.json`.
+
+## Avvisi
+
+- Sabato 19/12: secondo il registro del turno di programmazione (documento di progetto claude/pubblicazione-manuale-business-suite.md) i 6 post sono stati programmati il 17/12 tra le 13:50 e le 14:05. Qui sotto risultano solo «approvati» perché il turno non riesce a scrivere programmazioni.json nel repository. Da ricontrollare in Business Suite.
+- Edge del PC PERSONALE era fuori da Facebook il 17/12 alle 23:30: finché Riccardo non rientra, il turno non programma niente.
+- Questi avvisi si tolgono da regole.json quando non sono più veri.
 
 ## Anticipo, pagina per pagina
 
 Obiettivi: post **programmati** per i prossimi 7 giorni, contenuti **approvati** per i prossimi 28. Il calcio aspetta i dati del giorno e non conta.
 
-| Pagina | Programmato fino a | Approvato fino a | Con ciò che è in coda | Da fare entro 14/1 |
+| Pagina | Programmato fino a | Approvato fino a | Con ciò che è in coda | Da fare entro 15/1 |
 |---|---|---|---|---|
-| Prati | ven 18/12 · 1 g su 7 | lun 21/12 · 4 g su 28 | dom 27/12 · 10 g | 16 |
-| Ostia | ven 18/12 · 1 g su 7 | lun 21/12 · 4 g su 28 | gio 31/12 · 14 g | 11 |
-| Monteverde | ven 18/12 · 1 g su 7 | lun 21/12 · 4 g su 28 | gio 31/12 · 14 g | 13 |
-| Garbatella | ven 18/12 · 1 g su 7 | lun 21/12 · 4 g su 28 | gio 31/12 · 14 g | 13 |
-| Centocelle | ven 18/12 · 1 g su 7 | lun 21/12 · 4 g su 28 | lun 28/12 · 11 g | 12 |
-| Montesacro | ven 18/12 · 1 g su 7 | lun 21/12 · 4 g su 28 | gio 31/12 · 14 g | 14 |
+| Prati | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | dom 27/12 · 9 g | 17 |
+| Ostia | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 12 |
+| Monteverde | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 14 |
+| Garbatella | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 14 |
+| Centocelle | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | lun 28/12 · 10 g | 13 |
+| Montesacro | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 15 |
 
-Prossimi 7 giorni, tutte le pagine: 29 approvato, 7 da approvare.
-Prossimi 28 giorni: 79 da fare, 65 approvato, 18 da approvare.
+Prossimi 7 giorni, tutte le pagine: 34 approvato, 8 da approvare.
+Prossimi 28 giorni: 85 da fare, 65 approvato, 18 da approvare.
 
 ## Le prossime tre settimane
 
@@ -24,8 +30,7 @@ P programmato · A approvato, nel pacco · c in coda da approvare · m in produz
 
 | Giorno | Prati | Ostia | Monteverde | Garbatella | Centocelle | Montesacro |
 |---|---|---|---|---|---|---|
-| **oggi** gio 17/12 | P Dipinto qui | P Scritto qui | P Il Quizzone | P Scritto qui | P Chi era? | P Scritto qui |
-| ven 18/12 | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo |
+| **oggi** ven 18/12 | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo |
 | sab 19/12 | A I VIP del quartiere | A I VIP del quartiere | A I VIP del quartiere | A Chi era? | A I VIP del quartiere | A I VIP del quartiere |
 | dom 20/12 | A Dipinto qui | A Dipinto qui | A Dipinto qui | A Dipinto qui | A Dipinto qui | A Dipinto qui |
 | lun 21/12 | A I VIP del quartiere | A Il Quizzone | A Il Quizzone | A Una è falsa | A Il Quizzone | A Chi era? |
@@ -45,6 +50,7 @@ P programmato · A approvato, nel pacco · c in coda da approvare · m in produz
 | lun 4/1 | · Il Quizzone | · Il Quizzone | · Il Quizzone | · Il Quizzone | A Il Quizzone | · Il Quizzone |
 | mar 5/1 | · scorta (niente calcio) | · scorta (niente calcio) | · scorta (niente calcio) | · scorta (niente calcio) | · scorta (niente calcio) | · scorta (niente calcio) |
 | mer 6/1 | · Chi era? | · Chi era? | · Chi era? | · Chi era? | · Chi era? | · Chi era? |
+| gio 7/1 | · scorta (al posto di Il weekend) | · scorta (al posto di Il weekend) | · scorta (al posto di Il weekend) | · scorta (al posto di Il weekend) | · scorta (al posto di Il weekend) | · scorta (al posto di Il weekend) |
 
 ## Che cosa serve da Riccardo
 
@@ -69,23 +75,21 @@ P programmato · A approvato, nel pacco · c in coda da approvare · m in produz
 - gio 31/12 · Garbatella · I VIP del quartiere · Francesco Zizola
 - sab 2/1 · Garbatella · I VIP del quartiere · Agostino Di Bartolomei
 
-**29 post approvati e non ancora in Business Suite** nei prossimi 7 giorni (sab 19/12, dom 20/12, lun 21/12, mer 23/12, gio 24/12): li programma il turno, che oggi guarda solo 3 giorni avanti.
+**34 post approvati e non ancora in Business Suite** nei prossimi 7 giorni (sab 19/12, dom 20/12, lun 21/12, mer 23/12, gio 24/12, ven 25/12): li programma il turno, che oggi guarda solo 3 giorni avanti.
 
-**Calcio dei prossimi giorni, da approvare appena pronto:** ven 18/12 La schedina del quartiere (in produzione).
+## Che cosa manca fino a ven 15/1
 
-## Che cosa manca fino a gio 14/1
-
-**79 uscite senza contenuto** nei prossimi 28 giorni.
+**85 uscite senza contenuto** nei prossimi 28 giorni.
 
 | Pagina | Primo giorno vuoto | Chi era? | Dipinto qui | I VIP del quartiere | Il Quizzone | Scritto qui | Una è falsa | scorta (al posto di Il weekend) | scorta (niente calcio) | Totale |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Prati | lun 28/12 | 3 | 1 | 2 | 2 | 1 | 2 | 3 | 2 | 16 |
-| Ostia | ven 1/1 | 3 | 1 |  | 2 |  | 1 | 2 | 2 | 11 |
-| Monteverde | ven 1/1 | 3 | 1 | 1 | 2 | 1 | 1 | 2 | 2 | 13 |
-| Garbatella | ven 1/1 | 3 | 1 | 1 | 2 | 1 | 1 | 2 | 2 | 13 |
-| Centocelle | mar 29/12 | 3 | 1 | 1 | 1 |  | 1 | 2 | 3 | 12 |
-| Montesacro | ven 1/1 | 3 | 1 | 2 | 2 | 1 | 1 | 2 | 2 | 14 |
-| **Totale** | | 18 | 6 | 7 | 11 | 4 | 7 | 13 | 13 | **79** |
+| Prati | lun 28/12 | 4 | 1 | 2 | 2 | 1 | 2 | 3 | 2 | 17 |
+| Ostia | ven 1/1 | 4 | 1 |  | 2 |  | 1 | 2 | 2 | 12 |
+| Monteverde | ven 1/1 | 4 | 1 | 1 | 2 | 1 | 1 | 2 | 2 | 14 |
+| Garbatella | ven 1/1 | 4 | 1 | 1 | 2 | 1 | 1 | 2 | 2 | 14 |
+| Centocelle | mar 29/12 | 4 | 1 | 1 | 1 |  | 1 | 2 | 3 | 13 |
+| Montesacro | ven 1/1 | 4 | 1 | 2 | 2 | 1 | 1 | 2 | 2 | 15 |
+| **Totale** | | 24 | 6 | 7 | 11 | 4 | 7 | 13 | 13 | **85** |
 
 La rubrica è quella prevista per il giorno. «scorta» vuol dire una rubrica di scorta qualsiasi, purché diversa dal giorno prima e dal giorno dopo.
 
