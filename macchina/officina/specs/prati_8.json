@@ -1,0 +1,187 @@
+{
+ "slug": "prati_8",
+ "account": "Prati",
+ "color": "#8E3B46",
+ "mun": "I",
+ "street": {
+  "kind": "Piazza",
+  "name": "dei Tribunali"
+ },
+ "narration": "Nel quartiere Prati c'è una piazza dove, sotto le fondamenta di un palazzo, dormiva una ragazza con la sua bambola. È piazza dei Tribunali. Ma chi era? Nel 1889, scavando nella sabbia del Tevere per il Palazzo di Giustizia, gli operai trovarono due sarcofagi del secondo secolo dopo Cristo. In uno, ancora intatto, c'era una ragazza: Crepereia Tryphaena. Accanto a lei c'erano gioielli, una corona di mirto e una bambola d'avorio, con braccia e gambe snodabili. La scoperta fece scalpore in tutta Roma. Oggi la bambola e il corredo si vedono alla Centrale Montemartini, uno dei Musei Capitolini. E il palazzo costruito sopra di lei, il Palazzaccio, è diventato la casa dei tribunali che danno il nome alla piazza. E tu, lo sapevi che sotto il Palazzaccio dormiva Crepereia con la sua bambola?",
+ "music": "/home/claude/davicino/music/antica_1.mp3",
+ "fonti": "Scavi del 1889 per il Palazzo di Giustizia, due sarcofagi del II secolo d.C., Crepereia Tryphaena, gioielli, corona di mirto e bambola d'avorio snodabile, oggi alla Centrale Montemartini: Centrale Montemartini (Musei Capitolini), schede «Crepereia Tryphaena» e «Sarcofago di Crepereia Tryphaena»; Turismo Roma, Palazzo di Giustizia. Scheda «Soggetti da vicino» prati--chi-era--piazza-dei-tribunali (verifica: confermato).",
+ "question_cue": "@Ma chi era?",
+ "subs_from": "@È piazza dei Tribunali",
+ "opening": {
+  "file": "File:Crepereia - la bambola P1120894.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Sotto il Palazzaccio,",
+   "una ragazza e la sua bambola"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@sotto le fondamenta",
+   "file": "File:Courthouse facade, Rome, Italy.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il Palazzaccio, in piazza dei Tribunali",
+    "cue": "@dormiva una ragazza"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È piazza dei Tribunali",
+   "file": "/home/claude/davicino/data/maps/prati_8.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@Nel 1889",
+   "file": "File:Palacio de Justicia, Roma, Italia, 2022-09-15, DD 124.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il Palazzo di Giustizia, sul Tevere",
+    "cue": "@per il Palazzo di Giustizia"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@gli operai trovarono",
+   "file": "File:0090 Centrale Montemartini - Sarcofaghi di Crepereius Euhodus di Crepereia Tryphaena con scheletri dei defunti, II sec., dai lavori di costruzione del Palazzaccio.jpg",
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "chip": {
+    "text": "I due sarcofagi, oggi alla Centrale Montemartini",
+    "cue": "@secondo secolo"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@c'era una ragazza",
+   "file": "File:Crepereia Tryphaena 2.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "namecard": {
+    "title": "Crepereia Tryphaena",
+    "sub": "II secolo d.C.",
+    "cue": "@Crepereia Tryphaena. Accanto"
+   },
+   "chip": {
+    "text": "Il corredo, in una tavola del 1889",
+    "cue": "@ragazza: Crepereia"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Accanto a lei",
+   "file": "File:Centrale Montemartini 13.jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "chip": {
+    "text": "Gioielli e corredo, oggi alla Centrale Montemartini",
+    "cue": "@corona di mirto"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@una bambola d'avorio",
+   "file": "File:Crepereia - la bambola P1120894.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "from": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.5
+   ],
+   "chip": {
+    "text": "La bambola d'avorio di Crepereia",
+    "cue": "@braccia e gambe"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@La scoperta fece scalpore",
+   "big": "1889",
+   "small": [
+    "la scoperta",
+    "fece scalpore"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@Oggi la bambola",
+   "file": "File:Centrale Montemartini 13.jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chip": {
+    "text": "La Centrale Montemartini",
+    "cue": "@Centrale Montemartini"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@E il palazzo costruito",
+   "file": "File:Courthouse facade, Rome, Italy.jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "chip": {
+    "text": "Il Palazzaccio",
+    "cue": "@il Palazzaccio, è"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@è diventato la casa",
+   "file": "File:Palacio de Justicia, Roma, Italia, 2022-09-15, DD 124.jpg",
+   "zoom": [
+    1.12,
+    1.2
+   ]
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo sapevi",
+  "question": [
+   "Sapevi che sotto il Palazzaccio",
+   "dormiva Crepereia?"
+  ],
+  "q_cue": "@E tu, lo sapevi",
+  "file": "/home/claude/davicino/data/maps/prati_8.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

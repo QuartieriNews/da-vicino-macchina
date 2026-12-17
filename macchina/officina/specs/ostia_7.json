@@ -1,0 +1,178 @@
+{
+ "slug": "ostia_7",
+ "account": "Ostia",
+ "color": "#1F6E9C",
+ "mun": "X",
+ "street": {
+  "kind": "Piazza",
+  "name": "Cesario Console"
+ },
+ "narration": "A Ostia c'è una piazza dedicata all'uomo che guidò le navi contro i Saraceni. È piazza Cesario Console. Ma chi era? Nell'estate dell'849 una flotta saracena si preparava a sbarcare a Ostia, per poi assalire Roma. In soccorso arrivarono le navi di Napoli, Amalfi, Gaeta e Sorrento, guidate dal console di Napoli, Cesario. A Ostia le benedisse papa Leone quarto, e il giorno dopo attaccarono. La battaglia restò incerta finché, racconta la cronaca dell'epoca, una tempesta improvvisa disperse le navi saracene. I prigionieri furono portati a Roma e messi a costruire le mura intorno a San Pietro. Quasi sette secoli dopo, la bottega di Raffaello dipinse la battaglia in Vaticano. E tu, lo sapevi che il mare di Ostia ha visto una battaglia decisa da una tempesta?",
+ "music": "/home/claude/davicino/music/medievale_b.mp3",
+ "fonti": "Battaglia di Ostia dell'849, flotta di Napoli, Amalfi, Gaeta e Sorrento guidata dal console Cesario, benedizione di papa Leone IV, tempesta (cronaca del Liber Pontificalis), prigionieri alle mura leonine, affresco della bottega di Raffaello (1514-1515): Wikipedia, Battaglia di Ostia (849); Musei Vaticani, Stanza dell'Incendio di Borgo. Scheda «Soggetti da vicino» ostia--chi-era--piazza-cesario-console (verifica: confermato).",
+ "question_cue": "@Ma chi era?",
+ "subs_from": "@È piazza Cesario Console",
+ "opening": {
+  "file": "File:Raphael - Battle of Ostia.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Ostia",
+  "text": [
+   "La battaglia di Ostia",
+   "decisa da una tempesta"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": "@È piazza Cesario Console",
+   "file": "/home/claude/davicino/data/maps/ostia_7.png",
+   "zone": "Ostia · Municipio X",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@Nell'estate",
+   "file": "File:Mare di Ostia.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il mare di Ostia",
+    "cue": "@dell'849"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@una flotta saracena",
+   "file": "File:Battle of Ostia (Raphael).jpg",
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "from": [
+    0.25,
+    0.6
+   ],
+   "to": [
+    0.3,
+    0.55
+   ],
+   "chip": {
+    "text": "Le navi saracene, nell'affresco della bottega di Raffaello",
+    "cue": "@sbarcare a Ostia"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@In soccorso",
+   "big": "849",
+   "small": [
+    "le navi di Napoli,",
+    "Amalfi, Gaeta e Sorrento"
+   ],
+   "lead": -0.15
+  },
+  {
+   "type": "print",
+   "cue": "@Gaeta e Sorrento",
+   "file": "File:Battle of Ostia (Raphael).jpg",
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "from": [
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.65,
+    0.55
+   ],
+   "chip": {
+    "text": "Le navi in soccorso, guidate da Cesario",
+    "cue": "@console di Napoli"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@A Ostia le benedisse",
+   "file": "File:Leo IV. Leone IV, papa.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Leone IV",
+    "sub": "papa dall'847 all'855",
+    "cue": "@papa Leone quarto"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@La battaglia restò incerta",
+   "file": "File:Raphael - Battle of Ostia.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@una tempesta improvvisa",
+   "file": "File:Mare di Ostia.jpg",
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "chip": {
+    "text": "Una tempesta improvvisa",
+    "cue": "@disperse le navi"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@I prigionieri",
+   "file": "File:Pope Leo IV has a new district built in Rome and encourages the workers to work hard, c. 846.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Leone IV e il cantiere delle nuove mura",
+    "cue": "@intorno a San Pietro"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Quasi sette secoli dopo",
+   "file": "File:Battle of Ostia (Raphael).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Musei Vaticani, Stanza dell'Incendio di Borgo",
+    "cue": "@dipinse la battaglia"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo sapevi",
+  "question": [
+   "Sapevi che a Ostia una tempesta",
+   "decise una battaglia?"
+  ],
+  "q_cue": "@E tu, lo sapevi",
+  "file": "/home/claude/davicino/data/maps/ostia_7.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

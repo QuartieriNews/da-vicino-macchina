@@ -1,0 +1,149 @@
+{
+ "slug": "garbatella_7",
+ "account": "Garbatella",
+ "color": "#B04E37",
+ "mun": "VIII",
+ "street": {
+  "kind": "Via",
+  "name": "Giovannipoli"
+ },
+ "narration": "Alla Garbatella c'è la via di una città che non esiste più. È via Giovannipoli. Ma che cos'era? Verso l'880, papa Giovanni ottavo fece costruire una cinta di mura intorno alla basilica di San Paolo e al suo monastero, per difenderli dalle incursioni dei Saraceni. Nacque così un borgo fortificato: Giovannipoli, la città di Giovanni. Insieme a Gregoriopoli e a Porto, proteggeva la strada che dal mare portava a Roma. Nell'orto dei monaci di San Paolo, aperto al pubblico nel 2013, si vedono ancora i resti medievali: un portico a colonne, le stanze dei monaci e la base del più antico piccolo campanile conservato a Roma. E tu, lo sapevi che San Paolo aveva le sue mura, e una città con il nome di un papa?",
+ "music": "/home/claude/davicino/music/medievale_a.mp3",
+ "fonti": "Mura di papa Giovanni VIII verso l'880 intorno a San Paolo contro le incursioni saracene, Giovannipoli con Gregoriopoli e Porto, orto dei monaci aperto nel 2013 con portico, ambienti dei monaci e base del più antico piccolo campanile di Roma: Treccani (Giovanni VIII), Vatican News, Basilica di San Paolo fuori le mura. Scheda «Soggetti da vicino» garbatella--chi-era--via-giovannipoli (verifica: confermato).",
+ "question_cue": "@Ma che cos'era?",
+ "subs_from": "@È via Giovannipoli",
+ "opening": {
+  "file": "File:Johann Nepomuk Schönberg - Pope John VIII negotiates with the Saracens.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Garbatella",
+  "text": [
+   "La città scomparsa",
+   "con il nome di un papa"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": "@È via Giovannipoli",
+   "file": "/home/claude/davicino/data/maps/garbatella_7.png",
+   "zone": "Garbatella · Municipio VIII",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": "@Verso l'880",
+   "file": "File:Ioannes VIII. Giovanni VIII, papa.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Giovanni VIII",
+    "sub": "papa dall'872 all'882",
+    "cue": "@papa Giovanni ottavo"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@intorno alla basilica",
+   "file": "File:Front of the Basilica of Saint Paul Outside the Walls - Roma - Italy.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La basilica di San Paolo fuori le mura",
+    "cue": "@San Paolo e"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@per difenderli",
+   "file": "File:Johann Nepomuk Schönberg - Pope John VIII negotiates with the Saracens.jpg",
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "chip": {
+    "text": "Giovanni VIII tratta con i Saraceni (dipinto, 1868 circa)",
+    "cue": "@dei Saraceni"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Nacque così",
+   "file": "File:Front of the Basilica of Saint Paul Outside the Walls - Roma - Italy.jpg",
+   "zoom": [
+    1.15,
+    1.25
+   ],
+   "chip": {
+    "text": "Il borgo nacque intorno alla basilica",
+    "cue": "@borgo fortificato"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@la città di Giovanni",
+   "big": "GIOVANNIPOLI",
+   "small": [
+    "la città",
+    "di Giovanni"
+   ],
+   "lead": -0.2
+  },
+  {
+   "type": "photo",
+   "cue": "@Insieme a Gregoriopoli",
+   "file": "File:Mare di Ostia.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La strada dal mare a Roma",
+    "cue": "@dal mare portava"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Nell'orto dei monaci",
+   "file": "File:S Paolo FLM - nel chiostro Sinicio recino 1120842.JPG",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "Nell'abbazia di San Paolo",
+    "cue": "@aperto al pubblico"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@un portico a colonne",
+   "file": "File:Roma - Basilica di San Paolo fuori le mura - 2023-09-04 22-23-18 001.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo sapevi",
+  "question": [
+   "Sapevi che San Paolo",
+   "aveva le sue mura?"
+  ],
+  "q_cue": "@E tu, lo sapevi",
+  "file": "/home/claude/davicino/data/maps/garbatella_7.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "slug": "montesacro_7",
+ "account": "Montesacro",
+ "color": "#4F6B3A",
+ "mun": "III",
+ "street": {
+  "kind": "Via",
+  "name": "Villa di Faonte"
+ },
+ "narration": "A Montesacro c'è una via che forse ricorda l'ultima notte di Nerone. È via Villa di Faonte. Ma chi era Faonte? Era un liberto dell'imperatore, cioè un ex schiavo, e aveva una villa fuori Roma. Nel 68 dopo Cristo Nerone, ormai abbandonato da tutti, scappò proprio lì. Lo storico Svetonio mette la villa tra la via Nomentana e la via Salaria, vicino al quarto miglio. Nerone arrivò dal retro, tra canne e rovi, e si fece scavare la fossa ripetendo: che artista muore con me. Quando sentì arrivare i cavalieri, si tolse la vita. I resti trovati tra via delle Vigne Nuove e via Passo del Turchino furono riconosciuti come la sua villa, ma prove certe non ce ne sono. E tu, lo sapevi che forse Nerone è morto a Montesacro?",
+ "music": "/home/claude/davicino/music/antica_2.mp3",
+ "fonti": "Fuga e morte di Nerone nella villa del liberto Faonte tra Nomentana e Salaria al quarto miglio: Svetonio, Vita di Nerone. Resti tra via delle Vigne Nuove e via Passo del Turchino, identificazione incerta: Turismo Roma, Villa di Faonte. Scheda «Soggetti da vicino» montesacro--chi-era--via-villa-di-faonte (verifica: confermato).",
+ "question_cue": "@Ma chi era Faonte?",
+ "subs_from": "@È via Villa di Faonte",
+ "opening": {
+  "file": "File:Death of Nero by Smirnov FRAME by shakko 01.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Montesacro",
+  "text": [
+   "L'ultima notte",
+   "di Nerone"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": "@È via Villa di Faonte",
+   "file": "/home/claude/davicino/data/maps/montesacro_7.png",
+   "zone": "Montesacro · Municipio III",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": "@Era un liberto",
+   "file": "File:Bust of Nero (GL 321).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Nerone",
+    "sub": "imperatore dal 54 al 68",
+    "cue": "@dell'imperatore, cioè"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Nel 68 dopo Cristo",
+   "big": "68 d.C.",
+   "small": [
+    "la fuga",
+    "da Roma"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "print",
+   "cue": "@abbandonato da tutti",
+   "file": "File:Bust of Nero 01 (51221213263).jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@Lo storico Svetonio",
+   "file": "File:Suetonius, De vita Caesarum, Berlin, Ms. lat. fol. 28.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "Le «Vite dei Cesari» di Svetonio (codice del 1477)",
+    "cue": "@la via Nomentana"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Nerone arrivò dal retro",
+   "file": "File:Death of Nero by Smirnov FRAME by shakko 01.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La morte di Nerone, dipinto di Vasilij Smirnov",
+    "cue": "@canne e rovi"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@si fece scavare",
+   "file": "File:Suetonius, De vita Caesarum, Berlin, Ms. lat. fol. 28.jpg",
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "chip": {
+    "text": "«Qualis artifex pereo», scrive Svetonio",
+    "cue": "@che artista muore"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Quando sentì arrivare",
+   "file": "File:Death of Nero by Smirnov FRAME by shakko 01.jpg",
+   "zoom": [
+    1.2,
+    1.3
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@I resti trovati",
+   "file": "File:Bust of Nero 01 (51221213263).jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@ma prove certe",
+   "file": "File:Bust of Nero (GL 321).jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ]
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo sapevi",
+  "question": [
+   "Sapevi che forse Nerone",
+   "è morto a Montesacro?"
+  ],
+  "q_cue": "@E tu, lo sapevi",
+  "file": "/home/claude/davicino/data/maps/montesacro_7.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}
