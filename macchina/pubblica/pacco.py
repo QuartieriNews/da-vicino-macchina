@@ -143,7 +143,8 @@ for acc in ["prati", "ostia", "monteverde", "garbatella", "centocelle", "montesa
         formato = r["formato"]; ext = "mp4" if formato == "reel" else "zip"
         rel = f"{data}/{acc}--{i}.{ext}"
         if formato == "reel":
-            reel(sorgente_reel(i), f"{OUT}/{rel}", copia=i.startswith("vip-"))
+            src_ = sorgente_reel(i)  # VIP: solo audio se il video è già leggero (zip di Drive); i VIP rifatti si ricodificano (18/12)
+            reel(src_, f"{OUT}/{rel}", copia=i.startswith("vip-") and os.path.getsize(src_) < 20 * 2**20)
         else:
             carosello(f"{M}/{r['file']['schede']}", f"{OUT}/{rel}")
         righe.append({"data": data, "account": acc, "asset_id": ASSET[acc], "ora": ORA[acc], "id": i,
