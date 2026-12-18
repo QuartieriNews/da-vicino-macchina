@@ -1,6 +1,9 @@
 """Controllo dei testi a schermo per i reel di ogni rubrica, anche quelli non fatti con HyperFrames (regia, 18/12).
 
-  python3 codice/zona_sicura.py <video.mp4> [--json out.json] [--fotogrammi 24]
+  python3 codice/zona_sicura.py <video.mp4> [--json out.json] [--fotogrammi 24] [--solo-frasi]
+
+--solo-frasi: solo le frasi vietate. Per i reel fatti con HyperFrames (i quiz), dove la zona sicura l'ha già controllata
+`hyperframes check` e le decorazioni del terzo basso (il tavolo di Una è falsa, lo studio del Quizzone) sono volute.
 
 Porta a tutti i motori (Chi era?, VIP, Scritto qui, Dipinto qui…) i due controlli che HyperFrames fa da solo sui quiz:
 1. **Zona sicura** di Instagram Reels, TikTok e Shorts: il testo da leggere sta tra 288 e 1248 px in verticale; sotto i 1248
@@ -49,7 +52,7 @@ def parole_vere(righe, conf=70):
     return [r for r in righe if r[1] >= conf and len(re.sub(r"[^A-Za-zÀ-ÿ]", "", r[0])) >= 3]
 
 
-def controlla(video, n=24):
+def controlla(video, n=24, solo_frasi=False):
     d = durata(video)
     tmp = tempfile.mkdtemp()
     fuori, vietate, campioni = [], [], []
@@ -64,7 +67,7 @@ def controlla(video, n=24):
                 vietate.append({"t": round(t, 1), "perche": perche})
         # fascia bassa (y >= 1248) e colonna dei pulsanti (x > 888, 840-1248), ingrandite per leggere meglio
         trovato = []
-        for nome, crop in (("sotto 1248 px", "1080:672:0:1248"), ("colonna dei pulsanti", "192:408:888:840")):
+        for nome, crop in ([] if solo_frasi else  (("sotto 1248 px", "1080:672:0:1248"), ("colonna dei pulsanti", "192:408:888:840"))):
             g = f"{tmp}/g{i:02d}.png"
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vf", f"crop={crop},scale=iw*2:ih*2", g], check=True)
             pv = parole_vere(ocr(g))
@@ -95,7 +98,7 @@ def controlla(video, n=24):
 if __name__ == "__main__":
     a = sys.argv[1:]
     n = int(a[a.index("--fotogrammi") + 1]) if "--fotogrammi" in a else 24
-    r = controlla(a[0], n)
+    r = controlla(a[0], n, solo_frasi="--solo-frasi" in a)
     if "--json" in a:
         json.dump(r, open(a[a.index("--json") + 1], "w"), ensure_ascii=False, indent=1)
     print(json.dumps(r, ensure_ascii=False, indent=1))

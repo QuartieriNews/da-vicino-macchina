@@ -6,42 +6,48 @@
    "nome": "Prati",
    "ora": "18:30",
    "ora_schedina": "15:00",
-   "ora_seconda_uscita": "13:00"
+   "ora_seconda_uscita": "13:00",
+   "colore": "#8E3B46"
   },
   {
    "id": "ostia",
    "nome": "Ostia",
    "ora": "18:35",
    "ora_schedina": "15:05",
-   "ora_seconda_uscita": "13:05"
+   "ora_seconda_uscita": "13:05",
+   "colore": "#1F6E9C"
   },
   {
    "id": "monteverde",
    "nome": "Monteverde",
    "ora": "18:40",
    "ora_schedina": "15:10",
-   "ora_seconda_uscita": "13:10"
+   "ora_seconda_uscita": "13:10",
+   "colore": "#2F6B45"
   },
   {
    "id": "garbatella",
    "nome": "Garbatella",
    "ora": "18:45",
    "ora_schedina": "15:15",
-   "ora_seconda_uscita": "13:15"
+   "ora_seconda_uscita": "13:15",
+   "colore": "#B04E37"
   },
   {
    "id": "centocelle",
    "nome": "Centocelle",
    "ora": "18:50",
    "ora_schedina": "15:20",
-   "ora_seconda_uscita": "13:20"
+   "ora_seconda_uscita": "13:20",
+   "colore": "#6A4C8C"
   },
   {
    "id": "montesacro",
    "nome": "Montesacro",
    "ora": "18:55",
    "ora_schedina": "15:25",
-   "ora_seconda_uscita": "13:25"
+   "ora_seconda_uscita": "13:25",
+   "colore": "#4F6B3A"
   }
  ],
  "obiettivi": {
@@ -148,5 +154,6 @@
    "1/2"
   ],
   "_nota": "Decisioni di Riccardo del 18/12: due Chi era? a settimana per pagina; storie per almeno 7 mesi per ogni pagina; zone secondarie (Borgo per Prati, Acilia per Ostia…) di norma 1 puntata su 4, mai due di fila; se non basta, la quota sale al minimo necessario (1 su 3, poi 1 su 2) e torna giù quando la ricerca aggiunge storie del centro. Il calcolo è in strumenti/quote_zone.py; il giorno del venerdì è una proposta di Claude (Riccardo ha deciso il numero, non il giorno)."
- }
+ },
+ "_nota_colori": "18/12: il colore di ogni pagina sta qui (prima solo in lavoro/coda-items.json, senza Prati e Garbatella). Prati #8E3B46 come Chi era? Prati 7 e 8; Garbatella #B04E37."
 }

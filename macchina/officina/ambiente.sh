@@ -51,6 +51,10 @@ else
   echo "ambiente: lavoro/spesa.json non trovato, TETTO_EUR lasciato com'è"
 fi
 
+# 2b. programmi che il giro dei quiz usa (giro di prova del 18/12: mancavano)
+python3 -c "import faster_whisper, num2words" 2>/dev/null || pip install -q --break-system-packages faster-whisper num2words >/dev/null 2>&1
+python3 -c "import faster_whisper, num2words" 2>/dev/null && echo "ambiente: faster-whisper e num2words pronti" || echo "ambiente: MANCANO faster-whisper o num2words"
+
 # 3. cartelle della coda
 mkdir -p "$MACCHINA/coda/v" "$MACCHINA/coda/p"
 

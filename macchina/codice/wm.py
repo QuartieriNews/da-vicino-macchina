@@ -60,6 +60,27 @@ def login():
     return _logged[0]
 
 
+# Misure standard delle miniature di Wikimedia. Chiedere una miniatura larga quanto o più del file restituisce
+# l'originale («thumbnail_unscaled») e upload.wikimedia.org può bloccare per 600 s: lo ha fatto il 18/12 nel giro
+# di prova dei quiz (macchina/officina/DIARIO.md). Si chiede sempre la misura standard più grande sotto la larghezza del file.
+STANDARD = (3840, 2560, 1920, 1280, 960, 500, 330, 250, 120)
+
+
+def misura_sicura(larghezza_file, voluta=1920):
+    """La misura standard più grande, non oltre «voluta» e strettamente sotto la larghezza del file."""
+    return next((s_ for s_ in STANDARD if s_ <= voluta and s_ < larghezza_file), 120)
+
+
+def miniatura(url_originale, larghezza_file, voluta=1920):
+    """URL della miniatura standard di un file di Commons, costruito dall'URL dell'originale."""
+    w = misura_sicura(larghezza_file, voluta)
+    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/[^/]+)/(\w/\w\w)/([^/]+)$", url_originale or "")
+    if not m:
+        return None
+    base, cart, nome = m.groups()
+    return f"{base}/thumb/{cart}/{nome}/{w}px-{nome}"
+
+
 def search(q, n=40, width=1920):
     login()
     u = API + "?" + urllib.parse.urlencode({
@@ -72,7 +93,10 @@ def search(q, n=40, width=1920):
         if ii.get("mime") != "image/jpeg":
             continue
         clean = lambda k: re.sub("<[^>]+>", "", m.get(k, {}).get("value", "")).strip()
-        out.append({"title": p["title"], "w": ii["width"], "h": ii["height"], "thumb": ii.get("thumburl"),
+        thumb = ii.get("thumburl")
+        if ii["width"] <= width or (thumb and thumb == ii.get("url")):   # sarebbe l'originale: misura standard sotto
+            thumb = miniatura(ii.get("url"), ii["width"], width) or thumb
+        out.append({"title": p["title"], "w": ii["width"], "h": ii["height"], "thumb": thumb,
                     "page": ii.get("descriptionurl"), "license": clean("LicenseShortName"),
                     "artist": clean("Artist")[:120], "desc": clean("ImageDescription")[:200]})
     return out
