@@ -189,6 +189,7 @@ def main():
             lay.save(f"{A}/img/{nome}")
             top = max(372, min(sp.get("top", 356), 372))
             z = sp.get("zoom", (1.0, 1.04))
+            z = (1.0, min(1.08, z[1] / z[0]))              # il vecchio motore ingrandiva la stampa fino a 1,45: qui resta nel suo spazio
             body += (f'<img id="pr" src="assets/img/{nome}" alt="" style="position:absolute;left:{540 - lay.width / 2:.0f}px;'
                      f'top:{top - pad:.0f}px;width:{lay.width}px;transform-origin:50% 50%">')
             js = f'\ntl.fromTo("#pr", {{ scale: {z[0]} }}, {{ scale: {z[1]}, duration: {r(d)}, ease: "sine.inOut" }}, 0);'
