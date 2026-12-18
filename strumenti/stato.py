@@ -357,7 +357,7 @@ def main():
                 f = os.path.join(x.soggetti, f"{acc}-{rub}.json")
                 if not os.path.exists(f):
                     continue
-                n = 0
+                n = sec = 0
                 schede = json.load(open(f))
                 senza_zona = rub == "chi-era" and all(s.get("nel_quartiere") is None for s in schede)
                 for s in schede:
@@ -366,8 +366,12 @@ def main():
                     chiave = liscio(s.get("via")) if rub == "chi-era" else liscio(re.sub(r"\(.*?\)", "", s.get("persona") or ""))
                     if chiave and chiave in gia:
                         continue
-                    n += 1
-                soggetti[(acc, rub)] = f"fino a {n}" if senza_zona else n
+                    if s.get("secondaria"):
+                        sec += 1      # zona secondaria (Borgo per Prati): al massimo una puntata su quattro
+                    else:
+                        n += 1
+                soggetti[(acc, rub)] = (f"fino a {n}" if senza_zona else n) if not sec else \
+                    f"{n} + {sec} di {next((s.get('zona') for s in schede if s.get('secondaria')), 'zona secondaria')} (al massimo 1 su 4)"
 
     # ── STATO.md ───────────────────────────────────────────────────────────────────────────────
     nomi = {p["id"]: p["nome"] for p in pagine}
