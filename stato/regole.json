@@ -118,7 +118,7 @@
     "2026-12-15": "La schedina spostata a venerdì 18/12: quel giorno non è uscito niente"
   },
   "avvisi": [
-    "Il testo nuovo del turno di programmazione (dieci giorni avanti, esito segnato nel database della pagina-coda) aspetta l'approvazione di Riccardo da una conversazione collegata al PC PERSONALE: fino ad allora il turno guarda 3 giorni avanti e non segna ciò che programma.",
+    "Dal 18/12 alle 10:26 il turno di programmazione ha il testo nuovo: dieci giorni avanti, al massimo 12 post per giro, esito segnato anche nel database della pagina-coda (collezione «programmazioni»). Il primo giro con il testo nuovo è il 18/12 alle 13:47. Il turno «Aggiorna calendario» non legge ancora quel database: finché non lo legge, il Calendario da vicino può mostrare «nel pacco» post già programmati.",
     "Questi avvisi si tolgono da regole.json quando non sono più veri."
   ],
   "_avvisi": "Righe mostrate in cima a STATO.md: cose vere adesso che le fonti non sanno dire. Vanno tolte quando non servono più."
