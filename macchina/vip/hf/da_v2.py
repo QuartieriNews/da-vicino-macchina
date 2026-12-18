@@ -29,6 +29,8 @@ def crediti():
         autore = re.sub(r"^(sconosciuto|unknown|ignoto)$", "autore sconosciuto", (r.get("autore") or "").strip(), flags=re.I)
         autore = re.sub(r"(Unknown author)+|(Autore sconosciuto)+", "autore sconosciuto", re.sub(r"^(Foto|Photo|Photograph)\s+", "", autore)) or "autore sconosciuto"
         lic = (r.get("licenza") or "").strip()
+        if len(autore) > 40:                          # crediti lunghi (citazioni di libri): nome breve a schermo
+            autore = autore[:38].rsplit(" ", 1)[0].rstrip(",:;") + "…"
         out[r["file"]] = f"Foto {autore}" + (f" · {lic}" if lic else "")
     return out
 

@@ -329,10 +329,12 @@ for i, b in enumerate(beats):
         if len(b["text"]) > 60:
             s = min(s, 78)
         fam = TH["quote"]
-        body = bg + f'<p class="ctr qt" id="qt" style="top:520px;{fontcss(fam)};font-size:{s}px;line-height:1.18;color:{colore("ink", su_scuro)}">'
+        # citazione e autore in una colonna: l'autore segue il testo e resta sopra i sottotitoli
+        body = bg + f'<div class="ctr" style="top:470px"><p class="qt" id="qt" style="margin:0;{fontcss(fam)};font-size:{s}px;line-height:1.18;color:{colore("ink", su_scuro)}">'
         body += " ".join(f'<span id="w{n}">{esc(w)}</span>' for n, w in enumerate(words)) + "</p>"
         if b.get("who"):
-            body += f'<p class="ctr" id="who" style="top:1110px;{fontcss("pf_bi")};font-size:40px;color:{colore("accent", su_scuro)}">{esc(b["who"])}</p>'
+            body += f'<p id="who" style="margin:34px 0 0;{fontcss("pf_bi")};font-size:40px;color:{colore("accent", su_scuro)}">{esc(b["who"])}</p>'
+        body += "</div>"
         css = "#root .qt{text-wrap:balance;text-shadow:0 4px 24px #0006}"
         if b.get("sync"):
             start = cue_t(b.get("cue"), t0, lead=0) if b.get("cue") is not None else t0
@@ -405,8 +407,8 @@ for i, b in enumerate(beats):
             p = PICS[str(it["pic"])]
             x = CX - wpx / 2 if n_it == 1 else CX - wpx - 20 + n * (wpx + 40)
             ang = b.get("angle", -2) if n_it == 1 else (-3 if n == 0 else 3)
-            body += (f'<figure id="pr{n}" style="position:absolute;left:{x:.0f}px;top:{350 if n_it == 1 else 470}px;width:{wpx:.0f}px;margin:0;padding:16px 16px 0;background:#F7F1E8;'
-                     f'box-shadow:0 24px 60px #0007;transform:rotate({ang}deg)"><img src="{p["src"]}" alt="" style="width:100%;height:{wpx * (1.05 if n_it == 1 else 1.18):.0f}px;object-fit:cover;display:block">'
+            body += (f'<figure id="pr{n}" style="position:absolute;left:{x:.0f}px;top:{330 if n_it == 1 else 470}px;width:{wpx:.0f}px;margin:0;padding:16px 16px 0;background:#F7F1E8;'
+                     f'box-shadow:0 24px 60px #0007;transform:rotate({ang}deg)"><img src="{p["src"]}" alt="" style="width:100%;height:{wpx * (0.95 if n_it == 1 else 1.18):.0f}px;object-fit:cover;display:block">'
                      f'<figcaption style="{fontcss("caveat")};font-size:44px;line-height:1.1;color:{INK};text-align:center;padding:10px 4px 14px">{esc(it.get("name") or "")}</figcaption></figure>'
                      f'<p class="credit" style="bottom:{822 + 44 * n}px">{esc(p["credit"])}</p>')
             tt = 0.15 if n == 0 or it.get("cue") is None else rel(it.get("cue"))
