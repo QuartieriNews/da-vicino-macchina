@@ -22,7 +22,9 @@ REGOLE = os.path.join(os.path.dirname(QUIZ), "..", "stato", "regole.json")
 
 def crediti():
     out = {}
-    for r in csv.DictReader(open(f"{MAG}/immagini/catalogo-vip.csv", encoding="utf-8")):
+    import glob
+    righe = [r for f in sorted(glob.glob(f"{MAG}/immagini/catalogo-*.csv")) for r in csv.DictReader(open(f, encoding="utf-8"))]
+    for r in righe:
         autore = (r.get("autore") or "").strip() or "autore sconosciuto"
         lic = (r.get("licenza") or "").strip()
         out[r["file"]] = f"Foto {autore}" + (f" · {lic}" if lic else "")

@@ -224,7 +224,7 @@ def scene(cid, d, css, body, js):
 #root{{position:absolute;inset:0;overflow:hidden;font-family:Inter,sans-serif;color:{CREAM}}}
 #root .full{{position:absolute;inset:0}}
 #root .full img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
-#root .credit{{position:absolute;right:192px;top:356px;padding:4px 10px;border-radius:8px;background:#000000a0;font:500 28px/1.2 Inter;color:#FBF6EC;text-align:right;max-width:600px}}
+#root .credit{{position:absolute;right:192px;top:1046px;padding:4px 10px;border-radius:8px;background:#000000a0;font:500 28px/1.2 Inter;color:#FBF6EC;text-align:right;max-width:600px}}
 #root .chip{{position:absolute;left:{CX}px;transform:translateX(-50%);padding:12px 22px;border-radius:999px;background:{CREAM};color:{INK};font:700 32px/1.15 Inter;white-space:nowrap;max-width:{MAXW}px;overflow:hidden;text-overflow:ellipsis;box-shadow:0 8px 24px #0006}}
 #root .ctr{{position:absolute;left:{CX - MAXW // 2}px;width:{MAXW}px;text-align:center}}
 {css}

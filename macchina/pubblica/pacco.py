@@ -83,6 +83,8 @@ def didascalia(i, acc):
         n = i.rsplit("-", 1)[1]
         return re.search(r"=== [^\n]*? " + n + r" · [^\n]*===\n(.*?)(?=\n=== |\Z)", s, re.S).group(1)
     if i.startswith("vip-") and not i.endswith("-carosello"):
+        f = f"{M}/innesto/rifatti/{i}/didascalia.txt"  # 18/12: VIP rimontati o nuovi dell'officina (HyperFrames)
+        if os.path.exists(f): return open(f).read()
         if C.get(i, {}).get("didascalia"): return C[i]["didascalia"]
         T = {x["slug"]: x for x in json.load(open(f"{M}/storie/vip/tutti.json"))}
         return T[i]["caption"]
