@@ -105,6 +105,12 @@ def main():
             for r in righe:
                 w.writerow(r)
     json.dump(N, open(f"{DATI}/nomi.json", "w"), ensure_ascii=False, indent=0)
+    sc = f"{MAG}/.git/info/sparse-checkout"           # magazzino sparso: i file nuovi restano anche dopo un pull
+    if os.path.exists(sc):
+        gia_sc = set(open(sc).read().split())
+        nuovi = [f"/immagini/{v}" for v in esito.values() if v.endswith(".jpg") and f"/immagini/{v}" not in gia_sc]
+        if nuovi:
+            open(sc, "a").write("".join(x + "\n" for x in nuovi))
     print(json.dumps(esito, ensure_ascii=False, indent=1))
 
 
