@@ -1,0 +1,176 @@
+{
+ "durata_s": 53.29,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Torrino, teatro del Torrino. Su questo palco, a cinque anni, debuta un bambino. È il figlio del direttore artistico, Luca Pizzurro. Si chiama Gabriele Pizzurro, classe 2004. A 8 anni parte per la prima turne. È l'umière nella bella e la bestia. Poi Pinocchio, Commissioni di Bambino, simbano il relleone. Con la compagnia dei giovani del Torrino, nel 2018, è Peter Bampels nel diario di Anna Frank. Studia alla Paolo grassi di Milano e alla Academia Silvio D'Amico. A 17 anni, Beppe Fiorello lo sceglie come coprotagonista di stranizza da Mori. Nel 2023, Alfarnesi Artaus Award è pregnato come attore rivelazione. Tutto è cominciato qui a cinque anni su palco di casa.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.0,
+    "t": "Torrino, teatro del Torrino. Su questo palco, a cinque anni, debuta un bambino."
+   },
+   {
+    "da": 7.0,
+    "a": 10.7,
+    "t": "È il figlio del direttore artistico, Luca Pizzurro."
+   },
+   {
+    "da": 10.7,
+    "a": 15.0,
+    "t": "Si chiama Gabriele Pizzurro, classe 2004."
+   },
+   {
+    "da": 15.0,
+    "a": 17.7,
+    "t": "A 8 anni parte per la prima turne."
+   },
+   {
+    "da": 17.7,
+    "a": 20.1,
+    "t": "È l'umière nella bella e la bestia."
+   },
+   {
+    "da": 20.1,
+    "a": 22.9,
+    "t": "Poi Pinocchio,"
+   },
+   {
+    "da": 22.9,
+    "a": 24.5,
+    "t": "Commissioni di Bambino, simbano il relleone."
+   },
+   {
+    "da": 24.9,
+    "a": 27.8,
+    "t": "Con la compagnia dei giovani del Torrino, nel 2018,"
+   },
+   {
+    "da": 27.8,
+    "a": 30.5,
+    "t": "è Peter Bampels nel diario di Anna Frank."
+   },
+   {
+    "da": 31.5,
+    "a": 34.7,
+    "t": "Studia alla Paolo grassi di Milano e alla Academia Silvio D'Amico."
+   },
+   {
+    "da": 34.7,
+    "a": 40.3,
+    "t": "A 17 anni, Beppe Fiorello lo sceglie come coprotagonista di stranizza da Mori."
+   },
+   {
+    "da": 40.3,
+    "a": 46.0,
+    "t": "Nel 2023, Alfarnesi Artaus Award è pregnato come attore rivelazione."
+   },
+   {
+    "da": 46.0,
+    "a": 51.0,
+    "t": "Tutto è cominciato qui a cinque anni su palco di casa."
+   }
+  ],
+  "fine_voce_s": 51.0,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    3.5999999046325684,
+    40.5,
+    30.299999237060547
+   ],
+   [
+    16.700000762939453,
+    25.600000381469727,
+    19.299999237060547
+   ],
+   [
+    16.5,
+    26.5,
+    18.100000381469727
+   ],
+   [
+    25.899999618530273,
+    23.600000381469727,
+    14.100000381469727
+   ],
+   [
+    14.100000381469727,
+    25.899999618530273,
+    11.699999809265137
+   ],
+   [
+    26.899999618530273,
+    23.600000381469727,
+    20.299999237060547
+   ],
+   [
+    5.5,
+    27.100000381469727,
+    9.399999618530273
+   ],
+   [
+    5.5,
+    8.600000381469727,
+    7.0
+   ],
+   [
+    5.5,
+    19.700000762939453,
+    6.5
+   ],
+   [
+    8.199999809265137,
+    16.0,
+    8.199999809265137
+   ],
+   [
+    8.199999809265137,
+    27.799999237060547,
+    13.899999618530273
+   ],
+   [
+    5.5,
+    9.800000190734863,
+    7.900000095367432
+   ],
+   [
+    5.699999809265137,
+    23.700000762939453,
+    11.300000190734863
+   ],
+   [
+    7.900000095367432,
+    28.700000762939453,
+    9.899999618530273
+   ],
+   [
+    17.200000762939453,
+    25.200000762939453,
+    19.5
+   ],
+   [
+    15.699999809265137,
+    22.700000762939453,
+    7.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Torrino, teatro del Torrino. Su questo palco, a cinque anni, debuta un bambino. …»): va detto «quartiere Torrino»"
+ },
+ "modello_voce": "base",
+ "id": "vip-torrino-gabriele-pizzurro"
+}

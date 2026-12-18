@@ -1,0 +1,161 @@
+{
+ "durata_s": 50.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Tutte le case uguali col pratino davanti, così Michaela Ramazzotti ricorda laxia, dove è nata e cresciuta. La spiaggia di ostia racconta la pochi passi. La tre dici anni manda una sua foto alla rivista, Cioè, e la vrendono subito. Diventa una ragazza dei fotoromanzi e sul sette la compagna al Papa. A 18 anni lascia il quartiere per in cinema. All'inizio la scartano per la voce un po' roca. Poi arrivano zora alla vampira con Carlo Verdone e in film di Paolo Virzi. Con la prima cosa bella nel 2010, pince il David di Donatello come migliora attrice. Nel 2023 debuta la regia con felicità, premio del pubblico a Venezia. Lo girà anche qui tra le case popolare di fiumicino e di ostia. Sono luoghi dove c'è tanta bellezza, ma c'è anche tanto dolore.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 5.5,
+    "t": "Tutte le case uguali col pratino davanti, così Michaela Ramazzotti ricorda laxia,"
+   },
+   {
+    "da": 5.5,
+    "a": 9.7,
+    "t": "dove è nata e cresciuta. La spiaggia di ostia racconta la pochi passi."
+   },
+   {
+    "da": 9.7,
+    "a": 14.3,
+    "t": "La tre dici anni manda una sua foto alla rivista, Cioè, e la vrendono subito."
+   },
+   {
+    "da": 14.3,
+    "a": 18.0,
+    "t": "Diventa una ragazza dei fotoromanzi e sul sette la compagna al Papa."
+   },
+   {
+    "da": 18.0,
+    "a": 23.7,
+    "t": "A 18 anni lascia il quartiere per in cinema. All'inizio la scartano per la voce un po' roca."
+   },
+   {
+    "da": 23.7,
+    "a": 28.6,
+    "t": "Poi arrivano zora alla vampira con Carlo Verdone e in film di Paolo Virzi."
+   },
+   {
+    "da": 29.2,
+    "a": 33.9,
+    "t": "Con la prima cosa bella nel 2010, pince il David di Donatello come migliora attrice."
+   },
+   {
+    "da": 33.9,
+    "a": 39.1,
+    "t": "Nel 2023 debuta la regia con felicità, premio del pubblico a Venezia."
+   },
+   {
+    "da": 39.1,
+    "a": 43.0,
+    "t": "Lo girà anche qui tra le case popolare di fiumicino e di ostia."
+   },
+   {
+    "da": 43.0,
+    "a": 47.5,
+    "t": "Sono luoghi dove c'è tanta bellezza, ma c'è anche tanto dolore."
+   }
+  ],
+  "fine_voce_s": 47.5,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.5,
+    14.899999618530273,
+    7.300000190734863
+   ],
+   [
+    43.20000076293945,
+    37.20000076293945,
+    30.5
+   ],
+   [
+    11.800000190734863,
+    24.5,
+    18.899999618530273
+   ],
+   [
+    5.400000095367432,
+    10.0,
+    7.5
+   ],
+   [
+    5.5,
+    31.899999618530273,
+    8.899999618530273
+   ],
+   [
+    8.5,
+    24.100000381469727,
+    11.800000190734863
+   ],
+   [
+    5.5,
+    9.800000190734863,
+    9.100000381469727
+   ],
+   [
+    5.5,
+    37.79999923706055,
+    10.0
+   ],
+   [
+    5.5,
+    13.899999618530273,
+    9.5
+   ],
+   [
+    5.5,
+    25.5,
+    9.699999809265137
+   ],
+   [
+    7.900000095367432,
+    26.399999618530273,
+    12.399999618530273
+   ],
+   [
+    3.9000000953674316,
+    14.699999809265137,
+    7.099999904632568
+   ],
+   [
+    4.0,
+    38.099998474121094,
+    7.099999904632568
+   ],
+   [
+    44.70000076293945,
+    45.400001525878906,
+    37.599998474121094
+   ],
+   [
+    3.700000047683716,
+    18.399999618530273,
+    10.100000381469727
+   ],
+   [
+    8.5,
+    21.200000762939453,
+    8.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-ostia-micaela-ramazzotti"
+}

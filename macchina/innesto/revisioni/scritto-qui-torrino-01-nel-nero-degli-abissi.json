@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-torrino-01-nel-nero-degli-abissi",
+ "rubrica": "scritto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-torrino-01-nel-nero-degli-abissi-1080p.mp4",
+ "titolo": "scritto qui torrino 01 nel nero degli abissi",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Scena d'azione molto forte e ambientata in un punto iconico e riconoscibilissimo (il laghetto dell'EUR).",
+   "La trama incuriosisce subito e crea tensione con il dettaglio del commissario che non sa nuotare.",
+   "Rispetta appieno il format della rubrica svelando autore e titolo solo alla fine."
+  ],
+  "modifiche": [
+   {
+    "cosa": "La call to action finale ('quante volte hai fatto il giro del laghetto?') è un po' banale: meglio chiedere se conoscevano questo noir ambientato proprio lì.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 990,
+   "token_out": 215,
+   "usd": 0.00155,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: mancata menzione di 'quartiere Torrino' all'apertura sia nella prima frase vocale che nel testo iniziale.",
+   "La narrazione e il ritmo sono coinvolgenti, con un buon uso delle immagini del laghetto dell'EUR e un gancio efficace.",
+   "La scheda finale del libro e la call to action finale sono chiare e ben strutturate."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la voce dice solo 'Il laghetto dell'EUR' e la scritta indica 'a due passi dal Torrino': per regola del canale, all'apertura bisogna chiamarlo esplicitamente 'quartiere Torrino'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4508,
+   "token_out": 248,
+   "usd": 0.00431,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:29"
+}

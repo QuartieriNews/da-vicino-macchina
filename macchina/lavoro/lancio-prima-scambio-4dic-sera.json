@@ -1,0 +1,2996 @@
+{
+ "prati": {
+  "nome": "Prati",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "dipinto-qui-prati-sacro-cuore-del-suffragio",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Sacro cuore del suffragio",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": "riserva: Il Quizzone non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-prati-3-carosello",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Chi era? Via Crescenzio, quartiere Prati",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-prati-ponte-regina-margherita",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Ponte Regina Margherita",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "al posto di Scritto qui 04 «Distrazione» (fermo: apertura da correggere)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-prati-2026-12-05-carosello",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 5-6 dicembre",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "chi-era-prati-5",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Prati 5 - Via Federico Cesi",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: I VIP del quartiere non pronto; al posto di Scritto qui 05 «Roma zola» (fermo)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-prati-2-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Della Valle e i gatti d'Angora · Prati, dagli orti dei frati · Il Mamiani, del 1885",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "chi-era-prati-2",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Prati 2 - Via Pietro della Valle",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "rifatto il 27 novembre"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-prati-4-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone prati 4",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-prati-6",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Prati 6 - Via Muzio Clementi",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "rifatto il 27 novembre"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-prati-palazzo-di-giustizia-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Palazzo di Giustizia, il «Palazzaccio», alla maniera di Seurat",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-prati-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-prati-marco-lombardo-radice",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Marco Lombardo Radice",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "reel approvato il 4/12 al posto del carosello vip-prati-marco-lombardo-radice-carosello (decisione di Riccardo, 4/12 16:22)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-quizzone-prati-2",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "In via Col di Lana, Della Vittoria, a due passi da Prati, un vecchio teatro diventa uno studio della Rai. Con quale programma debutta?",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "apertura rifatta il 29 novembre («quartiere» nella prima frase)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "dipinto-qui-prati-sacro-cuore-del-suffragio",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Dipinto qui · Sacro Cuore del Suffragio",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva scelta da Riccardo il 4/12 al posto di scritto-qui-prati-03-amicissimi-carosello (da modificare)"
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "lun 30/11"
+ },
+ "trieste-salario": {
+  "nome": "Trieste-Salario",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-trieste-salario-3"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-trieste-salario-4-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-trieste-salario-santa-costanza"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "il-weekend-trieste-salario-2026-12-05-carosello"
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-trieste-salario-santa-maria-addolorata"
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-trieste-salario-1-carosello"
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-trieste-05-daniele-cortis"
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-quizzone-trieste-salario-3-carosello"
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-trieste-salario-6"
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-trieste-salario-quartiere-coppede-klimt-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Quartiere Coppedè, l'arco d'ingresso, alla maniera di Klimt",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-trieste-salario-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-trieste-angelo-de-fiore-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Angelo De Fiore",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da modificare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "dipinto-qui-trieste-salario-santa-costanza",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Santa Costanza",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": "riserva, già approvato da te: era in calendario prima dell'apertura della pagina; al posto di quiz-una-e-falsa-trieste-salario-2 (fermo)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-trieste-01-che-la-festa-cominci-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Che la festa cominci: A Villa Ada, sulla Salaria: a due passi dai quartieri Trieste e Salario",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "mer 9/12"
+ },
+ "montesacro": {
+  "nome": "Montesacro",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-quizzone-montesacro-2"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-montesacro-3-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-montesacro-ponte-nomentano",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Ponte Nomentano",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "al posto di Ponte Tazio (in modifica: «immagine insignificante, sembra una macchia»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "quiz-quizzone-montesacro-1-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "In una cava sull'Aniene, a Saccopastore, salta fuori un cranio antichissimo. Di chi è?",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-montesacro-giorgio-bassani",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "Giorgio bassani",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-montesacro-3-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Il Tufello, dal tufillo · Piazza Talenti, per il costruttore · Talenti, le pecore negli anni Cinquanta",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-montesacro-04-fuga",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Fuga",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-montesacro-3-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "In piazza Sempione apre la chiesa dei Santi Angeli Custodi. Il nome ricorda una chiesa che stava per essere demolita. Dove si trovava?",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-montesacro-4",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "piazza pier carlo talenti",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-montesacro-parco-delle-valli-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Parco delle Valli, gli alberi di Giuda in fiore, alla maniera di Seurat",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-montesacro-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-montesacro-ennio-flaiano",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Ennio Flaiano",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "reel approvato il 4/12 al posto del carosello vip-montesacro-ennio-flaiano-carosello (decisione di Riccardo, 4/12 16:22)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "dipinto-qui-montesacro-santa-gemma-galgani",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Santa gemma galgani",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Una è falsa non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-montesacro-02-aracoeli",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Aracoeli",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "reel approvato il 4/12 al posto del carosello scritto-qui-montesacro-02-aracoeli-carosello (decisione di Riccardo, 4/12 16:22)"
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "mer 2/12"
+ },
+ "pietralata": {
+  "nome": "Pietralata",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-pietralata-3"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-pietralata-3-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-pietralata-immacolata-al-tiburtino"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "il-weekend-pietralata-2026-12-05-carosello"
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-pietralata-san-fedele-da-sigmaringa"
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-pietralata-1-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Negli anni del fascismo qui sorsero le casette «da sette lire», chiamate così per il loro costo · Pietralata prende il nome da una grande pietra piatta · Elsa Morante racconta Pietralata nel romanzo «La Storia»",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-pietralata-04-ina-casa",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Ina casa",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-pietralata-1-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Pasolini pubblica un romanzo il cui protagonista vive a Pietralata. Quale?",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-pietralata-4",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Pietralata 4 - Via di Casal de' Pazzi",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-pietralata-chiesa-di-san-basilio-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Chiesa di San Basilio, alla maniera di Klimt",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-pietralata-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-pietralata-daniele-petrucci-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Daniele Petrucci",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "dipinto-qui-pietralata-san-michele-arcangelo",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "San michele arcangelo",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Una è falsa non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-pietralata-02-dodici-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Dodici: A Rebibbia, qui accanto a Pietralata",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "sab 5/12"
+ },
+ "centocelle": {
+  "nome": "Centocelle",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-centocelle-3",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il primo dei Gordiani, che avevano una villa sulla Prenestina, diventa imperatore a quasi ottant'anni. Quanto dura il suo regno?",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-centocelle-3-carosello",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Chi era? Via dei Gordiani, Centocelle",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-centocelle-acquedotto-alessandrino",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Acquedotto alessandrino",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-centocelle-2026-12-05-carosello",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 5-6 dicembre",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-centocelle-tazio-secchiaroli",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "Tazio secchiaroli",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-centocelle-2-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Perfino via delle Mandragore · Via di Centocelle, la via principale · Accattone in piazza San Felice",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-centocelle-01-teorema-incompletezza",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Teorema incompletezza",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-centocelle-1-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Un pioniere del volo arriva a Centocelle con il suo aereo. Chi è?",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-centocelle-4",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Centocelle 4 - Via di San Marcellino",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-centocelle-chiesa-dio-padre-misericordioso-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Chiesa di Dio Padre Misericordioso, alla maniera di Matisse",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-centocelle-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-centocelle-pasquale-panella-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Pasquale Panella",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-centocelle-3",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Panaroli e le piante del Colosseo · Tor Pignattara, dalle pignatte · Marcellino, ancora nelle catacombe",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-centocelle-02-delitto-sul-lago",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Delitto sul lago",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "reel approvato il 4/12 al posto del carosello scritto-qui-centocelle-02-delitto-sul-lago-carosello (decisione di Riccardo, 4/12 16:22)"
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "lun 30/11"
+ },
+ "torre-angela": {
+  "nome": "Torre Angela",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-torre-angela-2"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-torre-angela-3-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-torre-angela-policlinico-tor-vergata"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "il-weekend-torre-angela-2026-12-05-carosello"
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-torre-angela-santa-maria-madre-del-redentore"
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-torre-angela-3-carosello"
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-torre-angela-04-leggere-dante-a-tor-bella-monaca"
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-una-e-falsa-torre-angela-1-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Qui c'è un ponte romano del II secolo a.C.: Ponte di Nona · Torre Angela prende il nome da una santa · L'università di Tor Vergata, qui accanto, è stata istituita nel 1972",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-torre-angela-1",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Torre Angela 1 - Via Amico Aspertini",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-torre-angela-gabii-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Gabii, il santuario di Giunone, alla maniera di Van Gogh",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "scritto-qui-torre-angela-05-il-poeta-e-lo-spazzino",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Il poeta e lo spazzino",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Il weekend con pochi eventi"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-torre-angela-lamberto-maggiorani-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Lamberto Maggiorani",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da modificare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "dipinto-qui-torre-angela-stazione-grotte-celoni",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Stazione grotte celoni",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Una è falsa non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-torre-angela-02-tanto-poco-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Tanto poco: A Torre Maura, qui vicino a Torre Angela",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "lun 7/12"
+ },
+ "cinecitta": {
+  "nome": "Cinecittà",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-cinecitta-san-giovanni-bosco"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-cinecitta-4-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-cinecitta-santa-maria-ausiliatrice"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "il-weekend-cinecitta-2026-12-05-carosello"
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-cinecitta-tor-fiscale"
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-cinecitta-3-carosello"
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-cinecitta-01-la-ragazza-di-cinecitta",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "La ragazza di cinecitta",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "dipinto-qui-cinecitta-parco-degli-acquedotti-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Parco degli Acquedotti, alla maniera di Seurat",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Il Quizzone non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "quiz-una-e-falsa-cinecitta-3",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Quadraro, da una torre quadrata · Don Bosco, una cupola di 40 metri · Gli sfollati e l'archivio bruciato",
+     "formato": "reel",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": "riserva, già approvata da te: al posto di Scritto qui · Cinecittà 5, fermo perché la voce non dice «quartiere Cinecittà» in apertura"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-cinecitta-porta-furba-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Porta Furba, l'arco di Sisto V, alla maniera di Leonardo",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-cinecitta-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-cinecitta-lorenzo-pellegrini-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Lorenzo Pellegrini",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "dipinto-qui-cinecitta-villa-dei-sette-bassi",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Villa dei sette bassi",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Una è falsa non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-cinecitta-02-la-compagnia-di-cinecitta-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · La compagnia di Cinecittà: Nel 1947, tra i profughi di Cinecittà",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da modificare",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "dom 6/12"
+ },
+ "garbatella": {
+  "nome": "Garbatella",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-una-e-falsa-garbatella-3",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Commodilla, la scritta in volgare · Adautto, «l'aggiunto» · Alvaro Amici, disco d'oro",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": "riserva: Il Quizzone non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-garbatella-4-carosello",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Chi era? Largo Alvaro Amici, Garbatella",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-garbatella-fontana-della-carlotta",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Fontana della carlotta",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-garbatella-2026-12-05-carosello",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 5-6 dicembre",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "dipinto-qui-garbatella-piazza-sant-eurosia",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Piazza sant eurosia",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: I VIP del quartiere non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-garbatella-1-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "La Garbatella nacque per ospitare i lavoratori di un porto sul Tevere · La prima pietra della Garbatella la posò Mussolini · Il Teatro Palladium è del 1927, progettato da Innocenzo Sabbatini",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "dipinto-qui-garbatella-san-paolo-fuori-le-mura",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "San paolo fuori le mura",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Scritto qui non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-garbatella-4-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone garbatella 4",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-garbatella-1",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Garbatella 1 - Piazza Benedetto Brin",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-garbatella-albergo-rosso-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Albergo Rosso, alla maniera di Seurat",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-garbatella-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "chi-era-garbatella-5",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Chi era? · Garbatella 5 · Via delle Sette Chiese",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva scelta da Riccardo il 4/12 al posto di vip-garbatella-enzo-staiola-carosello (da modificare)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-garbatella-2",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Dalla «garbata ostella» · Alberghi Rosso, Bianco, Giallo, Beige · Le Sgarbatelle, ragazze dispettose",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-garbatella-01-una-vita-violenta-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Una vita violenta: Alla Garbatella, al capolinea del tram",
+     "formato": "carosello",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "lun 30/11"
+ },
+ "torrino": {
+  "nome": "Torrino",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-torrino-01-nel-nero-degli-abissi"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-torrino-3-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-torrino-02-arrivederci-roma"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "il-weekend-torrino-2026-12-05-carosello"
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-torrino-05-lavoretti"
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-torrino-2-carosello"
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-torrino-1"
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-torrino-fungo-dell-eur-carosello"
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "Nessun contenuto pronto: va corretto un reel",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-torrino-palazzo-dello-sport-munch-carosello"
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "il-weekend-torrino-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Il weekend tra il quartiere Torrino e l'EUR: 12-13 dicembre",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "spostato da giovedì 10/12: la pagina va online l'11/12 (al posto del carosello VIP di Davide Di Veroli)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-torrino-2",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Mezzocammino: a metà strada · Un angolo di Giappone · Decima Malafede: oltre 6.000 ettari",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "apertura rifatta il 29 novembre («quartiere» nella prima frase)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-torrino-04-la-vendetta-di-oreste-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · La vendetta di Oreste: Sulla Laurentina, nel municipio del Torrino",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "ven 11/12"
+ },
+ "ostia": {
+  "nome": "Ostia",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-ostia-3",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "L'ingegnere di viale Paolo Orlando vuole Roma città di mare, e fonda un comitato con un nome che dice tutto. Quale?",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-ostia-3-carosello",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Chi era? Viale Paolo Orlando, Ostia",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-ostia-regina-pacis",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Regina pacis",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-ostia-2026-12-05-carosello",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 5-6 dicembre",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-ostia-matteo-miceli",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "Matteo Miceli",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "al posto di Luca Serianni (bocciato da Riccardo il 27 novembre)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-ostia-2-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Santa Monica, morta a Ostia · Il castello del futuro Giulio II · La Roma-Lido, del 1950",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-ostia-05-la-meta-di-sophia",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "La meta di sophia",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-ostia-1-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Sul lungomare di Ostia si inaugura un simbolo della città. Quale?",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-ostia-5",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Ostia 5 - Piazza dei Ravennati",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-ostia-castello-di-giulio-ii-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Il Castello di Giulio II, alla maniera di Munch",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "quiz-quizzone-ostia-4",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone ostia 4",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Il weekend con pochi eventi"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-ostia-laura-adriani",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Laura Adriani",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "reel approvato il 4/12 al posto del carosello vip-ostia-laura-adriani-carosello (decisione di Riccardo, 4/12 16:22)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-quizzone-ostia-2",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "La nuova borgata sul mare cambia nome, per non confondersi con l'antica Ostia. Quale sceglie?",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Una è falsa non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-ostia-01-sulla-spiaggia-di-ostia-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Favole al telefono: A Ostia, l'ultimo arrivato trova un posto impossibile",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "lun 30/11"
+ },
+ "marconi": {
+  "nome": "Marconi",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-marconi-05-il-principe-della-marsiliana"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-marconi-4-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-marconi-santa-passera"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-quizzone-marconi-3-carosello"
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "scritto-qui-marconi-02-corviale-una-favola-romana",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Corviale una favola romana",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva: I VIP del quartiere non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-marconi-3-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Il Portuense, del 1911 · Bramante e Michelangelo alla Magliana · Santa Passera, martire romana",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-marconi-04-e-cosi-che-si-uccide",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "E cosi che si uccide",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-marconi-2-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "A Corviale, nel nostro Municipio XI, si consegnano le prime case di un palazzo unico. Quanto è lungo?",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-marconi-1",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Marconi 1 - Via Oderisi da Gubbio",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-marconi-chiesa-di-santa-silvia-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Chiesa di Santa Silvia, alla maniera di Matisse",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "scritto-qui-marconi-05-il-principe-della-marsiliana",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Il principe della Marsiliana",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": "riserva, già approvato da te: era in calendario prima dell'apertura della pagina"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "dipinto-qui-marconi-ponte-dell-industria-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Ponte dell'Industria, il «ponte di ferro», alla maniera di Seurat",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-marconi-2",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Cristofori, l'antenato del pianoforte · Majorana: è Ettore? · Oderisi, nel Purgatorio di Dante",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "apertura rifatta il 29 novembre"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-marconi-01-la-torta-in-cielo-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · La torta in cielo: Al Trullo, nello stesso municipio di Marconi",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "ven 4/12"
+ },
+ "monteverde": {
+  "nome": "Monteverde",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-monteverde-2",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Ogni giorno a mezzogiorno, dal Gianicolo, spara un cannone. Chi aveva voluto la cannonata?",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-monteverde-3-carosello",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Chi era? Via Camillo de Lellis, Monteverde",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-monteverde-fontana-acqua-paola",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Fontana acqua paola",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-monteverde-2026-12-05-carosello",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 5-6 dicembre",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "dipinto-qui-monteverde-porta-san-pancrazio",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Porta san pancrazio",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": "riserva: I VIP del quartiere non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-monteverde-3-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Villa Sciarra, i pavoni bianchi · Forlanini e il bacillo · La stazione che si è spostata",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-monteverde-05-roma-zola",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Roma zola",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-monteverde-1-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Villa Pamphilj viene tagliata in due. Da cosa?",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-monteverde-5",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Monteverde 5 - Via di San Pancrazio",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-monteverde-casino-del-bel-respiro-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Casino del Bel Respiro, Villa Pamphilj, alla maniera di Matisse",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-monteverde-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-monteverde-carlo-emilio-gadda",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Carlo Emilio Gadda",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "reel approvato il 4/12 al posto del carosello vip-monteverde-carlo-emilio-gadda-carosello (decisione di Riccardo, 4/12 16:22)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-monteverde-2",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Donna Olimpia, sorella del papa · Jenner e il vaccino · San Camillo, ex giocatore",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-monteverde-04-il-forlanini",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Il Forlanini",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "reel approvato il 4/12 al posto del carosello scritto-qui-monteverde-04-il-forlanini-carosello (decisione di Riccardo, 4/12 16:22)"
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "lun 30/11"
+ },
+ "aurelio": {
+  "nome": "Aurelio",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-aurelio-san-filippo-neri"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-aurelio-4-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-aurelio-villa-carpegna"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-quizzone-aurelio-1-carosello"
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-aurelio-02-lo-stradone"
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-aurelio-3-carosello"
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-aurelio-04-lo-stradone-vero-o-falso"
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-quizzone-aurelio-3"
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "scritto-qui-aurelio-03-il-compagno",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Il compagno",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Chi era? non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-aurelio-chiesa-di-san-gregorio-vii-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Chiesa di San Gregorio VII, alla maniera di Hokusai",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-aurelio-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-aurelio-daniele-portanova-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Daniele Portanova",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da modificare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "dipinto-qui-aurelio-san-filippo-neri",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "San Filippo Neri",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": "riserva, già approvato da te: era in calendario prima dell'apertura della pagina"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-aurelio-05-roma-zola-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Roma: A Valle Aurelia, ai piedi di Monte Mario",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "mar 8/12"
+ },
+ "primavalle": {
+  "nome": "Primavalle",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-primavalle-osservatorio-di-monte-mario"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-primavalle-4-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-primavalle-santa-maria-della-pieta"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "quiz-una-e-falsa-primavalle-3-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "La villa dei Sacchetti · Il terreno del Gemelli, dono del papa · La statua di un imperatore",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Il weekend con pochi eventi"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "dipinto-qui-primavalle-piazza-clemente-xi",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Piazza clemente xi",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": "riserva: I VIP del quartiere non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "quiz-una-e-falsa-primavalle-1-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Negli anni Trenta qui arrivarono le famiglie sfollate per aprire via della Conciliazione · Sotto il quartiere passa un acquedotto dell'imperatore Traiano, del 109 d.C · Il nome Primavalle è nato nel 1937, con la borgata",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-primavalle-01-pioggia-di-maggio",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Pioggia di maggio",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-una-e-falsa-primavalle-2-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Era «via del Pidocchio» · «Roma città aperta» a via Borromeo · Il Pineto: secondo parco di Roma",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": {
+     "id": "chi-era-primavalle-6",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Primavalle 6 - Via Pasquale II",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-primavalle-chiesa-del-gemelli-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "La chiesa del Policlinico Gemelli, alla maniera di Klimt",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "scritto-qui-primavalle-05-la-fanciulla-straniera",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "La fanciulla straniera",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Il weekend con pochi eventi"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-primavalle-federico-caffe-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Federico Caffè",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "dipinto-qui-primavalle-osservatorio-di-monte-mario",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Osservatorio di Monte Mario",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "confermato",
+     "nota": "riserva, già approvato da te: era in calendario prima dell'apertura della pagina"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-primavalle-03-mutevoli-nascondigli-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Mutevoli nascondigli: A Monte Mario, qui nel nostro Municipio",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "confermato",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "gio 3/12"
+ },
+ "cassia": {
+  "nome": "Cassia",
+  "giorni": [
+   {
+    "giorno": "lun 30/11",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-cassia-02-quella-notte-a-saxa-rubra"
+   },
+   {
+    "giorno": "mar 1/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-cassia-3-carosello"
+   },
+   {
+    "giorno": "mer 2/12",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-cassia-santa-chiara-vigna-clara"
+   },
+   {
+    "giorno": "gio 3/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-quizzone-cassia-1-carosello"
+   },
+   {
+    "giorno": "ven 4/12",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "vip-cassia-alberto-burri"
+   },
+   {
+    "giorno": "sab 5/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-una-e-falsa-cassia-2-carosello"
+   },
+   {
+    "giorno": "dom 6/12",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "scritto-qui-cassia-05-la-conquista-di-roma"
+   },
+   {
+    "giorno": "lun 7/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "quiz-quizzone-cassia-2"
+   },
+   {
+    "giorno": "mar 8/12",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "chi-era-cassia-1"
+   },
+   {
+    "giorno": "mer 9/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": null,
+    "chiusa": true,
+    "liberato": "dipinto-qui-cassia-malborghetto-carosello"
+   },
+   {
+    "giorno": "gio 10/12",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "il-weekend-cassia-2026-12-12-reel",
+     "rubrica": "il-weekend",
+     "rubrica_nome": "Il weekend",
+     "titolo": "Eventi del 12-13 dicembre (reel pronto)",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 11/12",
+    "formato": "carosello",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "vip-cassia-venanzo-crocetti-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "I VIP del quartiere · Venanzo Crocetti",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da modificare",
+     "nota": ""
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 12/12",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "dipinto-qui-cassia-tomba-di-nerone",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "Tomba di nerone",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "riserva: Una è falsa non pronto"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 13/12",
+    "formato": "carosello",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-cassia-03-il-fu-mattia-pascal-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "Scritto qui · Il fu Mattia Pascal: Sulla Flaminia, a Ponte Milvio, dove comincia la Cassia",
+     "formato": "carosello",
+     "livello": "prodotto",
+     "stato_reel": "da confermare",
+     "nota": ""
+    },
+    "manca": null
+   }
+  ],
+  "online_dal": "gio 10/12"
+ }
+}

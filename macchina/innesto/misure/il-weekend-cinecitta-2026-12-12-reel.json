@@ -1,0 +1,151 @@
+{
+ "durata_s": 37.84,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Questo weekend nel quartiere Cinecittà, 3 idee per sabato 12 e dominica 13 dicembre. Sabato mattina, a Cinecittà Est, Riteik pulisce il parco dei famoni, appuntamento alle 9 e mezza in via Marco di Norossi. Sabato sera al città Nuga Salun di Via Apia Nuova, di Menniac suonano Rock da Ballare. E dominica alle 9, dalle Capannelle, parte il corteo che porta i regali ai bambini inospedale. Ci vai? Salve il Rill e segui Cinecittà da vicino. Ora, i programmi possono cambiare contro la prima di andare.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.4,
+    "t": "Questo weekend nel quartiere Cinecittà, 3 idee per sabato 12 e dominica 13 dicembre."
+   },
+   {
+    "da": 7.4,
+    "a": 12.2,
+    "t": "Sabato mattina, a Cinecittà Est, Riteik pulisce il parco dei famoni,"
+   },
+   {
+    "da": 12.2,
+    "a": 15.4,
+    "t": "appuntamento alle 9 e mezza in via Marco di Norossi."
+   },
+   {
+    "da": 16.6,
+    "a": 19.8,
+    "t": "Sabato sera al città Nuga Salun di Via Apia Nuova,"
+   },
+   {
+    "da": 19.8,
+    "a": 22.2,
+    "t": "di Menniac suonano Rock da Ballare."
+   },
+   {
+    "da": 23.2,
+    "a": 28.6,
+    "t": "E dominica alle 9, dalle Capannelle, parte il corteo che porta i regali ai bambini inospedale."
+   },
+   {
+    "da": 29.6,
+    "a": 32.7,
+    "t": "Ci vai? Salve il Rill e segui Cinecittà da vicino."
+   },
+   {
+    "da": 33.2,
+    "a": 36.3,
+    "t": "Ora, i programmi possono cambiare contro la prima di andare."
+   }
+  ],
+  "fine_voce_s": 36.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 1.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.699999809265137,
+    34.400001525878906,
+    12.699999809265137
+   ],
+   [
+    10.100000381469727,
+    35.400001525878906,
+    15.699999809265137
+   ],
+   [
+    10.199999809265137,
+    35.099998474121094,
+    16.0
+   ],
+   [
+    14.399999618530273,
+    28.799999237060547,
+    9.899999618530273
+   ],
+   [
+    14.699999809265137,
+    29.799999237060547,
+    19.100000381469727
+   ],
+   [
+    14.5,
+    29.299999237060547,
+    19.299999237060547
+   ],
+   [
+    15.199999809265137,
+    29.600000381469727,
+    18.899999618530273
+   ],
+   [
+    18.700000762939453,
+    35.400001525878906,
+    16.0
+   ],
+   [
+    18.700000762939453,
+    35.20000076293945,
+    18.399999618530273
+   ],
+   [
+    19.899999618530273,
+    36.099998474121094,
+    18.5
+   ],
+   [
+    18.100000381469727,
+    46.5,
+    20.0
+   ],
+   [
+    18.600000381469727,
+    46.599998474121094,
+    20.5
+   ],
+   [
+    5.300000190734863,
+    8.199999809265137,
+    10.600000381469727
+   ],
+   [
+    4.900000095367432,
+    26.299999237060547,
+    11.100000381469727
+   ],
+   [
+    5.0,
+    26.5,
+    11.899999618530273
+   ],
+   [
+    5.099999904632568,
+    26.700000762939453,
+    11.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "il-weekend-cinecitta-2026-12-12-reel"
+}

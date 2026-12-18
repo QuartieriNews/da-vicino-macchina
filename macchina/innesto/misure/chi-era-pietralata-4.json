@@ -1,0 +1,191 @@
+{
+ "durata_s": 58.72,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Casal de Pazzi c'è il nome di una famiglia che Firenze provo a cancellare. È via di Casal de Pazzi, ma chi erano. I pazzi sono banchieri fiorentini. Nel 400 restaurano un casale qui, a nord di Pietralara. È da loro che la zona prende il nome. A Firenze però comandano i medici e i pazzi organizzano una conjura. Il 26 April 1478 attaccano l'orenzo il magnifico e suo fratello Giuliano. Giuliano muore, l'orenzo si salva. La vendetta è totale. I pazzi vengono arrestati, usigliati, perdono tutti i beni. E poi la condanna della memoria. Il loro nome non deve più comparire nei documenti. E i loro stemi vengono cancellati dalla città, perfino dalle monede. Firenze gli accancelati. Roma invece li ricorda ancora, su una via e su un casale. E tu hai mai visto la torre di Casal de Pazzi?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.0,
+    "t": "A Casal de Pazzi c'è il nome di una famiglia che Firenze provo a cancellare."
+   },
+   {
+    "da": 5.0,
+    "a": 8.1,
+    "t": "È via di Casal de Pazzi, ma chi erano."
+   },
+   {
+    "da": 8.1,
+    "a": 10.8,
+    "t": "I pazzi sono banchieri fiorentini."
+   },
+   {
+    "da": 10.8,
+    "a": 14.8,
+    "t": "Nel 400 restaurano un casale qui, a nord di Pietralara."
+   },
+   {
+    "da": 14.8,
+    "a": 17.1,
+    "t": "È da loro che la zona prende il nome."
+   },
+   {
+    "da": 17.1,
+    "a": 21.6,
+    "t": "A Firenze però comandano i medici e i pazzi organizzano una conjura."
+   },
+   {
+    "da": 21.6,
+    "a": 28.2,
+    "t": "Il 26 April 1478 attaccano l'orenzo il magnifico e suo fratello Giuliano."
+   },
+   {
+    "da": 28.2,
+    "a": 30.7,
+    "t": "Giuliano muore, l'orenzo si salva."
+   },
+   {
+    "da": 30.7,
+    "a": 32.4,
+    "t": "La vendetta è totale."
+   },
+   {
+    "da": 32.4,
+    "a": 36.6,
+    "t": "I pazzi vengono arrestati, usigliati, perdono tutti i beni."
+   },
+   {
+    "da": 36.6,
+    "a": 39.4,
+    "t": "E poi la condanna della memoria."
+   },
+   {
+    "da": 39.4,
+    "a": 42.4,
+    "t": "Il loro nome non deve più comparire nei documenti."
+   },
+   {
+    "da": 42.4,
+    "a": 46.6,
+    "t": "E i loro stemi vengono cancellati dalla città, perfino dalle monede."
+   },
+   {
+    "da": 46.6,
+    "a": 48.8,
+    "t": "Firenze gli accancelati."
+   },
+   {
+    "da": 48.8,
+    "a": 53.2,
+    "t": "Roma invece li ricorda ancora, su una via e su un casale."
+   },
+   {
+    "da": 53.2,
+    "a": 56.1,
+    "t": "E tu hai mai visto la torre di Casal de Pazzi?"
+   }
+  ],
+  "fine_voce_s": 56.1,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    27.700000762939453,
+    29.399999618530273,
+    7.400000095367432
+   ],
+   [
+    18.399999618530273,
+    22.700000762939453,
+    12.0
+   ],
+   [
+    18.0,
+    25.299999237060547,
+    14.300000190734863
+   ],
+   [
+    12.300000190734863,
+    18.700000762939453,
+    15.699999809265137
+   ],
+   [
+    12.699999809265137,
+    19.0,
+    14.199999809265137
+   ],
+   [
+    19.0,
+    29.700000762939453,
+    22.700000762939453
+   ],
+   [
+    25.299999237060547,
+    36.900001525878906,
+    20.700000762939453
+   ],
+   [
+    26.100000381469727,
+    41.29999923706055,
+    23.600000381469727
+   ],
+   [
+    32.5,
+    46.400001525878906,
+    23.0
+   ],
+   [
+    33.900001525878906,
+    46.70000076293945,
+    26.299999237060547
+   ],
+   [
+    19.600000381469727,
+    24.299999237060547,
+    18.5
+   ],
+   [
+    18.799999237060547,
+    27.299999237060547,
+    16.700000762939453
+   ],
+   [
+    37.099998474121094,
+    53.0,
+    30.200000762939453
+   ],
+   [
+    17.200000762939453,
+    30.799999237060547,
+    15.699999809265137
+   ],
+   [
+    16.200000762939453,
+    25.200000762939453,
+    16.799999237060547
+   ],
+   [
+    15.600000381469727,
+    27.799999237060547,
+    17.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-pietralata-4"
+}

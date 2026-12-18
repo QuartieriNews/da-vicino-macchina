@@ -1,0 +1,183 @@
+{
+ "durata_s": 52.7,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Cassia 1863 una domanda da Veri Romani. E' ecco a voi il cuizone di Cassia! Gira la ruota! Tema di oggi storia! Nel 1863, a prima porta, in una villa romana, salta fuori una stato affamocissima. Chi raffigura? Giulio Cesare? A Augusto con Nero Ne. Cinque secondi. A Augusto è l'A Augusto di prima porta, trovato il 20 aprile 1863. Oggi sta i musei vaticani e alto più di 2 metri. Il liea era la villa dove fu trovato. Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Cassia 1863 una domanda da Veri Romani."
+   },
+   {
+    "da": 5.2,
+    "a": 9.0,
+    "t": "E' ecco a voi il cuizone di Cassia!"
+   },
+   {
+    "da": 9.0,
+    "a": 10.8,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 10.8,
+    "a": 14.7,
+    "t": "Tema di oggi storia!"
+   },
+   {
+    "da": 14.7,
+    "a": 19.5,
+    "t": "Nel 1863, a prima porta, in una villa romana,"
+   },
+   {
+    "da": 19.5,
+    "a": 21.7,
+    "t": "salta fuori una stato affamocissima."
+   },
+   {
+    "da": 21.7,
+    "a": 23.1,
+    "t": "Chi raffigura?"
+   },
+   {
+    "da": 23.1,
+    "a": 24.5,
+    "t": "Giulio Cesare?"
+   },
+   {
+    "da": 24.5,
+    "a": 26.5,
+    "t": "A Augusto con Nero Ne."
+   },
+   {
+    "da": 26.5,
+    "a": 27.9,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 33.5,
+    "a": 39.6,
+    "t": "A Augusto è l'A Augusto di prima porta, trovato il 20 aprile 1863."
+   },
+   {
+    "da": 39.6,
+    "a": 43.0,
+    "t": "Oggi sta i musei vaticani e alto più di 2 metri."
+   },
+   {
+    "da": 43.0,
+    "a": 46.8,
+    "t": "Il liea era la villa dove fu trovato."
+   },
+   {
+    "da": 46.8,
+    "a": 48.2,
+    "t": "Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 48.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 5.7,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.200000762939453,
+    21.899999618530273,
+    7.5
+   ],
+   [
+    18.299999237060547,
+    38.70000076293945,
+    10.699999809265137
+   ],
+   [
+    9.800000190734863,
+    25.899999618530273,
+    3.0999999046325684
+   ],
+   [
+    10.100000381469727,
+    19.100000381469727,
+    1.2000000476837158
+   ],
+   [
+    10.699999809265137,
+    18.700000762939453,
+    7.599999904632568
+   ],
+   [
+    28.100000381469727,
+    9.600000381469727,
+    0.699999988079071
+   ],
+   [
+    28.799999237060547,
+    10.300000190734863,
+    1.0
+   ],
+   [
+    29.100000381469727,
+    15.800000190734863,
+    0.800000011920929
+   ],
+   [
+    28.700000762939453,
+    24.399999618530273,
+    6.300000190734863
+   ],
+   [
+    28.399999618530273,
+    23.799999237060547,
+    5.5
+   ],
+   [
+    13.0,
+    12.100000381469727,
+    3.4000000953674316
+   ],
+   [
+    13.0,
+    31.700000762939453,
+    2.299999952316284
+   ],
+   [
+    13.100000381469727,
+    32.0,
+    6.900000095367432
+   ],
+   [
+    21.5,
+    5.699999809265137,
+    4.900000095367432
+   ],
+   [
+    22.0,
+    22.200000762939453,
+    15.100000381469727
+   ],
+   [
+    11.199999809265137,
+    17.399999618530273,
+    9.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Cassia 1863 una domanda da Veri Romani. E' ecco a voi il cuizone di Cassia! Gira…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-cassia-2"
+}

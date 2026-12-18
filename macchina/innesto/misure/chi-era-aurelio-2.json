@@ -1,0 +1,161 @@
+{
+ "durata_s": 57.88,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'Aurelio c'è la via di una cantante che cantava per fino i ruoli da tenore. È via Maria Malibran, ma chiera. Maria Malibran nasce a Parigi nel 1808, figlia del tenore Manuel Garcia, ha una vuce fuori dal comune, più di tre ottave, dal grave del contrato agli acuti del soprano. In una tournée a New York conosce un banchiere di 27 anni più vecchio e lo sposa. Da lui prende il cognome con cui diventerà famosa. A Venezia va accantare alla Fenice in Gondola, con Gondoli è revestito con un costume disegnato da dei. Nell'uglio del 1836, cade da cavallo. Rifuta in medico e continua a cantare. Moria mancesterà settembre, assolio in 8 anni, che musica si dovrebbe sentire in via Malibran.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "All'Aurelio c'è la via di una cantante che cantava per fino i ruoli da tenore."
+   },
+   {
+    "da": 5.5,
+    "a": 9.0,
+    "t": "È via Maria Malibran, ma chiera."
+   },
+   {
+    "da": 9.0,
+    "a": 15.0,
+    "t": "Maria Malibran nasce a Parigi nel 1808, figlia del tenore Manuel Garcia,"
+   },
+   {
+    "da": 15.0,
+    "a": 22.0,
+    "t": "ha una vuce fuori dal comune, più di tre ottave, dal grave del contrato agli acuti del soprano."
+   },
+   {
+    "da": 22.0,
+    "a": 28.0,
+    "t": "In una tournée a New York conosce un banchiere di 27 anni più vecchio e lo sposa."
+   },
+   {
+    "da": 28.0,
+    "a": 32.0,
+    "t": "Da lui prende il cognome con cui diventerà famosa."
+   },
+   {
+    "da": 32.0,
+    "a": 39.0,
+    "t": "A Venezia va accantare alla Fenice in Gondola, con Gondoli è revestito con un costume disegnato da dei."
+   },
+   {
+    "da": 39.0,
+    "a": 43.0,
+    "t": "Nell'uglio del 1836, cade da cavallo."
+   },
+   {
+    "da": 43.0,
+    "a": 46.0,
+    "t": "Rifuta in medico e continua a cantare."
+   },
+   {
+    "da": 46.0,
+    "a": 55.0,
+    "t": "Moria mancesterà settembre, assolio in 8 anni, che musica si dovrebbe sentire in via Malibran."
+   }
+  ],
+  "fine_voce_s": 55.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.0,
+    18.799999237060547,
+    4.199999809265137
+   ],
+   [
+    18.799999237060547,
+    18.299999237060547,
+    4.300000190734863
+   ],
+   [
+    19.299999237060547,
+    22.5,
+    12.5
+   ],
+   [
+    22.399999618530273,
+    30.399999618530273,
+    21.299999237060547
+   ],
+   [
+    21.100000381469727,
+    23.899999618530273,
+    21.899999618530273
+   ],
+   [
+    21.700000762939453,
+    26.799999237060547,
+    24.600000381469727
+   ],
+   [
+    23.600000381469727,
+    26.5,
+    23.399999618530273
+   ],
+   [
+    21.100000381469727,
+    20.899999618530273,
+    21.700000762939453
+   ],
+   [
+    22.299999237060547,
+    23.899999618530273,
+    24.0
+   ],
+   [
+    19.899999618530273,
+    34.400001525878906,
+    23.700000762939453
+   ],
+   [
+    21.100000381469727,
+    35.400001525878906,
+    19.899999618530273
+   ],
+   [
+    22.899999618530273,
+    24.299999237060547,
+    22.5
+   ],
+   [
+    23.200000762939453,
+    26.799999237060547,
+    22.899999618530273
+   ],
+   [
+    19.600000381469727,
+    21.100000381469727,
+    25.700000762939453
+   ],
+   [
+    17.899999618530273,
+    27.600000381469727,
+    5.599999904632568
+   ],
+   [
+    19.399999618530273,
+    29.899999618530273,
+    21.299999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di una cantante che cantava per fino i ruoli da tenore. È…»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-aurelio-2"
+}

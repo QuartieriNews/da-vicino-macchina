@@ -1,0 +1,75 @@
+{
+ "id": "chi-era-torre-angela-1",
+ "rubrica": "chi-era",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-06-torreangela/Chi era - Torre Angela 1 - Via Amico Aspertini.mp4",
+ "titolo": "Torre Angela 1 - Via Amico Aspertini",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto dell'ambidestro che dipinge chiaro e scuro insieme è curioso e visivo",
+   "Il legame con il quartiere è debole: la via è a Tor Bella Monaca / Torre Gaia, ma il personaggio con la zona non ha alcuna connessione storica reale",
+   "La domanda finale è un po' forzata e generica"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio dove si trova via Amico Aspertini (asse noto di Tor Bella Monaca/Torre Gaia) per agganciare subito chi ci passa ogni giorno",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più diretta e legata alla vita quotidiana del quartiere (es. chiedere se chi ci abita conosceva la bizzarria del pittore a cui è intitolata la via)",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1014,
+   "token_out": 293,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 0-2 s e a 48 s si dice e scrive 'Torre Gaia', ma l'account e quartiere di riferimento è Torre Angela (-1 difetto grave per mancata chiarezza del quartiere d'apertura).",
+   "Ottimo aneddoto visivo sulle due mani e la pittura contemporanea (+0.5 idea memorabile), ma l'inquadratura dei taccuini (32-47 s) lascia troppo spazio vuoto attorno (-0.5 difetto lieve)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s correggere l'apertura e l'audio indicando 'Torre Angela' anziché 'Torre Gaia'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48 s correggere la domanda finale inserendo Torre Angela sia nel parlato che nel testo a schermo",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 32 e 46 s ingrandire l'immagine dei taccuini per riempire meglio lo schermo verticale evitando l'eccesso di sfondo puntinato",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5896,
+   "token_out": 375,
+   "usd": 0.00583,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:10"
+}

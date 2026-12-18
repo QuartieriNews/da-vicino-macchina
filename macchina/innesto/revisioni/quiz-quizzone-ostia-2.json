@@ -1,0 +1,67 @@
+{
+ "id": "quiz-quizzone-ostia-2",
+ "rubrica": "il-quizzone",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-quizzone-ostia-2.mp4",
+ "titolo": "La nuova borgata sul mare cambia nome, per non confondersi con l'antica Ostia. Quale sceglie?",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il tema dell'evoluzione del nome di Ostia è strettamente locale e identitario",
+   "La risposta 'Ostia Mare' è abbastanza intuitiva per chi ci vive e non offre un colpo di scena fortissimo",
+   "La domanda di raddoppio sull'etimologia latina (bocca/foce) scivola un po' troppo nella cultura scolastica generale"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Nel raddoppio, invece di una domanda da vocabolario di latino, chiedi un aneddoto storico locale collegato alla nascita della ferrovia Roma-Ostia o al pontile del 1923",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Aggiungi nella spiegazione un dettaglio visivo o pratico sul perché servisse la distinzione (es. per la stazione del treno appena aperta)",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1208,
+   "token_out": 294,
+   "usd": 0.00201,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "La prima domanda viene formulata tardi, oltre i 12 secondi (-1).",
+   "Impostazione grafica e ritmo coerenti con il format del quiz."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16 s la prima domanda arriva troppo tardi: velocizzare o accorciare la sigla e lo stacco della ruota.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5972,
+   "token_out": 179,
+   "usd": 0.00515,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:32"
+}

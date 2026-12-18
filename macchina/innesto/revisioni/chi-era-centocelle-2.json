@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-centocelle-2",
+ "rubrica": "chi-era",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-05-centocelle/Chi era - Centocelle 2 - Via Domenico Panaroli.mp4",
+ "titolo": "Centocelle 2 - Via Domenico Panaroli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto sulle piante del Colosseo è curioso e insolito",
+   "Il legame con Centocelle si limita al nome della via e alla toponomastica legata alla botanica",
+   "La domanda finale tenta di legarsi al quartiere ma risulta un po' slegata dalla storia raccontata"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare perché a Centocelle c'è questa via: fa parte della toponomastica del quartiere dedicata a botanici e scienziati",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Riformulare la domanda finale collegandola meglio alla via o alla vegetazione del quartiere",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1000,
+   "token_out": 257,
+   "usd": 0.00171,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Tolto 0.5 per la scritta finale della domanda a 48-52 s poco leggibile a causa del contrasto debole con lo sfondo.",
+   "Aggiunto 0.5 per l'ottima scelta iconografica e narrativa sul Colosseo botanico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 48 s aumentare il contrasto della domanda finale aggiungendo un'ombra più marcata o una fascia scura semitrasparente sotto il testo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5897,
+   "token_out": 209,
+   "usd": 0.00521,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:53"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "scritto-qui-aurelio-03-il-compagno",
+ "rubrica": "scritto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A1/a/scritto-qui-aurelio-03-il-compagno-1080p.mp4",
+ "titolo": "scritto qui aurelio 03 il compagno",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La citazione di Cesare Pavese ambientata sull'Aurelia è una bella scoperta letteraria.",
+   "Il luogo è troppo generico: «sulla Aurelia prima della guerra tra i prati» non dà un punto di riferimento preciso per chi ci abita oggi.",
+   "La chiusura e la call to action finale risultano un po' deboli e slegate dalla trama."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio quale tratto dell'Aurelia o quale punto riconoscibile del quartiere moderno corrisponda all'officina e ai prati descritti da Pavese.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Migliorare la domanda finale legandola più al romanzo e alla curiosità storica piuttosto che al generico gioco delle bocce.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1018,
+   "token_out": 279,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Tolto 1 punto per difetto grave: nei primi 2 secondi non viene detto «quartiere Aurelio» ma solo «Sull'Aurelia» sia nella voce che nella scritta iniziale.",
+   "Narrazione coinvolgente e buon ritmo con immagini d'archivio e quadri pertinenti all'episodio.",
+   "Grafiche chiare e leggibili, rivelazione finale del libro ben strutturata con invito al commento."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce specificando «nel quartiere Aurelio» invece di solo «Sull'Aurelia», come da regola sui nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4872,
+   "token_out": 245,
+   "usd": 0.00457,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:01"
+}

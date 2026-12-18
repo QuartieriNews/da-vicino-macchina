@@ -1,0 +1,1069 @@
+{
+ "prati": {
+  "slot": {
+   "mar": {
+    "id": "vip-prati-marco-lombardo-radice",
+    "rubrica": "vip-del-quartiere",
+    "titolo": "vip prati marco lombardo radice",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.5,
+     "reel": 6.5
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Chi era? senza carosello valido"
+   },
+   "gio": null,
+   "mer": {
+    "id": "dipinto-qui-prati-palazzo-di-giustizia",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui prati palazzo di giustizia",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "dipinto-qui-prati-sacro-cuore-del-suffragio",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui prati sacro cuore del suffragio",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": null,
+    "nota": "riserva: nessun Quizzone pronto"
+   }
+  },
+  "riserve": []
+ },
+ "trieste-salario": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-trieste-salario-4",
+    "rubrica": "chi-era",
+    "titolo": "02 trieste 4 via di santa costanza",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 6.5
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "scritto-qui-trieste-01-che-la-festa-cominci",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui trieste 01 che la festa cominci",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 7.0
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-trieste-salario-quartiere-coppede-klimt",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui trieste salario quartiere coppede klimt",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 7.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-una-e-falsa-trieste-salario-3",
+    "rubrica": "una-e-falsa",
+    "titolo": "Winckelmann, morto a Roma · Villa Albani e il Parnaso di Mengs · Annibale al Ponte Salario",
+    "formato": "reel",
+    "stato_reel": "correzione d'ufficio",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 7
+    },
+    "carosello": null,
+    "nota": "riserva: nessun Quizzone pronto"
+   }
+  },
+  "riserve": [
+   {
+    "id": "chi-era-trieste-salario-6",
+    "rubrica": "chi-era",
+    "stato": "da confermare"
+   },
+   {
+    "id": "scritto-qui-trieste-05-daniele-cortis",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   },
+   {
+    "id": "dipinto-qui-trieste-salario-santa-costanza",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "montesacro": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-montesacro-4",
+    "rubrica": "chi-era",
+    "titolo": "03 montesacro 4 piazza pier carlo talenti",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 8.0
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "quiz-quizzone-montesacro-1",
+    "rubrica": "il-quizzone",
+    "titolo": "In una cava sull'Aniene, a Saccopastore, salta fuori un cranio antichissimo. Di chi è?",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 8.5,
+     "reel": 6.5
+    },
+    "carosello": "sì",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-montesacro-parco-delle-valli",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui montesacro parco delle valli",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-quizzone-montesacro-2",
+    "rubrica": "il-quizzone",
+    "titolo": "Vicino a Ponte Tazio, un grande regista gira alcune scene di un capolavoro. Quale?",
+    "formato": "reel",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 6.5
+    },
+    "carosello": null,
+    "nota": ""
+   }
+  },
+  "riserve": [
+   {
+    "id": "chi-era-montesacro-3",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "quiz-una-e-falsa-montesacro-3",
+    "rubrica": "una-e-falsa",
+    "stato": "confermato"
+   },
+   {
+    "id": "scritto-qui-montesacro-05-il-piacere",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "pietralata": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-pietralata-3",
+    "rubrica": "chi-era",
+    "titolo": "Pietralata 3 - Via di Rebibbia",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 8.0
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "quiz-una-e-falsa-pietralata-1",
+    "rubrica": "una-e-falsa",
+    "titolo": "Le casette da sette lire · Il nome da una pietra piatta · Pietralata nella «Storia» di Morante",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": "sì",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-pietralata-chiesa-di-san-basilio",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui pietralata chiesa di san basilio",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-quizzone-pietralata-1",
+    "rubrica": "il-quizzone",
+    "titolo": "Pasolini pubblica un romanzo il cui protagonista vive a Pietralata. Quale?",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 6.5
+    },
+    "carosello": null,
+    "nota": ""
+   }
+  },
+  "riserve": [
+   {
+    "id": "chi-era-pietralata-4",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "quiz-una-e-falsa-pietralata-3",
+    "rubrica": "una-e-falsa",
+    "stato": "confermato"
+   },
+   {
+    "id": "scritto-qui-pietralata-04-ina-casa",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "centocelle": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-centocelle-3",
+    "rubrica": "chi-era",
+    "titolo": "05 centocelle 3 via dei gordiani",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 8.0
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "quiz-quizzone-centocelle-1",
+    "rubrica": "il-quizzone",
+    "titolo": "Un pioniere del volo arriva a Centocelle con il suo aereo. Chi è?",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 8.5,
+     "reel": 7.0
+    },
+    "carosello": "sì",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-centocelle-acquedotto-alessandrino",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui centocelle acquedotto alessandrino",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-quizzone-centocelle-3",
+    "rubrica": "il-quizzone",
+    "titolo": "Il primo dei Gordiani, che avevano una villa sulla Prenestina, diventa imperatore a quasi ottant'anni. Quanto dura il suo regno?",
+    "formato": "reel",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 6.5
+    },
+    "carosello": null,
+    "nota": ""
+   }
+  },
+  "riserve": [
+   {
+    "id": "chi-era-centocelle-4",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "chi-era-centocelle-5",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "chi-era-centocelle-2",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   }
+  ]
+ },
+ "torre-angela": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-torre-angela-3",
+    "rubrica": "chi-era",
+    "titolo": "Torre Angela 3 - Via di Tor Bella Monaca",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 7.5
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "quiz-una-e-falsa-torre-angela-1",
+    "rubrica": "una-e-falsa",
+    "titolo": "Un ponte romano: Ponte di Nona · Il nome da una santa · Tor Vergata, istituita nel 1972",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.0
+    },
+    "carosello": "sì",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-torre-angela-gabii",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui torre angela gabii",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-una-e-falsa-torre-angela-3",
+    "rubrica": "una-e-falsa",
+    "titolo": "Cambellotti e le scuole per i contadini · La lupa a Gabii · La Borghesiana, dai Borghese",
+    "formato": "reel",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 7.0
+    },
+    "carosello": null,
+    "nota": "riserva: nessun Quizzone pronto"
+   }
+  },
+  "riserve": [
+   {
+    "id": "quiz-una-e-falsa-torre-angela-2",
+    "rubrica": "una-e-falsa",
+    "stato": "confermato"
+   },
+   {
+    "id": "scritto-qui-torre-angela-02-tanto-poco",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   },
+   {
+    "id": "dipinto-qui-torre-angela-policlinico-tor-vergata",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "cinecitta": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-cinecitta-4",
+    "rubrica": "chi-era",
+    "titolo": "Cinecittà 4 - Via di Torre del Fiscale",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "scritto-qui-cinecitta-01-la-ragazza-di-cinecitta",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui cinecitta 01 la ragazza di cinecitta",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 6.5
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-cinecitta-parco-degli-acquedotti",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui cinecitta parco degli acquedotti",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-una-e-falsa-cinecitta-3",
+    "rubrica": "una-e-falsa",
+    "titolo": "Quadraro, da una torre quadrata · Don Bosco, una cupola di 40 metri · Gli sfollati e l'archivio bruciato",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 7
+    },
+    "carosello": null,
+    "nota": "riserva: nessun Quizzone pronto"
+   }
+  },
+  "riserve": [
+   {
+    "id": "dipinto-qui-cinecitta-porta-furba",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   },
+   {
+    "id": "dipinto-qui-cinecitta-san-giovanni-bosco",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   },
+   {
+    "id": "dipinto-qui-cinecitta-santa-maria-ausiliatrice",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "garbatella": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-garbatella-4",
+    "rubrica": "chi-era",
+    "titolo": "Garbatella 4 - Largo Alvaro Amici",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 7.5,
+     "reel": 8.0
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "quiz-una-e-falsa-garbatella-1",
+    "rubrica": "una-e-falsa",
+    "titolo": "Case per i lavoratori del porto · La prima pietra di Mussolini · Palladium, 1927, di Sabbatini",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.0
+    },
+    "carosello": "sì",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-garbatella-albergo-rosso",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui garbatella albergo rosso",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-quizzone-garbatella-4",
+    "rubrica": "il-quizzone",
+    "titolo": "quiz quizzone garbatella 4",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 6.5
+    },
+    "carosello": null,
+    "nota": ""
+   }
+  },
+  "riserve": [
+   {
+    "id": "scritto-qui-garbatella-01-una-vita-violenta",
+    "rubrica": "scritto-qui",
+    "stato": "confermato"
+   },
+   {
+    "id": "chi-era-garbatella-1",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "chi-era-garbatella-5",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   }
+  ]
+ },
+ "torrino": {
+  "slot": {
+   "mar": {
+    "id": "scritto-qui-torrino-04-la-vendetta-di-oreste",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui torrino 04 la vendetta di oreste",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 8.0
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Chi era? senza carosello valido"
+   },
+   "gio": {
+    "id": "scritto-qui-torrino-01-nel-nero-degli-abissi",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui torrino 01 nel nero degli abissi",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.5,
+     "reel": 7.0
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-torrino-fungo-dell-eur",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui torrino fungo dell eur",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-una-e-falsa-torrino-2",
+    "rubrica": "una-e-falsa",
+    "titolo": "Mezzocammino: a metà strada · Un angolo di Giappone · Decima Malafede: oltre 6.000 ettari",
+    "formato": "reel",
+    "stato_reel": "correzione d'ufficio",
+    "voti": {
+     "contenuto": 7.0,
+     "reel": 6.5
+    },
+    "carosello": null,
+    "nota": "riserva: nessun Quizzone pronto"
+   }
+  },
+  "riserve": [
+   {
+    "id": "dipinto-qui-torrino-palazzo-dello-sport-munch",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   },
+   {
+    "id": "scritto-qui-torrino-02-arrivederci-roma",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   },
+   {
+    "id": "scritto-qui-torrino-05-lavoretti",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "ostia": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-ostia-3",
+    "rubrica": "chi-era",
+    "titolo": "Ostia 3 - Viale Paolo Orlando",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "quiz-quizzone-ostia-1",
+    "rubrica": "il-quizzone",
+    "titolo": "Sul lungomare di Ostia si inaugura un simbolo della città. Quale?",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 6.5
+    },
+    "carosello": "sì",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-ostia-castello-di-giulio-ii",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui ostia castello di giulio ii",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-quizzone-ostia-3",
+    "rubrica": "il-quizzone",
+    "titolo": "L'ingegnere di viale Paolo Orlando vuole Roma città di mare, e fonda un comitato con un nome che dice tutto. Quale?",
+    "formato": "reel",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 6.5
+    },
+    "carosello": null,
+    "nota": ""
+   }
+  },
+  "riserve": [
+   {
+    "id": "chi-era-ostia-5",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "chi-era-ostia-2",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "scritto-qui-ostia-05-la-meta-di-sophia",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "marconi": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-marconi-4",
+    "rubrica": "chi-era",
+    "titolo": "Marconi 4 - Via di Santa Passera",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 6.5
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "scritto-qui-marconi-01-la-torta-in-cielo",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui marconi 01 la torta in cielo",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 8.5
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-marconi-chiesa-di-santa-silvia",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui marconi chiesa di santa silvia",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-quizzone-marconi-2",
+    "rubrica": "il-quizzone",
+    "titolo": "A Corviale, nel nostro Municipio XI, si consegnano le prime case di un palazzo unico. Quanto è lungo?",
+    "formato": "reel",
+    "stato_reel": "correzione d'ufficio",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7
+    },
+    "carosello": null,
+    "nota": ""
+   }
+  },
+  "riserve": [
+   {
+    "id": "scritto-qui-marconi-02-corviale-una-favola-romana",
+    "rubrica": "scritto-qui",
+    "stato": "confermato"
+   },
+   {
+    "id": "chi-era-marconi-1",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "scritto-qui-marconi-04-e-cosi-che-si-uccide",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "monteverde": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-monteverde-3",
+    "rubrica": "chi-era",
+    "titolo": "Monteverde 3 - Via Camillo de Lellis",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.0
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "quiz-quizzone-monteverde-1",
+    "rubrica": "il-quizzone",
+    "titolo": "Villa Pamphilj viene tagliata in due. Da cosa?",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 6.5
+    },
+    "carosello": "sì",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-monteverde-casino-del-bel-respiro",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui monteverde casino del bel respiro",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-quizzone-monteverde-2",
+    "rubrica": "il-quizzone",
+    "titolo": "Ogni giorno a mezzogiorno, dal Gianicolo, spara un cannone. Chi aveva voluto la cannonata?",
+    "formato": "reel",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 6.5
+    },
+    "carosello": null,
+    "nota": ""
+   }
+  },
+  "riserve": [
+   {
+    "id": "chi-era-monteverde-5",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "quiz-una-e-falsa-monteverde-3",
+    "rubrica": "una-e-falsa",
+    "stato": "da confermare"
+   },
+   {
+    "id": "dipinto-qui-monteverde-fontana-acqua-paola",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "aurelio": {
+  "slot": {
+   "mar": {
+    "id": "scritto-qui-aurelio-05-roma-zola",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui aurelio 05 roma zola",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 8.0
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Chi era? senza carosello valido"
+   },
+   "gio": {
+    "id": "scritto-qui-aurelio-02-lo-stradone",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui aurelio 02 lo stradone",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 7.0
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-aurelio-chiesa-di-san-gregorio-vii",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui aurelio chiesa di san gregorio vii",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "dipinto-qui-aurelio-san-filippo-neri",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui aurelio san filippo neri",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": null,
+    "nota": "riserva: nessun Quizzone pronto"
+   }
+  },
+  "riserve": [
+   {
+    "id": "scritto-qui-aurelio-04-lo-stradone-vero-o-falso",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   },
+   {
+    "id": "dipinto-qui-aurelio-villa-carpegna",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   },
+   {
+    "id": "scritto-qui-aurelio-03-il-compagno",
+    "rubrica": "scritto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "primavalle": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-primavalle-4",
+    "rubrica": "chi-era",
+    "titolo": "Primavalle 4 - Via della Pineta Sacchetti",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 6.5
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "quiz-una-e-falsa-primavalle-1",
+    "rubrica": "una-e-falsa",
+    "titolo": "Gli sfollati di via della Conciliazione · L'acquedotto di Traiano · Il nome nato nel 1937",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.5,
+     "reel": 8.0
+    },
+    "carosello": "sì",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-primavalle-chiesa-del-gemelli",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui primavalle chiesa del gemelli",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 8.5
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "quiz-una-e-falsa-primavalle-2",
+    "rubrica": "una-e-falsa",
+    "titolo": "Era «via del Pidocchio» · «Roma città aperta» a via Borromeo · Il Pineto: secondo parco di Roma",
+    "formato": "reel",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 7.5,
+     "reel": 6.5
+    },
+    "carosello": null,
+    "nota": "riserva: nessun Quizzone pronto"
+   }
+  },
+  "riserve": [
+   {
+    "id": "scritto-qui-primavalle-03-mutevoli-nascondigli",
+    "rubrica": "scritto-qui",
+    "stato": "confermato"
+   },
+   {
+    "id": "quiz-una-e-falsa-primavalle-3",
+    "rubrica": "una-e-falsa",
+    "stato": "da confermare"
+   },
+   {
+    "id": "dipinto-qui-primavalle-osservatorio-di-monte-mario",
+    "rubrica": "dipinto-qui",
+    "stato": "da confermare"
+   }
+  ]
+ },
+ "cassia": {
+  "slot": {
+   "mar": {
+    "id": "chi-era-cassia-3",
+    "rubrica": "chi-era",
+    "titolo": "Cassia 3 - Via della Villa di Livia",
+    "formato": "carosello",
+    "stato_reel": "confermato",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 6.5
+    },
+    "carosello": "sì",
+    "nota": ""
+   },
+   "gio": {
+    "id": "scritto-qui-cassia-03-il-fu-mattia-pascal",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui cassia 03 il fu mattia pascal",
+    "formato": "carosello",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 8.0,
+     "reel": 7
+    },
+    "carosello": "probabile",
+    "nota": "riserva: Il weekend non c'è ancora"
+   },
+   "mer": {
+    "id": "dipinto-qui-cassia-malborghetto",
+    "rubrica": "dipinto-qui",
+    "titolo": "dipinto qui cassia malborghetto",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 6.5,
+     "reel": 7.0
+    },
+    "carosello": null,
+    "nota": ""
+   },
+   "lun": {
+    "id": "scritto-qui-cassia-05-la-conquista-di-roma",
+    "rubrica": "scritto-qui",
+    "titolo": "scritto qui cassia 05 la conquista di roma",
+    "formato": "reel",
+    "stato_reel": "da confermare",
+    "voti": {
+     "contenuto": 7.5,
+     "reel": 7
+    },
+    "carosello": null,
+    "nota": "riserva: nessun Quizzone pronto"
+   }
+  },
+  "riserve": [
+   {
+    "id": "chi-era-cassia-1",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "chi-era-cassia-5",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   },
+   {
+    "id": "chi-era-cassia-6",
+    "rubrica": "chi-era",
+    "stato": "confermato"
+   }
+  ]
+ }
+}

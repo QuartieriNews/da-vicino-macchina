@@ -1,0 +1,81 @@
+{
+ "id": "chi-era-aurelio-3",
+ "rubrica": "chi-era",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-13-aurelio/Chi era - Aurelio 3 - Largo San Pio V.mp4",
+ "titolo": "Aurelio 3 - Largo San Pio V",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto sulla visione della vittoria di Lepanto e sul saio bianco è curioso, ma è storia generale della Chiesa e non ha un legame profondo con il quartiere.",
+   "Il legame con l'Aurelio si riduce a una semplice elencazione toponomastica (il largo, la via del Casale e la chiesa).",
+   "La domanda finale sulla parrocchia è banale e poco stimolante per chi guarda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare perché all'Aurelio c'è via del Casale di San Pio V (ad esempio se la tenuta o il casale storico appartenevano al collegio Ghislieri o ai Domenicani) per radicare la storia nel territorio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la domanda finale con una che valorizzi il casale o un dettaglio visibile da chi frequenta la zona.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La tradizione della visione di Lepanto vuole che Pio V abbia avuto la premonizione proprio il giorno stesso della battaglia (il 7 ottobre), mentre la notizia ufficiale arrivò a Roma settimane dopo (fine ottobre), non solo due giorni dopo."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1059,
+   "token_out": 366,
+   "usd": 0.00217,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Meno 1 punto (difetto grave): nei primi 2 secondi la scritta dice solo 'AURELIO' e la voce dice 'All'Aurelio', violando la regola tassativa di apertura 'quartiere Aurelio'.",
+   "Meno 0.5 punti (difetto lieve): montaggio con cornici ridotte che lasciano gran parte dello sfondo a texture vuoto anziché riempire lo schermo verticale.",
+   "Il racconto e la chiusura con domanda finale sono ben strutturati, ma l'impatto visivo soffre di formati troppo piccoli."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la scritta iniziale in «QUARTIERE AURELIO» e la voce in «Nel quartiere Aurelio» rispettando la regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Dall'inizio alla fine, ingrandire le immagini storiche a pieno schermo verticale (o con sfocatura di fondo) per evitare l'effetto cornice piccola su sfondo giallo/marrone vuoto",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6716,
+   "token_out": 348,
+   "usd": 0.00634,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è il largo di un papa che si dice, seppe della vittoria due giorni…»): va detto «quartiere Aurelio»",
+  "fatto da verificare: La tradizione della visione di Lepanto vuole che Pio V abbia avuto la premonizione proprio il giorno stesso della battaglia (il 7 ottobre), mentre la notizia ufficiale arrivò a Roma settimane dopo (fine ottobre), non solo due giorni dopo."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è il largo di un papa che si dice, seppe della vittoria due giorni…»): va detto «quartiere Aurelio»",
+  "fatto da verificare: La tradizione della visione di Lepanto vuole che Pio V abbia avuto la premonizione proprio il giorno stesso della battaglia (il 7 ottobre), mentre la notizia ufficiale arrivò a Roma settimane dopo (fine ottobre), non solo due giorni dopo."
+ ],
+ "avvisi_codice": [
+  "coda di 3.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:49"
+}

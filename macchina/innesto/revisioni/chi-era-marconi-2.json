@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-marconi-2",
+ "rubrica": "chi-era",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-11-marconi/Chi era - Marconi 2 - Via Bartolomeo Cristofori.mp4",
+ "titolo": "Marconi 2 - Via Bartolomeo Cristofori",
+ "contenuto": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Marconi e limitato al nome della via senza alcun aneddoto o contatto storico con la zona",
+   "La struttura e una sintesi biografica standard anziche un episodio sorprendente e focalizzato",
+   "La domanda finale cerca il coinvolgimento ma e un ripiego un po forzato"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invece di riassumere tutta la vita, concentrati su un episodio specifico dell invenzione o sul perche quella zona di Marconi e dedicata a costruttori e inventori",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Migliora il gancio finale legandolo direttamente alla via o al percorrere la strada tutti i giorni",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1020,
+   "token_out": 516,
+   "usd": 0.0027,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: -1 difetto grave per la mancata denominazione «quartiere Marconi» all'inizio, sia a video che in voce.",
+   "-0,5 difetto lieve per la ripetizione identica della scena del clavicembalo tra 0:10-0:15 e 0:24-0:30.",
+   "Ottimo ritmo narrativo, bell'aggancio con il meccanismo e chiusura pertinente sul territorio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la prima scritta riporta solo «MARCONI» e a 00:01 la voce dice «A Marconi»: correggere entrambi in «quartiere Marconi» come da regola dei nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:24 viene riusata la stessa identica inquadratura del clavicembalo già vista a 00:10: inserire un dettaglio diverso o un'altra immagine pertinente per evitare la ripetizione.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6612,
+   "token_out": 332,
+   "usd": 0.0062,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:58"
+}

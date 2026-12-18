@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "L'origine del toponimo Rebibbia legata alla genealogia episcopale del cardinal Rebiba e' una curiosita' locale fortissima e sorprendente.",
+   "La bugia sul Forte Pietralata e' verosimile, anche se una discrepanza solo sulla data di costruzione e' un meccanismo un po' debole.",
+   "Il primo fatto su Galla Placidia riguarda piu' la storia romana generale legata a un nome di via che l'identita' specifica del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la bugia sul Forte Pietralata piu' narrativa anziche' un semplice errore di datazione, valorizzando meglio la sua funzione storica durante la spiegazione.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Sostituire la curiosita' su Galla Placidia (personaggio storico noto) con un fatto piu' radicato nella storia o nella vita di Pietralata.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 935,
+   "token_out": 305,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; cambiare la foto di Ponte Mammolo",
+  "p": "Rebibbia dal cardinale Rebiba, il forte",
+  "r": 6.0,
+  "n": "Una foto sferica deformata"
+ },
+ "id": "quiz-una-e-falsa-pietralata-3",
+ "avvisi_codice": [
+  "picco audio 0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La metà bassa dello schermo rimane completamente vuota per quasi tutto il video, tranne durante le carte.",
+   "La coda finale dopo la voce dura 4 secondi, oltre la soglia massima di 3 secondi.",
+   "Struttura del quiz rispettata con aggancio chiaro e la chiusura «Ci sei cascato?» presente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01, 00:26 e 00:46 riempire o bilanciare meglio l'inquadratura: la metà inferiore dello schermo resta un fondo vuoto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51 s tagliare la schermata finale con i titoli di coda per ridurre il silenzio sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5759,
+   "token_out": 268,
+   "usd": 0.00532,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

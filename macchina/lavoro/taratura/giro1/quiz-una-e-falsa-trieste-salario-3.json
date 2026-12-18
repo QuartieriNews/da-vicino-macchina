@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I fatti veri legano la grande storia (Annibale, il Neoclassicismo a Villa Albani) a punti fisici precisi del quartiere.",
+   "La bugia è ottima e sottile: gioca sul nome della città di Trieste collegandolo a Piazza Winckelmann nel quartiere Trieste.",
+   "La correzione insegna un dettaglio biografico affascinante e poco noto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Pronuncia corretta dei nomi propri nella registrazione ('Winckelmann' e 'Mengs') per evitare storpiature audio.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 951,
+   "token_out": 205,
+   "usd": 0.00148,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Riempitivo",
+  "p": "Winckelmann, Mengs, Annibale: colto, poco quotidiano",
+  "r": 6.5,
+  "n": "59 s"
+ },
+ "id": "quiz-una-e-falsa-trieste-salario-3",
+ "avvisi_codice": [
+  "picco audio 0.8 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.7 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Format rispettato con buona grafica e ritmo corretto",
+   "Metà inferiore dello schermo spesso troppo vuota nelle schermate di testo",
+   "Coda finale dopo l'ultima frase superiore ai 3 secondi"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:01 a 0:04 e da 0:50 a 0:55 centrare meglio gli elementi o riempire la parte inferiore per non lasciare metà schermo vuota",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 55 s tagliare la schermata finale dei crediti per ridurre la coda sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "_uso": {
+   "token_in": 6123,
+   "token_out": 228,
+   "usd": 0.00545,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

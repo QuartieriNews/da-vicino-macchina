@@ -1,0 +1,156 @@
+{
+ "durata_s": 43.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Monte Verde vecchio, grazie a Palazzi, un tempo faceva la trice. Oggi dirige una scuola di teatro. Vola priro un corso per Anziani e scrive a un vecchio all'Evo, un mino. Lui vive all'undra e fa fatica da rivare a fine mese, accetta e torna a Roma. Una sida d'ultubre davanti al teatro, incontra Teresa, la nipute di Grazia, lavora in una agencia di viaggi a sette anni più di lui. E adesso? Questa storia è il libro. Una storia quasi solo d'amore di Paolo di Paolo di Paolo, dove ti sei enamorato.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 5.3,
+    "t": "Monte Verde vecchio, grazie a Palazzi, un tempo faceva la trice."
+   },
+   {
+    "da": 5.3,
+    "a": 8.1,
+    "t": "Oggi dirige una scuola di teatro."
+   },
+   {
+    "da": 8.1,
+    "a": 12.9,
+    "t": "Vola priro un corso per Anziani e scrive a un vecchio all'Evo, un mino."
+   },
+   {
+    "da": 12.9,
+    "a": 19.4,
+    "t": "Lui vive all'undra e fa fatica da rivare a fine mese, accetta e torna a Roma."
+   },
+   {
+    "da": 19.4,
+    "a": 25.1,
+    "t": "Una sida d'ultubre davanti al teatro, incontra Teresa, la nipute di Grazia,"
+   },
+   {
+    "da": 25.1,
+    "a": 29.6,
+    "t": "lavora in una agencia di viaggi a sette anni più di lui."
+   },
+   {
+    "da": 29.6,
+    "a": 31.6,
+    "t": "E adesso?"
+   },
+   {
+    "da": 31.6,
+    "a": 33.9,
+    "t": "Questa storia è il libro."
+   },
+   {
+    "da": 33.9,
+    "a": 41.5,
+    "t": "Una storia quasi solo d'amore di Paolo di Paolo di Paolo, dove ti sei enamorato."
+   }
+  ],
+  "fine_voce_s": 41.5,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 1.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    31.200000762939453,
+    27.700000762939453,
+    13.699999809265137
+   ],
+   [
+    24.700000762939453,
+    55.79999923706055,
+    35.900001525878906
+   ],
+   [
+    23.600000381469727,
+    54.099998474121094,
+    33.5
+   ],
+   [
+    18.600000381469727,
+    37.5,
+    11.0
+   ],
+   [
+    18.600000381469727,
+    25.799999237060547,
+    11.100000381469727
+   ],
+   [
+    6.300000190734863,
+    16.399999618530273,
+    4.0
+   ],
+   [
+    6.300000190734863,
+    16.0,
+    4.300000190734863
+   ],
+   [
+    4.5,
+    21.0,
+    3.9000000953674316
+   ],
+   [
+    5.0,
+    21.0,
+    3.9000000953674316
+   ],
+   [
+    5.099999904632568,
+    19.600000381469727,
+    3.5999999046325684
+   ],
+   [
+    4.900000095367432,
+    17.700000762939453,
+    3.799999952316284
+   ],
+   [
+    19.899999618530273,
+    25.799999237060547,
+    17.700000762939453
+   ],
+   [
+    27.0,
+    31.399999618530273,
+    24.399999618530273
+   ],
+   [
+    26.299999237060547,
+    32.20000076293945,
+    23.799999237060547
+   ],
+   [
+    22.0,
+    30.399999618530273,
+    15.699999809265137
+   ],
+   [
+    22.100000381469727,
+    30.5,
+    15.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.25
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-monteverde-03-una-storia-quasi-solo-d-amore"
+}

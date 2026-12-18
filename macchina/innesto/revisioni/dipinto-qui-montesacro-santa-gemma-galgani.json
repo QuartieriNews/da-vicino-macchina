@@ -1,0 +1,54 @@
+{
+ "id": "dipinto-qui-montesacro-santa-gemma-galgani",
+ "rubrica": "dipinto-qui",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte1/03-Montesacro/dipinto-qui-montesacro-santa-gemma-galgani.mp4",
+ "titolo": "dipinto qui montesacro santa gemma galgani",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La chiesa di Santa Gemma Galgani a Monte Sacro è un punto di riferimento noto e riconoscibile per chi vive in zona.",
+   "Mancano dettagli sul pittore scelto e il cartellino finale per valutare appieno l'accostamento artistico.",
+   "Senza testo o spiegazione della scelta stilistica il reel si limita al puro indovinello visivo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella didascalia una breve spiegazione del perché quel pittore si adatta all'architettura moderna della chiesa",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 865,
+   "token_out": 211,
+   "usd": 0.00144,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Parte da 8.",
+   "Aggiunto mezzo punto (+0,5) per l'ottima resa visiva dello stile Klimt applicato all'architettura del quartiere.",
+   "Ritmo e struttura della rubrica rispettati perfettamente nei tempi e nella grafica."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 128,
+   "usd": 0.00275,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:25"
+}

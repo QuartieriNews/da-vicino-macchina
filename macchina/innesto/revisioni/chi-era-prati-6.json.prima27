@@ -1,0 +1,69 @@
+{
+ "id": "chi-era-prati-6",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-01-prati/Chi era - Prati 6 - Via Muzio Clementi.mp4",
+ "titolo": "Prati 6 - Via Muzio Clementi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto della sfida con Mozart alla corte di Vienna è ottimo, divertente e poco noto.",
+   "Il legame con Prati si limita alla presenza del nome della via, senza alcun radicamento reale della figura nel quartiere.",
+   "La domanda finale è generica e non riguarda davvero la via o il personaggio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda finale legandola a via Muzio Clementi (es. 'Sapevi chi era quando passi tra piazza Cavour e il Tevere?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi o chiarisci la frase finale confusa ('Non abbiamo il Cio Clementi') per dare una chiusura coerente al racconto.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1070,
+   "token_out": 267,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per difetto grave (apertura con «Prati» invece di «quartiere Prati» a 0s, sia in grafica che nel parlato).",
+   "Ottimo ritmo narrativo dell'aneddoto su Mozart e Clementi con uso pertinente di spartiti e documenti d'epoca.",
+   "La chiusura torna correttamente sulla mappa con una domanda di ingaggio mirata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s sia la scritta che la voce dicono solo «Prati»: modificare la scritta in «QUARTIERE PRATI» e far dire alla voce «Nel quartiere Prati c'è la via...»",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 7351,
+   "token_out": 242,
+   "usd": 0.00642,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via di un romano che ha sfidato Mozart, è via Mozio Clementi. Ma …»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via di un romano che ha sfidato Mozart, è via Mozio Clementi. Ma …»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:08"
+}

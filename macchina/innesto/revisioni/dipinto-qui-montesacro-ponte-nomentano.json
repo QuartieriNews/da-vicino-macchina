@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-montesacro-ponte-nomentano",
+ "rubrica": "dipinto-qui",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-montesacro-ponte-nomentano.mp4",
+ "titolo": "dipinto qui montesacro ponte nomentano",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Ponte Nomentano è il simbolo più iconico del quartiere e si riconosce al volo da chiunque ci abiti.",
+   "Mancano il nome del pittore scelto e i dettagli del cartellino per valutare la coerenza stilistica e la ricompensa finale.",
+   "È il soggetto più scontato di Montesacro: funziona sempre, ma senza una forte sorpresa resta un'operazione ordinaria."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accertarsi che il pittore associato al ponte non sia un divieto (niente Mondrian o Warhol) e che valorizzi davvero l'architettura medievale e il fiume (es. impressionismo o vedutismo).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nel cartellino finale una curiosità storica specifica sul ponte per arricchire la ricompensa per chi guarda.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 864,
+   "token_out": 302,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Struttura e ritmo fedeli al format",
+   "Composizione progressiva del quadro ben leggibile",
+   "Confronto finale dal vero efficace"
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 103,
+   "usd": 0.00266,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:25"
+}

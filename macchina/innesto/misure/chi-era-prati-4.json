@@ -1,0 +1,156 @@
+{
+ "durata_s": 68.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Apprati, c'è la piazza di un uomo che disse Roma deve essere la capitale d'Italia, ma non visse abbastanza per vederlo, è piazza cavurma, ma chi era? Camillo Benso con te di cavur, nasce a Torino nel 1810, è lui a guidare il governo del Piemonte negli anni in cui nasce il reno d'Italia. Il 25 marzo 1861 dice in Parlamento che la capitale deve essere Roma, che allora è ancora del Papa. Due giorni dopo pronuncia il suo motto più famoso, libera chiesa in libero stato. Il 6 giugno 1861, a Torino, muore, ad appena 50 anni. A Roma la sua stato arriva molto dopo, la cominciano nel 1885 e la finiscono 10 anni più tardi al centro di questa piazza, davanti al palazzaccio. Ti sei mai seduto le giardini di piazza cavurma.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 8.7,
+    "t": "Apprati, c'è la piazza di un uomo che disse Roma deve essere la capitale d'Italia, ma non"
+   },
+   {
+    "da": 8.7,
+    "a": 16.9,
+    "t": "visse abbastanza per vederlo, è piazza cavurma, ma chi era? Camillo Benso con te di cavur,"
+   },
+   {
+    "da": 16.9,
+    "a": 23.0,
+    "t": "nasce a Torino nel 1810, è lui a guidare il governo del Piemonte negli anni in cui nasce"
+   },
+   {
+    "da": 23.0,
+    "a": 29.7,
+    "t": "il reno d'Italia. Il 25 marzo 1861 dice in Parlamento che la"
+   },
+   {
+    "da": 29.7,
+    "a": 37.1,
+    "t": "capitale deve essere Roma, che allora è ancora del Papa. Due giorni dopo pronuncia il suo"
+   },
+   {
+    "da": 37.1,
+    "a": 47.3,
+    "t": "motto più famoso, libera chiesa in libero stato. Il 6 giugno 1861, a Torino, muore, ad appena"
+   },
+   {
+    "da": 47.3,
+    "a": 56.1,
+    "t": "50 anni. A Roma la sua stato arriva molto dopo, la cominciano nel 1885 e la finiscono"
+   },
+   {
+    "da": 56.1,
+    "a": 64.5,
+    "t": "10 anni più tardi al centro di questa piazza, davanti al palazzaccio. Ti sei mai seduto"
+   },
+   {
+    "da": 64.5,
+    "a": 65.9,
+    "t": "le giardini di piazza cavurma."
+   }
+  ],
+  "fine_voce_s": 65.9,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    14.5,
+    15.0,
+    5.800000190734863
+   ],
+   [
+    12.399999618530273,
+    14.0,
+    5.5
+   ],
+   [
+    8.300000190734863,
+    15.899999618530273,
+    11.199999809265137
+   ],
+   [
+    17.899999618530273,
+    17.799999237060547,
+    17.399999618530273
+   ],
+   [
+    18.0,
+    26.700000762939453,
+    19.899999618530273
+   ],
+   [
+    18.899999618530273,
+    23.0,
+    16.100000381469727
+   ],
+   [
+    18.5,
+    19.5,
+    18.600000381469727
+   ],
+   [
+    18.600000381469727,
+    22.200000762939453,
+    21.600000381469727
+   ],
+   [
+    14.0,
+    13.600000381469727,
+    17.5
+   ],
+   [
+    14.199999809265137,
+    16.0,
+    15.699999809265137
+   ],
+   [
+    17.399999618530273,
+    20.100000381469727,
+    18.100000381469727
+   ],
+   [
+    17.299999237060547,
+    21.200000762939453,
+    19.700000762939453
+   ],
+   [
+    15.899999618530273,
+    19.899999618530273,
+    17.700000762939453
+   ],
+   [
+    8.100000381469727,
+    22.200000762939453,
+    20.799999237060547
+   ],
+   [
+    8.100000381469727,
+    19.600000381469727,
+    18.0
+   ],
+   [
+    13.300000190734863,
+    23.100000381469727,
+    16.299999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-prati-4"
+}

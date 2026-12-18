@@ -1,0 +1,214 @@
+{
+ "durata_s": 58.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 36.6,
+   "durata_s": 11.4
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose sul quartiere marconi. 2 sono vere, 1 è una buccia. 1. Via Bartolomeo Christofuri ricorda l'uomo che inventò l'antenato del piano forte. 2. Via le Quirino Majorana ricordaetto e Majorana. Il fisico scomparso nel 1938. 3. Via o dei risi da gubio ricorda un miniatore che dante incontra in purgatorio. Qual è falsa? 4 secondi. 1. Falso. Ricorda suo zio, qui il rino Majorana. Un fisico che già nel 1894 scriveva della visione a distanza e fece le prime prove di telefono senza fili. 3. Vero. L'avevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.1,
+    "t": "3 cose sul quartiere marconi. 2 sono vere, 1 è una buccia."
+   },
+   {
+    "da": 5.1,
+    "a": 7.0,
+    "t": "1."
+   },
+   {
+    "da": 7.0,
+    "a": 12.3,
+    "t": "Via Bartolomeo Christofuri ricorda l'uomo che inventò l'antenato del piano forte."
+   },
+   {
+    "da": 12.3,
+    "a": 13.8,
+    "t": "2."
+   },
+   {
+    "da": 13.8,
+    "a": 17.1,
+    "t": "Via le Quirino Majorana ricordaetto e Majorana."
+   },
+   {
+    "da": 17.1,
+    "a": 20.2,
+    "t": "Il fisico scomparso nel 1938."
+   },
+   {
+    "da": 20.2,
+    "a": 21.4,
+    "t": "3."
+   },
+   {
+    "da": 21.4,
+    "a": 26.8,
+    "t": "Via o dei risi da gubio ricorda un miniatore che dante incontra in purgatorio."
+   },
+   {
+    "da": 26.8,
+    "a": 28.4,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 28.4,
+    "a": 29.4,
+    "t": "4 secondi."
+   },
+   {
+    "da": 29.4,
+    "a": 34.1,
+    "t": "1."
+   },
+   {
+    "da": 34.1,
+    "a": 37.0,
+    "t": "Falso."
+   },
+   {
+    "da": 37.0,
+    "a": 39.9,
+    "t": "Ricorda suo zio, qui il rino Majorana."
+   },
+   {
+    "da": 39.9,
+    "a": 46.5,
+    "t": "Un fisico che già nel 1894 scriveva della visione a distanza e fece le prime prove di"
+   },
+   {
+    "da": 46.5,
+    "a": 48.0,
+    "t": "telefono senza fili."
+   },
+   {
+    "da": 48.0,
+    "a": 49.0,
+    "t": "3."
+   },
+   {
+    "da": 49.0,
+    "a": 50.0,
+    "t": "Vero."
+   },
+   {
+    "da": 50.0,
+    "a": 52.0,
+    "t": "L'avevi capito?"
+   },
+   {
+    "da": 52.0,
+    "a": 54.2,
+    "t": "Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 54.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.899999618530273,
+    17.700000762939453,
+    1.0
+   ],
+   [
+    15.899999618530273,
+    21.0,
+    1.899999976158142
+   ],
+   [
+    12.600000381469727,
+    29.399999618530273,
+    6.099999904632568
+   ],
+   [
+    14.0,
+    23.299999237060547,
+    5.400000095367432
+   ],
+   [
+    17.299999237060547,
+    29.5,
+    6.400000095367432
+   ],
+   [
+    17.200000762939453,
+    29.799999237060547,
+    6.400000095367432
+   ],
+   [
+    18.700000762939453,
+    27.899999618530273,
+    6.5
+   ],
+   [
+    17.0,
+    15.5,
+    1.100000023841858
+   ],
+   [
+    17.100000381469727,
+    25.899999618530273,
+    3.299999952316284
+   ],
+   [
+    15.5,
+    26.600000381469727,
+    1.100000023841858
+   ],
+   [
+    21.100000381469727,
+    31.100000381469727,
+    1.100000023841858
+   ],
+   [
+    21.100000381469727,
+    31.100000381469727,
+    1.100000023841858
+   ],
+   [
+    21.100000381469727,
+    31.100000381469727,
+    1.100000023841858
+   ],
+   [
+    21.200000762939453,
+    35.20000076293945,
+    1.100000023841858
+   ],
+   [
+    9.5,
+    12.399999618530273,
+    1.100000023841858
+   ],
+   [
+    11.5,
+    17.0,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 11.4 s da 36.6 s"
+ ],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-marconi-2"
+}

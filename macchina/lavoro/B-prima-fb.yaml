@@ -1,0 +1,84 @@
+# Il weekend · 12-13 dicembre 2026 · reel del 10 dicembre. Eventi da 060608 Turismo Roma e RomaToday (raccolti il 23 novembre).
+# «voce»: la frase letta nel reel (testo nostro). Da ricontrollare martedì 8 dicembre.
+weekend: {giorni: "12-13", mese: "dicembre", etichetta: "Sabato e domenica"}
+account:
+  prati:
+    - {giorno: "Dom 13", ora: "ore 19:30", categoria: "Concerto", titolo: "Rock ballad al Fonclea",
+       frase: "Gli Innocenti Evasori con Giulia Cacciamani: ballate rock dal vivo per una serata di solidarietà.",
+       luogo: "Fonclea", indirizzo: "Via Crescenzio 82/A", icona: musica, fonte: "060608",
+       voce: "Domenica sera, al Fonclea di via Crescenzio, ballate rock dal vivo per una serata di solidarietà."}
+    - {giorno: "Sab 12 · Dom 13", ora: "sab 17:30 e 21 · dom 17:30", categoria: "Teatro", titolo: "«L'illusione coniugale» al Manzoni",
+       frase: "Ultimo weekend per la commedia di Éric Assous con Rosita Celentano e Attilio Fontana.",
+       luogo: "Teatro Manzoni", indirizzo: "Via Monte Zebio 14", icona: teatro, fonte: "RomaToday",
+       voce: "Sabato e domenica, al Teatro Manzoni, le ultime repliche dell'Illusione coniugale, con Rosita Celentano e Attilio Fontana."}
+  trieste-salario:
+    - {giorno: "Sab 12 · Dom 13", ora: "sab 16:30 · dom 11:30", categoria: "Per bambini", titolo: "Sherlock Elf al Teatro Parioli",
+       frase: "Un musical giallo per famiglie: un piccolo elfo detective deve salvare il Natale.",
+       luogo: "Teatro Parioli Costanzo", indirizzo: "Via Giosuè Borsi 20", icona: bambini, fonte: "060608",
+       voce: "Per i bambini, al Teatro Parioli, un musical giallo: un elfo detective deve salvare il Natale."}
+    - {giorno: "Sab 12 · Dom 13", ora: "orari sul sito", categoria: "Teatro", titolo: "«Racconti romani», seconda parte",
+       frase: "A Villa Torlonia la Roma del Novecento letta a voce alta: tocca a «Roma amara e dolce» di Ercole Patti.",
+       luogo: "Teatro di Villa Torlonia", indirizzo: "Via Lazzaro Spallanzani 1/a", icona: libro, fonte: "060608",
+       voce: "A Villa Torlonia continuano i Racconti romani: questa volta tocca a Ercole Patti."}
+    - {giorno: "Dom 13", ora: "ore 10", categoria: "Incontro", titolo: "Arte e psicoanalisi al MACRO",
+       frase: "Un film d'artista sulla vecchiaia e poi una conversazione con uno psicoanalista.",
+       luogo: "MACRO", indirizzo: "Via Nizza 138", icona: arte, fonte: "060608",
+       voce: "E domenica mattina, al MACRO, un film d'artista sulla vecchiaia e poi una conversazione con uno psicoanalista."}
+  centocelle:
+    - {giorno: "Sab 12", ora: "ore 21", categoria: "Concerto", titolo: "C'mon Tigre al Largo",
+       frase: "La band porta dal vivo il nuovo album, «Lumina», costruito sui suoni elettronici.",
+       luogo: "Largo Venue", indirizzo: "Via Biordo Michelotti 2", icona: musica, fonte: "060608",
+       voce: "Sabato sera, al Largo, i C'mon Tigre suonano dal vivo il nuovo album."}
+    - {giorno: "Sab 12 · Dom 13", ora: "10-20", categoria: "Mercatino", titolo: "Fra', la fiera del regalo accessibile",
+       frase: "Torna il mercatino degli artigiani al Fusolab: ogni regalo costa al massimo 50 euro.",
+       luogo: "Fusolab", indirizzo: "Viale della Bella Villa 96", prezzo: "Gratis", icona: regalo, fonte: "RomaToday",
+       voce: "Sabato e domenica, al Fusolab, torna Fra': regali fatti a mano che costano al massimo cinquanta euro."}
+  garbatella:
+    - {giorno: "Sab 12 · Dom 13", ora: "10-20", categoria: "Mercatino", titolo: "GiftLand all'Opificio",
+       frase: "La città del regalo: idee di Natale ricercate e sostenibili, sul lungotevere dell'Ostiense.",
+       luogo: "Opificio ItaliaCamp", indirizzo: "Via Luigi Pierantoni 2", icona: regalo, fonte: "RomaToday",
+       voce: "All'Opificio dell'Ostiense apre GiftLand, la città del regalo: idee di Natale originali e sostenibili."}
+    - {giorno: "Sab 12 · Dom 13", ora: "sab 19:30 · dom 18", categoria: "Jazz", titolo: "Giovani jazzisti alla Casa del Jazz",
+       frase: "Sabato la voce di Martha Deribe, domenica il trio di Cesare Mangiocavallo: jazz giovane, tra standard e brani originali.",
+       luogo: "Casa del Jazz", indirizzo: "Viale di Porta Ardeatina 55", icona: musica, fonte: "060608",
+       voce: "E alla Casa del Jazz suonano i giovani: sabato Martha Deribe, domenica il trio di Cesare Mangiocavallo."}
+  torrino:
+    - {giorno: "Sab 12", ora: "ore 21", categoria: "Concerto", titolo: "Irama al Palazzo dello Sport",
+       frase: "Il tour nei palazzetti «A chi ci sarà sempre» fa tappa all'EUR.",
+       luogo: "Palazzo dello Sport", indirizzo: "Piazzale dello Sport 1", icona: musica, fonte: "060608",
+       voce: "Sabato sera Irama porta il suo tour al Palazzo dello Sport."}
+    - {giorno: "Dom 13", ora: "mattina", categoria: "Corsa", titolo: "Roma Urbs Mundi",
+       frase: "Dieci chilometri di corsa sulle grandi strade dell'EUR: è la ventiquattresima edizione.",
+       luogo: "EUR", indirizzo: "Percorso sulle vie del quartiere", icona: albero, fonte: "060608",
+       voce: "Domenica mattina si corre la Roma Urbs Mundi: dieci chilometri sulle strade dell'EUR."}
+    - {giorno: "Sab 12 · Dom 13", ora: "tutto il giorno", categoria: "Natale", titolo: "Il villaggio sul lago dell'EUR",
+       frase: "Ruota panoramica, Casa di Babbo Natale e presepe monumentale, fino al 10 gennaio.",
+       luogo: "Laghetto dell'EUR", indirizzo: "Tra viale Oceania e viale America", icona: albero, fonte: "RomaToday",
+       voce: "E per tutto il weekend c'è il villaggio di Natale sul lago, con la ruota panoramica."}
+  monteverde:
+    - {giorno: "Sab 12 · Dom 13", ora: "orari sul sito", categoria: "Teatro", titolo: "«Hospitality Suite» al Vascello",
+       frase: "Tre venditori chiusi in una suite d'albergo durante una convention: identità, morale e scelte di vita.",
+       luogo: "Teatro Vascello", indirizzo: "Via Giacinto Carini 78", icona: teatro, fonte: "060608",
+       voce: "Al Teatro Vascello va in scena Hospitality Suite: tre venditori chiusi in una stanza d'albergo."}
+    - {giorno: "Sab 12 · Dom 13", ora: "sera", categoria: "Natale", titolo: "Christmas Garden all'Orto Botanico",
+       frase: "Due chilometri di luci e suoni tra le piante, ai piedi del Gianicolo.",
+       luogo: "Orto Botanico", indirizzo: "Largo Cristina di Svezia 23/A", icona: albero, fonte: "RomaToday",
+       voce: "E la sera, ai piedi del Gianicolo, l'Orto Botanico si accende con il Christmas Garden."}
+  aurelio:
+    - {giorno: "Sab 12 · Dom 13", ora: "10-20", categoria: "Mercatino", titolo: "Caro mercato da Snodo",
+       frase: "Un mercato di Natale contemporaneo: artigiani, vintage, design, piante e idee regalo, con musica e cibo.",
+       luogo: "Snodo Roma Aurelia", indirizzo: "Via della Stazione Aurelia 185", icona: regalo, fonte: "RomaToday",
+       voce: "Sabato e domenica, da Snodo, in via della Stazione Aurelia, c'è Caro mercato: artigiani, vintage e idee regalo."}
+    - {giorno: "Sab 12", ora: "ore 21", categoria: "Musica", titolo: "Note di Cinema all'Albergotti",
+       frase: "Stefano Reali racconta le canzoni dei film, da Morricone a John Williams, con la voce di Flavia Astolfi.",
+       luogo: "Auditorium Albergotti", indirizzo: "Via Francesco Albergotti", icona: musica, fonte: "060608",
+       voce: "E sabato sera, all'Auditorium Albergotti, le più belle canzoni del cinema, da Morricone a John Williams."}
+  cassia:
+    - {giorno: "Sab 12", ora: "ore 16", categoria: "Teatro di quartiere", titolo: "«Antigoni», recitano gli abitanti",
+       frase: "Il mito di Antigone raccontato da quindici abitanti del Municipio XV, dopo un laboratorio tra Labaro e Prima Porta.",
+       luogo: "Cooperativa Luigi Petroselli", indirizzo: "Via Inverigo 28", icona: teatro, fonte: "060608",
+       voce: "Sabato alle quattro, alla cooperativa Petroselli di via Inverigo, gli abitanti del quartiere portano in scena Antigone."}
+    - {giorno: "Sab 12 · Dom 13", ora: "sab 21 · dom 11 e 17:30", categoria: "Teatro", titolo: "Un giallo e una fiaba al Teatro Ciak",
+       frase: "«Natale con delitto», giallo interattivo per i grandi (sab 21, dom 17:30); domenica alle 11 «Il folletto ciabattino» per i bambini.",
+       luogo: "Teatro Ciak", indirizzo: "Via Cassia 692", icona: bambini, fonte: "060608",
+       voce: "E al Teatro Ciak, sulla Cassia, un giallo interattivo per i grandi e, domenica alle undici, una fiaba per i bambini."}

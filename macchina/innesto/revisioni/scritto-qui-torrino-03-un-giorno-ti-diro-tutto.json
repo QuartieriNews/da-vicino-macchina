@@ -1,0 +1,77 @@
+{
+ "id": "scritto-qui-torrino-03-un-giorno-ti-diro-tutto",
+ "rubrica": "scritto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-torrino-03-un-giorno-ti-diro-tutto-1080p.mp4",
+ "titolo": "scritto qui torrino 03 un giorno ti diro tutto",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il contrasto tra Roma Nord e Laurentino 38 funziona e incuriosisce chi conosce la zona.",
+   "Manca un luogo davvero preciso e riconoscibile all'interno del Laurentino, come un Ponte o una via specifica.",
+   "La trama resta un po' troppo sul generico senza regalare un vero aneddoto o episodio memorabile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare in quale punto del Laurentino 38 (ad esempio il numero del Ponte o la via) la famiglia va a vivere, per dare il vero riferimento locale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un episodio concreto o un dettaglio vissuto nel quartiere prima di svelare il titolo, per rendere la narrazione più avvincente.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1004,
+   "token_out": 273,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Grave: all'apertura (0-2 s) si parla solo di Laurentino 38 e a video compare 'vicino al Torrino', mancando la dicitura obbligatoria 'quartiere Torrino' sia a voce che in grafica principale (-1 punto).",
+   "Lieve: a 26-35 s viene ripetuta la stessa immagine del tramonto sul campo già usata all'inizio (0-4 s) (-0.5 punti).",
+   "Lieve: a 36-41 s cartello statico finale di solo testo/grafica oltre 3 secondi (dura 5 secondi) (-0.5 punti)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a voce e nella scritta iniziale il nome esatto «quartiere Torrino» anziché riferirsi solo a Laurentino 38 / 'vicino al Torrino'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 26-35 s sostituire la foto del tramonto con un'altra immagine del quartiere per evitare la ripetizione del fotogramma iniziale.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 36-41 s ridurre la durata del cartello finale statico a non più di 3 secondi o animarne l'ingresso.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4599,
+   "token_out": 422,
+   "usd": 0.00503,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:18"
+}

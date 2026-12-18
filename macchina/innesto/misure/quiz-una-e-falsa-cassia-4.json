@@ -1,0 +1,148 @@
+{
+ "durata_s": 49.77,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "cosa è su Cassia? Una me la sono inventata. Ss, uno. Tor di quinto prende il nome da quinto, un consul romano che aveva qui la sua torre. Ss, due. La storta nà quei commentazioni di posta. Per secoli qui si cambiano i cavalli. Ss, tre. Verso l'anno mille, si gerico, archivescovo di cantaboli, segno la storta nel racconto del suo viaggio. Qual è falsa? 4 secondi. 1. Palsso. Il nome viene da una torre che stava al quinto miglio contando da una porta dell'antica Roma. 2. Vero. 3. Ci sei cascato. Scrivi 1. 2. 3. Qual è ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.8,
+    "a": 3.8,
+    "t": "cosa è su Cassia? Una me la sono inventata."
+   },
+   {
+    "da": 3.8,
+    "a": 9.6,
+    "t": "Ss, uno. Tor di quinto prende il nome da quinto, un consul romano che aveva qui la sua"
+   },
+   {
+    "da": 9.6,
+    "a": 16.7,
+    "t": "torre. Ss, due. La storta nà quei commentazioni di posta. Per secoli qui si cambiano i cavalli."
+   },
+   {
+    "da": 16.7,
+    "a": 23.1,
+    "t": "Ss, tre. Verso l'anno mille, si gerico, archivescovo di cantaboli, segno la storta nel racconto"
+   },
+   {
+    "da": 23.1,
+    "a": 31.0,
+    "t": "del suo viaggio. Qual è falsa? 4 secondi."
+   },
+   {
+    "da": 31.0,
+    "a": 37.5,
+    "t": "1. Palsso. Il nome viene da una torre che stava al quinto miglio contando da una porta dell'antica Roma."
+   },
+   {
+    "da": 37.5,
+    "a": 46.1,
+    "t": "2. Vero. 3. Ci sei cascato. Scrivi 1. 2. 3. Qual è ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 46.1,
+  "inizio_voce_s": 0.8
+ },
+ "coda_s": 3.7,
+ "tagli_al_minuto": 4.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    14.899999618530273,
+    1.0
+   ],
+   [
+    17.899999618530273,
+    30.799999237060547,
+    6.5
+   ],
+   [
+    18.100000381469727,
+    31.0,
+    6.400000095367432
+   ],
+   [
+    11.0,
+    26.299999237060547,
+    6.300000190734863
+   ],
+   [
+    11.600000381469727,
+    26.899999618530273,
+    6.400000095367432
+   ],
+   [
+    11.899999618530273,
+    18.799999237060547,
+    4.699999809265137
+   ],
+   [
+    17.299999237060547,
+    30.100000381469727,
+    6.400000095367432
+   ],
+   [
+    17.200000762939453,
+    29.899999618530273,
+    6.400000095367432
+   ],
+   [
+    18.299999237060547,
+    26.700000762939453,
+    2.200000047683716
+   ],
+   [
+    18.299999237060547,
+    26.700000762939453,
+    3.0
+   ],
+   [
+    22.200000762939453,
+    26.600000381469727,
+    0.8999999761581421
+   ],
+   [
+    23.0,
+    26.700000762939453,
+    0.8999999761581421
+   ],
+   [
+    23.0,
+    34.29999923706055,
+    0.8999999761581421
+   ],
+   [
+    10.0,
+    0.800000011920929,
+    0.8999999761581421
+   ],
+   [
+    10.0,
+    12.699999809265137,
+    0.8999999761581421
+   ],
+   [
+    11.100000381469727,
+    17.399999618530273,
+    8.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («cosa è su Cassia? Una me la sono inventata. Ss, uno. Tor di quinto prende il nom…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-cassia-4"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "vip-montesacro-ennio-flaiano",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/montesacro/vip-montesacro-ennio-flaiano.mp4",
+ "titolo": "vip montesacro ennio flaiano",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è precisissimo: via Monte Cristallo per vent'anni, Fellini che andava a trovarlo e gli scritti sulla nascita di Talenti.",
+   "Racconta aneddoti forti e poco noti ai residenti più giovani, legando la grande storia del cinema e della letteratura al territorio.",
+   "Manca del tutto una chiusura con una domanda finale che inviti chi guarda a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per stimolare i commenti, ad esempio chiedendo qual è la battuta o l'opera di Flaiano che amano di più o se conoscevano la targa in via Monte Cristallo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1084,
+   "token_out": 243,
+   "usd": 0.00172,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 0.5 per chiusura mancante: termina a 47 s senza alcuna domanda né invito a rispondere prima della sigla.",
+   "Togli 1 punto: a 46 s si ripete la stessa immagine della targa già mostrata identica all'inizio (difetto lieve ripetizione / grave chiusura spoglia) e a 5-11 s e 19-22 s ci sono cartelli di solo testo prolungati privi di immagini reali del soggetto.",
+   "Il racconto storico su Flaiano a Montesacro è ben strutturato, chiaro e pertinente, ma il finale tronca bruscamente senza interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 46 s aggiungere una domanda finale rivolta al pubblico (ad esempio su una frase o un'opera celebre di Flaiano) detta e scritta a schermo prima della sigla finale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 46 s evitare di ripetere la foto della targa di via Montecristo già vista a 3 s; inserire un ritratto di Ennio Flaiano o un luogo diverso legato alla sua vita.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 5 s e a 19 s sostituire i cartelli di solo testo («1953 - 1972», «Per caso») con immagini storiche, foto di Flaiano con Fellini o documenti d'epoca.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5392,
+   "token_out": 450,
+   "usd": 0.00573,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:36"
+}

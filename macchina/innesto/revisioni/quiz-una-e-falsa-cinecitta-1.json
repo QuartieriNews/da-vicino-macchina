@@ -1,0 +1,77 @@
+{
+ "id": "quiz-una-e-falsa-cinecitta-1",
+ "rubrica": "una-e-falsa",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-una-e-falsa-cinecitta-1.mp4",
+ "titolo": "Ben-Hur girato a Cinecittà · Sette acquedotti nel parco · Studi nati nel dopoguerra",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "I fatti sono nozioni scolastiche e arcinote, prive di vera curiosità o aneddoti inediti per chi vive in zona.",
+   "La bugia sulla nascita nel dopoguerra è troppo facile per un romano: Cinecittà come opera del fascismo è cultura generale di base.",
+   "La spiegazione finale si limita a una data secca (1937) senza regalare un vero fatto sorprendente o un retroscena interessante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia troppo ovvia con un dettaglio più sottile e verosimile sul quartiere o sugli studi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire i fatti veri (Ben-Hur o Parco degli Acquedotti) con dettagli curiosi e meno banali del semplice conteggio.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1122,
+   "token_out": 288,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "A 01s mancata dicitura 'quartiere Cinecittà' all'apertura sia a voce che a testo.",
+   "Spazio inferiore dello schermo poco valorizzato nella prima metà del video.",
+   "Format e ritmo complessivamente conformi alle regole della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 01s dire e scrivere 'Tre cose sul quartiere Cinecittà' invece di solo 'Cinecittà'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 05s-22s riempire meglio il terzo inferiore dello schermo durante le carte.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5359,
+   "token_out": 244,
+   "usd": 0.00493,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («3 cose su CineCittà, una me la sono inventata. 1. Benur, il film degli 11 Oscar,…»): va detto «quartiere Cinecittà»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («3 cose su CineCittà, una me la sono inventata. 1. Benur, il film degli 11 Oscar,…»): va detto «quartiere Cinecittà»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:41"
+}

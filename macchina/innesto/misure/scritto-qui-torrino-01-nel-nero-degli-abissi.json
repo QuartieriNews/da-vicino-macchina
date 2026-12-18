@@ -1,0 +1,201 @@
+{
+ "durata_s": 40.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "e la getto dell'eor è gennaio, è la qua e gelida la polizia insigue un uomo in tuta lungo la pesta ciclabile per scappare? lui spingena qua due ragazzine una torna galla l'altra no il commissario anzaldi si tuf ma c'è un problema non sanno otare da bambino aveva lasciato il corso di nuoto per paura riuscirà a salvarla questa storia è in un libro nel nero degli abissi di Fransuamurupi e tu all'eura quante volta hai fatto il giro della getto?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 2.5,
+    "t": "e la getto dell'eor"
+   },
+   {
+    "da": 2.5,
+    "a": 5.4,
+    "t": "è gennaio, è la qua e gelida"
+   },
+   {
+    "da": 5.4,
+    "a": 9.0,
+    "t": "la polizia insigue un uomo in tuta lungo la pesta ciclabile"
+   },
+   {
+    "da": 9.0,
+    "a": 10.4,
+    "t": "per scappare?"
+   },
+   {
+    "da": 10.4,
+    "a": 12.6,
+    "t": "lui spingena qua due ragazzine"
+   },
+   {
+    "da": 12.6,
+    "a": 14.5,
+    "t": "una torna galla"
+   },
+   {
+    "da": 14.5,
+    "a": 16.0,
+    "t": "l'altra no"
+   },
+   {
+    "da": 16.0,
+    "a": 19.0,
+    "t": "il commissario anzaldi si tuf"
+   },
+   {
+    "da": 19.0,
+    "a": 20.7,
+    "t": "ma c'è un problema"
+   },
+   {
+    "da": 20.7,
+    "a": 22.4,
+    "t": "non sanno otare"
+   },
+   {
+    "da": 22.4,
+    "a": 24.9,
+    "t": "da bambino aveva lasciato il corso di nuoto"
+   },
+   {
+    "da": 24.9,
+    "a": 26.1,
+    "t": "per paura"
+   },
+   {
+    "da": 26.1,
+    "a": 28.1,
+    "t": "riuscirà a salvarla"
+   },
+   {
+    "da": 28.7,
+    "a": 30.5,
+    "t": "questa storia è in un libro"
+   },
+   {
+    "da": 30.5,
+    "a": 32.3,
+    "t": "nel nero degli abissi"
+   },
+   {
+    "da": 32.3,
+    "a": 34.5,
+    "t": "di Fransuamurupi"
+   },
+   {
+    "da": 34.5,
+    "a": 36.2,
+    "t": "e tu all'eura"
+   },
+   {
+    "da": 36.2,
+    "a": 40.0,
+    "t": "quante volta hai fatto il giro della getto?"
+   }
+  ],
+  "fine_voce_s": 40.0,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 0.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    27.600000381469727,
+    15.699999809265137,
+    4.900000095367432
+   ],
+   [
+    7.800000190734863,
+    17.0,
+    4.900000095367432
+   ],
+   [
+    8.300000190734863,
+    35.099998474121094,
+    15.0
+   ],
+   [
+    7.800000190734863,
+    34.400001525878906,
+    15.199999809265137
+   ],
+   [
+    16.200000762939453,
+    34.900001525878906,
+    12.699999809265137
+   ],
+   [
+    17.0,
+    27.799999237060547,
+    12.899999618530273
+   ],
+   [
+    13.5,
+    20.200000762939453,
+    10.0
+   ],
+   [
+    11.199999809265137,
+    30.799999237060547,
+    11.600000381469727
+   ],
+   [
+    10.399999618530273,
+    39.0,
+    9.699999809265137
+   ],
+   [
+    9.5,
+    33.900001525878906,
+    9.5
+   ],
+   [
+    35.5,
+    34.70000076293945,
+    38.599998474121094
+   ],
+   [
+    17.799999237060547,
+    32.5,
+    27.700000762939453
+   ],
+   [
+    18.5,
+    38.400001525878906,
+    29.200000762939453
+   ],
+   [
+    18.399999618530273,
+    38.400001525878906,
+    29.100000381469727
+   ],
+   [
+    18.100000381469727,
+    27.0,
+    13.199999809265137
+   ],
+   [
+    18.100000381469727,
+    27.0,
+    13.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-torrino-01-nel-nero-degli-abissi"
+}

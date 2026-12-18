@@ -1,0 +1,74 @@
+{
+ "id": "vip-marconi-carl-brave",
+ "rubrica": "vip-del-quartiere",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/marconi/vip-marconi-carl-brave.mp4",
+ "titolo": "vip marconi carl brave",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è reale e ben contestualizzato con il basket (Marconi e Vigna Pia)",
+   "Dà per scontato che sia nato a viale Marconi solo perché lo cita lui, ma si sposta subito su Trastevere e sulla carriera generale",
+   "La domanda finale sul Vigna Pia funziona molto bene per chi abita in zona"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Approfondire l'aneddoto sui campi da basket di zona invece di riassumere la discografia generica (Polaroid, SAE di Milano, Notti Brave)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nascere a viale Marconi: di solito si nasce in ospedale, probabilmente ci è cresciuto o ha vissuto i primi anni prima di legarsi a Trastevere"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1047,
+   "token_out": 262,
+   "usd": 0.00177,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8. -1 difetto grave: non viene usata la dicitura obbligatoria «quartiere Marconi» all'inizio, né a voce né per iscritto (dice solo «Viale Marconi» / «Nato a Viale Marconi»).",
+   "-1 difetto grave: mancano del tutto foto reali dei luoghi o del protagonista per quasi l'intero video; è una sequenza di cartelli grafici e mappe senza immagini concrete.",
+   "Ritmo e montaggio grafico curati, ma lo stile della rubrica richiede luoghi veri e foto d'archivio invece di sole grafiche."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s correggere la prima scritta e la prima frase pronunciata: deve dire «quartiere Marconi» e non solo «Viale Marconi» come da regola dei nomi per questo account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Dall'inizio alla fine (in particolare tra 11 s e 48 s) sostituire le schermate astratte di sola grafica/testo con fotografie reali dei luoghi (campi da basket del Vigna Pia, vie, Carl Brave, club del concerto).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5842,
+   "token_out": 359,
+   "usd": 0.00573,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Vialle Marconi, qui nasce nel 1989 Carlo Luigi Coraggio e in inglese Coraggio si…»): va detto «quartiere Marconi»",
+  "fatto da verificare: Nascere a viale Marconi: di solito si nasce in ospedale, probabilmente ci è cresciuto o ha vissuto i primi anni prima di legarsi a Trastevere"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Vialle Marconi, qui nasce nel 1989 Carlo Luigi Coraggio e in inglese Coraggio si…»): va detto «quartiere Marconi»",
+  "fatto da verificare: Nascere a viale Marconi: di solito si nasce in ospedale, probabilmente ci è cresciuto o ha vissuto i primi anni prima di legarsi a Trastevere"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:33"
+}

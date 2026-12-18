@@ -1,0 +1,84 @@
+{
+ "id": "vip-aurelio-franco-bernabe",
+ "rubrica": "vip-del-quartiere",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/aurelio/vip-aurelio-franco-bernabe.mp4",
+ "titolo": "vip aurelio franco bernabe",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale della rubrica: Franco Bernabè ci ha solo lavorato come presidente della Quadriennale, non è nato, cresciuto né ha vissuto nel quartiere",
+   "Il focus del video è quasi tutto sul curriculum industriale del manager e sulla mostra al Palazzo delle Esposizioni, fuori quartiere",
+   "Manca completamente la domanda finale che invita a interagire"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente soggetto: scegliere un VIP che sia effettivamente nato, cresciuto o abbia vissuto all'Aurelio con un indirizzo o luogo preciso, poiché averci solo lavorato non basta",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale coinvolgente per stimolare i commenti dei residenti",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il testo dice 'Nel 8 e il 2012 la mostra torna al palazzo delle esposizioni': la sedicesima Quadriennale curata sotto la presidenza Bernabè si è tenuta nel 2016, non nel 2012 (anno in cui saltò)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1088,
+   "token_out": 348,
+   "usd": 0.00212,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi non si dice né mostra «quartiere Aurelio» (grave).",
+   "Togli 1 punto: ci sono troppi cartelli grafici di solo testo invece dei luoghi della storia (grave).",
+   "Togli 1 punto: a fine video (50 s) manca completamente la domanda finale detta e scritta (grave)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-2 s inserire «quartiere Aurelio» a schermo e a voce invece di partire direttamente con i nomi degli artisti senza contesto territoriale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 50 s aggiungere la domanda finale detta e scritta per coinvolgere il pubblico prima della sigla di chiusura",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "da 33 a 44 s sostituire le schermate di solo testo con immagini o filmati storici dei luoghi e delle mostre",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5936,
+   "token_out": 339,
+   "usd": 0.00572,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Guttuso nel 1931, Fontana nel 1935, è la mostra che li ha fatti conoscere, si ch…»): va detto «quartiere Aurelio»",
+  "fatto da verificare: Il testo dice 'Nel 8 e il 2012 la mostra torna al palazzo delle esposizioni': la sedicesima Quadriennale curata sotto la presidenza Bernabè si è tenuta nel 2016, non nel 2012 (anno in cui saltò)"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:18"
+}

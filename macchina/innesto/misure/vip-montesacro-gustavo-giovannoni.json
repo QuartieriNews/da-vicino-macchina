@@ -1,0 +1,148 @@
+{
+ "durata_s": 56.97,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.6,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Chi ha disegnato la Città Giardino? Piazza Sempione 1920. Qui comincia a nascere un quartiere nuovo, inspirato ai subborgi giardino inglesi, di lini e verde. Accordinare il progetto è un ingegnere romano, classe 1873, in Stavo Giovannoni. Sua è anche la chiesa dei St. Angeli di custodi, costruita tra il 1924 e il 1925 in forme classiche gianti. Storico dell'articettura e teorico del restauro agli sventramenti preferisce in diradamento, intogliere solo ciò che serve per sampare la Città Angeli. Da 1927 dirige la scuola di architecdura di Ora, una prima facoltà di architecdura di Italia, contribuisce a far nascere in parco nazionale d'ambosso. Il 1914, il 1915 è perfumo",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 7.8,
+    "t": "Chi ha disegnato la Città Giardino? Piazza Sempione 1920. Qui comincia a nascere un quartiere nuovo,"
+   },
+   {
+    "da": 7.8,
+    "a": 14.2,
+    "t": "inspirato ai subborgi giardino inglesi, di lini e verde. Accordinare il progetto è un ingegnere"
+   },
+   {
+    "da": 14.2,
+    "a": 20.7,
+    "t": "romano, classe 1873, in Stavo Giovannoni. Sua è anche la chiesa dei St. Angeli di custodi,"
+   },
+   {
+    "da": 20.7,
+    "a": 28.6,
+    "t": "costruita tra il 1924 e il 1925 in forme classiche gianti. Storico dell'articettura e teorico del"
+   },
+   {
+    "da": 28.6,
+    "a": 34.6,
+    "t": "restauro agli sventramenti preferisce in diradamento, intogliere solo ciò che serve per sampare la"
+   },
+   {
+    "da": 34.6,
+    "a": 41.2,
+    "t": "Città Angeli. Da 1927 dirige la scuola di architecdura di Ora, una prima facoltà di architecdura"
+   },
+   {
+    "da": 41.2,
+    "a": 49.2,
+    "t": "di Italia, contribuisce a far nascere in parco nazionale d'ambosso. Il 1914, il 1915 è perfumo"
+   }
+  ],
+  "fine_voce_s": 49.2,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 7.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    12.899999618530273,
+    42.099998474121094,
+    29.5
+   ],
+   [
+    18.299999237060547,
+    37.599998474121094,
+    33.20000076293945
+   ],
+   [
+    4.5,
+    14.199999809265137,
+    13.300000190734863
+   ],
+   [
+    45.900001525878906,
+    47.5,
+    37.599998474121094
+   ],
+   [
+    39.5,
+    44.599998474121094,
+    33.099998474121094
+   ],
+   [
+    26.200000762939453,
+    23.899999618530273,
+    27.299999237060547
+   ],
+   [
+    9.100000381469727,
+    23.799999237060547,
+    25.200000762939453
+   ],
+   [
+    5.400000095367432,
+    10.699999809265137,
+    11.0
+   ],
+   [
+    5.5,
+    14.5,
+    6.199999809265137
+   ],
+   [
+    5.5,
+    17.700000762939453,
+    8.199999809265137
+   ],
+   [
+    16.200000762939453,
+    14.0,
+    31.5
+   ],
+   [
+    18.700000762939453,
+    26.799999237060547,
+    33.79999923706055
+   ],
+   [
+    9.899999618530273,
+    11.699999809265137,
+    31.799999237060547
+   ],
+   [
+    4.400000095367432,
+    8.399999618530273,
+    11.300000190734863
+   ],
+   [
+    18.399999618530273,
+    47.20000076293945,
+    38.900001525878906
+   ],
+   [
+    8.100000381469727,
+    27.700000762939453,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 7.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-montesacro-gustavo-giovannoni"
+}

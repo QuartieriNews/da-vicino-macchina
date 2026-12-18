@@ -1,0 +1,81 @@
+{
+ "id": "vip-marconi-max-giusti",
+ "rubrica": "vip-del-quartiere",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/marconi/vip-marconi-max-giusti.mp4",
+ "titolo": "vip marconi max giusti",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Casetta Mattei non rientra tra le zone coperte dalla pagina Marconi (viale Marconi, Portuense, Magliana, Trullo, Corviale, Pian Due Torri, Villa Bonelli).",
+   "Il legame locale è solo una citazione iniziale di zona: manca un luogo preciso (via, scuola, piazza) e un aneddoto radicato nel quartiere.",
+   "È un semplice riassunto enciclopedico della sua carriera televisiva e manca del tutto una domanda finale per la community."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Verificare e specificare il legame con l'area Portuense/Marconi (es. una via o una scuola precisa) e aggiungere un aneddoto legato al quartiere prima del successo, tagliando l'elenco dei programmi TV.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi vive in zona a commentare (es. 'Te lo ricordavi prima del successo qui in zona?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Casetta Mattei è citata come quartiere di crescita ma non fa parte delle zone coperte da Marconi da vicino (è oltre il Trullo/Portuense nel Municipio XII)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1085,
+   "token_out": 375,
+   "usd": 0.00222,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Nei primi 2 secondi non viene nominato il «quartiere Marconi» né a voce né per iscritto, parlando solo di Casetta Mattei (-1)",
+   "Abuso di cartelli grafici con solo testo o icone per oltre 3 secondi tra 00:11 e 00:27 invece di mostrare luoghi reali o foto storiche (-0.5)",
+   "Calcolo del voto: 8 di partenza - 1 (mancanza nome quartiere all'avvio) - 0.5 (troppi cartelli astratti di solo testo) = 6.5"
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 nei primi 2 secondi nominare esplicitamente il «quartiere Marconi» a voce e a schermo, chiarendo il legame geografico",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "da 00:11 a 00:28 sostituire i cartelli grafici di solo testo su fondo rosso con immagini o luoghi reali legati agli esordi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Casetta Mattei fa parte della zona Portuense/Gianicolense e non è comunemente considerata parte del quartiere Marconi, il che crea confusione sull'effettiva pertinenza con il quartiere"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5480,
+   "token_out": 394,
+   "usd": 0.00559,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Casetta Mattei è citata come quartiere di crescita ma non fa parte delle zone coperte da Marconi da vicino (è oltre il Trullo/Portuense nel Municipio XII)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Casetta Mattei è citata come quartiere di crescita ma non fa parte delle zone coperte da Marconi da vicino (è oltre il Trullo/Portuense nel Municipio XII)."
+ ],
+ "avvisi_codice": [
+  "picco audio 0.8 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:34"
+}

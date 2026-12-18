@@ -1,0 +1,156 @@
+{
+ "durata_s": 55.83,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Viale delle milizie, lì Cèo Mamiani 1999. Nella foto di classe della seconda Ginnasio, sezione è, c'è un ragazzino che vent'anni dopo vincereà la coppa Volpi. È Luca Marinelli, figlio del doppiatore e u genio Marinelli. Nel 2006 entra l'accademia d'arte drammatica Silvio D'Amico. In 2010 è Mattia, il protagonista della solitudine dei numeri primi. Poi non è essere cattivo di Claudio Caligari e lo zingaro di lo chiamavano G-Grobot, il suo primo David di Donatello. Nel 2007 diventa Fabrizio di Andre, il necante le canzoni. Nel 2019 arriva Martin Edena, alla mostra di Venezia vince la coppa Volpi come migliorattore. Poi Hollywood, accanto a Charlisteron in The Old Guard. Nel 2025 è benito Mussolini nella serie Ebbene, il figlio del secolo.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 7.6,
+    "t": "Viale delle milizie, lì Cèo Mamiani 1999. Nella foto di classe della seconda Ginnasio,"
+   },
+   {
+    "da": 8.1,
+    "a": 14.6,
+    "t": "sezione è, c'è un ragazzino che vent'anni dopo vincereà la coppa Volpi. È Luca Marinelli,"
+   },
+   {
+    "da": 14.6,
+    "a": 19.9,
+    "t": "figlio del doppiatore e u genio Marinelli. Nel 2006 entra l'accademia d'arte drammatica"
+   },
+   {
+    "da": 19.9,
+    "a": 26.6,
+    "t": "Silvio D'Amico. In 2010 è Mattia, il protagonista della solitudine dei numeri primi. Poi non"
+   },
+   {
+    "da": 26.6,
+    "a": 32.0,
+    "t": "è essere cattivo di Claudio Caligari e lo zingaro di lo chiamavano G-Grobot, il suo primo"
+   },
+   {
+    "da": 32.0,
+    "a": 40.0,
+    "t": "David di Donatello. Nel 2007 diventa Fabrizio di Andre, il necante le canzoni. Nel 2019 arriva"
+   },
+   {
+    "da": 40.0,
+    "a": 45.5,
+    "t": "Martin Edena, alla mostra di Venezia vince la coppa Volpi come migliorattore. Poi Hollywood,"
+   },
+   {
+    "da": 45.5,
+    "a": 51.5,
+    "t": "accanto a Charlisteron in The Old Guard. Nel 2025 è benito Mussolini nella serie Ebbene,"
+   },
+   {
+    "da": 51.5,
+    "a": 53.5,
+    "t": "il figlio del secolo."
+   }
+  ],
+  "fine_voce_s": 53.5,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    42.900001525878906,
+    35.099998474121094,
+    39.70000076293945
+   ],
+   [
+    41.900001525878906,
+    34.099998474121094,
+    38.599998474121094
+   ],
+   [
+    10.600000381469727,
+    20.600000381469727,
+    34.79999923706055
+   ],
+   [
+    5.5,
+    26.600000381469727,
+    12.300000190734863
+   ],
+   [
+    27.0,
+    17.0,
+    24.399999618530273
+   ],
+   [
+    8.800000190734863,
+    26.299999237060547,
+    10.699999809265137
+   ],
+   [
+    5.400000095367432,
+    8.300000190734863,
+    9.199999809265137
+   ],
+   [
+    5.300000190734863,
+    16.399999618530273,
+    7.199999809265137
+   ],
+   [
+    8.5,
+    18.799999237060547,
+    15.800000190734863
+   ],
+   [
+    8.399999618530273,
+    18.799999237060547,
+    23.100000381469727
+   ],
+   [
+    5.5,
+    13.800000190734863,
+    10.600000381469727
+   ],
+   [
+    5.300000190734863,
+    13.800000190734863,
+    21.399999618530273
+   ],
+   [
+    7.199999809265137,
+    14.800000190734863,
+    19.5
+   ],
+   [
+    8.699999809265137,
+    20.700000762939453,
+    20.799999237060547
+   ],
+   [
+    5.5,
+    8.800000190734863,
+    8.399999618530273
+   ],
+   [
+    5.400000095367432,
+    18.5,
+    5.900000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-prati-luca-marinelli"
+}

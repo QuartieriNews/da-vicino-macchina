@@ -1,0 +1,153 @@
+{
+ "durata_s": 53.53,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.4,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Garbatella Dopo Guerra. In queste strade cresce un bambino di origini a Quilane, nato nel 1939 vicino al Colosseo. Un giorno, per le vie di Roma, lo nota vittorio desica. Gli piace il suo modo di camminare e quelli occhi che dicono tutto. È enso stagliola ed è il piccolo bruno di ladri di biciclette. A 8 anni e accanto al suo padre sullo schermo, l'Aberto Magiorani, gira tutta Roma in cerca della bicicletta rubata. Il film Vinci Losscar e lui diventa uno dei bambini più famosi della storia del cinema. Recita fino al 1954, poi la Shellset, per anni fa l'intiegato al cattasto di Roma. Nel 2025, lo salutano qui, nella chiesa di San Francisco Saperio, Amma Garbatella.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.7,
+    "t": "Garbatella Dopo Guerra. In queste strade cresce un bambino di origini a Quilane,"
+   },
+   {
+    "da": 5.7,
+    "a": 12.5,
+    "t": "nato nel 1939 vicino al Colosseo. Un giorno, per le vie di Roma, lo nota vittorio"
+   },
+   {
+    "da": 12.5,
+    "a": 17.2,
+    "t": "desica. Gli piace il suo modo di camminare e quelli occhi che dicono tutto."
+   },
+   {
+    "da": 17.2,
+    "a": 24.5,
+    "t": "È enso stagliola ed è il piccolo bruno di ladri di biciclette. A 8 anni e accanto al"
+   },
+   {
+    "da": 24.5,
+    "a": 29.7,
+    "t": "suo padre sullo schermo, l'Aberto Magiorani, gira tutta Roma in cerca della bicicletta rubata."
+   },
+   {
+    "da": 29.7,
+    "a": 35.5,
+    "t": "Il film Vinci Losscar e lui diventa uno dei bambini più famosi della storia del cinema."
+   },
+   {
+    "da": 35.5,
+    "a": 42.7,
+    "t": "Recita fino al 1954, poi la Shellset, per anni fa l'intiegato al cattasto di Roma."
+   },
+   {
+    "da": 42.7,
+    "a": 49.0,
+    "t": "Nel 2025, lo salutano qui, nella chiesa di San Francisco Saperio, Amma Garbatella."
+   }
+  ],
+  "fine_voce_s": 49.0,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.0,
+    30.399999618530273,
+    17.0
+   ],
+   [
+    16.0,
+    20.799999237060547,
+    23.299999237060547
+   ],
+   [
+    12.399999618530273,
+    22.299999237060547,
+    23.899999618530273
+   ],
+   [
+    5.699999809265137,
+    13.5,
+    9.600000381469727
+   ],
+   [
+    5.699999809265137,
+    25.0,
+    5.800000190734863
+   ],
+   [
+    34.70000076293945,
+    34.79999923706055,
+    34.5
+   ],
+   [
+    26.700000762939453,
+    34.20000076293945,
+    34.0
+   ],
+   [
+    5.699999809265137,
+    9.199999809265137,
+    9.800000190734863
+   ],
+   [
+    5.800000190734863,
+    20.899999618530273,
+    3.0
+   ],
+   [
+    4.5,
+    14.300000190734863,
+    8.300000190734863
+   ],
+   [
+    4.599999904632568,
+    28.5,
+    6.800000190734863
+   ],
+   [
+    5.699999809265137,
+    14.800000190734863,
+    8.0
+   ],
+   [
+    5.699999809265137,
+    22.700000762939453,
+    5.800000190734863
+   ],
+   [
+    43.599998474121094,
+    38.29999923706055,
+    24.399999618530273
+   ],
+   [
+    41.20000076293945,
+    42.599998474121094,
+    27.200000762939453
+   ],
+   [
+    6.699999809265137,
+    25.600000381469727,
+    6.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-enzo-staiola"
+}

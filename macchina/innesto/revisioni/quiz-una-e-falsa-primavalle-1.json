@@ -1,0 +1,56 @@
+{
+ "id": "quiz-una-e-falsa-primavalle-1",
+ "rubrica": "una-e-falsa",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-una-e-falsa-primavalle-1.mp4",
+ "titolo": "Gli sfollati di via della Conciliazione · L'acquedotto di Traiano · Il nome nato nel 1937",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I fatti veri legano perfettamente la storia antica (Acquedotto Traiano) e recente (Spina di Borgo) del quartiere",
+   "La bugia sull'origine del nome nel 1937 è molto verosimile perché legata alla nascita della borgata fascista",
+   "La smentita con la mappa del 1547 regala una nozione storica precisa e inaspettata a chi ci abita"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Esplicitare nella spiegazione finale che anche il punto 1 era vero (gli sfollati della Spina di Borgo), dato che nel parlato viene liquidato solo il punto 2 come 'Vero'",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1125,
+   "token_out": 243,
+   "usd": 0.00175,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura perfetta e rispetto rigoroso di tutti i passaggi della rubrica.",
+   "Ottimo uso dello spazio con le carte e i timbri, ritmo della voce e del countdown ben calibrato.",
+   "Nessun difetto grave o lieve: aggancio immediato sul quartiere, chiusura con 'Ci sei cascato?' e invito all'interazione presenti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5262,
+   "token_out": 153,
+   "usd": 0.00452,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:46"
+}

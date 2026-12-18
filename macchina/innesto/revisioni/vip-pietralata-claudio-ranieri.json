@@ -1,0 +1,85 @@
+{
+ "id": "vip-pietralata-claudio-ranieri",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-claudio-ranieri.mp4",
+ "titolo": "vip pietralata claudio ranieri",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Casal Bertone non fa parte delle zone coperte dalla pagina Pietralata da vicino.",
+   "Ranieri ci ha solo giocato a calcio da ragazzo: non è nato, cresciuto né ha vissuto lì (nato a Testaccio).",
+   "Il testo è tronco alla fine e manca del tutto la domanda finale per il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente il soggetto con un personaggio che sia davvero nato, cresciuto o vissuto in una delle zone coperte (Pietralata, Tiburtino, Casal Bruciato, ecc.).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere la conclusione mancante e una domanda finale che inviti gli utenti a commentare.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Casal Bertone non rientra nel territorio coperto dall'account Pietralata da vicino (Pietralata, Tiburtino, Casal Bruciato, Ponte Mammolo, Rebibbia, Casal de' Pazzi, San Basilio, Portonaccio).",
+   "La regola della rubrica vieta personaggi che nel quartiere abbiano solo lavorato o praticato sport senza esservi nati, cresciuti o averci vissuto (Ranieri è nato e cresciuto a Testaccio)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1079,
+   "token_out": 385,
+   "usd": 0.00225,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non si capisce di che quartiere si parla (a voce e a schermo viene detto 'Casal Bertone' anziché il quartiere titolare 'Pietralata').",
+   "Togli 1 punto per difetto grave: mancano i luoghi reali della persona; ci sono cartelli grafici/testo al posto dei luoghi reali e a 24 s il passaggio chiave dello svelamento del VIP avviene senza una vera foto del volto di Claudio Ranieri.",
+   "Togli mezzo punto per difetto lieve: chiusura senza la domanda finale di rito per invitare a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-2 s correggere l'apertura: nominare chiaramente Pietralata (o chiarire il legame di Casal Bertone con il quartiere)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 24 s inserire una foto reale d'archivio di Claudio Ranieri e mostrare i campi/luoghi veri della storia invece di grafiche astratte",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 50-53 s inserire una domanda finale detta e scritta per coinvolgere la community",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6028,
+   "token_out": 374,
+   "usd": 0.00592,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Casal Bertone non rientra nel territorio coperto dall'account Pietralata da vicino (Pietralata, Tiburtino, Casal Bruciato, Ponte Mammolo, Rebibbia, Casal de' Pazzi, San Basilio, Portonaccio).",
+  "fatto da verificare: La regola della rubrica vieta personaggi che nel quartiere abbiano solo lavorato o praticato sport senza esservi nati, cresciuti o averci vissuto (Ranieri è nato e cresciuto a Testaccio)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:45"
+}

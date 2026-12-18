@@ -1,0 +1,188 @@
+{
+ "durata_s": 58.12,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Trieste salario 1925, una domanda per chi passa dalla nomenthana. E' l'equivo a voi il cuizone di Trieste salario. Gira la ruota. Tema di oggi storia, 1925. Il principi Giovanni Torlonia dalla sua villa sulla nomenthana a Mussolini, come residenza, quanto gli chiede da fitto. Una lira l'anno, mille lire al mese, o niente, è un regalo. Cinque secondi. Una lira l'anno, un affitto simbolico. Il principi intanto andò ad abitare nella casina delle civette. La famiglia Mussolini ci restò fino a l'unio 1943. Radoppi, nel 1919 sotto il parco della villa era stato scoperto un cimitero sotto il terraneo antico. Di chi? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Trieste salario 1925, una domanda per chi passa dalla nomenthana."
+   },
+   {
+    "da": 5.2,
+    "a": 9.2,
+    "t": "E' l'equivo a voi il cuizone di Trieste salario."
+   },
+   {
+    "da": 9.2,
+    "a": 12.7,
+    "t": "Gira la ruota."
+   },
+   {
+    "da": 12.7,
+    "a": 16.6,
+    "t": "Tema di oggi storia, 1925."
+   },
+   {
+    "da": 16.6,
+    "a": 20.5,
+    "t": "Il principi Giovanni Torlonia dalla sua villa sulla nomenthana a Mussolini,"
+   },
+   {
+    "da": 20.5,
+    "a": 23.3,
+    "t": "come residenza, quanto gli chiede da fitto."
+   },
+   {
+    "da": 23.3,
+    "a": 26.1,
+    "t": "Una lira l'anno, mille lire al mese,"
+   },
+   {
+    "da": 26.1,
+    "a": 27.9,
+    "t": "o niente, è un regalo."
+   },
+   {
+    "da": 27.9,
+    "a": 29.1,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 34.3,
+    "a": 37.1,
+    "t": "Una lira l'anno, un affitto simbolico."
+   },
+   {
+    "da": 37.1,
+    "a": 40.5,
+    "t": "Il principi intanto andò ad abitare nella casina delle civette."
+   },
+   {
+    "da": 40.5,
+    "a": 44.9,
+    "t": "La famiglia Mussolini ci restò fino a l'unio 1943."
+   },
+   {
+    "da": 44.9,
+    "a": 51.5,
+    "t": "Radoppi, nel 1919 sotto il parco della villa era stato scoperto un cimitero sotto il terraneo antico."
+   },
+   {
+    "da": 51.5,
+    "a": 52.5,
+    "t": "Di chi?"
+   },
+   {
+    "da": 52.5,
+    "a": 53.5,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 53.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 6.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.899999618530273,
+    23.200000762939453,
+    9.0
+   ],
+   [
+    4.0,
+    2.9000000953674316,
+    5.300000190734863
+   ],
+   [
+    10.300000190734863,
+    29.200000762939453,
+    3.5999999046325684
+   ],
+   [
+    11.300000190734863,
+    19.200000762939453,
+    1.2000000476837158
+   ],
+   [
+    29.899999618530273,
+    9.600000381469727,
+    1.0
+   ],
+   [
+    30.5,
+    9.800000190734863,
+    1.2999999523162842
+   ],
+   [
+    30.399999618530273,
+    15.0,
+    1.100000023841858
+   ],
+   [
+    30.399999618530273,
+    27.899999618530273,
+    1.100000023841858
+   ],
+   [
+    30.0,
+    28.299999237060547,
+    6.099999904632568
+   ],
+   [
+    19.700000762939453,
+    8.800000190734863,
+    0.699999988079071
+   ],
+   [
+    15.100000381469727,
+    40.29999923706055,
+    2.0999999046325684
+   ],
+   [
+    15.100000381469727,
+    40.5,
+    6.800000190734863
+   ],
+   [
+    33.70000076293945,
+    16.0,
+    18.399999618530273
+   ],
+   [
+    34.900001525878906,
+    41.29999923706055,
+    19.5
+   ],
+   [
+    35.0,
+    40.400001525878906,
+    26.299999237060547
+   ],
+   [
+    15.199999809265137,
+    17.0,
+    7.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1925, una domanda per chi passa dalla nomenthana. E' l'equivo a …»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-trieste-salario-4"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "il-weekend-garbatella-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/garbatella/reel.mp4",
+ "titolo": "Il weekend alla Garbatella e dintorni: 12-13 dicembre",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Eventi ben posizionati nelle zone di pertinenza (Ostiense e Navigatori/Porta Ardeatina)",
+   "Dati precisi con orari e indirizzi corretti e verificabili tra testo e didascalia",
+   "Solo due proposte e descrizione un po' scarna dei motivi per andarci"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un terzo evento per dare più varietà alla rubrica del fine settimana",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Specificare nella voce l'orario o che il mercatino è aperto tutto il giorno per dare subito un'informazione utile senza dover leggere la didascalia",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1156,
+   "token_out": 255,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per metà dello schermo vuota per gran parte del video (dalle scene degli eventi alle grafiche mancano immagini di contorno o riempimento visivo).",
+   "Togli 0.5 punti per cartelli di solo testo/grafica statica per tutta la durata del reel senza immagini reali o filmati degli eventi.",
+   "Formattazione, ritmo audio e leggibilità delle informazioni su date, quartiere e orari sono invece ottimi e perfettamente sincronizzati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere immagini o brevi clip di sfondo o a centro schermo tra 0:07 e 0:20 per mostrare gli eventi descritti anziché lasciare l'ampio spazio vuoto color crema.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3565,
+   "token_out": 260,
+   "usd": 0.00365,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 18:38"
+}

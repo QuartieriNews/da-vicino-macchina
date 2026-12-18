@@ -1,0 +1,176 @@
+{
+ "durata_s": 62.12,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Torpignattara, c'è una via che porta a un quartiere chiamato così per delle pentole. È via di San Marcellino, ma chiera. Marcellino è un prete romano, ucciso nel 304, durante le perseccuzioni di Diocletziano, insieme alle surcista Pietro. L'isepelli scono qui, nelle cata combo sulla via la Bicana, nella grande tenuta imperiale chiamata ai due allori, che arrivava fino a 100 celle. Sopra quelle tombe, costantino costruisce una basilica e accanto un mausoleo, ci verrà subulta a sua madre, Elena. Per alleggerire la cupola, i costruttori mettono nel cemento delle anfore di terra cotta, le pignate, dallì il nome Torpignattara. E il vero i queri di due santi? Nel nuovo secolo partono per la Francia e i finiscono in una basia in Germania. E tu sei mai intato nel mausoleo di Elena.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 6.4,
+    "t": "A Torpignattara, c'è una via che porta a un quartiere chiamato così per delle pentole."
+   },
+   {
+    "da": 6.4,
+    "a": 10.5,
+    "t": "È via di San Marcellino, ma chiera."
+   },
+   {
+    "da": 10.5,
+    "a": 17.0,
+    "t": "Marcellino è un prete romano, ucciso nel 304, durante le perseccuzioni di Diocletziano,"
+   },
+   {
+    "da": 17.0,
+    "a": 19.3,
+    "t": "insieme alle surcista Pietro."
+   },
+   {
+    "da": 19.3,
+    "a": 25.4,
+    "t": "L'isepelli scono qui, nelle cata combo sulla via la Bicana, nella grande tenuta imperiale chiamata"
+   },
+   {
+    "da": 25.4,
+    "a": 29.1,
+    "t": "ai due allori, che arrivava fino a 100 celle."
+   },
+   {
+    "da": 29.1,
+    "a": 35.4,
+    "t": "Sopra quelle tombe, costantino costruisce una basilica e accanto un mausoleo, ci verrà"
+   },
+   {
+    "da": 35.4,
+    "a": 37.7,
+    "t": "subulta a sua madre, Elena."
+   },
+   {
+    "da": 37.7,
+    "a": 43.8,
+    "t": "Per alleggerire la cupola, i costruttori mettono nel cemento delle anfore di terra cotta,"
+   },
+   {
+    "da": 43.8,
+    "a": 47.6,
+    "t": "le pignate, dallì il nome Torpignattara."
+   },
+   {
+    "da": 47.6,
+    "a": 50.2,
+    "t": "E il vero i queri di due santi?"
+   },
+   {
+    "da": 50.2,
+    "a": 55.8,
+    "t": "Nel nuovo secolo partono per la Francia e i finiscono in una basia in Germania."
+   },
+   {
+    "da": 55.8,
+    "a": 59.3,
+    "t": "E tu sei mai intato nel mausoleo di Elena."
+   }
+  ],
+  "fine_voce_s": 59.3,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    32.5,
+    14.600000381469727,
+    5.400000095367432
+   ],
+   [
+    33.0,
+    14.800000190734863,
+    5.400000095367432
+   ],
+   [
+    18.200000762939453,
+    22.700000762939453,
+    7.599999904632568
+   ],
+   [
+    24.100000381469727,
+    32.20000076293945,
+    18.899999618530273
+   ],
+   [
+    21.200000762939453,
+    29.299999237060547,
+    17.700000762939453
+   ],
+   [
+    21.5,
+    22.200000762939453,
+    19.5
+   ],
+   [
+    18.200000762939453,
+    20.0,
+    17.700000762939453
+   ],
+   [
+    8.5,
+    15.300000190734863,
+    15.0
+   ],
+   [
+    9.399999618530273,
+    22.799999237060547,
+    14.399999618530273
+   ],
+   [
+    26.799999237060547,
+    25.600000381469727,
+    17.299999237060547
+   ],
+   [
+    5.400000095367432,
+    18.899999618530273,
+    16.700000762939453
+   ],
+   [
+    6.099999904632568,
+    24.299999237060547,
+    20.5
+   ],
+   [
+    7.099999904632568,
+    16.299999237060547,
+    3.700000047683716
+   ],
+   [
+    16.799999237060547,
+    21.700000762939453,
+    16.100000381469727
+   ],
+   [
+    13.399999618530273,
+    14.399999618530273,
+    10.800000190734863
+   ],
+   [
+    13.5,
+    26.799999237060547,
+    15.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-centocelle-4"
+}

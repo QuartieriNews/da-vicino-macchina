@@ -1,0 +1,155 @@
+{
+ "durata_s": 58.1,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Ostia 1904 una domanda per chi passa da Viale Paolo Orlando ed ecco a voi il quizzone di Ostia! Gira la ruota! Tema di oggi parole! Intorno al 1904 l'ingegnere di Viale Paolo Orlando vuole Roma città di mare e fonda un comitato con un nome che dice tutto. Quale? Però Roma marittima? Roma al mare? O amici del lido? 5 secondi Roma marittima! Roma doveva essere anche una città di porto ed industrie, sul mare. Nel 1910 fince progettare il piano della nuova Ostia. Raddoppi? Prima di occuparsi di Ostia, dove aveva cominciato a lavorare? Rispondi nei commenti!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.7,
+    "t": "Ostia 1904 una domanda per chi passa da Viale Paolo Orlando ed ecco a voi il"
+   },
+   {
+    "da": 7.7,
+    "a": 13.0,
+    "t": "quizzone di Ostia! Gira la ruota!"
+   },
+   {
+    "da": 13.0,
+    "a": 15.1,
+    "t": "Tema di oggi parole!"
+   },
+   {
+    "da": 15.1,
+    "a": 21.6,
+    "t": "Intorno al 1904 l'ingegnere di Viale Paolo Orlando vuole Roma città di mare e"
+   },
+   {
+    "da": 21.6,
+    "a": 25.4,
+    "t": "fonda un comitato con un nome che dice tutto. Quale?"
+   },
+   {
+    "da": 25.4,
+    "a": 37.8,
+    "t": "Però Roma marittima? Roma al mare? O amici del lido? 5 secondi Roma marittima!"
+   },
+   {
+    "da": 37.8,
+    "a": 43.9,
+    "t": "Roma doveva essere anche una città di porto ed industrie, sul mare. Nel 1910"
+   },
+   {
+    "da": 43.9,
+    "a": 46.8,
+    "t": "fince progettare il piano della nuova Ostia."
+   },
+   {
+    "da": 46.8,
+    "a": 51.9,
+    "t": "Raddoppi? Prima di occuparsi di Ostia, dove aveva cominciato a lavorare?"
+   },
+   {
+    "da": 51.9,
+    "a": 55.4,
+    "t": "Rispondi nei commenti!"
+   }
+  ],
+  "fine_voce_s": 55.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.7,
+ "correzioni_codice": [
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.57 LUFS, picco 0.45)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   14.5,
+   18.700000762939453,
+   3.5
+  ],
+  [
+   15.699999809265137,
+   27.899999618530273,
+   5.099999904632568
+  ],
+  [
+   9.800000190734863,
+   25.200000762939453,
+   3.0999999046325684
+  ],
+  [
+   10.600000381469727,
+   18.399999618530273,
+   1.7999999523162842
+  ],
+  [
+   30.0,
+   9.899999618530273,
+   1.100000023841858
+  ],
+  [
+   29.100000381469727,
+   10.100000381469727,
+   1.2999999523162842
+  ],
+  [
+   29.700000762939453,
+   10.100000381469727,
+   1.0
+  ],
+  [
+   29.799999237060547,
+   22.600000381469727,
+   1.100000023841858
+  ],
+  [
+   30.200000762939453,
+   28.700000762939453,
+   7.300000190734863
+  ],
+  [
+   28.899999618530273,
+   28.100000381469727,
+   5.0
+  ],
+  [
+   14.899999618530273,
+   19.899999618530273,
+   8.399999618530273
+  ],
+  [
+   14.800000190734863,
+   21.600000381469727,
+   2.200000047683716
+  ],
+  [
+   14.699999809265137,
+   21.399999618530273,
+   5.900000095367432
+  ],
+  [
+   20.0,
+   28.399999618530273,
+   7.400000095367432
+  ],
+  [
+   20.100000381469727,
+   34.20000076293945,
+   16.5
+  ],
+  [
+   11.0,
+   16.0,
+   9.5
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.5
+}

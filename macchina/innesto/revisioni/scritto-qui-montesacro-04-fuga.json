@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-montesacro-04-fuga",
+ "rubrica": "scritto-qui",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-montesacro-04-fuga-1080p.mp4",
+ "titolo": "scritto qui montesacro 04 fuga",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La novella di Pirandello ambientata sulla Nomentana e verso Ponte Nomentano è una chicca letteraria poco nota",
+   "La narrazione della fuga col carretto è visiva e coinvolgente per chi percorre quel tratto ogni giorno",
+   "Manca il titolo specifico della novella, 'Novelle per un anno' è solo l'intera raccolta"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il titolo della singola novella (La fuga) oltre alla raccolta generale Novelle per un anno",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere più preciso il punto di partenza o l'ambientazione su via Nomentana per aumentare l'aggancio locale prima del ponte",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1026,
+   "token_out": 261,
+   "usd": 0.00175,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica perfettamente rispettata con ottimo aggancio e rivelazione finale.",
+   "Nessun difetto grave o lieve rilevato: immagini pertinenti del luogo, animazione semplice ed efficace, tempi corretti.",
+   "Voto finale 8."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4872,
+   "token_out": 130,
+   "usd": 0.00414,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:24"
+}

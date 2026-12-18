@@ -1,0 +1,76 @@
+{
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda sulla durata del regno di Gordiano I è nozionismo storico puro: chi abita a Centocelle non può arrivarci per esperienza di quartiere.",
+   "Il legame con la zona (Villa Gordiani) fa solo da pretesto geografico per un quiz di storia romana generale.",
+   "Il raddoppio sul numero esatto di colonne del portico è un dettaglio da enciclopedia che non stimola il ricordo o la curiosità locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spostare la domanda su un elemento visibile e riconoscibile del parco oggi (es. la funzione del torrione ottagonale o del mausoleo) invece che sulla durata del regno imperiale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere il refuso 'specia subito' nella traccia vocale per rendere la spiegazione chiara e fluida.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1076,
+   "token_out": 289,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.5,
+  "g": "Medio",
+  "m": "Chiedere di Villa Gordiani oggi; cambiare la foto d'apertura",
+  "p": "Venti giorni di regno: storia antica più che quartiere",
+  "r": 6.0,
+  "n": "Apre di nuovo sulla chiesa di San Felice come la puntata 2"
+ },
+ "id": "quiz-quizzone-centocelle-3",
+ "avvisi_codice": [
+  "picco audio 1.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 5.2 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda arriva troppo tardi rispetto allo standard (verso i 16-17 secondi anziché entro 12).",
+   "La schermata della domanda (16-36 s) resta un cartello a sfondo nero per quasi 20 secondi senza immagini rilevanti.",
+   "Coda finale troppo lunga: 5,2 secondi dopo l'ultima frase."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-16 s snellire l'intro e il giro della ruota per far comparire la domanda entro 10-12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 16-30 s inserire un'immagine o un video pertinente della villa/dei Gordiani sotto il testo anziché lasciare lo sfondo nero",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "a 53-58 s tagliare la schermata finale per tenere la coda sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6117,
+   "token_out": 328,
+   "usd": 0.00582,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

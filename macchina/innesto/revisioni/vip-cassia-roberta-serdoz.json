@@ -1,0 +1,74 @@
+{
+ "id": "vip-cassia-roberta-serdoz",
+ "rubrica": "vip-del-quartiere",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/cassia/vip-cassia-roberta-serdoz.mp4",
+ "titolo": "vip cassia roberta serdoz",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Vigna Clara c'è ed è preciso (piazza Carli e piazza dei Giuochi Delfici), ma la figura è poco pop per il grande pubblico",
+   "La parte centrale è un semplice elenco del curriculum professionale senza aneddoti locali forti",
+   "La domanda finale è generica e poco coinvolgente rispetto al personaggio"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda finale più accattivante e centrata sulla vita di quartiere o sul traffico citato all'inizio (es. 'Anche voi restate sempre bloccati a piazza dei Giuochi Delfici?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Accorciare il curriculum televisivo per dare più spazio a un aneddoto vissuto a Vigna Clara",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1102,
+   "token_out": 278,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Difetto grave (-1): nei primi 2 secondi non compare né a voce né per iscritto la dicitura obbligatoria «quartiere Cassia», ma solo «Vigna Clara».",
+   "Difetto grave (-1): tra i 35 e i 50 secondi ci sono ben 15 secondi consecutivi di soli cartelli di testo (citazione, Sky TG24, date Rai) senza immagini pertinenti dei luoghi o della persona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s: la prima scritta e la prima frase della voce devono dire esplicitamente «quartiere Cassia» (es. «Quartiere Cassia, a Vigna Clara...») secondo la regola del canale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 35 a 50 s: eliminare la sequenza di cartelli di solo testo e inserire immagini reali della protagonista o dei luoghi della sua attività giornalistica.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6119,
+   "token_out": 321,
+   "usd": 0.00579,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:21"
+}

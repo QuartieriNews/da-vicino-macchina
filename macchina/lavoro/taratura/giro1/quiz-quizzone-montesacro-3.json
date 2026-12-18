@@ -1,0 +1,76 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Montesacro c'è (la chiesa simbolo di piazza Sempione e Giovannoni), ma la domanda si sposta sulla toponomastica del centro storico.",
+   "La risposta corretta è difficile da intuire per chi vive il quartiere, assomiglia più a un quiz di storia dell'urbanistica romana.",
+   "La domanda di raddoppio sulla cifra donata dal Papa è troppo nozionistica e poco stimolante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare il raddoppio: invece di chiedere una cifra in denaro, chiedere quale elemento della vecchia chiesa del Tritone è stato portato o conservato qui a Montesacro.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Correggere il testo/sottotitoli da 'Sant'Iangeli' a 'Santi Angeli'.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1085,
+   "token_out": 286,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Perché la chiesa di piazza Sempione ha quel nome: curiosità per chi ci passa",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-montesacro-3",
+ "avvisi_codice": [
+  "picco audio -0.4 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.7 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda arriva troppo tardi (a circa 16 secondi), con sigla e ruota che rallentano l'avvio.",
+   "Durante la lettura della prima domanda c'è solo un cartello nero con testo per ben 11 secondi.",
+   "La coda finale dura 4,7 secondi, decisamente troppo lunga rispetto al limite di 3 secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:15 accorciare la sigla del Quizzone e l'animazione della ruota per far comparire la domanda entro i primi 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:15-00:26 inserire un'immagine di sfondo o d'archivio invece di tenere il cartello nero di solo testo per 11 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:52 tagliare la schermata finale con i titoli di coda per stare sotto i 3 secondi dopo l'ultima frase.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6105,
+   "token_out": 353,
+   "usd": 0.0059,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "dipinto-qui-monteverde-san-pancrazio",
+ "rubrica": "dipinto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/12-Monteverde/dipinto-qui-monteverde-san-pancrazio.mp4",
+ "titolo": "dipinto qui monteverde san pancrazio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "San Pancrazio è un punto iconico e perfettamente riconoscibile di Monteverde",
+   "Funziona come indovinello visivo tipico della rubrica",
+   "Senza didascalia né testo vocale manca una spiegazione o curiosità che arricchisca la risposta"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o nel cartellino finale una curiosità storica specifica su San Pancrazio (es. i segni delle battaglie garibaldine) per dare una ricompensa informativa",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 842,
+   "token_out": 205,
+   "usd": 0.0014,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Punteggio base 8: struttura perfetta per il format Dipinto qui, animazione fluida e cartellino chiarissimo.",
+   "Aggiunto mezzo punto (+0,5): resa grafica e transizione nello stile di Hokusai molto riuscita e piacevole da guardare.",
+   "Nessun difetto riscontrato: aggancio immediato, tempi corretti e chiusura efficace con call to action."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 160,
+   "usd": 0.00287,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:26"
+}

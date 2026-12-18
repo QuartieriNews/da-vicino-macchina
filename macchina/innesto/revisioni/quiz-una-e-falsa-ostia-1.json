@@ -1,0 +1,94 @@
+{
+ "id": "quiz-una-e-falsa-ostia-1",
+ "rubrica": "una-e-falsa",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-una-e-falsa-ostia-1.mp4",
+ "titolo": "420 braccianti da Ravenna · La battaglia di Ostia di Raffaello · Ostia fondata da Giulio Cesare",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "I braccianti ravennati e la Battaglia di Ostia dipinta da Raffaello sono ottimi fatti storici e fortemente legati al territorio.",
+   "La bugia su Giulio Cesare è troppo facile: chiunque sappia un minimo di storia romana o leggende delle origini sa che Ostia è di epoca regia/repubblicana antichissima, e Cesare è la figura 'prezzemolo' per eccellenza.",
+   "La spiegazione finale si limita a citare la nozione scolastica di Anco Marzio senza regalare un vero aneddoto sorprendente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendi la bugia più credibile e legata a Ostia: invece del banale Giulio Cesare, usa un imperatore associato al mare o ai porti (es. Claudio o Traiano, attribuendo loro la fondazione originaria anziché i bacini portuali vicini) per costringere a distinguere tra Ostia e Portus.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchisci la smentita finale: oltre a nominare Anco Marzio, aggiungi un dettaglio locale sul perché (es. il controllo della foce e le saline che rifornivano Roma).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1198,
+   "token_out": 373,
+   "usd": 0.0023,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica rispettata alla perfezione (aggancio nei primi 2 secondi con quartiere e sfida, carte chiare, chiusura con invito).",
+   "Nessun difetto grave o lieve rilevato nel montaggio e nelle scritte a video.",
+   "Formato dinamico, ben leggibile e coerente con le linee guida grafiche."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5805,
+   "token_out": 152,
+   "usd": 0.00492,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:44",
+ "contenuto_v1": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I braccianti ravennati e l'affresco di Raffaello sono ottimi fatti identitari e locali.",
+   "La bugia su Giulio Cesare fondatore di Ostia è troppo facile e si smaschera con nozioni scolastiche di base.",
+   "C'è un evidente errore di trascrizione/voce nella data dei bonificatori (fine 800 diventato 810)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la data dei braccianti ravennati a 'fine Ottocento' (1884), evitando il refuso '810'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la bugia più verosimile e legata al territorio invece che banale su Giulio Cesare (ad esempio inventando un dettaglio sul borgo o sulla bonifica).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Alla fine dell'810 arrivarono i braccianti da Ravenna: la bonifica è iniziata a fine Ottocento (1884), non nell'810."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1101,
+   "token_out": 336,
+   "usd": 0.00209,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

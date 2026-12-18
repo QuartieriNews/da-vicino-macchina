@@ -1,0 +1,161 @@
+{
+ "durata_s": 51.57,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -1.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "primavera 2020 lockdown un fotografo attraversa le strade deserte della garbatella dove vive e al suo studio i giardini dei lotti sembravano isole Francesco Zizola ha vinto 10 world press foto il 1996 il più importante la foto dell'anno con il suo racconto delle vittime delle mine in Angola e il 2003 a Riccarti e Bresson mette una sua immagine tra le cento fotografie preferite dal 2007 dirige la galleria DCB fotografi nel cuore della garbatella storica e con garbatella imagis chiede alle famiglie del quartieri di aprire il album foto e filmati dal primo novecento agli anni 80 per ricostruire la memoria dei lotti nel 2018 vince anche un premio alla mostra del cinema di Venezia con un cortometraggio sulla tonnara",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.2,
+    "t": "primavera 2020 lockdown un fotografo attraversa le strade deserte della"
+   },
+   {
+    "da": 6.2,
+    "a": 12.4,
+    "t": "garbatella dove vive e al suo studio i giardini dei lotti sembravano isole"
+   },
+   {
+    "da": 12.4,
+    "a": 18.6,
+    "t": "Francesco Zizola ha vinto 10 world press foto il 1996 il più importante la"
+   },
+   {
+    "da": 18.6,
+    "a": 22.9,
+    "t": "foto dell'anno con il suo racconto delle vittime delle mine in Angola e il"
+   },
+   {
+    "da": 22.9,
+    "a": 27.0,
+    "t": "2003 a Riccarti e Bresson mette una sua immagine tra le cento fotografie preferite"
+   },
+   {
+    "da": 27.0,
+    "a": 33.5,
+    "t": "dal 2007 dirige la galleria DCB fotografi nel cuore della garbatella storica e"
+   },
+   {
+    "da": 33.5,
+    "a": 37.2,
+    "t": "con garbatella imagis chiede alle famiglie del quartieri di aprire il album"
+   },
+   {
+    "da": 37.2,
+    "a": 42.5,
+    "t": "foto e filmati dal primo novecento agli anni 80 per ricostruire la memoria"
+   },
+   {
+    "da": 42.5,
+    "a": 47.5,
+    "t": "dei lotti nel 2018 vince anche un premio alla mostra del cinema di Venezia con un"
+   },
+   {
+    "da": 47.5,
+    "a": 50.5,
+    "t": "cortometraggio sulla tonnara"
+   }
+  ],
+  "fine_voce_s": 50.5,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 1.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    14.399999618530273,
+    33.70000076293945,
+    30.899999618530273
+   ],
+   [
+    9.100000381469727,
+    13.800000190734863,
+    24.100000381469727
+   ],
+   [
+    9.600000381469727,
+    13.800000190734863,
+    23.100000381469727
+   ],
+   [
+    4.300000190734863,
+    19.100000381469727,
+    6.099999904632568
+   ],
+   [
+    20.200000762939453,
+    6.199999809265137,
+    11.699999809265137
+   ],
+   [
+    6.599999904632568,
+    22.899999618530273,
+    10.5
+   ],
+   [
+    6.599999904632568,
+    22.799999237060547,
+    11.600000381469727
+   ],
+   [
+    7.0,
+    20.600000381469727,
+    12.0
+   ],
+   [
+    6.900000095367432,
+    20.700000762939453,
+    9.199999809265137
+   ],
+   [
+    28.799999237060547,
+    29.899999618530273,
+    27.899999618530273
+   ],
+   [
+    28.899999618530273,
+    29.700000762939453,
+    27.100000381469727
+   ],
+   [
+    4.800000190734863,
+    23.100000381469727,
+    9.100000381469727
+   ],
+   [
+    4.699999809265137,
+    31.700000762939453,
+    8.100000381469727
+   ],
+   [
+    16.100000381469727,
+    29.600000381469727,
+    24.899999618530273
+   ],
+   [
+    15.100000381469727,
+    19.899999618530273,
+    14.5
+   ],
+   [
+    12.399999618530273,
+    25.100000381469727,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-francesco-zizola"
+}

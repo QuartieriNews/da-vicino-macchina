@@ -1,0 +1,47 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 6.04,
+   "durata": 6.04
+  },
+  {
+   "da": 6.36,
+   "a": 14.78,
+   "durata": 8.42
+  },
+  {
+   "da": 15.16,
+   "a": 22.24,
+   "durata": 7.08
+  },
+  {
+   "da": 22.78,
+   "a": 30.88,
+   "durata": 8.1
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 14,
+   "riconosciute": 12
+  },
+  {
+   "riga": 1,
+   "parole": 18,
+   "riconosciute": 17
+  },
+  {
+   "riga": 2,
+   "parole": 16,
+   "riconosciute": 15
+  },
+  {
+   "riga": 3,
+   "parole": 19,
+   "riconosciute": 18
+  }
+ ],
+ "sentito": "Questo weekend nel quartiere Aurelio, due idee per sabato 12 e domenica 13 dicembre. Sabato e domenica, da Snodo, in via della stazione Aurelia, c 'è caro mercato, artigiani, vintage e idee regalo. E sabato sera, all 'auditorium Albergotti, le più belle canzoni del cinema, da Morricone a John Williams. Ci vai? Salva il ril e segui Aurelio da vicino. Orari e programmi possono cambiare, controlla prima di andare."
+}

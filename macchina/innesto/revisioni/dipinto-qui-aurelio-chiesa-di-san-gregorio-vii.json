@@ -1,0 +1,67 @@
+{
+ "id": "dipinto-qui-aurelio-chiesa-di-san-gregorio-vii",
+ "rubrica": "dipinto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-aurelio-chiesa-di-san-gregorio-vii.mp4",
+ "titolo": "dipinto qui aurelio chiesa di san gregorio vii",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La chiesa di San Gregorio VII è un simbolo perfetto e riconoscibile per l'Aurelio",
+   "Mancano dettagli sul pittore scelto e sul cartellino finale, riducendo l'impatto del gioco",
+   "Senza una curiosità locale sul luogo o sull'architettura, la ricompensa finale resta minima"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella didascalia o a video un aneddoto sull'architettura moderna della chiesa (come la facciata in cemento armato o le cave sottostanti) per arricchire la soluzione del gioco",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Verificare che il cartellino mostri chiaramente nome del luogo, anno e autore dello stile pittorico",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 849,
+   "token_out": 280,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base da 8: tolto 1 punto per la regola dei nomi (la prima scritta in alto riporta solo 'Aurelio' invece di 'quartiere Aurelio').",
+   "La composizione del quadro alla maniera di Hokusai è fluida e ben ritmata.",
+   "Il confronto finale dipinto/dal vero e il cartellino da museo sono chiari e leggibili."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 nella barra in alto correggere 'Aurelio' con 'quartiere Aurelio' secondo la regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 218,
+   "usd": 0.00316,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:19"
+}

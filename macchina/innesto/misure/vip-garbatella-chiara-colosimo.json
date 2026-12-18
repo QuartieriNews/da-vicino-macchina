@@ -1,0 +1,163 @@
+{
+ "durata_s": 53.37,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Nel 2003 una studentessa del convitto nazionale entra nella consulta provinciale degli studenti di Roma, aderisce ad azione stidentesca, il movimento studentesco di all'Aleanza Nazionale, e frequenta la sua sede della Garbatella. L'anno dopo è già vicepresidente della consulta, si chiama Chiara Colossimo e da Cresciuta alla Balduina. Nel 2010 viene elettra consigliere a Regionale dell'Azio. Nel 2012 passa a Fratelli d'Italia, appena nato, e ne diventa subito dirigente nazionale. Nel 2018 torna in consiglio regionale, con quasi 11.000 preferenze. Nel 2022 è letta deputata nel colleggio di Latina. Il 23 maggio 2023 diventa Presidente della Commissione Parlamentare Antimafia, con 29 voti su 50. Quasi tutte le oposizioni non partecipano al voto, insegno di protesta.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 7.1,
+    "t": "Nel 2003 una studentessa del convitto nazionale entra nella consulta provinciale degli studenti di Roma,"
+   },
+   {
+    "da": 7.1,
+    "a": 12.0,
+    "t": "aderisce ad azione stidentesca, il movimento studentesco di all'Aleanza Nazionale,"
+   },
+   {
+    "da": 12.0,
+    "a": 14.5,
+    "t": "e frequenta la sua sede della Garbatella."
+   },
+   {
+    "da": 14.5,
+    "a": 21.0,
+    "t": "L'anno dopo è già vicepresidente della consulta, si chiama Chiara Colossimo e da Cresciuta alla Balduina."
+   },
+   {
+    "da": 21.0,
+    "a": 24.5,
+    "t": "Nel 2010 viene elettra consigliere a Regionale dell'Azio."
+   },
+   {
+    "da": 24.5,
+    "a": 30.0,
+    "t": "Nel 2012 passa a Fratelli d'Italia, appena nato, e ne diventa subito dirigente nazionale."
+   },
+   {
+    "da": 30.5,
+    "a": 34.5,
+    "t": "Nel 2018 torna in consiglio regionale, con quasi 11.000 preferenze."
+   },
+   {
+    "da": 34.5,
+    "a": 38.0,
+    "t": "Nel 2022 è letta deputata nel colleggio di Latina."
+   },
+   {
+    "da": 38.0,
+    "a": 45.0,
+    "t": "Il 23 maggio 2023 diventa Presidente della Commissione Parlamentare Antimafia, con 29 voti su 50."
+   },
+   {
+    "da": 45.0,
+    "a": 49.0,
+    "t": "Quasi tutte le oposizioni non partecipano al voto, insegno di protesta."
+   }
+  ],
+  "fine_voce_s": 49.0,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.099999904632568,
+    8.5,
+    12.199999809265137
+   ],
+   [
+    5.099999904632568,
+    16.200000762939453,
+    11.300000190734863
+   ],
+   [
+    5.300000190734863,
+    10.800000190734863,
+    11.899999618530273
+   ],
+   [
+    5.099999904632568,
+    16.5,
+    12.300000190734863
+   ],
+   [
+    5.099999904632568,
+    11.5,
+    11.399999618530273
+   ],
+   [
+    22.600000381469727,
+    17.399999618530273,
+    19.200000762939453
+   ],
+   [
+    12.600000381469727,
+    10.600000381469727,
+    14.800000190734863
+   ],
+   [
+    8.100000381469727,
+    19.299999237060547,
+    12.899999618530273
+   ],
+   [
+    5.0,
+    15.800000190734863,
+    3.5
+   ],
+   [
+    5.0,
+    22.700000762939453,
+    11.199999809265137
+   ],
+   [
+    5.400000095367432,
+    32.0,
+    13.300000190734863
+   ],
+   [
+    5.099999904632568,
+    19.399999618530273,
+    7.0
+   ],
+   [
+    10.899999618530273,
+    22.700000762939453,
+    12.699999809265137
+   ],
+   [
+    5.099999904632568,
+    11.0,
+    10.800000190734863
+   ],
+   [
+    5.0,
+    18.100000381469727,
+    7.400000095367432
+   ],
+   [
+    6.800000190734863,
+    25.600000381469727,
+    6.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-chiara-colosimo"
+}

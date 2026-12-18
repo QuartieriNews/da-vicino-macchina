@@ -1,0 +1,72 @@
+{
+ "id": "quiz-una-e-falsa-trieste-salario-4",
+ "rubrica": "una-e-falsa",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-una-e-falsa-trieste-salario-4.mp4",
+ "titolo": "quiz una e falsa trieste salario 4",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I temi scelti (la Sedia del Diavolo e il giacimento di piazza Addis Abeba) sono fortemente identitari e perfetti per l'Africano/Trieste.",
+   "La bugia è ben calibrata e verosimile: molti chiamano ancora la piazza 'Sedia del Diavolo' senza sapere del cambio ufficiale nel 1958.",
+   "Il primo e il secondo fatto vertono sullo stesso identico monumento, togliendo un po' di varietà al quiz."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Diversificare i temi: concentrare due affermazioni su tre sulla Sedia del Diavolo rende il quiz monotematico; meglio sostituire l'origine del nome con un'altra curiosità di zona (es. Coppedè o Villa Ada).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1142,
+   "token_out": 266,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "A 0-2 s manca la dicitura obbligatoria 'quartieri Trieste e Salario' sia a voce che a testo.",
+   "Tra 41.3 e 51.4 s la schermata con le risposte resta ferma oltre 8 secondi.",
+   "Formato chiaro e ben leggibile, ma ritmo rallentato nella seconda parte."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare testo e audio iniziale dicendo 'quartieri Trieste e Salario' invece di 'Trieste-Salario'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 41 s velocizzare la comparsa dei verdetti per non lasciare la schermata ferma 10 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6838,
+   "token_out": 271,
+   "usd": 0.00614,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Conoci davvero Trieste Salario! Una di queste tre è falsa! Uno, ancora oggi il n…»): va detto «quartieri Trieste e Salario»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Conoci davvero Trieste Salario! Una di queste tre è falsa! Uno, ancora oggi il n…»): va detto «quartieri Trieste e Salario»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 10.1 s da 41.3 s"
+ ],
+ "quando": "2026-11-23 09:48"
+}

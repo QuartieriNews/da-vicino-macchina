@@ -1,0 +1,176 @@
+{
+ "durata_s": 51.87,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Garbatella, qui nasce figlio di umuratore di una casalinga maorizio arena. Il nome d'arte lo prende dall'attrice Anna Arena. Nel 1953 compare senza nome nei vitoli invacanze romane. Poi è in totoe carolina di monicelli. Nel 1957 arriva il successo condino risi. Poveri ma belli, poi belle ma povere e poveri milionari. E il gioco ne romano popolare, ha il tante e indolente. Nel 1969 produce il legge interpreta il principi fusto. Il cast mette anche mamma e papa. Muore nel 1979 a 45 anni. I funerali si celebranno qui a San Francesco Savario. Oggi, in via della Garbatella, una targa ricorda la casa dove è nato. E il quartiere gli ha dedicato un parco.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.2,
+    "t": "Garbatella, qui nasce figlio di umuratore di una casalinga maorizio arena."
+   },
+   {
+    "da": 6.2,
+    "a": 9.1,
+    "t": "Il nome d'arte lo prende dall'attrice Anna Arena."
+   },
+   {
+    "da": 9.1,
+    "a": 14.5,
+    "t": "Nel 1953 compare senza nome nei vitoli invacanze romane."
+   },
+   {
+    "da": 14.5,
+    "a": 17.1,
+    "t": "Poi è in totoe carolina di monicelli."
+   },
+   {
+    "da": 17.1,
+    "a": 20.8,
+    "t": "Nel 1957 arriva il successo condino risi."
+   },
+   {
+    "da": 20.8,
+    "a": 24.9,
+    "t": "Poveri ma belli, poi belle ma povere e poveri milionari."
+   },
+   {
+    "da": 24.9,
+    "a": 28.6,
+    "t": "E il gioco ne romano popolare, ha il tante e indolente."
+   },
+   {
+    "da": 28.6,
+    "a": 33.3,
+    "t": "Nel 1969 produce il legge interpreta il principi fusto."
+   },
+   {
+    "da": 33.3,
+    "a": 35.9,
+    "t": "Il cast mette anche mamma e papa."
+   },
+   {
+    "da": 35.9,
+    "a": 39.7,
+    "t": "Muore nel 1979 a 45 anni."
+   },
+   {
+    "da": 39.7,
+    "a": 43.1,
+    "t": "I funerali si celebranno qui a San Francesco Savario."
+   },
+   {
+    "da": 43.1,
+    "a": 47.0,
+    "t": "Oggi, in via della Garbatella, una targa ricorda la casa dove è nato."
+   },
+   {
+    "da": 47.0,
+    "a": 49.4,
+    "t": "E il quartiere gli ha dedicato un parco."
+   }
+  ],
+  "fine_voce_s": 49.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.399999618530273,
+    39.79999923706055,
+    15.800000190734863
+   ],
+   [
+    20.200000762939453,
+    21.200000762939453,
+    20.0
+   ],
+   [
+    20.299999237060547,
+    22.0,
+    9.800000190734863
+   ],
+   [
+    5.699999809265137,
+    8.100000381469727,
+    7.199999809265137
+   ],
+   [
+    5.599999904632568,
+    20.299999237060547,
+    8.699999809265137
+   ],
+   [
+    6.300000190734863,
+    8.899999618530273,
+    6.599999904632568
+   ],
+   [
+    6.099999904632568,
+    20.600000381469727,
+    7.0
+   ],
+   [
+    6.199999809265137,
+    43.5,
+    10.800000190734863
+   ],
+   [
+    29.5,
+    34.79999923706055,
+    27.200000762939453
+   ],
+   [
+    16.799999237060547,
+    34.599998474121094,
+    15.699999809265137
+   ],
+   [
+    5.599999904632568,
+    13.699999809265137,
+    7.800000190734863
+   ],
+   [
+    44.29999923706055,
+    38.20000076293945,
+    24.200000762939453
+   ],
+   [
+    42.79999923706055,
+    41.099998474121094,
+    28.100000381469727
+   ],
+   [
+    23.0,
+    24.5,
+    23.200000762939453
+   ],
+   [
+    25.299999237060547,
+    26.100000381469727,
+    22.899999618530273
+   ],
+   [
+    13.199999809265137,
+    25.100000381469727,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-maurizio-arena"
+}

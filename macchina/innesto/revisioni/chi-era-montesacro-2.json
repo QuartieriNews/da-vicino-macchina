@@ -1,0 +1,61 @@
+{
+ "id": "chi-era-montesacro-2",
+ "rubrica": "chi-era",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-03-montesacro/Chi era - Montesacro 2 - Via Jacopo Sannazzaro.mp4",
+ "titolo": "Montesacro 2 - Via Jacopo Sannazzaro",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è solo toponomastico: Sannazaro è una figura legata unicamente a Napoli",
+   "L'aneddoto della tomba con Apollo ribattezzato David è curioso, ma si risolve in una classica biografia a tappe",
+   "La domanda finale sul mettersi a leggere è generica e poco legata alla via o alla storia del quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Collegare l'Arcadia e i suoi paesaggi bucolici all'idea originaria di Città Giardino a Montesacro, per creare un vero ponte tra il personaggio e il quartiere",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la domanda finale più agganciata alla via o all'aneddoto, chiedendo ad esempio se chi ci passa conosceva la beffa delle statue pagane",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1071,
+   "token_out": 299,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave né lieve riscontrato, la struttura segue perfettamente le linee guida del format.",
+   "Ottimo aggancio visivo e narrativo nei primi 2 secondi con la curiosità sulla tomba e chiara localizzazione a Montesacro.",
+   "Ritmo e alternanza delle immagini ben dosati, cartellini sempre puntuali ed esplicativi."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5897,
+   "token_out": 153,
+   "usd": 0.005,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:00"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "dipinto-qui-aurelio-san-filippo-neri",
+ "rubrica": "dipinto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/13-Aurelio/dipinto-qui-aurelio-san-filippo-neri.mp4",
+ "titolo": "dipinto qui aurelio san filippo neri",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La parrocchia di San Filippo Neri alla Pineta Sacchetti/Aurelio è un punto di riferimento riconoscibile per la zona",
+   "Manca del tutto il testo del cartellino e l'indicazione dell'artista per valutare l'abbinamento visivo e la ricompensa finale"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che a schermo compaiano chiaramente la domanda-indovinello e il cartellino finale con luogo esatto, anno e autore scelto",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 849,
+   "token_out": 201,
+   "usd": 0.00139,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): violata la regola dei nomi all'inizio (nella targhetta in alto c'è scritto solo 'Aurelio' invece di 'quartiere Aurelio').",
+   "Composizione grafica in stile Matisse molto piacevole e chiusura corretta con confronto dal vero."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella targhetta in alto a sinistra sostituire 'AURELIO' con 'QUARTIERE AURELIO' per rispettare la regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 220,
+   "usd": 0.00316,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:20"
+}

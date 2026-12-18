@@ -1,0 +1,62 @@
+{
+ "id": "dipinto-qui-cassia-malborghetto",
+ "rubrica": "dipinto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-cassia-malborghetto.mp4",
+ "titolo": "dipinto qui cassia malborghetto",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'Arco di Malborghetto (zona Prima Porta/Flaminia) appartiene all'area coperta dalla pagina ed è un monumento identitario e suggestivo.",
+   "Mancano del tutto didascalia, testo a schermo o voce che spieghino il pittore scelto o offrano una curiosità storica locale come ricompensa finale.",
+   "Senza narrazione o contesto, il quiz visivo resta un esercizio di stile un po' fine a se stesso."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o nella didascalia il cartellino completo (nome del pittore a cui è ispirato, stile, anno) e una breve curiosità su Malborghetto per dare una ricompensa a chi indovina.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 859,
+   "token_out": 257,
+   "usd": 0.00161,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): in testata compare 'CASSIA' da solo invece di 'quartiere Cassia', violando la regola dei nomi fin dal secondo 0.",
+   "Buona la resa dello stile leonardesco, transizioni fluide e chiusura corretta con confronto dal vero e call to action."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 nella barra in alto sostituire 'CASSIA' con 'quartiere Cassia' come prescritto dalla regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 216,
+   "usd": 0.00315,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:20"
+}

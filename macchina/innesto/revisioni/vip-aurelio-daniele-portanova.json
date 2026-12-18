@@ -1,0 +1,77 @@
+{
+ "id": "vip-aurelio-daniele-portanova",
+ "rubrica": "vip-del-quartiere",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/aurelio/vip-aurelio-daniele-portanova.mp4",
+ "titolo": "vip aurelio daniele portanova",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è forte e autentico (Montespaccato e Casalotti, campi e borgata).",
+   "La seconda metà del testo si trasforma in un riassunto di carriera calcistica dimenticando la zona.",
+   "Manca del tutto una domanda finale che inviti il pubblico a commentare o ricordare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per la community (es. 'Te lo ricordi quando giocava sui campi di Montespaccato o a Casalotti?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riduci i dettagli sui vari trasferimenti (Siena, Bologna, Genoa, calcioscommesse) e dai più spazio all'infanzia vissuta a Montespaccato.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1097,
+   "token_out": 278,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Difetto grave (-1): nei primi 2 secondi non viene citato né mostrato il 'quartiere Aurelio' (regola account non rispettata e citato solo Montespaccato).",
+   "Difetto grave (-1): troppi cartelli grafici/testo astratti al posto delle immagini reali dei luoghi della storia e delle squadre per gran parte del reel.",
+   "La chiusura presenta una domanda solo scritta ma non pronunciata dalla voce (difetto lieve, -0.5, compensato dalla buona mappa animata +0.5). Totale 6."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 inserire ed enunciare chiaramente 'quartiere Aurelio' nell'aggancio invece di saltare subito a Montespaccato",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:31-00:40 e 00:44 sostituire le grafiche generiche a tutto schermo con foto o luoghi reali di Portanova, stadi o centri sportivi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "a 00:49 pronunciare a voce la domanda finale 'Chi ha giocato con lui a Montespaccato?' invece di chiudere solo con la citazione",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5837,
+   "token_out": 411,
+   "usd": 0.00592,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:17"
+}

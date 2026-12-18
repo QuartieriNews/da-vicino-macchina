@@ -1,0 +1,179 @@
+{
+ "durata_s": 56.56,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 38.7,
+   "durata_s": 8.8
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tricose su Ostia, due sono vere, una e una buccia. Uno, Santa Monica, la madre di Santa Costino, moria Ostia mentre aspettava la nave per la Africa. Due, il castello di Ostia Antica lo fece costruire un cardinale che poi diventò Papa Giulio II. Trei, il trenino Roma Lido, è arrivato al mare solo nel 1950, quale è falsa quattro secondi. Uno, vero, due, vero, tre, falso. La ferroviestata inaugurata nel 1924, la aveva immaginata Paolo Orlando, il fondatore della nuova Ostia. Ci sei cascato? Scrivi uno, due o tre, quali ti sembranno falsa.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.8,
+    "t": "Tricose su Ostia, due sono vere, una e una buccia."
+   },
+   {
+    "da": 4.8,
+    "a": 11.4,
+    "t": "Uno, Santa Monica, la madre di Santa Costino, moria Ostia mentre aspettava la nave per la"
+   },
+   {
+    "da": 11.4,
+    "a": 12.4,
+    "t": "Africa."
+   },
+   {
+    "da": 12.4,
+    "a": 19.2,
+    "t": "Due, il castello di Ostia Antica lo fece costruire un cardinale che poi diventò Papa Giulio"
+   },
+   {
+    "da": 19.2,
+    "a": 20.2,
+    "t": "II."
+   },
+   {
+    "da": 20.2,
+    "a": 29.0,
+    "t": "Trei, il trenino Roma Lido, è arrivato al mare solo nel 1950, quale è falsa quattro"
+   },
+   {
+    "da": 29.0,
+    "a": 30.0,
+    "t": "secondi."
+   },
+   {
+    "da": 30.0,
+    "a": 39.5,
+    "t": "Uno, vero, due, vero, tre, falso."
+   },
+   {
+    "da": 39.5,
+    "a": 45.6,
+    "t": "La ferroviestata inaugurata nel 1924, la aveva immaginata Paolo Orlando, il fondatore"
+   },
+   {
+    "da": 45.6,
+    "a": 46.8,
+    "t": "della nuova Ostia."
+   },
+   {
+    "da": 46.8,
+    "a": 49.1,
+    "t": "Ci sei cascato?"
+   },
+   {
+    "da": 49.1,
+    "a": 52.6,
+    "t": "Scrivi uno, due o tre, quali ti sembranno falsa."
+   }
+  ],
+  "fine_voce_s": 52.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.200000762939453,
+    14.5,
+    1.0
+   ],
+   [
+    20.200000762939453,
+    26.700000762939453,
+    5.699999809265137
+   ],
+   [
+    23.5,
+    30.399999618530273,
+    6.5
+   ],
+   [
+    8.199999809265137,
+    14.800000190734863,
+    3.9000000953674316
+   ],
+   [
+    14.600000381469727,
+    29.399999618530273,
+    6.300000190734863
+   ],
+   [
+    14.600000381469727,
+    29.700000762939453,
+    6.300000190734863
+   ],
+   [
+    19.799999237060547,
+    28.799999237060547,
+    6.400000095367432
+   ],
+   [
+    19.5,
+    28.799999237060547,
+    6.400000095367432
+   ],
+   [
+    16.600000381469727,
+    28.100000381469727,
+    3.5
+   ],
+   [
+    16.600000381469727,
+    28.100000381469727,
+    2.200000047683716
+   ],
+   [
+    15.699999809265137,
+    32.099998474121094,
+    1.0
+   ],
+   [
+    21.5,
+    36.0,
+    1.0
+   ],
+   [
+    21.5,
+    36.0,
+    1.0
+   ],
+   [
+    2.200000047683716,
+    0.800000011920929,
+    1.0
+   ],
+   [
+    9.600000381469727,
+    12.300000190734863,
+    1.0
+   ],
+   [
+    10.0,
+    15.899999618530273,
+    9.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.8 s da 38.7 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-ostia-2"
+}

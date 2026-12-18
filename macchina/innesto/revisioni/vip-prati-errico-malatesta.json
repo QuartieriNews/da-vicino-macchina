@@ -1,0 +1,77 @@
+{
+ "id": "vip-prati-errico-malatesta",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-errico-malatesta.mp4",
+ "titolo": "vip prati errico malatesta",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il Trionfale (casa, sorveglianza e lapide d'angolo) è forte e documentato, ma raccontato come un sommario biografico",
+   "Manca del tutto la domanda finale che invita chi guarda a commentare",
+   "La narrazione si concentra molto sui viaggi storici e poco sulla quotidianità dei suoi ultimi anni nel quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per la community (es. 'Sapevi che uno dei più famosi anarchici della storia ha vissuto i suoi ultimi anni proprio a Piazzale degli Eroi?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Indica l'indirizzo esatto dove visse gli ultimi anni da sorvegliato speciale (via Andrea Doria 84) e racconta un aneddoto sulla vita nel quartiere sotto controllo della polizia",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1104,
+   "token_out": 303,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. A 0-2 s né a voce né nella prima scritta compare la dicitura obbligatoria «quartiere Prati» (-1 punto grave).",
+   "A 47 s compare la domanda scritta in alto mentre la voce parla ancora della morte e della sepoltura, invece di pronunciarla a fine video (-1 punto grave).",
+   "Ripetizione della stessa identica foto di piazzale degli Eroi a 0-3 s e poi di nuovo a 47-51 s (-0,5 punti lieve)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 integrare la dicitura «quartiere Prati» nella prima scritta e farla pronunciare all'inizio della voce per rispettare la regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:47 rimuovere la domanda scritta anticipata e posizionarla a fine narrazione facendola anche pronunciare a voce prima della schermata finale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:47 sostituire la foto ripetuta di piazzale degli Eroi con un'immagine della lapide o un dettaglio storico coerente con il testo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5937,
+   "token_out": 396,
+   "usd": 0.00594,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:49"
+}

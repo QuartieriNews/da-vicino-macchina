@@ -1,0 +1,65 @@
+{
+ "id": "dipinto-qui-cinecitta-porta-furba",
+ "rubrica": "dipinto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte2/07-Cinecitta/dipinto-qui-cinecitta-porta-furba.mp4",
+ "titolo": "dipinto qui cinecitta porta furba",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Porta Furba (Quadraro/Tuscolano) è un punto iconico e perfettamente riconoscibile per chi vive in zona",
+   "Mancano il testo, la didascalia e l'indicazione del pittore scelto, rendendo difficile valutare l'abbinamento artistico",
+   "Il format visivo funziona ma senza contesto o spiegazione storica locale la ricompensa per chi guarda è limitata"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nel cartellino finale o nella didascalia il nome esatto del pittore a cui è ispirato lo stile e l'anno di riferimento",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una breve curiosità locale su Porta Furba (ad esempio l'Acquedotto Felice o la Fontana di Clemente XII) per arricchire la risposta",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 856,
+   "token_out": 298,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): a 00:00 la prima scritta in alto riporta solo «Cinecittà» anziché «quartiere Cinecittà», violando la regola dei nomi.",
+   "Format visivo e sonoro ben calibrato, transizione dal vero e cartellino museale perfettamente leggibili."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la scritta in alto da «Cinecittà» a «quartiere Cinecittà» per rispettare la regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 223,
+   "usd": 0.00318,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:22"
+}

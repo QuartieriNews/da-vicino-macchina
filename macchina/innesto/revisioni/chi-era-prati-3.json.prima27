@@ -1,0 +1,69 @@
+{
+ "id": "chi-era-prati-3",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-reel-4-revisione-16-novembre/revisione-16-novembre/01-prati-3-via-crescenzio.mp4",
+ "titolo": "01 prati 3 via crescenzio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è perfetto: la via porta il nome di chi fu davvero assediato a Castel Sant'Angelo, proprio dove la strada sfocia.",
+   "Il racconto è un riassunto storico lineare senza un vero colpo di scena o dettaglio curioso che sorprenda chi ascolta.",
+   "La domanda finale è generica e turistica, non valorizza la storia appena raccontata né la via."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi un dettaglio vivo e sorprendente sull'assedio o sulla fine di Crescenzio (per esempio il corpo decapitato gettato dai bastioni di Castello o appeso a Monte Mario) per dare colore al racconto.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Cambia la domanda finale legandola alla via o al fatto: non chiedere se sono mai saliti a Castel Sant'Angelo, ma per esempio se sapevano perché via Crescenzio finisce proprio davanti alla fortezza.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1044,
+   "token_out": 316,
+   "usd": 0.00197,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto (difetto grave) perché nei primi 2 secondi la scritta dice solo 'PRATI' e la voce dice 'A Prati', senza 'quartiere Prati' come prescritto dalla regola account.",
+   "Ottimo ritmo narrativo dell'episodio storico e chiara localizzazione iniziale con mappa e targa.",
+   "Nessun cartello eccessivamente lungo e chiusura coerente con domanda sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s correggere la scritta di apertura da 'PRATI' a 'QUARTIERE PRATI' e l'audio da 'A Prati' a 'Nel quartiere Prati'",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5988,
+   "token_out": 244,
+   "usd": 0.00541,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via di un uomo che si fece padrone di Roma e finì assediato a Cas…»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via di un uomo che si fece padrone di Roma e finì assediato a Cas…»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:08"
+}

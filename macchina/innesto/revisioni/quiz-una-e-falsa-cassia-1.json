@@ -1,0 +1,80 @@
+{
+ "id": "quiz-una-e-falsa-cassia-1",
+ "rubrica": "una-e-falsa",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-una-e-falsa-cassia-1.mp4",
+ "titolo": "La Cassia arriva a Venezia · La tomba di Nerone non è sua · I lucchetti di Ponte Milvio",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "I fatti veri scelti sono nozioni notissime a chiunque viva a Roma (la Tomba di Nerone che non è di Nerone e i lucchetti di Moccia a Ponte Milvio), prive di reale sorpresa.",
+   "La bugia della Cassia fino a Venezia è poco credibile dal punto di vista geografico e si smaschera con la cultura generale anziché con dettagli di quartiere.",
+   "La spiegazione finale è troppo sbrigativa e non regala curiosità o aneddoti locali davvero stimolanti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il fatto dei lucchetti o della Tomba di Nerone con aneddoti meno scontati della zona (ad esempio l'origine del toponimo Grottarossa o La Giustiniana, o la villa di Livia a Prima Porta).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la bugia più legata alla vita o alla storia del quartiere (es. un falso ponte d'epoca borbonica o una falsa etimologia locale) anziché un quiz geografico.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Approfondire chi sia realmente sepolto nella Tomba di Nerone (Publio Vibio Mariano) per dare una vera ricompensa di conoscenza a chi ascolta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1117,
+   "token_out": 412,
+   "usd": 0.00238,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Regola del nome violata all'inizio (a 01 s dice e scrive «Cassia» invece di «quartiere Cassia»): -1 punto.",
+   "A 38 s cartello finale con metà inferiore dello schermo completamente vuota e statica: -0.5 punti.",
+   "Struttura, ritmo, suoni e timbri ben sincronizzati con la dinamica di gioco."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 01 s correggere la prima scritta in «Tre cose sul quartiere Cassia:» e far pronunciare alla voce «Tre cose sul quartiere Cassia:»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 38 s riempire meglio lo spazio inferiore della schermata finale o ingrandire la grafica dei numeri e della CTA per non lasciare il terzo inferiore vuoto",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5083,
+   "token_out": 300,
+   "usd": 0.00494,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («3 cose su Cassia. 2 sono vere, 1 è una buccia. 1 la via Cassia arriva fino a Ven…»): va detto «quartiere Cassia»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («3 cose su Cassia. 2 sono vere, 1 è una buccia. 1 la via Cassia arriva fino a Ven…»): va detto «quartiere Cassia»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:39"
+}

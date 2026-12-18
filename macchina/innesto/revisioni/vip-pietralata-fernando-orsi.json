@@ -1,0 +1,85 @@
+{
+ "id": "vip-pietralata-fernando-orsi",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-fernando-orsi.mp4",
+ "titolo": "vip pietralata fernando orsi",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è localizzato bene (Largo Beltramelli e la pelletteria di famiglia), ma si esaurisce nella prima frase.",
+   "Il resto del reel è un semplice elenco della carriera sportiva, senza aneddoti o dettagli sorprendenti legati alla vita nel quartiere.",
+   "Manca completamente la domanda finale che stimola l'interazione del pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un episodio o un dettaglio legato a quando viveva a Largo Beltramelli (es. dove tirava i primi calci, aneddoti sul negozio dei genitori).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi abita in zona (es. 'Te lo ricordavi a Largo Beltramelli?' o 'Sei mai andato nella pelletteria di famiglia?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare parte del riassunto della carriera da allenatore/opinionista per dare più spazio al legame con la zona.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel 1984 Orsi era già titolare dalla stagione precedente: l'infortunio di Cacciatori che gli aprì la strada risale alla stagione 1982-83."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1087,
+   "token_out": 403,
+   "usd": 0.00233,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: troppi cartelli grafici di solo testo su sfondo verde (da 10s a 13s, da 20s a 39s e da 44s a 49s) invece di mostrare immagini reali del calciatore o dei luoghi.",
+   "Togli 0.5 punti: vari cartelli di solo testo superano i 3 secondi (es. da 20s a 39s è una lunga sequenza di sole scritte).",
+   "Togli 0.5 punti: chiusura priva di una domanda o di un invito a commentare, sia a voce che a schermo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 20s a 39s sostituire le schermate verdi con solo testo inserendo foto d'epoca, immagini di stadi o della carriera di Orsi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50s sostituire la frase finale con una domanda aperta rivolta al pubblico (detta e scritta), ad esempio sui ricordi legati a Fernando Orsi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6109,
+   "token_out": 354,
+   "usd": 0.00591,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel 1984 Orsi era già titolare dalla stagione precedente: l'infortunio di Cacciatori che gli aprì la strada risale alla stagione 1982-83."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "fatto da verificare: Nel 1984 Orsi era già titolare dalla stagione precedente: l'infortunio di Cacciatori che gli aprì la strada risale alla stagione 1982-83."
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:46"
+}

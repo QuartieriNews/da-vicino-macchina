@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame tra 'Ladri di biciclette' e Val Melaina/Montesacro è reale e celebre, ma molto noto a chiunque ami il cinema romano.",
+   "La spiegazione post-risposta è povera: non racconta quale scena specifica sia stata girata lì né regala un vero aneddoto locale.",
+   "Il raddoppio scivola nella storia romana generale (chi era Tito Tazio) invece di approfondire un dettaglio curioso del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchisci la spiegazione specificando la scena (es. Antonio che sale sull'autobus per andare al lavoro o le case popolari di Val Melaina) invece di limitarti all'anno del ponte.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambia la domanda di raddoppio: anziché chiedere nozioni sul re sabino Tito Tazio, chiedi un dettaglio legato alle riprese nel quartiere o alla borgata Val Melaina nel film.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1209,
+   "token_out": 315,
+   "usd": 0.00209,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: la domanda arriva a 16 secondi (oltre il limite di 12 secondi per colpa dell'intro troppo lunga).",
+   "Aggiungi mezzo punto per la grafica coerente in stile TV d'epoca con la ruota a tema che dà una bella identità visiva al format.",
+   "Togli mezzo punto per difetto lieve: cartello/tabellone di testo della domanda a schermo intero senza immagini per oltre 11 secondi (da 16 s a 28 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare la sigla e l'animazione della ruota tra 0:05 e 0:15 per far partire la prima domanda entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un'immagine o elemento visivo di sfondo dietro al tabellone della domanda tra 0:16 e 0:28 per evitare la schermata nera/cartello fisso.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5769,
+   "token_out": 332,
+   "usd": 0.00557,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere",
+  "p": "«Ladri di biciclette» a Ponte Tazio: orgoglio di quartiere",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-montesacro-2",
+ "avvisi_codice": []
+}

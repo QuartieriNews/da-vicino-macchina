@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-montesacro-01-primavera-di-bellezza",
+ "rubrica": "scritto-qui",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-montesacro-01-primavera-di-bellezza-1080p.mp4",
+ "titolo": "scritto qui montesacro 01 primavera di bellezza",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Il legame con il quartiere è precisissimo e riconoscibile: la scuola di Piazza Monte Baldo.",
+   "La narrazione del contrasto tra bambini e soldati crea un'immagine forte ed efficace.",
+   "Rispetta perfettamente il format della rubrica svelando autore e titolo solo alla fine."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il nome della scuola (plesso Don Bosco/Maria Montessori) per renderla ancora più familiare a chi vive in zona.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1013,
+   "token_out": 196,
+   "usd": 0.00149,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara e rispetto di tempi e rubrica.",
+   "Ottimo ritmo visivo con illustrazioni pertinenti per i dettagli dell'aula e della caserma.",
+   "Nessun difetto riscontrato: aggancio immediato sul quartiere e finale con domanda ben calibrato."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4419,
+   "token_out": 138,
+   "usd": 0.00383,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:23"
+}

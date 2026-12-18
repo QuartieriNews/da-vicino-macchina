@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-garbatella-01-una-vita-violenta",
+ "rubrica": "scritto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-garbatella-01-una-vita-violenta-1080p.mp4",
+ "titolo": "scritto qui garbatella 01 una vita violenta",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Il legame con il quartiere è vivissimo e preciso: Tommaso e Irene a Garbatella tra il capolinea del tram e piazza Santa Eurosia.",
+   "Rende perfettamente lo spirito della rubrica rivelando titolo e autore ('Una vita violenta' di Pasolini) solo alla fine.",
+   "Dettagli storici e locali molto riconoscibili ('cinema dei preti', 'capolinea del tram') che coinvolgono chi conosce la zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Nomina esplicitamente la piazza o la parrocchia (piazza Santa Eurosia o Sant'Eurosia) per rendere il punto ancora più immediatamente riconoscibile prima dello svelamento del libro.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 990,
+   "token_out": 242,
+   "usd": 0.00165,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura perfetta per la rubrica 'Scritto qui', con aggancio immediato sul quartiere nei primi 2 secondi.",
+   "Ottimo ritmo narrativo ed elegante svelamento del libro e dell'autore a fine reel.",
+   "Nessun difetto grave o lieve rilevato: rispetto perfetto dei tempi e ottima leggibilità visiva."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4601,
+   "token_out": 149,
+   "usd": 0.00401,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:06"
+}

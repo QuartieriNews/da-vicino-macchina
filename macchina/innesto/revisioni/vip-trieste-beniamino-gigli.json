@@ -1,0 +1,77 @@
+{
+ "id": "vip-trieste-beniamino-gigli",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-beniamino-gigli.mp4",
+ "titolo": "vip trieste beniamino gigli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere c'è ed è preciso (la casa in via Serchio dove è morto), ma funge solo da cornice iniziale e finale.",
+   "Il corpo del video è un riassunto enciclopedico e generico della carriera di Beniamino Gigli senza aneddoti ambientati nel quartiere.",
+   "Manca del tutto una domanda finale per coinvolgere il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale di ingaggio per gli abitanti del quartiere (es. 'Sapevate che abitava proprio qui?' o se qualcuno ricorda la villa/targa).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare parte della trafila biografica (debutto a Rovigo, Scala) per raccontare qualcosa della sua vita quotidiana a via Serchio/Quartiere Trieste.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1091,
+   "token_out": 294,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. -1 difetto grave: nei primi 2 secondi la voce e la scritta dicono solo 'Quartiere Trieste' invece di 'quartieri Trieste e Salario'.",
+   "-0.5 difetto lieve: chiusura senza domanda finale né invito all'interazione a 47-50 s.",
+   "-0.5 difetto lieve: sequenza di cartelli di solo testo su sfondo rosso prolungata per oltre 8 secondi complessivi (34-43 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 01 s la voce e la prima scritta dicono solo 'Quartiere Trieste': correggere obbligatoriamente in 'quartieri Trieste e Salario'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 47-50 s manca la domanda finale prevista dalla rubrica: inserire una chiusura con domanda detta e scritta (es. 'Lo sapevate che abitava qui?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 34 s e 43 s sostituire la lunga serie di scritte su sfondo tenda rossa con immagini d'archivio di Gigli al cinema o al Metropolitan.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5757,
+   "token_out": 386,
+   "usd": 0.00577,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:59"
+}

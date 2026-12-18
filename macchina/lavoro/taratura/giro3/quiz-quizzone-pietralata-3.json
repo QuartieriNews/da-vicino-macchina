@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sulla Congiura dei Pazzi contro i Medici è pura storia generale da scuola media, non un quiz di quartiere.",
+   "Il legame con la zona è puramente toponomastico: si cita il casale solo come pretesto per fare una domanda su Firenze.",
+   "Manca una vera ricompensa locale o un dettaglio curioso sulla tenuta e sui resti del casale oggi visibili a Casal de' Pazzi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sposta il fuoco del quiz dal fatto storico fiorentino al casale romano: chiedi che fine ha fatto o cosa resta oggi della tenuta dei Pazzi nel quartiere, tenendo la congiura solo come contesto iniziale rapido.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1219,
+   "token_out": 238,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.5,
+  "g": "Medio",
+  "m": "Capovolgere: «Da chi prende il nome Casal de' Pazzi?»",
+  "p": "Il fatto locale (il casale dei Pazzi) è nella premessa; la domanda è storia di Firenze",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-pietralata-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: la domanda con le opzioni arriva solo a 26 secondi (ben oltre il limite dei 12 secondi).",
+   "Togli mezzo punto: cartello di solo testo su sfondo scuro prolungato da 16s a 26s (oltre 3 secondi senza immagini).",
+   "Struttura del quiz chiara, aggancio immediato sul quartiere e ottima integrazione grafica dell'epoca."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06-15s accorciare la sigla e la rotazione della ruota per far comparire la domanda e le opzioni entro i primi 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16-26s inserire un'immagine di contesto storico o del casale anziché lasciare un cartello di solo testo per 10 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5799,
+   "token_out": 303,
+   "usd": 0.00549,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

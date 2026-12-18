@@ -1,0 +1,57 @@
+{
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il fatto sull'origine del nome da 'garbata ostella' è risaputo da chiunque viva a Roma.",
+   "La lista dei colori degli Alberghi Suburbani è errata nei fatti: sono Rosso, Bianco, Giallo e Terzo (manca l'Arancione/Neutro, non esiste l'albergo 'beige').",
+   "La bugia sulle 'Sgarbatelle' è debole e sembra costruita a tavolino con un gioco di parole poco verosimile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggi la menzione degli Alberghi Suburbani: i quattro alberghi storici sono Rosso, Bianco, Giallo e Terzo (o Arancione), il beige non è una denominazione storica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituisci l'aneddoto risaputo dell'ostessa garbata con un dettaglio più sorprendente e meno banale sulla nascita del quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1069,
+   "token_out": 311,
+   "usd": 0.00197,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura e ritmo perfetti, durata nei tempi previsti (49 s).",
+   "Nessun difetto grave o lieve rilevato: schermo ben riempito, aggancio immediato, countdown chiaro e chiusura completa con invito al commento.",
+   "Formato quiz eseguito con ottima leggibilità e fedeltà alle linee guida."
+  ],
+  "modifiche": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5322,
+   "token_out": 140,
+   "usd": 0.00452,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere",
+  "p": "L'ostessa «garbata», gli Alberghi, le «Sgarbatelle»",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-garbatella-2",
+ "avvisi_codice": []
+}

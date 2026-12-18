@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti coprono bene la zona del VI Municipio e sono molto radicati nel territorio.",
+   "La bugia sulla lupa a Gabii è un po' facile da smascherare per cultura generale romana (la lupa è sul Tevere/Palatino per chiunque).",
+   "La correzione su Romolo e Remo mandati a studiare il greco a Gabii è ottima e riscatta la debolezza del quiz."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la bugia meno banale evitando l'allattamento della lupa (noto a tutti) e puntando invece su un dettaglio più sottile legato a Gabii e alle origini di Roma.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1129,
+   "token_out": 230,
+   "usd": 0.00171,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto per difetto grave: a 00:05-00:28 le carte e a 00:29-00:49 il tabellone lasciano la metà inferiore dello schermo completamente vuota e marrone.",
+   "Ottimo rispetto della struttura della rubrica, con aggancio rapido, ritmo calibrato e chiusura perfetta col «Ci sei cascato?»."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 00:05 a 00:28 ingrandire le schede o centrarle verticalmente per non lasciare vuota tutta la parte inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:29 a 00:49 riposizionare o allargare il riepilogo a tre voci per occupare meglio l'altezza del formato verticale.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6049,
+   "token_out": 299,
+   "usd": 0.00566,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere; animare il finale",
+  "p": "Cambellotti, la lupa a Gabii, la Borghesiana",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-torre-angela-3",
+ "avvisi_codice": []
+}

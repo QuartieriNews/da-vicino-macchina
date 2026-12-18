@@ -1,0 +1,73 @@
+{
+ "id": "dipinto-qui-trieste-salario-tempio-di-esculapio",
+ "rubrica": "dipinto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-trieste-salario-tempio-di-esculapio.mp4",
+ "titolo": "dipinto qui trieste salario tempio di esculapio",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il Tempio di Esculapio si trova all'interno di Villa Borghese (Pinciano), non appartiene al territorio coperto da Trieste-Salario.",
+   "Manca completamente l'indicazione del pittore scelto, rendendo impossibile valutare l'adattamento visivo e stilistico.",
+   "Senza didascalia, cartellino o testo, l'elemento di gioco e di ricompensa per il quartiere e chi guarda e totalmente assente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il soggetto con un monumento o scorcio d'acqua/verde realmente compreso nel quartiere Trieste-Salario, come il laghetto di Villa Ada o la Casina delle Civette a Villa Torlonia.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire il cartellino completo (nome del luogo corretto, autore di riferimento e anno d'ispirazione) per rendere funzionante il quiz.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Tempio di Esculapio si trova a Villa Borghese, nel quartiere Pinciano, e non nel territorio Trieste-Salario."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 857,
+   "token_out": 354,
+   "usd": 0.00197,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): nei primi secondi l'intestazione riporta solo «DIPINTO QUI · TRIESTE» violando la regola del nome per esteso «quartieri Trieste e Salario».",
+   "La transizione e composizione del quadro alla maniera di Hokusai è fluida e ben ritmata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere l'etichetta in alto da «TRIESTE» a «TRIESTE-SALARIO» (o «quartieri Trieste e Salario») per rispettare la regola dei nomi fin dal primo secondo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 238,
+   "usd": 0.00323,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il Tempio di Esculapio si trova a Villa Borghese, nel quartiere Pinciano, e non nel territorio Trieste-Salario."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:33"
+}

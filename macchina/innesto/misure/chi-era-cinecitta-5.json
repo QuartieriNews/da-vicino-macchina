@@ -1,0 +1,151 @@
+{
+ "durata_s": 60.46,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Cinecità c'è la via di un console che deve nome a un uccello, è via Marco Valerio Corvo, ma chi era? Siamo nel 349 avanti Cristo, Roma combatte contro i Galli e un guerriero gigantesso osfide ai Romani a Duelo. Si fa avanti un giovane tribuno militare, Marco Valerio. La tradizione racconta che bince con l'aiuto di un Corvo, da quel giorno lo chiamano Corvo. L'anno dopo, a soli 23 anni, è letto console, sarà console 6 volte e 2 volte dittatore e vincere anche i sammiti in campania. A Augusto, secco l'idopo, mitte la sua statua nel proprio atrio insieme a quelli degli eroi di Roma. E Valerio si litire in campagna e muore coltivando la sua terra, a 100 anni. E tu, in via Marco Valerio Corvo, li hai mai visti Corvo.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.0,
+    "t": "A Cinecità c'è la via di un console che deve nome a un uccello, è via Marco Valerio Corvo, ma chi era?"
+   },
+   {
+    "da": 9.0,
+    "a": 18.0,
+    "t": "Siamo nel 349 avanti Cristo, Roma combatte contro i Galli e un guerriero gigantesso osfide ai Romani a Duelo."
+   },
+   {
+    "da": 18.0,
+    "a": 22.0,
+    "t": "Si fa avanti un giovane tribuno militare, Marco Valerio."
+   },
+   {
+    "da": 22.0,
+    "a": 28.0,
+    "t": "La tradizione racconta che bince con l'aiuto di un Corvo, da quel giorno lo chiamano Corvo."
+   },
+   {
+    "da": 29.0,
+    "a": 40.0,
+    "t": "L'anno dopo, a soli 23 anni, è letto console, sarà console 6 volte e 2 volte dittatore e vincere anche i sammiti in campania."
+   },
+   {
+    "da": 40.0,
+    "a": 46.0,
+    "t": "A Augusto, secco l'idopo, mitte la sua statua nel proprio atrio insieme a quelli degli eroi di Roma."
+   },
+   {
+    "da": 46.0,
+    "a": 53.0,
+    "t": "E Valerio si litire in campagna e muore coltivando la sua terra, a 100 anni."
+   },
+   {
+    "da": 53.0,
+    "a": 58.0,
+    "t": "E tu, in via Marco Valerio Corvo, li hai mai visti Corvo."
+   }
+  ],
+  "fine_voce_s": 58.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    13.0,
+    32.29999923706055,
+    9.699999809265137
+   ],
+   [
+    12.300000190734863,
+    25.5,
+    8.600000381469727
+   ],
+   [
+    17.899999618530273,
+    36.70000076293945,
+    13.199999809265137
+   ],
+   [
+    18.899999618530273,
+    23.899999618530273,
+    16.600000381469727
+   ],
+   [
+    17.700000762939453,
+    21.100000381469727,
+    19.5
+   ],
+   [
+    21.100000381469727,
+    25.200000762939453,
+    20.200000762939453
+   ],
+   [
+    22.200000762939453,
+    22.799999237060547,
+    20.700000762939453
+   ],
+   [
+    18.899999618530273,
+    21.399999618530273,
+    19.0
+   ],
+   [
+    24.899999618530273,
+    27.899999618530273,
+    19.700000762939453
+   ],
+   [
+    23.799999237060547,
+    22.799999237060547,
+    19.700000762939453
+   ],
+   [
+    21.799999237060547,
+    29.0,
+    17.0
+   ],
+   [
+    23.600000381469727,
+    40.29999923706055,
+    21.100000381469727
+   ],
+   [
+    19.700000762939453,
+    21.399999618530273,
+    15.199999809265137
+   ],
+   [
+    20.0,
+    21.700000762939453,
+    21.200000762939453
+   ],
+   [
+    17.700000762939453,
+    26.399999618530273,
+    6.400000095367432
+   ],
+   [
+    14.600000381469727,
+    32.5,
+    16.799999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cinecitta-5"
+}

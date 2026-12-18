@@ -1,0 +1,58 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti coprono bene la zona del VI Municipio e sono molto radicati nel territorio.",
+   "La bugia sulla lupa a Gabii è un po' facile da smascherare per cultura generale romana (la lupa è sul Tevere/Palatino per chiunque).",
+   "La correzione su Romolo e Remo mandati a studiare il greco a Gabii è ottima e riscatta la debolezza del quiz."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la bugia meno banale evitando l'allattamento della lupa (noto a tutti) e puntando invece su un dettaglio più sottile legato a Gabii e alle origini di Roma.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1129,
+   "token_out": 230,
+   "usd": 0.00171,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere; animare il finale",
+  "p": "Cambellotti, la lupa a Gabii, la Borghesiana",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-torre-angela-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: terzo inferiore dello schermo vuoto per oltre il 60% del video (carte e schermata finale posizionate troppo in alto).",
+   "Ritmo e tempi perfetti: aggancio immediato, carte chiare, verdetto con spiegazione e ottima chiusura con call to action.",
+   "Audio ben bilanciato e grafiche coerenti con lo stile della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:05 a 0:54 riorganizzare il layout verticale ingrandendo le card o centrandole meglio per riempire il terzo inferiore dello schermo che resta vuoto a lungo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6091,
+   "token_out": 236,
+   "usd": 0.00545,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

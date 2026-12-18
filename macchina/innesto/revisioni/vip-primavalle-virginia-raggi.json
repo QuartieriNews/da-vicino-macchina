@@ -1,0 +1,83 @@
+{
+ "id": "vip-primavalle-virginia-raggi",
+ "rubrica": "vip-del-quartiere",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/primavalle/vip-primavalle-virginia-raggi.mp4",
+ "titolo": "vip primavalle virginia raggi",
+ "contenuto": {
+  "voto": 4.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola sui politici in carica: Virginia Raggi è attualmente consigliera comunale a Roma.",
+   "Manca completamente la domanda finale per ingaggiare il pubblico.",
+   "La narrazione si concentra su un riassunto biografico noto invece di svelare aneddoti di quartiere sorprendenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente il soggetto: Virginia Raggi è attualmente consigliera capitolina in carica e la linea editoriale esclude politici in carica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti gli utenti a commentare con i loro ricordi o opinioni sul quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Virginia Raggi è consigliera comunale in carica a Roma (eletta nel 2021), quindi il contenuto viola la regola tassativa sui politici in carica."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1076,
+   "token_out": 296,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi non si cita né Primavalle né Ottavia.",
+   "Togli 1 punto: troppi cartelli grafici/testuali (15-33 s, 38-42 s) al posto dei luoghi reali della storia.",
+   "Togli 0.5 punti per chiusura senza domanda o invito a rispondere e 0.5 punti per cartelli di solo testo prolungati (da 22 a 33 s). Totale: 5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 inserire subito a schermo e nella voce il riferimento al territorio/quartiere per agganciare lo spettatore.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 45-47 s aggiungere una domanda finale rivolta al pubblico (detta e scritta) invece di chiudere bruscamente con la frase troncata.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 15 s e 33 s sostituire la sequenza di elenchi e percentuali su sfondo beige con immagini o riprese di luoghi reali legati alla storia.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5482,
+   "token_out": 386,
+   "usd": 0.00556,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Virginia Raggi è consigliera comunale in carica a Roma (eletta nel 2021), quindi il contenuto viola la regola tassativa sui politici in carica."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:53"
+}

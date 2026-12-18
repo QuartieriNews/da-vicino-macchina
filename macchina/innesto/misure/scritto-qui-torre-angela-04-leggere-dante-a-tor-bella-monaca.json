@@ -1,0 +1,141 @@
+{
+ "durata_s": 40.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Torbe la monaca. In fondo, una strada c'è una scuola media. Interza molti sono ripetenti. Un giorno il professore ha un'idea, leggere in classe la divina con media. Qualche collega lo critica, qui le priorità sono altre, lui ci prova lo stesso. Poi arrivano Paolo e Francesca e la classe si accende, ma che carini di conoi ragazzi? Finduvi li porterà ad dante. Questa storia in un libro, leggere dante atturbe la monaca, di ingliano sbaraglia, e tu atturbe la monaca. Quale verso sa gli ancora memoria?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.3,
+    "t": "Torbe la monaca. In fondo, una strada c'è una scuola media. Interza molti sono ripetenti."
+   },
+   {
+    "da": 7.3,
+    "a": 14.3,
+    "t": "Un giorno il professore ha un'idea, leggere in classe la divina con media. Qualche collega lo critica,"
+   },
+   {
+    "da": 14.3,
+    "a": 23.3,
+    "t": "qui le priorità sono altre, lui ci prova lo stesso. Poi arrivano Paolo e Francesca e la classe si accende,"
+   },
+   {
+    "da": 23.3,
+    "a": 30.3,
+    "t": "ma che carini di conoi ragazzi? Finduvi li porterà ad dante. Questa storia in un libro,"
+   },
+   {
+    "da": 30.3,
+    "a": 38.3,
+    "t": "leggere dante atturbe la monaca, di ingliano sbaraglia, e tu atturbe la monaca. Quale verso sa"
+   },
+   {
+    "da": 38.3,
+    "a": 39.3,
+    "t": "gli ancora memoria?"
+   }
+  ],
+  "fine_voce_s": 39.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.100000381469727,
+    22.799999237060547,
+    21.100000381469727
+   ],
+   [
+    10.699999809265137,
+    32.0,
+    21.100000381469727
+   ],
+   [
+    11.800000190734863,
+    40.20000076293945,
+    14.699999809265137
+   ],
+   [
+    12.899999618530273,
+    42.599998474121094,
+    13.800000190734863
+   ],
+   [
+    23.5,
+    47.0,
+    12.800000190734863
+   ],
+   [
+    15.399999618530273,
+    39.0,
+    11.600000381469727
+   ],
+   [
+    14.899999618530273,
+    32.099998474121094,
+    11.899999618530273
+   ],
+   [
+    17.100000381469727,
+    29.600000381469727,
+    15.100000381469727
+   ],
+   [
+    16.799999237060547,
+    26.399999618530273,
+    14.199999809265137
+   ],
+   [
+    15.800000190734863,
+    28.0,
+    14.899999618530273
+   ],
+   [
+    12.0,
+    22.100000381469727,
+    4.5
+   ],
+   [
+    11.699999809265137,
+    23.299999237060547,
+    21.299999237060547
+   ],
+   [
+    11.399999618530273,
+    27.5,
+    21.5
+   ],
+   [
+    11.399999618530273,
+    24.799999237060547,
+    21.100000381469727
+   ],
+   [
+    22.600000381469727,
+    31.0,
+    11.899999618530273
+   ],
+   [
+    22.600000381469727,
+    31.100000381469727,
+    12.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-torre-angela-04-leggere-dante-a-tor-bella-monaca"
+}

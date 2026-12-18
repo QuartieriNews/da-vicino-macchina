@@ -1,0 +1,296 @@
+{
+ "slug": "garbatella_3",
+ "account": "Garbatella",
+ "color": "#B04E37",
+ "mun": "VIII",
+ "street": {
+  "kind": "Via",
+  "name": "di Sant'Adautto"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "Tra la Garbatella e San Paolo c'è la via di un santo di cui nessuno conosce il nome. È via di Sant'Adautto. Ma chi era? Una leggenda del settimo secolo racconta che, mentre il prete Felice viene ucciso, uno sconosciuto esce dalla folla e chiede di morire con lui. Di quell'uomo nessuno sa il nome: lo chiamano Adautto, dal latino adauctus, l'aggiunto. Ma un carme più antico, di papa Damaso, dice che erano fratelli, e preti tutti e due. Li seppelliscono insieme, qui vicino, nelle catacombe di Commodilla, che prendono il nome da una donna che forse donò il terreno. Nella cripta dei due santi, qualcuno graffia sul muro un avviso per i preti: non dicere ille secrita a bboce, non dire le preghiere segrete ad alta voce. È una delle più antiche scritte in volgare che conosciamo, l'antenato dell'italiano. L'ingresso delle catacombe è nel parco di Commodilla, alla Garbatella. E tu, ci sei mai stato?",
+ "voice": "/home/claude/davicino/work/garbatella_3/voice.wav",
+ "words": "/home/claude/davicino/work/garbatella_3/words.json",
+ "music": "/home/claude/davicino/music/antica_4.mp3",
+ "image_credits": "Immagini: Carlo Innocenzo Carlone; mappa © OpenStreetMap; Carlo Carlone, 1759; Wolfgang Moroder (CC BY-SA 4.0); Cromolitografia dell'Ottocento (CC0); Affresco del IV secolo.",
+ "sfx": [
+  {
+   "file": "/home/claude/davicino/data/sfx/quill.wav",
+   "cue": [
+    "graffia",
+    1
+   ],
+   "gain_db": -14,
+   "offset": 0.0
+  }
+ ],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "credit": "Carlo Innocenzo Carlone · pubblico dominio",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.25,
+  "zone": "Garbatella",
+  "text": [
+   "Un santo di cui",
+   "nessuno conosce il nome"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-garbatella-carlo-innocenzo-carlone-the-glorification-of-st-felix-and-st.jpg"
+ },
+ "subs_from": [
+  "È",
+  2
+ ],
+ "fonti": "Adautto, l'«aggiunto», di cui non si conosceva il nome, unito al martirio di Felice; nome dalla fondatrice o donatrice del terreno; graffito in volgare nella cripta di Felice e Adautto, la più antica attestazione di uno scritto in volgare, «non dicere ille secrita a bboce»: voce Catacombe di Commodilla (data/wiki/commodilla.json). Ingresso nel Parco di Commodilla: voce Garbatella (data/wiki/garbatella.json).",
+ "opening": {
+  "credit": "Carlo Innocenzo Carlone · pubblico dominio",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.25,
+  "zone": "Garbatella",
+  "text": [
+   "Un santo di cui",
+   "nessuno conosce il nome"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-garbatella-carlo-innocenzo-carlone-the-glorification-of-st-felix-and-st.jpg"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    2
+   ],
+   "file": "/home/claude/davicino/data/maps/garbatella_3.png",
+   "zone": "tra Garbatella e San Paolo · Municipio VIII",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Una",
+    1
+   ],
+   "chip": {
+    "text": "Il martirio di Felice e Adautto (Carlo Carlone)",
+    "cue": [
+     "Felice",
+     1
+    ]
+   },
+   "credit": "Carlo Carlone, 1759 · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-garbatella-martyrium-der-hl-felix-und-adauctus-carlo-carloni-wallraf-ri.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "uno",
+    1
+   ],
+   "chip": {
+    "text": "Il martirio, su un altare di San Felice del Benaco",
+    "cue": [
+     "sconosciuto",
+     1
+    ]
+   },
+   "credit": "Foto Wolfgang Moroder · CC BY-SA 4.0",
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-garbatella-parrocchiale-san-felice-del-benaco-paliotto.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Di",
+    5
+   ],
+   "chip": {
+    "text": "Felice e Adautto, nella pala del Romanino",
+    "cue": [
+     "nome:",
+     2
+    ]
+   },
+   "credit": "Foto Wolfgang Moroder · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-garbatella-parrocchiale-san-felice-del-benaco-pala-del-romanino.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "adauctus,",
+    1
+   ],
+   "big": "ADAUCTUS",
+   "small": [
+    "«l'aggiunto»"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Ma",
+    2
+   ],
+   "credit": "Cromolitografia dell'Ottocento · CC0",
+   "namecard": {
+    "title": "Papa Damaso",
+    "sub": "in una cromolitografia dell'Ottocento",
+    "cue": [
+     "Damaso,",
+     1
+    ]
+   },
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-garbatella-damasus-i-damaso-i-santo-e-papa.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "dice",
+    1
+   ],
+   "big": "FRATELLI",
+   "small": [
+    "e preti tutti e due"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "due.",
+    1
+   ],
+   "chip": {
+    "text": "Le catacombe di Commodilla, qui vicino",
+    "cue": [
+     "Commodilla,",
+     1
+    ]
+   },
+   "file": "/home/claude/davicino/data/maps/garbatella_3_cat.png",
+   "credit": "© OpenStreetMap",
+   "zoom": [
+    1.1,
+    1.18
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Nella",
+    1
+   ],
+   "chip": {
+    "text": "La gloria dei due martiri, affresco di Carlone",
+    "cue": [
+     "cripta",
+     1
+    ]
+   },
+   "credit": "Foto Wolfgang Moroder · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-garbatella-parrocchiale-san-felice-del-benaco-la-gloria-dei-martiri.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "non",
+    1
+   ],
+   "big": "NON DICERE",
+   "small": [
+    "ille secrita a bboce"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "bboce,",
+    1
+   ],
+   "chip": {
+    "text": "Nella catacomba di Commodilla: un affresco del IV secolo",
+    "cue": [
+     "voce.",
+     1
+    ]
+   },
+   "credit": "Affresco del IV secolo · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-garbatella-agnello-che-benedice-i-pani-meta-del-iv-secolo-affresco-40x2.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "in",
+    1
+   ],
+   "big": "IN VOLGARE",
+   "small": [
+    "la più antica scritta",
+    "che conosciamo"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "L'ingresso",
+    1
+   ],
+   "chip": {
+    "text": "L'ingresso, nel parco di Commodilla",
+    "cue": [
+     "Garbatella.",
+     2
+    ]
+   },
+   "file": "/home/claude/davicino/data/maps/garbatella_3_cat.png",
+   "credit": "© OpenStreetMap",
+   "zoom": [
+    1.3,
+    1.4
+   ],
+   "from": [
+    0.45,
+    0.5
+   ],
+   "to": [
+    0.45,
+    0.52
+   ]
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   8
+  ],
+  "question": [
+   "Sei mai stato",
+   "nel parco di Commodilla?"
+  ],
+  "q_cue": [
+   "E",
+   8
+  ],
+  "file": "/home/claude/davicino/data/maps/garbatella_3.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

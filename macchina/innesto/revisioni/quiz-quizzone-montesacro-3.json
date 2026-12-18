@@ -1,0 +1,72 @@
+{
+ "id": "quiz-quizzone-montesacro-3",
+ "rubrica": "il-quizzone",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-b/quiz-quizzone-montesacro-3.mp4",
+ "titolo": "In piazza Sempione apre la chiesa dei Santi Angeli Custodi. Il nome ricorda una chiesa che stava per essere demolita. Dove si trovava?",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Piazza Sempione e i Santi Angeli Custodi sono un punto di riferimento visivo quotidiano per chiunque frequenti Montesacro.",
+   "Il collegamento storico con l'allargamento di via del Tritone e il trasferimento del titolo è una curiosità affascinante e poco nota.",
+   "La domanda verte su una via del centro di Roma anziché su un dettaglio locale, ma la spiegazione su Giovannoni e Città Giardino riscatta il legame territoriale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere i refusi della trascrizione/lettura (Gustavo Giovannoni, non Giovannone; Città Giardino; allargata).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Nel raddoppio, specificare quale Papa (Pio XI) ha donato i fondi, per rendere la sfida nei commenti più precisa e stimolante.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1261,
+   "token_out": 305,
+   "usd": 0.00209,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. A 16 s la domanda arriva in ritardo (dopo i 12 secondi previsti): toglie 1 punto grave.",
+   "A 15-36 s c'è una schermata di solo testo/tabellone senza immagine per oltre 20 secondi: toglie mezzo punto lieve.",
+   "Struttura del quiz, grafica vintage e audio ben ritmati nel complesso."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06-15 s accorciare la sigla e il giro della ruota per far comparire la domanda entro i 12 secondi dall'inizio",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 15-26 s inserire un'immagine di supporto o d'epoca durante la lettura del testo della domanda invece di tenere solo il tabellone scuro",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6242,
+   "token_out": 299,
+   "usd": 0.0058,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:30"
+}

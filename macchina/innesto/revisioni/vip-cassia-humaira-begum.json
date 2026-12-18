@@ -1,0 +1,79 @@
+{
+ "id": "vip-cassia-humaira-begum",
+ "rubrica": "vip-del-quartiere",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/cassia/vip-cassia-humaira-begum.mp4",
+ "titolo": "vip cassia humaira begum",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Personaggio storico affascinante e poco noto con un legame solido e lungo con la zona (esilio all'Olgiata)",
+   "Manca del tutto la domanda finale per ingaggiare il pubblico, richiesta dal format",
+   "La narrazione si concentra molto sulle vicende afghane e poco sulla vita quotidiana vissuta qui durante i 29 anni di esilio"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale che inviti a commentare (es. 'Sapevate che all'Olgiata ha vissuto l'ultima regina afghana?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un aneddoto o un dettaglio sulla loro vita quotidiana a Roma nord durante il lunghissimo esilio all'Olgiata",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1098,
+   "token_out": 284,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non viene detto né scritto «quartiere Cassia» (regola specifica dell'account violata).",
+   "Togli 0,5 punti per difetto lieve: a 41-45 s c'è un cartello di solo testo che resta per circa 4 secondi.",
+   "La domanda finale («Qualcuno se la ricorda all'Olgiata?») compare solo come scritta e non viene pronunciata a voce dallo speaker."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce nominando esplicitamente «quartiere Cassia» anziché solo «via Cassia».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51 s far pronunciare alla voce la domanda finale («Qualcuno se la ricorda all'Olgiata?»), che ora appare soltanto scritta.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 41-45 s accorciare o sostituire il cartello di solo testo (colpo di stato/esilio) con immagini d'archivio storiche per non superare i 3 secondi di testo statico.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6118,
+   "token_out": 401,
+   "usd": 0.00609,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Olgiata via Cassia. Qui in una villa modesta vive per 29 anni in esilio una regi…»): va detto «quartiere Cassia»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Olgiata via Cassia. Qui in una villa modesta vive per 29 anni in esilio una regi…»): va detto «quartiere Cassia»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:21"
+}

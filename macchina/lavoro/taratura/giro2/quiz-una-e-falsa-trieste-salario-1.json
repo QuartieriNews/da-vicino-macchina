@@ -1,0 +1,58 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Fatti molto radicati nel quartiere (Villa Ada e Catacombe di Priscilla).",
+   "La bugia sul nome della regina è credibile perché Villa Ada fu effettivamente residenza reale dei Savoia.",
+   "Il finale è troncato e sbrigativo: manca una chiusa degna sul terzo fatto (la Madonna di Priscilla) e sulla spiegazione storica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una frase di chiusura che confermi anche il fatto 3 (la Madonna di Priscilla del III secolo) invece di interrompere bruscamente dopo la spiegazione del punto due.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1061,
+   "token_out": 211,
+   "usd": 0.00159,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, ottima leggibilità delle carte e aggancio immediato nei primi 2 secondi.",
+   "-1 per difetto grave: a 29-38 s la spiegazione della bugia (Ada moglie del conte Telfener) non mostra un'immagine dedicata di Ada o del conte, lasciando il riquadro minuscolo della carta 1.",
+   "Nessuna immagine ferma oltre 8 secondi e buona call to action finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 30-35 s durante la spiegazione della bugia ingrandire o mostrare un'immagine a schermo pieno del conte Telfener o della villa per valorizzare il verdetto visivo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5043,
+   "token_out": 240,
+   "usd": 0.00468,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere così",
+  "p": "Mussolini arrestato a Villa Ada, il nome della villa, la Madonna di Priscilla",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-trieste-salario-1",
+ "avvisi_codice": []
+}

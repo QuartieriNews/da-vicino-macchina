@@ -1,0 +1,24 @@
+{
+ "modello": "gemini-3.1-flash-tts-preview",
+ "voce": "Vindemiatrix",
+ "secondi": 32.41,
+ "uso": {
+  "promptTokenCount": 235,
+  "candidatesTokenCount": 819,
+  "totalTokenCount": 1054,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 235
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "AUDIO",
+    "tokenCount": 819
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "ora": "2026-11-23 22:50"
+}

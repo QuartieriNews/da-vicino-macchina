@@ -1,0 +1,79 @@
+{
+ "id": "vip-marconi-andrea-riccardi",
+ "rubrica": "vip-del-quartiere",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/marconi/vip-marconi-andrea-riccardi.mp4",
+ "titolo": "vip marconi andrea riccardi",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non rispetta il criterio fondamentale della rubrica: Andrea Riccardi non è nato, cresciuto né ha mai vissuto a Marconi, ci andava solo a fare volontariato",
+   "La narrazione si sposta subito su Trastevere, il Mozambico e la sua carriera politica, allontanandosi dal quartiere",
+   "La domanda finale riguarda le baracche storiche e non stimola una conversazione sul personaggio VIP"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare soggetto per la rubrica VIP: scegliere una figura che abbia davvero abitato, vissuto o sia cresciuta a Marconi/Portuense/Pian Due Torri, non un volontario esterno di passaggio",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Se si vuole mantenere la storia, spostarla dalla rubrica 'VIP' a una puntata sulla memoria storica del quartiere (le baracche del Tevere e la scuola popolare di Sant'Egidio)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Andrea Riccardi non ha mai vissuto a Ponte Marconi: la sua presenza era legata alle visite e al doposcuola tra i baraccati, non alla residenza."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1098,
+   "token_out": 360,
+   "usd": 0.00217,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Nei primi 2 secondi a voce e a schermo compare solo 'Ponte Marconi' e non 'quartiere Marconi', violando la regola specifica dell'account (-1).",
+   "Ci sono diversi cartelli di solo testo (a 6 s, 10 s, 28 s, 43 s) che tolgono spazio alle immagini reali dei luoghi (-0.5).",
+   "Ritmo ben cadenzato e chiusura corretta con domanda nei tempi previsti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta e la prima frase: va detto e scritto 'quartiere Marconi' e non solo 'Ponte Marconi'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:10 e a 00:43 sostituire i cartelli di solo testo con immagini o filmati storici/documentali del periodo o del personaggio",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6117,
+   "token_out": 312,
+   "usd": 0.00576,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («fine anni 60, lungo il tevere, vicino al cinodromo di ponte marconi, ci sono le …»): va detto «quartiere Marconi»",
+  "fatto da verificare: Andrea Riccardi non ha mai vissuto a Ponte Marconi: la sua presenza era legata alle visite e al doposcuola tra i baraccati, non alla residenza."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («fine anni 60, lungo il tevere, vicino al cinodromo di ponte marconi, ci sono le …»): va detto «quartiere Marconi»",
+  "fatto da verificare: Andrea Riccardi non ha mai vissuto a Ponte Marconi: la sua presenza era legata alle visite e al doposcuola tra i baraccati, non alla residenza."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:32"
+}

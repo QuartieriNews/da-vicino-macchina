@@ -1,0 +1,168 @@
+{
+ "durata_s": 50.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -0.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Capelli gialli, una canottiera ritagliata, una giacca di secondo mano. Così, da ragazzino, Alessandro Michele usciva di casa nella periferia nord di Roma. Per strada lo insultavano è una volta alla fermata dell'autobus, di bulli lo hanno picchiato. Ma io non sono mai cambiato, racconta. A chi l'auro che collui ha lavorato ricorda che sono cresciuti tutte due avvalmelai. Michele studia all'acca demia di costume e di moda, lavora da fendi, accanto a Carlagerfeld, poi entra in guici. Nel 2015 ne diventa direttore creativo e in una settimana prepara la sua prima sfilata. Il fostile c'è entrico e senza genere rivoluzione al marchio. Nel 2024 passa a Valentino e la moda, per lui, resta questo. Un detonatore di libertà.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 5.3,
+    "t": "Capelli gialli, una canottiera ritagliata, una giacca di secondo mano."
+   },
+   {
+    "da": 5.3,
+    "a": 10.7,
+    "t": "Così, da ragazzino, Alessandro Michele usciva di casa nella periferia nord di Roma."
+   },
+   {
+    "da": 10.7,
+    "a": 16.2,
+    "t": "Per strada lo insultavano è una volta alla fermata dell'autobus, di bulli lo hanno picchiato."
+   },
+   {
+    "da": 16.2,
+    "a": 19.0,
+    "t": "Ma io non sono mai cambiato, racconta."
+   },
+   {
+    "da": 19.0,
+    "a": 24.4,
+    "t": "A chi l'auro che collui ha lavorato ricorda che sono cresciuti tutte due avvalmelai."
+   },
+   {
+    "da": 24.4,
+    "a": 29.8,
+    "t": "Michele studia all'acca demia di costume e di moda, lavora da fendi, accanto a Carlagerfeld,"
+   },
+   {
+    "da": 29.8,
+    "a": 31.3,
+    "t": "poi entra in guici."
+   },
+   {
+    "da": 31.3,
+    "a": 37.2,
+    "t": "Nel 2015 ne diventa direttore creativo e in una settimana prepara la sua prima sfilata."
+   },
+   {
+    "da": 37.2,
+    "a": 41.0,
+    "t": "Il fostile c'è entrico e senza genere rivoluzione al marchio."
+   },
+   {
+    "da": 41.0,
+    "a": 46.2,
+    "t": "Nel 2024 passa a Valentino e la moda, per lui, resta questo."
+   },
+   {
+    "da": 46.2,
+    "a": 48.2,
+    "t": "Un detonatore di libertà."
+   }
+  ],
+  "fine_voce_s": 48.2,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    12.300000190734863,
+    12.800000190734863,
+    7.0
+   ],
+   [
+    4.800000190734863,
+    28.799999237060547,
+    7.0
+   ],
+   [
+    27.700000762939453,
+    33.099998474121094,
+    29.899999618530273
+   ],
+   [
+    7.400000095367432,
+    31.700000762939453,
+    33.29999923706055
+   ],
+   [
+    7.400000095367432,
+    18.799999237060547,
+    11.5
+   ],
+   [
+    4.099999904632568,
+    12.100000381469727,
+    7.900000095367432
+   ],
+   [
+    32.0,
+    39.400001525878906,
+    44.599998474121094
+   ],
+   [
+    31.700000762939453,
+    38.400001525878906,
+    45.0
+   ],
+   [
+    4.5,
+    8.0,
+    11.600000381469727
+   ],
+   [
+    4.400000095367432,
+    15.100000381469727,
+    12.5
+   ],
+   [
+    24.200000762939453,
+    28.0,
+    25.600000381469727
+   ],
+   [
+    23.799999237060547,
+    31.5,
+    25.799999237060547
+   ],
+   [
+    30.399999618530273,
+    26.5,
+    17.100000381469727
+   ],
+   [
+    15.0,
+    29.600000381469727,
+    40.0
+   ],
+   [
+    12.399999618530273,
+    28.100000381469727,
+    38.400001525878906
+   ],
+   [
+    7.800000190734863,
+    27.600000381469727,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio -0.2 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-montesacro-alessandro-michele"
+}

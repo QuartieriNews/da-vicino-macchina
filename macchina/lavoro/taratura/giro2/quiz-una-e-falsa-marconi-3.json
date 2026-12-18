@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti sono tutti strettamente legati al territorio e curiosi per chi ci vive",
+   "La bugia su Santa Passera è ben congegnata ed è divertente e verosimile",
+   "La spiegazione finale liquida con un frettoloso 'non si sa perché' l'origine del nome, che in realtà deriva da una corruzione linguistica nota (Abba Ciro -> Abbas Cirus -> Appasira -> Passera)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Nella correzione finale spiega che 'Passera' nasce dalla storpiatura popolare del nome egiziano Abbas Ciro (San Ciro), invece di dire che 'non si sa bene perché'",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1098,
+   "token_out": 231,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto per difetto grave: a 37-49 s la spiegazione finale della bugia (oltre 11 secondi) non ha un'immagine specifica di Santa Passera a tutto schermo e lascia la tabella ferma.",
+   "Togliamo 0.5 punti per difetto lieve: metà bassa dello schermo vuota all'inizio (0-4 s) e cartello finale di solo testo (50-53 s).",
+   "Ritmo audio buono, hook nei primi 2 secondi rispettato e call to action presente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 37-49 s, durante la spiegazione della bugia su Santa Passera, mostrare a pieno schermo una foto o un'illustrazione della chiesa invece di lasciare la tabella con il testo minuscolo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0-4 s e a 50-53 s, riempire meglio la parte inferiore dello schermo evitando ampi spazi vuoti marroni.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5953,
+   "token_out": 329,
+   "usd": 0.0057,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Santa Passera, la santa mai esistita; la villa dei papi alla Magliana",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-marconi-3",
+ "avvisi_codice": []
+}

@@ -1,0 +1,153 @@
+{
+ "durata_s": 56.72,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Castell di leva, santuario del divino amore. Qui, nel 2020, un parro coriceve una notizia che non si aspetta. È rico feroci, nato nel 1940 a Pizzoli in Abruzzo. Entra inseminario a 11 anni e deprete dal 1965. Per 24 anni, guida la parrocchia di San Frumensio ai pratifiscali. Dal 2009, dirige la carita sdi Roma. Nel 2018 diventa rettore del santuario e nel 2019 anche parroco. Il 25 ottobre 2020, all'Angeloose, Papa Francesco annucia che lo farà cardinale. Un sacerdote corre ad avvisarlo in sagrestia. Ho pensato a uno scherzo, raccontera. È il secondo simplici parro, cuo a ricevere la purra. E il Papa Gli Gi. Il Papa fa tocardinale un parro.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.3,
+    "t": "Castell di leva, santuario del divino amore. Qui, nel 2020, un parro coriceve una notizia che non si aspetta."
+   },
+   {
+    "da": 8.3,
+    "a": 18.3,
+    "t": "È rico feroci, nato nel 1940 a Pizzoli in Abruzzo. Entra inseminario a 11 anni e deprete dal 1965."
+   },
+   {
+    "da": 18.3,
+    "a": 23.3,
+    "t": "Per 24 anni, guida la parrocchia di San Frumensio ai pratifiscali."
+   },
+   {
+    "da": 23.3,
+    "a": 32.3,
+    "t": "Dal 2009, dirige la carita sdi Roma. Nel 2018 diventa rettore del santuario e nel 2019 anche parroco."
+   },
+   {
+    "da": 32.3,
+    "a": 38.3,
+    "t": "Il 25 ottobre 2020, all'Angeloose, Papa Francesco annucia che lo farà cardinale."
+   },
+   {
+    "da": 38.3,
+    "a": 44.3,
+    "t": "Un sacerdote corre ad avvisarlo in sagrestia. Ho pensato a uno scherzo, raccontera."
+   },
+   {
+    "da": 44.3,
+    "a": 48.3,
+    "t": "È il secondo simplici parro, cuo a ricevere la purra."
+   },
+   {
+    "da": 48.3,
+    "a": 52.3,
+    "t": "E il Papa Gli Gi. Il Papa fa tocardinale un parro."
+   }
+  ],
+  "fine_voce_s": 52.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    10.600000381469727,
+    19.600000381469727,
+    25.5
+   ],
+   [
+    4.599999904632568,
+    7.900000095367432,
+    9.800000190734863
+   ],
+   [
+    4.5,
+    16.799999237060547,
+    13.699999809265137
+   ],
+   [
+    25.399999618530273,
+    22.899999618530273,
+    19.299999237060547
+   ],
+   [
+    5.0,
+    12.600000381469727,
+    11.800000190734863
+   ],
+   [
+    5.400000095367432,
+    11.100000381469727,
+    12.899999618530273
+   ],
+   [
+    4.800000190734863,
+    26.799999237060547,
+    11.800000190734863
+   ],
+   [
+    4.900000095367432,
+    16.200000762939453,
+    12.600000381469727
+   ],
+   [
+    9.199999809265137,
+    15.399999618530273,
+    12.199999809265137
+   ],
+   [
+    13.800000190734863,
+    29.200000762939453,
+    49.5
+   ],
+   [
+    12.0,
+    33.20000076293945,
+    45.5
+   ],
+   [
+    8.5,
+    35.79999923706055,
+    30.5
+   ],
+   [
+    4.400000095367432,
+    15.199999809265137,
+    7.199999809265137
+   ],
+   [
+    5.0,
+    21.799999237060547,
+    12.199999809265137
+   ],
+   [
+    4.599999904632568,
+    15.5,
+    10.100000381469727
+   ],
+   [
+    8.199999809265137,
+    23.299999237060547,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-torrino-enrico-feroci"
+}

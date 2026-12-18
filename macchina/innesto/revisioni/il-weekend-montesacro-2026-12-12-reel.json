@@ -1,0 +1,60 @@
+{
+ "id": "il-weekend-montesacro-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/montesacro/reel.mp4",
+ "titolo": "Il weekend a Montesacro: 12-13 dicembre",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Eventi radicati e coerenti con il territorio (Tufello/Val Melaina e Conca d'Oro)",
+   "Buona varietà di generi tra la serata metal e la presentazione su Califano",
+   "Manca l'orario del concerto nel testo della voce"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi l'orario di inizio (21:30) per l'evento al Defrag anche nel parlato",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1233,
+   "token_out": 190,
+   "usd": 0.00164,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca un'immagine o locandina per il secondo evento (Califano alla Sinestetica da 15 s a 25 s, solo testo su sfondo vuoto): -1 punto difetto grave.",
+   "Formato e grafica corretti, hook nei primi 2 secondi perfetto con quartiere e date, chiusura completa: voto finale 7."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 15 s inserire la locandina o una foto della copertina del libro/evento su Franco Califano anziché lasciare solo testo",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3932,
+   "token_out": 221,
+   "usd": 0.00378,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 22:49"
+}

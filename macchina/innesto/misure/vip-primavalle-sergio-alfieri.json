@@ -1,0 +1,176 @@
+{
+ "durata_s": 55.03,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -1.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Policlinico Gemelli, 4 luglio 2021, in saloperatoria Cepapa Francesco. Aoperarlo è un chirurgo romano classe 1966, Sergio Alfieri. Qui al Gemelli ha studiato medicina, laoria nel 1992 con il massimo dei puti. Nel 2018 torne in Aula, dall'altra parte della Cattedra, professore ordinario di chirurgia generale. Il suo maestro Giovanni Batti stato glietto era stato nelle chippe di Francesco Crucitti, il chirurgo di Giovanni Paolo II. Al Gemelli guida la chirurgia digestiva, migliaia di interventi e tecniche mininvasive, la paroscopiche e robotiche. Nel giugno 2023 opera di nuovo il Papa, tre ore di intervento. Da penna sveglio Francesco lo prende in giro. Quando facciamo la terza, e nel 2025 è lui a coordinare l'equip medica nei 38 giorni di ricovro del Papa, fino a ritorno a Santa Marta.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 6.1,
+    "t": "Policlinico Gemelli, 4 luglio 2021, in saloperatoria Cepapa Francesco."
+   },
+   {
+    "da": 6.1,
+    "a": 11.3,
+    "t": "Aoperarlo è un chirurgo romano classe 1966, Sergio Alfieri."
+   },
+   {
+    "da": 11.3,
+    "a": 17.0,
+    "t": "Qui al Gemelli ha studiato medicina, laoria nel 1992 con il massimo dei puti."
+   },
+   {
+    "da": 17.0,
+    "a": 20.4,
+    "t": "Nel 2018 torne in Aula, dall'altra parte della Cattedra,"
+   },
+   {
+    "da": 20.4,
+    "a": 23.0,
+    "t": "professore ordinario di chirurgia generale."
+   },
+   {
+    "da": 23.0,
+    "a": 25.4,
+    "t": "Il suo maestro Giovanni Batti stato glietto"
+   },
+   {
+    "da": 25.4,
+    "a": 29.6,
+    "t": "era stato nelle chippe di Francesco Crucitti, il chirurgo di Giovanni Paolo II."
+   },
+   {
+    "da": 30.0,
+    "a": 33.5,
+    "t": "Al Gemelli guida la chirurgia digestiva, migliaia di interventi"
+   },
+   {
+    "da": 33.5,
+    "a": 37.3,
+    "t": "e tecniche mininvasive, la paroscopiche e robotiche."
+   },
+   {
+    "da": 37.3,
+    "a": 41.6,
+    "t": "Nel giugno 2023 opera di nuovo il Papa, tre ore di intervento."
+   },
+   {
+    "da": 41.6,
+    "a": 43.7,
+    "t": "Da penna sveglio Francesco lo prende in giro."
+   },
+   {
+    "da": 43.7,
+    "a": 48.5,
+    "t": "Quando facciamo la terza, e nel 2025 è lui a coordinare l'equip medica"
+   },
+   {
+    "da": 48.5,
+    "a": 52.6,
+    "t": "nei 38 giorni di ricovro del Papa, fino a ritorno a Santa Marta."
+   }
+  ],
+  "fine_voce_s": 52.6,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    11.399999618530273,
+    41.5,
+    21.799999237060547
+   ],
+   [
+    4.300000190734863,
+    23.100000381469727,
+    7.199999809265137
+   ],
+   [
+    14.300000190734863,
+    22.0,
+    19.600000381469727
+   ],
+   [
+    45.400001525878906,
+    24.399999618530273,
+    28.399999618530273
+   ],
+   [
+    3.799999952316284,
+    12.800000190734863,
+    4.599999904632568
+   ],
+   [
+    3.700000047683716,
+    21.899999618530273,
+    8.5
+   ],
+   [
+    3.9000000953674316,
+    32.70000076293945,
+    8.699999809265137
+   ],
+   [
+    11.899999618530273,
+    12.899999618530273,
+    8.0
+   ],
+   [
+    12.100000381469727,
+    33.599998474121094,
+    9.199999809265137
+   ],
+   [
+    6.400000095367432,
+    15.399999618530273,
+    11.800000190734863
+   ],
+   [
+    6.800000190734863,
+    25.200000762939453,
+    11.5
+   ],
+   [
+    5.800000190734863,
+    20.700000762939453,
+    10.199999809265137
+   ],
+   [
+    4.699999809265137,
+    14.5,
+    9.199999809265137
+   ],
+   [
+    3.9000000953674316,
+    7.099999904632568,
+    7.699999809265137
+   ],
+   [
+    4.0,
+    25.0,
+    6.900000095367432
+   ],
+   [
+    6.400000095367432,
+    24.399999618530273,
+    6.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-primavalle-sergio-alfieri"
+}

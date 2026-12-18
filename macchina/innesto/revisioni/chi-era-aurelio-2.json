@@ -1,0 +1,81 @@
+{
+ "id": "chi-era-aurelio-2",
+ "rubrica": "chi-era",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-13-aurelio/Chi era - Aurelio 2 - Via Maria Malibran.mp4",
+ "titolo": "Aurelio 2 - Via Maria Malibran",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è solo il nome della targa stradale, senza alcuna storia locale o spiegazione del perché si trovi lì.",
+   "È un elenco biografico rapido di date e aneddoti sparsi, invece di concentrarsi su un unico episodio sorprendente ben raccontato.",
+   "La domanda finale è generica e poco coinvolgente per chi vive nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiega perché proprio all'Aurelio/Boccea si trova questa via (es. se fa parte di una lottizzazione o area dedicata a musicisti e cantanti lirici) per ancorare il reel al territorio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riduci il riassunto dell'intera vita e concentrati sull'episodio centrale (la caduta da cavallo e la scelta tragica di continuare a cantare, o il trionfo veneziano) per creare tensione narrativa.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Riformula la domanda finale legandola meglio alla via o alla zona specifica (es. 'Sapevate che questa traversa nascondeva una delle dive più estreme dell'Ottocento?').",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1030,
+   "token_out": 388,
+   "usd": 0.00223,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: la regola dell'account richiede espressamente di chiamare il quartiere «quartiere Aurelio» nella prima scritta e frase, mentre qui è solo «AURELIO» / «All'Aurelio».",
+   "Togli 1 punto per difetto grave: la narrazione si disperde in una biografia cronologica da nascita a morte anziché concentrarsi su un unico episodio forte con sorpresa come previsto dal format.",
+   "Il ritmo e l'apparato grafico-visivo (targa, mappa, ritratti, chiusura con domanda al luogo) sono ben impostati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s correggere prima scritta in «QUARTIERE AURELIO» e audio iniziale in «Nel quartiere Aurelio» per rispettare la regola dei nomi dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 08 a 50 s concentrare il racconto su un unico episodio emblematico (es. la sfida/trionfo veneziano o il canto da tenore) invece di riassumere l'intera biografia per tappe cronologiche.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6259,
+   "token_out": 369,
+   "usd": 0.00608,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di una cantante che cantava per fino i ruoli da tenore. È…»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di una cantante che cantava per fino i ruoli da tenore. È…»): va detto «quartiere Aurelio»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:49"
+}

@@ -1,0 +1,62 @@
+{
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "I fatti veri sui braccianti ravennati e sul dipinto di Raffaello sono molto legati al territorio e interessanti.",
+   "La bugia su Giulio Cesare è debole e troppo facile da smascherare per chiunque abbia minime nozioni di storia romana.",
+   "La correzione della bugia è nozionistica e arcinota a chi abita a Ostia (la fondazione di Anco Marzio)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la bugia più credibile e locale, evitando nozioni scolastiche facili come Cesare contro Anco Marzio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire la spiegazione finale con un aneddoto curioso invece di limitarsi a citare il re Anco Marzio.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1058,
+   "token_out": 268,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere; mettere una foto della bonifica",
+  "p": "I 420 braccianti di Ravenna: storia fondativa",
+  "r": 6.0,
+  "n": "Sotto i braccianti c'è un tramonto generico"
+ },
+ "id": "quiz-una-e-falsa-ostia-1",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per il terzo inferiore dello schermo vuoto per oltre metà video (56%).",
+   "Ottimo ritmo, grafiche delle carte ben leggibili e chiusura con call to action presente.",
+   "Nessuna immagine ferma oltre il limite e tempi di risposta e svelamento ben calibrati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 00:00 a 00:25 riposizionare o ingrandire le carte/scritte per riempire meglio l'inquadratura ed evitare che la parte inferiore rimanga vuota.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "_uso": {
+   "token_in": 5715,
+   "token_out": 205,
+   "usd": 0.00506,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

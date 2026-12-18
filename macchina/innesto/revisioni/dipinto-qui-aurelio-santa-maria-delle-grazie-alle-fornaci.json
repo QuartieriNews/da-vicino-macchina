@@ -1,0 +1,73 @@
+{
+ "id": "dipinto-qui-aurelio-santa-maria-delle-grazie-alle-fornaci",
+ "rubrica": "dipinto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-aurelio-santa-maria-delle-grazie-alle-fornaci.mp4",
+ "titolo": "dipinto qui aurelio santa maria delle grazie alle fornaci",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Santa Maria delle Grazie alle Fornaci si trova a ridosso di San Pietro/Porta Cavalleggeri, ai margini o fuori dal territorio percepito di Aurelio",
+   "Manca l'indicazione del pittore scelto e qualsiasi elemento di narrazione o curiosità locale oltre al nome del luogo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare chiaramente il pittore nello stile del cartellino e aggiungere un dettaglio o aneddoto locale sulla chiesa delle Fornaci nel testo a schermo o in didascalia",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Scegliere per Aurelio un soggetto più centrale e iconico del quartiere (es. Villa Carpegna, Valle Aurelia con le fornaci vere e proprie, piazza Irnerio)",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Santa Maria delle Grazie alle Fornaci si trova al rione Borgo / quartiere Trionfale (Cavalleggeri), al limite estremo e poco rappresentativa dell'Aurelio residenziale (Boccea, Baldo degli Ubaldi, Gregorio VII)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 850,
+   "token_out": 343,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché a 00:00 la prima scritta in alto riporta solo 'Aurelio' invece di 'quartiere Aurelio'.",
+   "Aggiunto mezzo punto per l'ottima resa visiva dello stile a mosaico dorato di Klimt con animazione progressiva ben integrata.",
+   "Formato, ritmo, leggibilità del cartellino e confronto finale 'dipinta o dal vero' pienamente rispettati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 nella prima etichetta in alto correggere 'Aurelio' in 'quartiere Aurelio'",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 236,
+   "usd": 0.00322,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Santa Maria delle Grazie alle Fornaci si trova al rione Borgo / quartiere Trionfale (Cavalleggeri), al limite estremo e poco rappresentativa dell'Aurelio residenziale (Boccea, Baldo degli Ubaldi, Gregorio VII)"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Santa Maria delle Grazie alle Fornaci si trova al rione Borgo / quartiere Trionfale (Cavalleggeri), al limite estremo e poco rappresentativa dell'Aurelio residenziale (Boccea, Baldo degli Ubaldi, Gregorio VII)"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:20"
+}

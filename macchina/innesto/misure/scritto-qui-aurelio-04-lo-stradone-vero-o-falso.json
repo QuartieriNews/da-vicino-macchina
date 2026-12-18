@@ -1,0 +1,161 @@
+{
+ "durata_s": 43.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Valle Aurelia, lo stradone, un uomolo guarda ogni giorno. Che cosa è vero qui? E che cosa è falso? Vero il Monte di Argilla, vera la ciminiera che aspetta da 100 anni di crollare. Veri i pizioni del sottopasso hanno perfino una loro cultura. Veri i gabiani che gli attacca false invece le cornazie, qualcuno le ha portato in città, contro i pizioni. E il Papa Galliverdi, questa storia in un libro, lo stradone di Francesco Pecoraro. E tu avvallè Aurelia quali uccelli vedi dalla finestra?",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 6.4,
+    "t": "Valle Aurelia, lo stradone, un uomolo guarda ogni giorno."
+   },
+   {
+    "da": 6.4,
+    "a": 8.4,
+    "t": "Che cosa è vero qui?"
+   },
+   {
+    "da": 8.4,
+    "a": 9.4,
+    "t": "E che cosa è falso?"
+   },
+   {
+    "da": 9.4,
+    "a": 15.4,
+    "t": "Vero il Monte di Argilla, vera la ciminiera che aspetta da 100 anni di crollare."
+   },
+   {
+    "da": 15.4,
+    "a": 20.4,
+    "t": "Veri i pizioni del sottopasso hanno perfino una loro cultura."
+   },
+   {
+    "da": 20.4,
+    "a": 25.6,
+    "t": "Veri i gabiani che gli attacca false invece le cornazie,"
+   },
+   {
+    "da": 25.6,
+    "a": 28.6,
+    "t": "qualcuno le ha portato in città, contro i pizioni."
+   },
+   {
+    "da": 28.6,
+    "a": 34.5,
+    "t": "E il Papa Galliverdi, questa storia in un libro,"
+   },
+   {
+    "da": 34.5,
+    "a": 37.5,
+    "t": "lo stradone di Francesco Pecoraro."
+   },
+   {
+    "da": 37.5,
+    "a": 41.5,
+    "t": "E tu avvallè Aurelia quali uccelli vedi dalla finestra?"
+   }
+  ],
+  "fine_voce_s": 41.5,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    31.200000762939453,
+    36.0,
+    13.800000190734863
+   ],
+   [
+    20.799999237060547,
+    36.0,
+    14.199999809265137
+   ],
+   [
+    23.399999618530273,
+    41.5,
+    16.399999618530273
+   ],
+   [
+    6.5,
+    28.399999618530273,
+    28.899999618530273
+   ],
+   [
+    5.699999809265137,
+    17.899999618530273,
+    19.600000381469727
+   ],
+   [
+    5.699999809265137,
+    28.200000762939453,
+    21.200000762939453
+   ],
+   [
+    26.399999618530273,
+    47.20000076293945,
+    28.899999618530273
+   ],
+   [
+    26.0,
+    40.79999923706055,
+    29.100000381469727
+   ],
+   [
+    3.9000000953674316,
+    19.299999237060547,
+    9.800000190734863
+   ],
+   [
+    3.5,
+    18.799999237060547,
+    6.400000095367432
+   ],
+   [
+    3.5,
+    18.0,
+    6.800000190734863
+   ],
+   [
+    11.600000381469727,
+    23.200000762939453,
+    15.399999618530273
+   ],
+   [
+    16.700000762939453,
+    42.099998474121094,
+    35.099998474121094
+   ],
+   [
+    17.200000762939453,
+    43.599998474121094,
+    38.900001525878906
+   ],
+   [
+    17.200000762939453,
+    31.799999237060547,
+    12.699999809265137
+   ],
+   [
+    17.200000762939453,
+    31.799999237060547,
+    12.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-aurelio-04-lo-stradone-vero-o-falso"
+}

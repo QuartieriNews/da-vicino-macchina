@@ -1,0 +1,57 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 7.42,
+   "durata": 7.42
+  },
+  {
+   "da": 7.94,
+   "a": 13.92,
+   "durata": 5.98
+  },
+  {
+   "da": 14.3,
+   "a": 19.36,
+   "durata": 5.06
+  },
+  {
+   "da": 19.8,
+   "a": 27.06,
+   "durata": 7.26
+  },
+  {
+   "da": 27.36,
+   "a": 34.56,
+   "durata": 7.2
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 16,
+   "riconosciute": 14
+  },
+  {
+   "riga": 1,
+   "parole": 16,
+   "riconosciute": 16
+  },
+  {
+   "riga": 2,
+   "parole": 13,
+   "riconosciute": 13
+  },
+  {
+   "riga": 3,
+   "parole": 17,
+   "riconosciute": 16
+  },
+  {
+   "riga": 4,
+   "parole": 20,
+   "riconosciute": 18
+  }
+ ],
+ "sentito": "Questo weekend, nei quartieri Trieste e Salario, tre idee per sabato 12 e domenica 13 dicembre. Per i bambini, al Teatro Parioli, un musical giallo, un elfo detective deve salvare il Natale. A Villa Torlonia continuano i racconti romani, questa volta tocca a Ercole Patti. E domenica mattina, al macro, un film d 'artista sulla vecchiaia e poi una conversazione con uno psicoanalista. Ci vai? Salva i ril e segui Trieste e Salario da vicino. Orari e programmi possono cambiare. Controlla prima di andare."
+}

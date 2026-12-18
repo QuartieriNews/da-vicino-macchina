@@ -1,0 +1,80 @@
+{
+ "id": "vip-torrino-gabriele-pizzurro",
+ "rubrica": "vip-del-quartiere",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/torrino/vip-torrino-gabriele-pizzurro.mp4",
+ "titolo": "vip torrino gabriele pizzurro",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il Teatro del Torrino è fortissimo, preciso e profondamente radicato nel quartiere.",
+   "La narrazione è un semplice elenco cronologico di ruoli teatrali e premi, senza un aneddoto davvero sorprendente per chi guarda.",
+   "Manca completamente la domanda finale che invita la community a interagire e rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere in chiusura una domanda per stimolare i commenti, ad esempio chiedendo se qualcuno del quartiere lo ricorda nei suoi primissimi spettacoli al Teatro del Torrino o se hanno visto 'Stranizza d'amuri'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire un dettaglio o aneddoto personale sulla sua vita nel quartiere oltre al palco, per evitare che sembri solo un elenco di curriculum.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1065,
+   "token_out": 285,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Regola del nome violata all'inizio (-1): dice e scrive solo «Torrino» invece di «quartiere Torrino».",
+   "Mancano immagini reali della persona e dei suoi film/spettacoli (-1): da 0:20 a 0:46 solo testo animato e icone su sfondo rosso.",
+   "Cartelli di solo testo prolungati oltre 3 secondi (-0.5) nella parte centrale del video."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 cambiare la prima scritta e la voce iniziale in «quartiere Torrino» anziché solo «Torrino»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:20 a 00:46 sostituire lo sfondo rosso con testo con foto e locandine reali di Gabriele Pizzurro, del film Stranizza d'amuri e dei suoi spettacoli",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:48 la domanda finale («Chi l'ha visto debuttare...») è solo scritta in alto: farla pronunciare anche a voce",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5755,
+   "token_out": 381,
+   "usd": 0.00575,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Torrino, teatro del Torrino. Su questo palco, a cinque anni, debuta un bambino. …»): va detto «quartiere Torrino»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Torrino, teatro del Torrino. Su questo palco, a cinque anni, debuta un bambino. …»): va detto «quartiere Torrino»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:58"
+}

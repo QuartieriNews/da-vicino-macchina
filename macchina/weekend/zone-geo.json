@@ -1,0 +1,960 @@
+{
+ "prati|Prati": {
+  "acc": "prati",
+  "zona": "Prati",
+  "lat": 41.9081381,
+  "lon": 12.4644964,
+  "nome": "Prati, Municipio Roma I, Roma, Roma Capitale, Lazio, 00192, Italia"
+ },
+ "prati|Della Vittoria": {
+  "acc": "prati",
+  "zona": "Della Vittoria",
+  "lat": 41.948017,
+  "lon": 12.434349,
+  "nome": "Della Vittoria, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "prati|Mazzini": {
+  "acc": "prati",
+  "zona": "Mazzini",
+  "lat": 41.9164174,
+  "lon": 12.4639617,
+  "nome": "Mazzini, Viale Giuseppe Mazzini, Della Vittoria, Città giudiziaria, Municipio Roma I, Roma"
+ },
+ "prati|piazza Cavour": {
+  "acc": "prati",
+  "zona": "piazza Cavour",
+  "lat": 41.9050697,
+  "lon": 12.4700533,
+  "nome": "Piazza Cavour, Prati, Municipio Roma I, Roma, Roma Capitale, Lazio, 00186, Italia"
+ },
+ "prati|via Cola di Rienzo": {
+  "acc": "prati",
+  "zona": "via Cola di Rienzo",
+  "lat": 41.9082283,
+  "lon": 12.4662406,
+  "nome": "Via Cola di Rienzo, Prati, Municipio Roma I, Roma, Roma Capitale, Lazio, 00192, Italia"
+ },
+ "prati|piazza Risorgimento": {
+  "acc": "prati",
+  "zona": "piazza Risorgimento",
+  "lat": 41.9067,
+  "lon": 12.459,
+  "nome": "Piazza Risorgimento, Le Sprete, Villanova, Guidonia Montecelio, Roma Capitale, Lazio, 0001"
+ },
+ "prati|Trionfale basso": {
+  "acc": "prati",
+  "zona": "Trionfale basso",
+  "lat": 41.9125,
+  "lon": 12.45,
+  "nome": null
+ },
+ "prati|lungotevere": {
+  "acc": "prati",
+  "zona": "lungotevere",
+  "lat": null,
+  "lon": null,
+  "nome": "Lungotevere dei Tebaldi, Regola, Municipio Roma I, Roma, Roma Capitale, Lazio, 00186, Ital"
+ },
+ "trieste-salario|Trieste": {
+  "acc": "trieste-salario",
+  "zona": "Trieste",
+  "lat": 41.9278853,
+  "lon": 12.5157767,
+  "nome": "Trieste, Municipio Roma II, Roma, Roma Capitale, Lazio, 00199, Italia"
+ },
+ "trieste-salario|Salario": {
+  "acc": "trieste-salario",
+  "zona": "Salario",
+  "lat": 41.9144169,
+  "lon": 12.501079,
+  "nome": "Salario, Municipio Roma II, Roma, Roma Capitale, Lazio, 00198, Italia"
+ },
+ "trieste-salario|Coppedè": {
+  "acc": "trieste-salario",
+  "zona": "Coppedè",
+  "lat": 41.9183644,
+  "lon": 12.5021894,
+  "nome": "Quartiere Coppedè, Trieste, Municipio Roma II, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "trieste-salario|Africano (viale Libia)": {
+  "acc": "trieste-salario",
+  "zona": "Africano (viale Libia)",
+  "lat": 41.929,
+  "lon": 12.5225,
+  "nome": "Africano (marmor luculleum), Via degli Scavi, Ostia Antica, Municipio Roma X, Stagni di Os"
+ },
+ "trieste-salario|Nomentano": {
+  "acc": "trieste-salario",
+  "zona": "Nomentano",
+  "lat": 41.9165042,
+  "lon": 12.5197197,
+  "nome": "Nomentano, Municipio Roma II, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "trieste-salario|Villa Ada": {
+  "acc": "trieste-salario",
+  "zona": "Villa Ada",
+  "lat": 41.9319297,
+  "lon": 12.5022524,
+  "nome": "Villa Ada, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "trieste-salario|Villa Torlonia": {
+  "acc": "trieste-salario",
+  "zona": "Villa Torlonia",
+  "lat": 41.9136433,
+  "lon": 12.5116238,
+  "nome": "Villa Torlonia, Municipio Roma II, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "trieste-salario|Villa Paganini": {
+  "acc": "trieste-salario",
+  "zona": "Villa Paganini",
+  "lat": 41.9165238,
+  "lon": 12.5100842,
+  "nome": "Villa Paganini, Trieste, Municipio Roma II, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "trieste-salario|Parioli solo al confine": {
+  "acc": "trieste-salario",
+  "zona": "Parioli solo al confine",
+  "lat": 41.9310501,
+  "lon": 12.4885897,
+  "nome": "Parioli, Municipio Roma II, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "montesacro|Città Giardino": {
+  "acc": "montesacro",
+  "zona": "Città Giardino",
+  "lat": 41.9342245,
+  "lon": 12.5347048,
+  "nome": "Città Giardino, 444, Via Nomentana, Monte Sacro, Municipio Roma III, Roma, Roma Capitale, "
+ },
+ "montesacro|Talenti": {
+  "acc": "montesacro",
+  "zona": "Talenti",
+  "lat": 41.9543226,
+  "lon": 12.5545663,
+  "nome": "Parco Talenti, Municipio Roma III, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "montesacro|Tufello": {
+  "acc": "montesacro",
+  "zona": "Tufello",
+  "lat": 41.9460325,
+  "lon": 12.5267896,
+  "nome": "Tufello, Monte Sacro, Municipio Roma III, Roma, Roma Capitale, Lazio, 00141, Italia"
+ },
+ "montesacro|Val Melaina": {
+  "acc": "montesacro",
+  "zona": "Val Melaina",
+  "lat": 41.9522196,
+  "lon": 12.5125058,
+  "nome": "Val Melaina, Municipio Roma III, Roma, Roma Capitale, Lazio, 00139, Italia"
+ },
+ "montesacro|Vigne Nuove": {
+  "acc": "montesacro",
+  "zona": "Vigne Nuove",
+  "lat": 41.9541388,
+  "lon": 12.5378519,
+  "nome": "Villa di Faonte a Vigne Nuove, Via Passo del Turchino, Casal Boccone, Municipio Roma III, "
+ },
+ "montesacro|Serpentara": {
+  "acc": "montesacro",
+  "zona": "Serpentara",
+  "lat": 41.9651293,
+  "lon": 12.5142788,
+  "nome": "Serpentara, Castel Giubileo, Municipio Roma III, Saxa Rubra, Roma, Roma Capitale, Lazio, 0"
+ },
+ "montesacro|Nuovo Salario": {
+  "acc": "montesacro",
+  "zona": "Nuovo Salario",
+  "lat": 41.9551884,
+  "lon": 12.5114486,
+  "nome": "Nuovo Salario, Via Comano, Val Melaina, Municipio Roma III, Roma, Roma Capitale, Lazio, 00"
+ },
+ "montesacro|Fidene": {
+  "acc": "montesacro",
+  "zona": "Fidene",
+  "lat": 41.9740302,
+  "lon": 12.514287,
+  "nome": "Fidene, Castel Giubileo, Municipio Roma III, Saxa Rubra, Roma, Roma Capitale, Lazio, 00138"
+ },
+ "montesacro|Bufalotta": {
+  "acc": "montesacro",
+  "zona": "Bufalotta",
+  "lat": 41.9657673,
+  "lon": 12.5493232,
+  "nome": "Via della Bufalotta, Casal Boccone, Municipio Roma III, Roma, Roma Capitale, Lazio, 00137,"
+ },
+ "montesacro|Conca d'Oro": {
+  "acc": "montesacro",
+  "zona": "Conca d'Oro",
+  "lat": 41.9397676,
+  "lon": 12.528141,
+  "nome": "Conca d'Oro, Piazza Conca d'Oro, Monte Sacro, Municipio Roma III, Roma, Roma Capitale, Laz"
+ },
+ "montesacro|Ponte Tazio": {
+  "acc": "montesacro",
+  "zona": "Ponte Tazio",
+  "lat": 41.9349635,
+  "lon": 12.5330765,
+  "nome": "Ponte Tazio, Monte Sacro, Municipio Roma III, Roma, Roma Capitale, Lazio, 00141, Italia"
+ },
+ "montesacro|Ponte Nomentano": {
+  "acc": "montesacro",
+  "zona": "Ponte Nomentano",
+  "lat": 41.9336012,
+  "lon": 12.5324853,
+  "nome": "Ponte Nomentano, Monte Sacro, Municipio Roma III, Roma, Roma Capitale, Lazio, 00141, Itali"
+ },
+ "pietralata|Pietralata": {
+  "acc": "pietralata",
+  "zona": "Pietralata",
+  "lat": 41.9149475,
+  "lon": 12.5550901,
+  "nome": "Pietralata, Via Pan, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00158, Italia"
+ },
+ "pietralata|Tiburtino": {
+  "acc": "pietralata",
+  "zona": "Tiburtino",
+  "lat": 41.8998552,
+  "lon": 12.5231457,
+  "nome": "Tiburtino, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "pietralata|Casal Bruciato": {
+  "acc": "pietralata",
+  "zona": "Casal Bruciato",
+  "lat": 41.9097937,
+  "lon": 12.5505298,
+  "nome": "Casal Bruciato, Municipio Roma IV, Roma, Roma Capitale, Lazio, 00157, Italia"
+ },
+ "pietralata|Ponte Mammolo": {
+  "acc": "pietralata",
+  "zona": "Ponte Mammolo",
+  "lat": 41.9208099,
+  "lon": 12.5651106,
+  "nome": "Ponte Mammolo, Piazzale della Stazione Ponte Mammolo, Municipio Roma IV, Roma, Roma Capita"
+ },
+ "pietralata|Rebibbia": {
+  "acc": "pietralata",
+  "zona": "Rebibbia",
+  "lat": 41.9257192,
+  "lon": 12.5728916,
+  "nome": "Rebibbia, Piazzale della Stazione Rebibbia, Ponte Mammolo, Municipio Roma IV, Roma, Roma C"
+ },
+ "pietralata|Casal de' Pazzi": {
+  "acc": "pietralata",
+  "zona": "Casal de' Pazzi",
+  "lat": 41.928338,
+  "lon": 12.5638189,
+  "nome": "Museo di Casal de' Pazzi, 6, Viale Egidio Galbani, Ponte Mammolo, Municipio Roma IV, Roma,"
+ },
+ "pietralata|San Basilio": {
+  "acc": "pietralata",
+  "zona": "San Basilio",
+  "lat": 41.9450703,
+  "lon": 12.580001,
+  "nome": "San Basilio, Municipio Roma IV, Casal Monastero, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "pietralata|Portonaccio": {
+  "acc": "pietralata",
+  "zona": "Portonaccio",
+  "lat": 41.91119,
+  "lon": 12.5315602,
+  "nome": "Roma Tiburtina, Circonvallazione della Stazione Tiburtina, Nomentano, Municipio Roma II, R"
+ },
+ "centocelle|Centocelle": {
+  "acc": "centocelle",
+  "zona": "Centocelle",
+  "lat": 41.8817929,
+  "lon": 12.5668624,
+  "nome": "Centocelle, Municipio Roma V, Roma, Roma Capitale, Lazio, 00172, Italia"
+ },
+ "centocelle|Alessandrino": {
+  "acc": "centocelle",
+  "zona": "Alessandrino",
+  "lat": 41.8712904,
+  "lon": 12.5788298,
+  "nome": "Alessandrino, Via Casilina, Torre Spaccata, Municipio Roma VII, Roma, Roma Capitale, Lazio"
+ },
+ "centocelle|Quarticciolo": {
+  "acc": "centocelle",
+  "zona": "Quarticciolo",
+  "lat": 41.8924945,
+  "lon": 12.5768668,
+  "nome": "Quarticciolo, Alessandrino, Municipio Roma V, Roma, Roma Capitale, Lazio, 00171, Italia"
+ },
+ "centocelle|Tor Tre Teste": {
+  "acc": "centocelle",
+  "zona": "Tor Tre Teste",
+  "lat": 41.8832049,
+  "lon": 12.5888913,
+  "nome": "Tor Tre Teste, Alessandrino, Municipio Roma V, Roma, Roma Capitale, Lazio, 00169, Italia"
+ },
+ "centocelle|Gordiani": {
+  "acc": "centocelle",
+  "zona": "Gordiani",
+  "lat": 41.8952254,
+  "lon": 12.553626,
+  "nome": "Villa Gordiani, Municipio Roma V, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "centocelle|Prenestino": {
+  "acc": "centocelle",
+  "zona": "Prenestino",
+  "lat": 41.8923425,
+  "lon": 12.569105,
+  "nome": "Forte Prenestino, Piazza d'armi destra, Prenestino-Centocelle, Municipio Roma V, Roma, Rom"
+ },
+ "centocelle|Villa De Sanctis": {
+  "acc": "centocelle",
+  "zona": "Villa De Sanctis",
+  "lat": 41.8796485,
+  "lon": 12.5507613,
+  "nome": "Villa De Sanctis, Municipio Roma V, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "centocelle|Torpignattara": {
+  "acc": "centocelle",
+  "zona": "Torpignattara",
+  "lat": 41.8777928,
+  "lon": 12.5423177,
+  "nome": "Torpignattara, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
+ },
+ "centocelle|Pigneto": {
+  "acc": "centocelle",
+  "zona": "Pigneto",
+  "lat": 41.88838,
+  "lon": 12.5281356,
+  "nome": "Pigneto, Via del Pigneto, Pigneto, Municipio Roma V, Roma, Roma Capitale, Lazio, 00176, It"
+ },
+ "torre-angela|Torre Angela": {
+  "acc": "torre-angela",
+  "zona": "Torre Angela",
+  "lat": 41.864354,
+  "lon": 12.6257417,
+  "nome": "Torre Angela, Piazzale della Stazione di Torre Angela, Torre Angela, Municipio Roma VI, Vi"
+ },
+ "torre-angela|Tor Bella Monaca": {
+  "acc": "torre-angela",
+  "zona": "Tor Bella Monaca",
+  "lat": 41.868496,
+  "lon": 12.6412461,
+  "nome": "Tor Bella Monaca, Municipio Roma VI, Villaggio Breda, Roma, Roma Capitale, Lazio, 00133, I"
+ },
+ "torre-angela|Torre Maura": {
+  "acc": "torre-angela",
+  "zona": "Torre Maura",
+  "lat": 41.8666568,
+  "lon": 12.5971933,
+  "nome": "Torre Maura, Via Walter Tobagi, Torre Maura, Municipio Roma VI, Torrenova, Roma, Roma Capi"
+ },
+ "torre-angela|Torre Gaia": {
+  "acc": "torre-angela",
+  "zona": "Torre Gaia",
+  "lat": 41.8641364,
+  "lon": 12.6355602,
+  "nome": "Torre Gaia, Via Casilina, Torre Gaia, Torre Angela, Municipio Roma VI, Villaggio Breda, Ro"
+ },
+ "torre-angela|Giardinetti": {
+  "acc": "torre-angela",
+  "zona": "Giardinetti",
+  "lat": 41.8641331,
+  "lon": 12.6105711,
+  "nome": "Giardinetti, Via Casilina, Torre Angela, Municipio Roma VI, Torrenova, Roma, Roma Capitale"
+ },
+ "torre-angela|Borghesiana": {
+  "acc": "torre-angela",
+  "zona": "Borghesiana",
+  "lat": 41.8646724,
+  "lon": 12.6670933,
+  "nome": "Borghesiana, Via Biancavilla, Torre Angela, Municipio Roma VI, Villa Verde, Roma, Roma Cap"
+ },
+ "torre-angela|Finocchio": {
+  "acc": "torre-angela",
+  "zona": "Finocchio",
+  "lat": 41.8654734,
+  "lon": 12.6877803,
+  "nome": "Finocchio, Via Limina, Municipio Roma VI, Finocchio, Roma, Roma Capitale, Lazio, 00132, It"
+ },
+ "torre-angela|Ponte di Nona": {
+  "acc": "torre-angela",
+  "zona": "Ponte di Nona",
+  "lat": 41.9188064,
+  "lon": 12.654363,
+  "nome": "Ponte di Nona, Via Collatina, Municipio Roma VI, Roma, Roma Capitale, Lazio, 00115, Italia"
+ },
+ "torre-angela|Lunghezza": {
+  "acc": "torre-angela",
+  "zona": "Lunghezza",
+  "lat": 41.9239144,
+  "lon": 12.6675787,
+  "nome": "Lunghezza, Via Collatina, Municipio Roma VI, Roma, Roma Capitale, Lazio, 00115, Italia"
+ },
+ "torre-angela|Tor Vergata": {
+  "acc": "torre-angela",
+  "zona": "Tor Vergata",
+  "lat": 41.853,
+  "lon": 12.604,
+  "nome": "Tor Vergata, Via Galileo Galilei, Frascati, Roma Capitale, Lazio, 00044, Italia"
+ },
+ "cinecitta|Cinecittà": {
+  "acc": "cinecitta",
+  "zona": "Cinecittà",
+  "lat": 41.849274,
+  "lon": 12.5744078,
+  "nome": "Cinecittà, Via Tuscolana, Appio Claudio, Municipio Roma VII, Osteria del Curato, Roma, Rom"
+ },
+ "cinecitta|Don Bosco": {
+  "acc": "cinecitta",
+  "zona": "Don Bosco",
+  "lat": 41.8595846,
+  "lon": 12.5618777,
+  "nome": "Don Bosco, Roma, Roma Capitale, Lazio, 00175, Italia"
+ },
+ "cinecitta|Tuscolano": {
+  "acc": "cinecitta",
+  "zona": "Tuscolano",
+  "lat": 41.8699001,
+  "lon": 12.5395626,
+  "nome": "Tuscolano, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "cinecitta|Quadraro": {
+  "acc": "cinecitta",
+  "zona": "Quadraro",
+  "lat": 41.8661562,
+  "lon": 12.5470813,
+  "nome": "Quadraro, Municipio Roma V, Roma, Roma Capitale, Lazio, 00175, Italia"
+ },
+ "cinecitta|Quarto Miglio": {
+  "acc": "cinecitta",
+  "zona": "Quarto Miglio",
+  "lat": 41.8437104,
+  "lon": 12.5473371,
+  "nome": "Quarto Miglio, Municipio Roma VII, Roma, Roma Capitale, Lazio, 00174, Italia"
+ },
+ "cinecitta|Appio Claudio": {
+  "acc": "cinecitta",
+  "zona": "Appio Claudio",
+  "lat": 41.8534839,
+  "lon": 12.5612178,
+  "nome": "Appio Claudio, Municipio Roma VII, Osteria del Curato, Roma, Roma Capitale, Lazio, 00174, "
+ },
+ "cinecitta|Lamaro": {
+  "acc": "cinecitta",
+  "zona": "Lamaro",
+  "lat": 41.860943,
+  "lon": 12.5718984,
+  "nome": "Lamaro, Cinecittà, Municipio Roma VII, Roma, Roma Capitale, Lazio, 00175, Italia"
+ },
+ "cinecitta|Romanina": {
+  "acc": "cinecitta",
+  "zona": "Romanina",
+  "lat": 41.8406386,
+  "lon": 12.5996071,
+  "nome": "Romanina, Roma, Roma Capitale, Lazio, 00173, Italia"
+ },
+ "cinecitta|Parco degli Acquedotti": {
+  "acc": "cinecitta",
+  "zona": "Parco degli Acquedotti",
+  "lat": 41.8448385,
+  "lon": 12.5623742,
+  "nome": "Parco degli Acquedotti, Osteria del Curato, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "cinecitta|Capannelle": {
+  "acc": "cinecitta",
+  "zona": "Capannelle",
+  "lat": 41.8307873,
+  "lon": 12.5687872,
+  "nome": "Capannelle, Via dello Scalo delle Capannelle, Capannelle, Municipio Roma VII, Osteria del "
+ },
+ "garbatella|Garbatella": {
+  "acc": "garbatella",
+  "zona": "Garbatella",
+  "lat": 41.8663385,
+  "lon": 12.4830624,
+  "nome": "Garbatella, Ponte Settimia Spizzichino, Garbatella, Municipio Roma VIII, Roma, Roma Capita"
+ },
+ "garbatella|Ostiense": {
+  "acc": "garbatella",
+  "zona": "Ostiense",
+  "lat": 41.8572827,
+  "lon": 12.4778813,
+  "nome": "Ostiense, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "garbatella|San Paolo": {
+  "acc": "garbatella",
+  "zona": "San Paolo",
+  "lat": 41.8546357,
+  "lon": 12.4799703,
+  "nome": "San Paolo, Municipio Roma VIII, Roma, Roma Capitale, Lazio, 00145, Italia"
+ },
+ "garbatella|Montagnola": {
+  "acc": "garbatella",
+  "zona": "Montagnola",
+  "lat": 41.8452579,
+  "lon": 12.4833086,
+  "nome": "Montagnola, Municipio Roma VIII, Roma, Roma Capitale, Lazio, 00147, Italia"
+ },
+ "garbatella|Tor Marancia": {
+  "acc": "garbatella",
+  "zona": "Tor Marancia",
+  "lat": 41.8548234,
+  "lon": 12.4974249,
+  "nome": "Tor Marancia, Municipio Roma VIII, Roma, Roma Capitale, Lazio, 00147, Italia"
+ },
+ "garbatella|Navigatori": {
+  "acc": "garbatella",
+  "zona": "Navigatori",
+  "lat": 41.8597848,
+  "lon": 12.4987106,
+  "nome": "Navigatori, Via delle Sette Chiese, Tor Marancia, Municipio Roma VIII, Roma, Roma Capitale"
+ },
+ "torrino|Torrino": {
+  "acc": "torrino",
+  "zona": "Torrino",
+  "lat": 41.8158208,
+  "lon": 12.4463605,
+  "nome": "Torrino, Municipio Roma IX, Mostacciano, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "torrino|Mostacciano": {
+  "acc": "torrino",
+  "zona": "Mostacciano",
+  "lat": 41.7993433,
+  "lon": 12.4479826,
+  "nome": "Mostacciano, Roma, Roma Capitale, Lazio, 00128, Italia"
+ },
+ "torrino|Spinaceto": {
+  "acc": "torrino",
+  "zona": "Spinaceto",
+  "lat": 41.7876705,
+  "lon": 12.446635,
+  "nome": "Spinaceto, Roma, Roma Capitale, Lazio, 00128, Italia"
+ },
+ "torrino|Tor de' Cenci": {
+  "acc": "torrino",
+  "zona": "Tor de' Cenci",
+  "lat": 41.7785112,
+  "lon": 12.4361267,
+  "nome": "Tor de' Cenci, Spinaceto, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "torrino|Decima": {
+  "acc": "torrino",
+  "zona": "Decima",
+  "lat": 41.8187907,
+  "lon": 12.4415864,
+  "nome": "Decima, Torrino, Municipio Roma IX, Roma, Roma Capitale, Lazio, 00144, Italia"
+ },
+ "torrino|Vitinia": {
+  "acc": "torrino",
+  "zona": "Vitinia",
+  "lat": 41.7910805,
+  "lon": 12.4080482,
+  "nome": "Vitinia, Roma, Roma Capitale, Lazio, 00127, Italia"
+ },
+ "torrino|EUR": {
+  "acc": "torrino",
+  "zona": "EUR",
+  "lat": 41.8337745,
+  "lon": 12.4709498,
+  "nome": "E.U.R., Municipio Roma IX, Roma, Roma Capitale, Lazio, 00144, Italia"
+ },
+ "torrino|Laurentino": {
+  "acc": "torrino",
+  "zona": "Laurentino",
+  "lat": 41.8072283,
+  "lon": 12.4589042,
+  "nome": "Riserva Naturale del Laurentino - Acqua Acetosa, Mostacciano, Roma, Roma Capitale, Lazio, "
+ },
+ "torrino|Fonte Ostiense": {
+  "acc": "torrino",
+  "zona": "Fonte Ostiense",
+  "lat": 41.8090606,
+  "lon": 12.4712746,
+  "nome": "Fonte Ostiense, Municipio Roma IX, Mostacciano, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "torrino|Mezzocammino": {
+  "acc": "torrino",
+  "zona": "Mezzocammino",
+  "lat": 41.7956714,
+  "lon": 12.4165264,
+  "nome": "Mezzocammino, Municipio Roma IX, Vitinia, Roma, Roma Capitale, Lazio, 00127, Italia"
+ },
+ "ostia|Ostia Lido": {
+  "acc": "ostia",
+  "zona": "Ostia Lido",
+  "lat": 41.7318483,
+  "lon": 12.2779645,
+  "nome": "Lido di Ostia, Roma, Roma Capitale, Lazio, 00121, Italia"
+ },
+ "ostia|Ostia Antica": {
+  "acc": "ostia",
+  "zona": "Ostia Antica",
+  "lat": 41.7536374,
+  "lon": 12.2857399,
+  "nome": "Ostia Antica, Via di Tor Boacciana, Ostia Antica, Municipio Roma X, Lido di Ostia, Roma, R"
+ },
+ "ostia|Acilia": {
+  "acc": "ostia",
+  "zona": "Acilia",
+  "lat": 41.7827205,
+  "lon": 12.3653115,
+  "nome": "Acilia, Roma, Roma Capitale, Lazio, 00125, Italia"
+ },
+ "ostia|Casal Palocco": {
+  "acc": "ostia",
+  "zona": "Casal Palocco",
+  "lat": 41.7493514,
+  "lon": 12.354083,
+  "nome": "Casal Palocco, Municipio Roma X, Acilia, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "ostia|Infernetto": {
+  "acc": "ostia",
+  "zona": "Infernetto",
+  "lat": 41.7451939,
+  "lon": 12.3746854,
+  "nome": "Infernetto, Municipio Roma X, Roma, Roma Capitale, Lazio, 00124, Italia"
+ },
+ "ostia|Castel Fusano": {
+  "acc": "ostia",
+  "zona": "Castel Fusano",
+  "lat": 41.7323481,
+  "lon": 12.3451155,
+  "nome": "Castel Fusano, Municipio Roma X, Roma, Roma Capitale, Lazio, 00124, Italia"
+ },
+ "ostia|Idroscalo": {
+  "acc": "ostia",
+  "zona": "Idroscalo",
+  "lat": 41.7392085,
+  "lon": 12.2363691,
+  "nome": "Idroscalo, Municipio Roma X, Lido di Ostia, Roma, Roma Capitale, Lazio, 00121, Italia"
+ },
+ "ostia|Dragona": {
+  "acc": "ostia",
+  "zona": "Dragona",
+  "lat": 41.7859713,
+  "lon": 12.3285662,
+  "nome": "Dragona, Roma, Roma Capitale, Lazio, 00126, Italia"
+ },
+ "ostia|Axa": {
+  "acc": "ostia",
+  "zona": "Axa",
+  "lat": 41.767739,
+  "lon": 12.3699128,
+  "nome": "Axa, Roma, Roma Capitale, Lazio, 00125, Italia"
+ },
+ "marconi|viale Marconi": {
+  "acc": "marconi",
+  "zona": "viale Marconi",
+  "lat": 41.8588438,
+  "lon": 12.470895,
+  "nome": "Viale Guglielmo Marconi, San Paolo, Municipio Roma VIII, Roma, Roma Capitale, Lazio, 00146"
+ },
+ "marconi|Portuense": {
+  "acc": "marconi",
+  "zona": "Portuense",
+  "lat": 41.8416142,
+  "lon": 12.4300125,
+  "nome": "Portuense, Municipio Roma XI, Roma, Roma Capitale, Lazio, 00148, Italia"
+ },
+ "marconi|Magliana": {
+  "acc": "marconi",
+  "zona": "Magliana",
+  "lat": 41.838,
+  "lon": 12.425,
+  "nome": "EUR Magliana, Via Ostiense, E.U.R., Municipio Roma IX, Roma, Roma Capitale, Lazio, 00144, "
+ },
+ "marconi|Trullo": {
+  "acc": "marconi",
+  "zona": "Trullo",
+  "lat": 41.8425589,
+  "lon": 12.4360408,
+  "nome": "Trullo, Municipio Roma XI, Roma, Roma Capitale, Lazio, 00148, Italia"
+ },
+ "marconi|Corviale": {
+  "acc": "marconi",
+  "zona": "Corviale",
+  "lat": 41.8537197,
+  "lon": 12.4130058,
+  "nome": "Corviale, Via Ettore Ferrari, Corviale, Municipio Roma XI, Roma, Roma Capitale, Lazio, 001"
+ },
+ "marconi|Pian Due Torri": {
+  "acc": "marconi",
+  "zona": "Pian Due Torri",
+  "lat": 41.8519346,
+  "lon": 12.4604081,
+  "nome": "Pian Due Torri, Lungotevere della Magliana, Municipio Roma XI, Roma, Roma Capitale, Lazio,"
+ },
+ "marconi|Villa Bonelli": {
+  "acc": "marconi",
+  "zona": "Villa Bonelli",
+  "lat": 41.8498744,
+  "lon": 12.4535304,
+  "nome": "Villa Bonelli, Via Camillo Montalcini, Municipio Roma XI, Roma, Roma Capitale, Lazio, 0014"
+ },
+ "marconi|ponte Marconi": {
+  "acc": "marconi",
+  "zona": "ponte Marconi",
+  "lat": 41.8600825,
+  "lon": 12.4705462,
+  "nome": "Ponte Guglielmo Marconi, San Paolo, Municipio Roma VIII, Roma, Roma Capitale, Lazio, 00146"
+ },
+ "monteverde|Monteverde Vecchio e Nuovo": {
+  "acc": "monteverde",
+  "zona": "Monteverde Vecchio e Nuovo",
+  "lat": 41.877,
+  "lon": 12.458,
+  "nome": null
+ },
+ "monteverde|Donna Olimpia": {
+  "acc": "monteverde",
+  "zona": "Donna Olimpia",
+  "lat": 41.8745,
+  "lon": 12.4505,
+  "nome": "XII Gruppo Monteverde Polizia Locale di Roma Capitale, 43, Via di Donna Olimpia, Monteverd"
+ },
+ "monteverde|Gianicolense": {
+  "acc": "monteverde",
+  "zona": "Gianicolense",
+  "lat": 41.8673264,
+  "lon": 12.4116181,
+  "nome": "Gianicolense, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "monteverde|Villa Pamphilj": {
+  "acc": "monteverde",
+  "zona": "Villa Pamphilj",
+  "lat": 41.8843282,
+  "lon": 12.4477599,
+  "nome": "Villa Doria Pamphilj, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "monteverde|Villa Sciarra": {
+  "acc": "monteverde",
+  "zona": "Villa Sciarra",
+  "lat": 41.883665,
+  "lon": 12.4647293,
+  "nome": "Villa Sciarra, Municipio Roma I, Roma, Roma Capitale, Lazio, 00152, Italia"
+ },
+ "monteverde|Colli Portuensi": {
+  "acc": "monteverde",
+  "zona": "Colli Portuensi",
+  "lat": 41.865,
+  "lon": 12.444,
+  "nome": "Psicologo Psicoterapeuta Roma Monteverde, 362, Viale dei Colli Portuensi, Municipio Roma X"
+ },
+ "monteverde|Gianicolo": {
+  "acc": "monteverde",
+  "zona": "Gianicolo",
+  "lat": 41.8915748,
+  "lon": 12.4611642,
+  "nome": "Gianicolo, Trastevere, Municipio Roma I, Roma, Roma Capitale, Lazio, 00120, Italia"
+ },
+ "aurelio|Aurelio": {
+  "acc": "aurelio",
+  "zona": "Aurelio",
+  "lat": 41.8994769,
+  "lon": 12.4049732,
+  "nome": "Aurelio, Municipio Roma XIII, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "aurelio|Boccea": {
+  "acc": "aurelio",
+  "zona": "Boccea",
+  "lat": 41.9116956,
+  "lon": 12.3975106,
+  "nome": "Basilica di Santa Sofia, 478, Via di Boccea, Bastogi, Municipio Roma XIII, Roma, Roma Capi"
+ },
+ "aurelio|Valle Aurelia": {
+  "acc": "aurelio",
+  "zona": "Valle Aurelia",
+  "lat": 41.9029039,
+  "lon": 12.4413709,
+  "nome": "Valle Aurelia, Via di Valle Aurelia, Municipio Roma XIII, Roma, Roma Capitale, Lazio, 0016"
+ },
+ "aurelio|Baldo degli Ubaldi": {
+  "acc": "aurelio",
+  "zona": "Baldo degli Ubaldi",
+  "lat": 41.8990319,
+  "lon": 12.4335844,
+  "nome": "Baldo degli Ubaldi, Via Baldo degli Ubaldi, Municipio Roma XIII, Roma, Roma Capitale, Lazi"
+ },
+ "aurelio|Gregorio VII": {
+  "acc": "aurelio",
+  "zona": "Gregorio VII",
+  "lat": 41.8981243,
+  "lon": 12.4501206,
+  "nome": "Chiesa di San Gregorio VII, Via del Cottolengo, Municipio Roma XIII, Roma, Roma Capitale, "
+ },
+ "aurelio|Cornelia": {
+  "acc": "aurelio",
+  "zona": "Cornelia",
+  "lat": 41.9005397,
+  "lon": 12.4264281,
+  "nome": "Cornelia, Circonvallazione Cornelia, Aurelio, Municipio Roma XIII, Roma, Roma Capitale, La"
+ },
+ "aurelio|Casalotti": {
+  "acc": "aurelio",
+  "zona": "Casalotti",
+  "lat": 41.9348547,
+  "lon": 12.3525965,
+  "nome": "Casalotti, Pantan Monastero, Roma, Roma Capitale, Lazio, 00166, Italia"
+ },
+ "aurelio|Montespaccato": {
+  "acc": "aurelio",
+  "zona": "Montespaccato",
+  "lat": 41.9028409,
+  "lon": 12.3914491,
+  "nome": "Montespaccato, Municipio Roma XIII, Roma, Roma Capitale, Lazio, 00166, Italia"
+ },
+ "aurelio|Villa Carpegna": {
+  "acc": "aurelio",
+  "zona": "Villa Carpegna",
+  "lat": 41.8957264,
+  "lon": 12.4277234,
+  "nome": "Villa Carpegna, Viale Giorgio Vaccaro, Aurelio, Municipio Roma XIII, Roma, Roma Capitale, "
+ },
+ "primavalle|Primavalle": {
+  "acc": "primavalle",
+  "zona": "Primavalle",
+  "lat": 41.9212745,
+  "lon": 12.4169555,
+  "nome": "Primavalle, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "primavalle|Torrevecchia": {
+  "acc": "primavalle",
+  "zona": "Torrevecchia",
+  "lat": 41.9315621,
+  "lon": 12.4165157,
+  "nome": "Torrevecchia, Municipio Roma XIV, Roma, Roma Capitale, Lazio, 00168, Italia"
+ },
+ "primavalle|Monte Mario": {
+  "acc": "primavalle",
+  "zona": "Monte Mario",
+  "lat": 41.9244045,
+  "lon": 12.4521318,
+  "nome": "Monte Mario, Roma, Roma Capitale, Lazio, 00100, Italia"
+ },
+ "primavalle|Balduina": {
+  "acc": "primavalle",
+  "zona": "Balduina",
+  "lat": 41.9202104,
+  "lon": 12.4420089,
+  "nome": "Balduina, Municipio Roma XIV, Roma, Roma Capitale, Lazio, 00136, Italia"
+ },
+ "primavalle|Trionfale": {
+  "acc": "primavalle",
+  "zona": "Trionfale",
+  "lat": 41.9355047,
+  "lon": 12.400213,
+  "nome": "Trionfale, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "primavalle|Ottavia": {
+  "acc": "primavalle",
+  "zona": "Ottavia",
+  "lat": 41.9517282,
+  "lon": 12.3903515,
+  "nome": "Ottavia, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "primavalle|Pineta Sacchetti": {
+  "acc": "primavalle",
+  "zona": "Pineta Sacchetti",
+  "lat": 41.9080719,
+  "lon": 12.4259381,
+  "nome": "Pineta Sacchetti, Municipio Roma XIV, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "primavalle|Torresina": {
+  "acc": "primavalle",
+  "zona": "Torresina",
+  "lat": 41.9322735,
+  "lon": 12.398977,
+  "nome": "Torresina, Municipio Roma XIV, Roma, Roma Capitale, Lazio, 00166, Italia"
+ },
+ "primavalle|Santa Maria della Pietà": {
+  "acc": "primavalle",
+  "zona": "Santa Maria della Pietà",
+  "lat": 41.939,
+  "lon": 12.425,
+  "nome": "Chiesa di Santa Maria della Pietà, Via della Sagrestia, Borgo, Municipio Roma I, Roma, Rom"
+ },
+ "cassia|Cassia": {
+  "acc": "cassia",
+  "zona": "Cassia",
+  "lat": 41.9716053,
+  "lon": 12.4338498,
+  "nome": "Cassia, Municipio Roma XV, Roma, Roma Capitale, Lazio, 00189, Italia"
+ },
+ "cassia|Ponte Milvio": {
+  "acc": "cassia",
+  "zona": "Ponte Milvio",
+  "lat": 41.935515,
+  "lon": 12.4669694,
+  "nome": "Ponte Milvio, Piazzale Cardinal Consalvi, Parioli, Municipio Roma II, Roma, Roma Capitale,"
+ },
+ "cassia|Vigna Clara": {
+  "acc": "cassia",
+  "zona": "Vigna Clara",
+  "lat": 41.9493465,
+  "lon": 12.4714042,
+  "nome": "Vigna Clara, Via Flaminia Nuova, Fleming, Tor di Quinto, Municipio Roma XV, Roma, Roma Cap"
+ },
+ "cassia|Corso Francia": {
+  "acc": "cassia",
+  "zona": "Corso Francia",
+  "lat": 41.9311932,
+  "lon": 12.4725305,
+  "nome": "Corso di Francia, Parioli, Municipio Roma II, Roma, Roma Capitale, Lazio, 00196, Italia"
+ },
+ "cassia|Tor di Quinto": {
+  "acc": "cassia",
+  "zona": "Tor di Quinto",
+  "lat": 41.9503664,
+  "lon": 12.4900375,
+  "nome": "Tor di Quinto, Via della Stazione di Tor di Quinto, Tor di Quinto, Municipio Roma XV, Roma"
+ },
+ "cassia|Tomba di Nerone": {
+  "acc": "cassia",
+  "zona": "Tomba di Nerone",
+  "lat": 41.9666623,
+  "lon": 12.435675,
+  "nome": "Tomba di Nerone, Roma, Roma Capitale, Lazio, 00189, Italia"
+ },
+ "cassia|Grottarossa": {
+  "acc": "cassia",
+  "zona": "Grottarossa",
+  "lat": 41.970664,
+  "lon": 12.4810632,
+  "nome": "Grottarossa, Municipio Roma XV, Saxa Rubra, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "cassia|Saxa Rubra": {
+  "acc": "cassia",
+  "zona": "Saxa Rubra",
+  "lat": 41.9742823,
+  "lon": 12.4930507,
+  "nome": "Saxa Rubra, Via Flaminia, Grottarossa, Municipio Roma XV, Saxa Rubra, Roma, Roma Capitale,"
+ },
+ "cassia|Prima Porta": {
+  "acc": "cassia",
+  "zona": "Prima Porta",
+  "lat": 42.0019746,
+  "lon": 12.4859701,
+  "nome": "Prima Porta, Casale Prima Porta, Roma, Roma Capitale, Lazio, 00188, Italia"
+ },
+ "cassia|Labaro": {
+  "acc": "cassia",
+  "zona": "Labaro",
+  "lat": 41.9902225,
+  "lon": 12.4892449,
+  "nome": "Labaro, Municipio Roma XV, Saxa Rubra, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "cassia|La Giustiniana": {
+  "acc": "cassia",
+  "zona": "La Giustiniana",
+  "lat": 41.9830996,
+  "lon": 12.4123146,
+  "nome": "La Giustiniana, Municipio Roma XV, Roma, Roma Capitale, Lazio, Italia"
+ },
+ "cassia|La Storta": {
+  "acc": "cassia",
+  "zona": "La Storta",
+  "lat": 42.0028528,
+  "lon": 12.3806912,
+  "nome": "La Storta, Piazzale della Stazione della Storta, La Castelluccia, La Storta, Roma, Roma Ca"
+ },
+ "monteverde|Monteverde Nuovo": {
+  "acc": "monteverde",
+  "zona": "Monteverde Nuovo",
+  "lat": 41.869,
+  "lon": 12.449
+ }
+}

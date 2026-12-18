@@ -1,0 +1,24 @@
+{
+ "model": "gemini-3.1-flash-tts-preview",
+ "voice": "Umbriel",
+ "usage": {
+  "promptTokenCount": 346,
+  "candidatesTokenCount": 1342,
+  "totalTokenCount": 1688,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 346
+   }
+  ],
+  "candidatesTokensDetails": [
+   {
+    "modality": "AUDIO",
+    "tokenCount": 1342
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "seconds": 53.19,
+ "took": 18.5
+}

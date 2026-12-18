@@ -1,0 +1,163 @@
+{
+ "durata_s": 55.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Cine città, 1951, una parola che i nonni ricordano. Ed ecco a voi il cuizone di Cine città, gira la ruota, tema di oggi parole. 1951, arrivano i colos salamericani come Quovadis, come ribattezzano Cine città. Cine l'andia, ho livuto sul tevere o Roma studios. Cinque secondi. Ho livuto sul tevere. Nel 51 qui si gira Quovadis e poi arrivano tanti altri colos salamericani come viva. I guadagni fatte in Italia andavano reinvestiti qui. Radoppi come chiamavano i tecnici di Cine città, quei film in costumere o mano. Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.6,
+    "t": "Cine città, 1951, una parola che i nonni ricordano."
+   },
+   {
+    "da": 5.6,
+    "a": 14.9,
+    "t": "Ed ecco a voi il cuizone di Cine città, gira la ruota, tema di oggi parole."
+   },
+   {
+    "da": 14.9,
+    "a": 22.5,
+    "t": "1951, arrivano i colos salamericani come Quovadis, come ribattezzano Cine città."
+   },
+   {
+    "da": 22.5,
+    "a": 26.3,
+    "t": "Cine l'andia, ho livuto sul tevere o Roma studios."
+   },
+   {
+    "da": 26.3,
+    "a": 27.5,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 32.8,
+    "a": 34.6,
+    "t": "Ho livuto sul tevere."
+   },
+   {
+    "da": 34.6,
+    "a": 40.8,
+    "t": "Nel 51 qui si gira Quovadis e poi arrivano tanti altri colos salamericani come viva."
+   },
+   {
+    "da": 40.8,
+    "a": 44.2,
+    "t": "I guadagni fatte in Italia andavano reinvestiti qui."
+   },
+   {
+    "da": 44.2,
+    "a": 49.6,
+    "t": "Radoppi come chiamavano i tecnici di Cine città, quei film in costumere o mano."
+   },
+   {
+    "da": 49.6,
+    "a": 51.0,
+    "t": "Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 51.0,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 5.4,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.199999809265137,
+    25.600000381469727,
+    3.5
+   ],
+   [
+    15.600000381469727,
+    30.799999237060547,
+    3.200000047683716
+   ],
+   [
+    6.800000190734863,
+    32.70000076293945,
+    3.0
+   ],
+   [
+    11.600000381469727,
+    19.200000762939453,
+    1.2000000476837158
+   ],
+   [
+    29.299999237060547,
+    1.2999999523162842,
+    0.5
+   ],
+   [
+    29.399999618530273,
+    1.2999999523162842,
+    0.5
+   ],
+   [
+    29.600000381469727,
+    1.5,
+    0.699999988079071
+   ],
+   [
+    29.399999618530273,
+    19.899999618530273,
+    0.5
+   ],
+   [
+    29.600000381469727,
+    20.5,
+    6.0
+   ],
+   [
+    20.100000381469727,
+    6.0,
+    0.800000011920929
+   ],
+   [
+    17.100000381469727,
+    32.599998474121094,
+    1.899999976158142
+   ],
+   [
+    17.0,
+    32.5,
+    6.699999809265137
+   ],
+   [
+    17.299999237060547,
+    32.599998474121094,
+    6.5
+   ],
+   [
+    21.5,
+    30.899999618530273,
+    4.199999809265137
+   ],
+   [
+    21.799999237060547,
+    34.0,
+    14.5
+   ],
+   [
+    12.699999809265137,
+    18.600000381469727,
+    8.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Cine città, 1951, una parola che i nonni ricordano. Ed ecco a voi il cuizone di …»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-cinecitta-2"
+}

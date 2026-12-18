@@ -1,0 +1,77 @@
+{
+ "id": "vip-pietralata-daniele-petrucci",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-daniele-petrucci.mp4",
+ "titolo": "vip pietralata daniele petrucci",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La storia di Daniele Bucetto Petrucci è radicata nella zona (San Basilio e Pietralata) e ricca di aneddoti veraci.",
+   "Non rispetta pienamente la regola base della rubrica: Petrucci ci ha soprattutto lavorato e si è allenato lì, mentre non è chiaro se sia nato o cresciuto a Pietralata.",
+   "Manca del tutto la domanda finale per stimolare i commenti degli abitanti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Chiarire fin da subito dove viveva o è cresciuto Petrucci nel quadrante, per non farlo sembrare solo il luogo di lavoro/palestra.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti a commentare (es. 'Vi ricordate i suoi match o vi siete mai allenati con lui?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1099,
+   "token_out": 298,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Tolsi 1 punto per la mancanza totale di una foto o ritratto del protagonista (Daniele Petrucci), sostituito solo da testo su sfondo marrone.",
+   "Tolsi 0,5 punti per la chiusura senza alcuna domanda finale né scritta né detta, come richiesto dalla rubrica.",
+   "Tolsi complessivamente 1 punto per abuso di cartelli di solo testo (a 11-18 s, 25-27 s, 31-35 s, 36-43 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere foto o filmati d'archivio di Daniele Petrucci e dei suoi incontri al posto dei cartelli con solo testo (tra 09 s e 18 s e tra 36 s e 43 s)",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale detta dalla voce e scritta a schermo prima della chiusura (es. 'Conoscevi la storia di Bucetto?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la schermata finale della citazione con immagini della palestra reale o di allenamento",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6028,
+   "token_out": 393,
+   "usd": 0.00599,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:45"
+}

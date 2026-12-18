@@ -1,0 +1,168 @@
+{
+ "durata_s": 49.22,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Pietralata 1959. Una domanda per chiama i libri. E' d'Equa voi il cui zone di Pietralata. Gira la ruota. Tema di oggi, libri. Nel 1959, Pasolini pubblica un romanzo il cui protagonista vive a Pietralata. Quale? Ragazzi di vita. Una vita violenta o teorema. Cinque secondi. Una vita violenta. Tomaso Puzzi li vive in una baracopoli sulla niene a Pietralata. Il romanzo arriva in finale al pregno striga. Radopi. Come si chiama la baracopoli del romanzo? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Pietralata 1959. Una domanda per chiama i libri."
+   },
+   {
+    "da": 5.2,
+    "a": 9.0,
+    "t": "E' d'Equa voi il cui zone di Pietralata."
+   },
+   {
+    "da": 9.0,
+    "a": 14.3,
+    "t": "Gira la ruota. Tema di oggi, libri."
+   },
+   {
+    "da": 14.3,
+    "a": 20.3,
+    "t": "Nel 1959, Pasolini pubblica un romanzo il cui protagonista vive a Pietralata."
+   },
+   {
+    "da": 20.3,
+    "a": 24.8,
+    "t": "Quale? Ragazzi di vita. Una vita violenta o teorema."
+   },
+   {
+    "da": 24.8,
+    "a": 32.7,
+    "t": "Cinque secondi. Una vita violenta."
+   },
+   {
+    "da": 32.7,
+    "a": 36.6,
+    "t": "Tomaso Puzzi li vive in una baracopoli sulla niene a Pietralata."
+   },
+   {
+    "da": 36.6,
+    "a": 39.8,
+    "t": "Il romanzo arriva in finale al pregno striga."
+   },
+   {
+    "da": 39.8,
+    "a": 40.9,
+    "t": "Radopi."
+   },
+   {
+    "da": 40.9,
+    "a": 43.3,
+    "t": "Come si chiama la baracopoli del romanzo?"
+   },
+   {
+    "da": 43.3,
+    "a": 44.9,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 44.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 7.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.799999237060547,
+    20.899999618530273,
+    1.2999999523162842
+   ],
+   [
+    18.200000762939453,
+    28.100000381469727,
+    0.699999988079071
+   ],
+   [
+    10.5,
+    29.100000381469727,
+    2.9000000953674316
+   ],
+   [
+    10.800000190734863,
+    20.100000381469727,
+    1.2000000476837158
+   ],
+   [
+    12.0,
+    19.700000762939453,
+    7.599999904632568
+   ],
+   [
+    28.200000762939453,
+    1.2999999523162842,
+    0.5
+   ],
+   [
+    28.200000762939453,
+    1.7999999523162842,
+    1.0
+   ],
+   [
+    28.0,
+    14.100000381469727,
+    0.8999999761581421
+   ],
+   [
+    27.700000762939453,
+    18.0,
+    6.699999809265137
+   ],
+   [
+    28.299999237060547,
+    18.399999618530273,
+    5.0
+   ],
+   [
+    16.600000381469727,
+    13.300000190734863,
+    2.5
+   ],
+   [
+    16.899999618530273,
+    46.70000076293945,
+    2.0
+   ],
+   [
+    16.799999237060547,
+    46.5,
+    5.599999904632568
+   ],
+   [
+    22.200000762939453,
+    19.700000762939453,
+    2.4000000953674316
+   ],
+   [
+    22.899999618530273,
+    26.700000762939453,
+    12.899999618530273
+   ],
+   [
+    12.600000381469727,
+    17.399999618530273,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-pietralata-1"
+}

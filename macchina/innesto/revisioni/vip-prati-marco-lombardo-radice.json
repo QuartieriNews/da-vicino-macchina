@@ -1,0 +1,65 @@
+{
+ "id": "vip-prati-marco-lombardo-radice",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-marco-lombardo-radice.mp4",
+ "titolo": "vip prati marco lombardo radice",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Personaggio straordinario con legami chiarissimi e precisi nel quartiere (piazza Bainsizza, Belli, Mamiani).",
+   "Racconto intenso ed emozionante che intreccia la biografia locale con un libro generazionale ('Porci con le ali').",
+   "Manca del tutto la domanda finale per ingaggiare il pubblico nei commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere in chiusura una domanda diretta per la community, ad esempio chiedendo chi si ricorda di lui o chi ha letto 'Porci con le ali' ai tempi della scuola nel quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1095,
+   "token_out": 221,
+   "usd": 0.00165,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 per mancato rispetto della regola del nome nei primi 2 s (a video c'è scritto solo 'Prati' invece di 'quartiere Prati', e la voce non lo nomina affatto all'inizio).",
+   "-0.5 per chiusura senza domanda o invito a rispondere a 47-53 s."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s correggere la scritta iniziale in «quartiere Prati» e far nominare il quartiere anche alla voce per rispettare la regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 47-53 s inserire una domanda finale detta e scritta per stimolare i commenti prima della schermata di chiusura",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6027,
+   "token_out": 278,
+   "usd": 0.00556,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:51"
+}

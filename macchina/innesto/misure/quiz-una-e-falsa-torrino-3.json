@@ -1,0 +1,153 @@
+{
+ "durata_s": 55.47,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose sotto rino, due sono vere, una e una bugea. 1. Via Sant'Andrea Corcini ricorda un fiorentino che da giovane faceva una vita di soluta e poi diventossando. 2. Il divino amore nasce da una leggenda del 1740. Un peligrino assalito dai cani si salvo pregando la madonna di una torre. 3. Nel 1952, l'aggip di ricordatei, scelse come simbolo un leone alato. Quale è falsa? 4 secondi. 2. Vero. 3. FALSO. Era il cane a 6 ampe. Sselfo con un concorso e disegnato da Luigi Brogini. Lo usano ancora oggi. La vi vi capito. Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.1,
+    "t": "3 cose sotto rino, due sono vere, una e una bugea."
+   },
+   {
+    "da": 5.1,
+    "a": 11.8,
+    "t": "1. Via Sant'Andrea Corcini ricorda un fiorentino che da giovane faceva una vita di soluta"
+   },
+   {
+    "da": 11.8,
+    "a": 19.2,
+    "t": "e poi diventossando. 2. Il divino amore nasce da una leggenda del 1740. Un peligrino"
+   },
+   {
+    "da": 19.2,
+    "a": 26.6,
+    "t": "assalito dai cani si salvo pregando la madonna di una torre. 3. Nel 1952, l'aggip di"
+   },
+   {
+    "da": 26.6,
+    "a": 32.3,
+    "t": "ricordatei, scelse come simbolo un leone alato. Quale è falsa? 4 secondi."
+   },
+   {
+    "da": 32.3,
+    "a": 45.1,
+    "t": "2. Vero. 3. FALSO. Era il cane a 6 ampe. Sselfo con un concorso e disegnato da Luigi"
+   },
+   {
+    "da": 45.1,
+    "a": 49.5,
+    "t": "Brogini. Lo usano ancora oggi. La vi vi capito."
+   },
+   {
+    "da": 49.5,
+    "a": 51.5,
+    "t": "Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 51.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.5,
+    14.199999809265137,
+    1.100000023841858
+   ],
+   [
+    15.5,
+    17.899999618530273,
+    1.100000023841858
+   ],
+   [
+    18.399999618530273,
+    27.299999237060547,
+    9.100000381469727
+   ],
+   [
+    18.700000762939453,
+    27.399999618530273,
+    9.100000381469727
+   ],
+   [
+    13.600000381469727,
+    28.100000381469727,
+    6.400000095367432
+   ],
+   [
+    12.399999618530273,
+    27.5,
+    6.400000095367432
+   ],
+   [
+    12.100000381469727,
+    27.5,
+    6.400000095367432
+   ],
+   [
+    14.600000381469727,
+    28.0,
+    6.5
+   ],
+   [
+    14.600000381469727,
+    28.100000381469727,
+    6.5
+   ],
+   [
+    16.700000762939453,
+    28.600000381469727,
+    3.200000047683716
+   ],
+   [
+    11.5,
+    28.700000762939453,
+    1.100000023841858
+   ],
+   [
+    16.100000381469727,
+    34.0,
+    1.100000023841858
+   ],
+   [
+    21.5,
+    38.400001525878906,
+    1.100000023841858
+   ],
+   [
+    21.5,
+    38.400001525878906,
+    1.100000023841858
+   ],
+   [
+    9.199999809265137,
+    12.0,
+    1.100000023841858
+   ],
+   [
+    11.399999618530273,
+    16.799999237060547,
+    9.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-torrino-3"
+}

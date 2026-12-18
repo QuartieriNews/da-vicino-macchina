@@ -1,0 +1,153 @@
+{
+ "durata_s": 55.12,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Guttuso nel 1931, Fontana nel 1935, è la mostra che li ha fatti conoscere, si chiama Quadri Annale di Roma e la sua casa è il casino nobile di Villa Carpegna all'Aurelio, ma l'edizione del 2012 salta, mancano i fondi. Nel 2015, per farla ripartire, viene chiamato Franco Bernabe, il suo mondo all'industria, intraleni nel 1983 come assistente del Presidente, nove anni dopo ne ha amministratore delegato e la porta in borsa, amilano New York e Londra, poi guida per due volte telecomitaria, ma ha già presieduto l'abiennale di Venezia e il mart di Rovereto. Alla Quadri Annale scrive a 70 curatori sotto i 40 anni. Nel 8 e il 2012, la mostra torna al palazzo delle sposizioni con 99 artisti.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 8.9,
+    "t": "Guttuso nel 1931, Fontana nel 1935, è la mostra che li ha fatti conoscere, si chiama"
+   },
+   {
+    "da": 8.9,
+    "a": 14.0,
+    "t": "Quadri Annale di Roma e la sua casa è il casino nobile di Villa Carpegna all'Aurelio,"
+   },
+   {
+    "da": 14.0,
+    "a": 20.4,
+    "t": "ma l'edizione del 2012 salta, mancano i fondi. Nel 2015, per farla ripartire, viene chiamato"
+   },
+   {
+    "da": 20.4,
+    "a": 27.6,
+    "t": "Franco Bernabe, il suo mondo all'industria, intraleni nel 1983 come assistente del Presidente,"
+   },
+   {
+    "da": 27.6,
+    "a": 33.5,
+    "t": "nove anni dopo ne ha amministratore delegato e la porta in borsa, amilano New York e Londra,"
+   },
+   {
+    "da": 33.5,
+    "a": 39.0,
+    "t": "poi guida per due volte telecomitaria, ma ha già presieduto l'abiennale di Venezia e il"
+   },
+   {
+    "da": 39.0,
+    "a": 45.7,
+    "t": "mart di Rovereto. Alla Quadri Annale scrive a 70 curatori sotto i 40 anni. Nel 8"
+   },
+   {
+    "da": 45.7,
+    "a": 50.6,
+    "t": "e il 2012, la mostra torna al palazzo delle sposizioni con 99 artisti."
+   }
+  ],
+  "fine_voce_s": 50.6,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    4.599999904632568,
+    12.300000190734863,
+    7.599999904632568
+   ],
+   [
+    4.400000095367432,
+    19.600000381469727,
+    9.199999809265137
+   ],
+   [
+    4.699999809265137,
+    20.200000762939453,
+    7.400000095367432
+   ],
+   [
+    34.29999923706055,
+    22.899999618530273,
+    25.899999618530273
+   ],
+   [
+    3.9000000953674316,
+    12.699999809265137,
+    8.0
+   ],
+   [
+    20.600000381469727,
+    19.700000762939453,
+    17.600000381469727
+   ],
+   [
+    32.70000076293945,
+    20.799999237060547,
+    21.0
+   ],
+   [
+    7.199999809265137,
+    18.899999618530273,
+    12.199999809265137
+   ],
+   [
+    7.599999904632568,
+    18.700000762939453,
+    13.199999809265137
+   ],
+   [
+    14.699999809265137,
+    14.699999809265137,
+    13.600000381469727
+   ],
+   [
+    6.900000095367432,
+    19.700000762939453,
+    14.5
+   ],
+   [
+    3.799999952316284,
+    25.700000762939453,
+    5.0
+   ],
+   [
+    5.300000190734863,
+    17.299999237060547,
+    10.0
+   ],
+   [
+    9.800000190734863,
+    20.100000381469727,
+    10.899999618530273
+   ],
+   [
+    3.5999999046325684,
+    8.300000190734863,
+    4.900000095367432
+   ],
+   [
+    9.899999618530273,
+    24.0,
+    10.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Guttuso nel 1931, Fontana nel 1935, è la mostra che li ha fatti conoscere, si ch…»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "vip-aurelio-franco-bernabe"
+}

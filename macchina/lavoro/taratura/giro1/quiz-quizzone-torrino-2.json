@@ -1,0 +1,59 @@
+{
+ "contenuto": {
+  "voto": 4.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Piazza Guglielmo Marconi e l'obelisco si trovano all'EUR, non a Torrino: il legame con il quartiere è del tutto assente.",
+   "La domanda sull'accensione del Cristo Redentore è un aneddoto storico-scientifico generale, non un quiz legato al vissuto locale del quartiere.",
+   "La stazione radio da cui Marconi trasmise nel 1931 era a Coltano (Pisa) o da Roma centro/Vaticano, nessun nesso con l'area Torrino."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spostare il contenuto sulla pagina EUR (o riformulare totalmente con un soggetto reale e identitario di Torrino) e correggere il focus su un elemento che chi vive a Torrino vede o frequenta davvero.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1058,
+   "token_out": 252,
+   "usd": 0.00174,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Marconi accende da Roma il Cristo di Rio: fatto che sorprende",
+  "r": 7.0,
+  "n": "Apre sull'obelisco, buona foto"
+ },
+ "id": "quiz-quizzone-torrino-2",
+ "avvisi_codice": [
+  "picco audio -0.2 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Struttura del quiz rispettata con ottimo ritmo e grafica d'epoca coerente",
+   "Immagini pertinenti per ogni passaggio e risposta ben illustrata",
+   "Tempi tecnici perfetti: coda sotto i 3 secondi e nessun fermo immagine lungo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 15 s la domanda arriva con un filo di ritardo rispetto all'obiettivo dei 12 secondi: accorciare leggermente l'animazione della ruota",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "_uso": {
+   "token_in": 6116,
+   "token_out": 177,
+   "usd": 0.00525,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

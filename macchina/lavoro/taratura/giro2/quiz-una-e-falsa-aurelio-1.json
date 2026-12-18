@@ -1,0 +1,57 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sull'Aurelia che andava a Napoli è troppo facile e banale: qualsiasi romano sa che l'Aurelia va a nord verso la Toscana.",
+   "Il fatto su Gregorio VII e Canossa è pura cultura generale scolastica, senza alcun aneddoto legato specificamente alla strada o al quartiere.",
+   "Manca completamente l'effetto sorpresa o una ricompensa interessante per chi vive nella zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia dell'Aurelia verso Napoli con un dettaglio storico o toponomastico locale più sottile e verosimile (es. sul tracciato originale o sulle fornaci di Valle Aurelia).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire il fatto su Villa Carpegna o sostituire quello su Gregorio VII con aneddoti che svelino curiosità inedite del quartiere (come la storia della cupola di San Pietro vista da via Piccolomini o le fornaci).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1065,
+   "token_out": 316,
+   "usd": 0.00198,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Punto di partenza 8: rispetto pieno della struttura del format, con tempi e ritmo ben scanditi.",
+   "Ottimo uso dello spazio con le carte e la tabella di riepilogo con countdown e verdetti leggibili.",
+   "Nessun difetto grave o lieve riscontrato: aggancio immediato, immagini pertinenti e chiusura con call to action presente."
+  ],
+  "modifiche": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5130,
+   "token_out": 140,
+   "usd": 0.00437,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.5,
+  "g": "Medio",
+  "m": "Cambiare la bugia",
+  "p": "«L'Aurelia arrivava a Napoli»: bugia troppo facile",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-aurelio-1",
+ "avvisi_codice": []
+}

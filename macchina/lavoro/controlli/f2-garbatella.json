@@ -1,0 +1,58 @@
+{
+ "durata_s": 50.56,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -0.1,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero Garbatella? Una di queste tre è falsa. 1. Secondo la tradizione il nome viene da uno stessa gentile, la garbata o stella. 2. Ci sono quattro grandi lotti chiamati alberghi, rosso, bianco, giallo e beige. 3. Le Sgarbatelle erano un gruppo di ragazze famose per i loro scherzi. Quale è falsa? 4 secondi. 2. Vero. 3. Falso! Erano una società di mutuo soccorso nata nel dopoguerra. Le donne del quartiere aiutavano le famiglie in difficoltà. L'avevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.6,
+    "t": "Conosci davvero Garbatella? Una di queste tre è falsa."
+   },
+   {
+    "da": 4.6,
+    "a": 11.6,
+    "t": "1. Secondo la tradizione il nome viene da uno stessa gentile, la garbata o stella."
+   },
+   {
+    "da": 11.6,
+    "a": 19.1,
+    "t": "2. Ci sono quattro grandi lotti chiamati alberghi, rosso, bianco, giallo e beige."
+   },
+   {
+    "da": 19.1,
+    "a": 24.4,
+    "t": "3. Le Sgarbatelle erano un gruppo di ragazze famose per i loro scherzi."
+   },
+   {
+    "da": 24.8,
+    "a": 35.9,
+    "t": "Quale è falsa? 4 secondi. 2. Vero. 3. Falso!"
+   },
+   {
+    "da": 35.9,
+    "a": 42.9,
+    "t": "Erano una società di mutuo soccorso nata nel dopoguerra. Le donne del quartiere aiutavano le famiglie in difficoltà."
+   },
+   {
+    "da": 42.9,
+    "a": 46.9,
+    "t": "L'avevi capito? Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 46.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.7,
+ "tagli_al_minuto": 3.6,
+ "avvisi": [
+  "picco audio -0.1 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.7 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

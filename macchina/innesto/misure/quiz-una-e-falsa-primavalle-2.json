@@ -1,0 +1,149 @@
+{
+ "durata_s": 55.45,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 36.5,
+   "durata_s": 8.9
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose su prima valle, due sono vere, una è una buccia, uno negli anni venti la via di prima valle si chiamava via del pidocchio, due rossellini girò Roma città aperta tra le case popolari di Via Borromeo, tre il parco del pineto con la pineta sacchetti è il secondo parco più grande di Roma, quale è falsa? quattro secondi, uno, vero, due, falso, l'irrossellini girò Europa 51 nel 1951, alcune con parcerano abitanti i veri del quartiere, tre, vero, l'avevi capito, scrivini i commenti il numero che avevi scelto,",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 9.2,
+    "t": "tre cose su prima valle, due sono vere, una è una buccia, uno negli anni venti la via di prima"
+   },
+   {
+    "da": 9.2,
+    "a": 17.3,
+    "t": "valle si chiamava via del pidocchio, due rossellini girò Roma città aperta tra le case"
+   },
+   {
+    "da": 17.3,
+    "a": 24.7,
+    "t": "popolari di Via Borromeo, tre il parco del pineto con la pineta sacchetti è il secondo parco"
+   },
+   {
+    "da": 24.7,
+    "a": 38.5,
+    "t": "più grande di Roma, quale è falsa? quattro secondi, uno, vero, due, falso, l'irrossellini girò"
+   },
+   {
+    "da": 38.5,
+    "a": 48.6,
+    "t": "Europa 51 nel 1951, alcune con parcerano abitanti i veri del quartiere, tre, vero, l'avevi capito,"
+   },
+   {
+    "da": 48.6,
+    "a": 51.4,
+    "t": "scrivini i commenti il numero che avevi scelto,"
+   }
+  ],
+  "fine_voce_s": 51.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.1,
+ "tagli_al_minuto": 3.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.100000381469727,
+    15.800000190734863,
+    1.0
+   ],
+   [
+    16.100000381469727,
+    19.799999237060547,
+    1.0
+   ],
+   [
+    22.299999237060547,
+    37.599998474121094,
+    6.199999809265137
+   ],
+   [
+    22.600000381469727,
+    37.900001525878906,
+    6.199999809265137
+   ],
+   [
+    15.899999618530273,
+    29.200000762939453,
+    6.699999809265137
+   ],
+   [
+    15.899999618530273,
+    29.299999237060547,
+    6.699999809265137
+   ],
+   [
+    16.700000762939453,
+    31.0,
+    6.599999904632568
+   ],
+   [
+    17.0,
+    31.399999618530273,
+    6.599999904632568
+   ],
+   [
+    17.100000381469727,
+    28.5,
+    3.4000000953674316
+   ],
+   [
+    17.100000381469727,
+    28.5,
+    2.200000047683716
+   ],
+   [
+    22.200000762939453,
+    31.899999618530273,
+    1.0
+   ],
+   [
+    21.899999618530273,
+    32.79999923706055,
+    1.0
+   ],
+   [
+    21.899999618530273,
+    32.79999923706055,
+    1.0
+   ],
+   [
+    21.899999618530273,
+    37.29999923706055,
+    1.0
+   ],
+   [
+    9.800000190734863,
+    12.600000381469727,
+    1.0
+   ],
+   [
+    12.699999809265137,
+    18.899999618530273,
+    8.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.1 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.9 s da 36.5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-primavalle-2"
+}

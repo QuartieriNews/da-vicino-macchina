@@ -1,0 +1,171 @@
+{
+ "durata_s": 57.73,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'alba del 15 aprile 1987, il professor Federico Caffano esce dalla sua casa di Bialberto Cattololo a Monte Massi, non tornerà mai più. Sulla scrivania restano gli occhiali, loro loggio, e li chiavi di casa. Nato a pescara nel 1914, si laurea alla sapienza e comincia a lavorare alla banca d'Italia. Dopo la guerra studia all'Undra ti vent'a uno dei grandi interpreti italiani Ikeins. Dal 1959, i segni appolitiche economiche alla sapienza, segui più di mille tesi di laurea, tra quei quelli di Mario Draghi e in aziovisco. Per giorni la polizia lo cerca con cani e dei cotteri, e coloro molti dei suoi hexaglievi. Nel 1998, il tribunale ne di Chiara la morte presunta. Lo scrittore il manorea racconterà la sua storia in un libro. L'ultima lezione.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 8.2,
+    "t": "All'alba del 15 aprile 1987, il professor Federico Caffano esce dalla sua casa di Bialberto"
+   },
+   {
+    "da": 8.2,
+    "a": 12.4,
+    "t": "Cattololo a Monte Massi, non tornerà mai più."
+   },
+   {
+    "da": 12.4,
+    "a": 17.2,
+    "t": "Sulla scrivania restano gli occhiali, loro loggio, e li chiavi di casa."
+   },
+   {
+    "da": 17.2,
+    "a": 25.2,
+    "t": "Nato a pescara nel 1914, si laurea alla sapienza e comincia a lavorare alla banca d'Italia."
+   },
+   {
+    "da": 25.2,
+    "a": 30.9,
+    "t": "Dopo la guerra studia all'Undra ti vent'a uno dei grandi interpreti italiani Ikeins."
+   },
+   {
+    "da": 30.9,
+    "a": 37.1,
+    "t": "Dal 1959, i segni appolitiche economiche alla sapienza, segui più di mille tesi di laurea,"
+   },
+   {
+    "da": 37.1,
+    "a": 40.5,
+    "t": "tra quei quelli di Mario Draghi e in aziovisco."
+   },
+   {
+    "da": 40.5,
+    "a": 43.4,
+    "t": "Per giorni la polizia lo cerca con cani e dei cotteri,"
+   },
+   {
+    "da": 43.4,
+    "a": 45.7,
+    "t": "e coloro molti dei suoi hexaglievi."
+   },
+   {
+    "da": 45.7,
+    "a": 50.7,
+    "t": "Nel 1998, il tribunale ne di Chiara la morte presunta."
+   },
+   {
+    "da": 50.7,
+    "a": 54.1,
+    "t": "Lo scrittore il manorea racconterà la sua storia in un libro."
+   },
+   {
+    "da": 54.1,
+    "a": 55.4,
+    "t": "L'ultima lezione."
+   }
+  ],
+  "fine_voce_s": 55.4,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.700000762939453,
+    21.200000762939453,
+    9.399999618530273
+   ],
+   [
+    41.79999923706055,
+    34.29999923706055,
+    32.79999923706055
+   ],
+   [
+    32.900001525878906,
+    31.799999237060547,
+    31.399999618530273
+   ],
+   [
+    4.900000095367432,
+    20.200000762939453,
+    5.800000190734863
+   ],
+   [
+    6.0,
+    23.399999618530273,
+    8.399999618530273
+   ],
+   [
+    5.0,
+    13.5,
+    9.0
+   ],
+   [
+    6.599999904632568,
+    21.200000762939453,
+    7.800000190734863
+   ],
+   [
+    5.900000095367432,
+    14.600000381469727,
+    10.0
+   ],
+   [
+    6.0,
+    23.0,
+    3.9000000953674316
+   ],
+   [
+    14.399999618530273,
+    20.5,
+    13.399999618530273
+   ],
+   [
+    5.599999904632568,
+    11.5,
+    11.600000381469727
+   ],
+   [
+    8.399999618530273,
+    26.700000762939453,
+    8.899999618530273
+   ],
+   [
+    6.099999904632568,
+    19.200000762939453,
+    8.899999618530273
+   ],
+   [
+    5.900000095367432,
+    9.100000381469727,
+    10.0
+   ],
+   [
+    6.0,
+    14.199999809265137,
+    12.5
+   ],
+   [
+    5.800000190734863,
+    24.0,
+    6.099999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-primavalle-federico-caffe"
+}

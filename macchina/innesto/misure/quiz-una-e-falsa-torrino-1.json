@@ -1,0 +1,173 @@
+{
+ "durata_s": 52.88,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conoscita vero torrino una di queste tre è falsa. Uno, leur qui accanto è stato costruito per l'olimpia di del 1960. Due, al torrino c'è l'edificio civile più alto di Roma, la torre euro sky. Dre, il colosseo quadrato ha 54 archi suoni facciata. Qual è falsa? Quattro secondi. FALSO. Leur nasce per l'esposizione del 1942 per l'olimpia di del 1960 fu ampliato. Due? Ci sei cascato? Scrivi uno, due o tre. Qual è ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.0,
+    "t": "Conoscita vero torrino una di queste tre è falsa."
+   },
+   {
+    "da": 5.0,
+    "a": 11.9,
+    "t": "Uno, leur qui accanto è stato costruito per l'olimpia di del 1960."
+   },
+   {
+    "da": 11.9,
+    "a": 18.3,
+    "t": "Due, al torrino c'è l'edificio civile più alto di Roma, la torre euro sky."
+   },
+   {
+    "da": 18.3,
+    "a": 23.5,
+    "t": "Dre, il colosseo quadrato ha 54 archi suoni facciata."
+   },
+   {
+    "da": 23.5,
+    "a": 25.2,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 25.2,
+    "a": 26.6,
+    "t": "Quattro secondi."
+   },
+   {
+    "da": 26.6,
+    "a": 32.4,
+    "t": "FALSO."
+   },
+   {
+    "da": 32.4,
+    "a": 39.6,
+    "t": "Leur nasce per l'esposizione del 1942 per l'olimpia di del 1960 fu ampliato."
+   },
+   {
+    "da": 39.6,
+    "a": 44.5,
+    "t": "Due?"
+   },
+   {
+    "da": 44.5,
+    "a": 46.2,
+    "t": "Ci sei cascato?"
+   },
+   {
+    "da": 46.2,
+    "a": 47.8,
+    "t": "Scrivi uno, due o tre."
+   },
+   {
+    "da": 47.8,
+    "a": 49.1,
+    "t": "Qual è ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 49.1,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 3.4,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.5,
+    16.0,
+    1.100000023841858
+   ],
+   [
+    15.5,
+    18.799999237060547,
+    1.100000023841858
+   ],
+   [
+    10.0,
+    26.100000381469727,
+    6.300000190734863
+   ],
+   [
+    10.100000381469727,
+    26.5,
+    6.300000190734863
+   ],
+   [
+    11.699999809265137,
+    30.700000762939453,
+    6.300000190734863
+   ],
+   [
+    11.899999618530273,
+    31.100000381469727,
+    6.300000190734863
+   ],
+   [
+    18.700000762939453,
+    32.599998474121094,
+    6.400000095367432
+   ],
+   [
+    15.0,
+    27.399999618530273,
+    1.100000023841858
+   ],
+   [
+    15.199999809265137,
+    27.5,
+    3.0999999046325684
+   ],
+   [
+    10.100000381469727,
+    27.5,
+    1.100000023841858
+   ],
+   [
+    20.200000762939453,
+    27.799999237060547,
+    1.100000023841858
+   ],
+   [
+    20.200000762939453,
+    27.799999237060547,
+    1.100000023841858
+   ],
+   [
+    20.200000762939453,
+    34.0,
+    1.100000023841858
+   ],
+   [
+    9.100000381469727,
+    0.800000011920929,
+    1.100000023841858
+   ],
+   [
+    9.100000381469727,
+    11.800000190734863,
+    1.100000023841858
+   ],
+   [
+    11.399999618530273,
+    16.0,
+    9.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Conoscita vero torrino una di queste tre è falsa. Uno, leur qui accanto è stato …»): va detto «quartiere Torrino»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-torrino-1"
+}

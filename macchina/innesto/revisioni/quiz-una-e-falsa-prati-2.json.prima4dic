@@ -1,0 +1,66 @@
+{
+ "id": "quiz-una-e-falsa-prati-2",
+ "rubrica": "una-e-falsa",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-una-e-falsa-prati-2.mp4",
+ "titolo": "Della Valle e i gatti d'Angora · Prati, dagli orti dei frati · Il Mamiani, del 1885",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La curiosità sui gatti d'Angora legata a Pietro Della Valle è bizzarra e sorprendente per chi cammina in quella via.",
+   "La bugia sull'origine del nome Prati è verosimile ma l'etimologia reale (Prata Neronis / Prati di Castello) è abbastanza nota a chi vive in zona.",
+   "Il fatto sul liceo Mamiani (fondato nel 1885) è una nozione un po' arida basata solo su una data."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchisci il fatto sul Mamiani aggiungendo un dettaglio curioso o visivo (es. che nacque a piazza del Popolo e si trasferì qui nel 1923, o un aneddoto sull'edificio) invece della sola data di nascita.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1162,
+   "token_out": 270,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): all'inizio (0-2 s) sia la scritta che la voce dicono «Tre cose su Prati» anziché «quartiere Prati», violando la regola specifica dell'account.",
+   "Montaggio pulito, grafica coerente, ritmo corretto e chiusura presente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la prima scritta e la voce: dire e scrivere «Tre cose sul quartiere Prati:» invece di «Tre cose su Prati:».",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5629,
+   "token_out": 219,
+   "usd": 0.00504,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («tre cose suprati. 2 sono vere, 1 è una buccia, 1. Via Pietro della Valle ricorda…»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («tre cose suprati. 2 sono vere, 1 è una buccia, 1. Via Pietro della Valle ricorda…»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:46"
+}

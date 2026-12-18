@@ -1,0 +1,148 @@
+{
+ "durata_s": 51.43,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose suprati. 2 sono vere, 1 è una buccia, 1. Via Pietro della Valle ricorda un viaggiatore del 600, portò in Europa il primi gatti d'angora. 2. Il nome Prati viene dagli orti di un convento di frati. 3. Il liceo maniani, in biale delle milizie, alcun fine conprati, è nato nel 1885. Qual è falsa? 4 secondi. Vero, 2. Falsso. Nell'antica Roma qui c'erano i prati di nero, poi diventarono i prati di castello sotto castello Sant'Angelo. 3. Vero. Ci sei cascato? Scrivi 1, 2 o 3. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.8,
+    "a": 8.7,
+    "t": "tre cose suprati. 2 sono vere, 1 è una buccia, 1. Via Pietro della Valle ricorda un viaggiatore"
+   },
+   {
+    "da": 8.7,
+    "a": 15.9,
+    "t": "del 600, portò in Europa il primi gatti d'angora. 2. Il nome Prati viene dagli orti di un"
+   },
+   {
+    "da": 15.9,
+    "a": 21.6,
+    "t": "convento di frati. 3. Il liceo maniani, in biale delle milizie, alcun fine"
+   },
+   {
+    "da": 21.6,
+    "a": 27.2,
+    "t": "conprati, è nato nel 1885. Qual è falsa? 4 secondi."
+   },
+   {
+    "da": 27.2,
+    "a": 36.8,
+    "t": "Vero, 2. Falsso. Nell'antica Roma qui c'erano i prati di nero,"
+   },
+   {
+    "da": 36.8,
+    "a": 43.2,
+    "t": "poi diventarono i prati di castello sotto castello Sant'Angelo. 3. Vero. Ci sei"
+   },
+   {
+    "da": 43.2,
+    "a": 47.5,
+    "t": "cascato? Scrivi 1, 2 o 3. Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 47.5,
+  "inizio_voce_s": 0.8
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    14.5,
+    1.0
+   ],
+   [
+    16.700000762939453,
+    18.899999618530273,
+    1.0
+   ],
+   [
+    15.0,
+    31.299999237060547,
+    6.300000190734863
+   ],
+   [
+    14.800000190734863,
+    31.399999618530273,
+    6.199999809265137
+   ],
+   [
+    20.200000762939453,
+    22.5,
+    6.5
+   ],
+   [
+    12.300000190734863,
+    32.099998474121094,
+    5.699999809265137
+   ],
+   [
+    14.300000190734863,
+    37.099998474121094,
+    6.400000095367432
+   ],
+   [
+    14.300000190734863,
+    37.099998474121094,
+    6.400000095367432
+   ],
+   [
+    17.899999618530273,
+    26.600000381469727,
+    3.299999952316284
+   ],
+   [
+    17.899999618530273,
+    26.600000381469727,
+    2.5
+   ],
+   [
+    17.0,
+    31.0,
+    0.8999999761581421
+   ],
+   [
+    23.0,
+    31.700000762939453,
+    0.8999999761581421
+   ],
+   [
+    23.0,
+    31.700000762939453,
+    0.8999999761581421
+   ],
+   [
+    9.800000190734863,
+    0.800000011920929,
+    0.8999999761581421
+   ],
+   [
+    9.899999618530273,
+    12.600000381469727,
+    0.8999999761581421
+   ],
+   [
+    9.800000190734863,
+    16.299999237060547,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («tre cose suprati. 2 sono vere, 1 è una buccia, 1. Via Pietro della Valle ricorda…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-prati-2"
+}

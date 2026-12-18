@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda principale è pura cultura generale su Marconi e Rio, non c'entra con la vita o la storia del Torrino/EUR.",
+   "Il legame con il quartiere è forzato: si usa solo il pretesto della piazza intitolata a Marconi per fare un quiz generico.",
+   "Il raddoppio sull'obelisco dell'EUR è più pertinente, ma arriva tardi e la puntata resta incentrata su un fatto estraneo alla zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invertire la struttura mettendo al centro l'obelisco di piazza Marconi all'EUR (la sua storia, i rilievi o la travagliata inaugurazione) anziché l'evento dell'accensione a Rio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1214,
+   "token_out": 243,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: la domanda arriva troppo tardi, al secondo 15 invece che entro i 12 secondi.",
+   "La schermata della domanda (15-35 s) è un cartello di solo testo su sfondo scuro che dura ben 20 secondi senza immagini a supporto (-0.5).",
+   "Buona la tematizzazione grafica d'epoca, la ruota e l'immagine puntuale del Cristo di Rio per la risposta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 08-15 s velocizzare l'animazione della ruota e l'annuncio del tema per far comparire la domanda entro il secondo 12.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 15-35 s inserire un'immagine di repertorio o di contesto dietro il cartello della domanda per non lasciare lo schermo nero con solo testo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6224,
+   "token_out": 305,
+   "usd": 0.00581,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Marconi accende da Roma il Cristo di Rio: fatto che sorprende",
+  "r": 7.0,
+  "n": "Apre sull'obelisco, buona foto"
+ },
+ "id": "quiz-quizzone-torrino-2",
+ "avvisi_codice": []
+}

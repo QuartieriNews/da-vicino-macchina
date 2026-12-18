@@ -1,0 +1,169 @@
+{
+ "durata_s": 64.07,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 41.3,
+   "durata_s": 10.1
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conoci davvero Trieste Salario! Una di queste tre è falsa! Uno, ancora oggi il nome ufficiale della Piazza è Piazza della Sedia del Diavolo. Due, il nome Sedia del Diavolo viene dai bagliori rossastri dei fuocchi che pastori e vagabondi accellevano nel Rudere. Sì, tre! Nel 1882 dove oggi c'è Piazza, a di Sabeba, fu trovato un giacimento prehistorico di oltre 200 mila anni. Qual è falsa? Quattro secondi? Uno, falso! Fino al 1958. Poi su richiesta degli abitanti, la Piazza prese in nome di Elio Calistio, il inverto dell'impertore Adriano se poltone la toba. Dio, due, vero, tre, vero. Ci sei cascato? Scrivi uno, gualete e sembrava falsa!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.8,
+    "t": "Conoci davvero Trieste Salario! Una di queste tre è falsa!"
+   },
+   {
+    "da": 5.8,
+    "a": 12.8,
+    "t": "Uno, ancora oggi il nome ufficiale della Piazza è Piazza della Sedia del Diavolo."
+   },
+   {
+    "da": 12.8,
+    "a": 20.7,
+    "t": "Due, il nome Sedia del Diavolo viene dai bagliori rossastri dei fuocchi che pastori e vagabondi"
+   },
+   {
+    "da": 20.7,
+    "a": 22.5,
+    "t": "accellevano nel Rudere."
+   },
+   {
+    "da": 22.5,
+    "a": 30.4,
+    "t": "Sì, tre! Nel 1882 dove oggi c'è Piazza, a di Sabeba, fu trovato un giacimento prehistorico"
+   },
+   {
+    "da": 30.4,
+    "a": 36.1,
+    "t": "di oltre 200 mila anni. Qual è falsa? Quattro secondi?"
+   },
+   {
+    "da": 36.1,
+    "a": 47.3,
+    "t": "Uno, falso! Fino al 1958. Poi su richiesta degli abitanti, la Piazza prese in nome di Elio"
+   },
+   {
+    "da": 47.3,
+    "a": 51.2,
+    "t": "Calistio, il inverto dell'impertore Adriano se poltone la toba."
+   },
+   {
+    "da": 51.2,
+    "a": 56.4,
+    "t": "Dio, due, vero, tre, vero. Ci sei cascato?"
+   },
+   {
+    "da": 56.4,
+    "a": 60.1,
+    "t": "Scrivi uno, gualete e sembrava falsa!"
+   }
+  ],
+  "fine_voce_s": 60.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 2.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.0,
+    18.899999618530273,
+    1.0
+   ],
+   [
+    4.699999809265137,
+    4.199999809265137,
+    2.0
+   ],
+   [
+    20.100000381469727,
+    31.799999237060547,
+    6.199999809265137
+   ],
+   [
+    20.0,
+    32.70000076293945,
+    8.100000381469727
+   ],
+   [
+    20.100000381469727,
+    32.70000076293945,
+    8.100000381469727
+   ],
+   [
+    20.100000381469727,
+    33.0,
+    8.199999809265137
+   ],
+   [
+    10.699999809265137,
+    27.600000381469727,
+    6.800000190734863
+   ],
+   [
+    10.800000190734863,
+    27.799999237060547,
+    6.800000190734863
+   ],
+   [
+    18.0,
+    28.899999618530273,
+    1.0
+   ],
+   [
+    18.200000762939453,
+    28.899999618530273,
+    3.200000047683716
+   ],
+   [
+    22.700000762939453,
+    29.0,
+    0.8999999761581421
+   ],
+   [
+    22.799999237060547,
+    29.100000381469727,
+    0.8999999761581421
+   ],
+   [
+    22.899999618530273,
+    29.100000381469727,
+    0.8999999761581421
+   ],
+   [
+    22.899999618530273,
+    38.70000076293945,
+    0.8999999761581421
+   ],
+   [
+    10.300000190734863,
+    12.699999809265137,
+    0.8999999761581421
+   ],
+   [
+    14.899999618530273,
+    17.0,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 10.1 s da 41.3 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Conoci davvero Trieste Salario! Una di queste tre è falsa! Uno, ancora oggi il n…»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-trieste-salario-4"
+}

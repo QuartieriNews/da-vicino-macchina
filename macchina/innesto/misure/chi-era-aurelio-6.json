@@ -1,0 +1,196 @@
+{
+ "durata_s": 59.44,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'Aurelio c'è la via di una porta e di una salto nella nibbia. È via di porta cavalleggeri, ma chi erano i cavalleggeri? Erano la guardia cavallo del papa. Quando più quarto fa costruire qui vicino la loro caserma, la porta dell'emura prende il loro nome, prima si chiamava porta del torione. Il sei maggio del 1527, all'alba, l'esercito dell'imperatore ha salta Roma. Una nibbia fitta copre i soldati che scendono dal genicolo e i canoni di castel Sant'Angelo sparano alla cèca. A guidarli è Carlo di Bourbonne, toché ore dopo muore colpito da un archibuggata. A rivendicare il colpo saranno almeno in sei, tra loro lo scuttore ben ventocendini, poi i soldati scalano l'emura di Santo Spirito e comincia il sacco di Roma. E tu passando da porta cavalleggeri, hai mai guardato l'emura?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "All'Aurelio c'è la via di una porta e di una salto nella nibbia."
+   },
+   {
+    "da": 5.5,
+    "a": 9.9,
+    "t": "È via di porta cavalleggeri, ma chi erano i cavalleggeri?"
+   },
+   {
+    "da": 9.9,
+    "a": 12.9,
+    "t": "Erano la guardia cavallo del papa."
+   },
+   {
+    "da": 12.9,
+    "a": 16.5,
+    "t": "Quando più quarto fa costruire qui vicino la loro caserma,"
+   },
+   {
+    "da": 16.5,
+    "a": 21.5,
+    "t": "la porta dell'emura prende il loro nome, prima si chiamava porta del torione."
+   },
+   {
+    "da": 21.5,
+    "a": 25.5,
+    "t": "Il sei maggio del 1527, all'alba,"
+   },
+   {
+    "da": 25.5,
+    "a": 28.0,
+    "t": "l'esercito dell'imperatore ha salta Roma."
+   },
+   {
+    "da": 28.0,
+    "a": 31.5,
+    "t": "Una nibbia fitta copre i soldati che scendono dal genicolo"
+   },
+   {
+    "da": 31.5,
+    "a": 35.0,
+    "t": "e i canoni di castel Sant'Angelo sparano alla cèca."
+   },
+   {
+    "da": 35.0,
+    "a": 37.5,
+    "t": "A guidarli è Carlo di Bourbonne,"
+   },
+   {
+    "da": 37.5,
+    "a": 41.0,
+    "t": "toché ore dopo muore colpito da un archibuggata."
+   },
+   {
+    "da": 41.0,
+    "a": 44.0,
+    "t": "A rivendicare il colpo saranno almeno in sei,"
+   },
+   {
+    "da": 44.0,
+    "a": 46.5,
+    "t": "tra loro lo scuttore ben ventocendini,"
+   },
+   {
+    "da": 46.5,
+    "a": 49.5,
+    "t": "poi i soldati scalano l'emura di Santo Spirito"
+   },
+   {
+    "da": 49.5,
+    "a": 52.0,
+    "t": "e comincia il sacco di Roma."
+   },
+   {
+    "da": 52.0,
+    "a": 55.0,
+    "t": "E tu passando da porta cavalleggeri,"
+   },
+   {
+    "da": 55.0,
+    "a": 57.0,
+    "t": "hai mai guardato l'emura?"
+   }
+  ],
+  "fine_voce_s": 57.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.799999237060547,
+    25.399999618530273,
+    7.699999809265137
+   ],
+   [
+    15.899999618530273,
+    19.799999237060547,
+    6.900000095367432
+   ],
+   [
+    18.600000381469727,
+    31.5,
+    13.5
+   ],
+   [
+    5.0,
+    22.200000762939453,
+    13.399999618530273
+   ],
+   [
+    4.900000095367432,
+    24.799999237060547,
+    16.100000381469727
+   ],
+   [
+    21.700000762939453,
+    23.600000381469727,
+    22.799999237060547
+   ],
+   [
+    21.600000381469727,
+    26.5,
+    24.299999237060547
+   ],
+   [
+    24.799999237060547,
+    25.200000762939453,
+    26.700000762939453
+   ],
+   [
+    22.100000381469727,
+    25.799999237060547,
+    22.200000762939453
+   ],
+   [
+    25.5,
+    52.0,
+    25.100000381469727
+   ],
+   [
+    23.700000762939453,
+    24.899999618530273,
+    23.299999237060547
+   ],
+   [
+    23.700000762939453,
+    28.100000381469727,
+    22.5
+   ],
+   [
+    23.600000381469727,
+    28.799999237060547,
+    23.5
+   ],
+   [
+    21.899999618530273,
+    23.399999618530273,
+    26.299999237060547
+   ],
+   [
+    10.300000190734863,
+    14.5,
+    8.399999618530273
+   ],
+   [
+    19.100000381469727,
+    29.600000381469727,
+    20.700000762939453
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di una porta e di una salto nella nibbia. È via di porta …»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-aurelio-6"
+}

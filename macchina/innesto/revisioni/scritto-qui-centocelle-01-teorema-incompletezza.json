@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-centocelle-01-teorema-incompletezza",
+ "rubrica": "scritto-qui",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B1/b/scritto-qui-centocelle-01-teorema-incompletezza-1080p.mp4",
+ "titolo": "scritto qui centocelle 01 teorema incompletezza",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La trama del romanzo incuriosisce ed è ben sintetizzata",
+   "Manca l'indicazione di un luogo preciso o riconoscibile: parla solo genericamente di «un bar come tanti a Centocelle»",
+   "La promessa della rubrica di far riconoscere un posto specifico del quartiere non viene mantenuta"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare via, piazza o dettagli riconoscibili del bar/zona di Centocelle in cui è ambientata la scena nel libro, anziché dire «un bar come tanti»",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1014,
+   "token_out": 208,
+   "usd": 0.00154,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve rilevato.",
+   "Aggancio immediato con Centocelle ben identificato e ottimo ritmo narrativo.",
+   "Rivelazione del libro pulita e chiamata all'azione finale perfettamente a fuoco con il tema del bar."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4692,
+   "token_out": 129,
+   "usd": 0.004,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:19"
+}

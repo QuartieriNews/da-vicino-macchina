@@ -1,0 +1,112 @@
+{
+ "id": "quiz-quizzone-prati-1",
+ "rubrica": "il-quizzone",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-quizzone-prati-1.mp4",
+ "titolo": "Il Palazzo di Giustizia è finito nel 1911. Come lo chiamano i romani?",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il soprannome 'Palazzaccio' è arcinoto a chiunque a Roma e non offre alcuna sfida o esclusività per chi vive a Prati.",
+   "La spiegazione post-risposta è brevissima e non regala aneddoti sorprendenti o dettagli locali inediti.",
+   "Il quiz risulta nozionistico e scontato invece di premiare l'esperienza quotidiana del residente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare la domanda iniziale con un dettaglio meno scontato del cantiere o dell'edificio (es. il motivo del crollo delle fondazioni sul Tevere, o la statua rimossa) anziché chiedere il nome 'Palazzaccio'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire la spiegazione con un aneddoto locale specifico sui 22 anni di scandali o sul suicidio/destino dell'architetto Guglielmo Calderini.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1276,
+   "token_out": 309,
+   "usd": 0.00212,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per la regola dei nomi infranta all'inizio: compare solo 'Prati' invece di 'quartiere Prati'.",
+   "Togli 1 punto perché la prima domanda arriva a 15 s (dopo i 12 s previsti).",
+   "Togli 1 punto perché l'immagine del raddoppio a 41 s mostra la Chiesa del Sacro Cuore del Suffragio invece del Palazzaccio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 scrivere e pronunciare 'quartiere Prati' e non solo 'Prati', come prescritto dalla regola dei nomi per questo account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:41 sostituire la foto della Chiesa del Sacro Cuore del Suffragio con un dettaglio o un'altra immagine del Palazzaccio, coerente con la domanda.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:06-00:15 accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5702,
+   "token_out": 388,
+   "usd": 0.00573,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati 1111, solo chi è di zona lo sa. E' ecqua voi il cui sono di prati. Gira la…»): va detto «quartiere Prati»"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:33",
+ "contenuto_v1": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il soprannome «Palazzaccio» è notissimo a qualsiasi romano e turista, non offre alcuna sfida né senso di appartenenza a chi vive a Prati.",
+   "La spiegazione post-risposta è frettolosa e non svela aneddoti locali davvero inediti o sorprendenti.",
+   "La domanda di raddoppio sull'architetto (Calderini) è nozionismo da manuale scolastico, non curiosità viva del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare la domanda principale concentrandosi su dettagli visivi o aneddoti meno noti del cantiere (es. le statue rimosse, il cedimento delle fondazioni o il suicidio presunto dell'architetto) invece del soprannome arcinoto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la data nel testo della voce (dice 1111 invece di 1911).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel parlato si dice «finito nel 1111» invece del 1911."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1179,
+   "token_out": 346,
+   "usd": 0.00218,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

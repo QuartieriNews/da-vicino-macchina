@@ -1,0 +1,158 @@
+{
+ "durata_s": 55.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Monte Sacro 1948, una domanda per chiama il cinema. E' ecco a voi il cuizone di Monte Sacro. Gira la ruota, tema di oggi, cinema. Nel 1948, vicino a Ponte Tazio, un grande regista gira alcune scene di un capolavoro. Quale? Susha, ladri di biciclette o un berto di? Cinque secondi? Ladri di biciclette, vittoria di sicaggira qui, vicino al Ponte alcune scene del film. Il Ponte era nato nel 1922 per la Città Gerdino. Raddoppi, Ponte Tazio porta il nome di Ure. Chiera, rispondini cometti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.0,
+    "t": "Monte Sacro 1948, una domanda per chiama il cinema."
+   },
+   {
+    "da": 6.0,
+    "a": 10.0,
+    "t": "E' ecco a voi il cuizone di Monte Sacro."
+   },
+   {
+    "da": 10.0,
+    "a": 15.5,
+    "t": "Gira la ruota, tema di oggi, cinema."
+   },
+   {
+    "da": 15.5,
+    "a": 22.5,
+    "t": "Nel 1948, vicino a Ponte Tazio, un grande regista gira alcune scene di un capolavoro."
+   },
+   {
+    "da": 22.5,
+    "a": 27.5,
+    "t": "Quale? Susha, ladri di biciclette o un berto di?"
+   },
+   {
+    "da": 27.5,
+    "a": 34.3,
+    "t": "Cinque secondi?"
+   },
+   {
+    "da": 34.3,
+    "a": 40.3,
+    "t": "Ladri di biciclette, vittoria di sicaggira qui, vicino al Ponte alcune scene del film."
+   },
+   {
+    "da": 40.3,
+    "a": 44.3,
+    "t": "Il Ponte era nato nel 1922 per la Città Gerdino."
+   },
+   {
+    "da": 44.3,
+    "a": 50.3,
+    "t": "Raddoppi, Ponte Tazio porta il nome di Ure. Chiera, rispondini cometti."
+   }
+  ],
+  "fine_voce_s": 50.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 5.0,
+ "tagli_al_minuto": 6.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.199999809265137,
+    14.0,
+    6.599999904632568
+   ],
+   [
+    15.199999809265137,
+    22.700000762939453,
+    5.199999809265137
+   ],
+   [
+    7.0,
+    33.5,
+    2.9000000953674316
+   ],
+   [
+    12.100000381469727,
+    19.600000381469727,
+    1.100000023841858
+   ],
+   [
+    11.399999618530273,
+    19.200000762939453,
+    9.600000381469727
+   ],
+   [
+    29.399999618530273,
+    3.4000000953674316,
+    0.5
+   ],
+   [
+    29.299999237060547,
+    3.4000000953674316,
+    0.5
+   ],
+   [
+    29.899999618530273,
+    14.800000190734863,
+    1.0
+   ],
+   [
+    29.799999237060547,
+    19.899999618530273,
+    7.099999904632568
+   ],
+   [
+    29.0,
+    19.600000381469727,
+    4.5
+   ],
+   [
+    16.899999618530273,
+    10.300000190734863,
+    9.100000381469727
+   ],
+   [
+    17.5,
+    35.5,
+    1.600000023841858
+   ],
+   [
+    17.799999237060547,
+    35.5,
+    6.5
+   ],
+   [
+    24.399999618530273,
+    18.399999618530273,
+    4.0
+   ],
+   [
+    24.200000762939453,
+    21.600000381469727,
+    14.199999809265137
+   ],
+   [
+    13.600000381469727,
+    18.200000762939453,
+    7.900000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.38
+ },
+ "avvisi": [
+  "coda di 5.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-montesacro-2"
+}

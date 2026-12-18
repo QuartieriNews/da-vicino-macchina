@@ -1,0 +1,164 @@
+{
+ "durata_s": 54.02,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 35.2,
+   "durata_s": 11.4
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose suprati. Una me la sono inventata. 1. La Lazio è nata in piasa della libertà apprati il 9 gennaio 1900. 2. Il bianco e il celeste vengono dalla bandiera della Grecia, la patria delle olympia di 3. Il fondatore Luigi Bigiarelli era un ufficiale della malina. 4. Uno. Vero. 2. Vero. 3. Palso. Luigi Bigiarelli era un giù vanesottuficale dei bersaglieri. E' corrita. La Lazio Nacque come società podistica. La squadra di calcio arriva ufficialmente solo nei 1910. La vi capito? Scrisi nei commenti il numero che avevi scito.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.5,
+    "t": "3 cose suprati. Una me la sono inventata."
+   },
+   {
+    "da": 4.5,
+    "a": 11.1,
+    "t": "1. La Lazio è nata in piasa della libertà apprati il 9 gennaio 1900."
+   },
+   {
+    "da": 11.1,
+    "a": 16.9,
+    "t": "2. Il bianco e il celeste vengono dalla bandiera della Grecia, la patria delle olympia di"
+   },
+   {
+    "da": 16.9,
+    "a": 22.3,
+    "t": "3. Il fondatore Luigi Bigiarelli era un ufficiale della malina."
+   },
+   {
+    "da": 22.3,
+    "a": 34.7,
+    "t": "4. Uno. Vero. 2. Vero. 3. Palso."
+   },
+   {
+    "da": 34.7,
+    "a": 38.3,
+    "t": "Luigi Bigiarelli era un giù vanesottuficale dei bersaglieri."
+   },
+   {
+    "da": 38.3,
+    "a": 41.9,
+    "t": "E' corrita. La Lazio Nacque come società podistica."
+   },
+   {
+    "da": 41.9,
+    "a": 45.8,
+    "t": "La squadra di calcio arriva ufficialmente solo nei 1910."
+   },
+   {
+    "da": 45.8,
+    "a": 50.1,
+    "t": "La vi capito? Scrisi nei commenti il numero che avevi scito."
+   }
+  ],
+  "fine_voce_s": 50.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    14.5,
+    1.0
+   ],
+   [
+    13.0,
+    23.700000762939453,
+    5.599999904632568
+   ],
+   [
+    15.5,
+    28.200000762939453,
+    6.5
+   ],
+   [
+    11.899999618530273,
+    22.799999237060547,
+    5.5
+   ],
+   [
+    14.399999618530273,
+    28.0,
+    6.5
+   ],
+   [
+    21.299999237060547,
+    28.299999237060547,
+    6.599999904632568
+   ],
+   [
+    21.5,
+    28.299999237060547,
+    6.599999904632568
+   ],
+   [
+    17.399999618530273,
+    28.299999237060547,
+    3.200000047683716
+   ],
+   [
+    17.399999618530273,
+    28.299999237060547,
+    2.4000000953674316
+   ],
+   [
+    15.800000190734863,
+    33.20000076293945,
+    0.8999999761581421
+   ],
+   [
+    21.799999237060547,
+    37.400001525878906,
+    0.8999999761581421
+   ],
+   [
+    21.799999237060547,
+    37.400001525878906,
+    0.8999999761581421
+   ],
+   [
+    21.899999618530273,
+    37.400001525878906,
+    0.8999999761581421
+   ],
+   [
+    21.899999618530273,
+    37.400001525878906,
+    0.8999999761581421
+   ],
+   [
+    10.100000381469727,
+    11.399999618530273,
+    0.8999999761581421
+   ],
+   [
+    9.800000190734863,
+    15.600000381469727,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 11.4 s da 35.2 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-prati-4"
+}

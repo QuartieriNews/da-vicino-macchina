@@ -1,0 +1,56 @@
+{
+ "id": "scritto-qui-torre-angela-02-tanto-poco",
+ "rubrica": "scritto-qui",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-torre-angela-02-tanto-poco-1080p.mp4",
+ "titolo": "scritto qui torre angela 02 tanto poco",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Centra in pieno il format: luogo esatto (via delle Allodole a Torre Maura), trama sintetizzata con delicatezza e rivelazione del libro solo alla fine.",
+   "La storia di Marco Lodoli ha una forte carica emotiva e valorizza una scuola reale di borgata.",
+   "La chiusura con la domanda agli abitanti del quartiere stimola bene i ricordi e i commenti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1000,
+   "token_out": 155,
+   "usd": 0.00133,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 31 s viene riutilizzata la stessa animazione grafica della pioggia già vista a 6-13 s (-0,5 punti per immagine ripetuta).",
+   "Narrazione coinvolgente e montaggio visivo pulito ed efficace nel complesso."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 31 s sostituire l'animazione della pioggia già vista prima con una foto reale della scuola o dell'ambiente urbano prima di mostrare la scheda libro.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4508,
+   "token_out": 205,
+   "usd": 0.00415,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "picco audio -0.9 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 12:29"
+}

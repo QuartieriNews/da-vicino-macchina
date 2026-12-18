@@ -1,0 +1,79 @@
+{
+ "id": "chi-era-primavalle-1",
+ "rubrica": "chi-era",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-14-primavalle/Chi era - Primavalle 1 - Via Mattia Battistini.mp4",
+ "titolo": "Primavalle 1 - Via Mattia Battistini",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "È una biografia classica per tappe, manca un vero aneddoto sorprendente",
+   "Il legame con il quartiere è solo il nome della fermata metro e della via, senza un aggancio reale alla zona",
+   "Manca del tutto la domanda finale che coinvolga chi abita o passa lì"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un legame reale con la zona oltre alla presenza della stazione metro, oppure spiegare perché la via a Primavalle è stata intitolata a lui",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la carrellata di successi (teatri, zar) con un singolo aneddoto curioso e sorprendente",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi prende la metro o frequenta via Battistini",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1011,
+   "token_out": 280,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché manca la mappa OpenStreetMap della via richiesta dal format, tolto mezzo punto per chiusura senza domanda o invito a rispondere a 51 s, aggiunta di mezzo punto per l'audio originale d'epoca a 45 s.",
+   "Manca completamente la transizione con la cartina geografica/OSM con la via evidenziata in oro nei primi secondi (criterio di rubrica).",
+   "La chiusura a 51 s non contiene alcuna domanda sul luogo, limitandosi a una frase conclusiva senza stimolo all'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 02 s inserire la mappa OpenStreetMap con la via colorata in oro sotto la targa, come previsto dalla rubrica",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 51 s sostituire la frase di chiusura con una domanda rivolta a chi guarda (es. «Sei mai passato al capolinea di Battistini? Scrivilo nei commenti»)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6351,
+   "token_out": 339,
+   "usd": 0.00603,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:09"
+}

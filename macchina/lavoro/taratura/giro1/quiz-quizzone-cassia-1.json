@@ -1,0 +1,75 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La domanda sulla stazione fantasma di Vigna Clara è perfetta: molto sentita da chi vive in zona e con un paradosso clamoroso (aperta solo 8 giorni / 6 partite).",
+   "La domanda di raddoppio sulla battaglia di Ponte Milvio è pura storia romana/cultura generale scolastica, slegata dal tema dei trasporti e dei Mondiali.",
+   "La trascrizione riporta evidenti errori di riconoscimento (Punta Eivio, Rattoppi, diffusi) che confondono l'ascolto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda di raddoppio collegandola alla mobilità o ai Mondiali del '90 a Roma nord, evitando la classica domanda da sussidiario su Costantino e Massenzio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi nel copione 'diffusi' in 'tifosi', 'Rattoppi' in 'Raddoppio' e 'Punta Eivio' in 'Ponte Milvio'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1042,
+   "token_out": 328,
+   "usd": 0.00201,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.5,
+  "g": "Molto interessante",
+  "m": "Tenere così; aggiungere la foto della stazione",
+  "p": "La stazione di Vigna Clara aperta per sei partite: storia locale perfetta",
+  "r": 6.5,
+  "n": "Veste VHS; risposta senza immagine"
+ },
+ "id": "quiz-quizzone-cassia-1",
+ "avvisi_codice": [
+  "picco audio 1.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.2 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Apertura troppo lunga: la domanda arriva solo al secondo 15.",
+   "Coda finale di oltre 4 secondi, troppo lenta rispetto al limite di 3.",
+   "Audio con picco positivo (+1.5 dBFS) che rischia la distorsione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 08-14 s accorciare il giro della ruota e la sigla per far comparire la prima domanda entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 45 s tagliare la schermata finale per ridurre la coda sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Abbassare il guadagno generale dell'audio per evitare il picco a +1.5 dBFS e prevenire distorsioni.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 5380,
+   "token_out": 288,
+   "usd": 0.00512,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

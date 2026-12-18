@@ -1,0 +1,183 @@
+{
+ "durata_s": 57.69,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Monte verde 1891, una storia che a Monte verde pochi conoscono. E ecco a voi il cui sole di Monte verde gira la ruota. Tema di oggi? Come era? 23 aprile 1891, un boato squot aroma e il sismografo del colleggio romano lo registra come un terremoto. Che cos'era successo? Era esplosa una polveriera, era crullato un ponte o era caduto un fumine. 5? Secondi. Era esplosa la polveriera di Monte verde. Si trovava dove oggi c'è piazza piero pulicelli. Supposto accorse anche in reumberto. Radobbì, la macchina fotografica, rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "Monte verde 1891, una storia che a Monte verde pochi conoscono."
+   },
+   {
+    "da": 5.5,
+    "a": 10.6,
+    "t": "E ecco a voi il cui sole di Monte verde gira la ruota."
+   },
+   {
+    "da": 10.6,
+    "a": 14.0,
+    "t": "Tema di oggi?"
+   },
+   {
+    "da": 14.0,
+    "a": 15.0,
+    "t": "Come era?"
+   },
+   {
+    "da": 15.0,
+    "a": 22.7,
+    "t": "23 aprile 1891, un boato squot aroma e il sismografo del colleggio romano lo registra come"
+   },
+   {
+    "da": 22.7,
+    "a": 23.7,
+    "t": "un terremoto."
+   },
+   {
+    "da": 23.7,
+    "a": 25.2,
+    "t": "Che cos'era successo?"
+   },
+   {
+    "da": 25.2,
+    "a": 30.6,
+    "t": "Era esplosa una polveriera, era crullato un ponte o era caduto un fumine."
+   },
+   {
+    "da": 30.6,
+    "a": 31.6,
+    "t": "5?"
+   },
+   {
+    "da": 31.6,
+    "a": 38.0,
+    "t": "Secondi."
+   },
+   {
+    "da": 38.0,
+    "a": 40.3,
+    "t": "Era esplosa la polveriera di Monte verde."
+   },
+   {
+    "da": 40.3,
+    "a": 43.0,
+    "t": "Si trovava dove oggi c'è piazza piero pulicelli."
+   },
+   {
+    "da": 43.0,
+    "a": 45.6,
+    "t": "Supposto accorse anche in reumberto."
+   },
+   {
+    "da": 45.6,
+    "a": 53.1,
+    "t": "Radobbì, la macchina fotografica, rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 53.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 6.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.799999237060547,
+    26.5,
+    10.0
+   ],
+   [
+    18.899999618530273,
+    38.099998474121094,
+    13.199999809265137
+   ],
+   [
+    10.600000381469727,
+    28.399999618530273,
+    3.700000047683716
+   ],
+   [
+    11.100000381469727,
+    18.600000381469727,
+    0.8999999761581421
+   ],
+   [
+    30.700000762939453,
+    7.699999809265137,
+    1.0
+   ],
+   [
+    31.100000381469727,
+    7.599999904632568,
+    0.800000011920929
+   ],
+   [
+    30.200000762939453,
+    7.900000095367432,
+    1.2999999523162842
+   ],
+   [
+    31.5,
+    15.399999618530273,
+    1.2000000476837158
+   ],
+   [
+    30.600000381469727,
+    29.399999618530273,
+    1.100000023841858
+   ],
+   [
+    31.399999618530273,
+    30.399999618530273,
+    5.900000095367432
+   ],
+   [
+    20.399999618530273,
+    4.699999809265137,
+    1.0
+   ],
+   [
+    15.699999809265137,
+    34.79999923706055,
+    2.299999952316284
+   ],
+   [
+    15.899999618530273,
+    35.20000076293945,
+    5.900000095367432
+   ],
+   [
+    23.700000762939453,
+    31.5,
+    10.300000190734863
+   ],
+   [
+    23.799999237060547,
+    33.900001525878906,
+    19.700000762939453
+   ],
+   [
+    13.699999809265137,
+    18.100000381469727,
+    8.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-monteverde-3"
+}

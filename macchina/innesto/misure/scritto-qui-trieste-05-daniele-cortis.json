@@ -1,0 +1,156 @@
+{
+ "durata_s": 44.7,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Portapia 1885, Elena è sposata a un uomo che non ama. In una sera d'afa non resiste in casa e si fa portare in carrozza fuori portapia. Il tramonto colora di viola in monti della sabbina, lei piange. Versoponte numerantano una vecchia lechia delle lemosina, la ricede e le dice, figlia mia, di ottene da rapace. Ritorno la luna cala sui cipressi di villalbani e il lungo e giardini c'è odore di magnoglie. Ma quale pace aspetta Elena? Questa storia è in un libro, Daniel e Cortis di Antonio Fogazzaro. Tu sulla numentana, dove vai quando vuoi stare solo?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 6.2,
+    "t": "Portapia 1885, Elena è sposata a un uomo che non ama."
+   },
+   {
+    "da": 6.2,
+    "a": 11.2,
+    "t": "In una sera d'afa non resiste in casa e si fa portare in carrozza fuori portapia."
+   },
+   {
+    "da": 11.2,
+    "a": 16.2,
+    "t": "Il tramonto colora di viola in monti della sabbina, lei piange."
+   },
+   {
+    "da": 16.2,
+    "a": 22.2,
+    "t": "Versoponte numerantano una vecchia lechia delle lemosina, la ricede e le dice,"
+   },
+   {
+    "da": 22.2,
+    "a": 25.2,
+    "t": "figlia mia, di ottene da rapace."
+   },
+   {
+    "da": 25.2,
+    "a": 31.2,
+    "t": "Ritorno la luna cala sui cipressi di villalbani e il lungo e giardini c'è odore di magnoglie."
+   },
+   {
+    "da": 31.2,
+    "a": 34.2,
+    "t": "Ma quale pace aspetta Elena?"
+   },
+   {
+    "da": 34.2,
+    "a": 39.2,
+    "t": "Questa storia è in un libro, Daniel e Cortis di Antonio Fogazzaro."
+   },
+   {
+    "da": 39.2,
+    "a": 43.2,
+    "t": "Tu sulla numentana, dove vai quando vuoi stare solo?"
+   }
+  ],
+  "fine_voce_s": 43.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 1.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.600000381469727,
+    23.5,
+    20.700000762939453
+   ],
+   [
+    7.699999809265137,
+    26.399999618530273,
+    20.200000762939453
+   ],
+   [
+    6.400000095367432,
+    22.399999618530273,
+    25.399999618530273
+   ],
+   [
+    17.200000762939453,
+    34.70000076293945,
+    23.799999237060547
+   ],
+   [
+    9.600000381469727,
+    27.299999237060547,
+    15.699999809265137
+   ],
+   [
+    9.800000190734863,
+    19.100000381469727,
+    14.199999809265137
+   ],
+   [
+    19.600000381469727,
+    34.0,
+    31.600000381469727
+   ],
+   [
+    19.100000381469727,
+    24.799999237060547,
+    30.899999618530273
+   ],
+   [
+    5.0,
+    24.399999618530273,
+    19.399999618530273
+   ],
+   [
+    18.600000381469727,
+    32.400001525878906,
+    11.100000381469727
+   ],
+   [
+    5.599999904632568,
+    22.200000762939453,
+    3.4000000953674316
+   ],
+   [
+    3.9000000953674316,
+    15.5,
+    2.5999999046325684
+   ],
+   [
+    6.800000190734863,
+    24.700000762939453,
+    16.5
+   ],
+   [
+    6.5,
+    21.600000381469727,
+    16.899999618530273
+   ],
+   [
+    18.399999618530273,
+    29.600000381469727,
+    13.100000381469727
+   ],
+   [
+    18.399999618530273,
+    29.600000381469727,
+    13.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-trieste-05-daniele-cortis"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "dipinto-qui-torrino-palazzo-della-civilta",
+ "rubrica": "dipinto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-torrino-palazzo-della-civilta.mp4",
+ "titolo": "dipinto qui torrino palazzo della civilta",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Palazzo della Civiltà Italiana rientra nella copertura (EUR), ma è un'icona notissima a tutta Roma e non specifica del Torrino.",
+   "Manca completamente il testo esplicativo o la menzione dell'autore nel transcript per arricchire la curiosità locale.",
+   "L'idea visiva funziona per la rubrica ma offre poca sorpresa a chi vive in zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o nella didascalia un dettaglio poco noto sul palazzo o legarlo alla prospettiva vissuta da chi abita al Torrino/EUR.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Assicurarsi che il cartellino indichi chiaramente il pittore di riferimento scelto per valorizzare la geometria delle arcate (es. De Chirico).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 847,
+   "token_out": 287,
+   "usd": 0.00171,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): violata la regola dei nomi in apertura (a 0 s la testata recita solo 'Torrino' invece di 'quartiere Torrino').",
+   "Struttura, ritmo visivo dell'animazione e leggibilità del cartellino perfettamente rispettati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la dicitura in alto a sinistra da «DIPINTO QUI · TORRINO» a «DIPINTO QUI · QUARTIERE TORRINO».",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 224,
+   "usd": 0.00318,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:32"
+}

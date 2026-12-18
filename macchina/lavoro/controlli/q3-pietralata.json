@@ -1,0 +1,63 @@
+{
+ "durata_s": 55.47,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": 1.6,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Pietralata 1478 una domanda per chi passa da casal de pazzi ed ecco a voi il quizzone di pietralata gira la ruota. Tema di oggi storia. Nel 1478 i pazzi, banchieri fiorentini che avevano un casale qui organizzano a Firenze una congiura contro una famiglia potentissima. Quale? I medici, gli strozzi o i borgia? 5 secondi. I medici il 26 aprile attaccano Lorenzo il magnifico e suo fratello Giuliano. Giuliano muore, Lorenzo si salva. Raddoppi dopo la congiura Firenze vuole cancellare i pazzi. In che modo? rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.0,
+    "t": "Pietralata 1478 una domanda per chi passa da casal de pazzi ed ecco a voi il quizzone di"
+   },
+   {
+    "da": 9.0,
+    "a": 13.0,
+    "t": "pietralata gira la ruota."
+   },
+   {
+    "da": 13.0,
+    "a": 20.3,
+    "t": "Tema di oggi storia. Nel 1478 i pazzi, banchieri fiorentini che avevano un"
+   },
+   {
+    "da": 20.3,
+    "a": 24.4,
+    "t": "casale qui organizzano a Firenze una congiura contro una famiglia"
+   },
+   {
+    "da": 24.4,
+    "a": 38.1,
+    "t": "potentissima. Quale? I medici, gli strozzi o i borgia? 5 secondi. I medici il 26 aprile"
+   },
+   {
+    "da": 38.1,
+    "a": 43.4,
+    "t": "attaccano Lorenzo il magnifico e suo fratello Giuliano. Giuliano muore, Lorenzo si salva."
+   },
+   {
+    "da": 43.4,
+    "a": 49.4,
+    "t": "Raddoppi dopo la congiura Firenze vuole cancellare i pazzi. In che modo?"
+   },
+   {
+    "da": 49.4,
+    "a": 50.8,
+    "t": "rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 50.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 6.5,
+ "avvisi": [
+  "picco audio 1.6 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.7 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

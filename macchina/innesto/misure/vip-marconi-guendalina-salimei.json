@@ -1,0 +1,156 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Corviale, un palazzo progettato da Mario Fiorentino è lungo quasi un chilometro, nove piani, 8.500 abbitanti previsti. Il quarto piano doveva ospitare negozi e botteghe, rimasto vuoto, poi è stato occupato. Later, bandisce un concorso per recuperarlo, il lovince un'architettaromana con il progetto del chilometro verde e guindalina salimei. Quell'progetto prevede 103 nuovi all'oggi al quarto piano, al posto di quegli occupati. La oreata alla sapienza, dove oggi insigna, il 1992 fonda T-Studio. Nel 2008 il sole 24 ore la nomina architetto italiano dell'anno. Il suo lavoro sul Corviale ispira a ricardo milanio il film scusate se esisto, con Paola Cortellisi. Il 2025 cura il Padiglione Italia alla biennale di architettura di Venezia.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.0,
+    "t": "Corviale, un palazzo progettato da Mario Fiorentino è lungo quasi un chilometro, nove"
+   },
+   {
+    "da": 6.0,
+    "a": 13.1,
+    "t": "piani, 8.500 abbitanti previsti. Il quarto piano doveva ospitare negozi e botteghe,"
+   },
+   {
+    "da": 13.1,
+    "a": 19.4,
+    "t": "rimasto vuoto, poi è stato occupato. Later, bandisce un concorso per recuperarlo,"
+   },
+   {
+    "da": 19.4,
+    "a": 26.5,
+    "t": "il lovince un'architettaromana con il progetto del chilometro verde e guindalina salimei."
+   },
+   {
+    "da": 26.5,
+    "a": 31.1,
+    "t": "Quell'progetto prevede 103 nuovi all'oggi al quarto piano, al posto di quegli occupati."
+   },
+   {
+    "da": 31.1,
+    "a": 37.2,
+    "t": "La oreata alla sapienza, dove oggi insigna, il 1992 fonda T-Studio."
+   },
+   {
+    "da": 37.2,
+    "a": 44.5,
+    "t": "Nel 2008 il sole 24 ore la nomina architetto italiano dell'anno. Il suo lavoro sul Corviale"
+   },
+   {
+    "da": 44.5,
+    "a": 49.1,
+    "t": "ispira a ricardo milanio il film scusate se esisto, con Paola Cortellisi."
+   },
+   {
+    "da": 49.1,
+    "a": 54.5,
+    "t": "Il 2025 cura il Padiglione Italia alla biennale di architettura di Venezia."
+   }
+  ],
+  "fine_voce_s": 54.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    13.199999809265137,
+    32.599998474121094,
+    18.600000381469727
+   ],
+   [
+    4.400000095367432,
+    9.399999618530273,
+    10.899999618530273
+   ],
+   [
+    4.5,
+    23.299999237060547,
+    9.0
+   ],
+   [
+    17.700000762939453,
+    28.700000762939453,
+    31.200000762939453
+   ],
+   [
+    21.200000762939453,
+    31.5,
+    32.20000076293945
+   ],
+   [
+    4.699999809265137,
+    14.100000381469727,
+    10.699999809265137
+   ],
+   [
+    14.300000190734863,
+    34.29999923706055,
+    19.200000762939453
+   ],
+   [
+    27.899999618530273,
+    34.20000076293945,
+    16.799999237060547
+   ],
+   [
+    14.5,
+    33.400001525878906,
+    14.399999618530273
+   ],
+   [
+    15.300000190734863,
+    22.0,
+    12.5
+   ],
+   [
+    4.5,
+    18.399999618530273,
+    7.199999809265137
+   ],
+   [
+    5.0,
+    17.600000381469727,
+    11.199999809265137
+   ],
+   [
+    4.099999904632568,
+    7.699999809265137,
+    8.199999809265137
+   ],
+   [
+    4.099999904632568,
+    20.700000762939453,
+    8.5
+   ],
+   [
+    6.400000095367432,
+    19.200000762939453,
+    8.199999809265137
+   ],
+   [
+    16.899999618530273,
+    24.0,
+    8.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-marconi-guendalina-salimei"
+}

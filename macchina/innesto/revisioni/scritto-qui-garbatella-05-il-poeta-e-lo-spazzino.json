@@ -1,0 +1,71 @@
+{
+ "id": "scritto-qui-garbatella-05-il-poeta-e-lo-spazzino",
+ "rubrica": "scritto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-garbatella-05-il-poeta-e-lo-spazzino-1080p.mp4",
+ "titolo": "scritto qui garbatella 05 il poeta e lo spazzino",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Manca del tutto un luogo preciso e riconoscibile del quartiere: 'Garbatella di notte' tra generici bidoni è troppo vago.",
+   "Il racconto della trama è suggestivo ma non permette a chi guarda di riconoscere un punto esatto prima della rivelazione finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Ancorare la scena a una strada, piazza o lotto specifico della Garbatella dove i personaggi si fermano con i cassonetti, per rispettare la promessa della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il romanzo di Dante Maffia ('Il poeta e lo spazzino') è ambientato a Roma ma non specificamente incentrato sui lotti della Garbatella; serve verificare se la scena dei bidoni sia davvero ambientata in un punto preciso del quartiere."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 986,
+   "token_out": 262,
+   "usd": 0.00172,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. A 16-25 s le anatre in acqua non c'entrano con gli spazzini e gli album di foto trovati tra i rifiuti (-1 grave).",
+   "A 30-35 s viene ripetuta la stessa foto della palazzina già mostrata a 10 s (-0.5 lieve).",
+   "Aggancio immediato sul quartiere nei primi 2 secondi e cartello finale del libro chiaro e leggibile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16-25 s sostituire il filmato/immagine delle anatre con foto storiche di quartiere, vecchi album o scorci di cassonetti/strade pertinenti al testo",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 30-35 s usare una foto diversa del quartiere invece di ripetere la palazzina di lotto già vista a 10 s",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4510,
+   "token_out": 318,
+   "usd": 0.00458,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il romanzo di Dante Maffia ('Il poeta e lo spazzino') è ambientato a Roma ma non specificamente incentrato sui lotti della Garbatella; serve verificare se la scena dei bidoni sia davvero ambientata in un punto preciso del quartiere."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: Il romanzo di Dante Maffia ('Il poeta e lo spazzino') è ambientato a Roma ma non specificamente incentrato sui lotti della Garbatella; serve verificare se la scena dei bidoni sia davvero ambientata in un punto preciso del quartiere."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:08"
+}

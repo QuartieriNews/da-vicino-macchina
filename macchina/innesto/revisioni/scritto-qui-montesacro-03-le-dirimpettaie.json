@@ -1,0 +1,71 @@
+{
+ "id": "scritto-qui-montesacro-03-le-dirimpettaie",
+ "rubrica": "scritto-qui",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A3/a/scritto-qui-montesacro-03-le-dirimpettaie-1080p.mp4",
+ "titolo": "scritto qui montesacro 03 le dirimpettaie",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il luogo è solo 'Talenti' genericamente dentro un appartamento, manca un riferimento preciso o riconoscibile della zona",
+   "La trama raccontata è minima e non crea vera curiosità o tensione narrativa",
+   "La promessa della rubrica (riconoscere il posto) non viene mantenuta perché la scena è tutta in interni privati"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inserire la via precisa di Talenti o il palazzo citato nel libro di Sara Bortone per rendere il posto riconoscibile a chi ci abita",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire il racconto spiegando meglio chi sono le dirimpettaie o quale dinamica del quartiere raccontano, per dare un motivo valido per leggere il libro",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1034,
+   "token_out": 272,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8. Tolto 1 punto perché mancano del tutto foto reali del quartiere Talenti/Montesacro: lo stile richiede foto vere del luogo, mentre il reel usa solo illustrazioni generiche e l'immagine di un giradischi.",
+   "Tolto mezzo punto perché la figura delle tre vicine rimane ferma sullo schermo da 0:17 a 0:37 (20 secondi con solo un leggero zoom), rendendo il ritmo visivo statico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A partire dall'inizio e lungo il video, inserire foto reali del quartiere Talenti (palazzi, vie, scorci d'epoca o attuali) invece dell'illustrazione stilizzata della stanza.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 0:17 e 0:37 alternare l'illustrazione delle tre donne con altri dettagli o inquadrature per non tenere la stessa immagine per 20 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4691,
+   "token_out": 323,
+   "usd": 0.00473,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:09"
+}

@@ -1,0 +1,176 @@
+{
+ "durata_s": 55.11,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Prati c'è la via di un uomo che si fece padrone di Roma e finì assediato a Castel Santangelo. È via crescensio. Ma chi era? Crescensio è il capo di inobili Romania alla fine del 10 mosegolo. L'imperatore, ottune terzo, è ancora un bambino e lui ne approfitta. Si proclama a Patrizio dei Romani e governa la città come un sovrano. Quando l'imperatore cresciuto scende in Italia, crescensio si rivella e fa i leggere un antipapa. Nel 1998 ottune torna Roma. L'antipapa scappa crescensio si chiude dentro Castel Santangelo. Resiste per settimane, ma ad aprire il castello cade. Crescensio viene catturato e un ciso. La via che porta il suo nume e finisce proprio lì a due passi dal castello. E tu sei mai salito in cima Castel Santangelo.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 6.6,
+    "t": "A Prati c'è la via di un uomo che si fece padrone di Roma e finì assediato a Castel Santangelo."
+   },
+   {
+    "da": 6.6,
+    "a": 8.8,
+    "t": "È via crescensio."
+   },
+   {
+    "da": 8.8,
+    "a": 9.8,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 9.8,
+    "a": 14.1,
+    "t": "Crescensio è il capo di inobili Romania alla fine del 10 mosegolo."
+   },
+   {
+    "da": 14.1,
+    "a": 18.7,
+    "t": "L'imperatore, ottune terzo, è ancora un bambino e lui ne approfitta."
+   },
+   {
+    "da": 18.7,
+    "a": 23.2,
+    "t": "Si proclama a Patrizio dei Romani e governa la città come un sovrano."
+   },
+   {
+    "da": 23.2,
+    "a": 29.9,
+    "t": "Quando l'imperatore cresciuto scende in Italia, crescensio si rivella e fa i leggere un antipapa."
+   },
+   {
+    "da": 30.2,
+    "a": 33.1,
+    "t": "Nel 1998 ottune torna Roma."
+   },
+   {
+    "da": 33.1,
+    "a": 37.5,
+    "t": "L'antipapa scappa crescensio si chiude dentro Castel Santangelo."
+   },
+   {
+    "da": 37.5,
+    "a": 41.5,
+    "t": "Resiste per settimane, ma ad aprire il castello cade."
+   },
+   {
+    "da": 41.5,
+    "a": 44.9,
+    "t": "Crescensio viene catturato e un ciso."
+   },
+   {
+    "da": 44.9,
+    "a": 49.3,
+    "t": "La via che porta il suo nume e finisce proprio lì a due passi dal castello."
+   },
+   {
+    "da": 49.3,
+    "a": 52.1,
+    "t": "E tu sei mai salito in cima Castel Santangelo."
+   }
+  ],
+  "fine_voce_s": 52.1,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.800000190734863,
+    22.399999618530273,
+    4.199999809265137
+   ],
+   [
+    15.800000190734863,
+    22.5,
+    4.400000095367432
+   ],
+   [
+    20.600000381469727,
+    27.899999618530273,
+    13.300000190734863
+   ],
+   [
+    17.899999618530273,
+    22.0,
+    19.200000762939453
+   ],
+   [
+    20.799999237060547,
+    28.600000381469727,
+    17.600000381469727
+   ],
+   [
+    21.100000381469727,
+    28.700000762939453,
+    15.0
+   ],
+   [
+    23.5,
+    33.5,
+    20.5
+   ],
+   [
+    22.799999237060547,
+    33.29999923706055,
+    17.799999237060547
+   ],
+   [
+    23.299999237060547,
+    34.0,
+    20.299999237060547
+   ],
+   [
+    11.399999618530273,
+    26.0,
+    11.0
+   ],
+   [
+    13.100000381469727,
+    30.200000762939453,
+    13.399999618530273
+   ],
+   [
+    21.5,
+    24.5,
+    17.299999237060547
+   ],
+   [
+    22.0,
+    27.100000381469727,
+    16.700000762939453
+   ],
+   [
+    15.800000190734863,
+    20.899999618530273,
+    16.299999237060547
+   ],
+   [
+    15.199999809265137,
+    30.399999618530273,
+    6.400000095367432
+   ],
+   [
+    13.399999618530273,
+    23.299999237060547,
+    15.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via di un uomo che si fece padrone di Roma e finì assediato a Cas…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-prati-3"
+}

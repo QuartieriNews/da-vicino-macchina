@@ -1,0 +1,70 @@
+{
+ "id": "vip-cinecitta-lorenzo-pellegrini",
+ "rubrica": "vip-del-quartiere",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/cinecitta/vip-cinecitta-lorenzo-pellegrini.mp4",
+ "titolo": "vip cinecitta lorenzo pellegrini",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere c'è (Cinecittà Est e il campo della Banca d'Italia), ma è liquidato nella prima frase.",
+   "Gran parte del testo diventa un semplice elenco di tappe della carriera calcistica, senza aneddoti locali.",
+   "La domanda finale funziona bene per stimolare i residenti della zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Dedica più spazio agli anni passati nel quartiere (il centro sportivo di via Fancelli a Cinecittà Est, dove andava a scuola o la vita da ragazzo lì) togliendo qualche statistica calcistica generica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Nomina chiaramente il circolo sportivo della Banca d'Italia in via Fancelli per ancorare meglio il racconto a una via precisa di Cinecittà Est.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1124,
+   "token_out": 293,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Manca la formula obbligatoria 'quartiere Cinecittà' all'apertura sia a voce che a schermo (-1)",
+   "Abuso di cartelli grafici/testo al posto dei veri luoghi della storia (-0.5)",
+   "Conto voto: 8 di partenza - 1 (regola nome Cinecittà violata) - 0.5 (troppi cartelli grafici astratti) = 6.5"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la scritta iniziale in '... cresciuto nel quartiere Cinecittà (Cinecittà Est)' e registrare la voce dicendo 'nel quartiere Cinecittà'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 00:15 e 00:32 sostituire i cartelli grafici del campo verde con immagini reali dei luoghi (campi di allenamento, Sassuolo, ecc.)",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6122,
+   "token_out": 321,
+   "usd": 0.0058,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:26"
+}

@@ -1,0 +1,186 @@
+{
+ "durata_s": 43.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "100 scelle, un barco metanti. Di attralbancone c'è un ex operario della fiat. Ironico, ti foso della Roma. Un giorno durante una rapina lo unci dono. I figli sono due e non si parlano da anni. Poi il più giovane trova una dedica misteriosa, sul retro di una cornice. Un nome di donna e un anno. Chiera davvero loro padre. Per scoprirlo i due fratelli devono tornare a parlarzi. Questa storia è in un libro. Teorema dell'incompletezza. Di Valeri o Calieri. Mettù. In quale bar di 100 scelle sei di casa?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.8,
+    "t": "100 scelle, un barco metanti."
+   },
+   {
+    "da": 3.8,
+    "a": 6.8,
+    "t": "Di attralbancone c'è un ex operario della fiat."
+   },
+   {
+    "da": 6.8,
+    "a": 9.6,
+    "t": "Ironico, ti foso della Roma."
+   },
+   {
+    "da": 9.6,
+    "a": 12.9,
+    "t": "Un giorno durante una rapina lo unci dono."
+   },
+   {
+    "da": 12.9,
+    "a": 16.7,
+    "t": "I figli sono due e non si parlano da anni."
+   },
+   {
+    "da": 16.7,
+    "a": 19.9,
+    "t": "Poi il più giovane trova una dedica misteriosa,"
+   },
+   {
+    "da": 19.9,
+    "a": 21.7,
+    "t": "sul retro di una cornice."
+   },
+   {
+    "da": 21.7,
+    "a": 25.0,
+    "t": "Un nome di donna e un anno."
+   },
+   {
+    "da": 25.0,
+    "a": 28.1,
+    "t": "Chiera davvero loro padre."
+   },
+   {
+    "da": 28.1,
+    "a": 32.1,
+    "t": "Per scoprirlo i due fratelli devono tornare a parlarzi."
+   },
+   {
+    "da": 32.1,
+    "a": 34.2,
+    "t": "Questa storia è in un libro."
+   },
+   {
+    "da": 34.2,
+    "a": 36.1,
+    "t": "Teorema dell'incompletezza."
+   },
+   {
+    "da": 36.1,
+    "a": 37.9,
+    "t": "Di Valeri o Calieri."
+   },
+   {
+    "da": 37.9,
+    "a": 38.6,
+    "t": "Mettù."
+   },
+   {
+    "da": 38.6,
+    "a": 41.1,
+    "t": "In quale bar di 100 scelle sei di casa?"
+   }
+  ],
+  "fine_voce_s": 41.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.100000381469727,
+    12.5,
+    8.300000190734863
+   ],
+   [
+    13.699999809265137,
+    36.5,
+    23.399999618530273
+   ],
+   [
+    11.199999809265137,
+    22.799999237060547,
+    3.200000047683716
+   ],
+   [
+    6.099999904632568,
+    29.799999237060547,
+    3.200000047683716
+   ],
+   [
+    4.5,
+    30.700000762939453,
+    2.5999999046325684
+   ],
+   [
+    20.399999618530273,
+    31.299999237060547,
+    29.299999237060547
+   ],
+   [
+    20.5,
+    32.29999923706055,
+    28.700000762939453
+   ],
+   [
+    5.199999809265137,
+    18.0,
+    8.199999809265137
+   ],
+   [
+    5.199999809265137,
+    21.600000381469727,
+    3.9000000953674316
+   ],
+   [
+    17.5,
+    32.400001525878906,
+    9.5
+   ],
+   [
+    8.5,
+    17.200000762939453,
+    8.800000190734863
+   ],
+   [
+    5.599999904632568,
+    26.700000762939453,
+    15.5
+   ],
+   [
+    6.400000095367432,
+    28.399999618530273,
+    9.600000381469727
+   ],
+   [
+    6.199999809265137,
+    23.5,
+    9.899999618530273
+   ],
+   [
+    19.899999618530273,
+    29.200000762939453,
+    12.199999809265137
+   ],
+   [
+    19.899999618530273,
+    29.200000762939453,
+    12.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.25
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-centocelle-01-teorema-incompletezza"
+}

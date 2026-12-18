@@ -1,0 +1,168 @@
+{
+ "durata_s": 50.53,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 8,
+ "voce": {
+  "testo": "Cine città 1959, una domanda che pochi indovinano. E ed ecco voi il cuizone di Cine città! Gira la ruota! Tema di oggi, cinema. Nel 59, Fellini far ricostruire una strada di Roma dentro Cine città. Quare? Via del corso, via venito o via condotti. Cinque secondi. Via venito per la dolci vita. Costo così tanto che l'anno dopo la riusarono per un film di totoi peppino. Radobbi? In che hanno ennata Cine città? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.0,
+    "t": "Cine città 1959, una domanda che pochi indovinano."
+   },
+   {
+    "da": 6.0,
+    "a": 10.1,
+    "t": "E ed ecco voi il cuizone di Cine città!"
+   },
+   {
+    "da": 10.1,
+    "a": 12.1,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 13.1,
+    "a": 15.1,
+    "t": "Tema di oggi, cinema."
+   },
+   {
+    "da": 15.1,
+    "a": 21.1,
+    "t": "Nel 59, Fellini far ricostruire una strada di Roma dentro Cine città."
+   },
+   {
+    "da": 21.1,
+    "a": 25.1,
+    "t": "Quare? Via del corso, via venito o via condotti."
+   },
+   {
+    "da": 25.1,
+    "a": 32.1,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 32.1,
+    "a": 35.1,
+    "t": "Via venito per la dolci vita."
+   },
+   {
+    "da": 35.1,
+    "a": 41.1,
+    "t": "Costo così tanto che l'anno dopo la riusarono per un film di totoi peppino."
+   },
+   {
+    "da": 41.1,
+    "a": 44.1,
+    "t": "Radobbi? In che hanno ennata Cine città?"
+   },
+   {
+    "da": 44.1,
+    "a": 46.1,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 46.1,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 9.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.399999618530273,
+    18.299999237060547,
+    4.400000095367432
+   ],
+   [
+    17.899999618530273,
+    25.600000381469727,
+    3.5999999046325684
+   ],
+   [
+    9.0,
+    35.20000076293945,
+    3.0999999046325684
+   ],
+   [
+    14.699999809265137,
+    26.5,
+    2.0999999046325684
+   ],
+   [
+    16.100000381469727,
+    26.700000762939453,
+    11.5
+   ],
+   [
+    29.399999618530273,
+    6.800000190734863,
+    0.5
+   ],
+   [
+    29.299999237060547,
+    7.099999904632568,
+    0.5
+   ],
+   [
+    29.0,
+    20.600000381469727,
+    0.699999988079071
+   ],
+   [
+    29.299999237060547,
+    28.899999618530273,
+    6.400000095367432
+   ],
+   [
+    29.399999618530273,
+    29.0,
+    4.599999904632568
+   ],
+   [
+    15.800000190734863,
+    12.800000190734863,
+    2.799999952316284
+   ],
+   [
+    16.600000381469727,
+    41.29999923706055,
+    2.0999999046325684
+   ],
+   [
+    16.799999237060547,
+    41.400001525878906,
+    9.199999809265137
+   ],
+   [
+    23.5,
+    13.399999618530273,
+    3.5999999046325684
+   ],
+   [
+    23.799999237060547,
+    25.399999618530273,
+    10.0
+   ],
+   [
+    12.5,
+    19.0,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Cine città 1959, una domanda che pochi indovinano. E ed ecco voi il cuizone di C…»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-cinecitta-1"
+}

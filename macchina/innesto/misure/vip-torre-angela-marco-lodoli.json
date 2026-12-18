@@ -1,0 +1,158 @@
+{
+ "durata_s": 56.32,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "e rimproverato in classe un ragazzo si mette le cuffie, tanto non tascolto, dice al professore. Il giorno dopo il professore li regalo un libro, Martineiden di Jack London. Lui ha preso il libro tra le mani, con un certo stupore, e poi ha sorriso per la prima volta. Il professore è Marco Lodoli. Romano, classe 1956, per decenni insegnale tere qui, all'istituto pertini Falcone della Borgesiana. Ho insegnato in peripheria per 40 anni, dice nel 2022. Intanto scrive. Il primo romanzo vince il premier modello. La Snack Bar Budapest Tinto Brass tra è un film, da il rosso e il blu, il suo libro sulla scuola, che usa a pepicioni ne gira un altro, con margherita voi e ricardo scamarcio. Alla le sospensioni preferisce un'altra strada, farli sentire persone preziosa.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 6.3,
+    "t": "e rimproverato in classe un ragazzo si mette le cuffie, tanto non tascolto, dice al professore."
+   },
+   {
+    "da": 6.3,
+    "a": 11.2,
+    "t": "Il giorno dopo il professore li regalo un libro, Martineiden di Jack London."
+   },
+   {
+    "da": 11.2,
+    "a": 17.1,
+    "t": "Lui ha preso il libro tra le mani, con un certo stupore, e poi ha sorriso per la prima volta."
+   },
+   {
+    "da": 17.1,
+    "a": 24.3,
+    "t": "Il professore è Marco Lodoli. Romano, classe 1956, per decenni insegnale tere qui,"
+   },
+   {
+    "da": 24.3,
+    "a": 30.0,
+    "t": "all'istituto pertini Falcone della Borgesiana. Ho insegnato in peripheria per 40 anni,"
+   },
+   {
+    "da": 30.0,
+    "a": 35.4,
+    "t": "dice nel 2022. Intanto scrive. Il primo romanzo vince il premier modello."
+   },
+   {
+    "da": 35.4,
+    "a": 41.4,
+    "t": "La Snack Bar Budapest Tinto Brass tra è un film, da il rosso e il blu, il suo libro"
+   },
+   {
+    "da": 41.4,
+    "a": 45.8,
+    "t": "sulla scuola, che usa a pepicioni ne gira un altro, con margherita voi e ricardo scamarcio."
+   },
+   {
+    "da": 45.8,
+    "a": 51.8,
+    "t": "Alla le sospensioni preferisce un'altra strada, farli sentire persone preziosa."
+   }
+  ],
+  "fine_voce_s": 51.8,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    6.699999809265137,
+    18.799999237060547,
+    11.399999618530273
+   ],
+   [
+    6.599999904632568,
+    18.899999618530273,
+    9.600000381469727
+   ],
+   [
+    13.300000190734863,
+    18.799999237060547,
+    16.100000381469727
+   ],
+   [
+    5.199999809265137,
+    4.300000190734863,
+    6.400000095367432
+   ],
+   [
+    4.900000095367432,
+    25.799999237060547,
+    7.800000190734863
+   ],
+   [
+    28.799999237060547,
+    17.5,
+    14.600000381469727
+   ],
+   [
+    16.399999618530273,
+    19.899999618530273,
+    15.800000190734863
+   ],
+   [
+    22.299999237060547,
+    17.600000381469727,
+    25.799999237060547
+   ],
+   [
+    12.300000190734863,
+    13.100000381469727,
+    12.100000381469727
+   ],
+   [
+    4.199999809265137,
+    10.5,
+    12.0
+   ],
+   [
+    12.899999618530273,
+    20.5,
+    14.800000190734863
+   ],
+   [
+    4.599999904632568,
+    9.100000381469727,
+    9.600000381469727
+   ],
+   [
+    6.5,
+    17.200000762939453,
+    14.600000381469727
+   ],
+   [
+    4.5,
+    19.899999618530273,
+    10.199999809265137
+   ],
+   [
+    5.5,
+    15.100000381469727,
+    6.599999904632568
+   ],
+   [
+    9.100000381469727,
+    27.700000762939453,
+    9.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-torre-angela-marco-lodoli"
+}

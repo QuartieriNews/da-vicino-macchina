@@ -1,0 +1,70 @@
+{
+ "id": "scritto-qui-torrino-05-lavoretti",
+ "rubrica": "scritto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-torrino-05-lavoretti-1080p.mp4",
+ "titolo": "scritto qui torrino 05 lavoretti",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'ambientazione al Laurentino 38 è azzeccata e pertinente alla zona coperta dalla pagina.",
+   "Il racconto della trama è un po' generico e si sofferma poco su una scena o un dettaglio visivo riconoscibile del quartiere.",
+   "La promessa del format (riconoscere prima il posto e indovinare la storia) è debole perché cita subito il Laurentino 38."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Non rivelare subito 'Laurentino 38' nella primissima frase: descrivi prima il contesto visivo (i ponti, i palazzi) per far riconoscere il luogo a chi guarda prima di nominarlo.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Aggiungi un aneddoto o una scena più precisa del libro ambientata tra i ponti per dare maggiore forza alla narrazione locale.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1012,
+   "token_out": 300,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto (grave) perché la voce apre con 'Laurentino 38' senza menzionare 'quartiere Torrino' nei primi 2 secondi, violando la regola d'apertura.",
+   "Togli 0.5 punti (lieve) per la ripetizione delle stesse identiche immagini (la foto dell'ufficio per l'impiego e il campo al tramonto usati più volte).",
+   "Totale: 8 - 1 - 0.5 = 6.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la prima frase della voce e la grafica iniziale devono recitare esplicitamente 'quartiere Torrino' o 'nel quartiere Torrino' anziché solo 'Laurentino 38'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:22 e 00:28 differenziare le immagini anziché riproporre la stessa foto dell'ufficio di collocamento già vista a 00:03",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4589,
+   "token_out": 346,
+   "usd": 0.00474,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:19"
+}

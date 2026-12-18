@@ -1,0 +1,292 @@
+{
+ "slug": "centocelle_6",
+ "account": "Centocelle",
+ "color": "#6A4C8C",
+ "mun": "V",
+ "street": {
+  "kind": "Via",
+  "name": "Prenestina"
+ },
+ "hook": "Ci passi davanti alla chiesa.",
+ "narration": "A Centocelle passa la strada di un oracolo, dove il futuro lo pescava un bambino. È via Prenestina. Ma da dove viene il nome? All'inizio si chiamava via Gabina, perché arrivava solo fino a Gabii. Poi fu allungata fino a Praeneste, l'odierna Palestrina, e prese il nome che ha ancora oggi. Uscendo da Porta Maggiore, passa vicino a Villa Gordiani e va avanti fino a oltre Fiuggi. A Praeneste sorgeva un santuario enorme, dedicato alla Fortuna Primigenia. Arrivavano fedeli da ogni parte, per chiedere un responso alla dea. Le risposte erano incise su tavolette, le sorti. Ma i fedeli non potevano toccarle: a estrarle era un bambino, che rappresentava Giove bambino, molto venerato dalle madri di Praeneste. E tu, se lungo la Prenestina potessi chiedere qualcosa alla Fortuna, che cosa chiederesti?",
+ "voice": "/home/claude/davicino/work/centocelle_6/voice.wav",
+ "words": "/home/claude/davicino/work/centocelle_6/words.json",
+ "music": "/home/claude/davicino/music/antica_3.mp3",
+ "image_credits": "Immagini: Camelia.boban (CC BY-SA 3.0); mappa © OpenStreetMap; Sergio D'Afflitto (CC BY-SA 3.0 it); Étienne Dupérac; Disegno di ricostruzione; Ugo Bongarzoni (CC BY-SA 4.0); Rijksmuseum (CC0).",
+ "sfx": [],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "credit": "Foto Camelia.boban · CC BY-SA 3.0",
+  "zoom": [
+   1.15,
+   1.25
+  ],
+  "dark": 0.3,
+  "zone": "Centocelle",
+  "text": [
+   "La strada dell'oracolo",
+   "dove il futuro lo pescava un bambino"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-nile-mosaic-in-palestrina.jpg"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Antico nome via Gabina, prolungamento verso Praeneste (Palestrina), uscita da Porta Maggiore, passaggio presso Villa Gordiani, fine oltre Fiuggi: voce Via Prenestina (data/wiki/prenestina.json). Santuario della Fortuna Primigenia, oracolo con le sortes incise su tavolette estratte da un bambino che simboleggiava Iupiter Puer, venerato dalle madri di Preneste: voce Santuario della Fortuna Primigenia (data/wiki/fortuna.json). Via Prenestina a Centocelle: OpenStreetMap.",
+ "opening": {
+  "credit": "Foto Camelia.boban · CC BY-SA 3.0",
+  "zoom": [
+   1.15,
+   1.25
+  ],
+  "dark": 0.3,
+  "zone": "Centocelle",
+  "text": [
+   "La strada dell'oracolo",
+   "dove il futuro lo pescava un bambino"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-nile-mosaic-in-palestrina.jpg"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/centocelle_6.png",
+   "zone": "Centocelle · Municipio V",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "All'inizio",
+    1
+   ],
+   "big": "VIA GABINA",
+   "small": [
+    "fino a Gabii"
+   ],
+   "lead": -2.86
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Poi",
+    1
+   ],
+   "chip": {
+    "text": "Palestrina, l'antica Praeneste",
+    "cue": [
+     "Palestrina,",
+     1
+    ]
+   },
+   "credit": "Foto Sergio D'Afflitto · CC BY-SA 3.0 it",
+   "zoom": [
+    1.15,
+    1.25
+   ],
+   "from": [
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.6,
+    0.5
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-2012-09-07-palestrina-panorama.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Uscendo",
+    1
+   ],
+   "chip": {
+    "text": "Porta Maggiore, in un'incisione di Étienne Dupérac",
+    "cue": [
+     "Maggiore,",
+     1
+    ]
+   },
+   "credit": "Étienne Dupérac · pubblico dominio",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-roma-porta-maggiore-incisione-etienne-du-prac.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Gordiani",
+    1
+   ],
+   "chip": {
+    "text": "La Prenestina, tra Villa Gordiani e Centocelle",
+    "cue": [
+     "Gordiani",
+     1
+    ]
+   },
+   "file": "/home/claude/davicino/data/maps/centocelle_6.png",
+   "credit": "© OpenStreetMap",
+   "zoom": [
+    1.18,
+    1.1
+   ]
+  },
+  {
+   "type": "print",
+   "cue": [
+    "A",
+    6
+   ],
+   "chip": {
+    "text": "Il santuario della Fortuna Primigenia, ricostruito in un disegno",
+    "cue": [
+     "santuario",
+     1
+    ]
+   },
+   "credit": "Disegno di ricostruzione · pubblico dominio",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-praeneste-santuario-della-fortuna-primigenia-reconstructietekening-gd004711.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Arrivavano",
+    1
+   ],
+   "chip": {
+    "text": "Le rampe del santuario, oggi",
+    "cue": [
+     "fedeli",
+     1
+    ]
+   },
+   "credit": "Foto Ugo Bongarzoni · CC BY-SA 4.0",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-palestrina-santuario-della-fortuna-primigenia-prospetto-della-rampa-di-destra.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Le",
+    1
+   ],
+   "chip": {
+    "text": "Il mosaico dei pesci, nell'antro delle Sorti",
+    "cue": [
+     "sorti.",
+     1
+    ]
+   },
+   "credit": "Foto Camelia.boban · CC BY-SA 3.0",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-mosaic-of-fish-in-the-cave-of-the-fates-2.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Ma",
+    2
+   ],
+   "chip": {
+    "text": "Un altare del tempio della Fortuna, in una stampa",
+    "cue": [
+     "toccarle:",
+     1
+    ]
+   },
+   "credit": "Rijksmuseum · CC0",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-altaar-vermoedelijk-in-de-tempel-van-fortuna-primigenia-te-palestrina-altare-del.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "a",
+    7
+   ],
+   "big": "UN BAMBINO",
+   "small": [
+    "estraeva",
+    "le sorti"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "che",
+    2
+   ],
+   "chip": {
+    "text": "Il mosaico del Nilo, dal santuario di Praeneste",
+    "cue": [
+     "Giove",
+     1
+    ]
+   },
+   "credit": "Foto Camelia.boban · CC BY-SA 3.0",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.4,
+    0.5
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-centocelle-nile-mosaic-in-palestrina.jpg"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   4
+  ],
+  "question": [
+   "Che cosa chiederesti",
+   "alla Fortuna?"
+  ],
+  "q_cue": [
+   "E",
+   4
+  ],
+  "file": "/home/claude/davicino/data/maps/centocelle_6.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "id": "scritto-qui-prati-03-amicissimi",
+ "rubrica": "scritto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-prati-03-amicissimi-1080p.mp4",
+ "titolo": "scritto qui prati 03 amicissimi",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "La novella di Pirandello («Amicissimi») è perfettamente incastonata tra Ponte Cavour e Lungotevere dei Mellini.",
+   "La situazione dell'incontro imbarazzante è universale, ma radicata in una scena di vita quotidiana del quartiere.",
+   "La promessa della rubrica è rispettata in pieno: trama raccontata con parole proprie, posto esatto e rivelazione finale dell'autore."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Citare nei sottotitoli o nel testo il titolo esatto della novella («Amicissimi») oltre alla raccolta «Novelle per un anno», per renderla subito rintracciabile a chi vuole leggerla.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1003,
+   "token_out": 241,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 per difetto grave: nei primi 2 secondi la voce dice solo 'Prati' anziché 'quartiere Prati' come prescritto dalla regola dei nomi.",
+   "La narrazione è scorrevole, le foto d'epoca e i luoghi sono ben contestualizzati e la scheda finale è chiara."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s la voce e il testo iniziale devono dire «Quartiere Prati» e non solo «Prati», come da regola specifica per l'apertura di questo account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4681,
+   "token_out": 219,
+   "usd": 0.00433,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati inizio 900. Su lungo tevere deinellini, Gigi meharr aspetta il tram per an…»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati inizio 900. Su lungo tevere deinellini, Gigi meharr aspetta il tram per an…»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:27"
+}

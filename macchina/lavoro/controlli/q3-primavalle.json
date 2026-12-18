@@ -1,0 +1,73 @@
+{
+ "durata_s": 59.35,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": 2.2,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Prima Valle 1525, una domanda per chi passa da Via Pietro Bembo. Ed ecco a voi il cuizzone di Prima Valle. Gira la ruota! Tema di oggi, Libri. 1525, il cardinale di Via Pietro Bembo, pubblica un libro decisivo per la lingua che parliamo e scriviamo. Quale? Prose della volgar lingua, il principe o il corteggiano? 5 secondi! Prose della volgar lingua, un libro decisivo per l'italiano di oggi. Bembo diventò cardinale nel 1539. Raddoppi? A Ferrara, scrisse letteri appassionati a una principessa famosissima. Chi? rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Prima Valle 1525, una domanda per chi passa da Via Pietro Bembo."
+   },
+   {
+    "da": 7.0,
+    "a": 11.0,
+    "t": "Ed ecco a voi il cuizzone di Prima Valle."
+   },
+   {
+    "da": 11.0,
+    "a": 13.0,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 14.0,
+    "a": 17.0,
+    "t": "Tema di oggi, Libri."
+   },
+   {
+    "da": 17.0,
+    "a": 25.0,
+    "t": "1525, il cardinale di Via Pietro Bembo, pubblica un libro decisivo per la lingua che parliamo e scriviamo."
+   },
+   {
+    "da": 25.0,
+    "a": 32.0,
+    "t": "Quale? Prose della volgar lingua, il principe o il corteggiano? 5 secondi!"
+   },
+   {
+    "da": 32.0,
+    "a": 42.1,
+    "t": "Prose della volgar lingua, un libro decisivo per l'italiano di oggi."
+   },
+   {
+    "da": 42.1,
+    "a": 46.1,
+    "t": "Bembo diventò cardinale nel 1539."
+   },
+   {
+    "da": 46.1,
+    "a": 52.1,
+    "t": "Raddoppi? A Ferrara, scrisse letteri appassionati a una principessa famosissima."
+   },
+   {
+    "da": 52.1,
+    "a": 55.1,
+    "t": "Chi? rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 55.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.2,
+ "tagli_al_minuto": 6.1,
+ "avvisi": [
+  "picco audio 2.2 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.2 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

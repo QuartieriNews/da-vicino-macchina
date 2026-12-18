@@ -1,0 +1,56 @@
+{
+ "id": "dipinto-qui-monteverde-fontana-acqua-paola",
+ "rubrica": "dipinto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-monteverde-fontana-acqua-paola.mp4",
+ "titolo": "dipinto qui monteverde fontana acqua paola",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La Fontana dell'Acqua Paola (il Fontanone al Gianicolo) è un luogo iconico e pienamente nel territorio coperto dalla pagina.",
+   "Trattandosi di uno dei monumenti più famosi di tutta Roma, il gioco dell'indovinello rischia di essere troppo facile e poco sorprendente per chi ci abita.",
+   "Mancano dettagli specifici o un aneddoto locale nel testo che possano arricchire la ricompensa per lo spettatore."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella grafica o nella didascalia un dettaglio insolito sulla fontana (per esempio la provenienza dei marmi o una curiosità locale) per dare valore oltre al semplice indovinello visivo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 844,
+   "token_out": 249,
+   "usd": 0.00157,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica seguita alla perfezione con ottimi tempi.",
+   "Composizione del mosaico in stile Klimt molto bella e piacevole visivamente (+0.5).",
+   "Cartellino da museo chiarissimo e confronto finale con la foto reale ben calibrato."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 135,
+   "usd": 0.00278,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:26"
+}

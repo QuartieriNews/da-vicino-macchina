@@ -1,0 +1,88 @@
+{
+ "id": "vip-prati-gabriella-carlucci",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-gabriella-carlucci.mp4",
+ "titolo": "vip prati gabriella carlucci",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale della rubrica: aver solo studiato al Mamiani non basta per legare il personaggio al quartiere.",
+   "Il testo è un semplice elenco enciclopedico di programmi tv e carriera politica, senza aneddoti o vita vissuta a Prati.",
+   "Manca completamente un finale con domanda o invito all'interazione per chi segue la pagina."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Dimostrare che ha vissuto o è cresciuta a Prati (indicando la via o la casa), altrimenti cambiare VIP: aver solo frequentato il Mamiani non rispetta le regole.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Eliminare l'elenco della carriera televisiva/politica nazionale e sostituirlo con aneddoti legati alla sua vita nel quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi abita a Prati a commentare o ricordare.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La cronologia finale è confusa: cita il 2010 come sindaca e poi torna indietro al 2006 per il rientro in tv."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1086,
+   "token_out": 377,
+   "usd": 0.00223,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi la voce e la scritta non nominano «quartiere Prati», violando la regola specifica di apertura.",
+   "Togli 1 punto: passaggio chiave e gran parte della carriera/storia senza foto reali, sostituiti da cartelli grafici di solo testo per molti secondi.",
+   "Togli 1 punto: manca completamente la chiusura con la domanda finale prevista dalla rubrica (a 47 s chiude bruscamente)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la voce e la scritta iniziale devono dire «quartiere Prati» e non solo «Prati» o saltarlo, per evitare fraintendimenti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:27-00:44 sostituire i cartelli di solo testo/grafiche con foto o filmati d'archivio di Gabriella Carlucci nei programmi citati e nella sua attività politica.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:47 aggiungere a voce e a schermo la domanda di chiusura con invito a commentare prima del cartello finale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5749,
+   "token_out": 386,
+   "usd": 0.00576,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La cronologia finale è confusa: cita il 2010 come sindaca e poi torna indietro al 2006 per il rientro in tv."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:50"
+}

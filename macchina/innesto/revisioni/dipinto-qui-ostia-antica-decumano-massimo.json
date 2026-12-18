@@ -1,0 +1,58 @@
+{
+ "id": "dipinto-qui-ostia-antica-decumano-massimo",
+ "rubrica": "dipinto-qui",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-ostia-antica-decumano-massimo.mp4",
+ "titolo": "dipinto qui ostia antica decumano massimo",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Decumano Massimo di Ostia Antica è un luogo iconico e pienamente nel territorio coperto dalla pagina.",
+   "Mancano dettagli sul pittore scelto e il cartellino finale, rendendo difficile valutare la riuscita dell'accostamento artistico.",
+   "Senza testo o spiegazione la ricompensa per lo spettatore rimane limitata al solo impatto visivo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che a schermo compaiano chiaramente il cartellino con pittore, anno e luogo e che lo stile del pittore valorizzi la prospettiva del Decumano",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 846,
+   "token_out": 227,
+   "usd": 0.00149,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Base da 8: struttura della rubrica pienamente rispettata nei tempi e nei passaggi.",
+   "Composizione del disegno nello stile leonardesco riuscita e suggestiva con la scrittura a specchio (+0,5).",
+   "Cartellino leggibile, passaggio al vero chiaro e call to action presente."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 137,
+   "usd": 0.00278,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:26"
+}

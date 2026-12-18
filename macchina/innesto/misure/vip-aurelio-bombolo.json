@@ -1,0 +1,171 @@
+{
+ "durata_s": 52.29,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "E state 1975, drattoria da picchiottino in centro. Chi regista a Pier Francesco Pingitore, l'autore Mario Castellaci, notano un venditore ambulante che lì improvvisa scenette comiche e gli elasciano un numero di telefono su un foglietto. Lui non chiama, è sua moglie a trovarlo nei pantaloni e a convencerlo. È Franco Legner, per tutti, Bumble. La bambino dormiva in un cassetto. A 8 anni lascia la scuola per vendere stoviglie vicino a campo dei fiori. Sposato trova casa nel quartiere boccea. Al cinema diventa venticello, il ladrunkolo preso a schiaffi da Thomas Millian nei film degli spettore Nicogi Raldi. Comillian nasce una miziazia vera. Al suo funerale, nel 1987, ghi da un ultimo buffetto. Sulla sua tomba c'è scritto, ciao Bumble, Corederoma.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 5.0,
+    "t": "E state 1975, drattoria da picchiottino in centro."
+   },
+   {
+    "da": 5.0,
+    "a": 10.0,
+    "t": "Chi regista a Pier Francesco Pingitore, l'autore Mario Castellaci, notano un venditore"
+   },
+   {
+    "da": 10.0,
+    "a": 15.1,
+    "t": "ambulante che lì improvvisa scenette comiche e gli elasciano un numero di telefono su un foglietto."
+   },
+   {
+    "da": 15.1,
+    "a": 19.6,
+    "t": "Lui non chiama, è sua moglie a trovarlo nei pantaloni e a convencerlo."
+   },
+   {
+    "da": 19.6,
+    "a": 25.9,
+    "t": "È Franco Legner, per tutti, Bumble. La bambino dormiva in un cassetto."
+   },
+   {
+    "da": 25.9,
+    "a": 29.8,
+    "t": "A 8 anni lascia la scuola per vendere stoviglie vicino a campo dei fiori."
+   },
+   {
+    "da": 29.8,
+    "a": 32.4,
+    "t": "Sposato trova casa nel quartiere boccea."
+   },
+   {
+    "da": 32.4,
+    "a": 37.2,
+    "t": "Al cinema diventa venticello, il ladrunkolo preso a schiaffi da Thomas Millian nei film"
+   },
+   {
+    "da": 37.2,
+    "a": 39.0,
+    "t": "degli spettore Nicogi Raldi."
+   },
+   {
+    "da": 39.0,
+    "a": 41.5,
+    "t": "Comillian nasce una miziazia vera."
+   },
+   {
+    "da": 41.5,
+    "a": 46.3,
+    "t": "Al suo funerale, nel 1987, ghi da un ultimo buffetto."
+   },
+   {
+    "da": 46.3,
+    "a": 49.9,
+    "t": "Sulla sua tomba c'è scritto, ciao Bumble, Corederoma."
+   }
+  ],
+  "fine_voce_s": 49.9,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.899999618530273,
+    14.199999809265137,
+    7.300000190734863
+   ],
+   [
+    5.599999904632568,
+    23.399999618530273,
+    10.300000190734863
+   ],
+   [
+    5.300000190734863,
+    15.399999618530273,
+    9.0
+   ],
+   [
+    5.0,
+    15.100000381469727,
+    12.100000381469727
+   ],
+   [
+    5.0,
+    26.600000381469727,
+    7.0
+   ],
+   [
+    7.300000190734863,
+    24.600000381469727,
+    11.800000190734863
+   ],
+   [
+    15.600000381469727,
+    23.299999237060547,
+    26.200000762939453
+   ],
+   [
+    5.199999809265137,
+    15.899999618530273,
+    8.699999809265137
+   ],
+   [
+    5.099999904632568,
+    29.200000762939453,
+    9.100000381469727
+   ],
+   [
+    5.0,
+    29.100000381469727,
+    7.5
+   ],
+   [
+    8.600000381469727,
+    19.5,
+    8.800000190734863
+   ],
+   [
+    8.600000381469727,
+    19.799999237060547,
+    16.600000381469727
+   ],
+   [
+    5.599999904632568,
+    23.0,
+    9.899999618530273
+   ],
+   [
+    5.5,
+    9.0,
+    12.100000381469727
+   ],
+   [
+    8.800000190734863,
+    20.5,
+    8.899999618530273
+   ],
+   [
+    15.0,
+    23.700000762939453,
+    10.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-aurelio-bombolo"
+}

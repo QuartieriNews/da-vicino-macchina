@@ -1,0 +1,208 @@
+{
+ "durata_s": 50.52,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "3 cose su Monteverde, una nella sua inventata. 1. Nel 1849, qui al baccello, garibal di difesero ma dai francesi. 2. Il genicolo, sopra Monteverde, è uno dei sette colli di Roma. 3. Pier Paolo Pasolini ha abitato qui in via fonteiana. Qual è falsa? 4 secondi. 1. Vero. 2. Falso. Il genicolo non è tra i sette colliri. 3. Vero. Ah, ci sei cascato! Scrivi 1, 2 o 3. Quale ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.7,
+    "t": "3 cose su Monteverde, una nella sua inventata."
+   },
+   {
+    "da": 4.7,
+    "a": 5.7,
+    "t": "1."
+   },
+   {
+    "da": 5.7,
+    "a": 12.4,
+    "t": "Nel 1849, qui al baccello, garibal di difesero ma dai francesi."
+   },
+   {
+    "da": 12.4,
+    "a": 13.4,
+    "t": "2."
+   },
+   {
+    "da": 13.4,
+    "a": 18.8,
+    "t": "Il genicolo, sopra Monteverde, è uno dei sette colli di Roma."
+   },
+   {
+    "da": 18.8,
+    "a": 19.8,
+    "t": "3."
+   },
+   {
+    "da": 19.8,
+    "a": 25.1,
+    "t": "Pier Paolo Pasolini ha abitato qui in via fonteiana."
+   },
+   {
+    "da": 25.1,
+    "a": 27.1,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 27.1,
+    "a": 28.1,
+    "t": "4 secondi."
+   },
+   {
+    "da": 28.1,
+    "a": 32.8,
+    "t": "1."
+   },
+   {
+    "da": 32.8,
+    "a": 33.8,
+    "t": "Vero."
+   },
+   {
+    "da": 33.8,
+    "a": 34.8,
+    "t": "2."
+   },
+   {
+    "da": 34.8,
+    "a": 35.8,
+    "t": "Falso."
+   },
+   {
+    "da": 35.8,
+    "a": 38.4,
+    "t": "Il genicolo non è tra i sette colliri."
+   },
+   {
+    "da": 38.4,
+    "a": 39.4,
+    "t": "3."
+   },
+   {
+    "da": 39.4,
+    "a": 41.8,
+    "t": "Vero."
+   },
+   {
+    "da": 41.8,
+    "a": 43.4,
+    "t": "Ah, ci sei cascato!"
+   },
+   {
+    "da": 43.4,
+    "a": 45.4,
+    "t": "Scrivi 1, 2 o 3."
+   },
+   {
+    "da": 45.4,
+    "a": 46.5,
+    "t": "Quale ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 46.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 4.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.899999618530273,
+    17.0,
+    0.8999999761581421
+   ],
+   [
+    16.899999618530273,
+    21.0,
+    0.8999999761581421
+   ],
+   [
+    10.5,
+    25.899999618530273,
+    6.5
+   ],
+   [
+    7.800000190734863,
+    24.200000762939453,
+    6.5
+   ],
+   [
+    12.5,
+    31.600000381469727,
+    6.300000190734863
+   ],
+   [
+    12.699999809265137,
+    31.600000381469727,
+    6.300000190734863
+   ],
+   [
+    15.300000190734863,
+    30.5,
+    6.300000190734863
+   ],
+   [
+    15.300000190734863,
+    30.600000381469727,
+    6.300000190734863
+   ],
+   [
+    16.700000762939453,
+    29.200000762939453,
+    0.8999999761581421
+   ],
+   [
+    16.700000762939453,
+    29.200000762939453,
+    3.0999999046325684
+   ],
+   [
+    14.899999618530273,
+    29.200000762939453,
+    0.8999999761581421
+   ],
+   [
+    21.100000381469727,
+    33.5,
+    0.8999999761581421
+   ],
+   [
+    21.100000381469727,
+    37.900001525878906,
+    0.8999999761581421
+   ],
+   [
+    10.5,
+    0.6000000238418579,
+    0.8999999761581421
+   ],
+   [
+    10.5,
+    13.100000381469727,
+    0.8999999761581421
+   ],
+   [
+    13.399999618530273,
+    18.600000381469727,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-monteverde-1"
+}

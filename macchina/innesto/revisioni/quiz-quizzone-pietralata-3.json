@@ -1,0 +1,73 @@
+{
+ "id": "quiz-quizzone-pietralata-3",
+ "rubrica": "il-quizzone",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-b/quiz-quizzone-pietralata-3.mp4",
+ "titolo": "I Pazzi, banchieri fiorentini con un casale qui, organizzano una congiura contro una famiglia potentissima. Quale?",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Cultura generale da sussidiario travestita da quiz di quartiere: la congiura dei Pazzi contro i Medici a Firenze la sanno tutti",
+   "Il legame con la zona è solo l'origine del toponimo Casal de' Pazzi, ma la domanda riguarda fatti storici fiorentini senza raccontare nulla del casale romano"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sposta la domanda sul casale romano o sulla tenuta locale della famiglia Pazzi (cosa facevano qui, com'era la tenuta), invece di fare un quiz scolastico su Firenze",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1241,
+   "token_out": 218,
+   "usd": 0.00175,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: per l'intero video lo schermo è completamente nero, tranne una scritta in alto.",
+   "Togli 1 punto: la domanda e le risposte arrivano dopo 25 secondi (oltre il limite di 12 s).",
+   "Togli 3 punti per gravi mancanze visive: assenza totale di immagini per la domanda, per la risposta (I Medici) e per il raddoppio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-55 s il video è uno schermo nero: inserire la grafica del Quizzone, il televisore, la ruota, il tabellone delle risposte e le immagini storiche.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0-25 s l'introduzione è troppo lunga: tagliare o velocizzare per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 36 s mostrare l'immagine della risposta esatta (I Medici / Lorenzo il Magnifico) e a 45 s un'immagine per il raddoppio.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5982,
+   "token_out": 382,
+   "usd": 0.00592,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:33"
+}

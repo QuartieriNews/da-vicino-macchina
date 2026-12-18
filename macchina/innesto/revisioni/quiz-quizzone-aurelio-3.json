@@ -1,0 +1,77 @@
+{
+ "id": "quiz-quizzone-aurelio-3",
+ "rubrica": "il-quizzone",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-a/quiz-quizzone-aurelio-3.mp4",
+ "titolo": "Finisce la costruzione del Forte Boccea, uno dei quindici forti attorno a Roma. Fino al 2005 ha avuto un uso speciale. Quale?",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Forte Boccea è un luogo iconico e visibile per chi frequenta la zona, perfettamente in target",
+   "La risposta sul carcere militare è azzeccata per un quiz locale non scontato",
+   "La spiegazione post-risposta è un po' asciutta e il raddoppio sul castello medievale è vago"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella spiegazione un dettaglio curioso sui detenuti celebri o sulla vita dentro il carcere invece del generico cenno al parco",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Formulare la domanda del raddoppio in modo più preciso (es. indicando il nome del castello o fornendo due opzioni)",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1251,
+   "token_out": 269,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: mancata applicazione della regola dei nomi all'inizio (dice e scrive solo «Aurelio» invece di «quartiere Aurelio»).",
+   "Togli 1 punto: la domanda arriva troppo tardi (intorno al secondo 15 invece che entro i 12 secondi previsti).",
+   "Per il resto il quiz ha una buona grafica televisiva d'epoca coerente con il format, ma i difetti di struttura ne rallentano l'aggancio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-1 s cambiare la prima scritta e la voce iniziale in «quartiere Aurelio» invece di «Aurelio» da solo, come previsto dalla regola dei nomi per questo account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0-15 s accorciare la sigla e la rotazione della ruota per far comparire e leggere la prima domanda entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6254,
+   "token_out": 323,
+   "usd": 0.0059,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Aurelio 1881, una domanda per chi passa da via di Bocea. E' ecqua voi il qui-zon…»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Aurelio 1881, una domanda per chi passa da via di Bocea. E' ecqua voi il qui-zon…»): va detto «quartiere Aurelio»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:26"
+}

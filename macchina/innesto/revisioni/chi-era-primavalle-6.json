@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-primavalle-6",
+ "rubrica": "chi-era",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-14-primavalle/Chi era - Primavalle 6 - Via Pasquale II.mp4",
+ "titolo": "Primavalle 6 - Via Pasquale II",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'episodio storico del rapimento a San Pietro è forte e sorprendente",
+   "Il legame con il quartiere è solo toponomastico: racconta la storia del Papa ma nulla che leghi la sua vita o le sue vicende a Primavalle",
+   "La domanda finale è generica sulla scelta morale del Papa e non riguarda la via o la vita nel quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare la domanda finale ancorandola alla via di Primavalle (es. 'Passi mai per via Pasquale II? Ti saresti mai aspettato una storia simile?') anziché fare una domanda astratta di storia medievale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un riferimento visivo o territoriale chiaro a via Pasquale II (strada centrale di Primavalle, vicina al mercato o alla parrocchia) per far sentire subito il legame con la quotidianità",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1066,
+   "token_out": 310,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base 8, ridotto a 6.5 per calibrazione di scala e difetti minori.",
+   "La domanda finale a 57s non riguarda il luogo ma una scelta morale generica (-0.5).",
+   "Struttura visiva, mappa e ritmo complessivamente ben impostati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 57 s riformulare la domanda legandola alla via o al quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6535,
+   "token_out": 188,
+   "usd": 0.00561,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:10"
+}

@@ -1,0 +1,178 @@
+{
+ "durata_s": 57.36,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Casal Bertone, fine anni 60. A Roma Club, 12. Giallo rosso, gioca un ragazzo che la Roma vuole e per lui offre 500.000 lire. Ora conta il club. Il fondatore Pietro Maglio Ketti, Ticetino, è in cambio chiede venti completi da calcio e nascacca dei palloni decoglio per i suoi ragazzi. Il ragazzo è Claudio Ragnieri, nato a testaggio, figlio del macerlaio, al campo arriva con la sua gilera, unico che può permetterse la, e la fa provare a tutti. Calciatore, poi all'inatura in Mezza Europa. Nel 2016 porta il Lester, che doveva solo salvarsi avvincere la Premier League. In Italia diventa a Ser Claudio. E quando torna sulla panchina della Roma, il presidente del club gli scrive, ti la fatto fare, lui risponde.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.3,
+    "t": "Casal Bertone, fine anni 60."
+   },
+   {
+    "da": 3.3,
+    "a": 5.4,
+    "t": "A Roma Club, 12."
+   },
+   {
+    "da": 5.4,
+    "a": 11.7,
+    "t": "Giallo rosso, gioca un ragazzo che la Roma vuole e per lui offre 500.000 lire."
+   },
+   {
+    "da": 11.7,
+    "a": 13.7,
+    "t": "Ora conta il club."
+   },
+   {
+    "da": 13.7,
+    "a": 19.8,
+    "t": "Il fondatore Pietro Maglio Ketti, Ticetino, è in cambio chiede venti completi da calcio"
+   },
+   {
+    "da": 19.8,
+    "a": 22.5,
+    "t": "e nascacca dei palloni decoglio per i suoi ragazzi."
+   },
+   {
+    "da": 22.5,
+    "a": 29.7,
+    "t": "Il ragazzo è Claudio Ragnieri, nato a testaggio, figlio del macerlaio, al campo arriva con"
+   },
+   {
+    "da": 29.7,
+    "a": 34.3,
+    "t": "la sua gilera, unico che può permetterse la, e la fa provare a tutti."
+   },
+   {
+    "da": 34.3,
+    "a": 37.1,
+    "t": "Calciatore, poi all'inatura in Mezza Europa."
+   },
+   {
+    "da": 37.1,
+    "a": 43.0,
+    "t": "Nel 2016 porta il Lester, che doveva solo salvarsi avvincere la Premier League."
+   },
+   {
+    "da": 43.0,
+    "a": 45.6,
+    "t": "In Italia diventa a Ser Claudio."
+   },
+   {
+    "da": 45.6,
+    "a": 50.0,
+    "t": "E quando torna sulla panchina della Roma, il presidente del club gli scrive,"
+   },
+   {
+    "da": 50.0,
+    "a": 53.1,
+    "t": "ti la fatto fare, lui risponde."
+   }
+  ],
+  "fine_voce_s": 53.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    10.199999809265137,
+    18.700000762939453,
+    21.799999237060547
+   ],
+   [
+    4.0,
+    26.0,
+    9.199999809265137
+   ],
+   [
+    4.099999904632568,
+    26.100000381469727,
+    9.0
+   ],
+   [
+    13.5,
+    5.900000095367432,
+    8.5
+   ],
+   [
+    13.399999618530273,
+    5.099999904632568,
+    8.300000190734863
+   ],
+   [
+    13.699999809265137,
+    15.899999618530273,
+    7.699999809265137
+   ],
+   [
+    9.100000381469727,
+    13.600000381469727,
+    7.0
+   ],
+   [
+    20.399999618530273,
+    20.100000381469727,
+    8.600000381469727
+   ],
+   [
+    6.0,
+    18.700000762939453,
+    9.5
+   ],
+   [
+    6.099999904632568,
+    19.5,
+    9.899999618530273
+   ],
+   [
+    7.0,
+    20.399999618530273,
+    26.299999237060547
+   ],
+   [
+    6.5,
+    25.200000762939453,
+    21.799999237060547
+   ],
+   [
+    4.900000095367432,
+    14.300000190734863,
+    7.5
+   ],
+   [
+    5.199999809265137,
+    14.5,
+    6.800000190734863
+   ],
+   [
+    4.0,
+    14.100000381469727,
+    9.300000190734863
+   ],
+   [
+    7.699999809265137,
+    24.700000762939453,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-pietralata-claudio-ranieri"
+}

@@ -1,0 +1,71 @@
+{
+ "id": "quiz-una-e-falsa-cassia-4",
+ "rubrica": "una-e-falsa",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-una-e-falsa-cassia-4.mp4",
+ "titolo": "quiz una e falsa cassia 4",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti sono tutti strettamente locali e pertinenti alla zona coperta (Tor di Quinto e La Storta).",
+   "La bugia sul console Quinto è verosimile ma la correzione è un po' scolastica (il quinto miglio è noto a molti romani).",
+   "I due fatti veri su La Storta sono incentrati sullo stesso identico tema (la stazione di posta e la Francigena), riducendo la varietà."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Differenziare i due fatti veri: parlare sia della stazione di posta che di Sigerico rende entrambi i punti legati allo stesso aspetto della Francigena a La Storta; meglio scegliere un altro fatto da un'altra zona del quadrante.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Nella correzione, specificare da quale porta si contava il quinto miglio (Porta Ratumena / Mura Serviane o Porta Flaminia) per dare una ricompensa più ricca a chi ascolta.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1120,
+   "token_out": 329,
+   "usd": 0.00207,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base 8: tolto 1 punto per mancato rispetto della regola del nome («quartiere Cassia» assente sia a voce che a testo all'inizio).",
+   "Ottimo rispetto della struttura della rubrica, grafica curata e leggibile, countdown chiaro.",
+   "La schermata di chiusura è corretta con l'invito all'azione e il «Ci sei cascato?»."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 sostituire la scritta e la voce iniziale con «Tre cose sul quartiere Cassia» anziché «Tre cose su Cassia», come da regola sui nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5532,
+   "token_out": 229,
+   "usd": 0.00501,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («cosa è su Cassia? Una me la sono inventata. Ss, uno. Tor di quinto prende il nom…»): va detto «quartiere Cassia»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («cosa è su Cassia? Una me la sono inventata. Ss, uno. Tor di quinto prende il nom…»): va detto «quartiere Cassia»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:40"
+}

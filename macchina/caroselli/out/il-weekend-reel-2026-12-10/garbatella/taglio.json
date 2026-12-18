@@ -1,0 +1,47 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 6.5,
+   "durata": 6.5
+  },
+  {
+   "da": 8.66,
+   "a": 14.44,
+   "durata": 5.78
+  },
+  {
+   "da": 15.16,
+   "a": 21.36,
+   "durata": 6.2
+  },
+  {
+   "da": 22.62,
+   "a": 30.02,
+   "durata": 7.4
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 15,
+   "riconosciute": 11
+  },
+  {
+   "riga": 1,
+   "parole": 14,
+   "riconosciute": 12
+  },
+  {
+   "riga": 2,
+   "parole": 17,
+   "riconosciute": 14
+  },
+  {
+   "riga": 3,
+   "parole": 19,
+   "riconosciute": 17
+  }
+ ],
+ "sentito": "Questo weekend ha la garbatella e d 'intorni, due idee per sabato 12 e domenica 13 dicembre. All 'opificio dello Stienze apre Giftland, la città del regalo, idee di Natale originali e sostenibili. E alla casa del jazz suonano i giovani, sabato Marta de Ribe, domenica il trio di Cesare Mangio Cavallo. Ci vai, salva il ril e segui garbatella da vicino. Orari e programmi possono cambiare, controllo prima di andare."
+}

@@ -1,0 +1,77 @@
+{
+ "id": "quiz-una-e-falsa-torrino-1",
+ "rubrica": "una-e-falsa",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-una-e-falsa-torrino-1.mp4",
+ "titolo": "L'Eur nato per le Olimpiadi · Al Torrino il palazzo più alto · 54 archi per facciata",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La nascita dell'EUR per l'E42 del 1942 è nozione di cultura generale per qualsiasi romano, non un segreto di quartiere.",
+   "Il Colosseo Quadrato ha 54 archi in totale per facciata (6 verticali per 9 orizzontali), fatto risaputo e legato al nome di Benito Mussolini, senza retroscena inediti.",
+   "Il Torrino è toccato solo di striscio con la Torre Eurosky; il resto dei fatti parla dell'EUR con nozioni molto scolastiche."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia sulle Olimpiadi con una legata a leggende o toponimi specifici del Torrino o di Mezzocammino, per non regalare una risposta troppo facile da cultura generale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere dettagli più identitari e curiosi sul Torrino storico (ad esempio l'origine della torre o la nascita del quartiere negli anni '70) invece di limitarsi all'EUR notissimo.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1121,
+   "token_out": 342,
+   "usd": 0.00212,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per la regola del nome violata: la prima frase e la prima scritta dicono solo «Torrino» anziché «quartiere Torrino» (difetto grave).",
+   "Togli mezzo punto perché gran parte dello schermo resta vuota in basso sia nell'apertura (0-4 s) che nella schermata finale (43-49 s) lasciando tanto spazio verde inutilizzato.",
+   "Il format è ben strutturato, il ritmo della sfida è giusto e le carte con la grafica a quiz funzionano molto bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 01 s correggere la prima scritta in «Conosci davvero il quartiere Torrino?» e rileggere la frase iniziale della voce con «quartiere Torrino» come da regola dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00-04 s e a 43-48 s riposizionare o ingrandire gli elementi grafici e i testi per riempire meglio la metà inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5809,
+   "token_out": 344,
+   "usd": 0.00565,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Conoscita vero torrino una di queste tre è falsa. Uno, leur qui accanto è stato …»): va detto «quartiere Torrino»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Conoscita vero torrino una di queste tre è falsa. Uno, leur qui accanto è stato …»): va detto «quartiere Torrino»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:47"
+}

@@ -1,0 +1,183 @@
+{
+ "durata_s": 55.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A prima valle c'è la via di una famiglia che aveva una villa così bella da cambiare l'architettura d'Europa. Poi la lasciò cadere. È via della pineda sacchetti, ma chierano. I sacchetti sono marchesi. Nel 600 chiamano l'artista Pietro da Cortona a costruire la loro villa di campagna. Nascere il casino del Pinedo, sul crinale della collina, davanti alla valle Aurelia e ai giardini del Vaticano. Accanto una folle da Pineda. È un'opera che anticipa il barocco e influenza architettino in tutta Europa. Ma nel 700 la villa va in ruvina e nel 1747 i sacchetti la abandonano. Della villa oggi non resta quasi nulla. Della Pineda invece resta il nome. Pineda sacchetti. E tu? Che cosa ci faristi in una villa sulla collina?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 7.2,
+    "t": "A prima valle c'è la via di una famiglia che aveva una villa così bella da cambiare l'architettura d'Europa."
+   },
+   {
+    "da": 7.2,
+    "a": 9.2,
+    "t": "Poi la lasciò cadere."
+   },
+   {
+    "da": 9.2,
+    "a": 13.2,
+    "t": "È via della pineda sacchetti, ma chierano."
+   },
+   {
+    "da": 13.2,
+    "a": 15.2,
+    "t": "I sacchetti sono marchesi."
+   },
+   {
+    "da": 15.2,
+    "a": 21.2,
+    "t": "Nel 600 chiamano l'artista Pietro da Cortona a costruire la loro villa di campagna."
+   },
+   {
+    "da": 21.2,
+    "a": 28.2,
+    "t": "Nascere il casino del Pinedo, sul crinale della collina, davanti alla valle Aurelia e ai giardini del Vaticano."
+   },
+   {
+    "da": 28.2,
+    "a": 30.2,
+    "t": "Accanto una folle da Pineda."
+   },
+   {
+    "da": 30.2,
+    "a": 35.2,
+    "t": "È un'opera che anticipa il barocco e influenza architettino in tutta Europa."
+   },
+   {
+    "da": 35.2,
+    "a": 42.2,
+    "t": "Ma nel 700 la villa va in ruvina e nel 1747 i sacchetti la abandonano."
+   },
+   {
+    "da": 42.2,
+    "a": 44.2,
+    "t": "Della villa oggi non resta quasi nulla."
+   },
+   {
+    "da": 44.2,
+    "a": 46.2,
+    "t": "Della Pineda invece resta il nome."
+   },
+   {
+    "da": 46.2,
+    "a": 48.2,
+    "t": "Pineda sacchetti."
+   },
+   {
+    "da": 48.2,
+    "a": 49.2,
+    "t": "E tu?"
+   },
+   {
+    "da": 49.2,
+    "a": 52.2,
+    "t": "Che cosa ci faristi in una villa sulla collina?"
+   }
+  ],
+  "fine_voce_s": 52.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 3.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.299999237060547,
+    23.399999618530273,
+    11.399999618530273
+   ],
+   [
+    24.700000762939453,
+    20.100000381469727,
+    12.100000381469727
+   ],
+   [
+    23.700000762939453,
+    19.100000381469727,
+    12.100000381469727
+   ],
+   [
+    19.5,
+    27.100000381469727,
+    6.300000190734863
+   ],
+   [
+    16.899999618530273,
+    21.799999237060547,
+    15.699999809265137
+   ],
+   [
+    22.5,
+    19.600000381469727,
+    20.0
+   ],
+   [
+    24.0,
+    25.0,
+    18.200000762939453
+   ],
+   [
+    24.700000762939453,
+    29.0,
+    21.200000762939453
+   ],
+   [
+    21.700000762939453,
+    18.600000381469727,
+    19.399999618530273
+   ],
+   [
+    21.799999237060547,
+    20.600000381469727,
+    19.899999618530273
+   ],
+   [
+    22.100000381469727,
+    21.0,
+    18.799999237060547
+   ],
+   [
+    16.899999618530273,
+    16.200000762939453,
+    20.600000381469727
+   ],
+   [
+    5.699999809265137,
+    19.600000381469727,
+    16.0
+   ],
+   [
+    30.899999618530273,
+    59.70000076293945,
+    30.5
+   ],
+   [
+    23.399999618530273,
+    22.700000762939453,
+    4.800000190734863
+   ],
+   [
+    13.5,
+    27.200000762939453,
+    14.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-primavalle-4"
+}

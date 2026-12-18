@@ -1,0 +1,86 @@
+{
+ "id": "vip-prati-luca-marinelli",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-luca-marinelli.mp4",
+ "titolo": "vip prati luca marinelli",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La regola della rubrica vieta di basarsi solo su chi ha studiato nel quartiere: il Mamiani non basta se non si racconta dove viveva o un vero legame con Prati",
+   "Dopo l'inizio a scuola diventa una semplice lista della spesa della filmografia dell'attore, senza aneddoti di quartiere",
+   "Manca completamente la domanda finale per stimolare i commenti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi dove viveva o frequentava Luca Marinelli a Prati (non basta solo aver fatto il liceo qui) e un aneddoto legato alle strade del quartiere",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Taglia l'elenco enciclopedico dei film e racconta un episodio più sorprendente o intimo legato alla sua giovinezza in zona",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserisci una domanda finale che inviti chi guarda a commentare (es. 'Qual è il suo ruolo che avete amato di più?')",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il film 'Fabrizio De André - Principe libero' è uscito nel 2018 (o registrato poco prima), non nel 2007"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1093,
+   "token_out": 389,
+   "usd": 0.00228,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi non si dice né scrive «quartiere Prati», -1 grave per passaggi chiave senza immagini reali ma solo cartelli di testo, -0.5 lieve per chiusura senza domanda finale, -0.5 lieve per cartelli di testo consecutivi su tendina.",
+   "Nei primi secondi manca la formula obbligatoria «quartiere Prati» a voce e a schermo.",
+   "Troppi cartelli grafici di solo testo su sfondo rosso al posto di foto o spezzoni dei luoghi e delle tappe della storia, e manca del tutto la domanda di chiusura."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 nei primi 2 secondi dire e scrivere chiaramente «quartiere Prati» anziché solo la mappa con viale delle Milizie",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 51 s inserire la domanda finale detta dalla voce e scritta a schermo prima della sigla di chiusura",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "da 18 s a 38 s e da 44 s a 53 s sostituire i cartelli di solo testo su tendina rossa con immagini reali dei luoghi o delle opere citate",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6023,
+   "token_out": 404,
+   "usd": 0.00603,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il film 'Fabrizio De André - Principe libero' è uscito nel 2018 (o registrato poco prima), non nel 2007"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:50"
+}

@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sull'Aurelia che andava a Napoli è troppo facile e si smaschera per banale geografia scolastica",
+   "I fatti veri (il nome di Villa Carpegna da un cardinale e Gregorio VII papa di Canossa) sono nozioni storiche di base, poco sorprendenti per chi vive nel quartiere",
+   "Manca vera aneddotica di quartiere: sa più di nozionismo generico su toponomastica romana"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia dell'Aurelia a Napoli con un dettaglio territoriale verosimile legato alla vita o agli edifici storici di Aurelio",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire il fatto su Gregorio VII con un aneddoto specifico e sorprendente sul quartiere (es. elementi nascosti di Villa Carpegna, vecchie fornaci o curiosità sulle mura)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 909,
+   "token_out": 297,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.5,
+  "g": "Medio",
+  "m": "Cambiare la bugia",
+  "p": "«L'Aurelia arrivava a Napoli»: bugia troppo facile",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-aurelio-1",
+ "avvisi_codice": [
+  "picco audio -0.6 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.6 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Format rispettato con precisione: aggancio immediato, carte chiare e ottima leggibilità.",
+   "Ritmo ben scandito tra sfida, conto alla rovescia, timbri e spiegazione.",
+   "La schermata finale con i titoli di coda dura oltre 3,5 secondi dopo l'ultima frase."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 44 s tagliare circa 1,5 secondi di schermata finale per ridurre la coda sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 5115,
+   "token_out": 178,
+   "usd": 0.0045,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-garbatella-fontana-della-carlotta",
+ "rubrica": "dipinto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-garbatella-fontana-della-carlotta.mp4",
+ "titolo": "dipinto qui garbatella fontana della carlotta",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La Fontana della Carlotta è un simbolo identitario perfetto e amatissimo del quartiere",
+   "Manca completamente l'indicazione del pittore scelto e del cartellino finale, essenziali per la rubrica",
+   "Senza la spiegazione dello stile o del pittore la sfida per chi guarda resta a metà"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo il cartellino finale completo con luogo, autore e anno dell'opera di riferimento",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una didascalia con una breve curiosità locale sulla Carlotta per premiare chi indovina",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 836,
+   "token_out": 248,
+   "usd": 0.00156,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura e tempi della rubrica perfettamente rispettati, musica coerente e rilassante.",
+   "+0,5 per l'animazione suggestiva dello stile puntinista di Seurat che rende il reel visivamente molto curato.",
+   "Nessun difetto grave o lieve rilevato: cartellino chiaro e confronto finale puntuale."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 148,
+   "usd": 0.00283,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:23"
+}

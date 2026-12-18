@@ -1,0 +1,47 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 6.44,
+   "durata": 6.44
+  },
+  {
+   "da": 7.0,
+   "a": 12.9,
+   "durata": 5.9
+  },
+  {
+   "da": 14.08,
+   "a": 20.04,
+   "durata": 5.96
+  },
+  {
+   "da": 20.3,
+   "a": 27.82,
+   "durata": 7.52
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 15,
+   "riconosciute": 12
+  },
+  {
+   "riga": 1,
+   "parole": 15,
+   "riconosciute": 14
+  },
+  {
+   "riga": 2,
+   "parole": 15,
+   "riconosciute": 14
+  },
+  {
+   "riga": 3,
+   "parole": 19,
+   "riconosciute": 17
+  }
+ ],
+ "sentito": "Questo weekend ha monteverde e dintorni, due idee per sabato 12 e domenica 13 dicembre. Al Teatro Vascello va in scena Hospitality Suite, tre venditori chiusi in una stanza dal Bergo. E la sera, ai piedi del Gianicolo, l 'orto botanico si accende con il Christmas Garden. Ci vai? Salva i ril e segui monteverde da vicino. Orari e programmi possono cambiare, controlla prima di andare."
+}

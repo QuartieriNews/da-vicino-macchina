@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda principale è pura cultura generale su Marconi e Rio, non c'entra con la vita o la storia del Torrino/EUR.",
+   "Il legame con il quartiere è forzato: si usa solo il pretesto della piazza intitolata a Marconi per fare un quiz generico.",
+   "Il raddoppio sull'obelisco dell'EUR è più pertinente, ma arriva tardi e la puntata resta incentrata su un fatto estraneo alla zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invertire la struttura mettendo al centro l'obelisco di piazza Marconi all'EUR (la sua storia, i rilievi o la travagliata inaugurazione) anziché l'evento dell'accensione a Rio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1214,
+   "token_out": 243,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Marconi accende da Roma il Cristo di Rio: fatto che sorprende",
+  "r": 7.0,
+  "n": "Apre sull'obelisco, buona foto"
+ },
+ "id": "quiz-quizzone-torrino-2",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Punto di partenza 8, meno 1 punto per la domanda che arriva tardi a 15s (dopo la soglia di 12s), meno 1 punto grave per il terzo basso vuoto per il 56% del video, più 0,5 per l'ottima grafica a tema epoca e tv vintage.",
+   "L'apertura tra sigla e ruota dura troppo (fino a 15 secondi prima della domanda vera e propria).",
+   "Metà inferiore dello schermo lasciata vuota per gran parte del filmato."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06-15 s snellire l'animazione della ruota e l'annuncio per far comparire la prima domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Ricalibrare il layout grafico distribuendo meglio testi, opzioni e riquadri su tutto lo schermo verticale, evitando di lasciare vuoto il terzo inferiore.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6266,
+   "token_out": 315,
+   "usd": 0.00588,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-torrino-5",
+ "rubrica": "chi-era",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-09-torrino/Chi era - Torrino 5 - Viale Egeo.mp4",
+ "titolo": "Torrino 5 - Viale Egeo",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il mito di Egeo e Teseo è famosissimo e non offre alcuna sorpresa o curiosità inedita",
+   "Manca del tutto il legame con il quartiere: non si spiega perché all'EUR ci sia un viale dedicato all'Egeo o ai mari",
+   "La domanda finale sulle vele non ha senso calata sulla via dell'EUR"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiega il criterio toponomastico dell'area (all'EUR molte strade sono dedicate a mari, oceani ed esploratori) per dare un vero senso locale al video",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformula la domanda finale agganciandola a un elemento visibile della strada (es. la metro B, l'architettura circostante o le abitudini di chi ci passa)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1023,
+   "token_out": 287,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolti 1 punto per difetto grave (all'inizio compare e si dice solo 'EUR' anziché 'quartiere Torrino') e 0,5 punti per la ripetizione dell'immagine della coppa a 0:10 e 0:40.",
+   "La narrazione mitologica è chiara e ben scandita visivamente.",
+   "Ottima la mappa con la targa e la chiusura sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la scritta 'EUR' in 'quartiere Torrino' e la voce che dice 'All'EUR' in 'Nel quartiere Torrino'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:40 sostituire la ripetizione della coppa greca di Egeo (già vista a 00:10) con una diversa opera sul mito o sul salto in mare.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5987,
+   "token_out": 317,
+   "usd": 0.00568,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:14"
+}

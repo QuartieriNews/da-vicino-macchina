@@ -1,0 +1,72 @@
+{
+ "id": "quiz-quizzone-marconi-3",
+ "rubrica": "il-quizzone",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-b/quiz-quizzone-marconi-3.mp4",
+ "titolo": "Il primo ponte della Magliana arriva da Prati, dove era una passerella provvisoria. Ma è troppo corto. Come lo allungano?",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Aneddoto storico locale eccellente, specifico e sorprendente per chi frequenta la zona della Magliana.",
+   "La dinamica del ponte troppo corto allungato con un ponte levatoio incuriosisce e premia chi ascolta.",
+   "La domanda di raddoppio sulla borgata nata dalle capanne dei pastori chiude benissimo il cerchio della storia locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la dizione e il testo vocale: 'Magliana', 'ponte levatoio' e 'borgata' risultano storpiati nella trascrizione.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1232,
+   "token_out": 222,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto per la regola dei nomi infranta: a 0-1 s si dice e scrive solo «Marconi» anziché «quartiere Marconi».",
+   "Togliamo 1 punto perché la prima domanda arriva solo a 16 secondi (dopo il limite di 12 secondi).",
+   "Ritmo buono nella seconda parte e ottima atmosfera televisiva d'epoca coerente col tema."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-1 s la prima scritta e la prima frase della voce dicono solo «Marconi»: cambiare in «quartiere Marconi» come da regola dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16 s la domanda arriva tardi: tagliare o velocizzare l'animazione della ruota e la sigla per far partire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6524,
+   "token_out": 302,
+   "usd": 0.00603,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Marconi 1901, una domanda per chi passa dalla maiana. Ed ecco a voi il cui zone …»): va detto «quartiere Marconi»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Marconi 1901, una domanda per chi passa dalla maiana. Ed ecco a voi il cui zone …»): va detto «quartiere Marconi»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:28"
+}

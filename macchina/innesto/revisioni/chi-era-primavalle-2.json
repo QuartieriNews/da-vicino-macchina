@@ -1,0 +1,66 @@
+{
+ "id": "chi-era-primavalle-2",
+ "rubrica": "chi-era",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-14-primavalle/Chi era - Primavalle 2 - Via Giuseppe Mezzofanti.mp4",
+ "titolo": "Primavalle 2 - Via Giuseppe Mezzofanti",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Primavalle è puramente toponomastico: Mezzofanti non ha alcuna relazione storica o personale con la zona.",
+   "Il testo è un elenco biografico di abilità linguistiche e date, manca una vera scena narrativa o un aneddoto forte.",
+   "La domanda finale cerca un aggancio contemporaneo carino ma non valorizza la conoscenza storica del luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare perché a Primavalle c'è una via dedicata a lui (in quale gruppo toponomastico/tema ricade la zona di vie limitrofe) per dare un senso locale all'intitolazione.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la carrellata di lingue e date con un unico episodio dettagliato (ad esempio l'aneddoto di Lord Byron che lo sfida o il metodo con cui imparava una lingua in pochi giorni).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il testo dice 'il 340 un po' meno', probabile trascrizione per 'altre 40', ma il numero esatto totale attribuito dalla tradizione oscilla tra le 38 e le 70 lingue: 340 non è storicamente attendibile se non errore di trascrizione."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1023,
+   "token_out": 381,
+   "usd": 0.0022,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Aggancio efficace con quartiere evidente, mappa chiara e ottima pertinenza tra voce e immagini storiche/artistiche.",
+   "Nessun difetto grave o lieve riscontrato: ritmo dinamico, grafica corretta e chiusura pertinente sul luogo con domanda."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5897,
+   "token_out": 136,
+   "usd": 0.00493,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il testo dice 'il 340 un po' meno', probabile trascrizione per 'altre 40', ma il numero esatto totale attribuito dalla tradizione oscilla tra le 38 e le 70 lingue: 340 non è storicamente attendibile se non errore di trascrizione."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: Il testo dice 'il 340 un po' meno', probabile trascrizione per 'altre 40', ma il numero esatto totale attribuito dalla tradizione oscilla tra le 38 e le 70 lingue: 340 non è storicamente attendibile se non errore di trascrizione."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:09"
+}

@@ -1,0 +1,141 @@
+{
+ "durata_s": 43.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Tuscolana, febbraio 1936, Giovanni a 16 anni, arriva in bicicletta da Via Urbana, davanti a lui c'è Cinecittà, gli studi sono nuovi e non ancora finiti, l'ingresso lo intimi disce. Su padre gli ha trovato un lavoro, Garzone al bar degli studi, lì lo accoglie responsabile, Franco Romoli e per la prima volta Giovanni passa dietro il bancone, chi vedrà dall'altra parte, questa storia è in libro il bar di Cinecittà di Walter Veltroni. E tu, a Cinecittà, ti ricordi il tuo primo giorno di lavoro.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 9.4,
+    "t": "Via Tuscolana, febbraio 1936, Giovanni a 16 anni, arriva in bicicletta da Via Urbana,"
+   },
+   {
+    "da": 9.4,
+    "a": 16.7,
+    "t": "davanti a lui c'è Cinecittà, gli studi sono nuovi e non ancora finiti, l'ingresso lo intimi"
+   },
+   {
+    "da": 16.7,
+    "a": 23.0,
+    "t": "disce. Su padre gli ha trovato un lavoro, Garzone al bar degli studi, lì lo accoglie"
+   },
+   {
+    "da": 23.0,
+    "a": 31.2,
+    "t": "responsabile, Franco Romoli e per la prima volta Giovanni passa dietro il bancone, chi vedrà"
+   },
+   {
+    "da": 31.2,
+    "a": 38.5,
+    "t": "dall'altra parte, questa storia è in libro il bar di Cinecittà di Walter Veltroni. E tu,"
+   },
+   {
+    "da": 38.5,
+    "a": 41.9,
+    "t": "a Cinecittà, ti ricordi il tuo primo giorno di lavoro."
+   }
+  ],
+  "fine_voce_s": 41.9,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.899999618530273,
+    40.20000076293945,
+    34.400001525878906
+   ],
+   [
+    21.299999237060547,
+    43.79999923706055,
+    36.70000076293945
+   ],
+   [
+    4.5,
+    42.099998474121094,
+    7.0
+   ],
+   [
+    6.599999904632568,
+    26.299999237060547,
+    5.099999904632568
+   ],
+   [
+    7.0,
+    24.200000762939453,
+    5.900000095367432
+   ],
+   [
+    7.0,
+    27.100000381469727,
+    6.0
+   ],
+   [
+    15.5,
+    41.29999923706055,
+    5.400000095367432
+   ],
+   [
+    7.400000095367432,
+    15.300000190734863,
+    4.400000095367432
+   ],
+   [
+    7.599999904632568,
+    17.5,
+    4.099999904632568
+   ],
+   [
+    7.5,
+    15.0,
+    4.800000190734863
+   ],
+   [
+    4.300000190734863,
+    22.399999618530273,
+    4.300000190734863
+   ],
+   [
+    4.0,
+    18.100000381469727,
+    4.199999809265137
+   ],
+   [
+    25.100000381469727,
+    43.20000076293945,
+    22.0
+   ],
+   [
+    25.299999237060547,
+    37.400001525878906,
+    22.100000381469727
+   ],
+   [
+    16.100000381469727,
+    28.399999618530273,
+    13.600000381469727
+   ],
+   [
+    16.100000381469727,
+    28.399999618530273,
+    13.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Via Tuscolana, febbraio 1936, Giovanni a 16 anni, arriva in bicicletta da Via Ur…»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cinecitta-03-il-bar-di-cinecitta"
+}

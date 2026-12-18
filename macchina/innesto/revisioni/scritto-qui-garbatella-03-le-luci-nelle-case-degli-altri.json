@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-garbatella-03-le-luci-nelle-case-degli-altri",
+ "rubrica": "scritto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-garbatella-03-le-luci-nelle-case-degli-altri-1080p.mp4",
+ "titolo": "scritto qui garbatella 03 le luci nelle case degli altri",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "L'indirizzo (Via Grotta Perfetta 315, zona Montagnola) e il condominio sono il fulcro perfetto e riconoscibile della narrazione",
+   "La trama del romanzo di Chiara Gamberale è riassunta in modo avvincente e senza lunghe citazioni",
+   "La struttura della rubrica è rispettata: il titolo e l'autrice arrivano solo alla fine, chiudendo con un ottimo aggancio al quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accertarsi nella pronuncia e nei sottotitoli del nome corretto dell'autrice ('Chiara Gamberale' e non 'Clara')",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 981,
+   "token_out": 238,
+   "usd": 0.00163,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Punto di partenza 8: ritmo fluido, immagini reali ben alternate e ottima leggibilità grafica.",
+   "Nessun difetto grave o lieve riscontrato: aggancio immediato, narrazione coerente e chiusura efficace.",
+   "Formato perfettamente aderente alle linee guida della rubrica Scritto qui."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4777,
+   "token_out": 137,
+   "usd": 0.0041,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:21"
+}

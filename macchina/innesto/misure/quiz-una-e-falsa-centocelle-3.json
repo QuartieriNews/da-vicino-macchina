@@ -1,0 +1,218 @@
+{
+ "durata_s": 53.62,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su 100 celle 1 me la sono inventata 1 via domenico panaroli ricorda un botanico che nel 1643 contò le piante che crescivano nel colosseo 2 Turpignatara prende il nome dalle pentole di terra cotta murate nella cupola del mausoleo di Elena 3 le reliquie di San Marcellino sono ancora nelle cate a combi sulla la bicana qual è falsa? 4 secondi 2 vero 3 falso nell'inoseculo le reliquie furono portate in Germania da allora la critta c'a bde nell'obbio la veri capito scrivi nei commenti il numero che avevi scelto",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 2.7,
+    "t": "3 cose su 100 celle"
+   },
+   {
+    "da": 2.7,
+    "a": 4.5,
+    "t": "1 me la sono inventata"
+   },
+   {
+    "da": 4.5,
+    "a": 7.4,
+    "t": "1 via domenico panaroli"
+   },
+   {
+    "da": 7.4,
+    "a": 10.7,
+    "t": "ricorda un botanico che nel 1643"
+   },
+   {
+    "da": 10.7,
+    "a": 13.7,
+    "t": "contò le piante che crescivano nel colosseo"
+   },
+   {
+    "da": 13.7,
+    "a": 15.2,
+    "t": "2"
+   },
+   {
+    "da": 15.2,
+    "a": 18.7,
+    "t": "Turpignatara prende il nome dalle pentole di terra cotta"
+   },
+   {
+    "da": 18.7,
+    "a": 21.2,
+    "t": "murate nella cupola del mausoleo di Elena"
+   },
+   {
+    "da": 21.2,
+    "a": 22.5,
+    "t": "3"
+   },
+   {
+    "da": 22.5,
+    "a": 24.6,
+    "t": "le reliquie di San Marcellino"
+   },
+   {
+    "da": 24.6,
+    "a": 27.1,
+    "t": "sono ancora nelle cate a combi sulla la bicana"
+   },
+   {
+    "da": 27.1,
+    "a": 28.9,
+    "t": "qual è falsa?"
+   },
+   {
+    "da": 28.9,
+    "a": 36.6,
+    "t": "4 secondi"
+   },
+   {
+    "da": 36.6,
+    "a": 37.6,
+    "t": "2"
+   },
+   {
+    "da": 37.6,
+    "a": 38.6,
+    "t": "vero"
+   },
+   {
+    "da": 38.6,
+    "a": 39.6,
+    "t": "3"
+   },
+   {
+    "da": 39.6,
+    "a": 40.6,
+    "t": "falso"
+   },
+   {
+    "da": 40.6,
+    "a": 42.6,
+    "t": "nell'inoseculo le reliquie furono portate in Germania"
+   },
+   {
+    "da": 42.6,
+    "a": 45.6,
+    "t": "da allora la critta c'a bde nell'obbio"
+   },
+   {
+    "da": 45.6,
+    "a": 47.6,
+    "t": "la veri capito"
+   },
+   {
+    "da": 47.6,
+    "a": 49.6,
+    "t": "scrivi nei commenti il numero che avevi scelto"
+   }
+  ],
+  "fine_voce_s": 49.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.4,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.200000762939453,
+    15.399999618530273,
+    1.0
+   ],
+   [
+    18.899999618530273,
+    31.5,
+    6.400000095367432
+   ],
+   [
+    20.5,
+    33.29999923706055,
+    6.599999904632568
+   ],
+   [
+    20.799999237060547,
+    33.599998474121094,
+    6.599999904632568
+   ],
+   [
+    12.199999809265137,
+    27.600000381469727,
+    6.599999904632568
+   ],
+   [
+    12.5,
+    27.899999618530273,
+    6.599999904632568
+   ],
+   [
+    14.600000381469727,
+    24.700000762939453,
+    5.800000190734863
+   ],
+   [
+    16.700000762939453,
+    28.0,
+    6.400000095367432
+   ],
+   [
+    17.100000381469727,
+    28.0,
+    1.0
+   ],
+   [
+    17.200000762939453,
+    28.0,
+    3.200000047683716
+   ],
+   [
+    16.299999237060547,
+    28.0,
+    1.0
+   ],
+   [
+    16.299999237060547,
+    32.79999923706055,
+    1.0
+   ],
+   [
+    22.0,
+    37.099998474121094,
+    1.0
+   ],
+   [
+    22.0,
+    37.099998474121094,
+    1.0
+   ],
+   [
+    9.800000190734863,
+    12.600000381469727,
+    1.0
+   ],
+   [
+    12.300000190734863,
+    18.0,
+    9.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-centocelle-3"
+}

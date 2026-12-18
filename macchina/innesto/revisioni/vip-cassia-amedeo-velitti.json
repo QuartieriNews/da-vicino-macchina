@@ -1,0 +1,77 @@
+{
+ "id": "vip-cassia-amedeo-velitti",
+ "rubrica": "vip-del-quartiere",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/cassia/vip-cassia-amedeo-velitti.mp4",
+ "titolo": "vip cassia amedeo velitti",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non rispetta la rubrica VIP: Amedeo Velitti e sua sorella sono storici commercianti del quartiere, non personaggi famosi nel senso inteso dal format.",
+   "Manca completamente una domanda finale per stimolare l'interazione del pubblico.",
+   "Il legame con Vigna Clara e Piazza Iacini è fortissimo ed esatto, ma il tema andrebbe spostato sotto una rubrica sulla storia dei negozi storici."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi ascolta a condividere ricordi della storica libreria Velitti (es. 'Qual è il primo libro o disco che avete comprato da Velitti?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Ricollocare il contenuto in una rubrica dedicata a 'Negozi storici' o 'Memorie di quartiere' invece che 'I VIP del quartiere'",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1103,
+   "token_out": 308,
+   "usd": 0.00198,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8: -1 per mancata menzione di «quartiere Cassia» nei primi 2 s (dice solo Vigna Clara e nel badge c'è solo Cassia), -1 per chiusura senza domanda a 50-54 s, -0.5 per troppi cartelli di solo testo (10-20 s, 26-42 s, 49-55 s), -1 per carenza di immagini reali dei luoghi chiave narrati (la libreria non si vede mai). Totale: 4.5.",
+   "Il video abusa di cartelli di solo testo su sfondo scuro per decine di secondi complessivi, mostrando pochissimi luoghi reali.",
+   "Manca completamente la domanda finale di ingaggio nei secondi 45-55, chiudendo solo con una battuta sui regali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a schermo e nella voce «quartiere Cassia» invece di dire solo «Vigna Clara», rispettando la regola dei nomi dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48-55 s sostituire la battuta finale con una domanda aperta detta e scritta per coinvolgere gli utenti (es. «Sei mai andato alla libreria Velitti?»).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 10-20 s e 26-42 s sostituire le schermate piene di solo testo con foto storiche della libreria Velitti, dei locali o di piazza Jacini/Giochi Delfici.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6116,
+   "token_out": 480,
+   "usd": 0.00639,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:20"
+}

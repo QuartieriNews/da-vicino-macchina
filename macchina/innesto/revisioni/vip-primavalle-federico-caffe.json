@@ -1,0 +1,72 @@
+{
+ "id": "vip-primavalle-federico-caffe",
+ "rubrica": "vip-del-quartiere",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/primavalle/vip-primavalle-federico-caffe.mp4",
+ "titolo": "vip primavalle federico caffe",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La vicenda della scomparsa di Federico Caffè da Monte Mario è celebre e potente, con il luogo esatto citato fin dall'inizio.",
+   "Il racconto si concentra troppo sulla biografia accademica generale e poco sul suo legame quotidiano con la zona.",
+   "Manca completamente la domanda finale che invita all'interazione, prevista dal format."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per stimolare i commenti, ad esempio chiedendo se qualcuno nel quartiere si ricorda di lui o delle ricerche di quei giorni.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Dedica qualche secondo in più alle ricerche avvenute proprio nei dintorni (Monte Mario, parchi della zona) anziché all'elenco dei ruoli accademici.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1094,
+   "token_out": 277,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi a schermo e a voce si parla solo di Monte Mario e non di Primavalle (il quartiere dell'account non è citato chiaramente all'inizio).",
+   "Togli mezzo punto: chiusura senza domanda o invito a rispondere per il pubblico (finisce citando il libro a 55 s).",
+   "Il ritmo è buono e i documenti storici sono pertinenti, ma mancano l'aggancio corretto con Primavalle e la call to action finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire il riferimento chiaro a Primavalle a voce e a schermo, spiegando il legame con la zona",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50-55 s sostituire o integrare la menzione del libro con una domanda aperta al pubblico per stimolare i commenti",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Via Alberto Cadlolo si trova a Monte Mario / Trionfale, non a Primavalle in senso stretto."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6112,
+   "token_out": 346,
+   "usd": 0.00588,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:52"
+}

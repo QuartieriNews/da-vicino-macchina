@@ -1,0 +1,146 @@
+{
+ "durata_s": 29.84,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.5,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Questo weekend ha Monte Verde di intorni, due idee per sabato 12 e domenica 13 dicembre. Al teatro va scello, va in scena o spitaliti su it, tre venditori chiusi in una stanza da... ...ella sera. Ai piedi del Gianicolo, l'orto botanico si accende con il Christmas Garden. Ci vai! Salva i rill e segui Monte Verde da vicino. Ora, i programmi possono cambiare controllo prima di andare.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.6,
+    "t": "Questo weekend ha Monte Verde di intorni, due idee per sabato 12 e domenica 13 dicembre."
+   },
+   {
+    "da": 7.6,
+    "a": 13.6,
+    "t": "Al teatro va scello, va in scena o spitaliti su it, tre venditori chiusi in una stanza da..."
+   },
+   {
+    "da": 14.2,
+    "a": 15.2,
+    "t": "...ella sera."
+   },
+   {
+    "da": 15.2,
+    "a": 20.2,
+    "t": "Ai piedi del Gianicolo, l'orto botanico si accende con il Christmas Garden."
+   },
+   {
+    "da": 20.8,
+    "a": 21.6,
+    "t": "Ci vai!"
+   },
+   {
+    "da": 21.6,
+    "a": 24.6,
+    "t": "Salva i rill e segui Monte Verde da vicino."
+   },
+   {
+    "da": 25.0,
+    "a": 28.4,
+    "t": "Ora, i programmi possono cambiare controllo prima di andare."
+   }
+  ],
+  "fine_voce_s": 28.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 1.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.899999618530273,
+    30.5,
+    12.399999618530273
+   ],
+   [
+    10.199999809265137,
+    35.599998474121094,
+    15.300000190734863
+   ],
+   [
+    10.399999618530273,
+    35.900001525878906,
+    16.399999618530273
+   ],
+   [
+    10.5,
+    35.20000076293945,
+    16.200000762939453
+   ],
+   [
+    22.399999618530273,
+    23.5,
+    9.899999618530273
+   ],
+   [
+    22.899999618530273,
+    24.600000381469727,
+    16.799999237060547
+   ],
+   [
+    23.299999237060547,
+    24.799999237060547,
+    16.899999618530273
+   ],
+   [
+    10.399999618530273,
+    1.7999999523162842,
+    10.199999809265137
+   ],
+   [
+    21.399999618530273,
+    24.399999618530273,
+    15.5
+   ],
+   [
+    22.0,
+    24.5,
+    17.299999237060547
+   ],
+   [
+    22.399999618530273,
+    24.799999237060547,
+    17.299999237060547
+   ],
+   [
+    4.900000095367432,
+    22.299999237060547,
+    11.800000190734863
+   ],
+   [
+    5.0,
+    27.100000381469727,
+    11.5
+   ],
+   [
+    5.099999904632568,
+    27.5,
+    11.5
+   ],
+   [
+    5.199999809265137,
+    27.600000381469727,
+    11.699999809265137
+   ],
+   [
+    5.400000095367432,
+    27.399999618530273,
+    11.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "il-weekend-monteverde-2026-12-12-reel"
+}

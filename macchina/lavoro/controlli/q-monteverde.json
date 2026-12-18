@@ -1,0 +1,52 @@
+{
+ "durata_s": 47.89,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -0.3,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Monteverde 1960 una domanda che pochi indovinano ed ecco a voi il quizzone di Monteverde gira la ruota tema di oggi strade 1960 villa Panfigli viene tagliata in due da cosa la via olimpica una ferrovia o un canale 5 secondi la via olimpica il tratto è via leone 13 e dal 72 la villa è un paio pubblico raddoppi quanti ettari è grande il parco di villa panfigli rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.0,
+    "t": "Monteverde 1960 una domanda che pochi indovinano ed ecco a voi il quizzone di"
+   },
+   {
+    "da": 8.0,
+    "a": 18.1,
+    "t": "Monteverde gira la ruota tema di oggi strade 1960 villa Panfigli viene"
+   },
+   {
+    "da": 18.1,
+    "a": 24.9,
+    "t": "tagliata in due da cosa la via olimpica una ferrovia o un canale 5 secondi"
+   },
+   {
+    "da": 24.9,
+    "a": 36.5,
+    "t": "la via olimpica il tratto è via leone 13 e dal 72 la villa è un paio"
+   },
+   {
+    "da": 36.5,
+    "a": 42.7,
+    "t": "pubblico raddoppi quanti ettari è grande il parco di villa panfigli rispondi nei"
+   },
+   {
+    "da": 42.7,
+    "a": 45.1,
+    "t": "commenti"
+   }
+  ],
+  "fine_voce_s": 45.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 7.5,
+ "avvisi": [
+  "picco audio -0.3 dBFS: abbassare il volume (limite -1 dBFS)"
+ ]
+}

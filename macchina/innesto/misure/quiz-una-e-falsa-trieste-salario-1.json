@@ -1,0 +1,208 @@
+{
+ "durata_s": 47.36,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose sui quartieri trieste salario. Una è falsa. Sì, uno. Villada porta il nome di una regina d'Italia. Sì, due. Il 25 luglio 1943, Mussolini fu arrestato a Villada. Sì, tre. Nelle catacombe di Priscila c'è una delle più antiche immagini della Madonna col bambino. Qual è falsa? Quattro secondi. Uno. FALSO. Adera la moglie del Conte Teufner, che la compronne il 1878. Due. Vero. TRE. Vero. La vi ricapito? Scrivine i commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 2.9,
+    "t": "tre cose sui quartieri trieste salario."
+   },
+   {
+    "da": 2.9,
+    "a": 4.9,
+    "t": "Una è falsa."
+   },
+   {
+    "da": 4.9,
+    "a": 6.6,
+    "t": "Sì, uno."
+   },
+   {
+    "da": 6.6,
+    "a": 9.8,
+    "t": "Villada porta il nome di una regina d'Italia."
+   },
+   {
+    "da": 9.8,
+    "a": 10.9,
+    "t": "Sì, due."
+   },
+   {
+    "da": 10.9,
+    "a": 16.1,
+    "t": "Il 25 luglio 1943, Mussolini fu arrestato a Villada."
+   },
+   {
+    "da": 16.1,
+    "a": 17.1,
+    "t": "Sì, tre."
+   },
+   {
+    "da": 17.1,
+    "a": 22.1,
+    "t": "Nelle catacombe di Priscila c'è una delle più antiche immagini della Madonna col bambino."
+   },
+   {
+    "da": 22.1,
+    "a": 23.8,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 23.8,
+    "a": 25.1,
+    "t": "Quattro secondi."
+   },
+   {
+    "da": 25.1,
+    "a": 30.1,
+    "t": "Uno."
+   },
+   {
+    "da": 30.1,
+    "a": 31.1,
+    "t": "FALSO."
+   },
+   {
+    "da": 31.1,
+    "a": 36.1,
+    "t": "Adera la moglie del Conte Teufner, che la compronne il 1878."
+   },
+   {
+    "da": 36.1,
+    "a": 37.1,
+    "t": "Due."
+   },
+   {
+    "da": 37.1,
+    "a": 38.1,
+    "t": "Vero."
+   },
+   {
+    "da": 38.1,
+    "a": 39.1,
+    "t": "TRE."
+   },
+   {
+    "da": 39.1,
+    "a": 40.1,
+    "t": "Vero."
+   },
+   {
+    "da": 40.1,
+    "a": 41.1,
+    "t": "La vi ricapito?"
+   },
+   {
+    "da": 41.1,
+    "a": 43.4,
+    "t": "Scrivine i commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 43.4,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.100000381469727,
+    20.5,
+    0.8999999761581421
+   ],
+   [
+    17.100000381469727,
+    22.200000762939453,
+    0.8999999761581421
+   ],
+   [
+    21.799999237060547,
+    23.799999237060547,
+    6.300000190734863
+   ],
+   [
+    14.5,
+    26.0,
+    6.400000095367432
+   ],
+   [
+    14.399999618530273,
+    25.899999618530273,
+    6.400000095367432
+   ],
+   [
+    9.5,
+    23.600000381469727,
+    5.300000190734863
+   ],
+   [
+    11.800000190734863,
+    29.700000762939453,
+    6.300000190734863
+   ],
+   [
+    11.899999618530273,
+    29.5,
+    6.300000190734863
+   ],
+   [
+    18.100000381469727,
+    29.600000381469727,
+    3.700000047683716
+   ],
+   [
+    18.100000381469727,
+    29.600000381469727,
+    2.5
+   ],
+   [
+    21.600000381469727,
+    29.399999618530273,
+    0.8999999761581421
+   ],
+   [
+    22.899999618530273,
+    29.700000762939453,
+    0.8999999761581421
+   ],
+   [
+    22.899999618530273,
+    34.099998474121094,
+    0.8999999761581421
+   ],
+   [
+    22.899999618530273,
+    38.5,
+    1.0
+   ],
+   [
+    10.600000381469727,
+    13.0,
+    1.0
+   ],
+   [
+    14.899999618530273,
+    17.5,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-trieste-salario-1"
+}

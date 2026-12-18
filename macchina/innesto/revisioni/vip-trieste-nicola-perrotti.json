@@ -1,0 +1,72 @@
+{
+ "id": "vip-trieste-nicola-perrotti",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-nicola-perrotti.mp4",
+ "titolo": "vip trieste nicola perrotti",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Indirizzo esatto nel quartiere (Corso Trieste 146) con un legame fortissimo: vi abitava e vi riceveva clandestinamente Pertini e Nenni.",
+   "Storia poco nota ed eccellente ricompensa su una figura affascinante (tra i padri della psicoanalisi italiana).",
+   "Manca completamente la domanda o chiusura finale che inviti chi guarda a commentare o rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per stimolare i commenti, ad esempio chiedendo se conoscevano questo palazzo storico del quartiere o la storia di Perrotti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1073,
+   "token_out": 230,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché all'inizio non si dice né scrive «quartieri Trieste e Salario», -1 grave perché manca la domanda finale, -0.5 lieve per troppi cartelli di solo testo/grafica astratta invece dei luoghi della storia.",
+   "Nei primi 2 secondi la voce dice solo «Corso Trieste 146» omettendo la dicitura obbligatoria «quartieri Trieste e Salario».",
+   "Il video termina a 53 s senza alcuna domanda né invito a rispondere per chiudere la storia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 dire e scrivere «quartieri Trieste e Salario» nell'apertura invece del solo nome della via",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:48 inserire la domanda finale detta e scritta come previsto dalla rubrica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:11, 00:26 e 00:35 sostituire le schermate di testo o icone con foto d'epoca di Perrotti, Pertini, Nenni o dei luoghi citati",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6029,
+   "token_out": 358,
+   "usd": 0.00586,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:00"
+}

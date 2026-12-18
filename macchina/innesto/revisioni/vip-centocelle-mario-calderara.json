@@ -1,0 +1,77 @@
+{
+ "id": "vip-centocelle-mario-calderara",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-mario-calderara.mp4",
+ "titolo": "vip centocelle mario calderara",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non rispetta la regola base della rubrica VIP: Calderara a Centocelle ci ha solo lavorato/volato, non ci è nato, cresciuto né ha vissuto lì.",
+   "Manca completamente la domanda finale per stimolare l'interazione del pubblico.",
+   "Il fatto storico è legato all'aeroporto ma non racconta una vera storia di quartiere legata a una casa, via o vita locale del personaggio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare soggetto: Calderara ha solo lavorato/volato a Centocelle (regola: chi ci ha solo lavorato o studiato non basta per i VIP). Per parlare di lui andrebbe spostato su una rubrica di storia locale anziché VIP.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale aperta che inviti chi guarda a commentare, come richiesto dal format.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1104,
+   "token_out": 302,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: passaggio chiave dell'idrovolante (a 40-50 s) senza foto storica o immagine reale ma con sfondo scuro generico e scritte.",
+   "Togli 1 punto: a 22-28 s c'è una schermata di solo testo con oltre la metà dello schermo vuota e senza immagini per 6 secondi.",
+   "Togli mezzo punto: la chiusura finale non ha alcuna domanda o invito a rispondere per il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 22 s sostituire la schermata di solo testo 'L'unico in Italia ad aver già volato' con una foto d'epoca di Mario Calderara o dei suoi esperimenti con gli alianti.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 40 s mostrare una fotografia storica del celebre idrovolante Calderara a La Spezia invece del cartello testuale su sfondo scuro.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51 s aggiungere a voce e a schermo una domanda di chiusura (es. 'Conoscevi la storia del primo volo a Centocelle?') prima della schermata finale.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6028,
+   "token_out": 395,
+   "usd": 0.006,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:23"
+}

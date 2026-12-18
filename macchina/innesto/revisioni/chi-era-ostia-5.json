@@ -1,0 +1,59 @@
+{
+ "id": "chi-era-ostia-5",
+ "rubrica": "chi-era",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-10-ostia/Chi era - Ostia 5 - Piazza dei Ravennati.mp4",
+ "titolo": "Ostia 5 - Piazza dei Ravennati",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fondante: racconta l'origine stessa di Ostia moderna legata alla toponomastica della piazza centrale.",
+   "La narrazione è scorrevole ed efficace, ma la storia della bonifica dei ravennati è un fatto identitario già abbastanza noto a chi vive a Ostia.",
+   "Manca un aneddoto specifico o un dettaglio davvero sorprendente oltre alla nota vicenda storica generale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio aneddotico o visivo più sorprendente (ad esempio il ruolo di Andrea Costa, la vita nel castello di Giulio II o un dettaglio sui canali ancora esistenti) per andare oltre la sintesi storica.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più stimolante e specifica rispetto al semplice 'ci pensi che c'era una palude'.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1055,
+   "token_out": 299,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Punto di partenza 8: aggancio chiaro nei primi 2 secondi con quartiere e targa.",
+   "Ottimo ritmo narrativo ed eccellente pertinenza delle immagini storiche, dei dipinti e delle mappe.",
+   "Nessun difetto grave o lieve rilevato nel montaggio e nella struttura."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6351,
+   "token_out": 138,
+   "usd": 0.00528,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:04"
+}

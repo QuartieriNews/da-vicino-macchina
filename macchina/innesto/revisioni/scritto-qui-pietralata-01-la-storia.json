@@ -1,0 +1,65 @@
+{
+ "id": "scritto-qui-pietralata-01-la-storia",
+ "rubrica": "scritto-qui",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B3/b/scritto-qui-pietralata-01-la-storia-1080p.mp4",
+ "titolo": "scritto qui pietralata 01 la storia",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame tra 'La Storia' della Morante e Pietralata è iconico e perfettamente calato nel quartiere",
+   "L'ambientazione locale resta generica: si parla solo di uno stanzone di sfollati senza indicare dove fosse a Pietralata",
+   "La datazione iniziale del bombardamento e dello sfollamento è storicamente e narrativamente imprecisa"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggi l'anno: il bombardamento di San Lorenzo che porta Useppe e Ida a Pietralata avviene nel 1943, non nel 1940",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specifica meglio il luogo a Pietralata: nel romanzo si tratta del capannone/stanzone lungo la ferrovia/via di Pietralata, per dare a chi abita un riferimento territoriale più preciso",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel 1940 Roma non era bombardata: la casa a San Lorenzo viene distrutta dal bombardamento del 19 luglio 1943, ed è in quell'anno che si trasferiscono a Pietralata"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1005,
+   "token_out": 354,
+   "usd": 0.00208,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Aggiunto mezzo punto (+0.5) per l'ottima animazione grafica della scheda dati del personaggio con timbro FALSO che crea ritmo e mistero.",
+   "Nessun difetto riscontrato: aggancio immediato, narrazione coinvolgente e coerente con le immagini, chiusura nei tempi con invito a commentare."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4686,
+   "token_out": 151,
+   "usd": 0.00408,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel 1940 Roma non era bombardata: la casa a San Lorenzo viene distrutta dal bombardamento del 19 luglio 1943, ed è in quell'anno che si trasferiscono a Pietralata"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Nel 1940 Roma non era bombardata: la casa a San Lorenzo viene distrutta dal bombardamento del 19 luglio 1943, ed è in quell'anno che si trasferiscono a Pietralata"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:26"
+}

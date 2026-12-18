@@ -1,0 +1,72 @@
+{
+ "id": "vip-ostia-micaela-ramazzotti",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-micaela-ramazzotti.mp4",
+ "titolo": "vip ostia micaela ramazzotti",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il territorio (Axa/Ostia) c'è ed è autentico, con aneddoti carini sull'adolescenza.",
+   "Manca del tutto una domanda finale che inviti all'interazione, richiesta dal format.",
+   "La seconda parte scivola in una semplice biografia cinematografica, perdendo il focus locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per la community (es. 'Vi ricordavate di Micaela Ramazzotti all\\'Axa? Qual è il suo film che avete amato di più?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riduci l'elenco dei premi cinematografici per dare più spazio a un aneddoto legato alle riprese a Ostia o alla vita nel quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1081,
+   "token_out": 283,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto perché mancano le immagini chiave della persona (non si vede mai il volto di Micaela Ramazzotti).",
+   "Togliamo 1 punto per cartelli di solo testo prolungati e schermo vuoto su sfondi generici (es. da 0:10 a 0:18 e da 0:24 a 0:34).",
+   "Togliamo 0,5 punti per la chiusura senza alcuna domanda o invito a rispondere, terminando solo con una citazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere foto di Micaela Ramazzotti e delle locandine o scene dei film citati invece di usare solo cartelli di testo su sfondo tenda/sfocato (0:11-0:34)",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 44 s inserire a voce e a schermo una domanda di chiusura per coinvolgere il pubblico (es. «Qual è il vostro film preferito con lei?»)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5391,
+   "token_out": 337,
+   "usd": 0.00531,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:45"
+}

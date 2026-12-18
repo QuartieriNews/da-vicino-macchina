@@ -1,0 +1,53 @@
+{
+ "durata_s": 55.47,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": 0.2,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose su prima valle due sono vere una è una bugia uno negli anni 20 la via di prima valle si chiamava via del pidocchio rossellini girò roma città aperta tra le case popolari di via borromeo 3 il parco del pineto con la pineta sacchetti è il secondo parco più grande di roma qual è falsa 4 secondi 1 vero 2 falso lì rossellini girò Europa 51 nel 1951 alcune con parsi erano abitanti veri del quartiere 3 vero l'avevi capito scrivi nei commenti il numero che avevi scelto",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.3,
+    "t": "tre cose su prima valle due sono vere una è una bugia uno negli anni 20 la via di prima"
+   },
+   {
+    "da": 9.3,
+    "a": 17.5,
+    "t": "valle si chiamava via del pidocchio rossellini girò roma città aperta tra le case popolari"
+   },
+   {
+    "da": 17.5,
+    "a": 25.5,
+    "t": "di via borromeo 3 il parco del pineto con la pineta sacchetti è il secondo parco più grande"
+   },
+   {
+    "da": 25.5,
+    "a": 41.9,
+    "t": "di roma qual è falsa 4 secondi 1 vero 2 falso lì rossellini girò Europa 51 nel 1951"
+   },
+   {
+    "da": 41.9,
+    "a": 49.6,
+    "t": "alcune con parsi erano abitanti veri del quartiere 3 vero l'avevi capito scrivi nei"
+   },
+   {
+    "da": 49.6,
+    "a": 51.4,
+    "t": "commenti il numero che avevi scelto"
+   }
+  ],
+  "fine_voce_s": 51.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.1,
+ "tagli_al_minuto": 3.2,
+ "avvisi": [
+  "picco audio 0.2 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.1 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

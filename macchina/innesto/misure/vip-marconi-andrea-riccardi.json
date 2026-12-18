@@ -1,0 +1,166 @@
+{
+ "durata_s": 57.36,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "fine anni 60, lungo il tevere, vicino al cinodromo di ponte marconi, ci sono le baracche, opera ai immigrati, gente che vive di esperienti, qui lavora un preto operario e qui arriva uno studente dell'iceo Virgiglio. E' il liqueho cominciato a scoprire la periferia, scriverà. E' Andrea Riccardi, romano classe 1950. Il 7 febbraio 1968 aveva riunito un gruppo di liceali nel loratorio della Chiesa Nuova. E' il inizio della comunità di Santigidio. Dal 1973 la comunità sede attrastevere in un ex-convento di Carmelitane. Nel 1992 dopo ultri due anni di trattativeni la sua sede si firma la pace per il Mozambico. Storico riccardia anche ministro per la cooperazione internazionale dal 2011 e al 2013, ma la periferia, la vivò scoperta qui, lungo il tevere, chi si ricorda le baracche di ponte marconi.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 6.3,
+    "t": "fine anni 60, lungo il tevere, vicino al cinodromo di ponte marconi, ci sono le baracche,"
+   },
+   {
+    "da": 6.3,
+    "a": 12.8,
+    "t": "opera ai immigrati, gente che vive di esperienti, qui lavora un preto operario e qui arriva uno"
+   },
+   {
+    "da": 12.8,
+    "a": 14.4,
+    "t": "studente dell'iceo Virgiglio."
+   },
+   {
+    "da": 14.4,
+    "a": 18.1,
+    "t": "E' il liqueho cominciato a scoprire la periferia, scriverà."
+   },
+   {
+    "da": 18.1,
+    "a": 22.3,
+    "t": "E' Andrea Riccardi, romano classe 1950."
+   },
+   {
+    "da": 22.3,
+    "a": 28.3,
+    "t": "Il 7 febbraio 1968 aveva riunito un gruppo di liceali nel loratorio della Chiesa Nuova."
+   },
+   {
+    "da": 28.3,
+    "a": 31.1,
+    "t": "E' il inizio della comunità di Santigidio."
+   },
+   {
+    "da": 31.1,
+    "a": 36.7,
+    "t": "Dal 1973 la comunità sede attrastevere in un ex-convento di Carmelitane."
+   },
+   {
+    "da": 36.7,
+    "a": 42.9,
+    "t": "Nel 1992 dopo ultri due anni di trattativeni la sua sede si firma la pace per il Mozambico."
+   },
+   {
+    "da": 42.9,
+    "a": 50.0,
+    "t": "Storico riccardia anche ministro per la cooperazione internazionale dal 2011 e al 2013, ma la periferia,"
+   },
+   {
+    "da": 50.0,
+    "a": 55.1,
+    "t": "la vivò scoperta qui, lungo il tevere, chi si ricorda le baracche di ponte marconi."
+   }
+  ],
+  "fine_voce_s": 55.1,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    6.0,
+    37.5,
+    38.5
+   ],
+   [
+    5.199999809265137,
+    16.799999237060547,
+    39.79999923706055
+   ],
+   [
+    4.599999904632568,
+    22.100000381469727,
+    7.0
+   ],
+   [
+    4.900000095367432,
+    12.800000190734863,
+    14.100000381469727
+   ],
+   [
+    4.300000190734863,
+    13.300000190734863,
+    8.800000190734863
+   ],
+   [
+    27.0,
+    22.5,
+    27.399999618530273
+   ],
+   [
+    11.899999618530273,
+    23.200000762939453,
+    35.900001525878906
+   ],
+   [
+    16.899999618530273,
+    32.79999923706055,
+    35.099998474121094
+   ],
+   [
+    5.300000190734863,
+    14.899999618530273,
+    7.0
+   ],
+   [
+    30.299999237060547,
+    34.5,
+    47.900001525878906
+   ],
+   [
+    7.099999904632568,
+    4.099999904632568,
+    10.699999809265137
+   ],
+   [
+    8.100000381469727,
+    4.099999904632568,
+    11.800000190734863
+   ],
+   [
+    5.0,
+    14.300000190734863,
+    11.699999809265137
+   ],
+   [
+    8.399999618530273,
+    24.399999618530273,
+    36.900001525878906
+   ],
+   [
+    9.399999618530273,
+    27.299999237060547,
+    42.79999923706055
+   ],
+   [
+    16.200000762939453,
+    24.0,
+    8.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («fine anni 60, lungo il tevere, vicino al cinodromo di ponte marconi, ci sono le …»): va detto «quartiere Marconi»"
+ },
+ "modello_voce": "base",
+ "id": "vip-marconi-andrea-riccardi"
+}

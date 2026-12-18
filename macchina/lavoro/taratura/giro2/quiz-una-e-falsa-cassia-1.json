@@ -1,0 +1,57 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "I fatti veri sono nozioni ultra-famose che ogni romano già conosce (Ponte Milvio e i lucchetti di Moccia, la Tomba di Nerone che non è di Nerone)",
+   "La spiegazione finale non aggiunge alcuna sorpresa o dettaglio interessante (dice solo che la 2 e la 3 sono vere senza spiegare di chi sia la tomba)",
+   "La bugia su Venezia è debole e si scopre più con la geografia che conoscendo la storia del quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiega di chi è davvero la Tomba di Nerone (Publio Vibio Mariano) nella soluzione, altrimenti non c'è ricompensa per chi ascolta",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituisci il fatto dei lucchetti di Moccia con una curiosità storica o locale meno banale su Ponte Milvio o Corso Francia",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1064,
+   "token_out": 299,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica perfettamente rispettata in tutti i passaggi chiave.",
+   "Nessun difetto grave o lieve rilevato: aggancio immediato, carte leggibili e chiusura con call to action presente.",
+   "Ritmo ben scandito e nessuna schermata ferma troppo a lungo."
+  ],
+  "modifiche": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4858,
+   "token_out": 128,
+   "usd": 0.00412,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.0,
+  "g": "Banale",
+  "m": "Cambiare la bugia; tenere la Tomba di Nerone",
+  "p": "«La Cassia arriva a Venezia» è una bugia da bambini; i lucchetti li sanno tutti",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-cassia-1",
+ "avvisi_codice": []
+}

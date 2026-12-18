@@ -1,0 +1,156 @@
+{
+ "durata_s": 54.73,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Poerio 122, Monte Verde vecchio, al terzo piano la casa al quarto latelea. Qui dal 1927, al 1935 vive un incisore olandese Mauriz Cornelli Sessher, ogni primavera parte per i borghi del sud, avruzzo, calabria, sicilia, castrovalva diventa una delle sue litografie più famose. Di notte poi gira per Roma con una serie a piegevole una piccola torcia. Nel 1934, nena scono 12 notturni romani. Nel 1935, di segna una mano che regge una spera riflettente, dentro c'è lui, nel suo studio di Via Poerio, ma quell'anno il figlio a Georgia torna casa con uniforme da balilla, la boccia che fa attravoccare il vaso. Sessher lascia subito l'Italia. Sulla facciata oggi, una targa riporta una sua frase, solo coloro che tentano di raggiungere l'assurdo o terranno l'impossibile.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.3,
+    "t": "Via Poerio 122, Monte Verde vecchio, al terzo piano la casa al quarto latelea."
+   },
+   {
+    "da": 6.3,
+    "a": 15.1,
+    "t": "Qui dal 1927, al 1935 vive un incisore olandese Mauriz Cornelli Sessher, ogni primavera parte"
+   },
+   {
+    "da": 15.1,
+    "a": 21.1,
+    "t": "per i borghi del sud, avruzzo, calabria, sicilia, castrovalva diventa una delle sue litografie più"
+   },
+   {
+    "da": 21.1,
+    "a": 25.4,
+    "t": "famose. Di notte poi gira per Roma con una serie a piegevole una piccola torcia."
+   },
+   {
+    "da": 25.8,
+    "a": 33.9,
+    "t": "Nel 1934, nena scono 12 notturni romani. Nel 1935, di segna una mano che regge una spera riflettente,"
+   },
+   {
+    "da": 33.9,
+    "a": 39.5,
+    "t": "dentro c'è lui, nel suo studio di Via Poerio, ma quell'anno il figlio a Georgia torna casa con uniforme"
+   },
+   {
+    "da": 39.5,
+    "a": 44.6,
+    "t": "da balilla, la boccia che fa attravoccare il vaso. Sessher lascia subito l'Italia."
+   },
+   {
+    "da": 44.6,
+    "a": 49.9,
+    "t": "Sulla facciata oggi, una targa riporta una sua frase, solo coloro che tentano di raggiungere"
+   },
+   {
+    "da": 49.9,
+    "a": 52.4,
+    "t": "l'assurdo o terranno l'impossibile."
+   }
+  ],
+  "fine_voce_s": 52.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.0,
+    24.5,
+    36.900001525878906
+   ],
+   [
+    4.5,
+    11.199999809265137,
+    9.300000190734863
+   ],
+   [
+    23.299999237060547,
+    25.799999237060547,
+    36.79999923706055
+   ],
+   [
+    22.399999618530273,
+    23.200000762939453,
+    35.900001525878906
+   ],
+   [
+    18.100000381469727,
+    4.699999809265137,
+    11.100000381469727
+   ],
+   [
+    4.5,
+    24.700000762939453,
+    14.300000190734863
+   ],
+   [
+    6.099999904632568,
+    13.0,
+    18.0
+   ],
+   [
+    9.899999618530273,
+    14.5,
+    21.600000381469727
+   ],
+   [
+    5.199999809265137,
+    14.5,
+    13.5
+   ],
+   [
+    4.599999904632568,
+    9.699999809265137,
+    12.5
+   ],
+   [
+    4.400000095367432,
+    23.0,
+    10.0
+   ],
+   [
+    4.5,
+    12.199999809265137,
+    7.400000095367432
+   ],
+   [
+    4.400000095367432,
+    7.0,
+    9.5
+   ],
+   [
+    17.600000381469727,
+    25.299999237060547,
+    28.299999237060547
+   ],
+   [
+    4.800000190734863,
+    16.200000762939453,
+    9.300000190734863
+   ],
+   [
+    7.400000095367432,
+    27.600000381469727,
+    7.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-monteverde-maurits-cornelis-escher"
+}

@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Pontile è il simbolo per eccellenza di Ostia, quindi la domanda principale risulta fin troppo facile e intuitiva.",
+   "La spiegazione post-risposta è molto stringata e aggiunge pochi dettagli davvero sorprendenti.",
+   "Il raddoppio sullo stabilimento balneare più antico è un'ottima domanda di riserva, molto radicata nella storia locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchisci la spiegazione del Pontile raccontando perché fu fatto saltare in aria nel 1943 dai tedeschi per timore di uno sbarco alleato, rendendo il fatto più vivo.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendi le opzioni del quiz principale meno scontate, sostituendo alternative deboli con strutture o opere balneari dell'epoca (es. Kursaal o la Rotonda).",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1170,
+   "token_out": 288,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto: la domanda arriva solo a 14-15 secondi (apertura e ruota troppo lente, oltre il limite di 12 s).",
+   "Struttura, grafica in stile d'epoca e pertinenza visiva ben curate."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare la sigla e la rotazione della ruota tra 0:05 e 0:13 per far apparire la domanda entro i primi 10-12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5303,
+   "token_out": 205,
+   "usd": 0.00475,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere",
+  "p": "Il pontile: facile ma è il simbolo; buono il raddoppio sullo stabilimento più antico",
+  "r": 7.0,
+  "n": "Foto d'epoca"
+ },
+ "id": "quiz-quizzone-ostia-1",
+ "avvisi_codice": []
+}

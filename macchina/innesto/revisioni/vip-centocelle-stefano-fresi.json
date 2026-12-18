@@ -1,0 +1,72 @@
+{
+ "id": "vip-centocelle-stefano-fresi",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-stefano-fresi.mp4",
+ "titolo": "vip centocelle stefano fresi",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca completamente il legame preciso con il quartiere: non viene citata una via, una scuola o un luogo specifico di Centocelle.",
+   "È un semplice elenco riassuntivo della carriera (curriculum) senza aneddoti o storie legate alla vita a Centocelle.",
+   "Manca del tutto la domanda finale che invita chi guarda a commentare o rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dove ha vissuto esattamente a Centocelle (la via, la scuola frequentata o un aneddoto legato agli anni passati nel quartiere) al posto della semplice lista di film.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale per stimolare l'interazione dei residenti (es. 'Qual è il vostro film preferito con Stefano Fresi?' o 'Lo avete mai incrociato per il quartiere?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1092,
+   "token_out": 300,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: per quasi tutto il video ci sono cartelli grafici con icone su sfondo rosso invece di foto/video dei luoghi reali della storia o del personaggio.",
+   "Togli 0.5 punti per chiusura senza domanda o invito a rispondere.",
+   "Togli 0.5 punti per cartelli di solo testo/icone oltre 3 secondi (es. 21-26 s con il trio Favete Linguis, 33-38 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:15 in poi sostituire la sequenza continua di cartelli grafici con icone su tenda teatrale con immagini reali dei luoghi, dei film e del teatro citati",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:47 aggiungere una domanda finale detta e scritta per stimolare i commenti prima della schermata di chiusura",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5482,
+   "token_out": 309,
+   "usd": 0.00527,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:24"
+}

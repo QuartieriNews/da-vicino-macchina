@@ -1,0 +1,176 @@
+{
+ "durata_s": 56.27,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Un ex negozio di ottica un solo tavolo da 10 posti. Nel 2013, a 100 celle apre mazzo, il ristorante più piccolo di Roma. Lo aprono Marco Baccanelli, nato e cresciuto a 100 celle e Francesca Barrega, Calabrese cresciuta a Pietralata. Si sono formati alla scuola del Gambero Rosso e prima di mazzo organizzano cene clandestine dei Fudders. Abbiamo fatto una scelta più di cuore che di testa. Tutti ci dicevano che eravamo matti. Tripa Fritta, ruote pazze con la gerovese di Panicolo. La loro cucina finisce su New York Times. Nei weekend mandano via 50 a 60 persone. Nel 2019, al massimo del successo, chiudono e partono per un formo mondiale nelle cucine degli altri. Nel 2023, mazzo riapre a salorenzo con 1000 vinili. Vi accendo celle al suo posto c'è Lex, polo fritto e birra.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.3,
+    "t": "Un ex negozio di ottica un solo tavolo da 10 posti."
+   },
+   {
+    "da": 4.3,
+    "a": 9.3,
+    "t": "Nel 2013, a 100 celle apre mazzo, il ristorante più piccolo di Roma."
+   },
+   {
+    "da": 9.3,
+    "a": 14.3,
+    "t": "Lo aprono Marco Baccanelli, nato e cresciuto a 100 celle e Francesca Barrega,"
+   },
+   {
+    "da": 14.3,
+    "a": 16.3,
+    "t": "Calabrese cresciuta a Pietralata."
+   },
+   {
+    "da": 16.3,
+    "a": 21.3,
+    "t": "Si sono formati alla scuola del Gambero Rosso e prima di mazzo organizzano cene clandestine"
+   },
+   {
+    "da": 21.3,
+    "a": 25.3,
+    "t": "dei Fudders. Abbiamo fatto una scelta più di cuore che di testa."
+   },
+   {
+    "da": 25.3,
+    "a": 27.3,
+    "t": "Tutti ci dicevano che eravamo matti."
+   },
+   {
+    "da": 28.3,
+    "a": 31.3,
+    "t": "Tripa Fritta, ruote pazze con la gerovese di Panicolo."
+   },
+   {
+    "da": 31.3,
+    "a": 33.3,
+    "t": "La loro cucina finisce su New York Times."
+   },
+   {
+    "da": 34.3,
+    "a": 37.3,
+    "t": "Nei weekend mandano via 50 a 60 persone."
+   },
+   {
+    "da": 38.3,
+    "a": 44.3,
+    "t": "Nel 2019, al massimo del successo, chiudono e partono per un formo mondiale nelle cucine degli altri."
+   },
+   {
+    "da": 44.3,
+    "a": 49.3,
+    "t": "Nel 2023, mazzo riapre a salorenzo con 1000 vinili."
+   },
+   {
+    "da": 49.3,
+    "a": 53.3,
+    "t": "Vi accendo celle al suo posto c'è Lex, polo fritto e birra."
+   }
+  ],
+  "fine_voce_s": 53.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    10.600000381469727,
+    12.800000190734863,
+    32.900001525878906
+   ],
+   [
+    35.29999923706055,
+    34.099998474121094,
+    35.5
+   ],
+   [
+    4.0,
+    20.600000381469727,
+    6.599999904632568
+   ],
+   [
+    26.100000381469727,
+    25.299999237060547,
+    14.199999809265137
+   ],
+   [
+    6.900000095367432,
+    25.299999237060547,
+    13.399999618530273
+   ],
+   [
+    3.799999952316284,
+    11.300000190734863,
+    8.100000381469727
+   ],
+   [
+    3.5999999046325684,
+    29.299999237060547,
+    11.199999809265137
+   ],
+   [
+    3.700000047683716,
+    22.799999237060547,
+    6.0
+   ],
+   [
+    15.300000190734863,
+    35.29999923706055,
+    21.600000381469727
+   ],
+   [
+    4.099999904632568,
+    20.600000381469727,
+    8.100000381469727
+   ],
+   [
+    6.599999904632568,
+    21.299999237060547,
+    10.899999618530273
+   ],
+   [
+    3.9000000953674316,
+    16.100000381469727,
+    9.0
+   ],
+   [
+    4.0,
+    26.799999237060547,
+    8.399999618530273
+   ],
+   [
+    30.600000381469727,
+    40.099998474121094,
+    32.79999923706055
+   ],
+   [
+    29.899999618530273,
+    39.0,
+    32.70000076293945
+   ],
+   [
+    5.800000190734863,
+    24.100000381469727,
+    6.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-centocelle-francesca-barreca"
+}

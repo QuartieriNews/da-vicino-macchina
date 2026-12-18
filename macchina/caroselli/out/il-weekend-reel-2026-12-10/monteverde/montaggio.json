@@ -1,0 +1,34 @@
+{
+ "scene": [
+  {
+   "start": 0.0,
+   "dur": 7.09,
+   "voce": 0.25
+  },
+  {
+   "start": 7.09,
+   "dur": 6.65,
+   "voce": 7.44
+  },
+  {
+   "start": 13.74,
+   "dur": 6.71,
+   "voce": 14.09
+  },
+  {
+   "start": 20.45,
+   "dur": 9.37,
+   "voce": 20.8
+  }
+ ],
+ "totale": 29.82,
+ "brano": "vip-pop-giocoso-01",
+ "effetti": [
+  "vip-whoosh-02",
+  "vip-pop-03",
+  "vip-whoosh-01",
+  "vip-pop-02",
+  "vip-whoosh-02",
+  "vip-ding-01"
+ ]
+}

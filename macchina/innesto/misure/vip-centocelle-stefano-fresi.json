@@ -1,0 +1,151 @@
+{
+ "durata_s": 51.23,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": -2.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il jingle della RAI in onda dal 2010 la scritto lui, e il avuce italiana di Pumba nel releone è la sua. Stefano Fresi, Romano del 1974, è cresciuto a 100 celle. Dopo la motorita classica, 20 anni la sciolette per lavorare e arriva al teatro attraverso la musica, compone, canta, suona. Con la sorella e manuela e toni fornari, forma il trío comico musicale e fa vete linguist. A teatro nei tre moschettieri, donota Michele Placido, lo bole come il secco in romanzo criminale. Poi smetto quando voglio, e nel 2019 c'è tempo di valtre veltroni. Nastro d'argento come miglioratore di comedia. Nel 2021 fianca Roberto Bolle alla conduzione di Danza con me, e nel 2024 è il protagonista della serie Costas.",
+  "segmenti": [
+   {
+    "da": 0.8,
+    "a": 7.3,
+    "t": "Il jingle della RAI in onda dal 2010 la scritto lui, e il avuce italiana di Pumba nel releone"
+   },
+   {
+    "da": 7.3,
+    "a": 14.3,
+    "t": "è la sua. Stefano Fresi, Romano del 1974, è cresciuto a 100 celle. Dopo la motorita"
+   },
+   {
+    "da": 14.3,
+    "a": 19.6,
+    "t": "classica, 20 anni la sciolette per lavorare e arriva al teatro attraverso la musica,"
+   },
+   {
+    "da": 19.6,
+    "a": 25.4,
+    "t": "compone, canta, suona. Con la sorella e manuela e toni fornari, forma il trío comico musicale"
+   },
+   {
+    "da": 25.4,
+    "a": 31.6,
+    "t": "e fa vete linguist. A teatro nei tre moschettieri, donota Michele Placido, lo bole come il secco"
+   },
+   {
+    "da": 31.6,
+    "a": 37.6,
+    "t": "in romanzo criminale. Poi smetto quando voglio, e nel 2019 c'è tempo di valtre"
+   },
+   {
+    "da": 37.6,
+    "a": 43.4,
+    "t": "veltroni. Nastro d'argento come miglioratore di comedia. Nel 2021 fianca Roberto Bolle"
+   },
+   {
+    "da": 43.4,
+    "a": 48.6,
+    "t": "alla conduzione di Danza con me, e nel 2024 è il protagonista della serie Costas."
+   }
+  ],
+  "fine_voce_s": 48.6,
+  "inizio_voce_s": 0.8
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.200000762939453,
+    24.399999618530273,
+    11.399999618530273
+   ],
+   [
+    8.100000381469727,
+    24.399999618530273,
+    10.399999618530273
+   ],
+   [
+    8.0,
+    24.0,
+    12.899999618530273
+   ],
+   [
+    23.799999237060547,
+    19.899999618530273,
+    29.799999237060547
+   ],
+   [
+    35.20000076293945,
+    30.0,
+    40.5
+   ],
+   [
+    5.699999809265137,
+    20.0,
+    8.0
+   ],
+   [
+    8.300000190734863,
+    28.899999618530273,
+    5.900000095367432
+   ],
+   [
+    5.699999809265137,
+    7.699999809265137,
+    9.800000190734863
+   ],
+   [
+    5.800000190734863,
+    19.100000381469727,
+    7.099999904632568
+   ],
+   [
+    5.5,
+    13.800000190734863,
+    4.800000190734863
+   ],
+   [
+    7.099999904632568,
+    4.5,
+    7.599999904632568
+   ],
+   [
+    8.800000190734863,
+    21.100000381469727,
+    15.800000190734863
+   ],
+   [
+    8.0,
+    25.700000762939453,
+    15.800000190734863
+   ],
+   [
+    8.0,
+    25.700000762939453,
+    14.699999809265137
+   ],
+   [
+    4.099999904632568,
+    9.5,
+    8.399999618530273
+   ],
+   [
+    6.099999904632568,
+    24.5,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-centocelle-stefano-fresi"
+}

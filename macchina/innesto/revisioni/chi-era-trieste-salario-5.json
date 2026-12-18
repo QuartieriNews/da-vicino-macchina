@@ -1,0 +1,75 @@
+{
+ "id": "chi-era-trieste-salario-5",
+ "rubrica": "chi-era",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-02-trieste/Chi era - Trieste-Salario 5 - Via Salaria.mp4",
+ "titolo": "Trieste-Salario 5 - Via Salaria",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il sacco di Roma del 410 attraverso Porta Salaria è un fatto storico notissimo a livello generale e poco specifico come sorpresa di quartiere.",
+   "La rubrica è 'Chi era?' ma qui si parla dell'etimologia di una via consolare e di un evento storico, tradendo un po' l'impostazione biografica della targa.",
+   "Il legame con il luogo c'è (Porta Salaria e piazza Fiume), ma il racconto rimane su cenni storici da manuale scolastico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la data di demolizione definitiva di Porta Salaria (fu abbattuta nel 1921 dopo essere già stata ricostruita nell'Ottocento dopo i danni del 1870, specificare meglio per chiarezza).",
+    "tipo": "voce",
+    "priorita": "bassa"
+   },
+   {
+    "cosa": "Aggiungere un dettaglio più locale e tangibile per chi cammina oggi tra via Salaria e piazza Fiume, come i resti del sepolcro emersi durante la demolizione della porta.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1062,
+   "token_out": 342,
+   "usd": 0.00208,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi compare e si dice solo «Salario» invece di «quartieri Trieste e Salario».",
+   "-0.5 lieve per il cartello di solo testo «410 D.C.» a 20-23 s che resta a schermo per circa 3 secondi.",
+   "Racconto storico e montaggio ben ritmati, con mappe e immagini storiche pertinenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-2 s correggere scritta e voce iniziale dicendo «Nei quartieri Trieste e Salario» invece del solo «Salario»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 20 s sostituire o arricchire il cartello di solo testo «410 D.C.» con un'immagine d'epoca o mappa per non lasciare sfondo vuoto",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6801,
+   "token_out": 304,
+   "usd": 0.00624,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Al salario passa la strada da cui è entrato il nemico dopo 800 anni. È via salar…»): va detto «quartieri Trieste e Salario»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Al salario passa la strada da cui è entrato il nemico dopo 800 anni. È via salar…»): va detto «quartieri Trieste e Salario»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:16"
+}

@@ -1,0 +1,183 @@
+{
+ "durata_s": 56.95,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Torrino 1598, una domanda per chi passa da finale spagnoli. Ed ecco a voi il cuizone di Torrino! Gira la ruota! Tema di oggi, Libri! 1598, esce a stampa una comedia di Shakespeare in cui un personaggio cita il poeta di di diale spagnoli. Quale? Penne da mort perdute, Romeo e Julietta o la bismetica domata? Cinque secondi? Penne da mort perdute! Il personaggio cita il primo verso di una sua ecloga, il lochiamo in vecchio mantovano. Molti pensarono a Virgio, invece era lui! Rattopi, erasmo da Rotterdam lo chiamava in un modo, quali? Respondi nei commenti!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.0,
+    "t": "Torrino 1598, una domanda per chi passa da finale spagnoli."
+   },
+   {
+    "da": 6.0,
+    "a": 10.0,
+    "t": "Ed ecco a voi il cuizone di Torrino!"
+   },
+   {
+    "da": 10.0,
+    "a": 13.6,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 13.6,
+    "a": 15.6,
+    "t": "Tema di oggi, Libri!"
+   },
+   {
+    "da": 15.6,
+    "a": 22.1,
+    "t": "1598, esce a stampa una comedia di Shakespeare in cui un personaggio cita il poeta di"
+   },
+   {
+    "da": 22.1,
+    "a": 23.1,
+    "t": "di diale spagnoli."
+   },
+   {
+    "da": 23.1,
+    "a": 24.1,
+    "t": "Quale?"
+   },
+   {
+    "da": 24.1,
+    "a": 28.6,
+    "t": "Penne da mort perdute, Romeo e Julietta o la bismetica domata?"
+   },
+   {
+    "da": 28.6,
+    "a": 35.6,
+    "t": "Cinque secondi?"
+   },
+   {
+    "da": 35.6,
+    "a": 37.6,
+    "t": "Penne da mort perdute!"
+   },
+   {
+    "da": 37.6,
+    "a": 42.6,
+    "t": "Il personaggio cita il primo verso di una sua ecloga, il lochiamo in vecchio mantovano."
+   },
+   {
+    "da": 42.6,
+    "a": 45.6,
+    "t": "Molti pensarono a Virgio, invece era lui!"
+   },
+   {
+    "da": 45.6,
+    "a": 50.6,
+    "t": "Rattopi, erasmo da Rotterdam lo chiamava in un modo, quali?"
+   },
+   {
+    "da": 50.6,
+    "a": 52.6,
+    "t": "Respondi nei commenti!"
+   }
+  ],
+  "fine_voce_s": 52.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 7.4,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    32.5,
+    28.100000381469727,
+    12.800000190734863
+   ],
+   [
+    37.400001525878906,
+    37.400001525878906,
+    15.399999618530273
+   ],
+   [
+    7.0,
+    30.100000381469727,
+    3.5999999046325684
+   ],
+   [
+    10.5,
+    18.100000381469727,
+    1.5
+   ],
+   [
+    31.899999618530273,
+    9.199999809265137,
+    1.100000023841858
+   ],
+   [
+    32.20000076293945,
+    9.0,
+    1.0
+   ],
+   [
+    31.799999237060547,
+    8.800000190734863,
+    1.100000023841858
+   ],
+   [
+    32.0,
+    22.899999618530273,
+    1.100000023841858
+   ],
+   [
+    31.5,
+    29.899999618530273,
+    6.900000095367432
+   ],
+   [
+    32.20000076293945,
+    30.5,
+    5.300000190734863
+   ],
+   [
+    15.100000381469727,
+    19.299999237060547,
+    9.199999809265137
+   ],
+   [
+    16.200000762939453,
+    24.200000762939453,
+    2.200000047683716
+   ],
+   [
+    16.100000381469727,
+    24.299999237060547,
+    6.900000095367432
+   ],
+   [
+    24.399999618530273,
+    28.399999618530273,
+    9.100000381469727
+   ],
+   [
+    23.899999618530273,
+    31.899999618530273,
+    17.5
+   ],
+   [
+    11.600000381469727,
+    16.0,
+    10.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Torrino 1598, una domanda per chi passa da finale spagnoli. Ed ecco a voi il cui…»): va detto «quartiere Torrino»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-torrino-3"
+}

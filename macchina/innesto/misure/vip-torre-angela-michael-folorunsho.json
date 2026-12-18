@@ -1,0 +1,158 @@
+{
+ "durata_s": 54.57,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Torre nova, qui cresci un ragazzo nato a Roma nel 1998, da madre italiana e padre Nigeriano, Michael Folo Ruscio. Al Savio, la squadra del quartiere, il suo allenatore ricorda ancora un gol da centro campo contro la rumolea. La Roma lo scarta, la Lazio, la sua squadra del cuore, lo prende e in primavera diventa capitano, ma nel 2017 deve ripartire dalla sedia civile, dalla virtù sfrankavilla. Poi lo compreri Napoli che lo manda farci le ossa, bari, regina, pordenone, ancora bari, nel 2023 il Verona gli regala la sedia, cinque gol, uno all'aioventus e la salvezza. Nel giugno 2024 spalletti lo chiama per l'Europaio in Germania, contro l'Albania ad Dortmund, entrani minuti di recupero e il primo giocatore del Verona di sempre anziocare un'Europaio. Datorre nova alla nazionale.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 7.3,
+    "t": "Torre nova, qui cresci un ragazzo nato a Roma nel 1998, da madre italiana e padre Nigeriano,"
+   },
+   {
+    "da": 7.3,
+    "a": 12.8,
+    "t": "Michael Folo Ruscio. Al Savio, la squadra del quartiere, il suo allenatore ricorda ancora un"
+   },
+   {
+    "da": 12.8,
+    "a": 18.0,
+    "t": "gol da centro campo contro la rumolea. La Roma lo scarta, la Lazio, la sua squadra del cuore,"
+   },
+   {
+    "da": 18.0,
+    "a": 23.6,
+    "t": "lo prende e in primavera diventa capitano, ma nel 2017 deve ripartire dalla sedia civile,"
+   },
+   {
+    "da": 23.6,
+    "a": 27.6,
+    "t": "dalla virtù sfrankavilla. Poi lo compreri Napoli che lo manda farci le ossa,"
+   },
+   {
+    "da": 27.6,
+    "a": 34.0,
+    "t": "bari, regina, pordenone, ancora bari, nel 2023 il Verona gli regala la sedia,"
+   },
+   {
+    "da": 34.0,
+    "a": 40.1,
+    "t": "cinque gol, uno all'aioventus e la salvezza. Nel giugno 2024 spalletti lo chiama per"
+   },
+   {
+    "da": 40.1,
+    "a": 45.1,
+    "t": "l'Europaio in Germania, contro l'Albania ad Dortmund, entrani minuti di recupero e il primo"
+   },
+   {
+    "da": 45.1,
+    "a": 50.0,
+    "t": "giocatore del Verona di sempre anziocare un'Europaio. Datorre nova alla nazionale."
+   }
+  ],
+  "fine_voce_s": 50.0,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.299999237060547,
+    23.799999237060547,
+    25.700000762939453
+   ],
+   [
+    5.5,
+    21.700000762939453,
+    18.0
+   ],
+   [
+    24.700000762939453,
+    22.299999237060547,
+    22.600000381469727
+   ],
+   [
+    3.9000000953674316,
+    12.199999809265137,
+    6.800000190734863
+   ],
+   [
+    4.400000095367432,
+    32.5,
+    3.299999952316284
+   ],
+   [
+    5.300000190734863,
+    19.700000762939453,
+    7.900000095367432
+   ],
+   [
+    4.900000095367432,
+    8.0,
+    10.899999618530273
+   ],
+   [
+    5.300000190734863,
+    11.199999809265137,
+    9.800000190734863
+   ],
+   [
+    5.300000190734863,
+    13.399999618530273,
+    10.600000381469727
+   ],
+   [
+    26.600000381469727,
+    32.0,
+    26.0
+   ],
+   [
+    5.099999904632568,
+    22.899999618530273,
+    7.199999809265137
+   ],
+   [
+    33.5,
+    34.099998474121094,
+    29.299999237060547
+   ],
+   [
+    39.0,
+    37.400001525878906,
+    32.0
+   ],
+   [
+    5.099999904632568,
+    17.799999237060547,
+    9.399999618530273
+   ],
+   [
+    5.099999904632568,
+    23.0,
+    7.599999904632568
+   ],
+   [
+    9.0,
+    27.600000381469727,
+    9.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-torre-angela-michael-folorunsho"
+}

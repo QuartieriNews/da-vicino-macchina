@@ -1,0 +1,68 @@
+{
+ "id": "scritto-qui-cinecitta-05-il-mistero-di-cinecitta",
+ "rubrica": "scritto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-cinecitta-05-il-mistero-di-cinecitta-1080p.mp4",
+ "titolo": "scritto qui cinecitta 05 il mistero di cinecitta",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Ottima scelta del libro: un classico giallo storico ambientato proprio dentro gli studi nel loro primissimo periodo (1939)",
+   "La promessa della rubrica è rispettata: si racconta la scena con le proprie parole e si svela il titolo solo alla fine",
+   "Manca l'indicazione precisa del teatro di posa (es. Teatro 5 o quale fosse nel testo), che avrebbe reso il luogo ancora più tangibile"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il numero esatto del teatro di posa dentro Cinecittà indicato nel romanzo, per dare una coordinata precisa e locale",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Cambiare la domanda finale: invece di chiedere se hanno visto girare un film generico, agganciarla al giallo o alla vita dentro gli studi di ieri e oggi",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1015,
+   "token_out": 293,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi la voce e il sottotitolo dicono solo 'Cinecittà' anziché 'quartiere Cinecittà' come imposto dalla regola specifica dell'account (la copertina iniziale dice 'Negli studi di Cinecittà'). Voto finale: 7.",
+   "Ottimo ritmo narrativo, immagini pertinenti dei set e chiara rivelazione finale del libro con domanda di ingaggio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:01 modificare la voce e la scritta iniziale da 'Cinecittà' a 'Quartiere Cinecittà' per rispettare la regola dei nomi dell'account",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4876,
+   "token_out": 252,
+   "usd": 0.0046,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città, novembre 1939, nel teatro di Posa c'è Castell Sant'Angelo, in miniat…»): va detto «quartiere Cinecittà»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città, novembre 1939, nel teatro di Posa c'è Castell Sant'Angelo, in miniat…»): va detto «quartiere Cinecittà»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:06"
+}

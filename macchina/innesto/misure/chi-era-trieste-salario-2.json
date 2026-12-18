@@ -1,0 +1,168 @@
+{
+ "durata_s": 65.47,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Piazza Giovanni Vinckelmann, ci passi ogni giorno, ma chi era? Ioann Joachim Vinckelmann nasce in Germania nel 1717, figlio di un calzolio. Studia il greco quasi da sullo e nel 1755 arriva a Roma. Davanti alla polo del Belvedere e alla Ocon terresta incantato. Il cardinale Albani li affida la sua bibliotega e nel 1764 diventa soprin tendente alle antichità di Roma. Per lui l'arte greca è nobile simplicità e qui è ta grandezza. Un'idea rispire era canova e il neoglassicismo. Nel 1768, di l'idorno da Vienna con alcune medaglie d'oro a un d'enduno dall'imperatrice, si firma in una locanda di Trieste in attesa di una nave. Il vicino di camera lo accortella per di un barro. Ora lo sai, questa viazza ricorda un'innamorato di Roma un cinzo proprio a Trieste.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.7,
+    "t": "Piazza Giovanni Vinckelmann, ci passi ogni giorno, ma chi era?"
+   },
+   {
+    "da": 5.7,
+    "a": 13.0,
+    "t": "Ioann Joachim Vinckelmann nasce in Germania nel 1717, figlio di un calzolio."
+   },
+   {
+    "da": 13.0,
+    "a": 18.7,
+    "t": "Studia il greco quasi da sullo e nel 1755 arriva a Roma."
+   },
+   {
+    "da": 18.7,
+    "a": 23.8,
+    "t": "Davanti alla polo del Belvedere e alla Ocon terresta incantato."
+   },
+   {
+    "da": 23.8,
+    "a": 32.4,
+    "t": "Il cardinale Albani li affida la sua bibliotega e nel 1764 diventa soprin tendente alle antichità di Roma."
+   },
+   {
+    "da": 32.4,
+    "a": 37.4,
+    "t": "Per lui l'arte greca è nobile simplicità e qui è ta grandezza."
+   },
+   {
+    "da": 37.4,
+    "a": 41.1,
+    "t": "Un'idea rispire era canova e il neoglassicismo."
+   },
+   {
+    "da": 41.1,
+    "a": 47.4,
+    "t": "Nel 1768, di l'idorno da Vienna con alcune medaglie d'oro a un d'enduno dall'imperatrice,"
+   },
+   {
+    "da": 47.4,
+    "a": 51.2,
+    "t": "si firma in una locanda di Trieste in attesa di una nave."
+   },
+   {
+    "da": 51.3,
+    "a": 55.6,
+    "t": "Il vicino di camera lo accortella per di un barro."
+   },
+   {
+    "da": 55.6,
+    "a": 61.5,
+    "t": "Ora lo sai, questa viazza ricorda un'innamorato di Roma un cinzo proprio a Trieste."
+   }
+  ],
+  "fine_voce_s": 61.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.600000381469727,
+    31.399999618530273,
+    14.899999618530273
+   ],
+   [
+    20.399999618530273,
+    24.200000762939453,
+    11.399999618530273
+   ],
+   [
+    18.200000762939453,
+    27.700000762939453,
+    21.299999237060547
+   ],
+   [
+    17.100000381469727,
+    19.799999237060547,
+    18.799999237060547
+   ],
+   [
+    17.100000381469727,
+    19.899999618530273,
+    21.200000762939453
+   ],
+   [
+    13.899999618530273,
+    19.299999237060547,
+    19.100000381469727
+   ],
+   [
+    18.700000762939453,
+    31.299999237060547,
+    20.799999237060547
+   ],
+   [
+    16.899999618530273,
+    20.5,
+    17.299999237060547
+   ],
+   [
+    8.800000190734863,
+    10.300000190734863,
+    9.800000190734863
+   ],
+   [
+    19.100000381469727,
+    20.600000381469727,
+    13.699999809265137
+   ],
+   [
+    17.100000381469727,
+    21.700000762939453,
+    18.299999237060547
+   ],
+   [
+    17.100000381469727,
+    21.700000762939453,
+    19.600000381469727
+   ],
+   [
+    10.300000190734863,
+    18.700000762939453,
+    11.899999618530273
+   ],
+   [
+    5.800000190734863,
+    9.5,
+    8.600000381469727
+   ],
+   [
+    11.300000190734863,
+    18.899999618530273,
+    16.5
+   ],
+   [
+    15.800000190734863,
+    32.099998474121094,
+    16.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-trieste-salario-2"
+}

@@ -1,0 +1,135 @@
+{
+ "durata_s": 48.7,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Torre Angela 2014 chi abita qui lo sa di sicuro ed ecco a voi il quizzone di Torre Angela gira la ruota tema di oggi strade 9 novembre 2014 a Torre Angela arriva una novità attesa d'anni quale il tram il trenino roma pantano o la metro c 5 secondi la metro c quel giorno apre la prima tratta da pantano a parco di centocelle raddoppio dove arriva oggi la metro c all'altro capoligna rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.4,
+    "t": "Torre Angela 2014 chi abita qui lo sa di sicuro ed ecco a voi il quizzone di"
+   },
+   {
+    "da": 7.4,
+    "a": 17.9,
+    "t": "Torre Angela gira la ruota tema di oggi strade 9 novembre 2014 a Torre Angela"
+   },
+   {
+    "da": 17.9,
+    "a": 25.1,
+    "t": "arriva una novità attesa d'anni quale il tram il trenino roma pantano o la metro"
+   },
+   {
+    "da": 25.1,
+    "a": 37.1,
+    "t": "c 5 secondi la metro c quel giorno apre la prima tratta da pantano a parco di"
+   },
+   {
+    "da": 37.1,
+    "a": 42.4,
+    "t": "centocelle raddoppio dove arriva oggi la metro c all'altro capoligna"
+   },
+   {
+    "da": 42.4,
+    "a": 45.9,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 45.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.8,
+ "correzioni_codice": [
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.20 LUFS, picco 0.04)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   18.700000762939453,
+   11.0,
+   1.7000000476837158
+  ],
+  [
+   19.299999237060547,
+   17.100000381469727,
+   1.7999999523162842
+  ],
+  [
+   8.399999618530273,
+   27.200000762939453,
+   1.5
+  ],
+  [
+   11.0,
+   16.700000762939453,
+   1.0
+  ],
+  [
+   10.800000190734863,
+   17.399999618530273,
+   8.300000190734863
+  ],
+  [
+   27.600000381469727,
+   0.4000000059604645,
+   0.5
+  ],
+  [
+   27.600000381469727,
+   0.4000000059604645,
+   0.5
+  ],
+  [
+   27.600000381469727,
+   9.800000190734863,
+   0.5
+  ],
+  [
+   27.600000381469727,
+   14.100000381469727,
+   0.5
+  ],
+  [
+   27.600000381469727,
+   14.399999618530273,
+   4.400000095367432
+  ],
+  [
+   4.599999904632568,
+   0.30000001192092896,
+   0.30000001192092896
+  ],
+  [
+   14.899999618530273,
+   28.899999618530273,
+   1.399999976158142
+  ],
+  [
+   14.899999618530273,
+   28.899999618530273,
+   5.300000190734863
+  ],
+  [
+   22.200000762939453,
+   24.100000381469727,
+   3.799999952316284
+  ],
+  [
+   22.200000762939453,
+   27.600000381469727,
+   14.300000190734863
+  ],
+  [
+   12.5,
+   15.399999618530273,
+   7.5
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.69
+}

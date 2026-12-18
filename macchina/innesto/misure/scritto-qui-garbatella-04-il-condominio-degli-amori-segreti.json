@@ -1,0 +1,146 @@
+{
+ "durata_s": 40.8,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Garbatella, l'85. Arriva un nuovo inquilino, Daniele, musicista. I vicini sono già pronti. Matteo lo vuole nell'orto, Paolo e Rudy preparano un pranzo di benvenuto e Giovannolo vede già accanto a sua figlia, Anita. La mattina dopo Matteo li presenta. Ma per Anita è una sorpresa. Daniele lo conosce già, dai tempi dell'icèo e avrebbe preferito non rivederlo. Come si fa adesso? Da vicini. Questa storia è in un libro, il condomigno degli amori segreti di Libia 8. E tu, amla Garbatella, quanto conosci tu ai vicini.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.3,
+    "t": "Garbatella, l'85. Arriva un nuovo inquilino, Daniele, musicista. I vicini sono già pronti."
+   },
+   {
+    "da": 8.3,
+    "a": 13.9,
+    "t": "Matteo lo vuole nell'orto, Paolo e Rudy preparano un pranzo di benvenuto e Giovannolo"
+   },
+   {
+    "da": 13.9,
+    "a": 21.3,
+    "t": "vede già accanto a sua figlia, Anita. La mattina dopo Matteo li presenta. Ma per Anita è una sorpresa."
+   },
+   {
+    "da": 21.3,
+    "a": 26.3,
+    "t": "Daniele lo conosce già, dai tempi dell'icèo e avrebbe preferito non rivederlo."
+   },
+   {
+    "da": 26.3,
+    "a": 29.3,
+    "t": "Come si fa adesso? Da vicini."
+   },
+   {
+    "da": 29.3,
+    "a": 34.3,
+    "t": "Questa storia è in un libro, il condomigno degli amori segreti di Libia 8."
+   },
+   {
+    "da": 34.3,
+    "a": 38.3,
+    "t": "E tu, amla Garbatella, quanto conosci tu ai vicini."
+   }
+  ],
+  "fine_voce_s": 38.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.399999618530273,
+    29.299999237060547,
+    15.600000381469727
+   ],
+   [
+    18.0,
+    35.5,
+    11.100000381469727
+   ],
+   [
+    17.799999237060547,
+    35.0,
+    11.399999618530273
+   ],
+   [
+    17.700000762939453,
+    26.799999237060547,
+    14.899999618530273
+   ],
+   [
+    16.799999237060547,
+    35.0,
+    14.600000381469727
+   ],
+   [
+    22.100000381469727,
+    34.599998474121094,
+    27.600000381469727
+   ],
+   [
+    21.799999237060547,
+    40.70000076293945,
+    28.100000381469727
+   ],
+   [
+    10.300000190734863,
+    31.5,
+    15.399999618530273
+   ],
+   [
+    10.0,
+    21.100000381469727,
+    15.199999809265137
+   ],
+   [
+    7.699999809265137,
+    34.29999923706055,
+    15.600000381469727
+   ],
+   [
+    7.800000190734863,
+    41.5,
+    16.399999618530273
+   ],
+   [
+    7.800000190734863,
+    35.20000076293945,
+    13.699999809265137
+   ],
+   [
+    10.899999618530273,
+    31.299999237060547,
+    15.899999618530273
+   ],
+   [
+    10.600000381469727,
+    31.299999237060547,
+    16.899999618530273
+   ],
+   [
+    24.100000381469727,
+    29.700000762939453,
+    12.300000190734863
+   ],
+   [
+    24.100000381469727,
+    29.799999237060547,
+    12.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-garbatella-04-il-condominio-degli-amori-segreti"
+}

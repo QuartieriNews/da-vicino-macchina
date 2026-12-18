@@ -1,0 +1,156 @@
+{
+ "durata_s": 41.7,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ostia prima della guerra. Pablo viene da Torino e un giorno chiede da San Pietro si vede il mare. Fai prima da andarci, gli rispondono. Così una mattina prende il tram e scende a Ostia. Cammina sulla sabbia bagnata, guarda la schiuma, poi va verso i pini neri, in lontananza. Torna la sera e ha capito perché aroma la gente ride per strada. Questa storia è in un libro. Il compagno di Cesare Pavese. Ostia, ti ricordi la prima volta davanti al mare.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 2.9,
+    "t": "Ostia prima della guerra."
+   },
+   {
+    "da": 2.9,
+    "a": 8.5,
+    "t": "Pablo viene da Torino e un giorno chiede da San Pietro si vede il mare."
+   },
+   {
+    "da": 8.5,
+    "a": 11.8,
+    "t": "Fai prima da andarci, gli rispondono."
+   },
+   {
+    "da": 11.8,
+    "a": 15.8,
+    "t": "Così una mattina prende il tram e scende a Ostia."
+   },
+   {
+    "da": 15.8,
+    "a": 23.0,
+    "t": "Cammina sulla sabbia bagnata, guarda la schiuma, poi va verso i pini neri, in lontananza."
+   },
+   {
+    "da": 23.0,
+    "a": 30.1,
+    "t": "Torna la sera e ha capito perché aroma la gente ride per strada."
+   },
+   {
+    "da": 30.1,
+    "a": 32.6,
+    "t": "Questa storia è in un libro."
+   },
+   {
+    "da": 32.6,
+    "a": 35.4,
+    "t": "Il compagno di Cesare Pavese."
+   },
+   {
+    "da": 35.4,
+    "a": 40.7,
+    "t": "Ostia, ti ricordi la prima volta davanti al mare."
+   }
+  ],
+  "fine_voce_s": 40.7,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 1.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.0,
+    23.100000381469727,
+    4.599999904632568
+   ],
+   [
+    8.0,
+    24.600000381469727,
+    4.800000190734863
+   ],
+   [
+    23.799999237060547,
+    35.599998474121094,
+    20.299999237060547
+   ],
+   [
+    16.899999618530273,
+    43.29999923706055,
+    23.600000381469727
+   ],
+   [
+    16.5,
+    47.900001525878906,
+    21.5
+   ],
+   [
+    30.899999618530273,
+    26.0,
+    27.0
+   ],
+   [
+    6.800000190734863,
+    30.600000381469727,
+    6.400000095367432
+   ],
+   [
+    14.899999618530273,
+    25.399999618530273,
+    10.699999809265137
+   ],
+   [
+    30.299999237060547,
+    42.099998474121094,
+    21.100000381469727
+   ],
+   [
+    5.300000190734863,
+    20.299999237060547,
+    5.400000095367432
+   ],
+   [
+    5.199999809265137,
+    24.200000762939453,
+    5.099999904632568
+   ],
+   [
+    7.5,
+    25.799999237060547,
+    10.399999618530273
+   ],
+   [
+    7.5,
+    22.100000381469727,
+    10.199999809265137
+   ],
+   [
+    7.099999904632568,
+    26.700000762939453,
+    10.0
+   ],
+   [
+    17.100000381469727,
+    29.299999237060547,
+    9.899999618530273
+   ],
+   [
+    17.100000381469727,
+    29.299999237060547,
+    10.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-ostia-04-il-compagno"
+}

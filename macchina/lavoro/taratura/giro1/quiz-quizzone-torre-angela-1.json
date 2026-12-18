@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sull'arrivo della Metro C è troppo recente e scontata per chiunque viva nel quadrante est di Roma.",
+   "Il raddoppio ('dove arriva oggi all'altro capolinea') è banale cultura generale sui trasporti romani (San Giovanni), senza specificità per Torre Angela.",
+   "La spiegazione non aggiunge aneddoti curiosi o dettagli storici sorprendenti legati al quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il raddoppio con una domanda più specifica su Torre Angela o sulla vecchia stazione della Roma-Pantano che sorgeva lì.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella spiegazione un dettaglio curioso sui lavori della metro o sull'impatto locale invece di limitarsi a citare la tratta Pantano-Centocelle.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1002,
+   "token_out": 281,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Tenere; mettere una foto della stazione in apertura e in risposta",
+  "p": "Facilissima (la metro C), ma tutti hanno qualcosa da dire",
+  "r": 6.0,
+  "n": "Apre senza foto; risposta senza immagine"
+ },
+ "id": "quiz-quizzone-torre-angela-1",
+ "avvisi_codice": [
+  "picco audio 0.0 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Struttura del quiz rispettata alla perfezione con ottimi tempi di ingresso della domanda",
+   "Uso corretto degli elementi visivi con ruota, timer chiaro e immagine dedicata alla risposta",
+   "Coda finale sotto i 3 secondi e ottima gestione complessiva dell'audio"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 34 s ingrandire l'immagine della stazione per riempire meglio la parte centrale dello schermo",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5290,
+   "token_out": 180,
+   "usd": 0.00464,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 5.14,
+   "durata": 5.14
+  },
+  {
+   "da": 5.52,
+   "a": 13.64,
+   "durata": 8.12
+  },
+  {
+   "da": 14.02,
+   "a": 24.12,
+   "durata": 10.1
+  },
+  {
+   "da": 24.52,
+   "a": 32.32,
+   "durata": 7.8
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 12,
+   "riconosciute": 9
+  },
+  {
+   "riga": 1,
+   "parole": 21,
+   "riconosciute": 20
+  },
+  {
+   "riga": 2,
+   "parole": 25,
+   "riconosciute": 25
+  },
+  {
+   "riga": 3,
+   "parole": 19,
+   "riconosciute": 18
+  }
+ ],
+ "sentito": "Questo weekend a Pietralata ed Intorni, due idee per sabato 12 dicembre. Sabato mattina, al Welcome Center della stazione tipurtina, il baratto di Natale. Porti quello che non usi più e lo scambi. E sabato sera, al Teatro della visitazione di Casal Bruciato, spirito allegro. Una medium pasticciona richiama lo spirito della prima moglie del padrone di casa. Ci vai? Salva il ril e segui Pietralata da vicino. Orari e programmi possono cambiare, controlla prima di andare."
+}

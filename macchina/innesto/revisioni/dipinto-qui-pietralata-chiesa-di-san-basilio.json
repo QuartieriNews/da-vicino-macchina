@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-pietralata-chiesa-di-san-basilio",
+ "rubrica": "dipinto-qui",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-pietralata-chiesa-di-san-basilio.mp4",
+ "titolo": "dipinto qui pietralata chiesa di san basilio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La Chiesa di San Basilio è un punto di riferimento perfetto e molto riconoscibile per l'area coperta dalla pagina",
+   "Mancano dettagli nel testo e nella scheda per valutare la scelta del pittore e la correttezza del cartellino",
+   "Senza didascalia o spiegazione sul perché di quello stile artistico, la ricompensa per chi guarda resta limitata"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o nella didascalia il cartellino completo (luogo, anno di costruzione o inaugurazione, nome del pittore reinterpretato)",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una breve nota di contesto locale sul legame visivo tra l'architettura della chiesa e lo stile del pittore scelto",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 851,
+   "token_out": 281,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "+0,5 per l'ottima resa visiva dello stile Klimt applicato alla facciata della chiesa.",
+   "Struttura e tempi rispettati fedelmente secondo la rubrica (aggancio, cartellino leggibile, confronto con foto reale)."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 133,
+   "usd": 0.00277,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:28"
+}

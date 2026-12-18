@@ -1,0 +1,87 @@
+{
+ "id": "vip-montesacro-alessandro-michele",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/montesacro/vip-montesacro-alessandro-michele.mp4",
+ "titolo": "vip montesacro alessandro michele",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è citato solo di sfuggita (Val Melaina) e manca un luogo preciso",
+   "Diventa una biografia classica di moda senza approfondire la vita o aneddoti specifici legati al quartiere",
+   "Manca completamente una domanda finale per coinvolgere chi guarda"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli precisi su dove viveva a Val Melaina (una via o la scuola frequentata) e contestualizzare meglio l'episodio del bullismo nella zona",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale che inviti chi abita a Val Melaina o Montesacro a commentare o condividere ricordi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Ridurre il riassunto della carriera nella moda (Fendi, Gucci, Valentino) per dare più spazio alle sue radici nel quartiere",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1087,
+   "token_out": 326,
+   "usd": 0.00204,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto per difetto grave: nei primi 2 secondi non viene pronunciato né mostrato in evidenza il nome del quartiere (c'è solo una piccola etichetta in alto, mentre la voce parte con «Capelli gialli»).",
+   "Togliamo 1 punto per difetto grave: a 46-48 s manca completamente la domanda/sfida finale prevista dalla rubrica, il video si chiude con una citazione senza alcun invito a rispondere.",
+   "Totale: 8 - 1 - 1 = 6."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00-00:02 inserire a schermo e nella voce il nome del quartiere (Montesacro / Val Melaina) in modo chiaro come aggancio iniziale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:46-00:48 sostituire la chiusura troncata con una domanda detta e scritta rivolta alla community (es. «Conoscevate il legame tra Alessandro Michele e il quartiere?»).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:25-00:30 sostituire la schermata con le caselle di spunta con immagini reali delle sedi o dei lavori di moda citati.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 00:18 compare la scritta 'Alessandro Michele, 2026', che riporta un anno futuro errato rispetto alla datazione dell'intervista o citazione."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5389,
+   "token_out": 467,
+   "usd": 0.00579,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "picco audio -0.2 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:35"
+}

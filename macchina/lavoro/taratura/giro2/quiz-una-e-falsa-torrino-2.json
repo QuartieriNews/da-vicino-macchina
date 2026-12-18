@@ -1,0 +1,60 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti appartengono pienamente al territorio coperto e sono curiosità azzeccate per chi ci vive.",
+   "La bugia sul Giappone è verosimile e la smentita con il quartiere cinese (Torrino Sud/Cina) è una chicca divertente.",
+   "L'etimologia di Mezzocammino è piuttosto nota a chi abita in zona, toglie un po' di effetto sorpresa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio visivo o aneddotico in più su Decima Malafede (es. che è la riserva naturale più grande del sistema RomaNatura) per rendere il terzo fatto meno arido.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1070,
+   "token_out": 232,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base 8 punti",
+   "-0.5 per la schermata finale dei verdetti che resta ferma per oltre 8 secondi (da 36.9s a 45s) mentre la voce elenca i nomi delle vie cinesi senza mostrare immagini",
+   "Ottimo ritmo iniziale, aggancio chiaro entro i 2s e chiusura perfetta con invito all'interazione"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 37s, mentre spieghi che il quartiere ha vie dedicate alla Cina, mostra a pieno schermo o ingrandita una foto o mappa delle vie citate invece di lasciare la tabella con i timbri ferma per 8 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6070,
+   "token_out": 229,
+   "usd": 0.00541,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Mezzocammino a metà strada, Decima Malafede",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-torrino-2",
+ "avvisi_codice": [
+  "immagine ferma 8.1 s da 36.9 s"
+ ]
+}

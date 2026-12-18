@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale: è pura cultura generale (letteratura rinascimentale/Shakespeare) mascherata solo dal nome della via.",
+   "Nessun legame reale con il Torrino: Battista Spagnoli non ha nulla a che fare con la storia o l'identità del quartiere.",
+   "Zero interesse locale: a chi abita al Torrino non viene data alcuna curiosità sul proprio territorio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Bocciare e riscrivere da zero il quiz su un elemento visibile, storico o identitario del Torrino (es. i casali storici, la chiesa a forma di pagoda, la fontana dello zodiaco o la nascita del quartiere).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1221,
+   "token_out": 234,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: la domanda arriva a 16s (dopo i 12s previsti).",
+   "Durata schermata testo domanda da 15s a 34s (19 secondi consecutivi di cartello di solo testo/opzioni: togli 0.5 per difetto lieve).",
+   "Aggiungi 0.5 per ottima resa grafica dell'epoca e impaginazione coerente con la rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16s la prima domanda arriva troppo tardi: accorciare la sigla del Quizzone e la ruota a inizio video per entrare nella domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 15s e 34s il tabellone di solo testo rimane fermo per 19 secondi: inserire un'illustrazione o un elemento visivo dinamico durante la lettura delle opzioni.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5943,
+   "token_out": 323,
+   "usd": 0.00567,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 3.5,
+  "g": "Banale",
+  "m": "Sostituire",
+  "p": "Shakespeare cita un poeta mantovano: erudizione senza quartiere",
+  "r": 6.0,
+  "n": "Apre su un'incisione, non sul quartiere"
+ },
+ "id": "quiz-quizzone-torrino-3",
+ "avvisi_codice": []
+}

@@ -1,0 +1,61 @@
+{
+ "id": "scritto-qui-primavalle-02-un-dritto",
+ "rubrica": "scritto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-primavalle-02-un-dritto-1080p.mp4",
+ "titolo": "scritto qui primavalle 02 un dritto",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca del tutto un luogo preciso e riconoscibile di Primavalle: un casamento generico non basta per chi ci abita",
+   "La trama del racconto è riassunta in modo troppo vago e sbrigativo, senza reale curiosità o atmosfera locale",
+   "Non rispetta il criterio della rubrica di far riconoscere un posto specifico del quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Indicare la via o la zona precisa dei lotti di Primavalle descritta nel racconto di Moravia, invece di dire solo 'un casamento'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Spiegare meglio la dinamica del racconto ('Un dritto' dai Nuovi racconti romani) per dare una vera ricompensa a chi ascolta",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 969,
+   "token_out": 276,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, ritmo scorrevole e ambientazione riconoscibile nei primi secondi.",
+   "La narrazione e le animazioni grafiche (le porte, il verbale) accompagnano bene il racconto senza difetti gravi.",
+   "Nessuna penalità: durata, rivelazione e invito finale perfettamente rispettati."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4600,
+   "token_out": 142,
+   "usd": 0.00398,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:28"
+}

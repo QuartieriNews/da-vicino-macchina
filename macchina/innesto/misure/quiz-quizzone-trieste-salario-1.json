@@ -1,0 +1,173 @@
+{
+ "durata_s": 52.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Trieste salario 1924, una domanda che pochi in dovinano. Ed ecco a voi il cui zone di Trieste salario! Gira la ruota! Tema di oggi, come era? Nel 1924, nel quartiere COPD, nasce una fontana, quali animali la decorano? L'erane, le tartarughe o i delfini. Cinque secondi? L'erane è la fontana dell'erane, disegnata da GEMO COPD. E si racconta che nel 65 i Beatles ci fecerò il bagno. Radoppi? Secondo la leggenda da quale locale arrivavano i Beatles. Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "Trieste salario 1924, una domanda che pochi in dovinano."
+   },
+   {
+    "da": 5.5,
+    "a": 9.7,
+    "t": "Ed ecco a voi il cui zone di Trieste salario!"
+   },
+   {
+    "da": 9.7,
+    "a": 11.3,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 11.3,
+    "a": 15.2,
+    "t": "Tema di oggi, come era?"
+   },
+   {
+    "da": 15.2,
+    "a": 22.7,
+    "t": "Nel 1924, nel quartiere COPD, nasce una fontana, quali animali la decorano?"
+   },
+   {
+    "da": 22.7,
+    "a": 26.5,
+    "t": "L'erane, le tartarughe o i delfini."
+   },
+   {
+    "da": 26.5,
+    "a": 28.0,
+    "t": "Cinque secondi?"
+   },
+   {
+    "da": 28.0,
+    "a": 37.6,
+    "t": "L'erane è la fontana dell'erane, disegnata da GEMO COPD."
+   },
+   {
+    "da": 37.6,
+    "a": 41.9,
+    "t": "E si racconta che nel 65 i Beatles ci fecerò il bagno."
+   },
+   {
+    "da": 41.9,
+    "a": 43.4,
+    "t": "Radoppi?"
+   },
+   {
+    "da": 43.4,
+    "a": 46.7,
+    "t": "Secondo la leggenda da quale locale arrivavano i Beatles."
+   },
+   {
+    "da": 46.7,
+    "a": 48.3,
+    "t": "Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 48.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 5.7,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    27.399999618530273,
+    30.200000762939453,
+    8.0
+   ],
+   [
+    30.700000762939453,
+    39.900001525878906,
+    10.800000190734863
+   ],
+   [
+    10.699999809265137,
+    29.700000762939453,
+    3.799999952316284
+   ],
+   [
+    10.800000190734863,
+    18.299999237060547,
+    1.5
+   ],
+   [
+    11.399999618530273,
+    18.600000381469727,
+    8.699999809265137
+   ],
+   [
+    27.399999618530273,
+    2.0999999046325684,
+    1.100000023841858
+   ],
+   [
+    27.299999237060547,
+    2.0,
+    1.0
+   ],
+   [
+    28.0,
+    11.300000190734863,
+    1.100000023841858
+   ],
+   [
+    27.899999618530273,
+    15.5,
+    6.900000095367432
+   ],
+   [
+    26.799999237060547,
+    15.100000381469727,
+    4.900000095367432
+   ],
+   [
+    12.899999618530273,
+    48.900001525878906,
+    7.5
+   ],
+   [
+    12.800000190734863,
+    48.0,
+    7.400000095367432
+   ],
+   [
+    13.100000381469727,
+    47.900001525878906,
+    7.400000095367432
+   ],
+   [
+    20.799999237060547,
+    33.0,
+    13.100000381469727
+   ],
+   [
+    20.700000762939453,
+    33.70000076293945,
+    20.600000381469727
+   ],
+   [
+    15.100000381469727,
+    17.799999237060547,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.31
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1924, una domanda che pochi in dovinano. Ed ecco a voi il cui zo…»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-trieste-salario-1"
+}

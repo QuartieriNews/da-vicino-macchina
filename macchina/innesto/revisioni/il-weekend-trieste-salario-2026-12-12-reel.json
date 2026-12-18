@@ -1,0 +1,56 @@
+{
+ "id": "il-weekend-trieste-salario-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/trieste-salario/reel.mp4",
+ "titolo": "Il weekend nei quartieri Trieste e Salario: 12-13 dicembre",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Eventi perfettamente calati nelle zone di competenza (Salario, Parioli confine, Villa Torlonia).",
+   "Ottima varietà: spettacolo per bambini, teatro/letteratura d'autore e incontro culturale/psicoanalisi al museo.",
+   "Formato chiaro e ben descritto, anche se per l'evento a Villa Torlonia mancano gli orari precisi sia nella voce che nel testo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare gli orari precisi per lo spettacolo a Villa Torlonia nella didascalia invece di rimandare genericamente al sito.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [
+   "Dettaglio dello spettacolo a Villa Torlonia incentrato su Ercole Patti (non presente nella stringa della fonte allegata)."
+  ],
+  "_uso": {
+   "token_in": 1304,
+   "token_out": 254,
+   "usd": 0.00193,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve riscontrato nel ritmo, nella grafica e nell'uso dello schermo.",
+   "Rispettata perfettamente la regola d'apertura («nei quartieri Trieste e Salario» sia a voce che su testo nei primi 2 secondi).",
+   "Grafica pulita, leggibile senza audio, sincronia perfetta tra parlato ed elementi a video."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4381,
+   "token_out": 155,
+   "usd": 0.00387,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 18:37"
+}

@@ -1,0 +1,151 @@
+{
+ "durata_s": 56.62,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Prati c'è la strada di un uomo tradito dai suoi braccia letti d'oro. È via cola di rienso, ma chi era? Nicola di Lorenzo nasce a Roma nel 1313 figlio di un oste e di una lavandaya. Diventa a notaio e passa le giornate tra le ruvine a leggere le iscrizioni antiche, sogna la grandezza di Roma. Nel 1347 sale in campideglio e governa la città come tribuno. Cacciato fu un gè travestito da Frate. Quando torna nel 1354 il popolo di Siri volta contro. Proba scappare vestito da poveraccio, ma lo riconoscono dai braccia letti dorati e lo uccidono. Nel 1911 il suo nome va alla strada principale del nuovo rione Prati, oggi una delle grandi vie dei negozi di Roma. E tu, che ricordo ai di via cola di rienso.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.5,
+    "t": "A Prati c'è la strada di un uomo tradito dai suoi braccia letti d'oro. È via cola di rienso,"
+   },
+   {
+    "da": 6.5,
+    "a": 14.1,
+    "t": "ma chi era? Nicola di Lorenzo nasce a Roma nel 1313 figlio di un oste e di una lavandaya."
+   },
+   {
+    "da": 14.1,
+    "a": 20.2,
+    "t": "Diventa a notaio e passa le giornate tra le ruvine a leggere le iscrizioni antiche, sogna la"
+   },
+   {
+    "da": 20.2,
+    "a": 28.9,
+    "t": "grandezza di Roma. Nel 1347 sale in campideglio e governa la città come tribuno. Cacciato fu"
+   },
+   {
+    "da": 28.9,
+    "a": 36.8,
+    "t": "un gè travestito da Frate. Quando torna nel 1354 il popolo di Siri volta contro. Proba scappare"
+   },
+   {
+    "da": 36.8,
+    "a": 44.4,
+    "t": "vestito da poveraccio, ma lo riconoscono dai braccia letti dorati e lo uccidono. Nel 1911 il"
+   },
+   {
+    "da": 44.4,
+    "a": 50.0,
+    "t": "suo nome va alla strada principale del nuovo rione Prati, oggi una delle grandi vie dei negozi di Roma."
+   },
+   {
+    "da": 50.0,
+    "a": 53.6,
+    "t": "E tu, che ricordo ai di via cola di rienso."
+   }
+  ],
+  "fine_voce_s": 53.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.700000762939453,
+    19.299999237060547,
+    3.5
+   ],
+   [
+    17.100000381469727,
+    23.5,
+    8.199999809265137
+   ],
+   [
+    20.299999237060547,
+    28.600000381469727,
+    16.399999618530273
+   ],
+   [
+    20.799999237060547,
+    36.599998474121094,
+    15.300000190734863
+   ],
+   [
+    14.699999809265137,
+    14.600000381469727,
+    11.800000190734863
+   ],
+   [
+    14.100000381469727,
+    19.399999618530273,
+    15.699999809265137
+   ],
+   [
+    19.799999237060547,
+    31.299999237060547,
+    17.5
+   ],
+   [
+    20.299999237060547,
+    33.0,
+    20.100000381469727
+   ],
+   [
+    16.5,
+    20.299999237060547,
+    17.100000381469727
+   ],
+   [
+    18.5,
+    26.700000762939453,
+    18.0
+   ],
+   [
+    18.200000762939453,
+    9.199999809265137,
+    11.800000190734863
+   ],
+   [
+    17.5,
+    17.799999237060547,
+    9.699999809265137
+   ],
+   [
+    15.399999618530273,
+    18.5,
+    17.799999237060547
+   ],
+   [
+    8.800000190734863,
+    19.700000762939453,
+    15.199999809265137
+   ],
+   [
+    12.600000381469727,
+    33.599998474121094,
+    7.5
+   ],
+   [
+    13.300000190734863,
+    23.299999237060547,
+    14.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la strada di un uomo tradito dai suoi braccia letti d'oro. È via col…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-prati-1"
+}

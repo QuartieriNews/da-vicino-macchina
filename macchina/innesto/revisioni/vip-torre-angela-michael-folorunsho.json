@@ -1,0 +1,83 @@
+{
+ "id": "vip-torre-angela-michael-folorunsho",
+ "rubrica": "vip-del-quartiere",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/torre-angela/vip-torre-angela-michael-folorunsho.mp4",
+ "titolo": "vip torre angela michael folorunsho",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Torrenova/Torre Angela è reale, ma la polisportiva Savio sta in un altro quartiere (Don Bosco/Cinecittà)",
+   "Diventa una rapida biografia calcistica con poca atmosfera di quartiere",
+   "Manca del tutto una domanda finale per coinvolgere chi guarda"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Chiarire il legame con Torrenova (dove viveva o giocava da bambino), dato che il Savio Calcio è in zona Don Bosco/Tuscolano e non a Torrenova",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti all'interazione (es. 'Ve lo ricordate quando giocava nei campetti di zona?')",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Definire il Savio 'la squadra del quartiere' rispetto a Torrenova/Torre Angela è impreciso: i campi storici del Savio si trovano a via Norma (Centocelle) e via Telemaco Signorini (zona Don Bosco/Cinecittà)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1101,
+   "token_out": 344,
+   "usd": 0.00212,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi non si cita il quartiere 'Torre Angela' (si dice solo Torrenova, che è una zona/stazione ma non il nome del quartiere da account).",
+   "Togli mezzo punto: la chiusura finale (48-50 s) non contiene nessuna domanda o invito a rispondere per il pubblico.",
+   "Il ritmo generale è buono e l'uso delle mappe e degli stadi funziona bene, ma ci sono troppi cartelli grafici generici su fondo verde."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a voce e a testo il nome ufficiale del quartiere 'Torre Angela' oltre al toponimo Torrenova",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48-50 s sostituire la frase di chiusura con una domanda diretta al pubblico (es. 'Te lo ricordavi agli Europei?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 10 s e 20 s sostituire le schermate grafiche di solo testo con immagini del campo del Savio o foto di repertorio autorizzate",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5835,
+   "token_out": 386,
+   "usd": 0.00582,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Definire il Savio 'la squadra del quartiere' rispetto a Torrenova/Torre Angela è impreciso: i campi storici del Savio si trovano a via Norma (Centocelle) e via Telemaco Signorini (zona Don Bosco/Cinecittà)"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Definire il Savio 'la squadra del quartiere' rispetto a Torrenova/Torre Angela è impreciso: i campi storici del Savio si trovano a via Norma (Centocelle) e via Telemaco Signorini (zona Don Bosco/Cinecittà)"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:55"
+}

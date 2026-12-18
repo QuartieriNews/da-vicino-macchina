@@ -1,0 +1,56 @@
+{
+ "id": "dipinto-qui-ostia-villini-anco-marzio",
+ "rubrica": "dipinto-qui",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-ostia-villini-anco-marzio.mp4",
+ "titolo": "dipinto qui ostia villini anco marzio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I villini di Lungomare Paolo Toscanelli / Piazza Anco Marzio sono un simbolo storico ed estremamente identitario di Ostia",
+   "Manca del tutto la parte narrativa, il contesto e l'indicazione esplicita del pittore per chiudere il gioco",
+   "Senza voce né testo a supporto il reel resta un semplice esercizio visivo, poco premiante per chi guarda"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o nella didascalia il cartellino finale con nome del villino/luogo, autore dello stile pittorico e una riga di contesto storico sull'architettura balneare dei primi del Novecento",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 847,
+   "token_out": 239,
+   "usd": 0.00153,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Composizione del quadro alla Matisse molto fluida, pulita e visivamente accattivante (+0,5).",
+   "Nessun difetto grave o lieve riscontrato: struttura, tempi, cartellino e confronto finale impeccabili."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 130,
+   "usd": 0.00276,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:27"
+}

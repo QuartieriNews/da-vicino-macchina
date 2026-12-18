@@ -1,0 +1,176 @@
+{
+ "durata_s": 53.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.5,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Quartiere Trieste, Via Cerchio, qui abita uno dei tenori più famosi del 900, Benia Mino Gigi, nato arrecanati nel 1890, figlio di un calzolio. A sete anni cantano il coro della cattedrale. Arroma studia Santa Cecilia e, visto che agli agli evi e vietato esibirsi, cantano i salotti con un obsseudonimo, minorosa. Nel 1914 debuta a Rovigo nella gioconda. Nel 1918 è alla Scala Conto Scanini. Nel 1920 conquista il Metropolitano di New York, caruso vede in lui il suo successore e Gigi resta 12 stagioni, circa 500 regite, poi il cinema con 16 film. More nel 1957 nella casa di Via Cerchio, a chi lo chiamava a caruso secondo, rispondeva di preferire un cittadio primo.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.5,
+    "t": "Quartiere Trieste, Via Cerchio, qui abita uno dei tenori più famosi del 900,"
+   },
+   {
+    "da": 6.5,
+    "a": 12.1,
+    "t": "Benia Mino Gigi, nato arrecanati nel 1890, figlio di un calzolio."
+   },
+   {
+    "da": 12.1,
+    "a": 14.8,
+    "t": "A sete anni cantano il coro della cattedrale."
+   },
+   {
+    "da": 14.8,
+    "a": 19.5,
+    "t": "Arroma studia Santa Cecilia e, visto che agli agli evi e vietato esibirsi,"
+   },
+   {
+    "da": 19.5,
+    "a": 23.2,
+    "t": "cantano i salotti con un obsseudonimo, minorosa."
+   },
+   {
+    "da": 23.2,
+    "a": 27.0,
+    "t": "Nel 1914 debuta a Rovigo nella gioconda."
+   },
+   {
+    "da": 27.0,
+    "a": 30.4,
+    "t": "Nel 1918 è alla Scala Conto Scanini."
+   },
+   {
+    "da": 30.4,
+    "a": 34.1,
+    "t": "Nel 1920 conquista il Metropolitano di New York,"
+   },
+   {
+    "da": 34.1,
+    "a": 40.2,
+    "t": "caruso vede in lui il suo successore e Gigi resta 12 stagioni, circa 500 regite,"
+   },
+   {
+    "da": 40.2,
+    "a": 42.9,
+    "t": "poi il cinema con 16 film."
+   },
+   {
+    "da": 42.9,
+    "a": 46.3,
+    "t": "More nel 1957 nella casa di Via Cerchio,"
+   },
+   {
+    "da": 46.3,
+    "a": 48.4,
+    "t": "a chi lo chiamava a caruso secondo,"
+   },
+   {
+    "da": 48.4,
+    "a": 50.9,
+    "t": "rispondeva di preferire un cittadio primo."
+   }
+  ],
+  "fine_voce_s": 50.9,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    33.099998474121094,
+    32.29999923706055,
+    35.5
+   ],
+   [
+    32.5,
+    31.100000381469727,
+    39.5
+   ],
+   [
+    24.0,
+    19.399999618530273,
+    18.600000381469727
+   ],
+   [
+    19.200000762939453,
+    15.699999809265137,
+    19.799999237060547
+   ],
+   [
+    17.799999237060547,
+    15.5,
+    17.799999237060547
+   ],
+   [
+    25.399999618530273,
+    18.799999237060547,
+    32.400001525878906
+   ],
+   [
+    5.900000095367432,
+    14.0,
+    6.400000095367432
+   ],
+   [
+    5.900000095367432,
+    7.400000095367432,
+    7.900000095367432
+   ],
+   [
+    8.0,
+    42.79999923706055,
+    24.600000381469727
+   ],
+   [
+    30.0,
+    33.900001525878906,
+    25.100000381469727
+   ],
+   [
+    5.800000190734863,
+    11.399999618530273,
+    3.0
+   ],
+   [
+    6.599999904632568,
+    13.699999809265137,
+    10.399999618530273
+   ],
+   [
+    5.900000095367432,
+    10.800000190734863,
+    6.0
+   ],
+   [
+    20.5,
+    29.799999237060547,
+    25.399999618530273
+   ],
+   [
+    6.0,
+    16.799999237060547,
+    9.800000190734863
+   ],
+   [
+    7.5,
+    28.700000762939453,
+    7.599999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "vip-trieste-beniamino-gigli"
+}

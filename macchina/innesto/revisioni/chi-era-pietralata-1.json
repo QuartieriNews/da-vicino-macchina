@@ -1,0 +1,77 @@
+{
+ "id": "chi-era-pietralata-1",
+ "rubrica": "chi-era",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-04-pietralata/Chi era - Pietralata 1 - Via Galla Placidia.mp4",
+ "titolo": "Pietralata 1 - Via Galla Placidia",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è solo toponomastico: Galla Placidia è una figura storica nota, ma non ha alcun legame reale con Casal Bruciato oltre al nome della strada.",
+   "Il racconto della vita è una sintesi biografica classica da sussidiario, priva di un aneddoto davvero inedito o sorprendente per chi abita lì.",
+   "La domanda finale è generica e serve solo a fare interazione, senza stimolare un vero ricordo o un'osservazione sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere all'inizio o alla fine un dettaglio visibile oggi nella via (un incrocio noto, la fermata, o una particolarità della strada) per ancorare il personaggio al quartiere reale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda finale con una più mirata sul quartiere, ad esempio chiedendo agli abitanti se conoscevano la storia della principessa o quale punto di via Galla Placidia frequentano di più.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il re visigoto che la sposa non è Alarico ma Ataulfo (nel testo 'un'fola' per trascrizione errata, ma è bene verificare che nel parlato il nome sia chiaro e corretto)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1036,
+   "token_out": 385,
+   "usd": 0.00222,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-0.5 per immagine ripetuta: la stessa medaglia di Galla Placidia appare identica a 10-15 s e di nuovo a 36-41 s.",
+   "-0.5 per scarsa valorizzazione dello schermo: diverse illustrazioni sono piccoli riquadri centrali con troppo sfondo vuoto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 36 s sostituire il medaglione ripetuto con un'altra opera (ad esempio un mosaico ravennate o una moneta diversa) per variare le immagini",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 23 s, 26 s e 31 s ingrandire le illustrazioni o usare un'inquadratura più immersiva per evitare che sembrino figurine su sfondo vuoto",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5897,
+   "token_out": 295,
+   "usd": 0.00553,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il re visigoto che la sposa non è Alarico ma Ataulfo (nel testo 'un'fola' per trascrizione errata, ma è bene verificare che nel parlato il nome sia chiaro e corretto)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "fatto da verificare: Il re visigoto che la sposa non è Alarico ma Ataulfo (nel testo 'un'fola' per trascrizione errata, ma è bene verificare che nel parlato il nome sia chiaro e corretto)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:05"
+}

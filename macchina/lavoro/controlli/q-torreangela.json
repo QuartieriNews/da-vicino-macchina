@@ -1,0 +1,52 @@
+{
+ "durata_s": 48.68,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": 0.0,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Torre Angela 2014 chi abita qui lo sa di sicuro ed ecco a voi il quizzone di Torre Angela gira la ruota tema di oggi strade 9 novembre 2014 a Torre Angela arriva una novità attesa d'anni quale il tram il trenino roma pantano o la metro c 5 secondi la metro c quel giorno apre la prima tratta da pantano a parco di centocelle raddoppio dove arriva oggi la metro c all'altro capoligna rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.4,
+    "t": "Torre Angela 2014 chi abita qui lo sa di sicuro ed ecco a voi il quizzone di"
+   },
+   {
+    "da": 7.4,
+    "a": 17.9,
+    "t": "Torre Angela gira la ruota tema di oggi strade 9 novembre 2014 a Torre Angela"
+   },
+   {
+    "da": 17.9,
+    "a": 25.1,
+    "t": "arriva una novità attesa d'anni quale il tram il trenino roma pantano o la metro"
+   },
+   {
+    "da": 25.1,
+    "a": 37.1,
+    "t": "c 5 secondi la metro c quel giorno apre la prima tratta da pantano a parco di"
+   },
+   {
+    "da": 37.1,
+    "a": 42.4,
+    "t": "centocelle raddoppio dove arriva oggi la metro c all'altro capoligna"
+   },
+   {
+    "da": 42.4,
+    "a": 45.9,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 45.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 6.2,
+ "avvisi": [
+  "picco audio 0.0 dBFS: abbassare il volume (limite -1 dBFS)"
+ ]
+}

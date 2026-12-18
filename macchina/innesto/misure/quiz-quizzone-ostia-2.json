@@ -1,0 +1,138 @@
+{
+ "durata_s": 54.59,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Ostia 1923. Vediamo chi conosce la storia di Ostia. E' ecco a voi il qui zone di Ostia. Gira la ruota. Tema di oggi parole. Nel 1923 la nuova burgata sul mare cambia nome per non confondersi con l'antica Ostia. Quale sceglie. Marina di Roma, Ostia, mare o porto di Roma. Cinque secondi. Ostia, mare! Vino ad allora si chiamava Ostia Nuova. E da 1933 la chiameranno anche l'Ido di Roma. Raddopi il nome Ostia in latino. Che cosa vuol dire? Respondini e commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.7,
+    "t": "Ostia 1923. Vediamo chi conosce la storia di Ostia. E' ecco a voi il qui zone di Ostia."
+   },
+   {
+    "da": 9.7,
+    "a": 23.0,
+    "t": "Gira la ruota. Tema di oggi parole. Nel 1923 la nuova burgata sul mare cambia nome per non confondersi con l'antica Ostia. Quale"
+   },
+   {
+    "da": 23.0,
+    "a": 38.1,
+    "t": "sceglie. Marina di Roma, Ostia, mare o porto di Roma. Cinque secondi. Ostia, mare! Vino ad allora si chiamava Ostia"
+   },
+   {
+    "da": 38.1,
+    "a": 48.0,
+    "t": "Nuova. E da 1933 la chiameranno anche l'Ido di Roma. Raddopi il nome Ostia in latino. Che cosa vuol dire?"
+   },
+   {
+    "da": 48.0,
+    "a": 50.0,
+    "t": "Respondini e commenti."
+   }
+  ],
+  "fine_voce_s": 50.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 7.7,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.800000190734863,
+    19.799999237060547,
+    8.600000381469727
+   ],
+   [
+    9.699999809265137,
+    29.5,
+    11.0
+   ],
+   [
+    7.099999904632568,
+    29.799999237060547,
+    3.700000047683716
+   ],
+   [
+    9.899999618530273,
+    19.0,
+    1.2999999523162842
+   ],
+   [
+    10.600000381469727,
+    18.299999237060547,
+    8.600000381469727
+   ],
+   [
+    29.0,
+    8.300000190734863,
+    1.100000023841858
+   ],
+   [
+    29.100000381469727,
+    8.600000381469727,
+    1.100000023841858
+   ],
+   [
+    29.100000381469727,
+    19.0,
+    0.800000011920929
+   ],
+   [
+    29.0,
+    25.0,
+    3.299999952316284
+   ],
+   [
+    28.700000762939453,
+    25.100000381469727,
+    5.400000095367432
+   ],
+   [
+    13.199999809265137,
+    14.100000381469727,
+    3.799999952316284
+   ],
+   [
+    14.100000381469727,
+    23.299999237060547,
+    7.5
+   ],
+   [
+    14.300000190734863,
+    23.200000762939453,
+    7.400000095367432
+   ],
+   [
+    24.899999618530273,
+    25.5,
+    7.099999904632568
+   ],
+   [
+    25.299999237060547,
+    28.399999618530273,
+    16.899999618530273
+   ],
+   [
+    10.100000381469727,
+    15.600000381469727,
+    9.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-ostia-2"
+}

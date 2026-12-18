@@ -1,0 +1,92 @@
+{
+ "slug": "montesacro_7",
+ "durata": 56.63,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 5.74,
+   "durata": 5.74,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 5.74,
+   "a": 10.1,
+   "durata": 4.36,
+   "immagine": "montesacro_7.png"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 10.1,
+   "a": 16.22,
+   "durata": 6.12,
+   "immagine": "ed4ee5a7ab.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 16.22,
+   "a": 18.62,
+   "durata": 2.4,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 18.62,
+   "a": 22.38,
+   "durata": 3.76,
+   "immagine": "1629c5599e.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 22.38,
+   "a": 29.1,
+   "durata": 6.72,
+   "immagine": "3a4e9864c4.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 29.1,
+   "a": 32.32,
+   "durata": 3.22,
+   "immagine": "ba18caf719.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 32.32,
+   "a": 37.64,
+   "durata": 5.32,
+   "immagine": "3a4e9864c4.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 37.64,
+   "a": 40.68,
+   "durata": 3.04,
+   "immagine": "ba18caf719.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 40.68,
+   "a": 47.28,
+   "durata": 6.6,
+   "immagine": "1629c5599e.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 47.28,
+   "a": 49.94,
+   "durata": 2.66,
+   "immagine": "ed4ee5a7ab.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 49.94,
+   "a": 54.43,
+   "durata": 4.49,
+   "immagine": ""
+  }
+ ],
+ "problemi": []
+}

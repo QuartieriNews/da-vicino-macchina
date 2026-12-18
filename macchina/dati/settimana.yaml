@@ -1,0 +1,34 @@
+# Settimana tipo di ogni account e regole del calendario.
+# Settimana: decisa da Riccardo il 22 novembre (proposta del 20 novembre con VIP e Il weekend scambiati).
+# Alternanza e distanza: decise da Riccardo il 21 novembre 2026 (20:29 e 21:05).
+
+giorni:
+  lunedì: il-quizzone
+  martedì: chi-era
+  mercoledì: dipinto-qui
+  giovedì: il-weekend
+  venerdì: vip-del-quartiere
+  sabato: una-e-falsa
+  domenica: scritto-qui
+
+# Ogni rubrica alterna: una settimana il reel, quella dopo il carosello.
+# Le rubriche partono sfasate (lunedì reel, martedì carosello, mercoledì reel…),
+# così ogni settimana un account ha circa metà reel e metà caroselli.
+alternanza: settimanale
+epoca: 2026-11-30            # lunedì da cui si contano le settimane
+
+# Reel e carosello della stessa storia: mai a meno di 35 giorni (Riccardo, 21 novembre 21:05).
+distanza_storia_giorni: 35
+
+# Quando la rubrica del giorno non ha scorta per l'account: prima i quiz,
+# poi la rubrica con più scorta per quell'account. Mai la stessa rubrica due giorni di fila.
+riserva: [il-quizzone, una-e-falsa]
+
+# Scorta minima per account, in giorni coperti da contenuti confermati.
+scorta_minima_giorni: 14
+
+orari:
+  da: "18:00"
+  a: "19:30"
+  minuti_tra_account: 5      # almeno
+  facebook_dopo: [10, 20]    # minuti dopo Instagram

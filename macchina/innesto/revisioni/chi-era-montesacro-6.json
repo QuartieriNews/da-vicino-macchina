@@ -1,0 +1,63 @@
+{
+ "id": "chi-era-montesacro-6",
+ "rubrica": "chi-era",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-03-montesacro/Chi era - Montesacro 6 - Piazza Sempione.mp4",
+ "titolo": "Montesacro 6 - Piazza Sempione",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Montesacro è solo il nome della piazza: tutto il contenuto riguarda Napoleone e la Svizzera.",
+   "Non c'è una persona (è una rubrica 'Chi era?' applicata a un passo montano/strada).",
+   "La domanda finale ('la traversi di corsa?') è debole e generica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere perché proprio a Montesacro (Città Giardino) fu dato questo nome (il piano viario legato alla toponomastica geografica/alpina) o legarlo alla storia della piazza stessa",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Migliorare la domanda finale legandola alla vita vissuta della piazza e al suo ruolo di cuore del quartiere",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1062,
+   "token_out": 279,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata con ottimo aggancio, mappa, targa e chiusura con domanda scritta e detta.",
+   "Ritmo e alternanza delle immagini ben dosati, senza fermi immagine eccessivi.",
+   "Nessun difetto grave o lieve rilevato nel montaggio e nella resa visiva."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6987,
+   "token_out": 139,
+   "usd": 0.00576,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:01"
+}

@@ -1,0 +1,198 @@
+{
+ "durata_s": 63.08,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Monte Sacro c'è una via che non porta il nome di una persona, il pur è qui hanno trovato una donna vissuta molto prima di Roma, è via di sacco pastore. Ma chiera, sacco pastore è il nome di una località lungo la mienne. Nel 1929, in una cava di gaya, gli operai trovano un crani umano. Lo portano all'antropologo Giuseppe Sergi. È un neander tall, nel 1935 nella stessa cava, ne trovano un secondo, a soli tre metri di profondità. Insieme ai crani escono ossa di elefanti dalle zanne dritte, di popotami, di rinoceronti, qui allora c'era un'altra natura. Sulu nel 1941 si capisce che il primo cranio era di una giovane donna. Oggi quella località è englubata nel quartieri di Monte Sacro. L'ungola momentana. E tu? Sapidi che qui vivevano gli elefanti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.8,
+    "t": "A Monte Sacro c'è una via che non porta il nome di una persona,"
+   },
+   {
+    "da": 4.8,
+    "a": 9.0,
+    "t": "il pur è qui hanno trovato una donna vissuta molto prima di Roma,"
+   },
+   {
+    "da": 9.0,
+    "a": 11.6,
+    "t": "è via di sacco pastore."
+   },
+   {
+    "da": 11.6,
+    "a": 16.8,
+    "t": "Ma chiera, sacco pastore è il nome di una località lungo la mienne."
+   },
+   {
+    "da": 16.8,
+    "a": 20.4,
+    "t": "Nel 1929, in una cava di gaya,"
+   },
+   {
+    "da": 20.4,
+    "a": 23.0,
+    "t": "gli operai trovano un crani umano."
+   },
+   {
+    "da": 23.0,
+    "a": 26.0,
+    "t": "Lo portano all'antropologo Giuseppe Sergi."
+   },
+   {
+    "da": 26.0,
+    "a": 31.0,
+    "t": "È un neander tall, nel 1935 nella stessa cava,"
+   },
+   {
+    "da": 31.0,
+    "a": 35.0,
+    "t": "ne trovano un secondo, a soli tre metri di profondità."
+   },
+   {
+    "da": 35.0,
+    "a": 39.5,
+    "t": "Insieme ai crani escono ossa di elefanti dalle zanne dritte,"
+   },
+   {
+    "da": 39.5,
+    "a": 42.5,
+    "t": "di popotami, di rinoceronti,"
+   },
+   {
+    "da": 42.5,
+    "a": 45.0,
+    "t": "qui allora c'era un'altra natura."
+   },
+   {
+    "da": 45.0,
+    "a": 51.0,
+    "t": "Sulu nel 1941 si capisce che il primo cranio era di una giovane donna."
+   },
+   {
+    "da": 51.0,
+    "a": 55.0,
+    "t": "Oggi quella località è englubata nel quartieri di Monte Sacro."
+   },
+   {
+    "da": 55.0,
+    "a": 57.0,
+    "t": "L'ungola momentana."
+   },
+   {
+    "da": 57.0,
+    "a": 58.0,
+    "t": "E tu?"
+   },
+   {
+    "da": 58.0,
+    "a": 60.0,
+    "t": "Sapidi che qui vivevano gli elefanti."
+   }
+  ],
+  "fine_voce_s": 60.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.299999237060547,
+    21.799999237060547,
+    4.0
+   ],
+   [
+    13.300000190734863,
+    16.0,
+    7.5
+   ],
+   [
+    20.399999618530273,
+    24.299999237060547,
+    12.199999809265137
+   ],
+   [
+    17.600000381469727,
+    25.799999237060547,
+    17.5
+   ],
+   [
+    20.100000381469727,
+    30.100000381469727,
+    18.200000762939453
+   ],
+   [
+    19.0,
+    21.399999618530273,
+    23.299999237060547
+   ],
+   [
+    16.100000381469727,
+    20.700000762939453,
+    16.399999618530273
+   ],
+   [
+    14.0,
+    15.300000190734863,
+    11.899999618530273
+   ],
+   [
+    14.399999618530273,
+    21.700000762939453,
+    12.0
+   ],
+   [
+    24.5,
+    19.399999618530273,
+    14.0
+   ],
+   [
+    18.600000381469727,
+    27.899999618530273,
+    11.399999618530273
+   ],
+   [
+    5.800000190734863,
+    23.600000381469727,
+    14.300000190734863
+   ],
+   [
+    12.300000190734863,
+    21.0,
+    14.5
+   ],
+   [
+    14.199999809265137,
+    21.700000762939453,
+    14.899999618530273
+   ],
+   [
+    12.600000381469727,
+    16.399999618530273,
+    9.699999809265137
+   ],
+   [
+    17.700000762939453,
+    31.799999237060547,
+    18.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-montesacro-3"
+}

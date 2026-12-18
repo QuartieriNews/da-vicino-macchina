@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-monteverde-porta-san-pancrazio",
+ "rubrica": "dipinto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-monteverde-porta-san-pancrazio.mp4",
+ "titolo": "dipinto qui monteverde porta san pancrazio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Porta San Pancrazio è un simbolo perfetto e riconoscibile per chi vive a Monteverde Vecchio e al Gianicolo.",
+   "Mancano il testo a schermo, la didascalia e l'indicazione del pittore per valutare l'effetto sorpresa del quadro.",
+   "Il format visivo funziona come gioco per i residenti, ma senza dettagli o aneddoti rimane solo un indovinello grafico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o in didascalia un dettaglio storico locale (come la difesa del 1849 o la ricostruzione di Vespignani) per dare una ricompensa oltre all'indovinello",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Verificare che il cartellino finale indichi chiaramente Porta San Pancrazio e l'autore scelto nello stile pittorico",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 843,
+   "token_out": 297,
+   "usd": 0.00175,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura e tempistiche perfette rispetto al format della rubrica.",
+   "Composizione progressiva del disegno leonardesco molto pulita e suggestiva (+0,5).",
+   "Cartellino museale chiaro, transizione finale con confronto dal vero impeccabile."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 132,
+   "usd": 0.00276,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:26"
+}

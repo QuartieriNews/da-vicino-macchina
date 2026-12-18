@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-prati-4",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-01-prati/Chi era - Prati 4 - Piazza Cavour.mp4",
+ "titolo": "Prati 4 - Piazza Cavour",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "È una sintesi biografica da sussidiario senza aneddoti sorprendenti o poco noti.",
+   "Il legame con Prati si riduce al fatto che c'è la statua nella piazza omonima.",
+   "La domanda finale è generica e non stimola curiosità sul personaggio o sul quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il riassunto scolastico con un aneddoto curioso sulla costruzione o l'inaugurazione della statua in piazza Cavour e le polemiche con il Vaticano",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la domanda finale legandola a un dettaglio visibile della statua o a una curiosità della piazza",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1038,
+   "token_out": 267,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per la regola dei nomi infranta (apertura con solo 'Prati' invece di 'quartiere Prati').",
+   "Tolto mezzo punto per la struttura a biografia cronologica con date a pieno schermo invece del singolo episodio con sorpresa richiesto dalla rubrica.",
+   "Il ritmo è corretto e l'uso di mappa e targa è ben integrato."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la prima scritta e la voce dicono solo «Prati»: cambiare in «quartiere Prati» come da regola dei nomi per questo account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:25 e 00:41 sostituire i cartelloni con solo testo delle date («25 marzo 1861», «6 giugno 1861») con immagini storiche o documenti d'archivio pertinenti.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 7259,
+   "token_out": 316,
+   "usd": 0.00663,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:08"
+}

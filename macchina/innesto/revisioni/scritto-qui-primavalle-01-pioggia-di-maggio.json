@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-primavalle-01-pioggia-di-maggio",
+ "rubrica": "scritto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-primavalle-01-pioggia-di-maggio-1080p.mp4",
+ "titolo": "scritto qui primavalle 01 pioggia di maggio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La trama del racconto di Moravia incuriosisce e crea una buona suspense narrativa.",
+   "La localizzazione è troppo generica: 'un'osteria in cima alla salita a Monte Mario' non è un luogo preciso e riconoscibile per chi vive nel quartiere.",
+   "La promessa della rubrica (riconoscere il posto) non viene del tutto mantenuta mancando un riferimento puntuale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio quale salita o punto di Monte Mario viene descritto nel racconto di Moravia, così chi guarda può visualizzare il posto esatto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Spiegare brevemente cosa vede il protagonista nel fango prima di chiudere, per dare una minima ricompensa narrativa a chi ascolta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1005,
+   "token_out": 279,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Parto da 8. L'aggancio menziona sia Monte Mario che Primavalle entro i primi 2 secondi, rispettando la rubrica.",
+   "Narrazione coinvolgente con ritmo visivo e sonoro ben calibrato, immagini pertinenti con effetti pioggia e transizioni curate.",
+   "Nessun difetto grave o lieve rilevato: voto finale 8."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4691,
+   "token_out": 151,
+   "usd": 0.00408,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:28"
+}

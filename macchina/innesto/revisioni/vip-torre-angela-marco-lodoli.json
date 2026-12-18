@@ -1,0 +1,83 @@
+{
+ "id": "vip-torre-angela-marco-lodoli",
+ "rubrica": "vip-del-quartiere",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/torre-angela/vip-torre-angela-marco-lodoli.mp4",
+ "titolo": "vip torre angela marco lodoli",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale della rubrica: Lodoli ci ha solo lavorato come insegnante, non è nato, cresciuto o vissuto qui",
+   "Manca del tutto la domanda finale che inviti chi guarda a interagire",
+   "L'aneddoto iniziale è bello ma non basta a rendere il soggetto conforme ai criteri dei VIP di quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare soggetto: per la rubrica 'I VIP del quartiere' la persona deve essere nata, cresciuta o aver vissuto nel territorio, non solo averci lavorato",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti gli utenti a commentare (es. chiedendo se qualcuno è stato suo studente o conosce i suoi libri)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Marco Lodoli ha insegnato principalmente all'IISS Giovanni Falcone a Torre Angela/Borghesiana, ma la denominazione 'Pertini Falcone' fa riferimento alla recente fusione: verificare l'esatta sede storica in cui si è svolto l'aneddoto"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1079,
+   "token_out": 343,
+   "usd": 0.0021,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Manca del tutto il nome del quartiere nei primi 2 secondi a voce: si toglie 1 punto grave.",
+   "Troppi cartelli di solo testo e grafica senza mostrare i luoghi reali della storia: si toglie mezzo punto lieve.",
+   "Manca completamente la domanda finale di chiusura prevista dalla rubrica: si toglie mezzo punto lieve."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s citare a voce Torre Angela nell'aggancio iniziale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51 s aggiungere una domanda finale detta e scritta rivolta al pubblico",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 23-27 s e 32-35 s sostituire le animazioni grafiche e i testi con foto reali della scuola o del quartiere",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5936,
+   "token_out": 314,
+   "usd": 0.00563,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Marco Lodoli ha insegnato principalmente all'IISS Giovanni Falcone a Torre Angela/Borghesiana, ma la denominazione 'Pertini Falcone' fa riferimento alla recente fusione: verificare l'esatta sede storica in cui si è svolto l'aneddoto"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:55"
+}

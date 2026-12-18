@@ -1,0 +1,82 @@
+{
+ "id": "vip-pietralata-giancarlo-fisichella",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-giancarlo-fisichella.mp4",
+ "titolo": "vip pietralata giancarlo fisichella",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio è forte e molto noto, ma il racconto è sbilanciato sulla sua carriera sportiva anziché sulla vita a Pietralata.",
+   "Il legame con il quartiere è citato solo di passaggio (l'officina del padre), senza indicare una via o un luogo preciso.",
+   "Manca completamente una domanda finale di ingaggio rivolta a chi abita nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare dove si trovava esattamente l'officina del padre o dove viveva la famiglia a Pietralata (es. via o zona precisa).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere alla fine una domanda che inviti all'interazione (es. 'Lo sapevate che Fisico è cresciuto qui? Qualcuno si ricorda la carrozzeria del padre?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Accorciare l'elenco delle statistiche sportive per dare più spazio a un aneddoto legato agli inizi nel quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1110,
+   "token_out": 351,
+   "usd": 0.00215,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi la voce non cita il quartiere Pietralata (appare solo nel titolo a schermo, ma la voce parla di Interlagos).",
+   "Togli mezzo punto: cartello di solo testo troppo lungo tra 38 s e 46 s (oltre 8 secondi di schermata grafica con numeri).",
+   "Togli mezzo punto: manca del tutto la chiusura con una domanda o invito a rispondere, il video si interrompe con i dati storici."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 inserire la citazione di Pietralata anche a voce nell'aggancio, collegando subito il quartiere alla Formula 1.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:39 spezzare la schermata grafica con i numeri inserendo foto o filmati delle monoposto guidate da Fisichella, per evitare oltre 8 secondi di grafica statica.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 00:50 inserire la domanda finale sia a voce sia a schermo (ad es. 'Vi ricordavate la sua vittoria a Interlagos?') per rispettare la struttura della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5938,
+   "token_out": 398,
+   "usd": 0.00595,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:47"
+}

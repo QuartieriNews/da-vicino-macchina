@@ -1,0 +1,54 @@
+{
+ "id": "chi-era-garbatella-4",
+ "rubrica": "chi-era",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-08-garbatella/Chi era - Garbatella 4 - Largo Alvaro Amici.mp4",
+ "titolo": "Garbatella 4 - Largo Alvaro Amici",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con Garbatella è fortissimo e identitario: infanzia, Palladium e toponomastica locale.",
+   "L'episodio del milione di copie senza disco d'oro per via dei testi è una curiosità perfetta e sorprendente.",
+   "La chiusura e la trascrizione finale sono un po' confuse, ma il contenuto centrale funziona bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riformulare la domanda finale collegandola meglio al luogo (es. 'Conoscevi questo largo o quale suo stornello ti viene subito in mente passando da qui?')",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1047,
+   "token_out": 218,
+   "usd": 0.0016,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro nei primi 2 secondi con quartiere e testo ben posizionato.",
+   "La targa con mappa e l'aneddoto del disco d'oro negato funzionano bene e rispettano la struttura.",
+   "Nessun difetto grave riscontrato: montaggio fluido, ritmo buono e chiusura corretta con domanda."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6535,
+   "token_out": 150,
+   "usd": 0.00546,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:57"
+}

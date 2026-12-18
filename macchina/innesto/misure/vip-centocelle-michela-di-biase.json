@@ -1,0 +1,178 @@
+{
+ "durata_s": 50.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Profondamente in giusto, così Michela Di Biasi definisce il sopranno melle di Francescini, d'annome del marito. Per lei è il flutto di una cultura che racconta le donne attraverso l'uomo che hanno accanto e non attraverso il loro lavoro. Il suo cominci a qui, nata è cresciuta la Lessandrino, si diploma al dicio classico benedetto da Norcia, a centocelle. Nel 2006, a 26 anni, è letta nel consiglio del suo municipio e si occupa di politiche Giovanni Leal e pari opportunità. Nel 2013 entra in campi d'oglio, dove per siede la Commissione Cultura. Nel 2016, guida il gruppo del Partito Democratico. Nel 2018, è letta in Regione Lazio. Porta il suo nome la prima legge regionale sulle lauree e STEM, contro gli stereotipiti genere. Ita 2022, siede alla camera.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 5.7,
+    "t": "Profondamente in giusto, così Michela Di Biasi definisce il sopranno melle di Francescini,"
+   },
+   {
+    "da": 5.7,
+    "a": 6.7,
+    "t": "d'annome del marito."
+   },
+   {
+    "da": 6.7,
+    "a": 11.3,
+    "t": "Per lei è il flutto di una cultura che racconta le donne attraverso l'uomo che hanno accanto"
+   },
+   {
+    "da": 11.3,
+    "a": 13.1,
+    "t": "e non attraverso il loro lavoro."
+   },
+   {
+    "da": 13.1,
+    "a": 18.0,
+    "t": "Il suo cominci a qui, nata è cresciuta la Lessandrino, si diploma al dicio classico benedetto"
+   },
+   {
+    "da": 18.0,
+    "a": 20.0,
+    "t": "da Norcia, a centocelle."
+   },
+   {
+    "da": 20.0,
+    "a": 25.8,
+    "t": "Nel 2006, a 26 anni, è letta nel consiglio del suo municipio e si occupa di politiche"
+   },
+   {
+    "da": 25.8,
+    "a": 27.8,
+    "t": "Giovanni Leal e pari opportunità."
+   },
+   {
+    "da": 27.8,
+    "a": 31.8,
+    "t": "Nel 2013 entra in campi d'oglio, dove per siede la Commissione Cultura."
+   },
+   {
+    "da": 31.8,
+    "a": 34.8,
+    "t": "Nel 2016, guida il gruppo del Partito Democratico."
+   },
+   {
+    "da": 34.8,
+    "a": 37.8,
+    "t": "Nel 2018, è letta in Regione Lazio."
+   },
+   {
+    "da": 37.8,
+    "a": 43.8,
+    "t": "Porta il suo nome la prima legge regionale sulle lauree e STEM, contro gli stereotipiti genere."
+   },
+   {
+    "da": 43.8,
+    "a": 45.8,
+    "t": "Ita 2022, siede alla camera."
+   }
+  ],
+  "fine_voce_s": 45.8,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.199999809265137,
+    16.200000762939453,
+    12.5
+   ],
+   [
+    23.100000381469727,
+    16.100000381469727,
+    12.600000381469727
+   ],
+   [
+    5.099999904632568,
+    11.699999809265137,
+    10.800000190734863
+   ],
+   [
+    5.199999809265137,
+    17.399999618530273,
+    11.600000381469727
+   ],
+   [
+    17.100000381469727,
+    14.800000190734863,
+    21.399999618530273
+   ],
+   [
+    26.899999618530273,
+    21.399999618530273,
+    25.5
+   ],
+   [
+    5.199999809265137,
+    10.899999618530273,
+    10.800000190734863
+   ],
+   [
+    4.900000095367432,
+    10.5,
+    5.800000190734863
+   ],
+   [
+    5.099999904632568,
+    29.600000381469727,
+    14.5
+   ],
+   [
+    14.199999809265137,
+    16.899999618530273,
+    29.600000381469727
+   ],
+   [
+    13.100000381469727,
+    15.699999809265137,
+    30.100000381469727
+   ],
+   [
+    5.099999904632568,
+    12.0,
+    11.699999809265137
+   ],
+   [
+    5.0,
+    11.800000190734863,
+    10.199999809265137
+   ],
+   [
+    5.099999904632568,
+    24.399999618530273,
+    9.100000381469727
+   ],
+   [
+    8.800000190734863,
+    23.200000762939453,
+    22.700000762939453
+   ],
+   [
+    6.400000095367432,
+    24.600000381469727,
+    6.599999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-centocelle-michela-di-biase"
+}

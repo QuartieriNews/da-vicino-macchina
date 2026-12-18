@@ -1,0 +1,153 @@
+{
+ "durata_s": 54.06,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "100 scelle, anni 30, in una famiglia arrivata dalle marque cresce un ragazzo figlio di un maestro muratore a 14 anni per den padre, lascia la scuola e fa il garrzone. Una zia gli regala una macchina fotografica e l'u fotografa il quartiere, i vicini, gli amici, è tazio secchiaroli, classe 1925. Dopo la guerra fa il fotografo ambulante, poi impara in mestiere dato il Foporri Pastorell, il padre del fotogiornalismo italiano. nel 1958 è il primo a raccontare le notti di viave neto con la fotografia da salto, i divi ripresi anche contro la loro volontà. Fellini assulta le sue storie e sudirui crea un personaggio della dolce vita, paparrazzo. Da allora, i fotografi come lui si chiamano così.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 7.0,
+    "t": "100 scelle, anni 30, in una famiglia arrivata dalle marque cresce un ragazzo figlio di un maestro muratore"
+   },
+   {
+    "da": 7.0,
+    "a": 11.4,
+    "t": "a 14 anni per den padre, lascia la scuola e fa il garrzone."
+   },
+   {
+    "da": 11.4,
+    "a": 18.0,
+    "t": "Una zia gli regala una macchina fotografica e l'u fotografa il quartiere, i vicini, gli amici,"
+   },
+   {
+    "da": 18.0,
+    "a": 26.1,
+    "t": "è tazio secchiaroli, classe 1925. Dopo la guerra fa il fotografo ambulante, poi impara in mestiere"
+   },
+   {
+    "da": 26.1,
+    "a": 30.2,
+    "t": "dato il Foporri Pastorell, il padre del fotogiornalismo italiano."
+   },
+   {
+    "da": 30.2,
+    "a": 37.4,
+    "t": "nel 1958 è il primo a raccontare le notti di viave neto con la fotografia da salto, i"
+   },
+   {
+    "da": 37.4,
+    "a": 43.8,
+    "t": "divi ripresi anche contro la loro volontà. Fellini assulta le sue storie e sudirui crea un"
+   },
+   {
+    "da": 43.8,
+    "a": 49.6,
+    "t": "personaggio della dolce vita, paparrazzo. Da allora, i fotografi come lui si chiamano così."
+   }
+  ],
+  "fine_voce_s": 49.6,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.700000762939453,
+    42.29999923706055,
+    41.20000076293945
+   ],
+   [
+    4.400000095367432,
+    10.300000190734863,
+    11.699999809265137
+   ],
+   [
+    4.699999809265137,
+    7.5,
+    9.100000381469727
+   ],
+   [
+    18.600000381469727,
+    22.600000381469727,
+    20.0
+   ],
+   [
+    15.600000381469727,
+    18.299999237060547,
+    19.5
+   ],
+   [
+    33.0,
+    16.700000762939453,
+    17.799999237060547
+   ],
+   [
+    27.399999618530273,
+    20.299999237060547,
+    21.399999618530273
+   ],
+   [
+    4.199999809265137,
+    10.0,
+    10.5
+   ],
+   [
+    4.400000095367432,
+    21.799999237060547,
+    8.300000190734863
+   ],
+   [
+    17.0,
+    34.79999923706055,
+    15.699999809265137
+   ],
+   [
+    16.100000381469727,
+    31.100000381469727,
+    20.899999618530273
+   ],
+   [
+    5.0,
+    20.299999237060547,
+    5.0
+   ],
+   [
+    25.299999237060547,
+    31.299999237060547,
+    27.5
+   ],
+   [
+    25.799999237060547,
+    31.200000762939453,
+    27.899999618530273
+   ],
+   [
+    4.300000190734863,
+    11.300000190734863,
+    10.300000190734863
+   ],
+   [
+    6.400000095367432,
+    24.600000381469727,
+    6.599999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-centocelle-tazio-secchiaroli"
+}

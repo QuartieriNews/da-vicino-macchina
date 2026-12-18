@@ -1,0 +1,99 @@
+{
+ "slug": "torreangela_3",
+ "durata": 60.44,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 4.88,
+   "durata": 4.88,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 4.88,
+   "a": 11.4,
+   "durata": 6.52,
+   "immagine": "torreangela_3.png"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 11.4,
+   "a": 18.68,
+   "durata": 7.28,
+   "immagine": "vip-tor-bella-monaca-04.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 18.68,
+   "a": 21.24,
+   "durata": 2.56,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 21.24,
+   "a": 25.08,
+   "durata": 3.84,
+   "immagine": "vip-tor-bella-monaca-03.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 25.08,
+   "a": 31.62,
+   "durata": 6.54,
+   "immagine": "chi-era-torreangela-exterieur-van-de-basiliek-van-santa-maria-maggiore-met-links.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 31.62,
+   "a": 34.1,
+   "durata": 2.48,
+   "immagine": ""
+  },
+  {
+   "scena": "DateScene",
+   "da": 34.1,
+   "a": 36.18,
+   "durata": 2.08,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 36.18,
+   "a": 43.56,
+   "durata": 7.38,
+   "immagine": "chi-era-torreangela-rita-da-cascia-in-volo-verso-l-assoluto-illustrazione-di-g-g.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 43.56,
+   "a": 47.46,
+   "durata": 3.9,
+   "immagine": "chi-era-torreangela-santa-rita-da-cascia-alle-vergini-cupola.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 47.46,
+   "a": 50.04,
+   "durata": 2.58,
+   "immagine": "torreangela_3_torrenova.png"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 50.04,
+   "a": 53.16,
+   "durata": 3.12,
+   "immagine": "vip-tor-bella-monaca-02.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 53.16,
+   "a": 58.24,
+   "durata": 5.08,
+   "immagine": ""
+  }
+ ],
+ "problemi": []
+}

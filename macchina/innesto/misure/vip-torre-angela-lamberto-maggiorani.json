@@ -1,0 +1,161 @@
+{
+ "durata_s": 55.23,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.8,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Torre Gaia, 1939. Qui apre un reparto della breda e accanto sorge il villaggio breda, per le famiglie degli operai. Ci vive un tornitore, l'amberto maggiorani. Nel 1948 porta il figlio a un provino per ladri di biciclette. L'attitorio desica guarda lui. Occhi pieni di spavento e buoli, dirà. Purti averlo desicarin un ciaisoldi del produttore Selnik, che doveva Kerri Great. All'estero il film triofa, fino allo scarco. In 1949 la breda licenza 350 per ai. Il l'amberto è trannuro. Fa il muratore. Giorno degli americani lo cercano in cantiere. Stupiti che un grande attore faccia il muratore. Noi risponde. Poi tornalci nema. Un verto di mamma Roma per filo Cleopatra.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.3,
+    "t": "Torre Gaia, 1939. Qui apre un reparto della breda e accanto sorge il villaggio breda,"
+   },
+   {
+    "da": 7.3,
+    "a": 12.3,
+    "t": "per le famiglie degli operai. Ci vive un tornitore, l'amberto maggiorani."
+   },
+   {
+    "da": 12.3,
+    "a": 17.3,
+    "t": "Nel 1948 porta il figlio a un provino per ladri di biciclette."
+   },
+   {
+    "da": 17.3,
+    "a": 22.3,
+    "t": "L'attitorio desica guarda lui. Occhi pieni di spavento e buoli, dirà."
+   },
+   {
+    "da": 22.3,
+    "a": 28.3,
+    "t": "Purti averlo desicarin un ciaisoldi del produttore Selnik, che doveva Kerri Great."
+   },
+   {
+    "da": 28.3,
+    "a": 31.3,
+    "t": "All'estero il film triofa, fino allo scarco."
+   },
+   {
+    "da": 31.3,
+    "a": 37.3,
+    "t": "In 1949 la breda licenza 350 per ai. Il l'amberto è trannuro."
+   },
+   {
+    "da": 37.3,
+    "a": 41.3,
+    "t": "Fa il muratore. Giorno degli americani lo cercano in cantiere."
+   },
+   {
+    "da": 41.3,
+    "a": 44.3,
+    "t": "Stupiti che un grande attore faccia il muratore."
+   },
+   {
+    "da": 44.3,
+    "a": 52.3,
+    "t": "Noi risponde. Poi tornalci nema. Un verto di mamma Roma per filo Cleopatra."
+   }
+  ],
+  "fine_voce_s": 52.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    8.199999809265137,
+    27.799999237060547,
+    23.600000381469727
+   ],
+   [
+    5.099999904632568,
+    13.899999618530273,
+    11.899999618530273
+   ],
+   [
+    5.099999904632568,
+    23.299999237060547,
+    11.0
+   ],
+   [
+    21.700000762939453,
+    23.399999618530273,
+    10.5
+   ],
+   [
+    32.400001525878906,
+    39.099998474121094,
+    49.900001525878906
+   ],
+   [
+    15.5,
+    14.300000190734863,
+    24.399999618530273
+   ],
+   [
+    5.300000190734863,
+    17.399999618530273,
+    6.900000095367432
+   ],
+   [
+    5.199999809265137,
+    13.399999618530273,
+    13.5
+   ],
+   [
+    5.099999904632568,
+    12.300000190734863,
+    10.0
+   ],
+   [
+    5.699999809265137,
+    7.300000190734863,
+    10.600000381469727
+   ],
+   [
+    5.099999904632568,
+    16.100000381469727,
+    7.699999809265137
+   ],
+   [
+    4.300000190734863,
+    12.199999809265137,
+    9.800000190734863
+   ],
+   [
+    4.199999809265137,
+    12.199999809265137,
+    9.0
+   ],
+   [
+    15.199999809265137,
+    14.5,
+    15.600000381469727
+   ],
+   [
+    10.100000381469727,
+    24.899999618530273,
+    23.299999237060547
+   ],
+   [
+    9.0,
+    27.600000381469727,
+    9.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-torre-angela-lamberto-maggiorani"
+}

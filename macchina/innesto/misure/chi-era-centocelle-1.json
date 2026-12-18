@@ -1,0 +1,148 @@
+{
+ "durata_s": 56.93,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Piazza San Felice da Cantalice. Ci passi davanti alla chiesa, ma chi era? Felice nasce nel 1515 a Cantalice in una famiglia di contadini poveri. Fa il pastore e il bracciante fino a 28 anni, poi entra tra i fratticapucini. Lo mandano a Roma e per 40 anni gira a piedi nudi per le strade con un sacco sulle spalle, a chiedere le limosina per i poveri ai malati. A chi gli da qualcosa risponde, deo grazias. Un giorno per scherzo, alcuni studenti li mettono una monita nel sacco. Lui grida che è diventato pesantissimo, nel 1712, diventa il primo cappuccino croclamato santo. Ora Rosai, la chiesa di questa piazza, è dedicata a lui.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.6,
+    "t": "Piazza San Felice da Cantalice. Ci passi davanti alla chiesa, ma chi era? Felice nasce nel"
+   },
+   {
+    "da": 7.6,
+    "a": 15.2,
+    "t": "1515 a Cantalice in una famiglia di contadini poveri. Fa il pastore e il bracciante fino a 28 anni,"
+   },
+   {
+    "da": 15.2,
+    "a": 23.3,
+    "t": "poi entra tra i fratticapucini. Lo mandano a Roma e per 40 anni gira a piedi nudi per le strade"
+   },
+   {
+    "da": 23.3,
+    "a": 29.6,
+    "t": "con un sacco sulle spalle, a chiedere le limosina per i poveri ai malati. A chi gli da qualcosa"
+   },
+   {
+    "da": 29.6,
+    "a": 36.5,
+    "t": "risponde, deo grazias. Un giorno per scherzo, alcuni studenti li mettono una monita nel sacco."
+   },
+   {
+    "da": 36.5,
+    "a": 47.6,
+    "t": "Lui grida che è diventato pesantissimo, nel 1712, diventa il primo cappuccino croclamato santo."
+   },
+   {
+    "da": 47.6,
+    "a": 52.7,
+    "t": "Ora Rosai, la chiesa di questa piazza, è dedicata a lui."
+   }
+  ],
+  "fine_voce_s": 52.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.100000381469727,
+    25.100000381469727,
+    8.699999809265137
+   ],
+   [
+    18.100000381469727,
+    25.200000762939453,
+    8.0
+   ],
+   [
+    5.699999809265137,
+    38.5,
+    22.799999237060547
+   ],
+   [
+    21.5,
+    30.600000381469727,
+    15.800000190734863
+   ],
+   [
+    22.100000381469727,
+    31.200000762939453,
+    18.399999618530273
+   ],
+   [
+    17.0,
+    17.600000381469727,
+    16.600000381469727
+   ],
+   [
+    17.200000762939453,
+    18.0,
+    16.799999237060547
+   ],
+   [
+    17.0,
+    20.0,
+    16.100000381469727
+   ],
+   [
+    8.100000381469727,
+    9.600000381469727,
+    10.5
+   ],
+   [
+    8.800000190734863,
+    5.199999809265137,
+    7.699999809265137
+   ],
+   [
+    8.800000190734863,
+    10.399999618530273,
+    9.699999809265137
+   ],
+   [
+    8.100000381469727,
+    10.5,
+    12.5
+   ],
+   [
+    15.0,
+    12.699999809265137,
+    10.800000190734863
+   ],
+   [
+    13.800000190734863,
+    15.100000381469727,
+    12.800000190734863
+   ],
+   [
+    15.800000190734863,
+    9.600000381469727,
+    11.5
+   ],
+   [
+    13.5,
+    26.799999237060547,
+    13.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-centocelle-1"
+}

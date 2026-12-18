@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-torre-angela-04-leggere-dante-a-tor-bella-monaca",
+ "rubrica": "scritto-qui",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-torre-angela-04-leggere-dante-a-tor-bella-monaca-1080p.mp4",
+ "titolo": "scritto qui torre angela 04 leggere dante a tor bella monaca",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il libro è un saggio/memoir autobiografico (di Emiliano Sbaraglia) e non propriamente un romanzo o narrativa d'invenzione, pur raccontando una storia reale forte.",
+   "Il luogo è generico ('in fondo a una strada c'è una scuola media'): manca il nome preciso della scuola (l'IC Melissa Bassi / ex Corrado Govoni) che lo renderebbe davvero riconoscibile.",
+   "La promessa del format è rispettata nella dinamica, ma svelare poco del luogo toglie forza alla sfida per chi ci abita."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il nome della scuola media (Istituto Comprensivo Melissa Bassi o via dell'Archeologia) per ancorare il fatto a un punto esatto del quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere il nome dell'autore in grafica: Emiliano Sbaraglia.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1007,
+   "token_out": 305,
+   "usd": 0.0019,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, narrazione ben ritmata ed efficace rivelazione finale.",
+   "Aggancio immediato sul quartiere e immagini perfettamente pertinenti all'episodio narrato.",
+   "Nessun difetto rilevato nel montaggio visivo o nel rispetto dei criteri di rubrica."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4505,
+   "token_out": 136,
+   "usd": 0.00389,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:16"
+}

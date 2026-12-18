@@ -1,0 +1,76 @@
+{
+ "id": "quiz-quizzone-trieste-salario-3",
+ "rubrica": "il-quizzone",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-c/quiz-quizzone-trieste-salario-3.mp4",
+ "titolo": "Il quartiere Trieste nasce ufficialmente, ma con un altro nome. Quale?",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda sulla nascita come quartiere Savoia è molto pertinente e ha un ottimo aggancio con la targa in via Sebino/Topino.",
+   "Il raddoppio su Costantino e Santa Costanza scivola nella pura storia romana/cultura generale.",
+   "La spiegazione è rapidissima e non approfondisce il motivo del cambio di nome nel 1946."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda di raddoppio: anziché chiedere di quale imperatore era figlia Costanza (cultura generale da sussidiario), fai una domanda più legata alla vita o ai dettagli del quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi nella spiegazione che il nome fu cambiato in Trieste nel 1946 con la caduta della monarchia, per dare una ricompensa storica più completa.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1218,
+   "token_out": 297,
+   "usd": 0.00203,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Tolto 1 punto per difetto grave: a 0s la prima scritta e la voce dicono solo 'Trieste-Salario' anziché 'quartieri Trieste e Salario'.",
+   "Tolto 1 punto per difetto grave: la domanda arriva solo a 17s (oltre i 12s massimi previsti).",
+   "Aggiunto 0,5 punti per la cura visiva della grafica vintage e l'animazione della ruota a tema."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-1 s cambiare la prima scritta e la prima frase della voce in «quartieri Trieste e Salario» invece di «Trieste-Salario»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 11-17 s accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6713,
+   "token_out": 315,
+   "usd": 0.00622,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1926, una domanda per chiabita qui da sempre. Ed ecqua voi il cu…»): va detto «quartieri Trieste e Salario»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1926, una domanda per chiabita qui da sempre. Ed ecqua voi il cu…»): va detto «quartieri Trieste e Salario»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:38"
+}

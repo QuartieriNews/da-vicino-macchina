@@ -1,0 +1,106 @@
+{
+  "name": "Da vicino · pubblicazione (SPENTO, scollegato)",
+  "settings": {"executionOrder": "v1", "timezone": "Europe/Rome", "saveDataErrorExecution": "all"},
+  "nodes": [
+    {
+      "id": "a1", "name": "Ogni 5 minuti, 17:55-20:00", "type": "n8n-nodes-base.scheduleTrigger", "typeVersion": 1.2,
+      "position": [0, 0],
+      "parameters": {"rule": {"interval": [{"field": "cronExpression", "expression": "*/5 17-19 * * *"}]}}
+    },
+    {
+      "id": "a2", "name": "Impostazioni", "type": "n8n-nodes-base.set", "typeVersion": 3.4, "position": [220, 0],
+      "parameters": {
+        "assignments": {"assignments": [
+          {"id": "s1", "name": "interruttore", "type": "string", "value": "spento"},
+          {"id": "s2", "name": "calendario_url", "type": "string", "value": "DA COMPILARE: indirizzo di calendario/oggi.json nel repository privato della macchina"},
+          {"id": "s3", "name": "file_base_url", "type": "string", "value": "DA COMPILARE: indirizzo pubblico da cui Meta scarica i video e le immagini"},
+          {"id": "s4", "name": "graph", "type": "string", "value": "https://graph.facebook.com/v24.0"}
+        ]},
+        "options": {}
+      }
+    },
+    {
+      "id": "a3", "name": "Interruttore acceso?", "type": "n8n-nodes-base.if", "typeVersion": 2, "position": [440, 0],
+      "parameters": {"conditions": {"options": {"caseSensitive": true, "typeValidation": "strict"}, "combinator": "and",
+        "conditions": [{"id": "c1", "leftValue": "={{ $json.interruttore }}", "rightValue": "acceso", "operator": {"type": "string", "operation": "equals"}}]},
+        "options": {}}
+    },
+    {
+      "id": "a4", "name": "Leggi il calendario di oggi", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [660, -100],
+      "parameters": {"url": "={{ $json.calendario_url }}", "options": {"response": {"response": {"responseFormat": "json"}}}}
+    },
+    {
+      "id": "a5", "name": "Uscite di questi 5 minuti", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [880, -100],
+      "parameters": {"jsCode": "// Il calendario della macchina: [{data, account, id, formato, ora_instagram, ora_facebook, ig_user_id, page_id, video, immagini[], didascalia}]\nconst imp = $('Impostazioni').first().json;\nconst ora = new Date(new Date().toLocaleString('en-US', {timeZone: 'Europe/Rome'}));\nconst oggi = ora.toISOString().slice(0, 10);\nconst minuti = ora.getHours() * 60 + ora.getMinutes();\nconst mm = s => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };\nconst voci = ($json.uscite || $input.first().json.uscite || []);\nreturn voci\n  .filter(v => v.data === oggi && !v.pubblicato && mm(v.ora_instagram) <= minuti && minuti < mm(v.ora_instagram) + 5)\n  .map(v => ({ json: { ...v, graph: imp.graph, base: imp.file_base_url } }));"}
+    },
+    {
+      "id": "a6", "name": "Reel o carosello?", "type": "n8n-nodes-base.if", "typeVersion": 2, "position": [1100, -100],
+      "parameters": {"conditions": {"options": {"caseSensitive": true, "typeValidation": "strict"}, "combinator": "and",
+        "conditions": [{"id": "c2", "leftValue": "={{ $json.formato }}", "rightValue": "reel", "operator": {"type": "string", "operation": "equals"}}]},
+        "options": {}}
+    },
+    {
+      "id": "a7", "name": "Instagram · contenitore del reel", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [1320, -220],
+      "parameters": {"method": "POST", "url": "={{ $json.graph }}/{{ $json.ig_user_id }}/media",
+        "authentication": "genericCredentialType", "genericAuthType": "httpQueryAuth",
+        "sendQuery": true, "queryParameters": {"parameters": [
+          {"name": "media_type", "value": "REELS"},
+          {"name": "video_url", "value": "={{ $json.base }}/{{ $json.video }}"},
+          {"name": "caption", "value": "={{ $json.didascalia }}"},
+          {"name": "share_to_feed", "value": "true"}]},
+        "options": {}}
+    },
+    {
+      "id": "a8", "name": "Aspetta l'elaborazione (3 min)", "type": "n8n-nodes-base.wait", "typeVersion": 1.1, "position": [1540, -220],
+      "parameters": {"amount": 3, "unit": "minutes"}
+    },
+    {
+      "id": "a9", "name": "Instagram · stato del contenitore", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [1760, -220],
+      "parameters": {"url": "={{ $('Uscite di questi 5 minuti').item.json.graph }}/{{ $json.id }}",
+        "authentication": "genericCredentialType", "genericAuthType": "httpQueryAuth",
+        "sendQuery": true, "queryParameters": {"parameters": [{"name": "fields", "value": "status_code"}]}, "options": {}}
+    },
+    {
+      "id": "a10", "name": "Pronto?", "type": "n8n-nodes-base.if", "typeVersion": 2, "position": [1980, -220],
+      "parameters": {"conditions": {"options": {"caseSensitive": true, "typeValidation": "strict"}, "combinator": "and",
+        "conditions": [{"id": "c3", "leftValue": "={{ $json.status_code }}", "rightValue": "FINISHED", "operator": {"type": "string", "operation": "equals"}}]},
+        "options": {}}
+    },
+    {
+      "id": "a11", "name": "Instagram · pubblica", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [2200, -300],
+      "parameters": {"method": "POST", "url": "={{ $('Uscite di questi 5 minuti').item.json.graph }}/{{ $('Uscite di questi 5 minuti').item.json.ig_user_id }}/media_publish",
+        "authentication": "genericCredentialType", "genericAuthType": "httpQueryAuth",
+        "sendQuery": true, "queryParameters": {"parameters": [{"name": "creation_id", "value": "={{ $json.id }}"}]}, "options": {}}
+    },
+    {
+      "id": "a12", "name": "Errore: video non pronto", "type": "n8n-nodes-base.stopAndError", "typeVersion": 1, "position": [2200, -140],
+      "parameters": {"errorMessage": "={{ 'Instagram non ha finito di elaborare ' + $('Uscite di questi 5 minuti').item.json.id + ' (stato ' + $json.status_code + ')' }}"}
+    },
+    {
+      "id": "a13", "name": "Carosello · da costruire", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [1320, 20],
+      "parameters": {},
+      "notes": "Carosello: un contenitore per ogni immagine (is_carousel_item=true), poi un contenitore CAROUSEL con children, poi media_publish. Si completa quando i caroselli hanno le immagini su un indirizzo pubblico."
+    },
+    {
+      "id": "a14", "name": "Facebook · reel della pagina (da costruire)", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [2420, -300],
+      "parameters": {},
+      "notes": "Facebook esce all'ora_facebook (10-20 minuti dopo): /{page_id}/video_reels con upload_phase start, caricamento del file, upload_phase finish con video_state=PUBLISHED. Limite: 30 reel in 24 ore per pagina."
+    },
+    {
+      "id": "a15", "name": "Spento: non fa niente", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [660, 120], "parameters": {}
+    }
+  ],
+  "connections": {
+    "Ogni 5 minuti, 17:55-20:00": {"main": [[{"node": "Impostazioni", "type": "main", "index": 0}]]},
+    "Impostazioni": {"main": [[{"node": "Interruttore acceso?", "type": "main", "index": 0}]]},
+    "Interruttore acceso?": {"main": [[{"node": "Leggi il calendario di oggi", "type": "main", "index": 0}], [{"node": "Spento: non fa niente", "type": "main", "index": 0}]]},
+    "Leggi il calendario di oggi": {"main": [[{"node": "Uscite di questi 5 minuti", "type": "main", "index": 0}]]},
+    "Uscite di questi 5 minuti": {"main": [[{"node": "Reel o carosello?", "type": "main", "index": 0}]]},
+    "Reel o carosello?": {"main": [[{"node": "Instagram · contenitore del reel", "type": "main", "index": 0}], [{"node": "Carosello · da costruire", "type": "main", "index": 0}]]},
+    "Instagram · contenitore del reel": {"main": [[{"node": "Aspetta l'elaborazione (3 min)", "type": "main", "index": 0}]]},
+    "Aspetta l'elaborazione (3 min)": {"main": [[{"node": "Instagram · stato del contenitore", "type": "main", "index": 0}]]},
+    "Instagram · stato del contenitore": {"main": [[{"node": "Pronto?", "type": "main", "index": 0}]]},
+    "Pronto?": {"main": [[{"node": "Instagram · pubblica", "type": "main", "index": 0}], [{"node": "Errore: video non pronto", "type": "main", "index": 0}]]},
+    "Instagram · pubblica": {"main": [[{"node": "Facebook · reel della pagina (da costruire)", "type": "main", "index": 0}]]}
+  }
+}

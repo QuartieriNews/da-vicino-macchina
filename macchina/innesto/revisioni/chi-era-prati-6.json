@@ -1,0 +1,60 @@
+{
+ "id": "chi-era-prati-6",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/rifatti/chi-era-prati-6/chi-era-prati-6.mp4",
+ "titolo": "Prati 6 - Via Muzio Clementi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto della sfida a Vienna con Mozart e la frecciata velenosa nella lettera è divertente e poco noto.",
+   "Il legame con Prati si limita all'esistenza dell'odonimo: Clementi è vissuto prima della nascita del rione e non c'è alcun rapporto reale con la zona.",
+   "La domanda finale è generica e non stimola una vera discussione legata al quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare brevemente perché via Muzio Clementi si trova proprio lì (a Prati c'è un intero nucleo di vie intitolate a musicisti e compositori attorno a piazza Cavour), per dare un vero senso al legame con il quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la domanda finale più specifica e stimolante per chi vive la zona, ad esempio chiedendo quante altre vie dedicate a musicisti conoscono nei paraggi.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1218,
+   "token_out": 316,
+   "usd": 0.0021,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro con 'quartiere Prati' sia nella voce sia nel testo",
+   "Targa corretta, mappa chiara e narrazione dell'episodio storico ben costruita con fonti visive pertinenti",
+   "Nessun difetto grave o lieve riscontrato: ritmo costante e chiusura perfetta con domanda sul luogo"
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 7168,
+   "token_out": 147,
+   "usd": 0.00593,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-27 22:41",
+ "rifatto": "27 novembre: voce nuova (apertura «quartiere», fatti corretti, domanda finale nuova)"
+}

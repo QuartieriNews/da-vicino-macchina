@@ -1,0 +1,81 @@
+{
+ "id": "quiz-quizzone-marconi-1",
+ "rubrica": "il-quizzone",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-quizzone-marconi-1.mp4",
+ "titolo": "Il «ponte di ferro», inaugurato alla presenza di Pio IX, ha un altro nome. Quale?",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Ponte di Ferro/Ponte dell'Industria è notissimo a tutta Roma, non è una vera chicca per chi vive a Marconi.",
+   "La spiegazione dà qualche dettaglio storico interessante (costruito in Inghilterra per i treni) ma è molto sbrigativa.",
+   "La domanda di raddoppio sul 'ponte più lungo di Roma' è quiz generico su tutta la città e perde il focus sul quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia il raddoppio: anziché chiedere genericamente del ponte più lungo di Roma, fai una domanda locale (ad esempio sul Ponte Marconi o sull'incendio del Ponte di Ferro).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchisci la spiegazione spiegando da dove a dove andava il treno pontificio (linea per Civitavecchia) per dare valore a chi abita in zona.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1190,
+   "token_out": 308,
+   "usd": 0.00205,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi la scritta e la voce dicono solo «Marconi» anziché «quartiere Marconi» (regola dei nomi violata).",
+   "Togli 1 punto per difetto grave: la domanda arriva troppo tardi (a circa 17-21 s, ben oltre la soglia dei 12 s dovuta a sigla e ruota lente).",
+   "Togli 1 punto per difetto grave: a 45 s la domanda di raddoppio mostra una fontanella (nasone) che non c'entra nulla con la domanda sui ponti di Roma."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in «quartiere Marconi» e far dire alla voce «quartiere Marconi» per rispettare la regola dei nomi dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:08 accorciare la sigla del Quizzone e l'animazione della ruota in modo che la prima domanda compaia entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:45 sostituire l'immagine della fontanella (nasone) con la foto di un ponte sul Tevere, coerente con la domanda del raddoppio.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6070,
+   "token_out": 432,
+   "usd": 0.00617,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Marconi 1863, una domanda per veri romani. Ed ecco a voi il cui zone di Marconi!…»): va detto «quartiere Marconi»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "reel 5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Marconi 1863, una domanda per veri romani. Ed ecco a voi il cui zone di Marconi!…»): va detto «quartiere Marconi»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:28"
+}

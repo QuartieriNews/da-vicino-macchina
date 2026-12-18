@@ -1,0 +1,159 @@
+{
+ "durata_s": 52.12,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -13.9,
+ "picco_dbfs": -0.3,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 36.5,
+   "durata_s": 8.5
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose su Monteverde, due sono vere, una è una buccia, uno il faro del Gianicolo è un regalo degli italiani di Buono Cyrus per i cinquantanni dell'unità d'Italia, due ragazzi di vita e romanzo di Pasolini cominci a sotto il ponte bianco, tre il faro del Gianicolo guidava le navi che risalivano il TV. Qual è falsa? Quattro secondi? Tre? Falso, non ha mai guidato nessuna nave, è un monumento, la sua luce nei tre colori della bandiera, doveva venersi da tutta la città. La vi vi capito, scrive e commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.4,
+    "t": "tre cose su Monteverde, due sono vere, una è una buccia, uno il faro del"
+   },
+   {
+    "da": 7.4,
+    "a": 12.0,
+    "t": "Gianicolo è un regalo degli italiani di Buono Cyrus per i cinquantanni dell'unità"
+   },
+   {
+    "da": 12.0,
+    "a": 18.1,
+    "t": "d'Italia, due ragazzi di vita e romanzo di Pasolini cominci a sotto il ponte"
+   },
+   {
+    "da": 18.1,
+    "a": 23.5,
+    "t": "bianco, tre il faro del Gianicolo guidava le navi che risalivano il"
+   },
+   {
+    "da": 23.5,
+    "a": 37.6,
+    "t": "TV. Qual è falsa? Quattro secondi? Tre? Falso, non ha mai guidato nessuna"
+   },
+   {
+    "da": 37.6,
+    "a": 42.3,
+    "t": "nave, è un monumento, la sua luce nei tre colori della bandiera, doveva"
+   },
+   {
+    "da": 42.3,
+    "a": 47.6,
+    "t": "venersi da tutta la città. La vi vi capito, scrive e commenti il numero che"
+   },
+   {
+    "da": 47.6,
+    "a": 49.9,
+    "t": "avevi scelto."
+   }
+  ],
+  "fine_voce_s": 49.9,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 3.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    16.5,
+    1.0
+   ],
+   [
+    16.700000762939453,
+    20.899999618530273,
+    1.0
+   ],
+   [
+    18.299999237060547,
+    31.299999237060547,
+    6.300000190734863
+   ],
+   [
+    18.600000381469727,
+    31.399999618530273,
+    6.199999809265137
+   ],
+   [
+    15.100000381469727,
+    30.600000381469727,
+    6.199999809265137
+   ],
+   [
+    15.199999809265137,
+    30.899999618530273,
+    6.300000190734863
+   ],
+   [
+    12.899999618530273,
+    28.799999237060547,
+    6.300000190734863
+   ],
+   [
+    13.0,
+    28.799999237060547,
+    6.300000190734863
+   ],
+   [
+    17.5,
+    26.799999237060547,
+    3.5
+   ],
+   [
+    17.5,
+    26.899999618530273,
+    2.200000047683716
+   ],
+   [
+    16.200000762939453,
+    31.5,
+    1.0
+   ],
+   [
+    22.100000381469727,
+    36.5,
+    1.0
+   ],
+   [
+    22.100000381469727,
+    36.5,
+    1.0
+   ],
+   [
+    22.200000762939453,
+    36.5,
+    0.8999999761581421
+   ],
+   [
+    10.199999809265137,
+    11.100000381469727,
+    0.8999999761581421
+   ],
+   [
+    13.300000190734863,
+    18.299999237060547,
+    7.900000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "picco audio -0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "immagine ferma 8.5 s da 36.5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-monteverde-4"
+}

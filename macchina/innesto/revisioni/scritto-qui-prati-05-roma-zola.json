@@ -1,0 +1,74 @@
+{
+ "id": "scritto-qui-prati-05-roma-zola",
+ "rubrica": "scritto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A4/a/scritto-qui-prati-05-roma-zola-1080p.mp4",
+ "titolo": "scritto qui prati 05 roma zola",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il contrasto storico tra i Prati di Castello e i palazzi della speculazione edilizia del 1894 è molto suggestivo per chi ci vive oggi.",
+   "Il legame con il romanzo Roma di Émile Zola è pienamente pertinente al quartiere.",
+   "Il finale è troncato e la risposta dell'amico non si conclude, indebolendo la forza della storia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Completare la battuta dell'amico sul fallimento edilizio o sul destino dei palazzi, interrotta a metà prima del titolo del libro.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specificare via o piazza precisa dei Prati di Castello descritta nella scena per rendere il luogo ancora più riconoscibile.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1004,
+   "token_out": 276,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): nei primi 2 secondi la voce dice solo 'Prati, 1894' invece di 'quartiere Prati', violando la regola specifica dell'account.",
+   "Meno 0.5 punti (difetto lieve): audio glitch/inciampo evidente a 40 s ('E tu, a-ti, riesci...')."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s la voce e il sottotitolo devono dire 'quartiere Prati' e non solo 'Prati', come richiesto dalla regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 40 s correggere l'audio della voce sintetica che incespica balbettando ('E tu, a-ti')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4873,
+   "token_out": 293,
+   "usd": 0.00475,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati 1894. Pierre è un prete francese, arrivato a Roma con un sogno, una città …»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati 1894. Pierre è un prete francese, arrivato a Roma con un sogno, una città …»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:14"
+}

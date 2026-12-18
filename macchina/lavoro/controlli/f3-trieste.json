@@ -1,0 +1,118 @@
+{
+ "durata_s": 58.9,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": 0.8,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "Tre cose su trieste salario. Una me la sono inventata. Uno. Piazza Winkerman ricorda un archeologo tedesco che morì nella sua casa di Roma. Due. Nella villa del Cardinale Albani sulla salaria, nel 1761, Menx dipinsi una fresco che lanciò il Neoclassicismo. Tre. Nel 211 a.C. Annibale si accampò davanti al ponte salario, dove l'aniene finisce thinnertepere. Qual è falsa? 4 secondi. Uno. Falso. Winkerman fu ucciso nel 1768 in una locanda di trieste mentre aspettano una nave per tornare a Roma. Due? Ci sei cascato? Scrivi uno, due o tre. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 3.0,
+    "t": "Tre cose su trieste salario."
+   },
+   {
+    "da": 3.0,
+    "a": 5.5,
+    "t": "Una me la sono inventata."
+   },
+   {
+    "da": 5.5,
+    "a": 6.5,
+    "t": "Uno."
+   },
+   {
+    "da": 6.5,
+    "a": 12.0,
+    "t": "Piazza Winkerman ricorda un archeologo tedesco che morì nella sua casa di Roma."
+   },
+   {
+    "da": 12.0,
+    "a": 13.0,
+    "t": "Due."
+   },
+   {
+    "da": 13.0,
+    "a": 20.7,
+    "t": "Nella villa del Cardinale Albani sulla salaria, nel 1761, Menx dipinsi una fresco che lanciò"
+   },
+   {
+    "da": 20.7,
+    "a": 22.0,
+    "t": "il Neoclassicismo."
+   },
+   {
+    "da": 22.0,
+    "a": 23.0,
+    "t": "Tre."
+   },
+   {
+    "da": 23.0,
+    "a": 30.0,
+    "t": "Nel 211 a.C. Annibale si accampò davanti al ponte salario, dove l'aniene finisce thinnertepere."
+   },
+   {
+    "da": 30.0,
+    "a": 32.0,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 32.0,
+    "a": 33.0,
+    "t": "4 secondi."
+   },
+   {
+    "da": 33.0,
+    "a": 38.2,
+    "t": "Uno."
+   },
+   {
+    "da": 38.2,
+    "a": 39.2,
+    "t": "Falso."
+   },
+   {
+    "da": 39.2,
+    "a": 46.2,
+    "t": "Winkerman fu ucciso nel 1768 in una locanda di trieste mentre aspettano una nave per tornare"
+   },
+   {
+    "da": 46.2,
+    "a": 50.2,
+    "t": "a Roma."
+   },
+   {
+    "da": 50.2,
+    "a": 51.2,
+    "t": "Due?"
+   },
+   {
+    "da": 51.2,
+    "a": 52.2,
+    "t": "Ci sei cascato?"
+   },
+   {
+    "da": 52.2,
+    "a": 54.2,
+    "t": "Scrivi uno, due o tre."
+   },
+   {
+    "da": 54.2,
+    "a": 55.2,
+    "t": "Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 55.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.7,
+ "tagli_al_minuto": 4.1,
+ "avvisi": [
+  "picco audio 0.8 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.7 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

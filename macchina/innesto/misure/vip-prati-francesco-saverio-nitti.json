@@ -1,0 +1,156 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.6,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Prati 30 novembre 1923, un gruppo di squadristi mandato da Mussolini devasta la casa di un ex presidente del Consiglio e minaccia lui e la sua famiglia. È Francesco Saverio Nitti. NATO AMMELFI nel 1868 è un economista, studi alla questione meridionale e dirige la riforma sociale. Nel 1919 diventa il primo presidente del Consiglio NATO dopo l'unità di Italia e affronta il dopoguerra e l'impresa di fiume. Dopo la salto di Prati, scegliere siglio, prima azurico poi parigi, dove la sua casa diventa un ritrovo di antifascisti. Nel 1943 lo arresta la Gestapo. È deportato in Austria al Castello di Inter. Torna libero nel maggio 1945. A chi ironizza sulle sue gambe malferme risponde, la vecchiaia ha qualcuno fende le gambe e ha daltre in questa.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.7,
+    "t": "Prati 30 novembre 1923, un gruppo di squadristi mandato da Mussolini devasta la casa di un"
+   },
+   {
+    "da": 7.7,
+    "a": 13.1,
+    "t": "ex presidente del Consiglio e minaccia lui e la sua famiglia. È Francesco Saverio Nitti."
+   },
+   {
+    "da": 13.1,
+    "a": 20.1,
+    "t": "NATO AMMELFI nel 1868 è un economista, studi alla questione meridionale e dirige la"
+   },
+   {
+    "da": 20.1,
+    "a": 26.1,
+    "t": "riforma sociale. Nel 1919 diventa il primo presidente del Consiglio NATO dopo l'unità"
+   },
+   {
+    "da": 26.1,
+    "a": 31.0,
+    "t": "di Italia e affronta il dopoguerra e l'impresa di fiume. Dopo la salto di Prati,"
+   },
+   {
+    "da": 31.0,
+    "a": 36.9,
+    "t": "scegliere siglio, prima azurico poi parigi, dove la sua casa diventa un ritrovo di antifascisti."
+   },
+   {
+    "da": 36.9,
+    "a": 43.0,
+    "t": "Nel 1943 lo arresta la Gestapo. È deportato in Austria al Castello di Inter."
+   },
+   {
+    "da": 43.0,
+    "a": 50.0,
+    "t": "Torna libero nel maggio 1945. A chi ironizza sulle sue gambe malferme risponde,"
+   },
+   {
+    "da": 50.0,
+    "a": 54.7,
+    "t": "la vecchiaia ha qualcuno fende le gambe e ha daltre in questa."
+   }
+  ],
+  "fine_voce_s": 54.7,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    14.300000190734863,
+    31.0,
+    13.800000190734863
+   ],
+   [
+    4.800000190734863,
+    22.700000762939453,
+    11.100000381469727
+   ],
+   [
+    4.900000095367432,
+    31.600000381469727,
+    12.899999618530273
+   ],
+   [
+    25.0,
+    13.800000190734863,
+    14.199999809265137
+   ],
+   [
+    7.099999904632568,
+    20.399999618530273,
+    21.5
+   ],
+   [
+    21.299999237060547,
+    27.100000381469727,
+    31.5
+   ],
+   [
+    4.900000095367432,
+    6.800000190734863,
+    11.399999618530273
+   ],
+   [
+    4.900000095367432,
+    22.100000381469727,
+    11.600000381469727
+   ],
+   [
+    7.800000190734863,
+    6.699999809265137,
+    13.699999809265137
+   ],
+   [
+    8.300000190734863,
+    8.100000381469727,
+    13.600000381469727
+   ],
+   [
+    27.200000762939453,
+    29.0,
+    24.5
+   ],
+   [
+    6.099999904632568,
+    28.0,
+    15.100000381469727
+   ],
+   [
+    5.0,
+    21.100000381469727,
+    9.5
+   ],
+   [
+    4.900000095367432,
+    21.100000381469727,
+    11.600000381469727
+   ],
+   [
+    4.599999904632568,
+    11.100000381469727,
+    9.699999809265137
+   ],
+   [
+    5.900000095367432,
+    19.0,
+    6.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Prati 30 novembre 1923, un gruppo di squadristi mandato da Mussolini devasta la …»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "vip-prati-francesco-saverio-nitti"
+}

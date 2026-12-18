@@ -1,0 +1,171 @@
+{
+ "durata_s": 55.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Accento celle c'è la via dell'uomo che contò le piante del colosseo è via domenico panaroli ma chi era? Un medico e botanico romano nato nel 1587 Papa in nocienso decimo gli affidali insegnamento di botanica e anatomia alla sapienza ma oggi lo ricordiamo per un lavoro che lui stesso considerava minore nel 1643 il colosseo è un posto ben diverso da oggi sotto le arcate ci sono case e bottighe indentro è un covo di ladri, pieno di vegetazione panaroli lo esplora e falle lento delle piante che ci cresco e il primo inventario della flora del colosseo le piante sapristi riconoscere nel parco di centicelle",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.3,
+    "t": "Accento celle c'è la via dell'uomo che contò le piante del colosseo"
+   },
+   {
+    "da": 5.3,
+    "a": 8.1,
+    "t": "è via domenico panaroli"
+   },
+   {
+    "da": 8.1,
+    "a": 10.1,
+    "t": "ma chi era?"
+   },
+   {
+    "da": 10.1,
+    "a": 15.6,
+    "t": "Un medico e botanico romano nato nel 1587"
+   },
+   {
+    "da": 15.6,
+    "a": 21.6,
+    "t": "Papa in nocienso decimo gli affidali insegnamento di botanica e anatomia alla sapienza"
+   },
+   {
+    "da": 21.6,
+    "a": 26.6,
+    "t": "ma oggi lo ricordiamo per un lavoro che lui stesso considerava minore"
+   },
+   {
+    "da": 27.1,
+    "a": 32.6,
+    "t": "nel 1643 il colosseo è un posto ben diverso da oggi"
+   },
+   {
+    "da": 32.6,
+    "a": 35.6,
+    "t": "sotto le arcate ci sono case e bottighe"
+   },
+   {
+    "da": 35.6,
+    "a": 40.1,
+    "t": "indentro è un covo di ladri, pieno di vegetazione"
+   },
+   {
+    "da": 40.1,
+    "a": 44.6,
+    "t": "panaroli lo esplora e falle lento delle piante che ci cresco"
+   },
+   {
+    "da": 44.6,
+    "a": 49.6,
+    "t": "e il primo inventario della flora del colosseo"
+   },
+   {
+    "da": 49.6,
+    "a": 52.6,
+    "t": "le piante sapristi riconoscere nel parco di centicelle"
+   }
+  ],
+  "fine_voce_s": 52.6,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.700000762939453,
+    23.600000381469727,
+    9.199999809265137
+   ],
+   [
+    22.100000381469727,
+    23.200000762939453,
+    8.899999618530273
+   ],
+   [
+    18.700000762939453,
+    25.899999618530273,
+    12.100000381469727
+   ],
+   [
+    9.699999809265137,
+    33.599998474121094,
+    12.899999618530273
+   ],
+   [
+    9.0,
+    32.599998474121094,
+    15.0
+   ],
+   [
+    19.899999618530273,
+    33.79999923706055,
+    18.399999618530273
+   ],
+   [
+    32.5,
+    30.899999618530273,
+    25.399999618530273
+   ],
+   [
+    33.5,
+    33.20000076293945,
+    29.5
+   ],
+   [
+    24.299999237060547,
+    23.799999237060547,
+    17.299999237060547
+   ],
+   [
+    14.300000190734863,
+    21.5,
+    21.200000762939453
+   ],
+   [
+    14.800000190734863,
+    25.100000381469727,
+    23.700000762939453
+   ],
+   [
+    14.5,
+    30.799999237060547,
+    20.5
+   ],
+   [
+    7.5,
+    26.700000762939453,
+    16.5
+   ],
+   [
+    15.399999618530273,
+    17.899999618530273,
+    17.100000381469727
+   ],
+   [
+    10.699999809265137,
+    17.399999618530273,
+    5.099999904632568
+   ],
+   [
+    13.5,
+    26.700000762939453,
+    15.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-centocelle-2"
+}

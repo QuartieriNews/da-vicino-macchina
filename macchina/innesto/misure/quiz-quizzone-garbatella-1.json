@@ -1,0 +1,199 @@
+{
+ "durata_s": 48.59,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -0.7,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Garbatella 2006 una domanda facile facile. O no. E ecco a voi il quizzone di Garbatella. Gira la ruota. Tema di oggi, TV. 2006 una serie TV porta la Garbatella nelle case di tutta Italia. Quale? Distretto di polizia? I Cesaroni? O un medico in famiglia? Cinque secondi. I Cesaroni? La famiglia di Giulio e Luccia vive qui. E la bottiria è in una beira piazza del quartiere. Rattopi? In quale piazza c'è la bottiria dei Cesaroni? Respondire i commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.3,
+    "t": "Garbatella 2006 una domanda facile facile."
+   },
+   {
+    "da": 4.3,
+    "a": 5.3,
+    "t": "O no."
+   },
+   {
+    "da": 5.3,
+    "a": 8.7,
+    "t": "E ecco a voi il quizzone di Garbatella."
+   },
+   {
+    "da": 8.7,
+    "a": 10.3,
+    "t": "Gira la ruota."
+   },
+   {
+    "da": 10.3,
+    "a": 14.2,
+    "t": "Tema di oggi, TV."
+   },
+   {
+    "da": 14.2,
+    "a": 19.3,
+    "t": "2006 una serie TV porta la Garbatella nelle case di tutta Italia."
+   },
+   {
+    "da": 19.3,
+    "a": 20.3,
+    "t": "Quale?"
+   },
+   {
+    "da": 20.3,
+    "a": 21.8,
+    "t": "Distretto di polizia?"
+   },
+   {
+    "da": 21.8,
+    "a": 22.8,
+    "t": "I Cesaroni?"
+   },
+   {
+    "da": 22.8,
+    "a": 24.8,
+    "t": "O un medico in famiglia?"
+   },
+   {
+    "da": 24.8,
+    "a": 26.3,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 26.3,
+    "a": 32.8,
+    "t": "I Cesaroni?"
+   },
+   {
+    "da": 32.8,
+    "a": 35.3,
+    "t": "La famiglia di Giulio e Luccia vive qui."
+   },
+   {
+    "da": 35.3,
+    "a": 38.3,
+    "t": "E la bottiria è in una beira piazza del quartiere."
+   },
+   {
+    "da": 38.3,
+    "a": 39.8,
+    "t": "Rattopi?"
+   },
+   {
+    "da": 39.8,
+    "a": 42.8,
+    "t": "In quale piazza c'è la bottiria dei Cesaroni?"
+   },
+   {
+    "da": 42.8,
+    "a": 44.3,
+    "t": "Respondire i commenti."
+   }
+  ],
+  "fine_voce_s": 44.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 6.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.200000762939453,
+    17.299999237060547,
+    7.099999904632568
+   ],
+   [
+    21.600000381469727,
+    25.799999237060547,
+    7.099999904632568
+   ],
+   [
+    5.099999904632568,
+    30.799999237060547,
+    1.5
+   ],
+   [
+    10.800000190734863,
+    17.5,
+    0.800000011920929
+   ],
+   [
+    11.0,
+    17.399999618530273,
+    6.300000190734863
+   ],
+   [
+    21.899999618530273,
+    0.4000000059604645,
+    0.5
+   ],
+   [
+    21.899999618530273,
+    0.4000000059604645,
+    0.5
+   ],
+   [
+    21.899999618530273,
+    10.699999809265137,
+    0.5
+   ],
+   [
+    21.899999618530273,
+    17.5,
+    2.0
+   ],
+   [
+    21.899999618530273,
+    17.700000762939453,
+    4.099999904632568
+   ],
+   [
+    19.200000762939453,
+    5.900000095367432,
+    0.5
+   ],
+   [
+    14.800000190734863,
+    30.100000381469727,
+    3.0999999046325684
+   ],
+   [
+    14.800000190734863,
+    30.100000381469727,
+    6.199999809265137
+   ],
+   [
+    25.600000381469727,
+    26.399999618530273,
+    4.900000095367432
+   ],
+   [
+    25.700000762939453,
+    25.899999618530273,
+    15.199999809265137
+   ],
+   [
+    12.199999809265137,
+    16.5,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "picco audio -0.7 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-garbatella-1"
+}

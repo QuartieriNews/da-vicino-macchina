@@ -1,0 +1,58 @@
+{
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Tutti e tre i fatti sono strettamente legati a Primavalle e zone limitrofe di competenza.",
+   "La bugia sul film di Rossellini è molto verosimile e la correzione con Europa '51 e le comparse locali è ottima.",
+   "Il dato sul Parco del Pineto come secondo parco più grande di Roma è impreciso (dopo Appia Antica, Veio, Castelfusano o Villa Doria Pamphilj a seconda dei criteri)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Precisare il primato del Parco del Pineto (spesso citato come secondo parco urbano/seconda area verde per estensione dopo Villa Pamphilj nel Comune), per evitare contestazioni nei commenti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1065,
+   "token_out": 245,
+   "usd": 0.00172,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Voto base 8: aggancio chiaro nei primi 2 secondi con quartiere e sfida ben impostati.",
+   "Meno 1 punto (difetto grave): la metà bassa dello schermo rimane completamente vuota per quasi tutto il video (0-26s e 47-51s).",
+   "Ottimo ritmo, grafica pulita con i timbri e chiusura corretta con invito a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:25 riempire o bilanciare meglio l'inquadratura verticale: le schede sono collocate solo nella metà alta lasciando tutta la parte inferiore dello schermo vuota.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5775,
+   "token_out": 231,
+   "usd": 0.0052,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "«Via del Pidocchio»: il nome che fa ridere e commentare",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-primavalle-2",
+ "avvisi_codice": []
+}

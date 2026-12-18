@@ -1,0 +1,173 @@
+{
+ "durata_s": 60.06,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Pietra Lata, 1770 una domanda per chi passa da Via Mozart. Ed ecco a voi il cui zone di Pietra Lata gira la ruota, tema di oggi storia. Nel 1770, a Roma, un ragazzo di quattorvici anni ascolta nella cappella sistina una musica segreta e la ricopia memoria. Chi è Mozart? Beethoven o Rossini. Cinque secondi Mozart era il miserere di Gregorio a Ligri. Pappa ne vietava le copie. A Mozart bastò a scoltarlo due volte. Rattopi invece di pulirlo il Pappa glieri un'uno rificenza. Quale? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.7,
+    "t": "Pietra Lata, 1770 una domanda per chi passa da Via Mozart."
+   },
+   {
+    "da": 6.7,
+    "a": 17.1,
+    "t": "Ed ecco a voi il cui zone di Pietra Lata gira la ruota, tema di oggi storia."
+   },
+   {
+    "da": 17.1,
+    "a": 24.8,
+    "t": "Nel 1770, a Roma, un ragazzo di quattorvici anni ascolta nella cappella sistina una musica"
+   },
+   {
+    "da": 24.8,
+    "a": 27.5,
+    "t": "segreta e la ricopia memoria."
+   },
+   {
+    "da": 27.5,
+    "a": 29.5,
+    "t": "Chi è Mozart?"
+   },
+   {
+    "da": 29.5,
+    "a": 31.7,
+    "t": "Beethoven o Rossini."
+   },
+   {
+    "da": 31.7,
+    "a": 43.3,
+    "t": "Cinque secondi Mozart era il miserere di Gregorio a Ligri."
+   },
+   {
+    "da": 43.3,
+    "a": 44.8,
+    "t": "Pappa ne vietava le copie."
+   },
+   {
+    "da": 44.8,
+    "a": 47.8,
+    "t": "A Mozart bastò a scoltarlo due volte."
+   },
+   {
+    "da": 47.8,
+    "a": 53.4,
+    "t": "Rattopi invece di pulirlo il Pappa glieri un'uno rificenza."
+   },
+   {
+    "da": 53.4,
+    "a": 54.3,
+    "t": "Quale?"
+   },
+   {
+    "da": 54.3,
+    "a": 55.4,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 55.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 6.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.600000381469727,
+    26.399999618530273,
+    3.9000000953674316
+   ],
+   [
+    23.799999237060547,
+    34.599998474121094,
+    5.199999809265137
+   ],
+   [
+    7.5,
+    31.5,
+    3.5
+   ],
+   [
+    10.100000381469727,
+    19.200000762939453,
+    1.2999999523162842
+   ],
+   [
+    22.200000762939453,
+    4.599999904632568,
+    1.100000023841858
+   ],
+   [
+    29.899999618530273,
+    4.0,
+    0.8999999761581421
+   ],
+   [
+    29.899999618530273,
+    4.0,
+    1.0
+   ],
+   [
+    30.200000762939453,
+    4.800000190734863,
+    1.2999999523162842
+   ],
+   [
+    30.100000381469727,
+    17.200000762939453,
+    1.100000023841858
+   ],
+   [
+    29.899999618530273,
+    17.399999618530273,
+    5.5
+   ],
+   [
+    11.800000190734863,
+    11.899999618530273,
+    3.799999952316284
+   ],
+   [
+    12.600000381469727,
+    26.299999237060547,
+    2.299999952316284
+   ],
+   [
+    13.0,
+    26.600000381469727,
+    7.599999904632568
+   ],
+   [
+    22.299999237060547,
+    24.5,
+    1.7000000476837158
+   ],
+   [
+    22.200000762939453,
+    27.399999618530273,
+    1.399999976158142
+   ],
+   [
+    12.399999618530273,
+    16.600000381469727,
+    11.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.75
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-pietralata-2"
+}

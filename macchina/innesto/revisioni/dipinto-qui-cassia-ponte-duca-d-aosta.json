@@ -1,0 +1,71 @@
+{
+ "id": "dipinto-qui-cassia-ponte-duca-d-aosta",
+ "rubrica": "dipinto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/15-Cassia/dipinto-qui-cassia-ponte-duca-d-aosta.mp4",
+ "titolo": "dipinto qui cassia ponte duca d aosta",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Ponte Duca d'Aosta è fuori dal territorio coperto dalla pagina (collega il Flaminio con il Foro Italico/Della Vittoria, non appartiene all'area Cassia/Ponte Milvio)",
+   "Mancano del tutto le informazioni essenziali del format (autore del dipinto, motivazione dell'accostamento)",
+   "Nessun contenuto o aneddoto locale offerto al pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire Ponte Duca d'Aosta con un ponte o luogo compreso nella zona di competenza (es. Ponte Milvio o Ponte Flaminio/Corso Francia)",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Indicare chiaramente l'artista a cui si ispira il dipinto e il cartellino completo nel video",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Ponte Duca d'Aosta non fa parte della zona Cassia né delle aree coperte dalla pagina"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 862,
+   "token_out": 319,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto per difetto grave: a 00:00 la prima scritta riporta solo «Cassia» invece della dicitura obbligatoria «quartiere Cassia».",
+   "Ottima la composizione visiva in stile Munch e la rivelazione dal vero con il confronto finale.",
+   "Ritmo e musica perfettamente calibrati per la rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella prima etichetta in alto correggere «Cassia» in «quartiere Cassia» come richiesto dalla regola dei nomi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 223,
+   "usd": 0.00317,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Ponte Duca d'Aosta non fa parte della zona Cassia né delle aree coperte dalla pagina"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:21"
+}

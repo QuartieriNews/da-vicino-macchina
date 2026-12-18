@@ -1,0 +1,65 @@
+{
+ "id": "scritto-qui-cinecitta-01-la-ragazza-di-cinecitta",
+ "rubrica": "scritto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B1/b/scritto-qui-cinecitta-01-la-ragazza-di-cinecitta-1080p.mp4",
+ "titolo": "scritto qui cinecitta 01 la ragazza di cinecitta",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Centra perfettamente il quartiere legando il Quadraro delle origini alla nascita degli studi di Cinecittà.",
+   "La trama del romanzo è raccontata in modo semplice e fa venire voglia di scoprire la storia.",
+   "Manca l'indicazione di un luogo o di un cinema preciso del Quadraro per ancorare meglio la promessa del 'riconosci il posto'."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il nome del cinema del Quadraro o la via dell'osteria citati nel romanzo, così da rendere il luogo immediatamente riconoscibile a chi abita lì.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1002,
+   "token_out": 221,
+   "usd": 0.00158,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: violata la regola fondamentale del nome nei primi 2 secondi (apertura incentrata sul Quadraro invece del quartiere Cinecittà).",
+   "Togli mezzo punto: cartello finale con scheda libro e domanda fermo da 35s a 40.7s (oltre 5 secondi di cartello statico di testo).",
+   "La narrazione e l'ambientazione storica sono ben costruite, ma l'aggancio del quartiere è fuorviante per l'account."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-2 s l'apertura cita solo 'Quadraro' e non 'quartiere Cinecittà': correggere prima scritta e parlato per nominare esplicitamente il quartiere Cinecittà come previsto dalle linee guida",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 35 s il cartello finale di solo testo resta a schermo per oltre 5 secondi: animare o spezzare l'uscita con la domanda a 38 s per non superare i 3 secondi di testo fermo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4597,
+   "token_out": 358,
+   "usd": 0.00479,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:20"
+}

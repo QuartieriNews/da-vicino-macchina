@@ -1,0 +1,53 @@
+{
+ "id": "dipinto-qui-torre-angela-policlinico-tor-vergata",
+ "rubrica": "dipinto-qui",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte2/06-Torre-Angela/dipinto-qui-torre-angela-policlinico-tor-vergata.mp4",
+ "titolo": "dipinto qui torre angela policlinico tor vergata",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Policlinico Tor Vergata è un punto di riferimento iconico e riconoscibilissimo per l'area coperta dalla pagina.",
+   "Mancano il testo, l'indicazione del pittore scelto e il cartellino descrittivo per valutare l'effetto complessivo del gioco."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inserire una didascalia con il cartellino finale chiaro (nome del luogo, autore a cui si ispira lo stile e anno) per completare il quiz.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 852,
+   "token_out": 201,
+   "usd": 0.00139,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Composizione progressiva a mosaico in stile Klimt visivamente molto accattivante e ben riuscita (+0.5).",
+   "Nessun difetto grave o lieve: aggancio immediato, cartellino chiaro e confronto finale preciso."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 131,
+   "usd": 0.00276,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:31"
+}

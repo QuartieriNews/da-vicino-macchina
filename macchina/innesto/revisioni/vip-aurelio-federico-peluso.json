@@ -1,0 +1,89 @@
+{
+ "id": "vip-aurelio-federico-peluso",
+ "rubrica": "vip-del-quartiere",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/aurelio/vip-aurelio-federico-peluso.mp4",
+ "titolo": "vip aurelio federico peluso",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è limitato solo al campo da calcio d'infanzia (Petriana/Colle del Gelsomino), poi diventa un semplice elenco di carriera sportiva.",
+   "Non c'è un aneddoto locale sorprendente o una storia che racconti la sua vita nel quartiere.",
+   "Manca completamente una domanda finale di chiusura che inviti il pubblico a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi dettagli sulla vita nel quartiere (dove abitava, la scuola o ricordi specifici) anziché limitarsi a sciorinare i cambi di squadra.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserisci alla fine una domanda che inviti all'interazione (es. 'Te lo ricordavi sui campi della Petriana? Tu chi altro faresti dei calciatori della nostra zona?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Verifica e correggi la data sul ritorno all'Atalanta nello staff di Palladino (è avvenuto prima del 2025).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel 2025 torna all'Atalanta nello staff di Palladino: Raffaele Palladino non allena l'Atalanta (allena la Fiorentina) e Peluso è entrato nello staff di Palladino al Monza prima e alla Fiorentina poi nel 2024, non all'Atalanta nel 2025."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1099,
+   "token_out": 411,
+   "usd": 0.00237,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8: -1 grave per mancata menzione di «quartiere Aurelio» all'inizio (voce e testo non dicono né chiariscono il quartiere nei primi 2s), -0.5 lieve per troppi cartelli grafici di solo testo al posto di foto/immagini reali.",
+   "La voce e il testo iniziale parlano di Colle del Gelsomino senza nominare «quartiere Aurelio», violando la regola specifica dell'account.",
+   "La domanda finale compare solo come box a schermo a 48s ma non è recitata dalla voce, che chiude invece con lo slogan."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0s inserire a voce e a testo «quartiere Aurelio» nell'apertura (es. «Nel quartiere Aurelio, al Colle del Gelsomino...»)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 48s far pronunciare alla voce la domanda «Chi ha giocato con lui alla Petriana?» invece di «Dalla Petriana alla Champions»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 4s, 13s, 27s, 37s e 43s sostituire i cartelli grafici verdi di solo testo con immagini o filmati storici/reali",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5755,
+   "token_out": 391,
+   "usd": 0.00578,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel 2025 torna all'Atalanta nello staff di Palladino: Raffaele Palladino non allena l'Atalanta (allena la Fiorentina) e Peluso è entrato nello staff di Palladino al Monza prima e alla Fiorentina poi nel 2024, non all'Atalanta nel 2025."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: Nel 2025 torna all'Atalanta nello staff di Palladino: Raffaele Palladino non allena l'Atalanta (allena la Fiorentina) e Peluso è entrato nello staff di Palladino al Monza prima e alla Fiorentina poi nel 2024, non all'Atalanta nel 2025."
+ ],
+ "avvisi_codice": [
+  "coda di 5.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:18"
+}

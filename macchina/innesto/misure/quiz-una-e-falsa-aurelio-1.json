@@ -1,0 +1,178 @@
+{
+ "durata_s": 47.67,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero aurelio? Una di queste tre è falsa. Uno, via la carpegna prende il nome da un cardinale che compro il terreno nel 1684. Due, la viaurelia che dai nome al quartiere, arriva fino a Napoli. Dre, via Gregorio VII è dedicata al Papa dell'umigliazione di Canossa. Qual è falsa? Quattro secondi. Uno, vero. Due, falso. Andava verso Nord, Pisa, Luni e poi fino in Gallia. Dre, vero. L'avevi capito? Scrivine i commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 2.2,
+    "t": "Conosci davvero aurelio?"
+   },
+   {
+    "da": 2.2,
+    "a": 4.2,
+    "t": "Una di queste tre è falsa."
+   },
+   {
+    "da": 4.2,
+    "a": 12.2,
+    "t": "Uno, via la carpegna prende il nome da un cardinale che compro il terreno nel 1684."
+   },
+   {
+    "da": 12.2,
+    "a": 18.2,
+    "t": "Due, la viaurelia che dai nome al quartiere, arriva fino a Napoli."
+   },
+   {
+    "da": 18.2,
+    "a": 23.2,
+    "t": "Dre, via Gregorio VII è dedicata al Papa dell'umigliazione di Canossa."
+   },
+   {
+    "da": 23.2,
+    "a": 25.2,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 25.2,
+    "a": 26.2,
+    "t": "Quattro secondi."
+   },
+   {
+    "da": 26.2,
+    "a": 31.9,
+    "t": "Uno, vero."
+   },
+   {
+    "da": 31.9,
+    "a": 33.9,
+    "t": "Due, falso."
+   },
+   {
+    "da": 33.9,
+    "a": 37.9,
+    "t": "Andava verso Nord, Pisa, Luni e poi fino in Gallia."
+   },
+   {
+    "da": 37.9,
+    "a": 39.9,
+    "t": "Dre, vero."
+   },
+   {
+    "da": 39.9,
+    "a": 41.9,
+    "t": "L'avevi capito?"
+   },
+   {
+    "da": 41.9,
+    "a": 43.9,
+    "t": "Scrivine i commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 43.9,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 3.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.800000190734863,
+    16.200000762939453,
+    1.100000023841858
+   ],
+   [
+    15.800000190734863,
+    19.200000762939453,
+    1.100000023841858
+   ],
+   [
+    22.399999618530273,
+    33.70000076293945,
+    6.199999809265137
+   ],
+   [
+    22.5,
+    33.5,
+    6.199999809265137
+   ],
+   [
+    25.200000762939453,
+    31.799999237060547,
+    6.300000190734863
+   ],
+   [
+    25.299999237060547,
+    32.0,
+    6.300000190734863
+   ],
+   [
+    17.799999237060547,
+    31.100000381469727,
+    6.400000095367432
+   ],
+   [
+    18.200000762939453,
+    31.200000762939453,
+    6.400000095367432
+   ],
+   [
+    17.299999237060547,
+    29.5,
+    1.100000023841858
+   ],
+   [
+    17.399999618530273,
+    29.600000381469727,
+    3.0
+   ],
+   [
+    17.0,
+    30.0,
+    1.100000023841858
+   ],
+   [
+    22.5,
+    34.900001525878906,
+    1.100000023841858
+   ],
+   [
+    22.600000381469727,
+    34.900001525878906,
+    1.100000023841858
+   ],
+   [
+    2.200000047683716,
+    0.800000011920929,
+    1.100000023841858
+   ],
+   [
+    9.600000381469727,
+    12.5,
+    1.100000023841858
+   ],
+   [
+    10.899999618530273,
+    16.5,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Conosci davvero aurelio? Una di queste tre è falsa. Uno, via la carpegna prende …»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-aurelio-1"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-pietralata-san-michele-arcangelo",
+ "rubrica": "dipinto-qui",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-pietralata-san-michele-arcangelo.mp4",
+ "titolo": "dipinto qui pietralata san michele arcangelo",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La chiesa di San Michele Arcangelo a Pietralata è un punto di riferimento storico e centrale del quartiere",
+   "Senza didascalia, cartellino o testo visibile non è chiaro quale pittore sia stato abbinato",
+   "L'idea rispetta il format ma manca il contesto narrativo per dare valore al luogo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inserire a schermo o in didascalia il cartellino con nome del luogo, anno e autore scelto in stile pittorico coerente",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella didascalia un dettaglio storico locale su San Michele Arcangelo (come il suo ruolo nella borgata storica negli anni '30) per dare una ricompensa a chi legge",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 852,
+   "token_out": 281,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Composizione a ritagli di carta in stile Matisse molto riuscita, pulita e originale (+0,5).",
+   "Nessun difetto grave o lieve: struttura e tempi perfetti per la rubrica."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 124,
+   "usd": 0.00274,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:28"
+}

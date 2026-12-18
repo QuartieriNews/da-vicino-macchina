@@ -1,0 +1,56 @@
+{
+ "id": "dipinto-qui-centocelle-mausoleo-di-elena",
+ "rubrica": "dipinto-qui",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-centocelle-mausoleo-di-elena.mp4",
+ "titolo": "dipinto qui centocelle mausoleo di elena",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Mausoleo di Sant'Elena a Tor Pignattara è un simbolo perfetto e molto riconoscibile della zona coperta dalla pagina.",
+   "Mancano il nome del pittore e il testo del cartellino, quindi non si può valutare l'accostamento stilistico.",
+   "Senza didascalia o dettagli nel testo, manca quel tocco di curiosità locale in più da regalare a chi guarda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nel cartellino finale o nella didascalia un dettaglio locale curioso sul mausoleo (es. perché la zona si chiama Tor Pignattara per via delle pignatte nella cupola).",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 855,
+   "token_out": 241,
+   "usd": 0.00154,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Composizione progressiva del dipinto in stile Munch molto riuscita ed efficace (+0,5).",
+   "Nessun difetto rilevato: rispetta perfettamente i tempi, il layout e la struttura della rubrica."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 126,
+   "usd": 0.00274,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:21"
+}

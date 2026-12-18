@@ -1,0 +1,141 @@
+{
+ "durata_s": 43.8,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Prima valle, in un pubba del quartiere, uno sconosciuto riconosce un uomo, è dell'embert, uno scrittore, è arrivato dalla sviziera in crisi e a Roma vinde schede telefoniche. Lo sconosciuto si chiama Noé e ama il suo romanzo. Per noe i suoi amici dell'embert e quasi un messia e gli chiedono, insegnaci a fare la rivoluzione, con la poesia. Si può cambiare un quartiere a colpi diversi, questa storia è in libro, pichoni e farfalle fanno la rivoluzione di Maurizio Macchio e tu, a Prima valle, che cosa cambieresti con una poesia?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 6.4,
+    "t": "Prima valle, in un pubba del quartiere, uno sconosciuto riconosce un uomo, è"
+   },
+   {
+    "da": 6.4,
+    "a": 13.0,
+    "t": "dell'embert, uno scrittore, è arrivato dalla sviziera in crisi e a Roma vinde"
+   },
+   {
+    "da": 13.0,
+    "a": 19.7,
+    "t": "schede telefoniche. Lo sconosciuto si chiama Noé e ama il suo romanzo. Per noe i suoi amici"
+   },
+   {
+    "da": 19.7,
+    "a": 27.0,
+    "t": "dell'embert e quasi un messia e gli chiedono, insegnaci a fare la rivoluzione, con la poesia."
+   },
+   {
+    "da": 27.0,
+    "a": 35.3,
+    "t": "Si può cambiare un quartiere a colpi diversi, questa storia è in libro, pichoni e farfalle fanno"
+   },
+   {
+    "da": 35.3,
+    "a": 42.3,
+    "t": "la rivoluzione di Maurizio Macchio e tu, a Prima valle, che cosa cambieresti con una poesia?"
+   }
+  ],
+  "fine_voce_s": 42.3,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 1.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    30.0,
+    45.400001525878906,
+    20.700000762939453
+   ],
+   [
+    20.799999237060547,
+    48.0,
+    18.0
+   ],
+   [
+    21.0,
+    46.5,
+    18.5
+   ],
+   [
+    11.300000190734863,
+    43.400001525878906,
+    29.100000381469727
+   ],
+   [
+    10.399999618530273,
+    45.29999923706055,
+    28.799999237060547
+   ],
+   [
+    20.899999618530273,
+    34.400001525878906,
+    32.5
+   ],
+   [
+    21.200000762939453,
+    37.0,
+    32.0
+   ],
+   [
+    21.100000381469727,
+    31.799999237060547,
+    14.0
+   ],
+   [
+    20.899999618530273,
+    31.399999618530273,
+    14.5
+   ],
+   [
+    9.100000381469727,
+    31.899999618530273,
+    30.299999237060547
+   ],
+   [
+    9.399999618530273,
+    34.20000076293945,
+    30.299999237060547
+   ],
+   [
+    19.799999237060547,
+    40.20000076293945,
+    14.100000381469727
+   ],
+   [
+    30.200000762939453,
+    33.79999923706055,
+    6.699999809265137
+   ],
+   [
+    30.100000381469727,
+    31.5,
+    6.800000190734863
+   ],
+   [
+    23.299999237060547,
+    30.200000762939453,
+    10.0
+   ],
+   [
+    23.399999618530273,
+    30.200000762939453,
+    10.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-primavalle-04-piccioni-e-farfalle"
+}

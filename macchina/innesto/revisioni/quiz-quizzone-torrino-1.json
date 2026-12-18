@@ -1,0 +1,81 @@
+{
+ "id": "quiz-quizzone-torrino-1",
+ "rubrica": "il-quizzone",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-quizzone-torrino-1.mp4",
+ "titolo": "All'Eur, vicino al Torrino, c'è un serbatoio d'acqua con un ristorante in cima. Come lo chiamano tutti?",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Chiedere come si chiama il Fungo dell'EUR è banale: lo sa qualunque romano, non serve essere di zona.",
+   "La spiegazione non aggiunge nessuna vera sorpresa o aneddoto poco noto.",
+   "Il raddoppio sull'altezza in metri è nozionistico e poco stimolante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda principale: invece del nome notissimo (il Fungo), chiedi a cosa serviva in origine o quale celebrità/evento lo ha inaugurato.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Nel raddoppio, sostituisci il dato mnemonico dell'altezza con una curiosità storica o di costume legata al ristorante panoramico.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1208,
+   "token_out": 268,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: mancata applicazione della regola dei nomi all'inizio (dice e scrive solo 'Torrino' invece di 'quartiere Torrino').",
+   "Togli 1 punto: la prima domanda arriva a 15 secondi (dopo il limite di 12 secondi).",
+   "Togli mezzo punto: cartello di solo testo su sfondo nero per oltre 3 secondi tra 15 s e 24 s durante la lettura della domanda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 scrivere e pronunciare 'Quartiere Torrino' invece del solo nome 'Torrino', come da regola per questo account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:05-00:15 accorciare la sigla del Quizzone e l'animazione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:15-00:24 inserire un'immagine di contesto o storica dietro la domanda invece di lasciare il cartello solo testo su sfondo nero per 9 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5703,
+   "token_out": 391,
+   "usd": 0.00574,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Torrino 1958, solo chi è di zonalo sa. Ed ecco poi il cui zone di Torrino gira l…»): va detto «quartiere Torrino»"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:36"
+}

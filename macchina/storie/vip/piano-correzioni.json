@@ -1,0 +1,3253 @@
+[
+ {
+  "area": "Prati",
+  "name": "Adriano Panatta",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Via Candia è al Trionfale: usare #Trionfale, non #RionePrati. Aprire con foto e mappa di via Candia al posto della sola scritta dei primi 9 s.",
+  "costo": "gratis",
+  "slug": "vip-prati-adriano-panatta",
+  "pers": [
+   "panatta:2"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Prati",
+  "name": "Gabriella Carlucci",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Elenco di carriera e politica; è nata ad Alghero e il legame con il liceo Mamiani non è verificato. Toglierlo, o rifarlo su un ricordo di scuola.",
+  "costo": "centesimi",
+  "slug": "vip-prati-gabriella-carlucci",
+  "pers": [
+   "gabriella-carlucci:2",
+   "gabriella-carlucci:20"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Prati",
+  "name": "Luca Marinelli",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Wikipedia lo dice diplomato al liceo Tacito: verificare il Mamiani sul Corriere e dirlo in modo esatto. Spezzoni: il trailer a 28-34 s dura 5,5 s, portarlo a 4. Mostrare subito il volto.",
+  "costo": "gratis",
+  "slug": "vip-prati-luca-marinelli",
+  "pers": [
+   "luca-marinelli:1",
+   "luca-marinelli:2",
+   "luca-marinelli:20",
+   "luca-marinelli:8"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 28.6,
+    "a": 31.2,
+    "audio": false,
+    "youtube": "y8nHHmSiKzM",
+    "inizio_nel_video": 40.0
+   },
+   {
+    "da": 31.2,
+    "a": 33.8,
+    "audio": false,
+    "youtube": "nv4BxhPRiB4",
+    "inizio_nel_video": 38.0
+   },
+   {
+    "da": 39.4,
+    "a": 42.0,
+    "audio": false,
+    "youtube": "uXGFGTf6sfg",
+    "inizio_nel_video": 46.0
+   },
+   {
+    "da": 42.0,
+    "a": 44.3,
+    "audio": false,
+    "youtube": "LLebPQf8Cck",
+    "inizio_nel_video": 83.4
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Prati",
+  "name": "Giovanni Bachelet",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Il Mamiani arriva solo a 32 s: dirlo prima e mostrare la facciata dopo la preghiera del perdono. Spezzoni: il filmato del 1980 in apertura dura 7,5 s, portarlo a 4.",
+  "costo": "gratis",
+  "slug": "vip-prati-giovanni-battista-bachelet",
+  "pers": [
+   "giovanni-battista-bachelet:6"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 8.6,
+    "audio": false,
+    "youtube": "lQzVLtlASUo",
+    "inizio_nel_video": 25.0
+   },
+   {
+    "da": 8.6,
+    "a": 16.7,
+    "audio": false,
+    "youtube": "lQzVLtlASUo",
+    "inizio_nel_video": 33.0
+   },
+   {
+    "da": 21.3,
+    "a": 25.7,
+    "audio": false,
+    "youtube": "_FvATXiy1cE",
+    "inizio_nel_video": 12.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Prati",
+  "name": "Marco Lombardo Radice",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: il filmato Rai a 35-44 s dura 8,5 s, portarlo a 4. Lui non si vede mai. Aprire con il Mamiani e «Porci con le ali è nato qui».",
+  "costo": "gratis",
+  "slug": "vip-prati-marco-lombardo-radice",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 38.4,
+    "a": 43.4,
+    "audio": false,
+    "youtube": "PS3LGHkrLF0",
+    "inizio_nel_video": 31.9
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Prati",
+  "name": "Altiero Spinelli",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Niente.",
+  "costo": "—",
+  "slug": "vip-prati-altiero-spinelli",
+  "pers": [
+   "altiero-spinelli:1",
+   "altiero-spinelli:19",
+   "altiero-spinelli:2"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Prati",
+  "name": "Errico Malatesta",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Manca il volto: a 12 s mettere un ritratto libero. Chiudere tornando alla lapide di piazzale degli Eroi con una domanda ai residenti.",
+  "costo": "gratis",
+  "slug": "vip-prati-errico-malatesta",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Prati",
+  "name": "Francesco Saverio Nitti",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "La cartolina di via Cola di Rienzo all'inizio fa credere che la casa fosse lì: cambiare il cartellino. A 13 s mettere un ritratto di Nitti.",
+  "costo": "gratis",
+  "slug": "vip-prati-francesco-saverio-nitti",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Prati",
+  "name": "Gianni Borgna",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Lui non si vede mai e metà reel sono cartelli. Aprire con «La prima Notte Bianca l'ha inventata un ex ragazzo del Mamiani» e aggiungere una sua foto libera.",
+  "costo": "centesimi",
+  "slug": "vip-prati-gianni-borgna",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Nicola Perrotti",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "A 7 s la voce dice «in questo palazzo» su una foto generica di corso Trieste, non del civico 146: usare il palazzo giusto o cambiare la frase. Aprire con la foto, non con la mappa.",
+  "costo": "gratis",
+  "slug": "vip-trieste-nicola-perrotti",
+  "pers": [
+   "perrotti:7"
+  ],
+  "other": [
+   "Trieste-Salario:17"
+  ],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Giorgio Parisi",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Il legame con il quartiere viene solo da un articolo del Corriere che da qui non si apre: ricontrollarlo. Chiudere con «L'hai mai incontrato a Villa Ada?». Spezzoni: quello a 12-20 s dura 8 s, portarlo a 4.",
+  "costo": "gratis",
+  "slug": "vip-trieste-giorgio-parisi",
+  "pers": [
+   "giorgio-parisi:2"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 12.7,
+    "a": 19.2,
+    "audio": false,
+    "youtube": "fEGSOvWsTKY",
+    "inizio_nel_video": 62.5
+   },
+   {
+    "da": 30.4,
+    "a": 33.8,
+    "audio": false,
+    "youtube": "fEGSOvWsTKY",
+    "inizio_nel_video": 120.5
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Marco Pannella",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Apre sul nome, non sul quartiere: aprire con il liceo Giulio Cesare di corso Trieste, tagliare due date e chiudere chiedendo chi è un ex del Giulio Cesare. Spezzoni: quello a 20-25 s dura 5 s, portarlo a 4.",
+  "costo": "centesimi",
+  "slug": "vip-trieste-marco-pannella",
+  "pers": [
+   "marco-pannella:6",
+   "marco-pannella:7",
+   "marco-pannella:9"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 22.2,
+    "a": 24.8,
+    "audio": false,
+    "youtube": "2Rm5qlKdtOo",
+    "inizio_nel_video": 64.0
+   },
+   {
+    "da": 36.4,
+    "a": 41.2,
+    "audio": false,
+    "youtube": "SEf_z5M7HC0",
+    "inizio_nel_video": 100.0
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Margherita Buy",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "A 34 s il riquadro video resta nero per un secondo. Scrivere «Cresciuta al Coppedè» già all'inizio, togliere la lista dei registi e chiudere su piazza Mincio. Spezzoni: durata in regola (3,5 s l'uno).",
+  "costo": "gratis",
+  "slug": "vip-trieste-margherita-buy",
+  "pers": [
+   "margherita-buy:2",
+   "margherita-buy:28",
+   "margherita-buy:5"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 24.2,
+    "a": 28.9,
+    "audio": false,
+    "youtube": "_vb1wH9ZxFs",
+    "inizio_nel_video": 51.6
+   },
+   {
+    "da": 30.5,
+    "a": 34.4,
+    "audio": false,
+    "youtube": "iXVxGqQ_L3Q",
+    "inizio_nel_video": 46.6
+   },
+   {
+    "da": 34.4,
+    "a": 36.2,
+    "audio": false,
+    "youtube": "q4tQ6VvPPc4",
+    "inizio_nel_video": 2.2
+   },
+   {
+    "da": 40.9,
+    "a": 44.2,
+    "audio": false,
+    "youtube": "lhO9eReS0qw",
+    "inizio_nel_video": 64.85
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Tullio De Mauro",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Il legame è detto in 4 secondi: mettere il liceo Giulio Cesare nell'apertura e chiudere con una domanda agli ex studenti. Spezzoni: quello a 36-45 s dura 9 s, portarlo a 4.",
+  "costo": "centesimi",
+  "slug": "vip-trieste-tullio-de-mauro",
+  "pers": [
+   "tullio-de-mauro:1"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 22.2,
+    "a": 25.6,
+    "audio": false,
+    "youtube": "k_Hq1mDIJZY",
+    "inizio_nel_video": 70.5
+   },
+   {
+    "da": 38.0,
+    "a": 44.3,
+    "audio": false,
+    "youtube": "k_Hq1mDIJZY",
+    "inizio_nel_video": 0.3
+   },
+   {
+    "da": 44.3,
+    "a": 48.2,
+    "audio": false,
+    "youtube": "k_Hq1mDIJZY",
+    "inizio_nel_video": 83.5
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Angelo De Fiore",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "Il migliore del quartiere. Una sola cosa: la foto della targa è della Sovrintendenza Capitolina, non di Commons. Indicarlo in didascalia con la licenza.",
+  "costo": "gratis",
+  "slug": "vip-trieste-angelo-de-fiore",
+  "pers": [],
+  "other": [
+   "angelo-de-fiore:13"
+  ],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Franco Frattini",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Curriculum letto sopra facciate di ministeri, senza un aneddoto: è il terzo reel sul liceo Giulio Cesare. Toglierlo, o unire Pannella, De Mauro e Frattini in un solo reel sugli ex del liceo.",
+  "costo": "centesimi",
+  "slug": "vip-trieste-franco-frattini",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Alberigo Crocetta",
+  "verdetto": "Promosso",
+  "voto": "8",
+  "cosa": "Facoltativo: aprire sull'insegna del Piper (oggi a 13 s) e chiudere con «Tu ci ballavi?».",
+  "costo": "gratis",
+  "slug": "vip-trieste-alberigo-crocetta",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Trieste-Salario",
+  "name": "Beniamino Gigli",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "All'inizio «qui abita» è detto sopra la chiesa di piazza Buenos Aires: sembra che la casa sia la chiesa. Dire che lì ci furono i funerali. Inserire un ritratto libero di Gigli.",
+  "costo": "gratis",
+  "slug": "vip-trieste-beniamino-gigli",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Peppino De Filippo",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Niente. Facoltativo: in didascalia «Avevate mai notato la targa al 761?».",
+  "costo": "gratis",
+  "slug": "vip-montesacro-peppino-de-filippo",
+  "pers": [
+   "peppino:27",
+   "peppino:36",
+   "peppino:6"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Alessandro Michele",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Il legame con Val Melaina viene da una sola frase riportata dal Corriere: verificarlo. Scrivere «Val Melaina, anni '80» già all'inizio. Spezzoni: la sfilata Gucci a 31-41 s dura 10 s, portarla a 4.",
+  "costo": "gratis",
+  "slug": "vip-montesacro-alessandro-michele",
+  "pers": [
+   "alessandro-michele:1",
+   "alessandro-michele:4",
+   "alessandro-michele:6",
+   "alessandro-michele:8"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 31.3,
+    "a": 37.2,
+    "audio": false,
+    "youtube": "Nmeof_mVJQs",
+    "inizio_nel_video": 41.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Ennio Flaiano",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: il filmato Rai a 44-49 s dura 5 s, portarlo a 4. Per il resto niente da correggere.",
+  "costo": "gratis",
+  "slug": "vip-montesacro-ennio-flaiano",
+  "pers": [
+   "ennio-flaiano:3"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 11.3,
+    "a": 12.8,
+    "audio": false,
+    "youtube": "qvH2pFbLlM0",
+    "inizio_nel_video": 60.0
+   },
+   {
+    "da": 30.9,
+    "a": 33.1,
+    "audio": false,
+    "youtube": "yg3--NK-Xzo",
+    "inizio_nel_video": 80.8
+   },
+   {
+    "da": 45.4,
+    "a": 48.7,
+    "audio": false,
+    "youtube": "qvH2pFbLlM0",
+    "inizio_nel_video": 114.5
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Silvio Piola",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: 7,5 s della finale del 1938 (37-45 s) sono una partita: sostituirli con foto d'epoca, a meno che il filmato sia di pubblico dominio. Facoltativo: portare la Città Giardino in apertura.",
+  "costo": "gratis",
+  "slug": "vip-montesacro-silvio-piola",
+  "pers": [
+   "silvio-piola:12",
+   "silvio-piola:2",
+   "silvio-piola:5"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 37.4,
+    "a": 39.6,
+    "audio": false,
+    "youtube": "tlOj37FE8MU",
+    "inizio_nel_video": 144.0
+   },
+   {
+    "da": 39.6,
+    "a": 43.6,
+    "audio": false,
+    "youtube": "tlOj37FE8MU",
+    "inizio_nel_video": 257.6
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Achille Lauro",
+  "verdetto": "Promosso",
+  "voto": "8",
+  "cosa": "Niente.",
+  "costo": "—",
+  "slug": "vip-montesacro-achille-lauro",
+  "pers": [
+   "achille-lauro:1",
+   "achille-lauro:5",
+   "achille-lauro:6"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Sabina Guzzanti",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Il legame è solo il liceo Orazio, detto in tre secondi su una foto di piazza Sempione: a 14 s mostrare il liceo e chiudere con «Chi è andato all'Orazio?».",
+  "costo": "centesimi",
+  "slug": "vip-montesacro-sabina-guzzanti",
+  "pers": [
+   "sabina-guzzanti:1",
+   "sabina-guzzanti:18",
+   "sabina-guzzanti:6"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Giorgio Bassani",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "L'indirizzo di via Gran Sasso 16 non è su Wikipedia: controllarlo sulla Fondazione Bassani. Da 30 a 43 s tre cartelli di fila: metterci una foto.",
+  "costo": "gratis",
+  "slug": "vip-montesacro-giorgio-bassani",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Gustavo Giovannoni",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Chiesa degli Angeli Custodi «1922, barocca»: Wikipedia dice costruita nel 1924-1925, in forme classicheggianti. Correggere. Aprire con «Chi ha disegnato la Città Giardino?».",
+  "costo": "centesimi",
+  "slug": "vip-montesacro-gustavo-giovannoni",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Montesacro",
+  "name": "Oliviero Beha",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Lui non si vede mai, anche se su Commons ci sono foto libere. Aprire con «Vi ricordate Radio Zorro? L'ha inventato un ragazzo del liceo Orazio». Stessa foto d'apertura di Giovannoni.",
+  "costo": "centesimi",
+  "slug": "vip-montesacro-oliviero-beha",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Claudio Ranieri",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "L'aneddoto delle 500.000 lire viene da una sola fonte non verificata: ricontrollarlo, con il nome del fondatore del club. Aprire con la figurina del 1973 e «un ragazzo di Casal Bertone». Spezzoni: la festa del Leicester a 32-38 s dura 6 s, portarla a 4.",
+  "costo": "gratis",
+  "slug": "vip-pietralata-claudio-ranieri",
+  "pers": [
+   "claudio-ranieri:2",
+   "claudio-ranieri:4"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 31.9,
+    "a": 37.5,
+    "audio": false,
+    "youtube": "MQmZYtY93Xg",
+    "inizio_nel_video": 13.5
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Fabrizio Moro",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "Spezzoni: il Tg5 in apertura dura 5,5 s, portarlo a 4; le esibizioni di Sanremo, tra 26 e 48 s, vanno sostituite con foto. Per il resto niente da correggere.",
+  "costo": "gratis",
+  "slug": "vip-pietralata-fabrizio-moro",
+  "pers": [
+   "fabrizio-moro:6",
+   "fabrizio-moro:8"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 5.0,
+    "audio": false,
+    "youtube": "_0jh__9RDKM",
+    "inizio_nel_video": 6.0
+   },
+   {
+    "da": 26.5,
+    "a": 31.6,
+    "audio": false,
+    "youtube": "hnddCs7-zqE",
+    "inizio_nel_video": 42.0
+   },
+   {
+    "da": 31.6,
+    "a": 35.9,
+    "audio": false,
+    "youtube": "mnapNyI4Fpc",
+    "inizio_nel_video": 107.0
+   },
+   {
+    "da": 39.0,
+    "a": 43.7,
+    "audio": false,
+    "youtube": "x4-namPpoSM",
+    "inizio_nel_video": 57.0
+   },
+   {
+    "da": 43.7,
+    "a": 48.1,
+    "audio": false,
+    "youtube": "Z3ZnupYf0gk",
+    "inizio_nel_video": 78.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Giancarlo Fisichella",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Pietralata arriva solo a 26 s: scrivere dall'inizio «Da una carrozzeria di Pietralata alla Formula 1» e a 28 s usare una foto del quartiere. Spezzoni: 23 s di gare di Formula 1 (0-17 e 22-27 s) sono sport: sostituirli con foto libere o grafica.",
+  "costo": "gratis",
+  "slug": "vip-pietralata-giancarlo-fisichella",
+  "pers": [
+   "giancarlo-fisichella:1"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 8.5,
+    "audio": false,
+    "youtube": "93QKt44OsIU",
+    "inizio_nel_video": 2.0
+   },
+   {
+    "da": 8.5,
+    "a": 13.3,
+    "audio": false,
+    "youtube": "93QKt44OsIU",
+    "inizio_nel_video": 68.0
+   },
+   {
+    "da": 13.3,
+    "a": 17.0,
+    "audio": false,
+    "youtube": "93QKt44OsIU",
+    "inizio_nel_video": 117.5
+   },
+   {
+    "da": 21.9,
+    "a": 25.8,
+    "audio": false,
+    "youtube": "93QKt44OsIU",
+    "inizio_nel_video": 128.5
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Michele Riondino",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Il legame sono 4 secondi su Casal Bertone, non verificati; il resto è una carriera legata a Taranto. Rifarlo solo con un aneddoto locale confermato, altrimenti toglierlo. Se si rifà: il trailer a 29-41 s dura 12,5 s.",
+  "costo": "centesimi",
+  "slug": "vip-pietralata-michele-riondino",
+  "pers": [
+   "michele-riondino:1",
+   "michele-riondino:3"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 25.3,
+    "a": 28.9,
+    "audio": false,
+    "youtube": "nfcwCL6ih8U",
+    "inizio_nel_video": 26.0
+   },
+   {
+    "da": 28.9,
+    "a": 36.7,
+    "audio": false,
+    "youtube": "xFoZSerreFI",
+    "inizio_nel_video": 34.3
+   },
+   {
+    "da": 36.7,
+    "a": 41.3,
+    "audio": false,
+    "youtube": "v50yXHhSSGA",
+    "inizio_nel_video": 14.0
+   },
+   {
+    "da": 43.9,
+    "a": 48.7,
+    "audio": false,
+    "youtube": "2gvVQcpeRRw",
+    "inizio_nel_video": 6.0
+   }
+  ],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Filippo Fiorentini",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Il reel dice 117 morti nel bombardamento, la voce Wikipedia citata dice 120 su 180 operai: allineare o citare la fonte del 117. Meno cartelli, una foto del monumento.",
+  "costo": "centesimi",
+  "slug": "vip-pietralata-filippo-fiorentini",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Loredana Lipperini",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Da 16 a 46 s solo cartelli beige: sostituirli con foto di Ponte Mammolo e Pietralata e aggiungere un episodio di quartiere dal libro.",
+  "costo": "centesimi",
+  "slug": "vip-pietralata-loredana-lipperini",
+  "pers": [
+   "loredana-lipperini:15",
+   "loredana-lipperini:21"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Renzo Vespignani",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Errore di fonte: Biennale e MoMA (37 s e didascalia) vengono dalla voce Wikipedia di Marcello Muccini e riguardano lui. Toglierli. Aprire con il disegno del 1944 e «Portonaccio, 1944».",
+  "costo": "centesimi",
+  "slug": "vip-pietralata-renzo-vespignani",
+  "pers": [
+   "renzo-vespignani:20"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Daniele Petrucci",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Niente.",
+  "costo": "—",
+  "slug": "vip-pietralata-daniele-petrucci",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Pietralata",
+  "name": "Fernando Orsi",
+  "verdetto": "Promosso",
+  "voto": "6",
+  "cosa": "Niente.",
+  "costo": "—",
+  "slug": "vip-pietralata-fernando-orsi",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Dacia Maraini",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Facoltativo: scrivere «Centocelle, 1971» già all'inizio, sopra «Un garage».",
+  "costo": "gratis",
+  "slug": "vip-centocelle-dacia-maraini",
+  "pers": [
+   "dacia-maraini:10",
+   "dacia-maraini:12",
+   "dacia-maraini:13"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Michele Zarrillo",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Aprire con «Cinque giorni l'ha cantata un ragazzo nato a Centocelle». Tra 14 e 38 s solo scritte e icone: mettere foto. Chiudere con una domanda. Spezzoni: i 2 s di Sanremo 1994 (42-44 s) sono un'esibizione musicale: sostituirli con una foto.",
+  "costo": "centesimi",
+  "slug": "vip-centocelle-michele-zarrillo",
+  "pers": [
+   "michele-zarrillo:3",
+   "michele-zarrillo:4"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 38.1,
+    "a": 43.8,
+    "audio": false,
+    "youtube": "v8_gV1oOFqc",
+    "inizio_nel_video": 37.0
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Stefano Fresi",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Spezzoni: quelli a 5-13 s e a 35-45 s durano 8-9 s, portarli a 4; se nel primo canta, va sostituito con una foto. Nominare Centocelle già nell'apertura.",
+  "costo": "gratis",
+  "slug": "vip-centocelle-stefano-fresi",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 5.2,
+    "a": 8.3,
+    "audio": false,
+    "youtube": "7wHW2hLbmQE",
+    "inizio_nel_video": 12.0
+   },
+   {
+    "da": 8.3,
+    "a": 12.3,
+    "audio": false,
+    "youtube": "njH3bAJR-LQ",
+    "inizio_nel_video": 40.0
+   },
+   {
+    "da": 35.5,
+    "a": 43.9,
+    "audio": false,
+    "youtube": "AlZLyGOJp5k",
+    "inizio_nel_video": 20.0
+   },
+   {
+    "da": 47.7,
+    "a": 49.7,
+    "audio": false,
+    "youtube": "njH3bAJR-LQ",
+    "inizio_nel_video": 106.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Mario Calderara",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "A 25 s «alianti dal 1903»: Wikipedia dice dal 1907. Controllare la data e correggerla. Il filmato del 1909 in apertura è dato come pubblico dominio: può restare. Per il resto è il migliore del quartiere.",
+  "costo": "centesimi",
+  "slug": "vip-centocelle-mario-calderara",
+  "pers": [
+   "mario-calderara:1",
+   "mario-calderara:9"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 11.8,
+    "audio": false,
+    "youtube": "_xjKCDedaOs",
+    "inizio_nel_video": 0.5
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Michela Di Biase",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Deputata in carica: il reel suona come un profilo promozionale e non ha un aneddoto del quartiere. Toglierlo, o rifarlo neutro partendo dal liceo Benedetto da Norcia.",
+  "costo": "centesimi",
+  "slug": "vip-centocelle-michela-di-biase",
+  "pers": [
+   "michela-di-biase:1"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "politico",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Francesca Barreca",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Le foto sono di Vice Italia e Zero.eu, non di Commons come dice la didascalia: chiedere il permesso o sostituirle. Presentare anche Marco Baccanelli, che è quello di Centocelle.",
+  "costo": "centesimi",
+  "slug": "vip-centocelle-francesca-barreca",
+  "pers": [
+   "francesca-barreca:1",
+   "francesca-barreca:5"
+  ],
+  "other": [
+   "francesca-barreca:2",
+   "francesca-barreca:3",
+   "francesca-barreca:4"
+  ],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Pasquale Panella",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Aprire con «Le parole degli ultimi album di Battisti le ha scritte un maestro di Centocelle». Da 15 a 44 s solo cartelli: aggiungere foto del quartiere.",
+  "costo": "centesimi",
+  "slug": "vip-centocelle-pasquale-panella",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Tazio Secchiaroli",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Facoltativo: aprire con «Il primo paparazzo era di Centocelle», che oggi arriva a 47 s. A 14-23 s togliere il treno moderno.",
+  "costo": "gratis",
+  "slug": "vip-centocelle-tazio-secchiaroli",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Centocelle",
+  "name": "Daniele Corvia",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "È del Prenestino: dirlo. Aprire con «Dal campo del Savio alla Champions League». Tra 20 e 49 s solo numeri: aggiungere foto.",
+  "costo": "centesimi",
+  "slug": "vip-centocelle-daniele-corvia",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Paola Taverna",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Il quartiere arriva a 13 s: aprire con «Vive a Torre Maura: da segretaria a vicepresidente del Senato». Politica che divide: tono neutro e commenti da seguire.",
+  "costo": "centesimi",
+  "slug": "vip-torre-angela-paola-taverna",
+  "pers": [
+   "angela-paola-taverna:3"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Giovanni Tria",
+  "verdetto": "Bocciato",
+  "voto": "3",
+  "cosa": "Il legame è solo di lavoro: insegnava a Tor Vergata. Curriculum senza storia. Toglierlo.",
+  "costo": "—",
+  "slug": "vip-torre-angela-giovanni-tria",
+  "pers": [
+   "giovanni-tria:1",
+   "giovanni-tria:10"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 25.7,
+    "a": 32.3,
+    "audio": false,
+    "youtube": "r5vhQXdsGWM",
+    "inizio_nel_video": 51.6
+   },
+   {
+    "da": 32.3,
+    "a": 38.0,
+    "audio": false,
+    "youtube": "58ByYGhTsRA",
+    "inizio_nel_video": 15.0
+   },
+   {
+    "da": 38.0,
+    "a": 40.6,
+    "audio": false,
+    "youtube": "2G_I-aIs1qE",
+    "inizio_nel_video": 0.5
+   }
+  ],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Ilenia Pastorelli",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: durata in regola (circa 4 s); resta da togliere in didascalia la frase sulla licenza CC BY-SA.",
+  "costo": "gratis",
+  "slug": "vip-torre-angela-ilenia-pastorelli",
+  "pers": [
+   "ilenia-pastorelli:3",
+   "ilenia-pastorelli:8"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 36.6,
+    "a": 41.1,
+    "audio": false,
+    "youtube": "ty4_vcnBLSk",
+    "inizio_nel_video": 35.5
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Lorenzo Fioramonti",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Dodici secondi di sole scritte. Aprire con «Ha fatto il liceo a Tor Bella Monaca. Poi è diventato ministro». Spezzoni: durata al limite (4-4,5 s).",
+  "costo": "centesimi",
+  "slug": "vip-torre-angela-lorenzo-fioramonti",
+  "pers": [
+   "lorenzo-fioramonti:2"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 12.8,
+    "a": 15.4,
+    "audio": false,
+    "youtube": "kkCxIqp8duI",
+    "inizio_nel_video": 38.5
+   },
+   {
+    "da": 46.6,
+    "a": 50.6,
+    "audio": false,
+    "youtube": "kkCxIqp8duI",
+    "inizio_nel_video": 100.5
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Marco Lodoli",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Niente.",
+  "costo": "—",
+  "slug": "vip-torre-angela-marco-lodoli",
+  "pers": [
+   "marco-lodoli:1",
+   "marco-lodoli:13",
+   "marco-lodoli:32"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Ferruccio Mazzola",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "La Borghesiana arriva solo a 43 s: aprire con «Il figlio del capitano del Grande Torino allenava i ragazzi della Borghesiana» e chiudere chiedendo chi ha giocato con lui.",
+  "costo": "centesimi",
+  "slug": "vip-torre-angela-ferruccio-mazzola",
+  "pers": [
+   "ferruccio-mazzola:1",
+   "ferruccio-mazzola:2",
+   "ferruccio-mazzola:3",
+   "ferruccio-mazzola:6",
+   "ferruccio-mazzola:7"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Michael Folorunsho",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Niente.",
+  "costo": "—",
+  "slug": "vip-torre-angela-michael-folorunsho",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Damiano e Fabio D'Innocenzo",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "I gemelli non si vedono mai: da 15 a 46 s solo scritte. Inserire una loro foto libera. Sono solo nati qui: non usarlo tra i primi reel.",
+  "costo": "gratis",
+  "slug": "vip-torre-angela-damiano-e-fabio-d-innocenzo",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torre Angela",
+  "name": "Lamberto Maggiorani",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Il protagonista non si vede mai: da 17 s solo cartelli. Mettere un fotogramma di «Ladri di biciclette» da Commons a 17 s e a 47 s.",
+  "costo": "gratis",
+  "slug": "vip-torre-angela-lamberto-maggiorani",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Mario Tozzi",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Il liceo Augusto è sull'Appia Nuova, non a Cinecittà: dire «nel nostro Municipio VII». Aprire con la sua foto e «Il geologo di Sapiens ha studiato qui».",
+  "costo": "centesimi",
+  "slug": "vip-cinecitta-mario-tozzi",
+  "pers": [
+   "mario-tozzi:1"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Lorenzo Pellegrini",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Il volto arriva a 6 s: aprire con la foto e «Il capitano della Conference è cresciuto a Cinecittà Est». Spezzoni: 11,5 s di immagini DAZN della finale (27-39 s) sono sport: sostituirle con foto libere.",
+  "costo": "centesimi",
+  "slug": "vip-cinecitta-lorenzo-pellegrini",
+  "pers": [
+   "lorenzo-pellegrini:1",
+   "lorenzo-pellegrini:10",
+   "lorenzo-pellegrini:4",
+   "lorenzo-pellegrini:7",
+   "lorenzo-pellegrini:8"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 29.3,
+    "a": 34.8,
+    "audio": false,
+    "youtube": "thOGiGAzFkI",
+    "inizio_nel_video": 288.5
+   },
+   {
+    "da": 34.8,
+    "a": 38.8,
+    "audio": false,
+    "youtube": "thOGiGAzFkI",
+    "inizio_nel_video": 40.5
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Roberto Mancini",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "«La scuola dei ragazzi di Cinecittà» (20 s) non è nelle fonti: dire «sull'Appia Nuova, nel Municipio VII». Aprire con il suo volto, oggi a 14 s. Spezzoni: durata in regola.",
+  "costo": "centesimi",
+  "slug": "vip-cinecitta-roberto-mancini",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 14.4,
+    "a": 18.4,
+    "audio": false,
+    "youtube": "YI-XiP2NUfg",
+    "inizio_nel_video": 35.0
+   },
+   {
+    "da": 46.4,
+    "a": 51.3,
+    "audio": false,
+    "youtube": "5qmRHwx8rZM",
+    "inizio_nel_video": 22.5
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Roberto Morassut",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Deputato in carica eletto nel collegio del Municipio VII, con un video della sua campagna a 18 s: sembra propaganda. Toglierlo.",
+  "costo": "—",
+  "slug": "vip-cinecitta-roberto-morassut",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 15.5,
+    "a": 19.5,
+    "audio": false,
+    "youtube": "rUyDJS3C5xg",
+    "inizio_nel_video": 18.0
+   }
+  ],
+  "stato": "politico",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Riccardo Tozzi",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "A 35 s le Vele di Scampia (Gomorra) stanno sulla frase su Suburra: spostarle. Il liceo Augusto non risulta dalle fonti: verificarlo.",
+  "costo": "centesimi",
+  "slug": "vip-cinecitta-riccardo-tozzi",
+  "pers": [
+   "riccardo-tozzi:1",
+   "riccardo-tozzi:14",
+   "riccardo-tozzi:20"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Ascanio Celestini",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "Spezzoni: cinque, per 21 s in tutto; quelli a 0-5 e a 39-44 s durano 5 s, portarli a 4. Per il resto niente da correggere.",
+  "costo": "gratis",
+  "slug": "vip-cinecitta-ascanio-celestini",
+  "pers": [],
+  "other": [
+   "ascanio-celestini:1",
+   "ascanio-celestini:3"
+  ],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 3.4,
+    "audio": false,
+    "youtube": "DlIFg8f3Eeg",
+    "inizio_nel_video": 87.6
+   },
+   {
+    "da": 6.1,
+    "a": 9.4,
+    "audio": false,
+    "youtube": "DlIFg8f3Eeg",
+    "inizio_nel_video": 73.6
+   },
+   {
+    "da": 9.4,
+    "a": 11.2,
+    "audio": false,
+    "youtube": "DlIFg8f3Eeg",
+    "inizio_nel_video": 98.0
+   },
+   {
+    "da": 23.8,
+    "a": 27.2,
+    "audio": false,
+    "youtube": "DlIFg8f3Eeg",
+    "inizio_nel_video": 23.6
+   },
+   {
+    "da": 32.6,
+    "a": 36.7,
+    "audio": false,
+    "youtube": "KSv03JlBLCw",
+    "inizio_nel_video": 103.6
+   },
+   {
+    "da": 39.0,
+    "a": 42.1,
+    "audio": false,
+    "youtube": "sDwpnMYghfI",
+    "inizio_nel_video": 9.6
+   },
+   {
+    "da": 42.1,
+    "a": 44.9,
+    "audio": false,
+    "youtube": "sDwpnMYghfI",
+    "inizio_nel_video": 1.5
+   },
+   {
+    "da": 44.9,
+    "a": 48.9,
+    "audio": false,
+    "youtube": "_wflVr4RGpM",
+    "inizio_nel_video": 4.6
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Mario Schifano",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "«Dopo la guerra» è in dubbio: per il Palazzo delle Esposizioni la famiglia tornò nel 1941 e fu ospitata negli studi di Cinecittà. È il fatto con cui aprire.",
+  "costo": "centesimi",
+  "slug": "vip-cinecitta-mario-schifano",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Francesco Graziani",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Aprire con «Un campione del mondo del 1982 ha cominciato qui, al Quadraro». Tra 15 e 46 s solo cartelli: inserire una sua foto libera.",
+  "costo": "centesimi",
+  "slug": "vip-cinecitta-francesco-graziani",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cinecittà",
+  "name": "Giancarlo De Sisti",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "La nascita al Quadraro non è verificata (Wikipedia dice Roma). Aprire con il padre deportato dal Quadraro nel 1944, oggi a 46 s. Aggiungere una sua foto libera.",
+  "costo": "centesimi",
+  "slug": "vip-cinecitta-giancarlo-de-sisti",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Max Mariola",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Legame debole: è solo nato qui, è cresciuto a Nettuno. Scrivere subito «Nato alla Garbatella» e chiudere chiedendo chi ricorda la famiglia. Spezzoni dal suo canale: quelli a 0-6 e a 41-47 s durano 6 s, portarli a 4 o chiedergli il permesso.",
+  "costo": "gratis",
+  "slug": "vip-garbatella-max-mariola",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 7.2,
+    "audio": false,
+    "youtube": "TiSQXkKZ-c4",
+    "inizio_nel_video": 483.0
+   },
+   {
+    "da": 11.3,
+    "a": 13.5,
+    "audio": false,
+    "youtube": "TiSQXkKZ-c4",
+    "inizio_nel_video": 1.0
+   },
+   {
+    "da": 41.1,
+    "a": 46.4,
+    "audio": false,
+    "youtube": "TiSQXkKZ-c4",
+    "inizio_nel_video": 541.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Chiara Colosimo",
+  "verdetto": "Bocciato",
+  "voto": "3",
+  "cosa": "Il reel stesso dice che è cresciuta alla Balduina: il legame è solo la sede di partito. Politica in carica, solo cartelli. Toglierlo.",
+  "costo": "—",
+  "slug": "vip-garbatella-chiara-colosimo",
+  "pers": [
+   "chiara-colosimo:2"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 38.4,
+    "a": 43.4,
+    "audio": false,
+    "youtube": "ylJ7RkbUPtI",
+    "inizio_nel_video": 36.0
+   }
+  ],
+  "stato": "politico",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Valerio Mastandrea",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "La Garbatella arriva solo a 28 s: scriverla nei primi secondi. Accorciare l'elenco dei premi e chiudere con una domanda. Spezzoni: quello a 22-27 s dura 5,5 s, portarlo a 4.",
+  "costo": "gratis",
+  "slug": "vip-garbatella-valerio-mastandrea",
+  "pers": [
+   "valerio-mastandrea:10"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 7.5,
+    "a": 13.0,
+    "audio": false,
+    "youtube": "25Raljyp7Aw",
+    "inizio_nel_video": 53.0
+   },
+   {
+    "da": 22.0,
+    "a": 25.9,
+    "audio": false,
+    "youtube": "25Raljyp7Aw",
+    "inizio_nel_video": 84.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Francesco Zizola",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "I primi 4 s sono un cartello vuoto: aprire con la foto della Garbatella (oggi a 4 s). Chiudere con «Avete foto di famiglia dei lotti?». Spezzoni: l'intervista a 15-29 s dura 13,5 s, portarla a 4.",
+  "costo": "gratis",
+  "slug": "vip-garbatella-francesco-zizola",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 12.3,
+    "a": 13.5,
+    "audio": false,
+    "youtube": "JXVxelmg7SY",
+    "inizio_nel_video": 22.0
+   },
+   {
+    "da": 15.6,
+    "a": 22.3,
+    "audio": false,
+    "youtube": "RybIQ8f6mNk",
+    "inizio_nel_video": 31.0
+   },
+   {
+    "da": 22.3,
+    "a": 27.5,
+    "audio": false,
+    "youtube": "dlhigKY48Qg",
+    "inizio_nel_video": 96.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Agostino Di Bartolomei",
+  "verdetto": "Promosso",
+  "voto": "8",
+  "cosa": "Facoltativo: aprire con la sua foto in giallorosso (oggi a 9 s) e «Il capitano venuto da Tor Marancia».",
+  "costo": "gratis",
+  "slug": "vip-garbatella-agostino-di-bartolomei",
+  "pers": [
+   "agostino-di-bartolomei:1",
+   "agostino-di-bartolomei:2",
+   "agostino-di-bartolomei:21",
+   "agostino-di-bartolomei:22",
+   "agostino-di-bartolomei:23",
+   "agostino-di-bartolomei:24",
+   "agostino-di-bartolomei:25"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Clio Ferracuti",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Apre su Francoforte e lei non si vede mai. Aprire con i lotti (oggi a 10 s) e «Una ragazza della Garbatella è campionessa d'Europa». A 37 s togliere i bambini generici.",
+  "costo": "gratis",
+  "slug": "vip-garbatella-clio-ferracuti",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Giovanni De Carolis",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "La palestra alla Garbatella non è confermata dalle fonti aperte: verificarla. Lui non si vede mai: cercare una foto libera.",
+  "costo": "gratis",
+  "slug": "vip-garbatella-giovanni-de-carolis",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Enzo Staiola",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Facoltativo: sulla prima foto scrivere «Il bambino di Ladri di biciclette era della Garbatella».",
+  "costo": "gratis",
+  "slug": "vip-garbatella-enzo-staiola",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Garbatella",
+  "name": "Maurizio Arena",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "A 45 s la «casa dove è nato» è un palazzo qualsiasi: mostrare via della Garbatella 24 o la mappa. Chiudere con una domanda ai residenti.",
+  "costo": "gratis",
+  "slug": "vip-garbatella-maurizio-arena",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torrino",
+  "name": "Fausto Zevi",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Lo scudo a 21-28 s è della tomba Barberini di Palestrina, non di Castel di Decima: dirlo o cambiarlo. Zevi non è del quartiere, il protagonista è la necropoli: aprire con «Sotto la Pontina, tombe di 3.000 anni fa».",
+  "costo": "gratis",
+  "slug": "vip-torrino-fausto-zevi",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torrino",
+  "name": "Davide Di Veroli",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: 15 s di gare in quattro clip sono sport: sostituirle con foto libere. Aprire sulla mappa con «Cresciuto a Mostacciano».",
+  "costo": "centesimi",
+  "slug": "vip-torrino-davide-di-veroli",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 8.6,
+    "a": 10.3,
+    "audio": false,
+    "youtube": "z-n1lBtTTEg",
+    "inizio_nel_video": 55.0
+   },
+   {
+    "da": 28.4,
+    "a": 29.6,
+    "audio": false,
+    "youtube": "l0OgQvBwCAk",
+    "inizio_nel_video": 75.5
+   },
+   {
+    "da": 34.9,
+    "a": 38.5,
+    "audio": false,
+    "youtube": "FebWaQzknPc",
+    "inizio_nel_video": 1131.0
+   },
+   {
+    "da": 46.2,
+    "a": 51.8,
+    "audio": false,
+    "youtube": "z-n1lBtTTEg",
+    "inizio_nel_video": 699.0
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torrino",
+  "name": "Franco Archibugi",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Spezzoni: il filmato su Federico Caffè a 23-25 s è in regola per durata. Accorciare il curriculum (20-47 s) e chiudere sulla casa del Divino Amore, non sulle Dolomiti.",
+  "costo": "centesimi",
+  "slug": "vip-torrino-franco-archibugi",
+  "pers": [],
+  "other": [
+   "franco-archibugi:1",
+   "franco-archibugi:11"
+  ],
+  "clips": [
+   {
+    "da": 23.1,
+    "a": 24.3,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 60.0
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torrino",
+  "name": "Maurizio Nicastro",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "Spezzoni: 27 s di Rai Scuola in quattro clip, la più lunga di 10,5 s: portarle a 4 s l'una. Le foto di abitarearoma.it non sono di Commons come dice la didascalia: chiedere il permesso o sostituirle. Aprire sul Tex di piazza Pazienza.",
+  "costo": "gratis",
+  "slug": "vip-torrino-maurizio-nicastro",
+  "pers": [
+   "maurizio-nicastro:12",
+   "maurizio-nicastro:4"
+  ],
+  "other": [
+   "maurizio-nicastro:13"
+  ],
+  "clips": [
+   {
+    "da": 3.8,
+    "a": 6.4,
+    "audio": false,
+    "youtube": "rai-fumetti-torrino",
+    "inizio_nel_video": 358.9
+   },
+   {
+    "da": 6.4,
+    "a": 11.4,
+    "audio": false,
+    "youtube": "rai-fumetti-torrino",
+    "inizio_nel_video": 228.3
+   },
+   {
+    "da": 11.4,
+    "a": 13.9,
+    "audio": false,
+    "youtube": "rai-fumetti-torrino",
+    "inizio_nel_video": 248.3
+   },
+   {
+    "da": 18.4,
+    "a": 20.4,
+    "audio": false,
+    "youtube": "rai-fumetti-torrino",
+    "inizio_nel_video": 254.3
+   },
+   {
+    "da": 22.9,
+    "a": 28.3,
+    "audio": false,
+    "youtube": "rai-fumetti-torrino",
+    "inizio_nel_video": 61.0
+   },
+   {
+    "da": 33.5,
+    "a": 35.7,
+    "audio": false,
+    "youtube": "rai-fumetti-torrino",
+    "inizio_nel_video": 328.4
+   },
+   {
+    "da": 35.7,
+    "a": 40.8,
+    "audio": false,
+    "youtube": "rai-fumetti-torrino",
+    "inizio_nel_video": 265.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torrino",
+  "name": "Alessandro Bedini",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Le foto dei reperti sono del Museo Nazionale Romano, senza licenza in didascalia: verificarla o chiedere il permesso. Per il resto va bene.",
+  "costo": "gratis",
+  "slug": "vip-torrino-alessandro-bedini",
+  "pers": [],
+  "other": [
+   "alessandro-bedini:19",
+   "alessandro-bedini:2",
+   "alessandro-bedini:20",
+   "alessandro-bedini:21",
+   "alessandro-bedini:3",
+   "alessandro-bedini:4",
+   "alessandro-bedini:6"
+  ],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torrino",
+  "name": "Pedro Manfredini",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Spinaceto arriva solo a 42 s: dirlo nei primi 5 s e chiudere sulla mappa di Spinaceto chiedendo chi lo ricorda.",
+  "costo": "centesimi",
+  "slug": "vip-torrino-pedro-manfredini",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torrino",
+  "name": "Gabriele Pizzurro",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "«Attore rivelazione dell'anno» (42 s) era il premio di un festival, i Farnese Arthouse Award: dirlo. Sostituire i sipari con foto sue e del Teatro del Torrino.",
+  "costo": "centesimi",
+  "slug": "vip-torrino-gabriele-pizzurro",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Torrino",
+  "name": "Enrico Feroci",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Facoltativo: a 10 s un suo ritratto libero. La facciata d'apertura è la stessa del reel su Archibugi.",
+  "costo": "gratis",
+  "slug": "vip-torrino-enrico-feroci",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Angelo Bonelli",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Deputato in carica raccontato solo in positivo: vedi la regola sui politici. «Cresciuto a Casal Bernocchi» non è su Wikipedia: verificarlo. Spezzoni: quello a 11-17 s dura 6 s, portarlo a 4.",
+  "costo": "centesimi",
+  "slug": "vip-ostia-angelo-bonelli",
+  "pers": [
+   "angelo-bonelli:22"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 11.3,
+    "a": 16.2,
+    "audio": false,
+    "youtube": "4w8loajkVTo",
+    "inizio_nel_video": 338.0
+   },
+   {
+    "da": 43.2,
+    "a": 46.2,
+    "audio": false,
+    "youtube": "XQMDiFQNs2k",
+    "inizio_nel_video": 185.0
+   }
+  ],
+  "stato": "politico",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Federica Angeli",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: durata in regola (2-3 s); resta da togliere in didascalia la frase sulla licenza CC BY-SA.",
+  "costo": "gratis",
+  "slug": "vip-ostia-federica-angeli",
+  "pers": [
+   "federica-angeli:1",
+   "federica-angeli:2"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 35.4,
+    "a": 37.7,
+    "audio": false,
+    "youtube": "k2xnlEF_D6Q",
+    "inizio_nel_video": 14.0
+   },
+   {
+    "da": 43.9,
+    "a": 50.0,
+    "audio": false,
+    "youtube": "5zr9T5DRTuU",
+    "inizio_nel_video": 80.5
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Luca Ward",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Aprire con «Faceva il bagnino a Ostia, oggi è la voce del Gladiatore» sulla foto della spiaggia (oggi a 11 s). Troppi secondi di sola scritta sul sipario. Spezzoni: la sala di doppiaggio a 20-26 s dura 5,5 s, portarla a 4.",
+  "costo": "centesimi",
+  "slug": "vip-ostia-luca-ward",
+  "pers": [
+   "luca-ward:1",
+   "luca-ward:3"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 20.6,
+    "a": 23.8,
+    "audio": false,
+    "youtube": "0qKRLAbvbHQ",
+    "inizio_nel_video": 20.0
+   },
+   {
+    "da": 23.8,
+    "a": 25.7,
+    "audio": false,
+    "youtube": "ECEgpFPVFns",
+    "inizio_nel_video": 79.45
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Micaela Ramazzotti",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: il trailer a 24-37 s dura 13,5 s, portarlo a 4. Per il resto niente da correggere.",
+  "costo": "gratis",
+  "slug": "vip-ostia-micaela-ramazzotti",
+  "pers": [
+   "micaela-ramazzotti:2"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 3.3,
+    "a": 5.5,
+    "audio": false,
+    "youtube": "rLCN_1YOg_c",
+    "inizio_nel_video": 31.6
+   },
+   {
+    "da": 24.2,
+    "a": 26.8,
+    "audio": false,
+    "youtube": "aAXOPOVLWTE",
+    "inizio_nel_video": 160.5
+   },
+   {
+    "da": 26.8,
+    "a": 30.8,
+    "audio": false,
+    "youtube": "2_HwFuRRPu0",
+    "inizio_nel_video": 27.5
+   },
+   {
+    "da": 30.8,
+    "a": 33.8,
+    "audio": false,
+    "youtube": "HAIxFjDYr78",
+    "inizio_nel_video": 49.0
+   },
+   {
+    "da": 33.8,
+    "a": 36.6,
+    "audio": false,
+    "youtube": "1UHt9QBT3SM",
+    "inizio_nel_video": 105.9
+   },
+   {
+    "da": 38.8,
+    "a": 42.7,
+    "audio": false,
+    "youtube": "1UHt9QBT3SM",
+    "inizio_nel_video": 10.9
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Guido Calza",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Cinque foto sono dell'Archivio del Parco archeologico di Ostia antica, non di Commons come dice la didascalia: indicare la licenza o chiedere il permesso. Per il resto è il migliore del quartiere.",
+  "costo": "gratis",
+  "slug": "vip-ostia-guido-calza",
+  "pers": [
+   "guido-calza:34",
+   "guido-calza:35",
+   "guido-calza:37",
+   "guido-calza:38"
+  ],
+  "other": [
+   "guido-calza:39"
+  ],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Luca Serianni",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Ostia arriva solo a 39 s, con la morte. Scrivere nei primi 2 s «Il professore che ha insegnato l'italiano all'Italia viveva a Ostia». Meno cartelli tra 20 e 37 s.",
+  "costo": "centesimi",
+  "slug": "vip-ostia-luca-serianni",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Matteo Miceli",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "L'infanzia a Ostia non è confermata da Wikipedia, che dice Roma: verificarla prima di pubblicare. Voce troppo veloce: togliere una frase.",
+  "costo": "centesimi",
+  "slug": "vip-ostia-matteo-miceli",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Laura Adriani",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Elenco di titoli su sipario rosso, senza una sua foto né un ricordo di Ostia. Rifarlo attorno a un aneddoto locale, oppure toglierlo.",
+  "costo": "centesimi",
+  "slug": "vip-ostia-laura-adriani",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Ostia",
+  "name": "Lorenzo Richelmy",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Dopo il liceo di Ostia Lido è solo un elenco di film su sipario, senza immagini di lui: quasi uguale al reel su Laura Adriani. Rifarlo con un ricordo del liceo, oppure toglierlo.",
+  "costo": "centesimi",
+  "slug": "vip-ostia-lorenzo-richelmy",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Marconi",
+  "name": "Renata Polverini",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Le foto della Magliana a 0-5 s e 42-50 s sono sfocate e irriconoscibili: metterle nitide, con la scritta «Magliana» all'inizio. Chiudere con «Anche voi ricordate la Magliana col fango?».",
+  "costo": "gratis",
+  "slug": "vip-marconi-renata-polverini",
+  "pers": [
+   "renata-polverini:2",
+   "renata-polverini:3",
+   "renata-polverini:5",
+   "renata-polverini:8"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Marconi",
+  "name": "Carl Brave",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Il quartiere arriva solo a 12 s: aprire con la mappa e «Nato a viale Marconi». Sulla scena del basket aggiungere che giocava nel Vigna Pia. Chiudere con una domanda.",
+  "costo": "centesimi",
+  "slug": "vip-marconi-carl-brave",
+  "pers": [
+   "carl-brave:1",
+   "carl-brave:2",
+   "carl-brave:4"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Marconi",
+  "name": "Ilary Blasi",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "«Nata al Portuense» non risulta su Wikipedia: verificare la fonte. Spezzoni: lo spot in apertura dura 9,5 s e Passaparola 6,5 s, portarli a 4 s l'uno.",
+  "costo": "centesimi",
+  "slug": "vip-marconi-ilary-blasi",
+  "pers": [
+   "ilary-blasi:2",
+   "ilary-blasi:4"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 9.0,
+    "audio": false,
+    "youtube": "Hmc5VuNFPOs",
+    "inizio_nel_video": 26.5
+   },
+   {
+    "da": 24.3,
+    "a": 30.5,
+    "audio": false,
+    "youtube": "z_8v5qohuxw",
+    "inizio_nel_video": 27.0
+   },
+   {
+    "da": 32.7,
+    "a": 37.5,
+    "audio": false,
+    "youtube": "mfbBKJ1IABE",
+    "inizio_nel_video": 84.5
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Marconi",
+  "name": "Max Giusti",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: 37 secondi su 55 sono filmati tv. Tenerne due o tre da 4 s e riempire il resto con foto. Chiudere chiedendo chi l'ha conosciuto a Casetta Mattei.",
+  "costo": "gratis",
+  "slug": "vip-marconi-max-giusti",
+  "pers": [
+   "max-giusti:1"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 11.1,
+    "a": 16.8,
+    "audio": false,
+    "youtube": "q68xOYMotLw",
+    "inizio_nel_video": 93.4
+   },
+   {
+    "da": 20.6,
+    "a": 24.9,
+    "audio": false,
+    "youtube": "rOqERqVju_g",
+    "inizio_nel_video": 17.4
+   },
+   {
+    "da": 24.9,
+    "a": 27.6,
+    "audio": false,
+    "youtube": "xqZY1ZbXtDM",
+    "inizio_nel_video": 13.6
+   },
+   {
+    "da": 27.6,
+    "a": 32.5,
+    "audio": false,
+    "youtube": "Ine9NYpfgRs",
+    "inizio_nel_video": 2.7
+   },
+   {
+    "da": 32.5,
+    "a": 35.9,
+    "audio": false,
+    "youtube": "bqdfhxABUTA",
+    "inizio_nel_video": 20.0
+   },
+   {
+    "da": 35.9,
+    "a": 39.6,
+    "audio": false,
+    "youtube": "fsDltXXuMIA",
+    "inizio_nel_video": 0.3
+   },
+   {
+    "da": 39.6,
+    "a": 43.9,
+    "audio": false,
+    "youtube": "RCvuMp58fEY",
+    "inizio_nel_video": 14.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Marconi",
+  "name": "Alessandra Maiorino",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Senatrice in carica: vedi la regola sui politici. La Magliana a 0-6 s è sfocata: usare una foto nitida. Accorciare 18-30 s.",
+  "costo": "centesimi",
+  "slug": "vip-marconi-alessandra-maiorino",
+  "pers": [
+   "alessandra-maiorino:3",
+   "alessandra-maiorino:4"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "politico",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Marconi",
+  "name": "Andrea Riccardi",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Non è del quartiere: da studente andava nelle baracche di Ponte Marconi. Dirlo subito e chiudere sul Tevere a Ponte Marconi, chiedendo chi ricorda le baracche.",
+  "costo": "centesimi",
+  "slug": "vip-marconi-andrea-riccardi",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Marconi",
+  "name": "Debora Serracchiani",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Deputata in carica: vedi la regola sui politici. Nel video, a 51 s rimettere la foto nitida del Corviale sotto «Da Corviale a Montecitorio».",
+  "costo": "gratis",
+  "slug": "vip-marconi-debora-serracchiani",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "politico",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Marconi",
+  "name": "Guendalina Salimei",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "«11 piani» è in dubbio: Wikipedia dice nove. Legame solo professionale. Tra 16 e 47 s solo cartelli su fondo scuro: usare le foto del Corviale.",
+  "costo": "centesimi",
+  "slug": "vip-marconi-guendalina-salimei",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Monteverde",
+  "name": "Massimo D'Alema",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "In didascalia «visse a Monteverde Vecchio» non è nella fonte: scrivere che lì frequentava i Pionieri. Facoltativo: all'inizio la scritta «Monteverde Vecchio, anni Cinquanta».",
+  "costo": "gratis",
+  "slug": "vip-monteverde-massimo-d-alema",
+  "pers": [
+   "massimo-d-alema:33",
+   "massimo-d-alema:35",
+   "massimo-d-alema:8"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Monteverde",
+  "name": "Frida Giannini",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "Spezzoni: la sfilata Gucci dura 4 s, in regola; resta da togliere in didascalia la frase sulla licenza CC BY-SA.",
+  "costo": "gratis",
+  "slug": "vip-monteverde-frida-giannini",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 16.4,
+    "a": 19.3,
+    "audio": false,
+    "youtube": "yU-RMuEihbE",
+    "inizio_nel_video": 28.0
+   },
+   {
+    "da": 29.8,
+    "a": 33.7,
+    "audio": false,
+    "youtube": "yU-RMuEihbE",
+    "inizio_nel_video": 170.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Monteverde",
+  "name": "Roberto Gualtieri",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Sindaco in carica: vedi la regola sui politici; da non pubblicare vicino alle comunali. Solo tappe di successo e nessun luogo del quartiere.",
+  "costo": "gratis",
+  "slug": "vip-monteverde-roberto-gualtieri",
+  "pers": [
+   "roberto-gualtieri:1",
+   "roberto-gualtieri:6",
+   "roberto-gualtieri:8",
+   "roberto-gualtieri:9"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "politico",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Monteverde",
+  "name": "Carlo Emilio Gadda",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Apre su via Merulana, che è all'Esquilino: aprire con la mappa di via Innocenzo X (oggi a 20 s). Verificare indirizzo e anni. Tagliare l'epigrafe finale (42-56 s). Spezzoni: il filmato del 1962 è in regola (2,5 s); il trailer non sono riuscito a misurarlo.",
+  "costo": "gratis",
+  "slug": "vip-monteverde-carlo-emilio-gadda",
+  "pers": [
+   "carlo-emilio-gadda:2",
+   "carlo-emilio-gadda:23",
+   "carlo-emilio-gadda:24"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 4.0,
+    "audio": false,
+    "youtube": "PUsZpFMA4pQ",
+    "inizio_nel_video": 34.9
+   },
+   {
+    "da": 31.5,
+    "a": 36.6,
+    "audio": false,
+    "youtube": "PUsZpFMA4pQ",
+    "inizio_nel_video": 19.7
+   },
+   {
+    "da": 39.4,
+    "a": 42.4,
+    "audio": false,
+    "youtube": "nsy1KL8dq2M",
+    "inizio_nel_video": 5.8
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Monteverde",
+  "name": "Massimiliano Fuksas",
+  "verdetto": "Promosso",
+  "voto": "7",
+  "cosa": "Niente.",
+  "costo": "—",
+  "slug": "vip-monteverde-massimiliano-fuksas",
+  "pers": [
+   "massimiliano-fuksas:13",
+   "massimiliano-fuksas:2",
+   "massimiliano-fuksas:21",
+   "massimiliano-fuksas:23",
+   "massimiliano-fuksas:24",
+   "massimiliano-fuksas:34"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Monteverde",
+  "name": "Maurits Cornelis Escher",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "A 7-14 s «Qui vive» è detto su un'altra villa, non su via Poerio 122: tenere la foto della targa e della facciata fino a 14 s.",
+  "costo": "gratis",
+  "slug": "vip-monteverde-maurits-cornelis-escher",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Monteverde",
+  "name": "Alex Britti",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "«Qui nasce» è detto su una villa qualsiasi e lui non si vede mai, anche se su Commons ci sono foto libere. Aprire con «Ha suonato con Ray Charles. Ed è nato a Monteverde».",
+  "costo": "centesimi",
+  "slug": "vip-monteverde-alex-britti",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Monteverde",
+  "name": "Concetta Castilletti",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Il legame è solo di lavoro (lo Spallanzani): dirlo. La frase finale non coincide con la fonte trovata: verificarla o tagliarla a 46 s.",
+  "costo": "centesimi",
+  "slug": "vip-monteverde-concetta-castilletti",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Aurelio",
+  "name": "Franco Bernabè",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Non è del quartiere: ha solo presieduto la Quadriennale, che ha sede a Villa Carpegna. Venti secondi di carriera tra Eni e Telecom. Toglierlo.",
+  "costo": "—",
+  "slug": "vip-aurelio-franco-bernabe",
+  "pers": [
+   "franco-bernabe:4"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 44.9,
+    "a": 49.3,
+    "audio": false,
+    "youtube": "U61LkUOOemo",
+    "inizio_nel_video": 0.5
+   }
+  ],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Aurelio",
+  "name": "Bombolo (Franco Lechner)",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Spezzoni: la scena con Tomas Milian a 35-39 s dura circa 4 s, al limite della regola. Aprire con «Bombolo abitava qui, a Boccea» e scrivere la via sulla mappa a 32 s.",
+  "costo": "gratis",
+  "slug": "vip-aurelio-bombolo",
+  "pers": [
+   "bombolo:1",
+   "bombolo:2",
+   "bombolo:3"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 33.5,
+    "a": 39.0,
+    "audio": false,
+    "youtube": "eRW5ixOFQTo",
+    "inizio_nel_video": 63.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Aurelio",
+  "name": "Riccardo Calafiori",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "Spezzoni: i 10 s di Croazia-Italia (8-18 s) sono una partita: sostituirli con una grafica dell'azione. Scrivere subito «Ha iniziato qui: Petriana, Colle del Gelsomino».",
+  "costo": "gratis",
+  "slug": "vip-aurelio-riccardo-calafiori",
+  "pers": [
+   "riccardo-calafiori:7",
+   "riccardo-calafiori:8",
+   "riccardo-calafiori:9"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 7.9,
+    "a": 17.1,
+    "audio": false,
+    "youtube": "ECZsgcsEl0E",
+    "inizio_nel_video": 2.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Aurelio",
+  "name": "Emanuele Stablum",
+  "verdetto": "Promosso",
+  "voto": "8",
+  "cosa": "Niente.",
+  "costo": "—",
+  "slug": "vip-aurelio-emanuele-stablum",
+  "pers": [
+   "emanuele-stablum:1",
+   "emanuele-stablum:2",
+   "emanuele-stablum:3",
+   "emanuele-stablum:4",
+   "emanuele-stablum:5"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "promosso",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Aurelio",
+  "name": "Sarah Cosulich",
+  "verdetto": "Bocciato",
+  "voto": "3",
+  "cosa": "Non è del quartiere: ha lavorato alla Quadriennale, a Villa Carpegna. Curriculum di sigle, lei non compare mai, e ripete il reel su Bernabè. Toglierlo.",
+  "costo": "—",
+  "slug": "vip-aurelio-sarah-cosulich",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Aurelio",
+  "name": "Daniele Portanova",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Lui non si vede mai, anche se su Commons c'è una foto libera: metterla a 9 s e a 30 s. A 15 s la mappa di Montespaccato con «Qui giocava a 5 anni».",
+  "costo": "gratis",
+  "slug": "vip-aurelio-daniele-portanova",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Aurelio",
+  "name": "Federico Peluso",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Lui non si vede mai, anche se su Commons c'è una foto libera: aprire con quella. Ha la stessa apertura di Calafiori: pubblicarli a settimane di distanza.",
+  "costo": "gratis",
+  "slug": "vip-aurelio-federico-peluso",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Aurelio",
+  "name": "Aurora Giovinazzo",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Aprire con «La protagonista di Freaks Out è cresciuta qui» sulla chiesa di Casalotti. Tra 12 e 49 s troppi cartelli di solo testo: metà vanno sostituiti con foto o mappa.",
+  "costo": "centesimi",
+  "slug": "vip-aurelio-aurora-giovinazzo",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Primavalle",
+  "name": "Virginia Raggi",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Consigliera comunale in carica: vedi la regola sui politici. Sul video niente da correggere.",
+  "costo": "—",
+  "slug": "vip-primavalle-virginia-raggi",
+  "pers": [
+   "virginia-raggi:31",
+   "virginia-raggi:5"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "politico",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Primavalle",
+  "name": "Federico Caffè",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "Spezzoni: 28 s di filmati tv in tre tratti, il più lungo di 18 s (9-27 s): portarli a 4 s l'uno e riempire con foto. Per il resto niente da correggere.",
+  "costo": "gratis",
+  "slug": "vip-primavalle-federico-caffe",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 4.5,
+    "a": 7.3,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 207.0
+   },
+   {
+    "da": 9.7,
+    "a": 12.3,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 228.3
+   },
+   {
+    "da": 12.3,
+    "a": 17.4,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 225.0
+   },
+   {
+    "da": 17.4,
+    "a": 22.4,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 17.2
+   },
+   {
+    "da": 22.4,
+    "a": 24.7,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 527.0
+   },
+   {
+    "da": 24.7,
+    "a": 26.9,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 971.0
+   },
+   {
+    "da": 30.7,
+    "a": 34.8,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 38.9
+   },
+   {
+    "da": 40.1,
+    "a": 43.3,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 241.0
+   },
+   {
+    "da": 43.3,
+    "a": 45.6,
+    "audio": false,
+    "youtube": "Won8Fj5hZiY",
+    "inizio_nel_video": 88.0
+   },
+   {
+    "da": 50.5,
+    "a": 54.0,
+    "audio": false,
+    "youtube": "2iiCrVOnT-w",
+    "inizio_nel_video": 60.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Primavalle",
+  "name": "Franco Califano",
+  "verdetto": "Da correggere",
+  "voto": "8",
+  "cosa": "Spezzoni: Mia Martini che canta (34-44 s) e Sanremo 2005 (46-50 s) sono esibizioni musicali: sostituirle con foto. Il filmato di Primavalle nel 1972 è in regola.",
+  "costo": "gratis",
+  "slug": "vip-primavalle-franco-califano",
+  "pers": [
+   "franco-califano:1",
+   "franco-califano:2"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 17.6,
+    "a": 20.2,
+    "audio": false,
+    "youtube": "9P_HPzBfTCA",
+    "inizio_nel_video": 0.5
+   },
+   {
+    "da": 33.9,
+    "a": 40.6,
+    "audio": false,
+    "youtube": "IF7TiJVVi-E",
+    "inizio_nel_video": 40.0
+   },
+   {
+    "da": 40.6,
+    "a": 43.2,
+    "audio": false,
+    "youtube": "1yzCjvnzlFw",
+    "inizio_nel_video": 106.0
+   },
+   {
+    "da": 46.1,
+    "a": 49.9,
+    "audio": false,
+    "youtube": "B_ly10bZoLw",
+    "inizio_nel_video": 84.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Primavalle",
+  "name": "Francesco Crucitti",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Il legame è solo il Gemelli: abitava fuori dal municipio. A 7 s scrivere «Il Gemelli, qui a Pineta Sacchetti». Spezzoni: piazza San Pietro in apertura dura 7,5 s, portarla a 4.",
+  "costo": "gratis",
+  "slug": "vip-primavalle-francesco-crucitti",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 7.2,
+    "audio": false,
+    "youtube": "OWp1qR6BaME",
+    "inizio_nel_video": 10.5
+   },
+   {
+    "da": 7.2,
+    "a": 9.3,
+    "audio": false,
+    "youtube": "T_qBLUfNauI",
+    "inizio_nel_video": 0.2
+   },
+   {
+    "da": 9.3,
+    "a": 12.0,
+    "audio": false,
+    "youtube": "7XxcDgn1RaI",
+    "inizio_nel_video": 43.8
+   },
+   {
+    "da": 30.7,
+    "a": 37.6,
+    "audio": false,
+    "youtube": "OWp1qR6BaME",
+    "inizio_nel_video": 105.5
+   },
+   {
+    "da": 37.6,
+    "a": 42.5,
+    "audio": false,
+    "youtube": "T_qBLUfNauI",
+    "inizio_nel_video": 50.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Primavalle",
+  "name": "Giovanni Scambia",
+  "verdetto": "Bocciato",
+  "voto": "4",
+  "cosa": "Nessun legame con il quartiere oltre al lavoro al Gemelli: è un elenco di carriera. Toglierlo, o unirlo a Crucitti e Alfieri in un solo reel. La foto è del Policlinico Gemelli, non di Commons.",
+  "costo": "—",
+  "slug": "vip-primavalle-giovanni-scambia",
+  "pers": [
+   "giovanni-scambia:7"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 25.1,
+    "a": 28.8,
+    "audio": false,
+    "youtube": "T_qBLUfNauI",
+    "inizio_nel_video": 0.2
+   }
+  ],
+  "stato": "bocciato",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Primavalle",
+  "name": "Sergio Alfieri",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "A 7 s un chirurgo qualsiasi sembra Alfieri che opera il Papa: scrivere «immagine di repertorio». Legame solo di lavoro: dire «lavora qui, al Gemelli».",
+  "costo": "gratis",
+  "slug": "vip-primavalle-sergio-alfieri",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Primavalle",
+  "name": "Antonio Giuliani",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Lui non si vede mai: da 14 a 50 s solo cartelli. Inserire una sua foto. Aprire con «Da muratore a Primavalle alla voce di Netflix».",
+  "costo": "centesimi",
+  "slug": "vip-primavalle-antonio-giuliani",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Primavalle",
+  "name": "Fabrizio Bracconeri",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "A 45 s «officina di Primavalle» non è nella fonte, che dice solo «l'officina dello zio»: dire «Da Primavalle alla televisione». Lui non si vede mai: inserire una sua foto.",
+  "costo": "centesimi",
+  "slug": "vip-primavalle-fabrizio-bracconeri",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cassia",
+  "name": "Alberto Burri",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "Grottarossa arriva solo a 37 s: aprire con «Il più grande artista di via di Grottarossa? Prima era un medico». La cifra «89.923 m²» non è nella fonte: scrivere «quasi 90.000». Spezzoni: il filmato del 1960 a 26-33 s dura 7 s, portarlo a 4.",
+  "costo": "centesimi",
+  "slug": "vip-cassia-alberto-burri",
+  "pers": [
+   "alberto-burri:1",
+   "alberto-burri:9"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 16.7,
+    "a": 18.9,
+    "audio": false,
+    "youtube": "PCbU88rRkPo",
+    "inizio_nel_video": 112.0
+   },
+   {
+    "da": 21.2,
+    "a": 25.8,
+    "audio": false,
+    "youtube": "PCbU88rRkPo",
+    "inizio_nel_video": 60.0
+   },
+   {
+    "da": 25.8,
+    "a": 32.0,
+    "audio": false,
+    "youtube": "PCbU88rRkPo",
+    "inizio_nel_video": 383.5
+   },
+   {
+    "da": 52.2,
+    "a": 54.5,
+    "audio": false,
+    "youtube": "LAuVIsox3xM",
+    "inizio_nel_video": 38.0
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cassia",
+  "name": "Erino Angelo Rendina",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "«750 interventi l'anno» non è verificato: toglierlo o citare la fonte. Chiudere con «Sapevate che questi primati nascono a Grottarossa?». Spezzoni: l'intervista tv non sono riuscito a misurarla; verificare che stia entro 4 s.",
+  "costo": "centesimi",
+  "slug": "vip-cassia-erino-angelo-rendina",
+  "pers": [],
+  "other": [],
+  "clips": [
+   {
+    "da": 10.8,
+    "a": 18.9,
+    "audio": false,
+    "youtube": "-Xf0O4AGwoM",
+    "inizio_nel_video": 524.5
+   },
+   {
+    "da": 21.9,
+    "a": 26.5,
+    "audio": false,
+    "youtube": "-Xf0O4AGwoM",
+    "inizio_nel_video": 141.0
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cassia",
+  "name": "Roberta Serdoz",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "Il legame con Vigna Clara non è dimostrato: verificarlo, altrimenti toglierla. Aprire sulla foto di Santa Chiara (7 s) e tagliare il curriculum (12-46 s). Spezzoni: durata al limite (4,5 s).",
+  "costo": "centesimi",
+  "slug": "vip-cassia-roberta-serdoz",
+  "pers": [
+   "roberta-serdoz:9"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 10.0,
+    "a": 10.9,
+    "audio": false,
+    "youtube": "N4mUwJhZpAs",
+    "inizio_nel_video": 2.2
+   },
+   {
+    "da": 20.2,
+    "a": 23.9,
+    "audio": false,
+    "youtube": "3SLUDhMroZc",
+    "inizio_nel_video": 6.0
+   }
+  ],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cassia",
+  "name": "Venanzo Crocetti",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "Il 1951 è l'anno del concorso, non del trasloco sulla Cassia: togliere l'anno. Chiudere con «Ci siete mai entrati?». Spezzoni dal canale del museo: quello finale a 44-52 s dura 7,5 s, portarlo a 4 o chiedere il permesso al museo.",
+  "costo": "gratis",
+  "slug": "vip-cassia-venanzo-crocetti",
+  "pers": [
+   "venanzo-crocetti:1"
+  ],
+  "other": [],
+  "clips": [
+   {
+    "da": 0.0,
+    "a": 6.1,
+    "audio": false,
+    "youtube": "eC6wyKVOG2I",
+    "inizio_nel_video": 17.4
+   },
+   {
+    "da": 6.1,
+    "a": 10.0,
+    "audio": false,
+    "youtube": "eC6wyKVOG2I",
+    "inizio_nel_video": 98.2
+   },
+   {
+    "da": 44.7,
+    "a": 51.2,
+    "audio": false,
+    "youtube": "TtaRNvLd3yU",
+    "inizio_nel_video": 64.0
+   }
+  ],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cassia",
+  "name": "Blanche Baker",
+  "verdetto": "Da correggere",
+  "voto": "5",
+  "cosa": "La scuola di via Cassia non si vede mai: mostrarla dall'inizio. Togliere 34-41 s e chiudere sulla scuola con «Ci siete passati davanti?».",
+  "costo": "centesimi",
+  "slug": "vip-cassia-blanche-baker",
+  "pers": [
+   "blanche-baker:6",
+   "blanche-baker:7",
+   "blanche-baker:8"
+  ],
+  "other": [],
+  "clips": [],
+  "stato": "centesimi",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cassia",
+  "name": "Claudio Colica",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "«Cresciuto a Ponte Milvio» viene da un articolo del Corriere che da qui non si apre: ricontrollarlo. Mostrare Ponte Milvio dall'inizio.",
+  "costo": "gratis",
+  "slug": "vip-cassia-claudio-colica",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cassia",
+  "name": "Humaira Begum",
+  "verdetto": "Da correggere",
+  "voto": "7",
+  "cosa": "La regina non si vede mai: su Commons c'è una foto di pubblico dominio del 1963, da usare a 10 s e a 30-37 s. Chiudere sulla mappa dell'Olgiata con «Qualcuno se la ricorda?».",
+  "costo": "gratis",
+  "slug": "vip-cassia-humaira-begum",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ },
+ {
+  "area": "Cassia",
+  "name": "Amedeo Velitti",
+  "verdetto": "Da correggere",
+  "voto": "6",
+  "cosa": "La «libreria» mostrata è una libreria di Londra e all'inizio c'è la stazione, non piazza Jacini: usare foto vere. Tutto poggia su un solo articolo non verificato: ricontrollarlo.",
+  "costo": "gratis",
+  "slug": "vip-cassia-amedeo-velitti",
+  "pers": [],
+  "other": [],
+  "clips": [],
+  "stato": "gratis",
+  "done": false,
+  "esito": ""
+ }
+]

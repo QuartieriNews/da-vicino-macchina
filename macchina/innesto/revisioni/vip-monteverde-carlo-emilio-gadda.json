@@ -1,0 +1,72 @@
+{
+ "id": "vip-monteverde-carlo-emilio-gadda",
+ "rubrica": "vip-del-quartiere",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/monteverde/vip-monteverde-carlo-emilio-gadda.mp4",
+ "titolo": "vip monteverde carlo emilio gadda",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere c'è ed è preciso (via Innocenzo X a Monteverde Vecchio), contestualizzato con il circolo letterario dell'epoca.",
+   "Manca un vero aneddoto o episodio locale sorprendente: dice solo dove abitava e che ha scritto il libro.",
+   "La chiusura è troncata e non c'è una vera domanda finale che stimoli i commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio aneddotico sulla sua vita a Monteverde (ad esempio le sue abitudini quotidiane, le nevrosi o gli incontri al bar con gli altri scrittori)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riscrivere la domanda finale per invitare gli abitanti a rispondere (es. 'Sapevate che l'autore del Pasticciaccio ha vissuto proprio qui a Monteverde?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1057,
+   "token_out": 299,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Manca un ritratto o una foto storica di Gadda quando viene introdotto (-1 punto grave).",
+   "Troppi cartelli grafici di solo testo o icone invece di vedere i luoghi o foto d'epoca tra 9 e 30 secondi (-0.5 lieve).",
+   "Struttura chiara e mappa ben usata, ma visivamente poco agganciante nei primi secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 10 s inserire una foto/ritratto reale di Carlo Emilio Gadda invece della sola scritta testuale",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 21 e 30 s sostituire le grafiche con icone e testi (fiammiferi, radio, lista vicini) con foto storiche della sede Rai o dei personaggi citati",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5474,
+   "token_out": 296,
+   "usd": 0.00522,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:39"
+}

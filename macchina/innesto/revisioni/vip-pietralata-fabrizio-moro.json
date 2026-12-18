@@ -1,0 +1,91 @@
+{
+ "id": "vip-pietralata-fabrizio-moro",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-fabrizio-moro.mp4",
+ "titolo": "vip pietralata fabrizio moro",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con San Basilio c'è ed è forte, ma manca l'indicazione di un luogo preciso (una via, un lotto)",
+   "Dopo l'inizio sulla cantina diventa un banale elenco cronologico di successi senza più legami col quartiere",
+   "Manca del tutto la domanda finale che invita all'interazione"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi il riferimento a una via o a un lotto specifico di San Basilio dove viveva",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Taglia l'elenco dei premi (Sanremo, film, Canzonissima) e inserisci un aneddoto di quartiere legato alla sua giovinezza o alla musica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi una domanda finale per la community (es. 'Qual è la sua canzone a cui sei più legato?')",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel 2016 Fabrizio Moro non ha vinto Canzonissima (trasmissione conclusa decenni prima); forse si intende un programma TV o un altro premio"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1067,
+   "token_out": 364,
+   "usd": 0.00217,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi a voce si parla di San Basilio anziché di Pietralata (quartiere del canale).",
+   "Togli 1 punto: presenza di un fatto inventato nel finale (Canzonissima nella primavera 2026).",
+   "Togli mezzo punto: manca del tutto la domanda/invito a rispondere di chiusura.",
+   "Conto: 8 - 1 - 1 - 0.5 = 5.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s chiarire subito a voce e a testo il legame con Pietralata invece di nominare solo San Basilio",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 43-47 s eliminare l'allucinazione su 'Canzonissima nella primavera 2026' e sostituirla con la domanda finale prevista dalla rubrica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 13-26 s alternare i cartelli grafici con foto reali di repertorio o del quartiere per ridurre la grafica a schermo pieno",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 43 s si dice che 'nella primavera del 2026 vince Canzonissima': è un evento futuro inesistente/allucinazione dell'IA."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5391,
+   "token_out": 427,
+   "usd": 0.00564,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel 2016 Fabrizio Moro non ha vinto Canzonissima (trasmissione conclusa decenni prima); forse si intende un programma TV o un altro premio"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "reel 5.5 sotto 6,5",
+  "fatto da verificare: Nel 2016 Fabrizio Moro non ha vinto Canzonissima (trasmissione conclusa decenni prima); forse si intende un programma TV o un altro premio"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:45"
+}

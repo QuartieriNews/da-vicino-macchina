@@ -1,0 +1,77 @@
+{
+ "id": "vip-prati-gianni-borgna",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-gianni-borgna.mp4",
+ "titolo": "vip prati gianni borgna",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale del format: aver solo studiato nel quartiere (al Mamiani) non basta per essere considerato un VIP del quartiere",
+   "Manca del tutto il racconto del legame vissuto con Prati/Delle Vittorie: è solo un riassunto biografico e cittadino (l'Auditorium è al Flaminio)",
+   "La domanda finale è slegata dal personaggio e poco coinvolgente"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Dimostrare che Gianni Borgna ha vissuto o è cresciuto a Prati indicando l'indirizzo o la zona precisa di residenza, altrimenti il soggetto non rispetta le regole della rubrica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere aneddoti specifici ambientati nel quartiere (non solo la carriera generale romana o all'Auditorium)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda finale chiedendo un ricordo legato a lui o alla Notte Bianca invece di una domanda generica sugli ex studenti del Mamiani",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il legame con Prati sembra limitarsi agli anni di studio al Liceo Mamiani, violando il criterio esplicito 'chi ci ha solo lavorato o studiato non basta'"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1066,
+   "token_out": 403,
+   "usd": 0.00231,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): a 0s nella prima scritta e prima frase non è stato usato 'quartiere Prati' ma solo 'Prati', violando la regola specifica dell'account.",
+   "Ritmo e montaggio dei luoghi reali ben calibrati con domanda finale e coda corrette."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta in «QUARTIERE PRATI: LA NOTTE BIANCA...» e la prima frase della voce specificando «nel quartiere Prati» anziché «a Prati»",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6118,
+   "token_out": 224,
+   "usd": 0.00543,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («La prima notte bianca di Roma la inventata un ex ragazzo degli ceomami anni a Pr…»): va detto «quartiere Prati»",
+  "fatto da verificare: Il legame con Prati sembra limitarsi agli anni di studio al Liceo Mamiani, violando il criterio esplicito 'chi ci ha solo lavorato o studiato non basta'"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:50"
+}

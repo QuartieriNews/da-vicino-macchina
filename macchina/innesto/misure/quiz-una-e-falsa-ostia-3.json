@@ -1,0 +1,244 @@
+{
+ "durata_s": 62.67,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 38.8,
+   "durata_s": 12.2
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conoscita vero ostia? Una di queste tre è falsa. Uno. Nel piazzale delle corporazioni a ostia antica, i mosaici ricordano armatori e mercanti con navi e del fini. Due. L'idroscalo di ostia, nel 1919, ma ha qui per volare fino in America. Dre. Il teatro di ostia antica lo fece costrure a grippa, il braccio destro dell'imperatore a costo. Qual è falsa? Quattro secondi? Uno. Vero. Due. Falso. Fui inaugurato nel 1919 per collegare in volo Roma con le coste del Nord Africa. L'erosione lo fece chiudere nel 1922, ma riapri nel 1926. Dre. Vero. Ci sei cascato? Qual è di sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 2.6,
+    "t": "Conoscita vero ostia?"
+   },
+   {
+    "da": 2.6,
+    "a": 5.6,
+    "t": "Una di queste tre è falsa."
+   },
+   {
+    "da": 5.6,
+    "a": 6.6,
+    "t": "Uno."
+   },
+   {
+    "da": 6.6,
+    "a": 9.6,
+    "t": "Nel piazzale delle corporazioni a ostia antica,"
+   },
+   {
+    "da": 9.6,
+    "a": 14.6,
+    "t": "i mosaici ricordano armatori e mercanti con navi e del fini."
+   },
+   {
+    "da": 14.6,
+    "a": 15.6,
+    "t": "Due."
+   },
+   {
+    "da": 15.6,
+    "a": 18.6,
+    "t": "L'idroscalo di ostia, nel 1919,"
+   },
+   {
+    "da": 18.6,
+    "a": 21.6,
+    "t": "ma ha qui per volare fino in America."
+   },
+   {
+    "da": 21.6,
+    "a": 22.6,
+    "t": "Dre."
+   },
+   {
+    "da": 22.6,
+    "a": 25.6,
+    "t": "Il teatro di ostia antica lo fece costrure a grippa,"
+   },
+   {
+    "da": 25.6,
+    "a": 28.6,
+    "t": "il braccio destro dell'imperatore a costo."
+   },
+   {
+    "da": 28.6,
+    "a": 30.6,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 30.6,
+    "a": 31.6,
+    "t": "Quattro secondi?"
+   },
+   {
+    "da": 31.6,
+    "a": 36.4,
+    "t": "Uno."
+   },
+   {
+    "da": 36.4,
+    "a": 37.4,
+    "t": "Vero."
+   },
+   {
+    "da": 37.4,
+    "a": 38.4,
+    "t": "Due."
+   },
+   {
+    "da": 38.4,
+    "a": 39.4,
+    "t": "Falso."
+   },
+   {
+    "da": 39.4,
+    "a": 41.4,
+    "t": "Fui inaugurato nel 1919"
+   },
+   {
+    "da": 41.4,
+    "a": 44.4,
+    "t": "per collegare in volo Roma con le coste del Nord Africa."
+   },
+   {
+    "da": 44.4,
+    "a": 47.4,
+    "t": "L'erosione lo fece chiudere nel 1922,"
+   },
+   {
+    "da": 47.4,
+    "a": 50.4,
+    "t": "ma riapri nel 1926."
+   },
+   {
+    "da": 50.4,
+    "a": 51.4,
+    "t": "Dre."
+   },
+   {
+    "da": 51.4,
+    "a": 52.4,
+    "t": "Vero."
+   },
+   {
+    "da": 52.4,
+    "a": 54.4,
+    "t": "Ci sei cascato?"
+   },
+   {
+    "da": 54.4,
+    "a": 58.9,
+    "t": "Qual è di sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 58.9,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 2.9,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.200000762939453,
+    16.100000381469727,
+    1.0
+   ],
+   [
+    20.899999618530273,
+    31.5,
+    9.100000381469727
+   ],
+   [
+    22.0,
+    31.899999618530273,
+    9.100000381469727
+   ],
+   [
+    23.299999237060547,
+    32.599998474121094,
+    9.100000381469727
+   ],
+   [
+    15.100000381469727,
+    29.700000762939453,
+    6.5
+   ],
+   [
+    14.399999618530273,
+    30.5,
+    6.0
+   ],
+   [
+    16.399999618530273,
+    34.70000076293945,
+    6.599999904632568
+   ],
+   [
+    15.699999809265137,
+    27.100000381469727,
+    1.0
+   ],
+   [
+    15.699999809265137,
+    26.399999618530273,
+    3.200000047683716
+   ],
+   [
+    15.0,
+    26.5,
+    1.0
+   ],
+   [
+    20.799999237060547,
+    30.899999618530273,
+    1.0
+   ],
+   [
+    20.799999237060547,
+    30.899999618530273,
+    1.0
+   ],
+   [
+    20.899999618530273,
+    30.799999237060547,
+    1.0
+   ],
+   [
+    20.899999618530273,
+    35.29999923706055,
+    1.0
+   ],
+   [
+    9.600000381469727,
+    12.300000190734863,
+    1.0
+   ],
+   [
+    10.0,
+    16.0,
+    9.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 12.2 s da 38.8 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-ostia-3"
+}

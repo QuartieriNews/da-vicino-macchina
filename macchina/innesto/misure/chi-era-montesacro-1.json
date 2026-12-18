@@ -1,0 +1,178 @@
+{
+ "durata_s": 58.17,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Piazza Menenio Agrippa, ci passi ogni giorno. Ma chi era? Agrippa Menenio fu console di Roma nel 503 avanti Cristo. Nove anni dopo, secondo la tradizione, la plebe, schiacciata dai dibiti e dalle prepotenze dei Patrizzi, lascia la città e si le dira proprio qui sul Monte Sacro. Roma resta senza braccia. A convincerla tornare è lui, con un racconto. Se le braccia smettono di lavorare, lo stomaco resta senza cibo e alla fine di perisce tutto il corpo. Braccia comprese. La plebe torna e uttieni i suoi defensori, i tribumi della plebe. Menenio muore poco dopo, così povero che il fumirale lo paga lo stato. Ora lo sai, questa piazza ricorda al uomo che fice scienne della plebe dal Monte Sacro.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 3.6,
+    "t": "Piazza Menenio Agrippa, ci passi ogni giorno."
+   },
+   {
+    "da": 3.6,
+    "a": 5.6,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 5.6,
+    "a": 10.8,
+    "t": "Agrippa Menenio fu console di Roma nel 503 avanti Cristo."
+   },
+   {
+    "da": 10.8,
+    "a": 17.1,
+    "t": "Nove anni dopo, secondo la tradizione, la plebe, schiacciata dai dibiti e dalle prepotenze"
+   },
+   {
+    "da": 17.1,
+    "a": 22.4,
+    "t": "dei Patrizzi, lascia la città e si le dira proprio qui sul Monte Sacro."
+   },
+   {
+    "da": 22.4,
+    "a": 25.0,
+    "t": "Roma resta senza braccia."
+   },
+   {
+    "da": 25.0,
+    "a": 29.4,
+    "t": "A convincerla tornare è lui, con un racconto."
+   },
+   {
+    "da": 29.4,
+    "a": 34.4,
+    "t": "Se le braccia smettono di lavorare, lo stomaco resta senza cibo e alla fine di perisce"
+   },
+   {
+    "da": 34.4,
+    "a": 35.7,
+    "t": "tutto il corpo."
+   },
+   {
+    "da": 35.7,
+    "a": 36.7,
+    "t": "Braccia comprese."
+   },
+   {
+    "da": 36.7,
+    "a": 43.0,
+    "t": "La plebe torna e uttieni i suoi defensori, i tribumi della plebe."
+   },
+   {
+    "da": 43.0,
+    "a": 47.5,
+    "t": "Menenio muore poco dopo, così povero che il fumirale lo paga lo stato."
+   },
+   {
+    "da": 47.5,
+    "a": 53.9,
+    "t": "Ora lo sai, questa piazza ricorda al uomo che fice scienne della plebe dal Monte Sacro."
+   }
+  ],
+  "fine_voce_s": 53.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.600000381469727,
+    28.600000381469727,
+    7.699999809265137
+   ],
+   [
+    24.299999237060547,
+    28.100000381469727,
+    8.399999618530273
+   ],
+   [
+    20.100000381469727,
+    30.0,
+    23.200000762939453
+   ],
+   [
+    26.299999237060547,
+    35.20000076293945,
+    20.399999618530273
+   ],
+   [
+    27.100000381469727,
+    36.599998474121094,
+    22.0
+   ],
+   [
+    10.5,
+    22.299999237060547,
+    12.199999809265137
+   ],
+   [
+    12.0,
+    23.899999618530273,
+    10.5
+   ],
+   [
+    21.899999618530273,
+    27.299999237060547,
+    20.799999237060547
+   ],
+   [
+    21.799999237060547,
+    30.299999237060547,
+    21.799999237060547
+   ],
+   [
+    32.400001525878906,
+    49.0,
+    20.899999618530273
+   ],
+   [
+    21.700000762939453,
+    25.399999618530273,
+    19.299999237060547
+   ],
+   [
+    18.299999237060547,
+    18.0,
+    12.100000381469727
+   ],
+   [
+    19.899999618530273,
+    18.899999618530273,
+    17.899999618530273
+   ],
+   [
+    18.600000381469727,
+    42.20000076293945,
+    21.299999237060547
+   ],
+   [
+    17.5,
+    41.900001525878906,
+    25.799999237060547
+   ],
+   [
+    17.5,
+    31.600000381469727,
+    18.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-montesacro-1"
+}

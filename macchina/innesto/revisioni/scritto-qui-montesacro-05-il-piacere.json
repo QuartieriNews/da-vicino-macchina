@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-montesacro-05-il-piacere",
+ "rubrica": "scritto-qui",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A3/a/scritto-qui-montesacro-05-il-piacere-1080p.mp4",
+ "titolo": "scritto qui montesacro 05 il piacere",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Ponte Nomentano è un luogo simbolo e quotidiano del quartiere, qui descritto in una scena potente e riconoscibile.",
+   "La narrazione segue perfettamente la promessa della rubrica: atmosfera evocativa senza citazioni pesanti e svelamento finale.",
+   "La connessione tra un grande classico della letteratura e la periferia storica di Montesacro è sorprendente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella grafica o nella didascalia il capitolo/libro esatto (Libro I, capitolo II) per completare la promessa della rubrica.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1046,
+   "token_out": 221,
+   "usd": 0.00161,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 06s l'immagine mostra una portantina/berlina del Settecento invece di una carrozza chiusa ottocentesca (-1 punto grave).",
+   "Struttura, ritmo, voce e grafica finale sono ben calibrati e rispettano la rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06s sostituire la foto della portantina con l'immagine o incisione di una vera carrozza chiusa d'epoca coerente con il testo",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4868,
+   "token_out": 205,
+   "usd": 0.00442,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:09"
+}

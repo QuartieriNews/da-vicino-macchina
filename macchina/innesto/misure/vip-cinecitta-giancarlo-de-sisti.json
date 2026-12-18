@@ -1,0 +1,151 @@
+{
+ "durata_s": 54.87,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -2.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Aprile 1944, inazisti rastrellano il quadraro e deportano centinaia di uomini. 80 anni dopo, in campi d'oglio, la medaglia in memoria di uno di loro la riceve suo figlio. Giancarlo desisti, nato a Roma nel 1943 che tutti chiamano picchio, in Romanisco, la trottola. A 17 anni debuta in serie A con la Roma e con i giallorossi vince una coppa delle fiere e una coppa Italia. Poi la Fiorentina. Nel 1969 è il regista dello scudetto Viola. In nazionale è campione di Europa nel 1968 e ai mondiali del 1970 gioco a tutte le partite, compresa la partita del secolo contro la Germania of Est. Torna alla Roma, voluto d'Alietona e chiude con 478 partite in serie. Dalle nature sfiorano scudetto con la Fiorentina. Aprile 1975,",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.2,
+    "t": "Aprile 1944, inazisti rastrellano il quadraro e deportano centinaia di uomini."
+   },
+   {
+    "da": 7.2,
+    "a": 13.1,
+    "t": "80 anni dopo, in campi d'oglio, la medaglia in memoria di uno di loro la riceve suo figlio."
+   },
+   {
+    "da": 13.1,
+    "a": 20.4,
+    "t": "Giancarlo desisti, nato a Roma nel 1943 che tutti chiamano picchio, in Romanisco, la trottola."
+   },
+   {
+    "da": 20.4,
+    "a": 26.6,
+    "t": "A 17 anni debuta in serie A con la Roma e con i giallorossi vince una coppa delle fiere e una coppa"
+   },
+   {
+    "da": 26.6,
+    "a": 34.5,
+    "t": "Italia. Poi la Fiorentina. Nel 1969 è il regista dello scudetto Viola. In nazionale è"
+   },
+   {
+    "da": 34.5,
+    "a": 41.4,
+    "t": "campione di Europa nel 1968 e ai mondiali del 1970 gioco a tutte le partite, compresa la partita"
+   },
+   {
+    "da": 41.4,
+    "a": 48.0,
+    "t": "del secolo contro la Germania of Est. Torna alla Roma, voluto d'Alietona e chiude con 478"
+   },
+   {
+    "da": 48.0,
+    "a": 56.5,
+    "t": "partite in serie. Dalle nature sfiorano scudetto con la Fiorentina. Aprile 1975,"
+   }
+  ],
+  "fine_voce_s": 56.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": -1.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    13.5,
+    40.70000076293945,
+    30.299999237060547
+   ],
+   [
+    11.800000190734863,
+    30.100000381469727,
+    34.70000076293945
+   ],
+   [
+    15.300000190734863,
+    19.399999618530273,
+    25.899999618530273
+   ],
+   [
+    15.399999618530273,
+    19.100000381469727,
+    22.799999237060547
+   ],
+   [
+    27.899999618530273,
+    20.200000762939453,
+    30.0
+   ],
+   [
+    16.399999618530273,
+    18.600000381469727,
+    26.200000762939453
+   ],
+   [
+    4.900000095367432,
+    9.699999809265137,
+    8.0
+   ],
+   [
+    5.0,
+    13.899999618530273,
+    11.699999809265137
+   ],
+   [
+    8.399999618530273,
+    16.799999237060547,
+    21.600000381469727
+   ],
+   [
+    8.399999618530273,
+    27.5,
+    18.899999618530273
+   ],
+   [
+    4.900000095367432,
+    19.799999237060547,
+    11.399999618530273
+   ],
+   [
+    53.70000076293945,
+    53.400001525878906,
+    43.900001525878906
+   ],
+   [
+    4.900000095367432,
+    22.0,
+    7.300000190734863
+   ],
+   [
+    4.900000095367432,
+    24.899999618530273,
+    11.199999809265137
+   ],
+   [
+    4.800000190734863,
+    13.300000190734863,
+    8.199999809265137
+   ],
+   [
+    7.400000095367432,
+    26.899999618530273,
+    7.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cinecitta-giancarlo-de-sisti"
+}

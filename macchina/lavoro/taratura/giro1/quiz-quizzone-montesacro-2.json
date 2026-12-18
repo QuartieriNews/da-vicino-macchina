@@ -1,0 +1,70 @@
+{
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame tra Ladri di biciclette e Montesacro è noto e cinematograficamente celebre, ma la domanda scivola sulla storia del cinema generica invece di far leva su dettagli che solo chi vive il quartiere riconosce.",
+   "La domanda di raddoppio su Tito Tazio è pura storia romana/cultura generale legata solo al nome del ponte, violando la regola.",
+   "C'è un errore evidente nella trascrizione/testo: il ponte si chiama Ponte Tazio (da Tito Tazio) e non 'Ponte Dazio'."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere il nome del ponte in 'Ponte Tazio' sia nell'audio che nei sottotitoli.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la domanda di raddoppio: anziché chiedere chi fosse il re sabino (cultura generale da nome della via), chiedere un dettaglio visibile o legato alla scena del film girata lì (es. via Monte Altissimo o la casa dei protagonisti).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1038,
+   "token_out": 327,
+   "usd": 0.002,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere",
+  "p": "«Ladri di biciclette» a Ponte Tazio: orgoglio di quartiere",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-montesacro-2",
+ "avvisi_codice": [
+  "picco audio -0.2 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.7 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda arriva troppo tardi (a 16 secondi), superando la soglia prevista.",
+   "La coda finale dopo la voce dura 4,7 secondi, ben oltre i 3 secondi consentiti.",
+   "Struttura del quiz, grafica d'epoca e immagini pertinenti rispettate."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-16 s snellire sigla e animazione della ruota per far comparire la domanda entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50.6 s tagliare la schermata finale per ridurre la coda a meno di 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "_uso": {
+   "token_in": 5844,
+   "token_out": 232,
+   "usd": 0.00525,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

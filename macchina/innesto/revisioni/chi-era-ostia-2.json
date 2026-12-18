@@ -1,0 +1,61 @@
+{
+ "id": "chi-era-ostia-2",
+ "rubrica": "chi-era",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-10-ostia/Chi era - Ostia 2 - Piazza Giuliano della Rovere.mp4",
+ "titolo": "Ostia 2 - Piazza Giuliano della Rovere",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il territorio c'è ed è forte (piazza a Ostia Lido e il Castello a Ostia Antica), ma scivola un po' troppo nella classica bio da enciclopedia.",
+   "Manca un vero aneddoto sorprendente e poco noto: l'alluvione del 1557 e i grandi incarichi papali sono nozioni storiche piuttosto note.",
+   "La domanda finale è pertinente al luogo ma classica e poco stimolante per creare una discussione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Focalizzare il racconto su un aneddoto specifico della sua fuga o difesa dentro la rocca di Ostia contro Alessandro VI Borgia, invece di elencare le opere vaticane generiche.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la domanda finale più agganciata alla vita del quartiere o a un dettaglio curioso e nascosto del castello.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1041,
+   "token_out": 305,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, ottimo ritmo narrativo e transizioni puntuali con i cartellini corretti.",
+   "Targa e mappa a 0:06 efficaci per localizzare Piazza Giuliano della Rovere.",
+   "Chiusura perfetta con domanda a tema e cartello finale nei tempi previsti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6434,
+   "token_out": 140,
+   "usd": 0.00535,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "picco audio 0.7 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:03"
+}

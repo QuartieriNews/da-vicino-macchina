@@ -1,0 +1,71 @@
+{
+ "id": "scritto-qui-centocelle-05-daniele-cortis",
+ "rubrica": "scritto-qui",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-centocelle-05-daniele-cortis-1080p.mp4",
+ "titolo": "scritto qui centocelle 05 daniele cortis",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La citazione letteraria di Fogazzaro è suggestiva e insolita per la zona",
+   "Il luogo descritto è troppo generico: 'fuori Porta Maggiore' e una 'tomba quadrata' sulla Prenestina non identificano un punto preciso e riconoscibile oggi a Centocelle",
+   "Manca una vera contestualizzazione che agganci la cavalcata dell'Ottocento alla realtà attuale del quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare se la 'tomba quadrata' corrisponde a un rudere o sepolcro preciso ancora visibile lungo la Prenestina (es. verso Tor de' Schiavi o Villa Gordiani) per dare al pubblico un riferimento esatto",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la pronuncia/trascrizione dei nomi dell'autore (Antonio Fogazzaro) e del protagonista (Daniele Cortis)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Non viene chiarito se il punto raggiunto sia effettivamente nel territorio di Centocelle/Gordiani o molto prima (appena fuori Porta Maggiore)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1033,
+   "token_out": 343,
+   "usd": 0.00206,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 12 s, 24 s e 33 s viene riutilizzata la stessa identica immagine di Tor de' Schiavi (-0.5).",
+   "Ottimo aggancio nei primi secondi e chiusura con scheda del libro chiara e pertinente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Ai secondi 24 e 33 sostituire l'immagine ripetuta di Tor de' Schiavi con altri scatti o dettagli d'epoca della zona o di Villa Gordiani.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4782,
+   "token_out": 211,
+   "usd": 0.00438,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Non viene chiarito se il punto raggiunto sia effettivamente nel territorio di Centocelle/Gordiani o molto prima (appena fuori Porta Maggiore)"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Non viene chiarito se il punto raggiunto sia effettivamente nel territorio di Centocelle/Gordiani o molto prima (appena fuori Porta Maggiore)"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:05"
+}

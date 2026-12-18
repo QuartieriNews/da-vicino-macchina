@@ -1,0 +1,176 @@
+{
+ "durata_s": 59.56,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Pia Nuova, municipio settimo. Alliceo classico Augusto ha studiato Roberto Mancini, il poliziotto della terra dei fuori. Nato nel 1960, il 12 dicembre 1996 consegna alla direzione antimafia di Napoli un rapporto di 239 pagine sul traffico di rifiuti tossici in campania. Per anni resta in un cassetto. Dal 1998 al 2001, lavora con la commissione parlamentare sui rifiuti. Nel 2002, gli diagnostica non l'informa, che lo stato riconoscerà come causato dal servizio. Anni dopo, un magistrato ritrova quel rapporto e riapre le indagini sulla terra dei fuori. Mancini muore il 30 aprile 2014 a 53 anni. Vittima del dovere. Medaglia d'oro al valorcibile. Nel 2016, Raiuno raccunta la sua storia nella fiction. Io non mi arrendo.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.9,
+    "t": "Via Pia Nuova, municipio settimo."
+   },
+   {
+    "da": 3.9,
+    "a": 10.1,
+    "t": "Alliceo classico Augusto ha studiato Roberto Mancini, il poliziotto della terra dei fuori."
+   },
+   {
+    "da": 10.1,
+    "a": 18.6,
+    "t": "Nato nel 1960, il 12 dicembre 1996 consegna alla direzione antimafia di Napoli un rapporto"
+   },
+   {
+    "da": 18.6,
+    "a": 22.9,
+    "t": "di 239 pagine sul traffico di rifiuti tossici in campania."
+   },
+   {
+    "da": 22.9,
+    "a": 25.3,
+    "t": "Per anni resta in un cassetto."
+   },
+   {
+    "da": 25.9,
+    "a": 30.7,
+    "t": "Dal 1998 al 2001, lavora con la commissione parlamentare sui rifiuti."
+   },
+   {
+    "da": 30.7,
+    "a": 37.3,
+    "t": "Nel 2002, gli diagnostica non l'informa, che lo stato riconoscerà come causato dal servizio."
+   },
+   {
+    "da": 37.3,
+    "a": 43.2,
+    "t": "Anni dopo, un magistrato ritrova quel rapporto e riapre le indagini sulla terra dei fuori."
+   },
+   {
+    "da": 43.2,
+    "a": 48.1,
+    "t": "Mancini muore il 30 aprile 2014 a 53 anni."
+   },
+   {
+    "da": 48.1,
+    "a": 49.9,
+    "t": "Vittima del dovere."
+   },
+   {
+    "da": 49.9,
+    "a": 51.7,
+    "t": "Medaglia d'oro al valorcibile."
+   },
+   {
+    "da": 52.4,
+    "a": 56.0,
+    "t": "Nel 2016, Raiuno raccunta la sua storia nella fiction."
+   },
+   {
+    "da": 56.0,
+    "a": 57.4,
+    "t": "Io non mi arrendo."
+   }
+  ],
+  "fine_voce_s": 57.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    48.0,
+    47.599998474121094,
+    46.599998474121094
+   ],
+   [
+    47.400001525878906,
+    42.20000076293945,
+    43.5
+   ],
+   [
+    50.70000076293945,
+    42.599998474121094,
+    39.79999923706055
+   ],
+   [
+    27.200000762939453,
+    34.29999923706055,
+    31.100000381469727
+   ],
+   [
+    4.699999809265137,
+    12.800000190734863,
+    11.699999809265137
+   ],
+   [
+    4.800000190734863,
+    16.600000381469727,
+    15.199999809265137
+   ],
+   [
+    8.699999809265137,
+    17.899999618530273,
+    8.699999809265137
+   ],
+   [
+    9.300000190734863,
+    13.5,
+    19.0
+   ],
+   [
+    8.100000381469727,
+    17.5,
+    10.399999618530273
+   ],
+   [
+    4.900000095367432,
+    15.0,
+    11.899999618530273
+   ],
+   [
+    8.5,
+    12.0,
+    22.899999618530273
+   ],
+   [
+    9.5,
+    13.300000190734863,
+    21.700000762939453
+   ],
+   [
+    5.0,
+    12.0,
+    12.300000190734863
+   ],
+   [
+    5.0,
+    26.0,
+    11.199999809265137
+   ],
+   [
+    8.199999809265137,
+    19.100000381469727,
+    13.5
+   ],
+   [
+    7.800000190734863,
+    27.299999237060547,
+    7.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cinecitta-roberto-mancini"
+}

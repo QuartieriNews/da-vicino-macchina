@@ -1,0 +1,171 @@
+{
+ "durata_s": 54.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.6,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "è nato il 14 settembre 1938 su una aereo sopratripoli. La madre belle doglia in volo e il pilota dovete aterrare d'emergenza. Lui è Franco Califano, il califo. Dopo la guerra la famiglia si stabilisce e inviasisto cuardo, a prima valle, dove poco dopo muore il padre. Franco farà ragioneria ai corsi serali, perché la notte l'ora pisce e scrive poesie. Poi capisce che le canzoni rendono di più. Firma E la chiama Noe State per Bruno Martino, la musica è finita per Ornella Vanoni, minuetto per mia Martini, il 45 giri più venduto del 1973. Da cantante sfonda con tutto il resto in noia, quella frase la aveva tatuata sull'avambraggio. E sulla sua tomba ad Ardea, c'è il titolo di una sua canzone. Non escludo il ritorno.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 5.6,
+    "t": "è nato il 14 settembre 1938 su una aereo sopratripoli."
+   },
+   {
+    "da": 5.6,
+    "a": 9.6,
+    "t": "La madre belle doglia in volo e il pilota dovete aterrare d'emergenza."
+   },
+   {
+    "da": 9.6,
+    "a": 12.6,
+    "t": "Lui è Franco Califano, il califo."
+   },
+   {
+    "da": 13.6,
+    "a": 17.6,
+    "t": "Dopo la guerra la famiglia si stabilisce e inviasisto cuardo, a prima valle,"
+   },
+   {
+    "da": 17.6,
+    "a": 19.6,
+    "t": "dove poco dopo muore il padre."
+   },
+   {
+    "da": 19.6,
+    "a": 25.6,
+    "t": "Franco farà ragioneria ai corsi serali, perché la notte l'ora pisce e scrive poesie."
+   },
+   {
+    "da": 25.6,
+    "a": 28.6,
+    "t": "Poi capisce che le canzoni rendono di più."
+   },
+   {
+    "da": 28.6,
+    "a": 33.6,
+    "t": "Firma E la chiama Noe State per Bruno Martino, la musica è finita per Ornella Vanoni,"
+   },
+   {
+    "da": 33.6,
+    "a": 39.6,
+    "t": "minuetto per mia Martini, il 45 giri più venduto del 1973."
+   },
+   {
+    "da": 39.6,
+    "a": 45.6,
+    "t": "Da cantante sfonda con tutto il resto in noia, quella frase la aveva tatuata sull'avambraggio."
+   },
+   {
+    "da": 45.6,
+    "a": 49.6,
+    "t": "E sulla sua tomba ad Ardea, c'è il titolo di una sua canzone."
+   },
+   {
+    "da": 49.6,
+    "a": 51.6,
+    "t": "Non escludo il ritorno."
+   }
+  ],
+  "fine_voce_s": 51.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.799999237060547,
+    17.799999237060547,
+    12.800000190734863
+   ],
+   [
+    6.0,
+    17.899999618530273,
+    15.899999618530273
+   ],
+   [
+    4.0,
+    21.399999618530273,
+    4.199999809265137
+   ],
+   [
+    22.700000762939453,
+    14.199999809265137,
+    9.5
+   ],
+   [
+    26.600000381469727,
+    29.600000381469727,
+    33.79999923706055
+   ],
+   [
+    10.800000190734863,
+    14.899999618530273,
+    10.800000190734863
+   ],
+   [
+    6.199999809265137,
+    22.399999618530273,
+    12.800000190734863
+   ],
+   [
+    4.0,
+    10.300000190734863,
+    5.5
+   ],
+   [
+    7.5,
+    3.700000047683716,
+    5.300000190734863
+   ],
+   [
+    8.5,
+    23.0,
+    5.5
+   ],
+   [
+    5.099999904632568,
+    20.799999237060547,
+    10.399999618530273
+   ],
+   [
+    4.900000095367432,
+    28.299999237060547,
+    7.599999904632568
+   ],
+   [
+    4.099999904632568,
+    8.800000190734863,
+    8.600000381469727
+   ],
+   [
+    4.099999904632568,
+    20.0,
+    3.299999952316284
+   ],
+   [
+    13.300000190734863,
+    15.600000381469727,
+    36.70000076293945
+   ],
+   [
+    12.300000190734863,
+    24.200000762939453,
+    6.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-primavalle-franco-califano"
+}

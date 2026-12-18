@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-pietralata-04-ina-casa",
+ "rubrica": "scritto-qui",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A4/a/scritto-qui-pietralata-04-ina-casa-1080p.mp4",
+ "titolo": "scritto qui pietralata 04 ina casa",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo: racconta la trasformazione storica da baraccopoli a case INA-Casa con un aneddoto vivido.",
+   "Rispetta bene le regole della rubrica: narrazione con parole proprie, luogo preciso e svelamento del libro alla fine.",
+   "Pasolini e Pietralata sono un binomio celebre, ma il dettaglio del soprannome delle case e del secchio d'acqua rende l'episodio fresco."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio dove si trovavano esattamente le baracche o i lotti INA-Casa (es. Tiburtino III o Pietralata nuova) per renderlo ancora più riconoscibile oggi.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1008,
+   "token_out": 248,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base da 8: tolto mezzo punto per la grafica/illustrazione ripetuta della baracca (0-10 s e poi 21-30 s) che toglie varietà visiva al racconto.",
+   "L'aggancio nomina subito Pietralata e la narrazione dell'episodio è chiara e coerente.",
+   "La scheda finale di rivelazione del libro e l'invito a commentare sono ben leggibili e nei tempi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 21-30 s sostituire la grafica statica della baracca (già vista a inizio reel) con una foto d'archivio o un dettaglio visivo diverso per dare dinamismo al racconto dell'assegnazione.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4681,
+   "token_out": 252,
+   "usd": 0.00446,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:13"
+}

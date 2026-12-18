@@ -1,0 +1,55 @@
+{
+ "id": "chi-era-torre-angela-3",
+ "rubrica": "chi-era",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/rifatti/chi-era-torre-angela-3/chi-era-torre-angela-3.mp4",
+ "titolo": "Torre Angela 3 - Via di Tor Bella Monaca",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Sfatare l'origine del nome del quartiere più noto della zona regala una sorpresa immediata e perfetta per chi ci vive",
+   "La spiegazione toponomastica è chiara, curiosa e legata a resti fisici ancora presenti sul territorio",
+   "Pieno rispetto del territorio di competenza con un aneddoto identitario forte"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda finale più stimolante, ad esempio chiedendo se sapevano dell'esistenza della torre ancora in piedi dentro una villa privata su via di Torrenova",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1244,
+   "token_out": 216,
+   "usd": 0.00174,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, narrazione fluida e curiosità etimologica ben sviluppata.",
+   "Nessun difetto grave riscontrato: ottima aderenza visiva e audio pulito.",
+   "Grafica della targa e cartellini precisi e coerenti con la linea editoriale."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6352,
+   "token_out": 139,
+   "usd": 0.00529,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-29 21:43",
+ "rifatto": "29 novembre: voce nuova dopo la nota di Riccardo"
+}

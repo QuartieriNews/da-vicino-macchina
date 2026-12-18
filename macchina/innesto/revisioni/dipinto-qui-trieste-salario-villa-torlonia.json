@@ -1,0 +1,68 @@
+{
+ "id": "dipinto-qui-trieste-salario-villa-torlonia",
+ "rubrica": "dipinto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-trieste-salario-villa-torlonia.mp4",
+ "titolo": "dipinto qui trieste salario villa torlonia",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Mancano il testo, il pittore scelto e i dettagli del cartellino per valutare l'abbinamento artistico.",
+   "Villa Torlonia è un luogo perfetto per la rubrica, ma senza elementi di contenuto il reel risulta vuoto e non valutabile a pieno."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il pittore scelto (evitando Mondrian e Warhol) e inserire il cartellino completo con luogo, anno e autore.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella didascalia o a video un aneddoto locale o una spiegazione sul perché quello stile pittorico si adatta all'angolo scelto di Villa Torlonia.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 855,
+   "token_out": 263,
+   "usd": 0.00163,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché la prima scritta in alto riporta solo «TRIESTE-SALARIO» invece di «quartieri Trieste e Salario» (regola dei nomi violata).",
+   "Aggiunto 0,5 punti per l'ottima resa visiva dell'animazione progressiva del dipinto in stile Van Gogh e il confronto finale diviso a metà.",
+   "Composizione e ritmo perfetti, cartellino da museo chiaro e leggibile, chiusura corretta con invito a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la dicitura in alto a sinistra: scrivere «DIPINTO QUI · quartieri Trieste e Salario» invece di «DIPINTO QUI · TRIESTE-SALARIO» per rispettare la regola dei nomi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 278,
+   "usd": 0.00338,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:33"
+}

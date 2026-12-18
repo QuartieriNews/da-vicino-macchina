@@ -1,0 +1,153 @@
+{
+ "durata_s": 52.09,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.5,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Prima valle! Qui nasce cresce nel 1967 un ragazzo di famiglia Bruttese, che prima del palco fa immuratore. Poi tenta la strada dei programmi per nuovi talenti. Nel 1991 è Surrai 1, a Stasella Mibutto, e nel 1997 vince una puntata di granca fe. E' Antonio Giuliani. Si fa le ossa nei locali di Roma e al Seven show, poi entra nella compagnia del bagagallino, arrivano la segnala, colorado e le fiction. Il visodangelo è l'ispectore Franco Wolpe, con due mila sette, debuta come regesta a teatro. In F.F.F.I.S. for Femili, su Netflix, la voce italiana no Frank Murphy è la sua. Ma il suo posto resta in parco davanti al pubblico,",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.2,
+    "t": "Prima valle! Qui nasce cresce nel 1967 un ragazzo di famiglia Bruttese, che prima del palco"
+   },
+   {
+    "da": 8.2,
+    "a": 12.7,
+    "t": "fa immuratore. Poi tenta la strada dei programmi per nuovi talenti."
+   },
+   {
+    "da": 12.7,
+    "a": 20.0,
+    "t": "Nel 1991 è Surrai 1, a Stasella Mibutto, e nel 1997 vince una puntata di granca"
+   },
+   {
+    "da": 20.0,
+    "a": 25.7,
+    "t": "fe. E' Antonio Giuliani. Si fa le ossa nei locali di Roma e al Seven show, poi entra"
+   },
+   {
+    "da": 25.7,
+    "a": 30.7,
+    "t": "nella compagnia del bagagallino, arrivano la segnala, colorado e le fiction."
+   },
+   {
+    "da": 30.7,
+    "a": 35.6,
+    "t": "Il visodangelo è l'ispectore Franco Wolpe, con due mila sette, debuta come"
+   },
+   {
+    "da": 35.6,
+    "a": 41.6,
+    "t": "regesta a teatro. In F.F.F.I.S. for Femili, su Netflix, la voce italiana"
+   },
+   {
+    "da": 41.6,
+    "a": 46.9,
+    "t": "no Frank Murphy è la sua. Ma il suo posto resta in parco davanti al pubblico,"
+   }
+  ],
+  "fine_voce_s": 46.9,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 5.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    40.099998474121094,
+    46.0,
+    29.100000381469727
+   ],
+   [
+    25.100000381469727,
+    24.700000762939453,
+    26.399999618530273
+   ],
+   [
+    4.199999809265137,
+    11.300000190734863,
+    9.399999618530273
+   ],
+   [
+    27.899999618530273,
+    30.200000762939453,
+    21.100000381469727
+   ],
+   [
+    4.400000095367432,
+    7.199999809265137,
+    7.699999809265137
+   ],
+   [
+    4.5,
+    17.600000381469727,
+    10.100000381469727
+   ],
+   [
+    22.5,
+    18.299999237060547,
+    23.200000762939453
+   ],
+   [
+    15.800000190734863,
+    25.5,
+    10.199999809265137
+   ],
+   [
+    4.099999904632568,
+    13.300000190734863,
+    7.300000190734863
+   ],
+   [
+    4.599999904632568,
+    22.399999618530273,
+    7.300000190734863
+   ],
+   [
+    4.800000190734863,
+    23.5,
+    7.199999809265137
+   ],
+   [
+    4.5,
+    19.600000381469727,
+    6.800000190734863
+   ],
+   [
+    5.0,
+    13.100000381469727,
+    8.399999618530273
+   ],
+   [
+    24.100000381469727,
+    24.600000381469727,
+    24.600000381469727
+   ],
+   [
+    28.0,
+    24.600000381469727,
+    26.600000381469727
+   ],
+   [
+    12.399999618530273,
+    24.0,
+    6.099999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 5.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-primavalle-antonio-giuliani"
+}

@@ -1,0 +1,171 @@
+{
+ "durata_s": 56.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Ostia c'è il viale dell'uomo che vuole fare di Roma una città di mare. È viale Paolo Orlando. Ma chi era? Paolo Orlando è un ingignere, cominci a lavorare nei cantieri navali di famiglia, al Livorno. Dal 1907, al 1920, è assessure di Roma per l'agro romano. E' un'idea fissa. Roma non deve essere su una capitale di uffici, ma anche una città di porto e di industrie, sul mare. Funda il Comitato Pro Roma Marittima. Lavorà la bonifica delle campagne e al porto di Ostia. Nel 1910 fa progettare il piano della nuova Ostia, che verrà realizzato sull'imparte. È il nuvi a fondare il moderno núcleo abitato di Ostia e a ideare la ferruvia che la collega alla città. Te volte hai priso il tremino per Ostia.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "A Ostia c'è il viale dell'uomo che vuole fare di Roma una città di mare."
+   },
+   {
+    "da": 5.2,
+    "a": 7.7,
+    "t": "È viale Paolo Orlando."
+   },
+   {
+    "da": 7.7,
+    "a": 9.0,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 9.0,
+    "a": 14.5,
+    "t": "Paolo Orlando è un ingignere, cominci a lavorare nei cantieri navali di famiglia, al Livorno."
+   },
+   {
+    "da": 14.5,
+    "a": 20.4,
+    "t": "Dal 1907, al 1920, è assessure di Roma per l'agro romano."
+   },
+   {
+    "da": 20.4,
+    "a": 22.0,
+    "t": "E' un'idea fissa."
+   },
+   {
+    "da": 22.0,
+    "a": 29.0,
+    "t": "Roma non deve essere su una capitale di uffici, ma anche una città di porto e di industrie, sul mare."
+   },
+   {
+    "da": 29.6,
+    "a": 32.4,
+    "t": "Funda il Comitato Pro Roma Marittima."
+   },
+   {
+    "da": 32.4,
+    "a": 36.4,
+    "t": "Lavorà la bonifica delle campagne e al porto di Ostia."
+   },
+   {
+    "da": 36.4,
+    "a": 43.0,
+    "t": "Nel 1910 fa progettare il piano della nuova Ostia, che verrà realizzato sull'imparte."
+   },
+   {
+    "da": 43.0,
+    "a": 49.6,
+    "t": "È il nuvi a fondare il moderno núcleo abitato di Ostia e a ideare la ferruvia che la collega alla città."
+   },
+   {
+    "da": 49.6,
+    "a": 53.4,
+    "t": "Te volte hai priso il tremino per Ostia."
+   }
+  ],
+  "fine_voce_s": 53.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    31.0,
+    25.0,
+    9.899999618530273
+   ],
+   [
+    31.299999237060547,
+    24.0,
+    10.0
+   ],
+   [
+    23.299999237060547,
+    26.899999618530273,
+    14.699999809265137
+   ],
+   [
+    4.0,
+    21.899999618530273,
+    19.899999618530273
+   ],
+   [
+    20.799999237060547,
+    24.299999237060547,
+    20.100000381469727
+   ],
+   [
+    25.100000381469727,
+    23.700000762939453,
+    22.200000762939453
+   ],
+   [
+    3.299999952316284,
+    13.800000190734863,
+    21.799999237060547
+   ],
+   [
+    20.299999237060547,
+    18.299999237060547,
+    19.899999618530273
+   ],
+   [
+    15.800000190734863,
+    15.899999618530273,
+    18.799999237060547
+   ],
+   [
+    11.0,
+    37.79999923706055,
+    11.600000381469727
+   ],
+   [
+    18.200000762939453,
+    19.399999618530273,
+    19.0
+   ],
+   [
+    21.799999237060547,
+    22.200000762939453,
+    21.5
+   ],
+   [
+    2.799999952316284,
+    22.5,
+    20.200000762939453
+   ],
+   [
+    35.0,
+    21.399999618530273,
+    18.700000762939453
+   ],
+   [
+    12.0,
+    32.5,
+    4.699999809265137
+   ],
+   [
+    16.200000762939453,
+    26.100000381469727,
+    17.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-ostia-3"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "dipinto-qui-montesacro-piazza-sempione",
+ "rubrica": "dipinto-qui",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-montesacro-piazza-sempione.mp4",
+ "titolo": "dipinto qui montesacro piazza sempione",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Piazza Sempione è il cuore iconico e riconoscibilissimo di Montesacro",
+   "Mancano testo e dettagli sul pittore scelto per valutare l'effetto sorpresa o l'aderenza stilistica",
+   "Senza una spiegazione o un cartellino ricco, il contenuto si limita al puro indovinello visivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o in didascalia il cartellino completo (luogo, pittore di riferimento, anno dell'opera originale ispiratrice) e una curiosità sul perché lo stile del pittore si sposa con l'architettura di Giovannoni",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 863,
+   "token_out": 233,
+   "usd": 0.00152,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Formato coerente con lo stile e animazione del quadro fluida.",
+   "Composizione e transizioni ben strutturate."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 103,
+   "usd": 0.00266,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:25"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "il-weekend-pietralata-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/pietralata/reel.mp4",
+ "titolo": "Il weekend a Pietralata e dintorni: 12-13 dicembre",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Gli eventi sono ben radicati nella zona coperta (Tiburtino/Stazione e Casal Bruciato) e vari tra loro.",
+   "Manca completamente una proposta per la domenica, nonostante il titolo prometta il weekend 12-13 dicembre.",
+   "La voce omette orari e indirizzi precisi, lasciandoli solo alla didascalia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere almeno un evento per domenica oppure chiarire nel titolo che si tratta di proposte solo per sabato 12 dicembre",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Citare a voce gli orari indicativi (es. 'dalle 10 alle 14' e 'alle 21') per rendere il reel fruibile senza dover leggere per forza la didascalia",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1245,
+   "token_out": 284,
+   "usd": 0.002,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro nei primi 2 secondi con data e quartiere ben visibili e udibili.",
+   "Tutte le informazioni chiave (orario, luogo, titolo) sono perfettamente leggibili anche senza audio.",
+   "Ritmo coerente con la voce, grafica pulita e rispetto rigoroso dello stile della rubrica."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4023,
+   "token_out": 143,
+   "usd": 0.00355,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 22:52"
+}

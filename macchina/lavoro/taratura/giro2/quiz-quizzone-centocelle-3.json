@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il parco di Villa Gordiani è reale e noto a chi vive in zona, ma la domanda sulla durata del regno imperiale è nozionismo storico puro.",
+   "Manca un aneddoto davvero sorprendente legato alla vita o alle tracce attuali del parco.",
+   "Il raddoppio sul numero di colonne del portico è un'altra nozione mnemonica poco coinvolgente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spostare la domanda o la spiegazione su un elemento visibile e concreto del parco dei Gordiani (ad esempio la forma peculiare del Tor de' Schiavi o cosa ci facevano nel Medioevo), invece che sulla cronologia imperiale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere il refuso 'finisce specia subito' nel testo parlato per rendere la spiegazione più chiara e fluida.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1236,
+   "token_out": 287,
+   "usd": 0.002,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): la prima domanda arriva al secondo 16, ben oltre il limite massimo previsto di 12 secondi.",
+   "Meno 1 punto (difetto grave): al raddoppio (46-55 s) c'è una foto generica di fiori che non c'entra con il portico della villa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:15 tagliare o velocizzare la sequenza di sigla e ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:46 sostituire la foto dei fiori con un'immagine o disegno storico pertinente ai resti o al portico della villa.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5952,
+   "token_out": 280,
+   "usd": 0.00551,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.5,
+  "g": "Medio",
+  "m": "Chiedere di Villa Gordiani oggi; cambiare la foto d'apertura",
+  "p": "Venti giorni di regno: storia antica più che quartiere",
+  "r": 6.0,
+  "n": "Apre di nuovo sulla chiesa di San Felice come la puntata 2"
+ },
+ "id": "quiz-quizzone-centocelle-3",
+ "avvisi_codice": []
+}

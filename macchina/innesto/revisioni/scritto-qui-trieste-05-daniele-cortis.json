@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-trieste-05-daniele-cortis",
+ "rubrica": "scritto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-trieste-05-daniele-cortis-1080p.mp4",
+ "titolo": "scritto qui trieste 05 daniele cortis",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Ottima corrispondenza con la rubrica: una corsa in carrozza su via Nomentana, tra Villa Albani e Ponte Nomentano, ben descritta nelle atmosfere storiche.",
+   "La struttura funziona: la narrazione cattura senza fare citazioni pesanti e svela titolo e autore solo alla fine.",
+   "La domanda finale è un po' debole e generica rispetto all'intensità del racconto letterario."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda finale più agganciata al contrasto tra la via Nomentana di fine Ottocento (campagna) e quella trafficata di oggi, per coinvolgere meglio chi ci vive.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1035,
+   "token_out": 239,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non viene nominato il quartiere («quartieri Trieste e Salario»), né a voce né nella prima scritta, ma solo «Porta Pia».",
+   "Ottimo montaggio evocativo e visivo, immagini coerenti con i luoghi citati dal romanzo (Porta Pia, Villa Albani).",
+   "La scheda finale del libro e la chiusura con domanda sono ben leggibili e chiare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s integrare nei primi due secondi il nome corretto del quartiere «quartieri Trieste e Salario» sia nella prima scritta che nella voce di apertura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4960,
+   "token_out": 242,
+   "usd": 0.00463,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:19"
+}

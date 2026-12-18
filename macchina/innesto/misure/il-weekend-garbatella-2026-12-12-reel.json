@@ -1,0 +1,136 @@
+{
+ "durata_s": 29.88,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Questo weekend ha la garbatelle di intorni, due idee per sabato 12 e domenica 13 dicembre. Se apre Giftland, la città del regalo, idee di Natale originali e sostenibili. E alla casa del jazz suonano i giovani, sabato Marta del Libbe, domenica il trio di Cesare Man. Ci vai, salva il ril e segui garbatella da vicino. Orarie e programmi possono cambiare. Contrò alla prima di andare.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Questo weekend ha la garbatelle di intorni, due idee per sabato 12 e domenica 13 dicembre."
+   },
+   {
+    "da": 7.0,
+    "a": 14.0,
+    "t": "Se apre Giftland, la città del regalo, idee di Natale originali e sostenibili."
+   },
+   {
+    "da": 14.0,
+    "a": 21.0,
+    "t": "E alla casa del jazz suonano i giovani, sabato Marta del Libbe, domenica il trio di Cesare Man."
+   },
+   {
+    "da": 21.0,
+    "a": 25.0,
+    "t": "Ci vai, salva il ril e segui garbatella da vicino."
+   },
+   {
+    "da": 25.0,
+    "a": 29.0,
+    "t": "Orarie e programmi possono cambiare. Contrò alla prima di andare."
+   }
+  ],
+  "fine_voce_s": 29.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 0.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.899999618530273,
+    31.0,
+    12.300000190734863
+   ],
+   [
+    10.100000381469727,
+    36.099998474121094,
+    15.0
+   ],
+   [
+    10.399999618530273,
+    36.29999923706055,
+    16.200000762939453
+   ],
+   [
+    10.399999618530273,
+    35.599998474121094,
+    16.100000381469727
+   ],
+   [
+    22.700000762939453,
+    15.899999618530273,
+    9.899999618530273
+   ],
+   [
+    23.0,
+    16.700000762939453,
+    18.100000381469727
+   ],
+   [
+    23.399999618530273,
+    16.600000381469727,
+    17.5
+   ],
+   [
+    15.300000190734863,
+    0.699999988079071,
+    9.899999618530273
+   ],
+   [
+    23.5,
+    27.700000762939453,
+    15.899999618530273
+   ],
+   [
+    24.100000381469727,
+    27.700000762939453,
+    17.100000381469727
+   ],
+   [
+    24.5,
+    28.100000381469727,
+    17.0
+   ],
+   [
+    4.900000095367432,
+    18.799999237060547,
+    12.100000381469727
+   ],
+   [
+    5.0,
+    26.899999618530273,
+    11.5
+   ],
+   [
+    5.099999904632568,
+    26.899999618530273,
+    11.5
+   ],
+   [
+    5.199999809265137,
+    26.799999237060547,
+    11.600000381469727
+   ],
+   [
+    5.300000190734863,
+    27.100000381469727,
+    11.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "il-weekend-garbatella-2026-12-12-reel"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "vip-torre-angela-ferruccio-mazzola",
+ "rubrica": "vip-del-quartiere",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/torre-angela/vip-torre-angela-ferruccio-mazzola.mp4",
+ "titolo": "vip torre angela ferruccio mazzola",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola della rubrica: chi ci ha solo lavorato o allenato non basta, serve essere nato, cresciuto o aver vissuto nel quartiere.",
+   "Si dice genericamente 'la squadra del suo quartiere' senza indicare dove abitasse davvero (via o zona precisa).",
+   "La narrazione è una bio generica con pochissimi dettagli aneddotici sul campo di Borghesiana."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare se Ferruccio Mazzola ha davvero vissuto a Borghesiana indicando la via o la casa, altrimenti il soggetto non rispetta le regole della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un aneddoto concreto legato al campo sportivo della Borghesiana per dare valore locale al racconto.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Formulare chiaramente la domanda finale (es. 'Tu o qualcuno che conosci è stato allenato da lui?').",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Viene definito 'il suo quartiere', ma Ferruccio Mazzola ha allenato e vissuto a lungo in altre zone di Roma (come l'Almas all'Appio-Latino) e non è chiaro se abbia mai risieduto stabilmente a Borghesiana."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1048,
+   "token_out": 403,
+   "usd": 0.0023,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 punto perché nei primi 2 secondi a voce non si cita Torre Angela ma la Borghesiana, creando confusione sul quartiere dell'account.",
+   "-0,5 punti per il cartello/grafica di solo testo tra 18s e 26s che dura oltre 3 secondi invece di mostrare luoghi o foto storiche.",
+   "Montaggio chiaro e buon ritmo, ma mancano foto di Ferruccio Mazzola in campo o del centro sportivo/campo di calcio della Borghesiana anziché la stazione metro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 inserire a voce o chiarire meglio a schermo il nome 'Torre Angela' oltre a Borghesiana per rendere subito chiaro il quartiere di riferimento.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:18 a 00:26 sostituire la schermata grafica verde con immagini reali dei club/stadi o di Ferruccio in azione, evitando cartelli grafici prolungati.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 00:40 sostituire la foto della fermata metro Borghesiana con il centro sportivo/campo da calcio dove allenava i ragazzi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5391,
+   "token_out": 403,
+   "usd": 0.00555,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Viene definito 'il suo quartiere', ma Ferruccio Mazzola ha allenato e vissuto a lungo in altre zone di Roma (come l'Almas all'Appio-Latino) e non è chiaro se abbia mai risieduto stabilmente a Borghesiana."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Viene definito 'il suo quartiere', ma Ferruccio Mazzola ha allenato e vissuto a lungo in altre zone di Roma (come l'Almas all'Appio-Latino) e non è chiaro se abbia mai risieduto stabilmente a Borghesiana."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:54"
+}

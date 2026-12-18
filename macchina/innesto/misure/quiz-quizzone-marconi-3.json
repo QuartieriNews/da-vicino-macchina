@@ -1,0 +1,173 @@
+{
+ "durata_s": 60.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Marconi 1901, una domanda per chi passa dalla maiana. Ed ecco a voi il cui zone di Marconi. Gira la ruota, tema di oggi strade. 1901, il primo ponte della maiana arriva da Prati, dove era una passerella provvisoria. Ma è troppo corto, come lo allungano, con un ponte levatuglio in mezzo, con due barconi o con una scala. Cinque secondi. Con un ponte levatuglio, lo tagliano due e il mezzo metto in un piccolo ponte levatuglio elettrico. Pausarlo erano soprattutto in pastori della transumanza. Rattoppi da loro accampamento di capanne vicino al pote, nacque una vorgata, quale, prispondini comenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.8,
+    "t": "Marconi 1901, una domanda per chi passa dalla maiana."
+   },
+   {
+    "da": 5.8,
+    "a": 9.7,
+    "t": "Ed ecco a voi il cui zone di Marconi."
+   },
+   {
+    "da": 9.7,
+    "a": 15.6,
+    "t": "Gira la ruota, tema di oggi strade."
+   },
+   {
+    "da": 15.6,
+    "a": 22.4,
+    "t": "1901, il primo ponte della maiana arriva da Prati, dove era una passerella provvisoria."
+   },
+   {
+    "da": 22.4,
+    "a": 28.9,
+    "t": "Ma è troppo corto, come lo allungano, con un ponte levatuglio in mezzo, con due"
+   },
+   {
+    "da": 28.9,
+    "a": 31.6,
+    "t": "barconi o con una scala."
+   },
+   {
+    "da": 31.6,
+    "a": 32.6,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 32.6,
+    "a": 43.2,
+    "t": "Con un ponte levatuglio, lo tagliano due e il mezzo metto in un piccolo ponte levatuglio"
+   },
+   {
+    "da": 43.2,
+    "a": 44.2,
+    "t": "elettrico."
+   },
+   {
+    "da": 44.2,
+    "a": 47.1,
+    "t": "Pausarlo erano soprattutto in pastori della transumanza."
+   },
+   {
+    "da": 47.1,
+    "a": 55.2,
+    "t": "Rattoppi da loro accampamento di capanne vicino al pote, nacque una vorgata, quale, prispondini"
+   },
+   {
+    "da": 55.2,
+    "a": 55.7,
+    "t": "comenti."
+   }
+  ],
+  "fine_voce_s": 55.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 5.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.299999237060547,
+    24.399999618530273,
+    8.0
+   ],
+   [
+    27.0,
+    33.20000076293945,
+    10.899999618530273
+   ],
+   [
+    6.800000190734863,
+    30.200000762939453,
+    3.5
+   ],
+   [
+    11.100000381469727,
+    18.600000381469727,
+    1.600000023841858
+   ],
+   [
+    27.600000381469727,
+    9.5,
+    0.8999999761581421
+   ],
+   [
+    27.899999618530273,
+    9.0,
+    1.0
+   ],
+   [
+    28.0,
+    9.300000190734863,
+    1.2999999523162842
+   ],
+   [
+    27.899999618530273,
+    22.5,
+    1.100000023841858
+   ],
+   [
+    27.600000381469727,
+    28.299999237060547,
+    0.800000011920929
+   ],
+   [
+    27.799999237060547,
+    28.5,
+    5.300000190734863
+   ],
+   [
+    15.300000190734863,
+    32.29999923706055,
+    9.899999618530273
+   ],
+   [
+    15.5,
+    35.20000076293945,
+    2.0999999046325684
+   ],
+   [
+    15.699999809265137,
+    35.400001525878906,
+    7.599999904632568
+   ],
+   [
+    23.200000762939453,
+    35.599998474121094,
+    6.599999904632568
+   ],
+   [
+    22.799999237060547,
+    40.5,
+    15.600000381469727
+   ],
+   [
+    11.800000190734863,
+    16.899999618530273,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Marconi 1901, una domanda per chi passa dalla maiana. Ed ecco a voi il cui zone …»): va detto «quartiere Marconi»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-marconi-3"
+}

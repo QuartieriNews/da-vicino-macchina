@@ -1,0 +1,178 @@
+{
+ "durata_s": 57.12,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Nel quartiere Prati c'è la via di un uomo che per cinque anni vi aggio con il corpo della moglie. È via Pietro della Valle. Ma chi era? Un nobile romano nato nel 1586, il 1614, dopo una delusione d'amore parte per l'oriente. Constantinopoli, il Cairo, Gerusalemme. Abacdad sposa una donna cristiana, sittimani e con lei arriva in persia. A persiepoli copia cinque segni di una scrittura miste l'usa. Il primo e un buone ho ad descrivere alcune forme. Poi ma animo ore. Lui la fa mummificare e la porta con sé per cinque anni. Fino a Roma, dove la seppellisce alla raccogli. Dall'oriente porta in un buopanchi i primi gatti d'angora. E tu la conoscevi la storia di via Pietro della Valle.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Nel quartiere Prati c'è la via di un uomo che per cinque anni vi aggio con il corpo della moglie."
+   },
+   {
+    "da": 7.0,
+    "a": 9.0,
+    "t": "È via Pietro della Valle."
+   },
+   {
+    "da": 9.0,
+    "a": 10.0,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 10.0,
+    "a": 19.0,
+    "t": "Un nobile romano nato nel 1586, il 1614, dopo una delusione d'amore parte per l'oriente."
+   },
+   {
+    "da": 19.0,
+    "a": 22.0,
+    "t": "Constantinopoli, il Cairo, Gerusalemme."
+   },
+   {
+    "da": 22.0,
+    "a": 29.0,
+    "t": "Abacdad sposa una donna cristiana, sittimani e con lei arriva in persia."
+   },
+   {
+    "da": 29.0,
+    "a": 33.0,
+    "t": "A persiepoli copia cinque segni di una scrittura miste l'usa."
+   },
+   {
+    "da": 33.0,
+    "a": 36.0,
+    "t": "Il primo e un buone ho ad descrivere alcune forme."
+   },
+   {
+    "da": 36.0,
+    "a": 38.0,
+    "t": "Poi ma animo ore."
+   },
+   {
+    "da": 38.0,
+    "a": 43.0,
+    "t": "Lui la fa mummificare e la porta con sé per cinque anni."
+   },
+   {
+    "da": 43.0,
+    "a": 46.0,
+    "t": "Fino a Roma, dove la seppellisce alla raccogli."
+   },
+   {
+    "da": 46.0,
+    "a": 51.0,
+    "t": "Dall'oriente porta in un buopanchi i primi gatti d'angora."
+   },
+   {
+    "da": 51.0,
+    "a": 54.0,
+    "t": "E tu la conoscevi la storia di via Pietro della Valle."
+   }
+  ],
+  "fine_voce_s": 54.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    29.700000762939453,
+    31.200000762939453,
+    8.600000381469727
+   ],
+   [
+    29.600000381469727,
+    30.600000381469727,
+    9.0
+   ],
+   [
+    19.600000381469727,
+    25.200000762939453,
+    14.800000190734863
+   ],
+   [
+    22.5,
+    34.599998474121094,
+    16.600000381469727
+   ],
+   [
+    20.0,
+    26.0,
+    17.799999237060547
+   ],
+   [
+    24.100000381469727,
+    23.399999618530273,
+    15.899999618530273
+   ],
+   [
+    20.700000762939453,
+    27.899999618530273,
+    18.299999237060547
+   ],
+   [
+    20.299999237060547,
+    33.599998474121094,
+    20.799999237060547
+   ],
+   [
+    14.899999618530273,
+    36.900001525878906,
+    24.600000381469727
+   ],
+   [
+    15.399999618530273,
+    37.099998474121094,
+    24.899999618530273
+   ],
+   [
+    20.5,
+    23.200000762939453,
+    14.0
+   ],
+   [
+    20.700000762939453,
+    24.0,
+    18.5
+   ],
+   [
+    27.399999618530273,
+    31.899999618530273,
+    12.399999618530273
+   ],
+   [
+    9.800000190734863,
+    16.899999618530273,
+    13.800000190734863
+   ],
+   [
+    15.699999809265137,
+    30.299999237060547,
+    5.300000190734863
+   ],
+   [
+    13.399999618530273,
+    23.299999237060547,
+    16.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-prati-2"
+}

@@ -1,0 +1,141 @@
+{
+ "durata_s": 41.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Prati inizio 900. Su lungo tevere deinellini, Gigi meharr aspetta il tram per andare in ufficio, tira la tramontana, ma proprio mentre sta per salire dal ponte cavor qualcuno lo chiama, un uomo gli corre in contro e lo abbraccia. Il tram riparte. Lo sconosciuto o ricorda l'infansia, l'università padova, per fino su fratello. Gigi non ha idea di chissia. Come chiedere il nome, senza offenderlo. Questa storia è in un libro, novelle per un anno di Luigi Pirandello e tu, apprati, hai mai finto di riconoscere qualcuno.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 8.1,
+    "t": "Prati inizio 900. Su lungo tevere deinellini, Gigi meharr aspetta il tram per andare in ufficio,"
+   },
+   {
+    "da": 8.1,
+    "a": 14.9,
+    "t": "tira la tramontana, ma proprio mentre sta per salire dal ponte cavor qualcuno lo chiama,"
+   },
+   {
+    "da": 14.9,
+    "a": 21.9,
+    "t": "un uomo gli corre in contro e lo abbraccia. Il tram riparte. Lo sconosciuto o ricorda l'infansia,"
+   },
+   {
+    "da": 21.9,
+    "a": 28.2,
+    "t": "l'università padova, per fino su fratello. Gigi non ha idea di chissia. Come chiedere"
+   },
+   {
+    "da": 28.2,
+    "a": 35.4,
+    "t": "il nome, senza offenderlo. Questa storia è in un libro, novelle per un anno di Luigi Pirandello"
+   },
+   {
+    "da": 35.4,
+    "a": 39.6,
+    "t": "e tu, apprati, hai mai finto di riconoscere qualcuno."
+   }
+  ],
+  "fine_voce_s": 39.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.0,
+    39.20000076293945,
+    18.799999237060547
+   ],
+   [
+    15.199999809265137,
+    41.20000076293945,
+    25.5
+   ],
+   [
+    22.5,
+    36.900001525878906,
+    22.200000762939453
+   ],
+   [
+    23.600000381469727,
+    34.29999923706055,
+    23.399999618530273
+   ],
+   [
+    22.399999618530273,
+    42.5,
+    23.100000381469727
+   ],
+   [
+    7.699999809265137,
+    50.70000076293945,
+    8.899999618530273
+   ],
+   [
+    7.5,
+    43.099998474121094,
+    9.0
+   ],
+   [
+    39.70000076293945,
+    51.5,
+    24.100000381469727
+   ],
+   [
+    32.099998474121094,
+    34.29999923706055,
+    12.0
+   ],
+   [
+    28.899999618530273,
+    34.70000076293945,
+    11.199999809265137
+   ],
+   [
+    32.5,
+    36.5,
+    13.699999809265137
+   ],
+   [
+    32.70000076293945,
+    34.70000076293945,
+    13.600000381469727
+   ],
+   [
+    17.0,
+    41.79999923706055,
+    10.100000381469727
+   ],
+   [
+    17.899999618530273,
+    39.099998474121094,
+    10.300000190734863
+   ],
+   [
+    17.799999237060547,
+    26.0,
+    10.899999618530273
+   ],
+   [
+    17.799999237060547,
+    26.0,
+    10.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Prati inizio 900. Su lungo tevere deinellini, Gigi meharr aspetta il tram per an…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-prati-03-amicissimi"
+}

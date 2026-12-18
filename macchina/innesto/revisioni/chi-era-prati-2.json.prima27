@@ -1,0 +1,69 @@
+{
+ "id": "chi-era-prati-2",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-01-prati/Chi era - Prati 2 - Via Pietro della Valle.mp4",
+ "titolo": "Prati 2 - Via Pietro della Valle",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "L'aneddoto del viaggio con la moglie mummificata e i gatti d'angora è sorprendente e curioso",
+   "Spiega l'origine del nome di una via specifica di Prati che molti percorrono senza conoscerla",
+   "Il legame con il quartiere è solo toponomastico: Pietro della Valle visse secoli prima della nascita di Prati"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Migliorare la domanda finale rendendola più legata alla via stessa o al quartiere, evitando la battuta debole sui gatti d'angora avvistati in strada",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1023,
+   "token_out": 226,
+   "usd": 0.00161,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): nei primi 2 secondi la scritta dice solo 'PRATI' e la voce 'A Prati' invece di 'quartiere Prati', violando la regola specifica dell'account.",
+   "-0,5 punti (lieve): diverse immagini nel corpo del reel (come a 10s, 15s, 23s, 37s) sono piccoli ritagli verticali lasciando ampie bande laterali vuote/con sfondo texture."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta in 'QUARTIERE PRATI' e la prima frase della voce in 'Nel quartiere Prati c'è la via di un uomo...'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 10s e 40s ingrandire le incisioni o usare formati a tutto schermo evitando i bordi vuoti verticali",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6162,
+   "token_out": 321,
+   "usd": 0.00583,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via di un uomo che per cinque anni vi aggio con il corpo della mo…»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via di un uomo che per cinque anni vi aggio con il corpo della mo…»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:07"
+}

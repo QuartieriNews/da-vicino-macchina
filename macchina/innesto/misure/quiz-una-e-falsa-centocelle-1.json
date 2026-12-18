@@ -1,0 +1,138 @@
+{
+ "durata_s": 46.32,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su 100 celli. 2 sono vere, 1 è una buccia, 1 il forte premestino l'hanno costruito i papi per difendersi dai saraccelli, 2 il nome 100 celle viene da una grande villa romana piena di rovine, 3 felini girò qui una scena della dulce vita, attorce sciali. Qual è falsa? 4 secondi, 1 falso è uno dei 15 forti costruiti a Roma dopo il 1867, 2 vero, ci si cascato, scrivi 1 2 o 3, qualitisembrava falsa.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.5,
+    "t": "3 cose su 100 celli. 2 sono vere, 1 è una buccia, 1 il forte premestino l'hanno costruito"
+   },
+   {
+    "da": 8.5,
+    "a": 14.7,
+    "t": "i papi per difendersi dai saraccelli, 2 il nome 100 celle viene da una grande villa"
+   },
+   {
+    "da": 14.7,
+    "a": 21.2,
+    "t": "romana piena di rovine, 3 felini girò qui una scena della dulce vita, attorce sciali."
+   },
+   {
+    "da": 21.2,
+    "a": 32.3,
+    "t": "Qual è falsa? 4 secondi, 1 falso è uno dei 15 forti costruiti a Roma dopo il"
+   },
+   {
+    "da": 32.3,
+    "a": 42.4,
+    "t": "1867, 2 vero, ci si cascato, scrivi 1 2 o 3, qualitisembrava falsa."
+   }
+  ],
+  "fine_voce_s": 42.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.9,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.200000762939453,
+    15.5,
+    1.0
+   ],
+   [
+    16.200000762939453,
+    19.5,
+    1.0
+   ],
+   [
+    18.5,
+    33.79999923706055,
+    6.199999809265137
+   ],
+   [
+    18.299999237060547,
+    34.0,
+    6.300000190734863
+   ],
+   [
+    18.200000762939453,
+    29.100000381469727,
+    6.300000190734863
+   ],
+   [
+    18.0,
+    29.0,
+    6.300000190734863
+   ],
+   [
+    17.399999618530273,
+    32.099998474121094,
+    6.599999904632568
+   ],
+   [
+    17.799999237060547,
+    8.899999618530273,
+    1.0
+   ],
+   [
+    18.100000381469727,
+    28.600000381469727,
+    3.4000000953674316
+   ],
+   [
+    18.200000762939453,
+    28.600000381469727,
+    2.299999952316284
+   ],
+   [
+    22.799999237060547,
+    28.700000762939453,
+    1.0
+   ],
+   [
+    22.899999618530273,
+    28.799999237060547,
+    1.0
+   ],
+   [
+    22.899999618530273,
+    38.20000076293945,
+    1.0
+   ],
+   [
+    9.699999809265137,
+    4.0,
+    1.0
+   ],
+   [
+    9.899999618530273,
+    12.399999618530273,
+    1.0
+   ],
+   [
+    12.300000190734863,
+    18.0,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-centocelle-1"
+}

@@ -1,0 +1,133 @@
+{
+ "durata_s": 46.93,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su garbatella, 2 sono vere, 1 è una buccia, 1 la garbatella ha anque per ospitari lavoratori di un porto sul tevere, 2 la prima pietra della garbatella la poso a mussolini, 3 il teatro palladium è del 1927 progettato dai nocensosabbatini, qual è falsa? 4 secondi, 1 vero, 2 falso, la poso il rebittorio manuale terzo, il 18 febbraio 1920, 3 vero?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 8.1,
+    "t": "3 cose su garbatella, 2 sono vere, 1 è una buccia, 1 la garbatella ha anque per ospitari"
+   },
+   {
+    "da": 8.1,
+    "a": 15.4,
+    "t": "lavoratori di un porto sul tevere, 2 la prima pietra della garbatella la poso a mussolini,"
+   },
+   {
+    "da": 15.4,
+    "a": 28.7,
+    "t": "3 il teatro palladium è del 1927 progettato dai nocensosabbatini, qual è falsa? 4 secondi,"
+   },
+   {
+    "da": 28.7,
+    "a": 38.1,
+    "t": "1 vero, 2 falso, la poso il rebittorio manuale terzo, il 18 febbraio 1920, 3 vero?"
+   }
+  ],
+  "fine_voce_s": 38.1,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 8.8,
+ "tagli_al_minuto": 3.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.5,
+    15.100000381469727,
+    1.100000023841858
+   ],
+   [
+    15.5,
+    18.899999618530273,
+    1.100000023841858
+   ],
+   [
+    15.600000381469727,
+    34.400001525878906,
+    6.300000190734863
+   ],
+   [
+    16.200000762939453,
+    34.599998474121094,
+    6.300000190734863
+   ],
+   [
+    16.899999618530273,
+    32.400001525878906,
+    6.199999809265137
+   ],
+   [
+    12.699999809265137,
+    33.400001525878906,
+    6.400000095367432
+   ],
+   [
+    13.0,
+    33.599998474121094,
+    6.400000095367432
+   ],
+   [
+    16.399999618530273,
+    28.600000381469727,
+    1.100000023841858
+   ],
+   [
+    16.600000381469727,
+    28.5,
+    3.200000047683716
+   ],
+   [
+    16.600000381469727,
+    28.5,
+    2.299999952316284
+   ],
+   [
+    15.899999618530273,
+    28.700000762939453,
+    1.100000023841858
+   ],
+   [
+    21.5,
+    33.5,
+    1.100000023841858
+   ],
+   [
+    21.5,
+    33.5,
+    1.100000023841858
+   ],
+   [
+    2.200000047683716,
+    0.800000011920929,
+    1.100000023841858
+   ],
+   [
+    9.300000190734863,
+    12.0,
+    1.100000023841858
+   ],
+   [
+    12.199999809265137,
+    16.899999618530273,
+    8.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 8.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-garbatella-1"
+}

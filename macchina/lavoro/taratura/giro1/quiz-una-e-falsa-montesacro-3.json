@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I fatti sono tutti molto legati al territorio e pertinenti al quadrante Montesacro/Talenti/Tufello.",
+   "La bugia sull'intitolazione di Piazza Talenti è fin troppo sottile: la distinzione tra i due fratelli Talenti (Achille vs Pier Carlo) rischia di sembrare un cavillo anagrafico più che una vera sorpresa.",
+   "Il fatto delle pecore a Talenti negli anni '50 è carino ma un po' generico per le periferie romane di quel periodo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la spiegazione della bugia più interessante evidenziando che la piazza fu dedicata alla memoria del fratello scomparso giovanissimo prima che il quartiere nascesse, per dare più valore al retroscena.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 918,
+   "token_out": 252,
+   "usd": 0.00163,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Tufello, Talenti, le pecore negli anni Cinquanta: molto locale",
+  "r": 6.0,
+  "n": "Tabella finale ferma 10 s"
+ },
+ "id": "quiz-una-e-falsa-montesacro-3",
+ "avvisi_codice": [
+  "picco audio -0.6 dBFS: abbassare il volume (limite -1 dBFS)",
+  "immagine ferma 10.0 s da 35.0 s: aggiungere movimento o un cambio"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La schermata dei verdetti resta bloccata per ben 10 secondi mentre la voce spiega la risposta",
+   "Molto spazio vuoto e poco sfruttato nella parte inferiore dello schermo durante le carte e l'uscita",
+   "Struttura, ritmo audio e chiusura con call to action sono impostati correttamente"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 35 s alternare la spiegazione con una foto o zoomare sulla carta 2 per non lasciare la schermata ferma 10 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aumentare le dimensioni delle carte e dei testi centrali per riempire meglio la metà inferiore dello schermo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 5692,
+   "token_out": 236,
+   "usd": 0.00515,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

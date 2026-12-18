@@ -1,0 +1,173 @@
+{
+ "durata_s": 51.29,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.5,
+ "picco_dbfs": 1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "L'ondici Gennai o 1945 la notizia corre per tutto il sud. Silvio Piolla è morto sotto un bombardamento a Milano. Per 4 mesi si celebbrando messa in suo sufraggio. Poi a maggio la smentita, era vivo. Il giogheraffino a 40 anni, lui ci scherzava scopra. Nato nel 1913, il 1934 arriva alla Lazio, voluto fortissimamente dai gerarchi del regine. Roma vive prima al Flamini, poi alla cittad giardino di Montesacro. Con la Lazio è due volte capocanno niere, e segna 149 gol. Un ricorde di club battuto solo nel 2021 da Ciro in Mobile. Nel 1938, il Francia segna due gol nella finale, e l'Italia è campione del mondo. Con 274 eriti, è ancora oggi il miglior marcatore della storia della serie.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 5.7,
+    "t": "L'ondici Gennai o 1945 la notizia corre per tutto il sud."
+   },
+   {
+    "da": 5.7,
+    "a": 8.9,
+    "t": "Silvio Piolla è morto sotto un bombardamento a Milano."
+   },
+   {
+    "da": 8.9,
+    "a": 11.9,
+    "t": "Per 4 mesi si celebbrando messa in suo sufraggio."
+   },
+   {
+    "da": 11.9,
+    "a": 14.5,
+    "t": "Poi a maggio la smentita, era vivo."
+   },
+   {
+    "da": 14.5,
+    "a": 17.9,
+    "t": "Il giogheraffino a 40 anni, lui ci scherzava scopra."
+   },
+   {
+    "da": 17.9,
+    "a": 25.5,
+    "t": "Nato nel 1913, il 1934 arriva alla Lazio, voluto fortissimamente dai gerarchi del regine."
+   },
+   {
+    "da": 25.5,
+    "a": 29.6,
+    "t": "Roma vive prima al Flamini, poi alla cittad giardino di Montesacro."
+   },
+   {
+    "da": 30.1,
+    "a": 33.9,
+    "t": "Con la Lazio è due volte capocanno niere, e segna 149 gol."
+   },
+   {
+    "da": 33.9,
+    "a": 37.5,
+    "t": "Un ricorde di club battuto solo nel 2021 da Ciro in Mobile."
+   },
+   {
+    "da": 37.5,
+    "a": 41.4,
+    "t": "Nel 1938, il Francia segna due gol nella finale,"
+   },
+   {
+    "da": 41.4,
+    "a": 43.8,
+    "t": "e l'Italia è campione del mondo."
+   },
+   {
+    "da": 43.8,
+    "a": 48.8,
+    "t": "Con 274 eriti, è ancora oggi il miglior marcatore della storia della serie."
+   }
+  ],
+  "fine_voce_s": 48.8,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.0,
+    16.899999618530273,
+    7.800000190734863
+   ],
+   [
+    4.199999809265137,
+    27.200000762939453,
+    9.899999618530273
+   ],
+   [
+    40.400001525878906,
+    33.0,
+    36.29999923706055
+   ],
+   [
+    5.0,
+    21.899999618530273,
+    11.100000381469727
+   ],
+   [
+    5.699999809265137,
+    16.5,
+    6.099999904632568
+   ],
+   [
+    6.0,
+    25.700000762939453,
+    7.0
+   ],
+   [
+    38.79999923706055,
+    32.20000076293945,
+    32.20000076293945
+   ],
+   [
+    41.400001525878906,
+    32.70000076293945,
+    31.399999618530273
+   ],
+   [
+    41.5,
+    33.099998474121094,
+    35.20000076293945
+   ],
+   [
+    7.400000095367432,
+    10.899999618530273,
+    9.199999809265137
+   ],
+   [
+    4.900000095367432,
+    11.5,
+    12.399999618530273
+   ],
+   [
+    5.199999809265137,
+    31.299999237060547,
+    12.300000190734863
+   ],
+   [
+    12.300000190734863,
+    18.5,
+    27.100000381469727
+   ],
+   [
+    14.100000381469727,
+    17.899999618530273,
+    23.799999237060547
+   ],
+   [
+    6.300000190734863,
+    19.5,
+    9.5
+   ],
+   [
+    8.0,
+    27.600000381469727,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio 1.5 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-montesacro-silvio-piola"
+}

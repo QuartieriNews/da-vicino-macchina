@@ -1,0 +1,164 @@
+{
+ "durata_s": 51.79,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -0.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ottavo minuto di recupero, europei 2024. Italia perde con la croazia e rischia di uscire. Un difensore di 22 anni parte palla al piede dalla sua metà campo e serve a Mattia Zacagni, il pallone dell'1 a 1. Qualificati. Si chiama Ricardo Calafiori e ha cominciato a 6 anni alla Petriana sul colle del gelzomino, all'ombra della cupola di San Pietro. Poi le giovani di della Roma. A 16 anni un'infortunio terribile a ginocchio sinistro mette a rischio la carriera. Torna in campo dopo quasi un anno. I sordici inserie a 18 anni, poi Cénova basirea a Bologna. Nel 2024 larse nallo compra per circa 42 milioni di sterline. E nel 2026 con I Gunners vince la Premier League. Il ragazzo del gelzomino è campione di England.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 4.6,
+    "t": "Ottavo minuto di recupero, europei 2024."
+   },
+   {
+    "da": 4.6,
+    "a": 7.6,
+    "t": "Italia perde con la croazia e rischia di uscire."
+   },
+   {
+    "da": 7.6,
+    "a": 16.6,
+    "t": "Un difensore di 22 anni parte palla al piede dalla sua metà campo e serve a Mattia Zacagni, il pallone dell'1 a 1. Qualificati."
+   },
+   {
+    "da": 16.6,
+    "a": 23.6,
+    "t": "Si chiama Ricardo Calafiori e ha cominciato a 6 anni alla Petriana sul colle del gelzomino, all'ombra della cupola di San Pietro."
+   },
+   {
+    "da": 24.6,
+    "a": 30.6,
+    "t": "Poi le giovani di della Roma. A 16 anni un'infortunio terribile a ginocchio sinistro mette a rischio la carriera."
+   },
+   {
+    "da": 30.6,
+    "a": 32.6,
+    "t": "Torna in campo dopo quasi un anno."
+   },
+   {
+    "da": 32.6,
+    "a": 36.6,
+    "t": "I sordici inserie a 18 anni, poi Cénova basirea a Bologna."
+   },
+   {
+    "da": 36.6,
+    "a": 41.6,
+    "t": "Nel 2024 larse nallo compra per circa 42 milioni di sterline."
+   },
+   {
+    "da": 41.6,
+    "a": 45.6,
+    "t": "E nel 2026 con I Gunners vince la Premier League."
+   },
+   {
+    "da": 45.6,
+    "a": 48.6,
+    "t": "Il ragazzo del gelzomino è campione di England."
+   }
+  ],
+  "fine_voce_s": 48.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 3.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.399999618530273,
+    8.699999809265137,
+    8.100000381469727
+   ],
+   [
+    6.099999904632568,
+    16.600000381469727,
+    6.0
+   ],
+   [
+    6.199999809265137,
+    19.399999618530273,
+    3.799999952316284
+   ],
+   [
+    5.099999904632568,
+    22.5,
+    4.5
+   ],
+   [
+    5.0,
+    32.79999923706055,
+    6.5
+   ],
+   [
+    51.20000076293945,
+    36.20000076293945,
+    25.700000762939453
+   ],
+   [
+    30.200000762939453,
+    34.29999923706055,
+    22.5
+   ],
+   [
+    6.599999904632568,
+    27.200000762939453,
+    24.399999618530273
+   ],
+   [
+    4.800000190734863,
+    10.699999809265137,
+    8.800000190734863
+   ],
+   [
+    4.900000095367432,
+    21.600000381469727,
+    8.699999809265137
+   ],
+   [
+    9.5,
+    5.900000095367432,
+    15.199999809265137
+   ],
+   [
+    9.899999618530273,
+    10.399999618530273,
+    18.100000381469727
+   ],
+   [
+    11.0,
+    12.199999809265137,
+    11.300000190734863
+   ],
+   [
+    30.899999618530273,
+    35.79999923706055,
+    28.5
+   ],
+   [
+    42.900001525878906,
+    35.70000076293945,
+    25.0
+   ],
+   [
+    15.699999809265137,
+    23.799999237060547,
+    9.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "picco audio -0.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 3.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-aurelio-riccardo-calafiori"
+}

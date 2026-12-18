@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-aurelio-05-roma-zola",
+ "rubrica": "scritto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A1/a/scritto-qui-aurelio-05-roma-zola-1080p.mp4",
+ "titolo": "scritto qui aurelio 05 roma zola",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Perfetta aderenza al quartiere: il passaggio di Zola descrive la nascita e la crisi delle storiche fornaci di Valle Aurelia.",
+   "Collega un classico della letteratura internazionale all'identità visiva e storica più forte della zona.",
+   "La struttura segue bene la rubrica, svelando titolo e autore solo alla fine."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare in una frase che quelle 'trincee' sono il motivo per cui Valle Aurelia è stata a lungo chiamata 'Valle dell'Inferno', rendendo il riconoscimento del luogo ancora più immediato per i residenti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1003,
+   "token_out": 225,
+   "usd": 0.0016,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura narrativa e ritmo rispettati, immagini pertinenti con foto storiche e scorci reali.",
+   "La rivelazione finale del libro e la scheda conclusiva sono leggibili e ben posizionate.",
+   "Nessun difetto grave o lieve rilevato rispetto ai vincoli della rubrica."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4599,
+   "token_out": 138,
+   "usd": 0.00397,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:02"
+}

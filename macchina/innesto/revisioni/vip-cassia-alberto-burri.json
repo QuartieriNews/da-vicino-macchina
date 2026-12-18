@@ -1,0 +1,75 @@
+{
+ "id": "vip-cassia-alberto-burri",
+ "rubrica": "vip-del-quartiere",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/cassia/vip-cassia-alberto-burri.mp4",
+ "titolo": "vip cassia alberto burri",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio e la sua storia sono potentissimi e di grande valore culturale.",
+   "Il legame con il quartiere è ridotto solo a una menzione di passaggio («si trasferisce in via di Grottarossa») senza dettagli sulla vita o sullo studio lì.",
+   "Manca completamente la domanda finale che stimoli i residenti a rispondere e commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi dettagli su come viveva o lavorava a Grottarossa (ad esempio il suo studio/casa immerso nel verde dell'epoca) tagliando qualche dettaglio biografico generale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserisci una domanda finale che inviti il pubblico a commentare (es. 'Sapevate che Burri creava le sue opere proprio qui a Grottarossa?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1106,
+   "token_out": 286,
+   "usd": 0.0019,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: nei primi 2 secondi non compare né si sente «quartiere Cassia» (-1 difetto grave).",
+   "Manca completamente la domanda/invito finale a schermo e a voce (-0.5 difetto lieve).",
+   "Troppi cartelli di solo testo (oltre 3 secondi a 09-14 s) al posto di mostrare le opere o i luoghi (-0.5 difetto lieve)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 dire e scrivere «quartiere Cassia» invece di menzionare solo via di Grottarossa senza chiarire il quartiere nell'apertura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 55-58 s inserire una domanda finale detta e scritta per coinvolgere chi guarda («Conoscevi il legame di Burri con la Cassia?»).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 09-14 s e 26-29 s sostituire i cartelli di solo testo con immagini o filmati storici delle opere o della guerra.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6386,
+   "token_out": 374,
+   "usd": 0.00619,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:19"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "vip-cinecitta-riccardo-tozzi",
+ "rubrica": "vip-del-quartiere",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/cinecitta/vip-cinecitta-riccardo-tozzi.mp4",
+ "titolo": "vip cinecitta riccardo tozzi",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Regola violata: il legame si basa solo sull'aver studiato al liceo Augusto, mentre le regole specificano che chi ci ha solo studiato non basta",
+   "Manca del tutto il legame abitativo con il quartiere (dove è nato, cresciuto o ha vissuto)",
+   "Non c'è una domanda finale che inviti all'interazione"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Trova e inserisci il legame di residenza (dove è vissuto o cresciuto a Cinecittà/Tuscolano), altrimenti il soggetto non rispetta le regole della rubrica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi una domanda finale per stimolare i commenti degli abitanti",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il liceo Augusto si trova in via Gela (zona Ponte Lungo/Appio Latino), che ricade al confine o fuori dall'area coperta da Cinecittà da vicino pur essendo Municipio VII"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1086,
+   "token_out": 324,
+   "usd": 0.00203,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 punto perché nei primi 2 secondi non si menziona il quartiere né a voce né nel testo principale (regola: «quartiere Cinecittà»).",
+   "-1 punto perché quasi tutto il reel (16-48 s) usa cartelli grafici/testo su sfondo rosso invece di mostrare luoghi reali o immagini pertinenti della storia.",
+   "-0.5 punti per la chiusura tronca senza domanda finale né invito all'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a voce e a schermo la formula d'apertura corretta «quartiere Cinecittà» per agganciare il pubblico al quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 16 s a 48 s sostituire la serie continua di cartelli grafici con immagini reali e pertinenti (locandine o scene dei film/serie citati, sedi, foto di Tozzi).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50-54 s aggiungere una domanda finale pronunciata e scritta (es. «Qual è la tua serie preferita di Cattleya?») prima della schermata di chiusura.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il liceo Augusto si trova storicamente e formalmente nel quartiere Appio-Latino / Tuscolano (via Appia Nuova 345, Ponte Lungo), molto distante dal quartiere Cinecittà, pur ricadendo oggi nel Municipio VII."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6032,
+   "token_out": 460,
+   "usd": 0.00625,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il liceo Augusto si trova in via Gela (zona Ponte Lungo/Appio Latino), che ricade al confine o fuori dall'area coperta da Cinecittà da vicino pur essendo Municipio VII"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:27"
+}

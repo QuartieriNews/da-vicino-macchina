@@ -1,0 +1,59 @@
+{
+ "id": "dipinto-qui-cinecitta-villa-dei-sette-bassi",
+ "rubrica": "dipinto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte2/07-Cinecitta/dipinto-qui-cinecitta-villa-dei-sette-bassi.mp4",
+ "titolo": "dipinto qui cinecitta villa dei sette bassi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Villa dei Sette Bassi è un luogo archeologico iconico e identitario per l'area di Cinecittà/Tuscolano",
+   "Mancano il testo, l'indicazione del pittore scelto e i dettagli del cartellino per valutare la ricompensa finale"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere chiaramente nel cartellino finale il nome del pittore, l'anno e una curiosità locale sul sito di Villa dei Sette Bassi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 858,
+   "token_out": 200,
+   "usd": 0.00139,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): a 00:00 la prima scritta in alto riporta solo «Cinecittà» anziché «quartiere Cinecittà», violando la regola dei nomi dell'account.",
+   "Formato coerente con la rubrica, animazione fluida del dipinto ed efficace confronto finale dal vero."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella targhetta iniziale in alto sostituire «Cinecittà» con «quartiere Cinecittà».",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 220,
+   "usd": 0.00317,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:23"
+}

@@ -1,0 +1,136 @@
+{
+ "durata_s": 41.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Garbatella di notte. Rodolfo e Giulio fanno gli spazzini. Dopo una bevuta si addormentano tra i bidoni. Il loro collega Zechinetta è un po' età, bai cassonetti salva i libri. Altri due colleghi Romolo e Ricchetto trovano album di fotografie di un tempo, buttatavia insieme ai ricordi e non se la sentono di distruggerli. Che cosa raccontano i rifiuti di una città? Questa storia è in un libro il poeta e lo spazzino di Dante Mafia e tu alla Garbatella quali ricordano un bucteristimai?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 9.2,
+    "t": "Garbatella di notte. Rodolfo e Giulio fanno gli spazzini. Dopo una bevuta si addormentano tra i bidoni."
+   },
+   {
+    "da": 9.2,
+    "a": 15.2,
+    "t": "Il loro collega Zechinetta è un po' età, bai cassonetti salva i libri."
+   },
+   {
+    "da": 15.2,
+    "a": 23.2,
+    "t": "Altri due colleghi Romolo e Ricchetto trovano album di fotografie di un tempo, buttatavia insieme ai ricordi"
+   },
+   {
+    "da": 23.2,
+    "a": 29.2,
+    "t": "e non se la sentono di distruggerli. Che cosa raccontano i rifiuti di una città?"
+   },
+   {
+    "da": 29.2,
+    "a": 40.2,
+    "t": "Questa storia è in un libro il poeta e lo spazzino di Dante Mafia e tu alla Garbatella quali ricordano un bucteristimai?"
+   }
+  ],
+  "fine_voce_s": 40.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 1.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    27.0,
+    23.299999237060547,
+    7.400000095367432
+   ],
+   [
+    21.299999237060547,
+    23.700000762939453,
+    5.099999904632568
+   ],
+   [
+    21.799999237060547,
+    18.299999237060547,
+    5.599999904632568
+   ],
+   [
+    16.100000381469727,
+    22.600000381469727,
+    3.799999952316284
+   ],
+   [
+    16.399999618530273,
+    37.400001525878906,
+    21.799999237060547
+   ],
+   [
+    18.100000381469727,
+    47.29999923706055,
+    25.299999237060547
+   ],
+   [
+    6.699999809265137,
+    28.799999237060547,
+    15.100000381469727
+   ],
+   [
+    6.599999904632568,
+    28.5,
+    14.699999809265137
+   ],
+   [
+    6.599999904632568,
+    21.600000381469727,
+    7.400000095367432
+   ],
+   [
+    6.900000095367432,
+    24.5,
+    7.900000095367432
+   ],
+   [
+    10.800000190734863,
+    33.20000076293945,
+    13.699999809265137
+   ],
+   [
+    11.0,
+    25.700000762939453,
+    15.199999809265137
+   ],
+   [
+    12.899999618530273,
+    28.299999237060547,
+    20.100000381469727
+   ],
+   [
+    13.199999809265137,
+    30.299999237060547,
+    21.5
+   ],
+   [
+    18.100000381469727,
+    28.700000762939453,
+    12.300000190734863
+   ],
+   [
+    18.100000381469727,
+    28.700000762939453,
+    12.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-garbatella-05-il-poeta-e-lo-spazzino"
+}

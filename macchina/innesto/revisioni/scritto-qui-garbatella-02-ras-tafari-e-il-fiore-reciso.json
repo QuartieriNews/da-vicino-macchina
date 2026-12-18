@@ -1,0 +1,61 @@
+{
+ "id": "scritto-qui-garbatella-02-ras-tafari-e-il-fiore-reciso",
+ "rubrica": "scritto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-garbatella-02-ras-tafari-e-il-fiore-reciso-1080p.mp4",
+ "titolo": "scritto qui garbatella 02 ras tafari e il fiore reciso",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Manca del tutto un luogo preciso e riconoscibile del quartiere: dire solo 'in una casa del quartiere' tradisce la promessa della rubrica.",
+   "La trama incuriosisce, ma l'aggancio a Garbatella è generico e non fa scattare l'effetto riconoscimento per chi ci abita.",
+   "La domanda finale sulle lingue nel lotto è forzata rispetto alla storia raccontata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare l'indirizzo esatto, il lotto o la piazza di Garbatella in cui è ambientato il delitto o in cui vive il protagonista nel libro di Mongai.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la chiusura con una domanda più legata alla trama o al luogo specifico piuttosto che una domanda generica sui lotti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1011,
+   "token_out": 288,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve riscontrato nel rispetto dei vincoli della rubrica.",
+   "Aggancio immediato nei primi 2 secondi con nome del quartiere e architettura tipica.",
+   "Ottimo ritmo, montaggio coerente con la narrazione e rivelazione finale del libro pulita ed efficace."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4686,
+   "token_out": 142,
+   "usd": 0.00405,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:07"
+}

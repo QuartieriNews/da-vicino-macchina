@@ -1,0 +1,63 @@
+{
+ "id": "quiz-una-e-falsa-marconi-2",
+ "rubrica": "una-e-falsa",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/rifatti/quiz-una-e-falsa-marconi-2/quiz-una-e-falsa-marconi-2.mp4",
+ "titolo": "Cristofori, l'antenato del pianoforte · Majorana: è Ettore? · Oderisi, nel Purgatorio di Dante",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti si riducono a una carrellata di personaggi storici a cui sono intitolate le vie, senza aneddoti che leghino davvero la vita del quartiere.",
+   "La bugia su Ettore/Quirino Majorana e' ben calibrata e verosimile: molti credono sia intitolata al piu celebre Ettore.",
+   "La correzione della bugia e' buona perche riscatta la figura dimenticata dello zio Quirino Majorana."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Integrare fatti che parlino di luoghi, edifici o storie vissute del quartiere, invece di limitarsi all'origine toponomastica dei nomi delle vie.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1238,
+   "token_out": 241,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La schermata dei verdetti finali resta statica per oltre 11 secondi (36.6s-48.0s), rallentando il ritmo.",
+   "Impostazione grafica e rispetto della regola dei nomi corretti nell'aggancio iniziale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 36s snellire la spiegazione o aggiungere elementi visivi dinamici per evitare l'immagine ferma oltre gli 8 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6286,
+   "token_out": 190,
+   "usd": 0.00543,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 11.4 s da 36.6 s"
+ ],
+ "quando": "2026-11-29 22:08",
+ "rifatto": "29 novembre: rifatta solo l'apertura, con «quartiere» nella prima frase della voce e nella prima scritta"
+}

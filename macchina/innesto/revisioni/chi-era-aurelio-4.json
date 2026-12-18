@@ -1,0 +1,74 @@
+{
+ "id": "chi-era-aurelio-4",
+ "rubrica": "chi-era",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-13-aurelio/Chi era - Aurelio 4 - Piazza Pio XI.mp4",
+ "titolo": "Aurelio 4 - Piazza Pio XI",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto di Pio XI alpinista è curioso e poco noto a chi conosce solo il Papa dei Patti Lateranensi.",
+   "Il legame con il quartiere Aurelio è molto debole: si limita all'intitolazione della piazza e al confine vaticano vicino.",
+   "La domanda finale sulle vette da scalare è del tutto slegata dalla vita del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda finale: invece di chiedere sulle vette alpine, chiedi un'opinione o un ricordo legato a piazza Pio XI (es. 'Sapevi che il papa di questa piazza era un alpinista estremo?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cerca di radicare meglio la piazza nella quotidianità dell'Aurelio (snodo tra Gregorio VII e via Leone XIII), per non farlo sembrare solo un riassunto biografico.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1047,
+   "token_out": 307,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per mancato rispetto della regola del nome: dice 'All'Aurelio' e scrive 'Aurelio' invece di 'quartiere Aurelio'.",
+   "La domanda finale ('Quale vetta vorresti scalare?') non riguarda il quartiere ma la montagna generica, mancando il legame col luogo.",
+   "Ottimo ritmo narrativo, bellissima alternanza tra la storia alpinistica inedita del papa e le immagini montane e vaticane."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in «QUARTIERE AURELIO» e la prima frase della voce in «Nel quartiere Aurelio» come richiesto dalla regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:56 sostituire la domanda finale generica con una domanda legata al luogo e al quartiere (es. «E tu, conoscevi questo segreto di piazza Pio XI?»)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6533,
+   "token_out": 328,
+   "usd": 0.00613,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la piazza di un papa che dà giovane scalò il Monte Rosa dalla Pa…»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la piazza di un papa che dà giovane scalò il Monte Rosa dalla Pa…»): va detto «quartiere Aurelio»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:50"
+}

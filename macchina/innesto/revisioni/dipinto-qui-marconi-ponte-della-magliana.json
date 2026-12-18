@@ -1,0 +1,64 @@
+{
+ "id": "dipinto-qui-marconi-ponte-della-magliana",
+ "rubrica": "dipinto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-marconi-ponte-della-magliana.mp4",
+ "titolo": "dipinto qui marconi ponte della magliana",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Ponte della Magliana è un luogo iconico e molto riconoscibile per chi vive in zona.",
+   "Mancano il testo, la didascalia e l'indicazione del pittore scelto, rendendo impossibile valutare l'abbinamento artistico.",
+   "Senza la parte di indovinello o una ricompensa informativa, il contenuto risulta minimale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o nella didascalia il cartellino completo (luogo, anno fittizio, stile/autore) e stimolare l'indovinello per chi guarda",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 840,
+   "token_out": 224,
+   "usd": 0.00147,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca l'indicazione corretta 'quartiere Marconi' nella prima scritta in alto a sinistra a 00:00 (c'è solo 'MARCONI'): -1 punto per regola dei nomi.",
+   "La struttura visiva, la composizione del quadro e il confronto finale funzionano molto bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere l'etichetta in alto a sinistra da 'DIPINTO QUI · MARCONI' a 'DIPINTO QUI · QUARTIERE MARCONI' per rispettare la regola del nome all'apertura",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3115,
+   "token_out": 234,
+   "usd": 0.00321,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:24"
+}

@@ -1,0 +1,156 @@
+{
+ "durata_s": 44.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Di alle marconi che qualcuno chiamà l'itto il Cairo, Christian e Siciliano. I servizi secreti gli chiedono una cosa strana, diventare Issa, un immigrato tunisino. Deve scoprire se nel quartiere si prepara un attentato. Così Issa comincia a frequentare il bar di Akram con Aljazira sempre accesa. Intanto Safia, Eciziana porta il Velo perché lo vuole il marito e in dina scosto fa la parrucchiera. Chi è da piro pericoloso qui? Questa storia è in un libro. Divorzio all'Islamica via le marconi, mi amara la cusse. E tu, a via le marconi, qual è il tuo bar?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.8,
+    "t": "Di alle marconi che qualcuno chiamà l'itto il Cairo, Christian e Siciliano."
+   },
+   {
+    "da": 6.8,
+    "a": 13.4,
+    "t": "I servizi secreti gli chiedono una cosa strana, diventare Issa, un immigrato tunisino."
+   },
+   {
+    "da": 13.4,
+    "a": 17.1,
+    "t": "Deve scoprire se nel quartiere si prepara un attentato."
+   },
+   {
+    "da": 17.1,
+    "a": 23.1,
+    "t": "Così Issa comincia a frequentare il bar di Akram con Aljazira sempre accesa."
+   },
+   {
+    "da": 23.4,
+    "a": 30.1,
+    "t": "Intanto Safia, Eciziana porta il Velo perché lo vuole il marito e in dina scosto fa la parrucchiera."
+   },
+   {
+    "da": 30.1,
+    "a": 32.9,
+    "t": "Chi è da piro pericoloso qui?"
+   },
+   {
+    "da": 32.9,
+    "a": 35.1,
+    "t": "Questa storia è in un libro."
+   },
+   {
+    "da": 35.1,
+    "a": 39.1,
+    "t": "Divorzio all'Islamica via le marconi, mi amara la cusse."
+   },
+   {
+    "da": 39.1,
+    "a": 42.1,
+    "t": "E tu, a via le marconi, qual è il tuo bar?"
+   }
+  ],
+  "fine_voce_s": 42.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.299999237060547,
+    35.0,
+    29.100000381469727
+   ],
+   [
+    7.699999809265137,
+    42.79999923706055,
+    28.299999237060547
+   ],
+   [
+    4.599999904632568,
+    30.200000762939453,
+    5.800000190734863
+   ],
+   [
+    17.799999237060547,
+    38.70000076293945,
+    8.600000381469727
+   ],
+   [
+    18.600000381469727,
+    46.599998474121094,
+    9.199999809265137
+   ],
+   [
+    25.700000762939453,
+    61.29999923706055,
+    13.0
+   ],
+   [
+    23.700000762939453,
+    53.29999923706055,
+    12.199999809265137
+   ],
+   [
+    6.400000095367432,
+    12.600000381469727,
+    2.9000000953674316
+   ],
+   [
+    6.0,
+    12.300000190734863,
+    4.400000095367432
+   ],
+   [
+    6.400000095367432,
+    23.0,
+    3.799999952316284
+   ],
+   [
+    7.599999904632568,
+    20.799999237060547,
+    2.0999999046325684
+   ],
+   [
+    7.199999809265137,
+    22.100000381469727,
+    2.0999999046325684
+   ],
+   [
+    6.5,
+    41.5,
+    21.799999237060547
+   ],
+   [
+    6.099999904632568,
+    34.70000076293945,
+    22.700000762939453
+   ],
+   [
+    21.899999618530273,
+    27.799999237060547,
+    11.199999809265137
+   ],
+   [
+    21.899999618530273,
+    27.899999618530273,
+    11.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.25
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Di alle marconi che qualcuno chiamà l'itto il Cairo, Christian e Siciliano. I se…»): va detto «quartiere Marconi»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-marconi-03-divorzio-all-islamica"
+}

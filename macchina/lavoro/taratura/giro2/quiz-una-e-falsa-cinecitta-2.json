@@ -1,0 +1,56 @@
+{
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia su Spartaco nato a Capua è nozionismo di storia antica, non riguarda davvero il quartiere né si scopre conoscendo la zona.",
+   "Il primo fatto su Appio Claudio è pura toponomastica/storia romana generale senza una vera sorpresa locale.",
+   "Il fatto sulla Torre del Fiscale è l'unico con un buon legame con il territorio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci la bugia su Spartaco con un fatto inventato legato alla storia del quartiere (es. Cinecittà o Don Bosco), anziché sulla biografia di un personaggio storico.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchisci il punto su Appio Claudio con una curiosità locale sul quartiere omonimo, evitando la semplice nozione scolastica sulla via Appia.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1070,
+   "token_out": 281,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica perfettamente rispettata in tutti i passaggi.",
+   "Ottimo ritmo, scritte chiare e leggibili, schermo ben occupato e countdown efficace.",
+   "Presenti correttamente sia la spiegazione della risposta falsa sia l'invito finale nei commenti."
+  ],
+  "modifiche": [],
+  "_uso": {
+   "token_in": 5591,
+   "token_out": 112,
+   "usd": 0.00461,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Cambiare la bugia",
+  "p": "Buona la Torre del Fiscale; la bugia su Spartaco è un cavillo",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-cinecitta-2",
+ "avvisi_codice": []
+}

@@ -1,0 +1,166 @@
+{
+ "durata_s": 51.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -1.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Una rotatoria agli ha cambiato la vita. Il legna pastoreglie è ritardo per un provino, c'è traffico, pensa di rinunciare. Poi, una rotatoria, una strada libera, e arriva in tempo. È il provino del grande fratello. Ci resta a chiusa cinque mesi senza c'è il vario. Nata la vigilia di Natale del 1985 è cresciuta a Torre Angela fino a 10 anni, poi alla magliana. Studia danza classica da quando ne ha 8 e in tanto lavoro. Agente immobiliare, rappresentante di vestiti, cameriera. Nel 2015 esordisce al cinema con lo chiamavano Jack Robbott. E al primo film avince il David di Donatello come migliori attrice protagonista. Poi Carlo Verdone, Piff, Dario Argento e nel 2026 tra le sue serie, ce ne è una che si chiama In Gorgo.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 3.3,
+    "t": "Una rotatoria agli ha cambiato la vita."
+   },
+   {
+    "da": 3.3,
+    "a": 8.4,
+    "t": "Il legna pastoreglie è ritardo per un provino, c'è traffico, pensa di rinunciare."
+   },
+   {
+    "da": 8.4,
+    "a": 12.9,
+    "t": "Poi, una rotatoria, una strada libera, e arriva in tempo."
+   },
+   {
+    "da": 12.9,
+    "a": 15.0,
+    "t": "È il provino del grande fratello."
+   },
+   {
+    "da": 15.0,
+    "a": 18.0,
+    "t": "Ci resta a chiusa cinque mesi senza c'è il vario."
+   },
+   {
+    "da": 18.0,
+    "a": 24.7,
+    "t": "Nata la vigilia di Natale del 1985 è cresciuta a Torre Angela fino a 10 anni, poi alla magliana."
+   },
+   {
+    "da": 24.7,
+    "a": 28.4,
+    "t": "Studia danza classica da quando ne ha 8 e in tanto lavoro."
+   },
+   {
+    "da": 28.4,
+    "a": 32.4,
+    "t": "Agente immobiliare, rappresentante di vestiti, cameriera."
+   },
+   {
+    "da": 32.4,
+    "a": 36.5,
+    "t": "Nel 2015 esordisce al cinema con lo chiamavano Jack Robbott."
+   },
+   {
+    "da": 36.5,
+    "a": 41.0,
+    "t": "E al primo film avince il David di Donatello come migliori attrice protagonista."
+   },
+   {
+    "da": 41.0,
+    "a": 49.0,
+    "t": "Poi Carlo Verdone, Piff, Dario Argento e nel 2026 tra le sue serie, ce ne è una che si chiama In Gorgo."
+   }
+  ],
+  "fine_voce_s": 49.0,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.399999618530273,
+    24.399999618530273,
+    10.600000381469727
+   ],
+   [
+    24.299999237060547,
+    18.899999618530273,
+    14.100000381469727
+   ],
+   [
+    9.0,
+    18.899999618530273,
+    10.5
+   ],
+   [
+    5.800000190734863,
+    16.799999237060547,
+    9.5
+   ],
+   [
+    5.800000190734863,
+    28.600000381469727,
+    7.5
+   ],
+   [
+    5.900000095367432,
+    40.5,
+    9.699999809265137
+   ],
+   [
+    8.100000381469727,
+    24.600000381469727,
+    12.300000190734863
+   ],
+   [
+    46.0,
+    42.79999923706055,
+    38.400001525878906
+   ],
+   [
+    5.900000095367432,
+    14.100000381469727,
+    11.5
+   ],
+   [
+    5.800000190734863,
+    37.900001525878906,
+    10.300000190734863
+   ],
+   [
+    5.699999809265137,
+    10.800000190734863,
+    9.0
+   ],
+   [
+    6.300000190734863,
+    5.5,
+    6.800000190734863
+   ],
+   [
+    8.100000381469727,
+    26.700000762939453,
+    14.5
+   ],
+   [
+    6.5,
+    17.0,
+    8.0
+   ],
+   [
+    3.9000000953674316,
+    10.300000190734863,
+    9.899999618530273
+   ],
+   [
+    8.199999809265137,
+    27.0,
+    9.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-torre-angela-ilenia-pastorelli"
+}

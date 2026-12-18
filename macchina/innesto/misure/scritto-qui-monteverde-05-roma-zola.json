@@ -1,0 +1,166 @@
+{
+ "durata_s": 43.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Villa Panfili, 1894. Pierre, prete francese, gira le ville di Roma. Qui ritrova i pini a un brello e le quercce con irami contorti. Le quercce fanno umbra sui viali. Il raggetto è pieno di sogno con i salici piangenti. Poi, lungo un moritto, si ferma. Roma è sparita. Resta solo la cupola di San Pietro, enorme tra due colline. Che cosa vede Pierre in quella cupola? Questa storia è in un libro Roma di Emil Zola. E tu, a Villa Panfili, da dove guardi San Pietro?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.3,
+    "t": "Villa Panfili, 1894."
+   },
+   {
+    "da": 4.3,
+    "a": 7.9,
+    "t": "Pierre, prete francese, gira le ville di Roma."
+   },
+   {
+    "da": 7.9,
+    "a": 13.0,
+    "t": "Qui ritrova i pini a un brello e le quercce con irami contorti."
+   },
+   {
+    "da": 13.0,
+    "a": 15.5,
+    "t": "Le quercce fanno umbra sui viali."
+   },
+   {
+    "da": 15.5,
+    "a": 19.3,
+    "t": "Il raggetto è pieno di sogno con i salici piangenti."
+   },
+   {
+    "da": 19.3,
+    "a": 22.9,
+    "t": "Poi, lungo un moritto, si ferma."
+   },
+   {
+    "da": 22.9,
+    "a": 25.0,
+    "t": "Roma è sparita."
+   },
+   {
+    "da": 25.0,
+    "a": 30.4,
+    "t": "Resta solo la cupola di San Pietro, enorme tra due colline."
+   },
+   {
+    "da": 30.4,
+    "a": 33.1,
+    "t": "Che cosa vede Pierre in quella cupola?"
+   },
+   {
+    "da": 33.1,
+    "a": 37.4,
+    "t": "Questa storia è in un libro Roma di Emil Zola."
+   },
+   {
+    "da": 37.4,
+    "a": 41.4,
+    "t": "E tu, a Villa Panfili, da dove guardi San Pietro?"
+   }
+  ],
+  "fine_voce_s": 41.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.0,
+    35.400001525878906,
+    22.399999618530273
+   ],
+   [
+    8.600000381469727,
+    34.20000076293945,
+    18.299999237060547
+   ],
+   [
+    5.099999904632568,
+    39.099998474121094,
+    20.899999618530273
+   ],
+   [
+    5.099999904632568,
+    36.5,
+    21.600000381469727
+   ],
+   [
+    7.900000095367432,
+    41.29999923706055,
+    24.100000381469727
+   ],
+   [
+    17.5,
+    40.599998474121094,
+    19.0
+   ],
+   [
+    27.799999237060547,
+    40.29999923706055,
+    22.899999618530273
+   ],
+   [
+    21.899999618530273,
+    48.5,
+    24.0
+   ],
+   [
+    22.100000381469727,
+    54.099998474121094,
+    25.5
+   ],
+   [
+    4.0,
+    24.0,
+    27.700000762939453
+   ],
+   [
+    4.099999904632568,
+    20.399999618530273,
+    29.100000381469727
+   ],
+   [
+    15.0,
+    38.099998474121094,
+    18.700000762939453
+   ],
+   [
+    30.200000762939453,
+    45.0,
+    24.0
+   ],
+   [
+    29.299999237060547,
+    41.5,
+    23.5
+   ],
+   [
+    15.800000190734863,
+    31.100000381469727,
+    9.600000381469727
+   ],
+   [
+    15.899999618530273,
+    31.200000762939453,
+    9.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-monteverde-05-roma-zola"
+}

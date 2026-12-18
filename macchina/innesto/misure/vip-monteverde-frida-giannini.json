@@ -1,0 +1,173 @@
+{
+ "durata_s": 50.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": 2.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Da ragaccia ogni mattina prima di scuola faceva colazione al barfaustini di Biappuario, a Monte Verde vecchio. Il proprietario Alberto dava il resto lanciando le monete come un giocoliere. A Itavolini racconta giocava a carte anche Pierre Paolo Pasolini. Frida Giannini, classe 1972, a Monte Verde è nata e cresciuta. Studi alla Academia di Costume di Moda, nel 1997 entrada Fendi. E nel 2002 passa Gucci, Aleborsse. Nel 2006 diventa direttrice creativa di tutte le linee della mesola. Il Wall Street Journal la mette tra le cento donne manager più influenti del mondo. Lascia Gucci nel 2015. Nel novembre 2025 riapre il bar della sua infancia. Oggi si chiama Bixio, ed è un bistro di quartiere.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 5.6,
+    "t": "Da ragaccia ogni mattina prima di scuola faceva colazione al barfaustini di Biappuario,"
+   },
+   {
+    "da": 5.6,
+    "a": 7.0,
+    "t": "a Monte Verde vecchio."
+   },
+   {
+    "da": 7.0,
+    "a": 11.9,
+    "t": "Il proprietario Alberto dava il resto lanciando le monete come un giocoliere."
+   },
+   {
+    "da": 11.9,
+    "a": 15.8,
+    "t": "A Itavolini racconta giocava a carte anche Pierre Paolo Pasolini."
+   },
+   {
+    "da": 15.8,
+    "a": 21.8,
+    "t": "Frida Giannini, classe 1972, a Monte Verde è nata e cresciuta."
+   },
+   {
+    "da": 21.8,
+    "a": 26.7,
+    "t": "Studi alla Academia di Costume di Moda, nel 1997 entrada Fendi."
+   },
+   {
+    "da": 26.7,
+    "a": 29.4,
+    "t": "E nel 2002 passa Gucci, Aleborsse."
+   },
+   {
+    "da": 30.2,
+    "a": 34.1,
+    "t": "Nel 2006 diventa direttrice creativa di tutte le linee della mesola."
+   },
+   {
+    "da": 34.1,
+    "a": 38.6,
+    "t": "Il Wall Street Journal la mette tra le cento donne manager più influenti del mondo."
+   },
+   {
+    "da": 38.6,
+    "a": 40.8,
+    "t": "Lascia Gucci nel 2015."
+   },
+   {
+    "da": 40.8,
+    "a": 44.8,
+    "t": "Nel novembre 2025 riapre il bar della sua infancia."
+   },
+   {
+    "da": 44.8,
+    "a": 47.6,
+    "t": "Oggi si chiama Bixio, ed è un bistro di quartiere."
+   }
+  ],
+  "fine_voce_s": 47.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.200000762939453,
+    12.899999618530273,
+    8.699999809265137
+   ],
+   [
+    4.0,
+    23.200000762939453,
+    8.0
+   ],
+   [
+    6.300000190734863,
+    6.900000095367432,
+    7.0
+   ],
+   [
+    7.800000190734863,
+    23.299999237060547,
+    11.5
+   ],
+   [
+    4.099999904632568,
+    13.0,
+    10.199999809265137
+   ],
+   [
+    30.299999237060547,
+    24.899999618530273,
+    37.70000076293945
+   ],
+   [
+    26.600000381469727,
+    23.5,
+    38.79999923706055
+   ],
+   [
+    7.400000095367432,
+    22.0,
+    8.399999618530273
+   ],
+   [
+    7.5,
+    23.100000381469727,
+    7.099999904632568
+   ],
+   [
+    4.099999904632568,
+    19.899999618530273,
+    1.899999976158142
+   ],
+   [
+    5.400000095367432,
+    25.0,
+    13.699999809265137
+   ],
+   [
+    4.0,
+    22.799999237060547,
+    6.699999809265137
+   ],
+   [
+    4.199999809265137,
+    23.0,
+    4.800000190734863
+   ],
+   [
+    4.0,
+    11.800000190734863,
+    9.100000381469727
+   ],
+   [
+    3.9000000953674316,
+    11.699999809265137,
+    7.699999809265137
+   ],
+   [
+    8.0,
+    28.0,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "picco audio 2.3 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-monteverde-frida-giannini"
+}

@@ -1,0 +1,171 @@
+{
+ "durata_s": 57.0,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Vigna Clara, Piazza Iacini. Alla fine degli anni 60 arriva qui a Medea o Velitti e apre una tabaccheria sotto il palazzo commerciale. Con l'inseparabile sorella a Medea, appassionata di libri, nasce la libreria Velitti. Per anni è anche cartoleria e vendeti ischi e giocattoli. Poi, la cartoleria si sposta in piazza dei giuocchi delfici per i ragazzi Piazza giochi. Nel 1974 entra un comisso estivo, diventerà lo storico diretto della libreria. Tra i clienti, giornalisti, professionisti e imprenditori. A Medea orice vettante proposte per vendere o trasferirsi, ma da Vigna Clara non se ne va. Fimo all'ultimo, nel 2023 è il libreria, a controllare che tutto figli. E ai nepoti diceva, i regali ve gli ospediti per posta. Se non li ricevete, la culpa è delle poste.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.1,
+    "t": "Vigna Clara, Piazza Iacini."
+   },
+   {
+    "da": 3.1,
+    "a": 9.0,
+    "t": "Alla fine degli anni 60 arriva qui a Medea o Velitti e apre una tabaccheria sotto il palazzo"
+   },
+   {
+    "da": 9.0,
+    "a": 10.0,
+    "t": "commerciale."
+   },
+   {
+    "da": 10.0,
+    "a": 15.9,
+    "t": "Con l'inseparabile sorella a Medea, appassionata di libri, nasce la libreria Velitti."
+   },
+   {
+    "da": 15.9,
+    "a": 19.9,
+    "t": "Per anni è anche cartoleria e vendeti ischi e giocattoli."
+   },
+   {
+    "da": 19.9,
+    "a": 25.3,
+    "t": "Poi, la cartoleria si sposta in piazza dei giuocchi delfici per i ragazzi Piazza giochi."
+   },
+   {
+    "da": 25.9,
+    "a": 32.5,
+    "t": "Nel 1974 entra un comisso estivo, diventerà lo storico diretto della libreria."
+   },
+   {
+    "da": 32.5,
+    "a": 36.6,
+    "t": "Tra i clienti, giornalisti, professionisti e imprenditori."
+   },
+   {
+    "da": 36.6,
+    "a": 42.9,
+    "t": "A Medea orice vettante proposte per vendere o trasferirsi, ma da Vigna Clara non se ne va."
+   },
+   {
+    "da": 42.9,
+    "a": 48.4,
+    "t": "Fimo all'ultimo, nel 2023 è il libreria, a controllare che tutto figli."
+   },
+   {
+    "da": 48.4,
+    "a": 52.1,
+    "t": "E ai nepoti diceva, i regali ve gli ospediti per posta."
+   },
+   {
+    "da": 52.1,
+    "a": 54.8,
+    "t": "Se non li ricevete, la culpa è delle poste."
+   }
+  ],
+  "fine_voce_s": 54.8,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.800000190734863,
+    22.899999618530273,
+    26.299999237060547
+   ],
+   [
+    4.800000190734863,
+    10.800000190734863,
+    10.399999618530273
+   ],
+   [
+    20.399999618530273,
+    31.799999237060547,
+    10.300000190734863
+   ],
+   [
+    3.9000000953674316,
+    20.5,
+    9.100000381469727
+   ],
+   [
+    6.900000095367432,
+    23.299999237060547,
+    14.199999809265137
+   ],
+   [
+    3.9000000953674316,
+    24.600000381469727,
+    6.300000190734863
+   ],
+   [
+    14.100000381469727,
+    20.899999618530273,
+    30.899999618530273
+   ],
+   [
+    4.099999904632568,
+    6.300000190734863,
+    7.5
+   ],
+   [
+    3.799999952316284,
+    30.799999237060547,
+    10.300000190734863
+   ],
+   [
+    3.9000000953674316,
+    11.399999618530273,
+    7.599999904632568
+   ],
+   [
+    3.799999952316284,
+    10.600000381469727,
+    7.300000190734863
+   ],
+   [
+    3.9000000953674316,
+    30.399999618530273,
+    6.900000095367432
+   ],
+   [
+    11.0,
+    20.899999618530273,
+    20.5
+   ],
+   [
+    10.899999618530273,
+    26.5,
+    22.799999237060547
+   ],
+   [
+    3.799999952316284,
+    11.600000381469727,
+    9.5
+   ],
+   [
+    5.800000190734863,
+    21.100000381469727,
+    6.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cassia-amedeo-velitti"
+}

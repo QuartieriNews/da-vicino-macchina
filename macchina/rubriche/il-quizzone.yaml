@@ -1,0 +1,82 @@
+nome: "Il Quizzone"
+slug: il-quizzone
+stato: prova
+promessa: "Una domanda sul tuo quartiere in stile telequiz d'epoca: indovini prima dello scadere?"
+pubblico: "chi abita nel quartiere o ci passa ogni giorno"
+
+calendario:
+  giorno: lunedì
+  riserva: true
+  carosello: true
+
+reel:
+  durata_s: [40, 60]
+  voce: Umbriel
+  modello_voce: gemini-3.1-flash-tts-preview
+  musica: "vip-jazz-cool-01"
+  struttura:
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "quartiere (con il nome di apertura di dati/account.yaml, es. «quartiere Marconi») e anno della domanda, televisore che si accende"}
+    - {momento: sigla e ruota, da_s: 2, a_s: 8, cosa: "«Ed ecco a voi il Quizzone di …», la ruota sceglie il tema"}
+    - {momento: domanda, da_s: 8, a_s: 15, cosa: "domanda con tre risposte A B C e cinque secondi di tempo"}
+    - {momento: rivelazione, da_s: 15, a_s: 30, cosa: "risposta attaccata allo scadere, con immagine e una riga di spiegazione"}
+    - {momento: raddoppio, da_s: 30, a_s: 45, cosa: "seconda domanda più difficile, risposta nei commenti"}
+    - {momento: uscita, da_s: 45, a_s: 50, cosa: "invito a rispondere, coda sotto i 3 secondi"}
+  stile: "pelle d'epoca decisa dall'anno della domanda (bianco e nero, seppia, videocassetta, studio TV), contatore dell'anno, tabellone con tre risposte, colore dell'account"
+  codice: "da portare nel repository: claude/quiz-del-quartiere-codice.md e claude/quiz-del-quartiere-codice-serie.md"
+
+soggetti:
+  materia: illimitata
+  fonti:
+    - "fatti già verificati delle altre rubriche (Chi era?, VIP, Scritto qui, Dipinto qui)"
+    - "Wikipedia in italiano e Wikidata (API ufficiali con la firma del progetto)"
+    - "foto d'epoca con licenza libera su Wikimedia Commons e Openverse"
+  regole:
+    - "chi è di zona deve poter rispondere per esperienza o per curiosità del posto, non per cultura generale"
+    - "la risposta sta in una riga"
+    - "il legame con il quartiere si vede o si sente nei primi secondi"
+  esclusi:
+    - "persone viventi"
+    - "cronaca e salute"
+    - "domande che nascono solo dal nome di una via e chiedono cultura generale"
+  fatti_con_fonte: true
+  esaurito_quando: "mai: la materia è illimitata"
+
+revisore_contenuto:
+  criteri:
+    - "la domanda riguarda qualcosa che chi abita nel quartiere vede, usa o ha sentito raccontare"
+    - "non è cultura generale travestita da quiz di quartiere (es. un personaggio storico che dà il nome a una via, senza legame col posto)"
+    - "la risposta giusta non è ovvia per un romano qualunque, ma non è impossibile per chi è di zona"
+    - "la spiegazione dopo la risposta aggiunge un fatto curioso e locale"
+    - "il raddoppio è più difficile ma sullo stesso tema"
+  esempi_buoni:
+    - "Montesacro 1: un cranio di Neanderthal in una cava sull'Aniene, a Saccopastore: sorpresa vera e locale (voto 8,5)"
+    - "Centocelle 1: Wilbur Wright a Centocelle, primo aeroporto italiano (voto 8,5)"
+    - "Monteverde 3: l'esplosione della polveriera del 1891, storia forte e poco nota (voto 8,5)"
+  esempi_cattivi:
+    - "Prati 1: «Palazzaccio» lo sa ogni romano, nessuna sfida per chi abita a Prati (voto 4,5)"
+    - "Garbatella 2: Magellano e il primo giro del mondo, domanda da quiz scolastico (voto 3,5)"
+    - "Pietralata 2: Mozart e il Miserere, quiz generico: di Pietralata c'è solo la targa della via (voto 4)"
+
+revisore_reel:
+  criteri:
+    - "nei primi 2 secondi si capisce il quartiere e che è un quiz"
+    - "la domanda arriva presto (entro circa 12 secondi)"
+    - "immagini pertinenti alla domanda e alla risposta, non ripetute"
+    - "nessun cartello di solo testo oltre 3 secondi, nessuna immagine ferma oltre 8"
+    - "tutto lo schermo è usato"
+    - "la risposta ha un'immagine sua"
+    - "coda dopo l'ultima frase sotto i 3 secondi"
+    - "audio senza picchi né frasi più forti delle altre"
+  difetti_noti:
+    - "la domanda arriva tra 19 e 23 secondi: apertura troppo lunga"
+    - "coda media 3,8 secondi (30 reel su 45 sopra i 3)"
+    - "6 risposte senza immagine"
+
+didascalia:
+  modello: "Il Quizzone di {quartiere}: {domanda}\nScrivi A, B o C nei commenti. E il raddoppio?\n\nFonti: {fonti}\n{crediti}"
+  hashtag: []
+  crediti: true
+
+soglie:
+  contenuto: 6.5
+  reel: 6.5

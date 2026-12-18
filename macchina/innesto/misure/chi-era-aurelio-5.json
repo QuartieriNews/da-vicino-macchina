@@ -1,0 +1,153 @@
+{
+ "durata_s": 62.1,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'Aurelio c'è la via di un professore che per primo studio alla cambiale è via Baldo degli Ubaldi ma chi era? Baldo nascia perugia nel 1327 figlio di un medico. Studia con Bartolo da Sassso Ferrato il più grande jurista del tempo e diventa professore. In segna Bologna, Perugia, Abisa, Affirense, Padova e Appavia. Fa anche da consulente ai mercantili perugia e i suoi pareri diventano la base del diritto commerciale. Allui si deve il primo studio sulla cambiale. Nel 130090 lo chiamano a insegnare Appavia e ci resta fino alla morte nel 1400. La sua grande lapide di Marmo oggi è nel cortile dei juristi dell'università. A Roma invece, oltre alla sua via, porta il suo nome anche una fermata della metroa. E tu invia Baldo degli Ubaldi qual le lite vorresti far risolvere a lui?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 8.1,
+    "t": "All'Aurelio c'è la via di un professore che per primo studio alla cambiale è via Baldo degli Ubaldi"
+   },
+   {
+    "da": 8.1,
+    "a": 17.0,
+    "t": "ma chi era? Baldo nascia perugia nel 1327 figlio di un medico. Studia con Bartolo da Sassso Ferrato"
+   },
+   {
+    "da": 17.0,
+    "a": 25.2,
+    "t": "il più grande jurista del tempo e diventa professore. In segna Bologna, Perugia, Abisa, Affirense,"
+   },
+   {
+    "da": 25.2,
+    "a": 32.1,
+    "t": "Padova e Appavia. Fa anche da consulente ai mercantili perugia e i suoi pareri diventano la base del"
+   },
+   {
+    "da": 32.1,
+    "a": 39.5,
+    "t": "diritto commerciale. Allui si deve il primo studio sulla cambiale. Nel 130090 lo chiamano a insegnare"
+   },
+   {
+    "da": 39.5,
+    "a": 46.4,
+    "t": "Appavia e ci resta fino alla morte nel 1400. La sua grande lapide di Marmo oggi è nel cortile"
+   },
+   {
+    "da": 46.4,
+    "a": 52.7,
+    "t": "dei juristi dell'università. A Roma invece, oltre alla sua via, porta il suo nome anche una fermata"
+   },
+   {
+    "da": 52.7,
+    "a": 59.0,
+    "t": "della metroa. E tu invia Baldo degli Ubaldi qual le lite vorresti far risolvere a lui?"
+   }
+  ],
+  "fine_voce_s": 59.0,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.5,
+    18.899999618530273,
+    7.800000190734863
+   ],
+   [
+    23.600000381469727,
+    18.399999618530273,
+    7.5
+   ],
+   [
+    15.100000381469727,
+    24.700000762939453,
+    15.600000381469727
+   ],
+   [
+    23.899999618530273,
+    30.399999618530273,
+    24.100000381469727
+   ],
+   [
+    22.399999618530273,
+    26.5,
+    25.700000762939453
+   ],
+   [
+    26.100000381469727,
+    29.399999618530273,
+    22.5
+   ],
+   [
+    22.399999618530273,
+    30.899999618530273,
+    25.700000762939453
+   ],
+   [
+    21.399999618530273,
+    24.0,
+    25.100000381469727
+   ],
+   [
+    21.600000381469727,
+    24.5,
+    22.0
+   ],
+   [
+    20.399999618530273,
+    21.399999618530273,
+    23.600000381469727
+   ],
+   [
+    19.600000381469727,
+    23.600000381469727,
+    21.5
+   ],
+   [
+    18.0,
+    19.0,
+    20.600000381469727
+   ],
+   [
+    9.199999809265137,
+    39.0,
+    9.699999809265137
+   ],
+   [
+    9.100000381469727,
+    40.599998474121094,
+    16.200000762939453
+   ],
+   [
+    12.399999618530273,
+    23.5,
+    4.900000095367432
+   ],
+   [
+    19.200000762939453,
+    29.600000381469727,
+    20.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di un professore che per primo studio alla cambiale è via…»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-aurelio-5"
+}

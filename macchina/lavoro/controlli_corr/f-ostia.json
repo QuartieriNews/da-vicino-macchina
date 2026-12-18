@@ -1,0 +1,151 @@
+{
+ "durata_s": 52.5,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tre cose su Ostia. Una me la sono inventata. Uno. Alla fine dell' 800 arrivarono da Ravenna quattrocento vinti braccianti per bonificare le paludi. Due. Raffaello di Pinze in Vaticano, una battaglia combattuta a Ostia. Tre. Ostia Antica, fondata da Giulio Cesare. Quale è falsa? Quattro secondi. Uno. Vero. Due. Vero. Tre. Falsooo! Secondo la tradizione la fondò il re Ancomarcio nel VII secolo avanti Cristo. L'avevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.5,
+    "t": "Tre cose su Ostia. Una me la sono inventata."
+   },
+   {
+    "da": 4.5,
+    "a": 9.2,
+    "t": "Uno. Alla fine dell' 800 arrivarono da Ravenna"
+   },
+   {
+    "da": 9.2,
+    "a": 12.5,
+    "t": "quattrocento vinti braccianti per bonificare le paludi."
+   },
+   {
+    "da": 12.5,
+    "a": 19.2,
+    "t": "Due. Raffaello di Pinze in Vaticano, una battaglia combattuta a Ostia."
+   },
+   {
+    "da": 19.2,
+    "a": 24.9,
+    "t": "Tre. Ostia Antica, fondata da Giulio Cesare."
+   },
+   {
+    "da": 25.5,
+    "a": 28.5,
+    "t": "Quale è falsa? Quattro secondi."
+   },
+   {
+    "da": 28.5,
+    "a": 39.0,
+    "t": "Uno. Vero. Due. Vero. Tre. Falsooo!"
+   },
+   {
+    "da": 39.0,
+    "a": 45.0,
+    "t": "Secondo la tradizione la fondò il re Ancomarcio nel VII secolo avanti Cristo."
+   },
+   {
+    "da": 46.0,
+    "a": 50.0,
+    "t": "L'avevi capito? Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 50.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 3.8 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.23 LUFS, picco 0.66)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   15.399999618530273,
+   13.399999618530273,
+   0.8999999761581421
+  ],
+  [
+   15.399999618530273,
+   16.5,
+   0.8999999761581421
+  ],
+  [
+   12.100000381469727,
+   21.700000762939453,
+   6.199999809265137
+  ],
+  [
+   12.5,
+   22.299999237060547,
+   6.199999809265137
+  ],
+  [
+   11.699999809265137,
+   25.600000381469727,
+   6.300000190734863
+  ],
+  [
+   11.699999809265137,
+   25.700000762939453,
+   6.199999809265137
+  ],
+  [
+   9.300000190734863,
+   25.799999237060547,
+   6.300000190734863
+  ],
+  [
+   9.100000381469727,
+   26.299999237060547,
+   6.300000190734863
+  ],
+  [
+   15.100000381469727,
+   27.799999237060547,
+   0.8999999761581421
+  ],
+  [
+   15.199999809265137,
+   27.899999618530273,
+   2.799999952316284
+  ],
+  [
+   14.699999809265137,
+   28.200000762939453,
+   0.8999999761581421
+  ],
+  [
+   14.699999809265137,
+   32.79999923706055,
+   0.8999999761581421
+  ],
+  [
+   20.200000762939453,
+   37.5,
+   0.8999999761581421
+  ],
+  [
+   20.399999618530273,
+   37.599998474121094,
+   0.8999999761581421
+  ],
+  [
+   9.0,
+   3.200000047683716,
+   0.8999999761581421
+  ],
+  [
+   7.699999809265137,
+   8.0,
+   6.800000190734863
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.56
+}

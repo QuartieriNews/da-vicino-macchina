@@ -1,0 +1,208 @@
+{
+ "durata_s": 47.83,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su prima valle, una me la sono inventata. 1. Negli anni 30 qui arrivarono le famiglie sfollate per aprire via della conciliazione. 2. Sotto il quartiere passa un acquedotto dell'imperatore traiano del 109 dopokristo. 3. Il nome prima valle è nato nel 1937, con la burgata. Quale falsa? 4 secondi. 2. Vero. 3. Falsso. Compare già in una mappa del 1547. Ci sei cascato? Scrivi 1. 2. 3. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.3,
+    "t": "3 cose su prima valle, una me la sono inventata."
+   },
+   {
+    "da": 4.3,
+    "a": 5.3,
+    "t": "1."
+   },
+   {
+    "da": 5.3,
+    "a": 10.5,
+    "t": "Negli anni 30 qui arrivarono le famiglie sfollate per aprire via della conciliazione."
+   },
+   {
+    "da": 10.5,
+    "a": 11.5,
+    "t": "2."
+   },
+   {
+    "da": 11.5,
+    "a": 16.9,
+    "t": "Sotto il quartiere passa un acquedotto dell'imperatore traiano del 109 dopokristo."
+   },
+   {
+    "da": 16.9,
+    "a": 17.9,
+    "t": "3."
+   },
+   {
+    "da": 17.9,
+    "a": 22.5,
+    "t": "Il nome prima valle è nato nel 1937, con la burgata."
+   },
+   {
+    "da": 22.5,
+    "a": 24.5,
+    "t": "Quale falsa?"
+   },
+   {
+    "da": 24.5,
+    "a": 25.5,
+    "t": "4 secondi."
+   },
+   {
+    "da": 25.5,
+    "a": 32.0,
+    "t": "2."
+   },
+   {
+    "da": 32.0,
+    "a": 33.0,
+    "t": "Vero."
+   },
+   {
+    "da": 33.0,
+    "a": 34.0,
+    "t": "3."
+   },
+   {
+    "da": 34.0,
+    "a": 35.0,
+    "t": "Falsso."
+   },
+   {
+    "da": 35.0,
+    "a": 38.0,
+    "t": "Compare già in una mappa del 1547."
+   },
+   {
+    "da": 38.0,
+    "a": 40.0,
+    "t": "Ci sei cascato?"
+   },
+   {
+    "da": 40.0,
+    "a": 41.0,
+    "t": "Scrivi 1."
+   },
+   {
+    "da": 41.0,
+    "a": 42.0,
+    "t": "2."
+   },
+   {
+    "da": 42.0,
+    "a": 43.0,
+    "t": "3."
+   },
+   {
+    "da": 43.0,
+    "a": 44.0,
+    "t": "Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 44.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 3.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.100000381469727,
+    15.699999809265137,
+    1.0
+   ],
+   [
+    16.100000381469727,
+    19.100000381469727,
+    1.0
+   ],
+   [
+    22.5,
+    36.0,
+    6.199999809265137
+   ],
+   [
+    22.5,
+    36.29999923706055,
+    6.199999809265137
+   ],
+   [
+    13.899999618530273,
+    32.5,
+    6.300000190734863
+   ],
+   [
+    14.199999809265137,
+    32.5,
+    6.300000190734863
+   ],
+   [
+    17.799999237060547,
+    25.899999618530273,
+    6.199999809265137
+   ],
+   [
+    17.799999237060547,
+    26.0,
+    6.199999809265137
+   ],
+   [
+    18.299999237060547,
+    26.700000762939453,
+    3.4000000953674316
+   ],
+   [
+    18.299999237060547,
+    26.700000762939453,
+    2.4000000953674316
+   ],
+   [
+    17.5,
+    30.5,
+    1.0
+   ],
+   [
+    23.299999237060547,
+    34.599998474121094,
+    1.0
+   ],
+   [
+    23.299999237060547,
+    35.900001525878906,
+    1.0
+   ],
+   [
+    9.699999809265137,
+    4.099999904632568,
+    1.0
+   ],
+   [
+    9.899999618530273,
+    12.399999618530273,
+    1.0
+   ],
+   [
+    12.699999809265137,
+    17.0,
+    8.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-primavalle-1"
+}

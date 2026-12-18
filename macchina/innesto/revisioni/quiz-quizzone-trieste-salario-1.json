@@ -1,0 +1,71 @@
+{
+ "id": "quiz-quizzone-trieste-salario-1",
+ "rubrica": "il-quizzone",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-quizzone-trieste-salario-1.mp4",
+ "titolo": "Nel quartiere Coppedè nasce una fontana. Quali animali la decorano?",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La Fontana delle Rane è il simbolo arcinoto del Coppedè, chiunque frequenti la zona sa la risposta",
+   "L'aneddoto del bagno dei Beatles è risaputo e non offre una vera ricompensa di scoperta locale",
+   "La sfida per chi abita nel quartiere è praticamente nulla, la domanda è troppo elementare"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda principale meno scontata del semplice nome della fontana (es. un dettaglio scultoreo preciso come le 8 rane sull'orlo o il raddoppio sul Piper portato come fatto centrale).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "_uso": {
+   "token_in": 1201,
+   "token_out": 213,
+   "usd": 0.0017,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. -1 difetto grave: nei primi 2 secondi la scritta e la voce dicono solo 'Trieste-Salario' anziché 'quartieri Trieste e Salario' come da regola account.",
+   "-1 difetto grave: la domanda con le opzioni arriva tardi (voce a 16s, tabellone completato oltre i 20s, ben dopo la soglia dei 12s).",
+   "+0.5 bonus per l'ottima grafica a tema con la ruota delle categorie e l'estetica vintage del quiz."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-2 s sia nel testo a schermo sia nell'audio sostituire 'Trieste-Salario' con 'quartieri Trieste e Salario'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 6-15 s accorciare la sigla e la sequenza della ruota per far comparire la domanda e le opzioni entro 12 secondi dall'inizio",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5883,
+   "token_out": 333,
+   "usd": 0.00566,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1924, una domanda che pochi in dovinano. Ed ecco a voi il cui zo…»): va detto «quartieri Trieste e Salario»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1924, una domanda che pochi in dovinano. Ed ecco a voi il cui zo…»): va detto «quartieri Trieste e Salario»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:38"
+}

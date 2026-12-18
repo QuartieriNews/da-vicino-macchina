@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-monteverde-5",
+ "rubrica": "chi-era",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-12-monteverde/Chi era - Monteverde 5 - Via di San Pancrazio.mp4",
+ "titolo": "Monteverde 5 - Via di San Pancrazio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è perfetto e visibile a tutti (porta, basilica e via omonima a ridosso di Villa Pamphilj)",
+   "Il racconto è una semplice agiografia/biografia cronologica senza un vero aneddoto sorprendente o inaspettato",
+   "La domanda finale è pertinente al luogo ma un po' scolastica"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inserire un dettaglio o aneddoto più insolito sul martirio o sul culto locale (ad esempio il fatto che fosse considerato il vendicatore dei giuramenti falsi, o le catacombe sotterranee) invece di riassumere solo le date biografiche canoniche",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più stimolante, legandola per esempio alle catacombe o alle tracce storiche della basilica",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1046,
+   "token_out": 300,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro su Monteverde e ottima impostazione grafica con mappa e targa ben leggibili.",
+   "-0,5 a 44 s per la stessa immagine della facciata di San Pancrazio ripetuta (già vista a 33 s).",
+   "Narrazione lineare e domanda finale corretta e ben contestualizzata sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 44 s sostituire la foto della facciata di San Pancrazio (già mostrata a 33 s) con un'immagine diversa, ad esempio un dettaglio della basilica o una veduta del parco circostante.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5988,
+   "token_out": 232,
+   "usd": 0.00536,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:03"
+}

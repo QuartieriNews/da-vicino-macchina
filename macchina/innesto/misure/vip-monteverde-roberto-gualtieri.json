@@ -1,0 +1,158 @@
+{
+ "durata_s": 56.76,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Al Ministero dell'economia nel suo ufficio, tennevo una chitarra classica, e tra le prime cose da portare in campi doglio c'era proprio quella. Proberto quel tieri, Romano, classe 1966 vive a Monte Verdevecchio, a Malgiase, la bossa nova e T. Faroma. Prima della politica nazionale è professore di storia contemporanea alla sapienza. Dal 2009 a 2019 siede al Parlamento europeo, dove presiede la commissione per i problemi economici e monetari. Il settembre 2019 diventa al Ministro dell'economia nel Governo Conte Secondo, e nel 2020 viene letto anche alla camera. Il giugno 2021 vince le primarie del centro sinistra con oltre il 60%. Te autobre è letto sindaco di Roma. Quell giorno tra le strade alberate di Monte Verde i vicini rivendicavano un primato tutto loro. E qui che abita il nuovo sindaco.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.0,
+    "t": "Al Ministero dell'economia nel suo ufficio, tennevo una chitarra classica, e tra le prime cose da portare in campi doglio c'era proprio quella."
+   },
+   {
+    "da": 8.0,
+    "a": 16.0,
+    "t": "Proberto quel tieri, Romano, classe 1966 vive a Monte Verdevecchio, a Malgiase, la bossa nova e T. Faroma."
+   },
+   {
+    "da": 16.0,
+    "a": 21.0,
+    "t": "Prima della politica nazionale è professore di storia contemporanea alla sapienza."
+   },
+   {
+    "da": 21.0,
+    "a": 28.0,
+    "t": "Dal 2009 a 2019 siede al Parlamento europeo, dove presiede la commissione per i problemi economici e monetari."
+   },
+   {
+    "da": 28.0,
+    "a": 37.0,
+    "t": "Il settembre 2019 diventa al Ministro dell'economia nel Governo Conte Secondo, e nel 2020 viene letto anche alla camera."
+   },
+   {
+    "da": 37.0,
+    "a": 42.0,
+    "t": "Il giugno 2021 vince le primarie del centro sinistra con oltre il 60%."
+   },
+   {
+    "da": 42.0,
+    "a": 44.0,
+    "t": "Te autobre è letto sindaco di Roma."
+   },
+   {
+    "da": 44.0,
+    "a": 50.0,
+    "t": "Quell giorno tra le strade alberate di Monte Verde i vicini rivendicavano un primato tutto loro."
+   },
+   {
+    "da": 50.0,
+    "a": 52.0,
+    "t": "E qui che abita il nuovo sindaco."
+   }
+  ],
+  "fine_voce_s": 52.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.0,
+    9.800000190734863,
+    10.399999618530273
+   ],
+   [
+    5.5,
+    17.399999618530273,
+    11.199999809265137
+   ],
+   [
+    24.899999618530273,
+    12.600000381469727,
+    17.200000762939453
+   ],
+   [
+    7.900000095367432,
+    13.800000190734863,
+    15.699999809265137
+   ],
+   [
+    7.699999809265137,
+    19.700000762939453,
+    10.399999618530273
+   ],
+   [
+    7.5,
+    20.200000762939453,
+    8.800000190734863
+   ],
+   [
+    5.199999809265137,
+    19.600000381469727,
+    11.0
+   ],
+   [
+    14.5,
+    16.100000381469727,
+    25.100000381469727
+   ],
+   [
+    7.5,
+    11.399999618530273,
+    21.399999618530273
+   ],
+   [
+    7.099999904632568,
+    10.300000190734863,
+    20.600000381469727
+   ],
+   [
+    5.099999904632568,
+    16.799999237060547,
+    3.4000000953674316
+   ],
+   [
+    6.300000190734863,
+    25.299999237060547,
+    10.100000381469727
+   ],
+   [
+    11.300000190734863,
+    22.200000762939453,
+    15.399999618530273
+   ],
+   [
+    12.0,
+    22.700000762939453,
+    15.600000381469727
+   ],
+   [
+    4.900000095367432,
+    10.600000381469727,
+    7.5
+   ],
+   [
+    8.100000381469727,
+    28.299999237060547,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 4.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-monteverde-roberto-gualtieri"
+}

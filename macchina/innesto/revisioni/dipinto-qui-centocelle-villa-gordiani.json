@@ -1,0 +1,58 @@
+{
+ "id": "dipinto-qui-centocelle-villa-gordiani",
+ "rubrica": "dipinto-qui",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte1/05-Centocelle/dipinto-qui-centocelle-villa-gordiani.mp4",
+ "titolo": "dipinto qui centocelle villa gordiani",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Villa Gordiani è un luogo perfetto e pienamente nel territorio coperto dalla pagina",
+   "Mancano testo, didascalia e indicazione del pittore scelto, quindi l'efficacia del gioco è solo intuibile dal titolo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a video o in didascalia il cartellino finale con luogo, data e pittore a cui è ispirato lo stile",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una curiosità archeologica o storica su Villa Gordiani per premiare chi indovina",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 852,
+   "token_out": 236,
+   "usd": 0.00152,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura perfetta per il format Dipinto qui, ritmo e animazione del quadro ottimi.",
+   "Aggiunto mezzo punto (+0,5) per l'idea visiva dello stile Hokusai applicato a Villa Gordiani e il confronto con la foto reale.",
+   "Nessun difetto grave o lieve rilevato: cartellini leggibili, hook presente fin dal primo secondo."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 157,
+   "usd": 0.00286,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:22"
+}

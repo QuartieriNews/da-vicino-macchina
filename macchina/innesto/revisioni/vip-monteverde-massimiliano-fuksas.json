@@ -1,0 +1,80 @@
+{
+ "id": "vip-monteverde-massimiliano-fuksas",
+ "rubrica": "vip-del-quartiere",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/monteverde/vip-monteverde-massimiliano-fuksas.mp4",
+ "titolo": "vip monteverde massimiliano fuksas",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto iniziale sulla scuola Crispi con Bernardo Bertolucci e il maestro Caproni è straordinario e radicilato a Monteverde Vecchio.",
+   "La seconda metà del testo si trasforma in un cv/elenco di opere mondiali perdendo del tutto il legame con il quartiere.",
+   "Manca completamente una domanda finale per stimolare l'interazione del pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale che inviti i residenti a rispondere (es. 'Sapevi che Fuksas e Bertolucci erano compagni di scuola qui a Monteverde?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare la lista di progetti internazionali (Shenzhen, Sydney Opera House) per dedicare più spazio alla vita o ai ricordi di Fuksas a Monteverde Vecchio.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1078,
+   "token_out": 293,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non si nomina né si fa capire a voce il quartiere (appare solo nella targhetta piccola in alto).",
+   "Togli mezzo punto per difetto lieve: tra 30 s e 39 s (circa 9 secondi di fila) ci sono schermate di solo testo/numeri su sfondo piatto invece di foto delle opere.",
+   "Togli mezzo punto per difetto lieve: chiusura senza domanda o invito a rispondere per il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a voce il nome di Monteverde nella battuta iniziale per agganciare subito il pubblico locale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 31-39 s sostituire o arricchire i cartelli di solo testo con immagini d'archivio o dettagli dei progetti.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 45-48 s chiudere con una domanda scritta e detta (ad esempio: «Conoscevate il legame di Fuksas con Monteverde?»).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5572,
+   "token_out": 377,
+   "usd": 0.00559,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "picco audio -0.9 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:40"
+}

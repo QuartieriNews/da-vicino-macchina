@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-torrino-04-la-vendetta-di-oreste",
+ "rubrica": "scritto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-torrino-04-la-vendetta-di-oreste-1080p.mp4",
+ "titolo": "scritto qui torrino 04 la vendetta di oreste",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Ottimo aggancio alla storia del Villaggio Giuliano-Dalmata, molto sentita nella zona compresa tra EUR e Laurentino",
+   "La trama del giallo incuriosisce e segue bene la formula della rubrica svelando il titolo alla fine",
+   "La call to action finale è un po' confusa ed esce dal tema del reel"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere il finale con una call to action più mirata al libro o al quartiere invece del generico 'tu alla Laurentina quale storia hai sentito raccontare'",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1006,
+   "token_out": 213,
+   "usd": 0.00155,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave né lieve rilevato.",
+   "Nei primi 2 secondi compare chiaramente 'nel municipio del Torrino' sul cartello iniziale e l'aggancio visivo è immediato.",
+   "Montaggio fluido, narrazione coerente, rivelazione del libro puntuale con ottima call-to-action finale."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4599,
+   "token_out": 146,
+   "usd": 0.004,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:18"
+}

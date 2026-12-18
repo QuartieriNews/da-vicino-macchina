@@ -1,0 +1,238 @@
+{
+ "slug": "montesacro_7",
+ "account": "Montesacro",
+ "color": "#4F6B3A",
+ "mun": "III",
+ "street": {
+  "kind": "Via",
+  "name": "Villa di Faonte"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "A Montesacro c'è una via che forse ricorda l'ultima notte di Nerone. È via Villa di Faonte. Ma chi era Faonte? Era un liberto dell'imperatore, cioè un ex schiavo, e aveva una villa fuori Roma. Nel 68 dopo Cristo Nerone, ormai abbandonato da tutti, scappò proprio lì. Lo storico Svetonio mette la villa tra la via Nomentana e la via Salaria, vicino al quarto miglio. Nerone arrivò dal retro, tra canne e rovi, e si fece scavare la fossa ripetendo: che artista muore con me. Quando sentì arrivare i cavalieri, si tolse la vita. I resti trovati tra via delle Vigne Nuove e via Passo del Turchino furono riconosciuti come la sua villa, ma prove certe non ce ne sono. E tu, lo sapevi che forse Nerone è morto a Montesacro?",
+ "voice": "/home/claude/davicino/work/montesacro_7/voice.wav",
+ "words": "/home/claude/davicino/work/montesacro_7/words.json",
+ "music": "/home/claude/davicino/music/antica_2.mp3",
+ "image_credits": "Immagini: shakko (CC BY-SA 4.0); Yair-haklai (CC BY-SA 4.0); Jamie Heath (CC BY-SA 2.0); Suetonius (Public domain); mappa © OpenStreetMap.",
+ "sfx": [],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "file": "/home/claude/davicino/data/img/ba18caf719.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Montesacro",
+  "text": [
+   "L'ultima notte",
+   "di Nerone"
+  ],
+  "credit": "Foto shakko · CC BY-SA 4.0"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Fuga e morte di Nerone nella villa del liberto Faonte tra Nomentana e Salaria al quarto miglio: Svetonio, Vita di Nerone. Resti tra via delle Vigne Nuove e via Passo del Turchino, identificazione incerta: Turismo Roma, Villa di Faonte. Scheda «Soggetti da vicino» montesacro--chi-era--via-villa-di-faonte (verifica: confermato).",
+ "opening": {
+  "file": "/home/claude/davicino/data/img/ba18caf719.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Montesacro",
+  "text": [
+   "L'ultima notte",
+   "di Nerone"
+  ],
+  "credit": "Foto shakko · CC BY-SA 4.0"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/montesacro_7.png",
+   "zone": "Montesacro · Municipio III",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Era",
+    2
+   ],
+   "file": "/home/claude/davicino/data/img/ed4ee5a7ab.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Nerone",
+    "sub": "imperatore dal 54 al 68",
+    "cue": [
+     "dell'imperatore",
+     1
+    ]
+   },
+   "credit": "Foto Yair-haklai · CC BY-SA 4.0"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "Nel",
+    1
+   ],
+   "big": "68 d.C.",
+   "small": [
+    "la fuga",
+    "da Roma"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "print",
+   "cue": [
+    "abbandonato",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/1629c5599e.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "credit": "Foto Jamie Heath · CC BY-SA 2.0"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Lo",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/3a4e9864c4.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "Le «Vite dei Cesari» di Svetonio (codice del 1477)",
+    "cue": [
+     "la",
+     2
+    ]
+   },
+   "credit": "Suetonius · pubblico dominio"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Nerone",
+    3
+   ],
+   "file": "/home/claude/davicino/data/img/ba18caf719.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La morte di Nerone, dipinto di Vasilij Smirnov",
+    "cue": [
+     "canne",
+     1
+    ]
+   },
+   "credit": "Foto shakko · CC BY-SA 4.0"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "si",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/3a4e9864c4.jpg",
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "chip": {
+    "text": "«Qualis artifex pereo», scrive Svetonio",
+    "cue": [
+     "che",
+     2
+    ]
+   },
+   "credit": "Suetonius · pubblico dominio"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Quando",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/ba18caf719.jpg",
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "credit": "Foto shakko · CC BY-SA 4.0"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "I",
+    2
+   ],
+   "file": "/home/claude/davicino/data/img/1629c5599e.jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "credit": "Foto Jamie Heath · CC BY-SA 2.0"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "ma",
+    2
+   ],
+   "file": "/home/claude/davicino/data/img/ed4ee5a7ab.jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "credit": "Foto Yair-haklai · CC BY-SA 4.0"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   7
+  ],
+  "question": [
+   "Sapevi che forse Nerone",
+   "è morto a Montesacro?"
+  ],
+  "q_cue": [
+   "E",
+   7
+  ],
+  "file": "/home/claude/davicino/data/maps/montesacro_7.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

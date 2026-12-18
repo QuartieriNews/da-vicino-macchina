@@ -1,0 +1,153 @@
+{
+ "durata_s": 48.0,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -0.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Cassia, 1990. Una domanda che pochi indovinano. Ed ecco a voi il quizzone di Cassia. Gira la ruota! Tema di oggi, strade. 1990. Mondiali di calcio. A Vignaclara apre una stazione per portare i diffusi all'Olimpico. Quanto resta in servizio? 6 partite? 10 anni o 30 anni? 5 secondi... 6 partite! Poi chiude per tanti anni. Riapre davvero solo nel 2022. Rattoppi? Chi si scontrò a Punta Eivio nel 312? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.9,
+    "t": "Cassia, 1990. Una domanda che pochi indovinano."
+   },
+   {
+    "da": 4.9,
+    "a": 10.3,
+    "t": "Ed ecco a voi il quizzone di Cassia. Gira la ruota!"
+   },
+   {
+    "da": 10.3,
+    "a": 17.7,
+    "t": "Tema di oggi, strade. 1990. Mondiali di calcio."
+   },
+   {
+    "da": 17.7,
+    "a": 21.3,
+    "t": "A Vignaclara apre una stazione per portare i diffusi all'Olimpico."
+   },
+   {
+    "da": 21.3,
+    "a": 26.1,
+    "t": "Quanto resta in servizio? 6 partite? 10 anni o 30 anni?"
+   },
+   {
+    "da": 26.1,
+    "a": 34.3,
+    "t": "5 secondi... 6 partite!"
+   },
+   {
+    "da": 34.5,
+    "a": 38.9,
+    "t": "Poi chiude per tanti anni. Riapre davvero solo nel 2022."
+   },
+   {
+    "da": 38.9,
+    "a": 43.5,
+    "t": "Rattoppi? Chi si scontrò a Punta Eivio nel 312?"
+   },
+   {
+    "da": 43.5,
+    "a": 45.5,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 45.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.2 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.30 LUFS, picco 1.50)"
+ ],
+ "avvisi": [
+  "picco audio -0.3 dBFS"
+ ],
+ "dettaglio_fasce": [
+  [
+   17.5,
+   19.399999618530273,
+   5.900000095367432
+  ],
+  [
+   18.5,
+   23.799999237060547,
+   5.599999904632568
+  ],
+  [
+   10.899999618530273,
+   26.799999237060547,
+   5.900000095367432
+  ],
+  [
+   13.699999809265137,
+   12.800000190734863,
+   5.099999904632568
+  ],
+  [
+   13.300000190734863,
+   13.399999618530273,
+   14.100000381469727
+  ],
+  [
+   30.399999618530273,
+   4.199999809265137,
+   4.900000095367432
+  ],
+  [
+   31.299999237060547,
+   3.0,
+   4.699999809265137
+  ],
+  [
+   30.600000381469727,
+   2.9000000953674316,
+   5.5
+  ],
+  [
+   30.899999618530273,
+   11.899999618530273,
+   4.699999809265137
+  ],
+  [
+   31.799999237060547,
+   14.699999809265137,
+   9.699999809265137
+  ],
+  [
+   30.5,
+   14.5,
+   9.100000381469727
+  ],
+  [
+   18.799999237060547,
+   22.700000762939453,
+   6.400000095367432
+  ],
+  [
+   20.700000762939453,
+   28.100000381469727,
+   8.899999618530273
+  ],
+  [
+   25.200000762939453,
+   5.300000190734863,
+   3.0999999046325684
+  ],
+  [
+   25.100000381469727,
+   15.199999809265137,
+   2.0
+  ],
+  [
+   25.200000762939453,
+   21.100000381469727,
+   11.800000190734863
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.12
+}

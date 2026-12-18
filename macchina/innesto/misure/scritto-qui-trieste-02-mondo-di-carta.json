@@ -1,0 +1,146 @@
+{
+ "durata_s": 40.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via momentana, numero 100 dodi, un professore vive tra i libri, ma aperso la vista, si chiama Valeriano Balicci e cerca qualcuno che legga per lui. Arrivattil dei pagliocchini e comincia a leggere con slancio con tutta la voce, ma lui la interrompe, le chiede di leggere più piano, più piano, ancora più piano. Come si ritrova un libro se la vucce di un altro lo cambia? Questa storia è in un libro, novelli per un anno, di Luigi Pirandello. E tu sulla momentana, dovete fermi a leggere.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.2,
+    "t": "Via momentana, numero 100 dodi, un professore vive tra i libri, ma aperso la vista, si chiama"
+   },
+   {
+    "da": 8.2,
+    "a": 12.2,
+    "t": "Valeriano Balicci e cerca qualcuno che legga per lui."
+   },
+   {
+    "da": 12.2,
+    "a": 18.4,
+    "t": "Arrivattil dei pagliocchini e comincia a leggere con slancio con tutta la voce, ma lui la"
+   },
+   {
+    "da": 18.4,
+    "a": 24.8,
+    "t": "interrompe, le chiede di leggere più piano, più piano, ancora più piano."
+   },
+   {
+    "da": 24.8,
+    "a": 28.5,
+    "t": "Come si ritrova un libro se la vucce di un altro lo cambia?"
+   },
+   {
+    "da": 28.5,
+    "a": 34.2,
+    "t": "Questa storia è in un libro, novelli per un anno, di Luigi Pirandello."
+   },
+   {
+    "da": 34.2,
+    "a": 38.4,
+    "t": "E tu sulla momentana, dovete fermi a leggere."
+   }
+  ],
+  "fine_voce_s": 38.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.600000381469727,
+    38.79999923706055,
+    14.399999618530273
+   ],
+   [
+    9.899999618530273,
+    34.400001525878906,
+    10.899999618530273
+   ],
+   [
+    16.5,
+    27.399999618530273,
+    12.399999618530273
+   ],
+   [
+    25.5,
+    42.5,
+    12.600000381469727
+   ],
+   [
+    24.100000381469727,
+    26.700000762939453,
+    12.199999809265137
+   ],
+   [
+    5.099999904632568,
+    29.600000381469727,
+    6.900000095367432
+   ],
+   [
+    5.400000095367432,
+    24.399999618530273,
+    7.400000095367432
+   ],
+   [
+    8.899999618530273,
+    24.600000381469727,
+    10.0
+   ],
+   [
+    9.800000190734863,
+    30.100000381469727,
+    10.300000190734863
+   ],
+   [
+    9.199999809265137,
+    23.799999237060547,
+    9.699999809265137
+   ],
+   [
+    19.799999237060547,
+    49.0,
+    25.5
+   ],
+   [
+    23.799999237060547,
+    30.100000381469727,
+    7.800000190734863
+   ],
+   [
+    24.100000381469727,
+    29.0,
+    7.900000095367432
+   ],
+   [
+    23.899999618530273,
+    32.599998474121094,
+    7.900000095367432
+   ],
+   [
+    17.700000762939453,
+    25.5,
+    10.300000190734863
+   ],
+   [
+    17.700000762939453,
+    25.5,
+    10.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-trieste-02-mondo-di-carta"
+}

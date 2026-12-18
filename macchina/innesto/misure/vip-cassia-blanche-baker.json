@@ -1,0 +1,171 @@
+{
+ "durata_s": 55.17,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Sulla via Cassia c'è la america noversi schulo vrom la scuola americana tra le sue allieve c'è una ragazza di New York Blanche Garfine la madre Carol Baker Diva di Hollywood che a metà degli anni 60 viene a fare cinema in Italia Il padre il regista Jack Garfine è un soprabbissuto di Auschwitz nel 1978 a 21 anni Debuta in tv con una storia che la tocca da vicino È Anna Vice nella miniserie Holocausto e dice un Emmy In arte è Blanche Baker come la madre Oggi insegnaricitazione alla New York film Academy Malla sua scuola era qui sulla Cassia La avevano fondata nel 1946 alcuni ginitori con 130 anni Ci siete mai passati davanti",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.8,
+    "t": "Sulla via Cassia c'è la america noversi schulo vrom la scuola americana tra le sue allieve c'è una ragazza di New York"
+   },
+   {
+    "da": 9.2,
+    "a": 12.5,
+    "t": "Blanche Garfine la madre Carol Baker"
+   },
+   {
+    "da": 12.9,
+    "a": 17.3,
+    "t": "Diva di Hollywood che a metà degli anni 60 viene a fare cinema in Italia"
+   },
+   {
+    "da": 17.7,
+    "a": 22.7,
+    "t": "Il padre il regista Jack Garfine è un soprabbissuto di Auschwitz"
+   },
+   {
+    "da": 23.7,
+    "a": 26.8,
+    "t": "nel 1978 a 21 anni"
+   },
+   {
+    "da": 26.8,
+    "a": 29.8,
+    "t": "Debuta in tv con una storia che la tocca da vicino"
+   },
+   {
+    "da": 30.1,
+    "a": 34.6,
+    "t": "È Anna Vice nella miniserie Holocausto e dice un Emmy"
+   },
+   {
+    "da": 35.3,
+    "a": 37.7,
+    "t": "In arte è Blanche Baker come la madre"
+   },
+   {
+    "da": 38.4,
+    "a": 41.3,
+    "t": "Oggi insegnaricitazione alla New York film Academy"
+   },
+   {
+    "da": 41.7,
+    "a": 44.8,
+    "t": "Malla sua scuola era qui sulla Cassia"
+   },
+   {
+    "da": 45.1,
+    "a": 50.3,
+    "t": "La avevano fondata nel 1946 alcuni ginitori con 130 anni"
+   },
+   {
+    "da": 51.0,
+    "a": 53.0,
+    "t": "Ci siete mai passati davanti"
+   }
+  ],
+  "fine_voce_s": 53.0,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.799999237060547,
+    28.399999618530273,
+    19.0
+   ],
+   [
+    21.899999618530273,
+    17.5,
+    15.800000190734863
+   ],
+   [
+    33.599998474121094,
+    20.799999237060547,
+    17.200000762939453
+   ],
+   [
+    22.399999618530273,
+    21.600000381469727,
+    8.399999618530273
+   ],
+   [
+    8.600000381469727,
+    28.899999618530273,
+    9.0
+   ],
+   [
+    5.599999904632568,
+    14.800000190734863,
+    5.900000095367432
+   ],
+   [
+    5.5,
+    25.299999237060547,
+    7.5
+   ],
+   [
+    5.599999904632568,
+    8.199999809265137,
+    7.599999904632568
+   ],
+   [
+    5.5,
+    8.199999809265137,
+    8.399999618530273
+   ],
+   [
+    5.5,
+    24.399999618530273,
+    12.0
+   ],
+   [
+    5.400000095367432,
+    26.899999618530273,
+    6.800000190734863
+   ],
+   [
+    5.5,
+    16.399999618530273,
+    8.800000190734863
+   ],
+   [
+    21.299999237060547,
+    17.799999237060547,
+    18.700000762939453
+   ],
+   [
+    21.399999618530273,
+    17.700000762939453,
+    17.600000381469727
+   ],
+   [
+    22.0,
+    17.700000762939453,
+    19.600000381469727
+   ],
+   [
+    11.600000381469727,
+    21.799999237060547,
+    6.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Sulla via Cassia c'è la america noversi schulo vrom la scuola americana tra le s…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "vip-cassia-blanche-baker"
+}

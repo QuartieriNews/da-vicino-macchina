@@ -1,0 +1,54 @@
+{
+ "id": "chi-era-pietralata-4",
+ "rubrica": "chi-era",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-04-pietralata/Chi era - Pietralata 4 - Via di Casal de' Pazzi.mp4",
+ "titolo": "Pietralata 4 - Via di Casal de' Pazzi",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Collega perfettamente un toponimo quotidiano del quadrante a un famosissimo evento storico (la Congiura dei Pazzi)",
+   "Il contrasto tra la 'damnatio memoriae' a Firenze e la memoria conservata a Roma funziona benissimo come sorpresa",
+   "Spiega l'origine reale del nome del casale e della zona"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare dove si trova oggi il casale/torre (via Tiburtina/via di Casal de' Pazzi) per aiutare chi abita lì a riconoscerlo subito",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1063,
+   "token_out": 219,
+   "usd": 0.00162,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Nessun difetto grave o lieve: aggancio perfetto con targa e mappa, ritmo scorrevole, scene pertinenti e cartellini chiari.",
+   "Chiusura efficace con ritorno alla mappa e domanda aperta ben leggibile."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6256,
+   "token_out": 128,
+   "usd": 0.00517,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:06"
+}

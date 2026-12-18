@@ -1,0 +1,163 @@
+{
+ "durata_s": 57.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Febbraio 1980, al funerale di suo padre, un ciso dalle brigate rosse sulle scale della sapienza. Un ragazzo di 24 anni prende la parola. Vogliamo pregare anche per quelli che hanno colpito il mio papà. Ne chiede che sulle nostre bocche ci sia sempre il perdono e mai la vendetta. Giovanni Baccele, classe 1955, è figlio di vittorio Baccele, vice Presidente del consiglio superiore della magistratura. Diplomato allice a umamiani, in viale delle milizie, si laurea in fisica e vola i bell'aboratoris, nel New Jersey, poi al Max Planck di Stoccarda. Su articolo è entrato tra i cento più citati nella storia della fisica al review. Dal 2000 è professore ordinario alla sapienza. Dal 2008 al 2013 si adea la camera. Cinque anni dice come una lunga riunione di",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 6.9,
+    "t": "Febbraio 1980, al funerale di suo padre, un ciso dalle brigate rosse sulle"
+   },
+   {
+    "da": 6.9,
+    "a": 11.7,
+    "t": "scale della sapienza. Un ragazzo di 24 anni prende la parola."
+   },
+   {
+    "da": 11.7,
+    "a": 15.7,
+    "t": "Vogliamo pregare anche per quelli che hanno colpito il mio papà."
+   },
+   {
+    "da": 15.7,
+    "a": 21.1,
+    "t": "Ne chiede che sulle nostre bocche ci sia sempre il perdono e mai la vendetta."
+   },
+   {
+    "da": 21.1,
+    "a": 28.3,
+    "t": "Giovanni Baccele, classe 1955, è figlio di vittorio Baccele, vice Presidente del"
+   },
+   {
+    "da": 28.3,
+    "a": 33.1,
+    "t": "consiglio superiore della magistratura. Diplomato allice a umamiani, in viale"
+   },
+   {
+    "da": 33.1,
+    "a": 39.3,
+    "t": "delle milizie, si laurea in fisica e vola i bell'aboratoris, nel New Jersey, poi al Max Planck"
+   },
+   {
+    "da": 39.3,
+    "a": 43.8,
+    "t": "di Stoccarda. Su articolo è entrato tra i cento più citati nella storia della"
+   },
+   {
+    "da": 43.8,
+    "a": 47.7,
+    "t": "fisica al review. Dal 2000 è professore ordinario alla sapienza."
+   },
+   {
+    "da": 47.7,
+    "a": 54.2,
+    "t": "Dal 2008 al 2013 si adea la camera. Cinque anni dice come una lunga riunione di"
+   }
+  ],
+  "fine_voce_s": 54.2,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 3.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    13.399999618530273,
+    33.5,
+    9.399999618530273
+   ],
+   [
+    12.100000381469727,
+    21.0,
+    14.300000190734863
+   ],
+   [
+    7.300000190734863,
+    22.299999237060547,
+    14.800000190734863
+   ],
+   [
+    3.9000000953674316,
+    8.800000190734863,
+    8.699999809265137
+   ],
+   [
+    4.0,
+    26.399999618530273,
+    8.899999618530273
+   ],
+   [
+    4.300000190734863,
+    21.700000762939453,
+    12.800000190734863
+   ],
+   [
+    23.799999237060547,
+    24.5,
+    29.100000381469727
+   ],
+   [
+    8.100000381469727,
+    24.600000381469727,
+    17.899999618530273
+   ],
+   [
+    8.600000381469727,
+    24.899999618530273,
+    20.399999618530273
+   ],
+   [
+    12.600000381469727,
+    24.100000381469727,
+    28.799999237060547
+   ],
+   [
+    5.800000190734863,
+    20.100000381469727,
+    13.100000381469727
+   ],
+   [
+    5.699999809265137,
+    9.699999809265137,
+    9.100000381469727
+   ],
+   [
+    6.5,
+    18.100000381469727,
+    13.399999618530273
+   ],
+   [
+    13.100000381469727,
+    33.0,
+    33.79999923706055
+   ],
+   [
+    5.5,
+    12.5,
+    12.0
+   ],
+   [
+    6.0,
+    19.200000762939453,
+    6.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-prati-giovanni-battista-bachelet"
+}

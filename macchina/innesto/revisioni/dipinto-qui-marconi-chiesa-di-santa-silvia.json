@@ -1,0 +1,67 @@
+{
+ "id": "dipinto-qui-marconi-chiesa-di-santa-silvia",
+ "rubrica": "dipinto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-marconi-chiesa-di-santa-silvia.mp4",
+ "titolo": "dipinto qui marconi chiesa di santa silvia",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La chiesa di Santa Silvia è un punto di riferimento noto e riconoscibile per chi vive al Portuense.",
+   "Mancano del tutto le informazioni sul pittore scelto e il cartellino per verificare l'abbinamento artistico.",
+   "Senza testo o spiegazione la ricompensa per lo spettatore resta minima."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo il cartellino con nome del pittore, anno di riferimento dello stile e nome esatto del luogo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una breve spiegazione o curiosità legata all'architettura di Santa Silvia per premiare chi indovina.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 840,
+   "token_out": 256,
+   "usd": 0.00159,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per la regola dei nomi (in alto a sinistra compare solo «MARCONI» invece di «quartiere Marconi» nella prima scritta a 00:00).",
+   "Aggiunto mezzo punto per l'ottima resa visiva del collage animato stile Matisse e la perfetta transizione con la foto reale.",
+   "Ritmo, musica e cartellino da museo perfettamente conformi alle specifiche della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 nella targhetta in alto a sinistra sostituire «MARCONI» con «quartiere Marconi» per rispettare la regola dei nomi all'inizio del video",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3115,
+   "token_out": 245,
+   "usd": 0.00326,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:24"
+}

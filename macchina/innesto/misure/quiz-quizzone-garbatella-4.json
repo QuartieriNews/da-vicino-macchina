@@ -1,0 +1,218 @@
+{
+ "durata_s": 65.87,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Garbatella 1823 Una domanda per chi passa da Sampaullo E d'Equa voi il cuizione di Garbatella Gira la ruota Tema di oggi storia Notte del 15 luglio 1823 La basilica di Sampaullo rimasta quasi intatta per più di 1400 anni Viene distrutta in gran parte Da che cosa? Da un incendio? Da un terremoto? O da una piena del tevere? Cinque secondi? Da un incendio? Un ustaignario dopo aver aggiustato le grondie del tetto Aviva dimenticato aceso il suo fuoco Il rogo duro circa cinque ore Radopi? Nella basilica ci sono i ritrati di tutti i papi Secondo la legenda, che cosa succederà quando non ci sarà più posto? Per rispondire i commenti?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 3.0,
+    "t": "Garbatella 1823"
+   },
+   {
+    "da": 3.0,
+    "a": 6.0,
+    "t": "Una domanda per chi passa da Sampaullo"
+   },
+   {
+    "da": 6.0,
+    "a": 10.0,
+    "t": "E d'Equa voi il cuizione di Garbatella"
+   },
+   {
+    "da": 10.0,
+    "a": 12.0,
+    "t": "Gira la ruota"
+   },
+   {
+    "da": 14.0,
+    "a": 16.0,
+    "t": "Tema di oggi storia"
+   },
+   {
+    "da": 16.0,
+    "a": 20.0,
+    "t": "Notte del 15 luglio 1823"
+   },
+   {
+    "da": 20.0,
+    "a": 25.0,
+    "t": "La basilica di Sampaullo rimasta quasi intatta per più di 1400 anni"
+   },
+   {
+    "da": 25.0,
+    "a": 27.0,
+    "t": "Viene distrutta in gran parte"
+   },
+   {
+    "da": 27.0,
+    "a": 28.0,
+    "t": "Da che cosa?"
+   },
+   {
+    "da": 29.0,
+    "a": 30.0,
+    "t": "Da un incendio?"
+   },
+   {
+    "da": 30.0,
+    "a": 31.0,
+    "t": "Da un terremoto?"
+   },
+   {
+    "da": 31.0,
+    "a": 33.0,
+    "t": "O da una piena del tevere?"
+   },
+   {
+    "da": 33.0,
+    "a": 34.0,
+    "t": "Cinque secondi?"
+   },
+   {
+    "da": 34.0,
+    "a": 41.1,
+    "t": "Da un incendio?"
+   },
+   {
+    "da": 41.1,
+    "a": 44.1,
+    "t": "Un ustaignario dopo aver aggiustato le grondie del tetto"
+   },
+   {
+    "da": 44.1,
+    "a": 47.1,
+    "t": "Aviva dimenticato aceso il suo fuoco"
+   },
+   {
+    "da": 47.1,
+    "a": 49.1,
+    "t": "Il rogo duro circa cinque ore"
+   },
+   {
+    "da": 49.1,
+    "a": 52.5,
+    "t": "Radopi?"
+   },
+   {
+    "da": 52.5,
+    "a": 55.5,
+    "t": "Nella basilica ci sono i ritrati di tutti i papi"
+   },
+   {
+    "da": 55.5,
+    "a": 59.5,
+    "t": "Secondo la legenda, che cosa succederà quando non ci sarà più posto?"
+   },
+   {
+    "da": 59.5,
+    "a": 61.5,
+    "t": "Per rispondire i commenti?"
+   }
+  ],
+  "fine_voce_s": 61.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 5.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.0,
+    22.700000762939453,
+    8.399999618530273
+   ],
+   [
+    3.799999952316284,
+    3.299999952316284,
+    4.800000190734863
+   ],
+   [
+    10.600000381469727,
+    29.0,
+    4.599999904632568
+   ],
+   [
+    11.199999809265137,
+    19.100000381469727,
+    8.199999809265137
+   ],
+   [
+    30.100000381469727,
+    7.699999809265137,
+    0.800000011920929
+   ],
+   [
+    30.600000381469727,
+    8.100000381469727,
+    1.0
+   ],
+   [
+    29.299999237060547,
+    7.900000095367432,
+    1.0
+   ],
+   [
+    30.600000381469727,
+    19.700000762939453,
+    1.0
+   ],
+   [
+    30.0,
+    27.5,
+    6.5
+   ],
+   [
+    30.5,
+    27.799999237060547,
+    3.700000047683716
+   ],
+   [
+    14.800000190734863,
+    41.900001525878906,
+    2.4000000953674316
+   ],
+   [
+    15.399999618530273,
+    42.79999923706055,
+    6.099999904632568
+   ],
+   [
+    27.399999618530273,
+    8.300000190734863,
+    8.5
+   ],
+   [
+    26.600000381469727,
+    32.5,
+    8.0
+   ],
+   [
+    26.5,
+    32.400001525878906,
+    7.599999904632568
+   ],
+   [
+    12.399999618530273,
+    17.399999618530273,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.38
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-garbatella-4"
+}

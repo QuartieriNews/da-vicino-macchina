@@ -1,0 +1,136 @@
+{
+ "durata_s": 44.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Prati 1894. Pierre è un prete francese, arrivato a Roma con un sogno, una città nuova e giusta. Un amico lo porta ai prati di castello, una volta qui c'erano prati e pioppi, lungo il tevere. Ora c'è una città intera, palazienurmi tutti uguali, ma i cantieri sono firmi. Ci sono case senza t, case finite i vuote, finestre aperte sul cielo. Le finiranno un giurno, dice Pierre, e l'amico. Questa storia è in un libro, il milzola. Riesci a immaginarla vuota.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 10.1,
+    "t": "Prati 1894. Pierre è un prete francese, arrivato a Roma con un sogno, una città nuova e giusta."
+   },
+   {
+    "da": 10.1,
+    "a": 15.7,
+    "t": "Un amico lo porta ai prati di castello, una volta qui c'erano prati e pioppi, lungo il"
+   },
+   {
+    "da": 15.7,
+    "a": 22.6,
+    "t": "tevere. Ora c'è una città intera, palazienurmi tutti uguali, ma i cantieri sono firmi."
+   },
+   {
+    "da": 23.2,
+    "a": 31.0,
+    "t": "Ci sono case senza t, case finite i vuote, finestre aperte sul cielo. Le finiranno un giurno,"
+   },
+   {
+    "da": 31.0,
+    "a": 42.4,
+    "t": "dice Pierre, e l'amico. Questa storia è in un libro, il milzola. Riesci a immaginarla vuota."
+   }
+  ],
+  "fine_voce_s": 42.4,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 1.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.899999618530273,
+    40.70000076293945,
+    14.399999618530273
+   ],
+   [
+    12.199999809265137,
+    46.099998474121094,
+    15.399999618530273
+   ],
+   [
+    13.0,
+    50.29999923706055,
+    29.600000381469727
+   ],
+   [
+    11.199999809265137,
+    48.099998474121094,
+    28.0
+   ],
+   [
+    8.899999618530273,
+    54.29999923706055,
+    7.800000190734863
+   ],
+   [
+    31.0,
+    29.299999237060547,
+    18.700000762939453
+   ],
+   [
+    22.700000762939453,
+    46.20000076293945,
+    29.700000762939453
+   ],
+   [
+    24.100000381469727,
+    47.400001525878906,
+    30.700000762939453
+   ],
+   [
+    3.700000047683716,
+    40.29999923706055,
+    51.900001525878906
+   ],
+   [
+    3.5,
+    41.29999923706055,
+    51.900001525878906
+   ],
+   [
+    8.199999809265137,
+    36.5,
+    33.70000076293945
+   ],
+   [
+    18.0,
+    43.70000076293945,
+    21.600000381469727
+   ],
+   [
+    13.199999809265137,
+    41.599998474121094,
+    9.100000381469727
+   ],
+   [
+    11.899999618530273,
+    43.79999923706055,
+    8.800000190734863
+   ],
+   [
+    14.600000381469727,
+    28.299999237060547,
+    8.5
+   ],
+   [
+    14.600000381469727,
+    28.299999237060547,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Prati 1894. Pierre è un prete francese, arrivato a Roma con un sogno, una città …»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-prati-05-roma-zola"
+}

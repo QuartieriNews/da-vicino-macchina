@@ -1,0 +1,153 @@
+{
+ "durata_s": 54.83,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -1.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il lungo mare è diventato un lungo muro. Lo dice nel 2011 dopo un sopra luogo sulle spiagge di Ostia, dalla rotonda della Cristofro Colombo fino al canale dei pescatori. Lui è Angelo Bonelli. Figlio di un appuntato dei carabinieri e di una casa lingue è crescito a Casal Bernocchi. Nei verdi dal 1980, due anni dopo entra nel consiglio della circuscrizione di Ostia, Accilia e Casal Palocco. Nel 1993, a 31 anni, ne diventa Presidente, prima di lui Ciarama al Copanella. Poi la Regione Lazio, la camera nel 2006 e nel 2009 la guida dei verdi, conquistata per 14 tutti. Nel 2012, i comitate ambientalisti di Taranto lo chiamano a candidarsi sindaco. Oggi siede alla camera con all'Aleanza Verdì e Sinistra, ma alle sue battaglie ecologisteri raccontano sono cominciati a Casal Bernocchi.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 7.5,
+    "t": "Il lungo mare è diventato un lungo muro. Lo dice nel 2011 dopo un sopra luogo sulle spiagge di Ostia,"
+   },
+   {
+    "da": 7.5,
+    "a": 11.3,
+    "t": "dalla rotonda della Cristofro Colombo fino al canale dei pescatori."
+   },
+   {
+    "da": 11.3,
+    "a": 17.8,
+    "t": "Lui è Angelo Bonelli. Figlio di un appuntato dei carabinieri e di una casa lingue è crescito a Casal Bernocchi."
+   },
+   {
+    "da": 17.8,
+    "a": 23.3,
+    "t": "Nei verdi dal 1980, due anni dopo entra nel consiglio della circuscrizione di Ostia,"
+   },
+   {
+    "da": 23.3,
+    "a": 30.8,
+    "t": "Accilia e Casal Palocco. Nel 1993, a 31 anni, ne diventa Presidente, prima di lui Ciarama al Copanella."
+   },
+   {
+    "da": 30.8,
+    "a": 37.8,
+    "t": "Poi la Regione Lazio, la camera nel 2006 e nel 2009 la guida dei verdi, conquistata per 14 tutti."
+   },
+   {
+    "da": 37.8,
+    "a": 42.8,
+    "t": "Nel 2012, i comitate ambientalisti di Taranto lo chiamano a candidarsi sindaco."
+   },
+   {
+    "da": 42.8,
+    "a": 50.3,
+    "t": "Oggi siede alla camera con all'Aleanza Verdì e Sinistra, ma alle sue battaglie ecologisteri raccontano sono cominciati a Casal Bernocchi."
+   }
+  ],
+  "fine_voce_s": 50.3,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    4.199999809265137,
+    9.899999618530273,
+    8.100000381469727
+   ],
+   [
+    5.5,
+    7.5,
+    10.600000381469727
+   ],
+   [
+    16.600000381469727,
+    25.200000762939453,
+    3.799999952316284
+   ],
+   [
+    8.699999809265137,
+    25.600000381469727,
+    5.900000095367432
+   ],
+   [
+    24.0,
+    28.0,
+    10.899999618530273
+   ],
+   [
+    7.900000095367432,
+    10.699999809265137,
+    12.399999618530273
+   ],
+   [
+    7.900000095367432,
+    10.600000381469727,
+    11.5
+   ],
+   [
+    4.599999904632568,
+    11.0,
+    10.399999618530273
+   ],
+   [
+    5.0,
+    15.699999809265137,
+    9.399999618530273
+   ],
+   [
+    5.099999904632568,
+    13.300000190734863,
+    12.600000381469727
+   ],
+   [
+    4.900000095367432,
+    28.200000762939453,
+    11.800000190734863
+   ],
+   [
+    7.099999904632568,
+    19.799999237060547,
+    12.699999809265137
+   ],
+   [
+    6.900000095367432,
+    21.700000762939453,
+    7.699999809265137
+   ],
+   [
+    10.399999618530273,
+    22.600000381469727,
+    12.0
+   ],
+   [
+    4.800000190734863,
+    15.399999618530273,
+    7.5
+   ],
+   [
+    8.699999809265137,
+    21.299999237060547,
+    8.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-ostia-angelo-bonelli"
+}

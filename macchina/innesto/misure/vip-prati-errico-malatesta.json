@@ -1,0 +1,156 @@
+{
+ "durata_s": 55.39,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -2.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Piazzale degli eroi, Angolo via Andrea Doria. Qui nel 1945 gli anarchi ci romani poserò una lapide per un muomo morto pocolontano, quasi in silenzio, è errico malattesta, nato nel 1853 in provincia di Cazerte. Studiamo di Cina Napoli ma non si laurea. Nel 1871 dopo la comune di Parigi sceglia la Marchia. Amico di Bakunin passa più di dieci anni in carcere e molti in eseglio, all'ondra fa le lettericista, in Argentina cerca loro in Patagonia. Il 1920, a Milano, dirige il Coridiano anarchico umanità nova. Il 1922, con il fascismo, il giornale chiude e lo assistabilisce qui al Trio Alphale. Il ultimianni ripassa quasi chiuso in casa, sorvegliato a vista dalle guardie. Mora nel 1932, il regime vieta perfino la cremazione, nel sepoltualverano.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 7.4,
+    "t": "Piazzale degli eroi, Angolo via Andrea Doria. Qui nel 1945 gli anarchi ci romani poserò una"
+   },
+   {
+    "da": 7.4,
+    "a": 14.4,
+    "t": "lapide per un muomo morto pocolontano, quasi in silenzio, è errico malattesta, nato nel 1853"
+   },
+   {
+    "da": 14.4,
+    "a": 20.8,
+    "t": "in provincia di Cazerte. Studiamo di Cina Napoli ma non si laurea. Nel 1871 dopo la comune di"
+   },
+   {
+    "da": 20.8,
+    "a": 26.6,
+    "t": "Parigi sceglia la Marchia. Amico di Bakunin passa più di dieci anni in carcere e molti"
+   },
+   {
+    "da": 26.6,
+    "a": 33.4,
+    "t": "in eseglio, all'ondra fa le lettericista, in Argentina cerca loro in Patagonia. Il 1920, a Milano,"
+   },
+   {
+    "da": 33.4,
+    "a": 40.3,
+    "t": "dirige il Coridiano anarchico umanità nova. Il 1922, con il fascismo, il giornale chiude e lo"
+   },
+   {
+    "da": 40.3,
+    "a": 44.7,
+    "t": "assistabilisce qui al Trio Alphale. Il ultimianni ripassa quasi chiuso in casa,"
+   },
+   {
+    "da": 44.7,
+    "a": 51.1,
+    "t": "sorvegliato a vista dalle guardie. Mora nel 1932, il regime vieta perfino la cremazione,"
+   },
+   {
+    "da": 51.1,
+    "a": 52.6,
+    "t": "nel sepoltualverano."
+   }
+  ],
+  "fine_voce_s": 52.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    4.900000095367432,
+    15.899999618530273,
+    18.600000381469727
+   ],
+   [
+    26.200000762939453,
+    32.79999923706055,
+    40.599998474121094
+   ],
+   [
+    27.299999237060547,
+    33.099998474121094,
+    40.29999923706055
+   ],
+   [
+    30.0,
+    20.200000762939453,
+    21.899999618530273
+   ],
+   [
+    18.399999618530273,
+    20.700000762939453,
+    22.100000381469727
+   ],
+   [
+    4.900000095367432,
+    12.100000381469727,
+    10.600000381469727
+   ],
+   [
+    4.800000190734863,
+    22.899999618530273,
+    10.0
+   ],
+   [
+    5.900000095367432,
+    14.5,
+    11.800000190734863
+   ],
+   [
+    18.700000762939453,
+    11.800000190734863,
+    14.600000381469727
+   ],
+   [
+    6.599999904632568,
+    32.79999923706055,
+    11.399999618530273
+   ],
+   [
+    6.599999904632568,
+    34.099998474121094,
+    6.900000095367432
+   ],
+   [
+    4.900000095367432,
+    16.100000381469727,
+    11.800000190734863
+   ],
+   [
+    4.900000095367432,
+    13.199999809265137,
+    10.0
+   ],
+   [
+    4.800000190734863,
+    20.5,
+    9.699999809265137
+   ],
+   [
+    21.200000762939453,
+    18.5,
+    20.0
+   ],
+   [
+    17.200000762939453,
+    19.5,
+    6.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-prati-errico-malatesta"
+}

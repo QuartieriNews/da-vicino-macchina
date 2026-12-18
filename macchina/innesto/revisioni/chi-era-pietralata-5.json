@@ -1,0 +1,54 @@
+{
+ "id": "chi-era-pietralata-5",
+ "rubrica": "chi-era",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-04-pietralata/Chi era - Pietralata 5 - Via di Ponte Mammolo.mp4",
+ "titolo": "Pietralata 5 - Via di Ponte Mammolo",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Spiega l'origine di un toponimo famosissimo per chi vive in zona (Ponte Mammolo / Giulia Mamea o Pons Marmoreus).",
+   "Fornisce un'indicazione precisa e sorprendente su dove vedere i veri ruderi (via degli Alberini, sotto l'acquedotto).",
+   "Si perde un po' in un elenco cronologico di distruzioni invece di focalizzarsi su un unico aneddoto forte."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invece di elencare rapidamente Totila, Narsete, Enrico V e il 1849, concentrati su un solo episodio drammatico o curioso (es. il trattato estorto al Papa nel 1111 o il passaggio dell'acquedotto moderno sui piloni antichi) per evitare l'effetto lista di date.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1057,
+   "token_out": 277,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Nessun difetto grave riscontrato: aggancio chiaro nei primi 2 secondi, targa e mappa precise, ottima alternanza di stampe storiche, busti e inquadrature contemporanee.",
+   "Ritmo narrativo ben cadenzato e chiusura puntuale con domanda sul luogo sia detta che scritta."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 7253,
+   "token_out": 148,
+   "usd": 0.00599,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:06"
+}

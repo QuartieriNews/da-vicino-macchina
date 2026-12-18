@@ -1,0 +1,184 @@
+{
+ "durata_s": 52.43,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -0.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ricordo bene Bernardo, quando eravamo ragazzini nei corridoi della scuola alimentare Francesco Crispi. Bernardo è Bertolucci. A ricordarlo è l'architetto Massimiano Fuxas. Primi anni 50, Monte Verdevecchio. Il suo maestro è il poeta Giorgio Caproni, poi il padre muore e lui va a vivere dalla nonna in Austria. Tornar Roma per il Liceo, è lavora nell'ostudio di Giorgio Decirico, a Piazza di Spagna. Ancora studenti a Copenagen collaborarà il progetto della Sydney Opera House con Giorno Hudson. Nel 1969 si laurea in architettura alla sapienza con Ludovico Quaroni. Con la moglie Doriana Mandrelli firma più di 600 progetti nel mondo. La fiera di Milano, la riporte di Shenzhen, la nuvola dell'eora. Ed Bertolucci dice, siamo rimasti amici per tutta la vita.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 5.4,
+    "t": "Ricordo bene Bernardo, quando eravamo ragazzini nei corridoi della scuola alimentare Francesco"
+   },
+   {
+    "da": 5.4,
+    "a": 6.4,
+    "t": "Crispi."
+   },
+   {
+    "da": 6.4,
+    "a": 8.4,
+    "t": "Bernardo è Bertolucci."
+   },
+   {
+    "da": 8.4,
+    "a": 11.6,
+    "t": "A ricordarlo è l'architetto Massimiano Fuxas."
+   },
+   {
+    "da": 11.6,
+    "a": 14.1,
+    "t": "Primi anni 50, Monte Verdevecchio."
+   },
+   {
+    "da": 14.1,
+    "a": 19.4,
+    "t": "Il suo maestro è il poeta Giorgio Caproni, poi il padre muore e lui va a vivere dalla"
+   },
+   {
+    "da": 19.4,
+    "a": 20.4,
+    "t": "nonna in Austria."
+   },
+   {
+    "da": 20.4,
+    "a": 25.5,
+    "t": "Tornar Roma per il Liceo, è lavora nell'ostudio di Giorgio Decirico, a Piazza di Spagna."
+   },
+   {
+    "da": 25.5,
+    "a": 30.1,
+    "t": "Ancora studenti a Copenagen collaborarà il progetto della Sydney Opera House con Giorno"
+   },
+   {
+    "da": 30.1,
+    "a": 31.1,
+    "t": "Hudson."
+   },
+   {
+    "da": 31.1,
+    "a": 36.0,
+    "t": "Nel 1969 si laurea in architettura alla sapienza con Ludovico Quaroni."
+   },
+   {
+    "da": 36.0,
+    "a": 40.1,
+    "t": "Con la moglie Doriana Mandrelli firma più di 600 progetti nel mondo."
+   },
+   {
+    "da": 40.1,
+    "a": 44.1,
+    "t": "La fiera di Milano, la riporte di Shenzhen, la nuvola dell'eora."
+   },
+   {
+    "da": 44.1,
+    "a": 48.0,
+    "t": "Ed Bertolucci dice, siamo rimasti amici per tutta la vita."
+   }
+  ],
+  "fine_voce_s": 48.0,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.599999904632568,
+    10.600000381469727,
+    8.300000190734863
+   ],
+   [
+    5.699999809265137,
+    33.0,
+    10.199999809265137
+   ],
+   [
+    9.100000381469727,
+    21.5,
+    11.800000190734863
+   ],
+   [
+    28.200000762939453,
+    10.800000190734863,
+    8.699999809265137
+   ],
+   [
+    8.0,
+    25.399999618530273,
+    13.899999618530273
+   ],
+   [
+    4.199999809265137,
+    6.900000095367432,
+    13.600000381469727
+   ],
+   [
+    5.599999904632568,
+    8.899999618530273,
+    12.199999809265137
+   ],
+   [
+    10.899999618530273,
+    24.200000762939453,
+    10.5
+   ],
+   [
+    9.100000381469727,
+    36.400001525878906,
+    28.899999618530273
+   ],
+   [
+    7.400000095367432,
+    19.799999237060547,
+    16.899999618530273
+   ],
+   [
+    4.199999809265137,
+    13.300000190734863,
+    10.600000381469727
+   ],
+   [
+    11.199999809265137,
+    22.399999618530273,
+    12.100000381469727
+   ],
+   [
+    39.0,
+    45.5,
+    44.599998474121094
+   ],
+   [
+    17.5,
+    19.799999237060547,
+    28.600000381469727
+   ],
+   [
+    4.900000095367432,
+    18.200000762939453,
+    10.699999809265137
+   ],
+   [
+    8.100000381469727,
+    28.299999237060547,
+    8.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio -0.9 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-monteverde-massimiliano-fuksas"
+}

@@ -1,0 +1,166 @@
+{
+ "durata_s": 44.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Acciglia, lungo il tevere, lungo il fiume c'è una pompa di benzina. La pompa non dice quanto devi pagare. Se in dovevi la cifra e paghi in vecchie lire, la vecchia benzinaia in tutta da meccanico ti fa una profezia. Da queste parti vive gente strana, un uomo che ama stare sotto acqua, è un allevatore che fa cantare Bach alle sue rane. Ma assentirle graci da me basta. Quale profezia ti toccera? Questa storia è in un libro la metà di Sofia di Marco Balliani. E tu, Adacilia, che cosa chiederesti alla benzinaia?",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 5.9,
+    "t": "Acciglia, lungo il tevere, lungo il fiume c'è una pompa di benzina."
+   },
+   {
+    "da": 5.9,
+    "a": 9.4,
+    "t": "La pompa non dice quanto devi pagare."
+   },
+   {
+    "da": 9.4,
+    "a": 13.4,
+    "t": "Se in dovevi la cifra e paghi in vecchie lire,"
+   },
+   {
+    "da": 13.4,
+    "a": 18.4,
+    "t": "la vecchia benzinaia in tutta da meccanico ti fa una profezia."
+   },
+   {
+    "da": 18.4,
+    "a": 21.4,
+    "t": "Da queste parti vive gente strana,"
+   },
+   {
+    "da": 21.4,
+    "a": 23.9,
+    "t": "un uomo che ama stare sotto acqua,"
+   },
+   {
+    "da": 23.9,
+    "a": 27.9,
+    "t": "è un allevatore che fa cantare Bach alle sue rane."
+   },
+   {
+    "da": 27.9,
+    "a": 30.9,
+    "t": "Ma assentirle graci da me basta."
+   },
+   {
+    "da": 30.9,
+    "a": 33.4,
+    "t": "Quale profezia ti toccera?"
+   },
+   {
+    "da": 33.4,
+    "a": 38.9,
+    "t": "Questa storia è in un libro la metà di Sofia di Marco Balliani."
+   },
+   {
+    "da": 38.9,
+    "a": 43.9,
+    "t": "E tu, Adacilia, che cosa chiederesti alla benzinaia?"
+   }
+  ],
+  "fine_voce_s": 43.9,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 1.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.699999809265137,
+    38.79999923706055,
+    26.799999237060547
+   ],
+   [
+    15.699999809265137,
+    32.900001525878906,
+    8.699999809265137
+   ],
+   [
+    15.800000190734863,
+    26.299999237060547,
+    10.199999809265137
+   ],
+   [
+    18.0,
+    31.600000381469727,
+    16.600000381469727
+   ],
+   [
+    17.0,
+    39.599998474121094,
+    14.399999618530273
+   ],
+   [
+    11.300000190734863,
+    35.900001525878906,
+    14.699999809265137
+   ],
+   [
+    11.600000381469727,
+    28.200000762939453,
+    14.800000190734863
+   ],
+   [
+    20.600000381469727,
+    41.400001525878906,
+    22.5
+   ],
+   [
+    6.199999809265137,
+    31.600000381469727,
+    15.699999809265137
+   ],
+   [
+    4.800000190734863,
+    42.20000076293945,
+    16.200000762939453
+   ],
+   [
+    4.900000095367432,
+    36.29999923706055,
+    16.899999618530273
+   ],
+   [
+    7.800000190734863,
+    39.599998474121094,
+    15.199999809265137
+   ],
+   [
+    16.700000762939453,
+    45.70000076293945,
+    28.299999237060547
+   ],
+   [
+    16.100000381469727,
+    39.79999923706055,
+    27.700000762939453
+   ],
+   [
+    17.899999618530273,
+    26.100000381469727,
+    10.899999618530273
+   ],
+   [
+    17.899999618530273,
+    26.100000381469727,
+    10.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-ostia-05-la-meta-di-sophia"
+}

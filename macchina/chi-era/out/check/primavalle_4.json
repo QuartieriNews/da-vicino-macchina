@@ -1,0 +1,106 @@
+{
+ "slug": "primavalle_4",
+ "durata": 55.59,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 3.06,
+   "durata": 3.06,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 3.06,
+   "a": 9.26,
+   "durata": 6.2,
+   "immagine": "chi-era-primavalle-detail-van-verlorengegane-plafondschildering-in-de-villa-del-pigneto-rp-p-h-ob-2.jpg"
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 9.26,
+   "a": 13.02,
+   "durata": 3.76,
+   "immagine": "primavalle_4.png"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 13.02,
+   "a": 16.3,
+   "durata": 3.28,
+   "immagine": "chi-era-primavalle-rome-villa-borghese-2020-p04-cardinal-giulio-sacchetti-by-pietro-da-cortona.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 16.3,
+   "a": 17.84,
+   "durata": 1.54,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 17.84,
+   "a": 20.46,
+   "durata": 2.62,
+   "immagine": "chi-era-primavalle-pietro-da-cortona-veduta-di-villa-sacchetti-a-castelfusano-0.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 20.46,
+   "a": 27.42,
+   "durata": 6.96,
+   "immagine": "chi-era-primavalle-palazzo-del-pigneto-etching-by-alessandro-specchi.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 27.42,
+   "a": 30.08,
+   "durata": 2.66,
+   "immagine": "chi-era-primavalle-villa-sacchetti.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 30.08,
+   "a": 31.98,
+   "durata": 1.9,
+   "immagine": "chi-era-primavalle-casino-al-pigneto-del-marchese-sacchetti-g-v-dis-ed-inc-183-to-accompany-delle-m.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 31.98,
+   "a": 39.86,
+   "durata": 7.88,
+   "immagine": "chi-era-primavalle-detail-van-verlorengegane-plafondschildering-in-de-villa-del-pigneto-rp-p-h-ob-2-b.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 39.86,
+   "a": 42.1,
+   "durata": 2.24,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 42.1,
+   "a": 45.38,
+   "durata": 3.28,
+   "immagine": "chi-era-primavalle-pinetoregionalpark1.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 45.38,
+   "a": 49.24,
+   "durata": 3.86,
+   "immagine": "chi-era-primavalle-pineta-sacchetti-panorama.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 49.24,
+   "a": 53.39,
+   "durata": 4.15,
+   "immagine": ""
+  }
+ ],
+ "problemi": []
+}

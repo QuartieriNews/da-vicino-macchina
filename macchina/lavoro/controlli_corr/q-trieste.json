@@ -1,0 +1,140 @@
+{
+ "durata_s": 52.6,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Trieste salario 1924 una domanda che pochi indovinano ed ecco a voi il quizzone di Trieste salario gira la ruota tema di oggi come era nel 1924 nel quartiere Coppede nasce una fontana quali animali la decorano l'erane le tartarughe o i delfini 5 secondi l'erane è la fontana dell'erane disegnata da gino coppede e si racconta che nel 65 i Beatles ci fecero il bagno raddoppi secondo la leggenda da quale locale arrivavano i Beatles? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.3,
+    "t": "Trieste salario 1924 una domanda che pochi indovinano ed ecco a voi il quizzone di"
+   },
+   {
+    "da": 8.3,
+    "a": 18.1,
+    "t": "Trieste salario gira la ruota tema di oggi come era nel 1924 nel quartiere"
+   },
+   {
+    "da": 18.1,
+    "a": 25.7,
+    "t": "Coppede nasce una fontana quali animali la decorano l'erane le tartarughe o i"
+   },
+   {
+    "da": 25.7,
+    "a": 35.7,
+    "t": "delfini 5 secondi l'erane è la fontana dell'erane"
+   },
+   {
+    "da": 35.7,
+    "a": 42.2,
+    "t": "disegnata da gino coppede e si racconta che nel 65 i Beatles ci fecero il bagno"
+   },
+   {
+    "da": 42.2,
+    "a": 46.8,
+    "t": "raddoppi secondo la leggenda da quale locale arrivavano i Beatles?"
+   },
+   {
+    "da": 46.8,
+    "a": 49.8,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 49.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.8,
+ "correzioni_codice": [
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.20 LUFS, picco 0.52)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   26.799999237060547,
+   29.299999237060547,
+   7.0
+  ],
+  [
+   30.100000381469727,
+   38.20000076293945,
+   10.100000381469727
+  ],
+  [
+   10.699999809265137,
+   29.200000762939453,
+   3.700000047683716
+  ],
+  [
+   10.699999809265137,
+   17.899999618530273,
+   1.600000023841858
+  ],
+  [
+   11.100000381469727,
+   18.299999237060547,
+   8.399999618530273
+  ],
+  [
+   26.5,
+   2.200000047683716,
+   1.100000023841858
+  ],
+  [
+   26.899999618530273,
+   2.0999999046325684,
+   0.8999999761581421
+  ],
+  [
+   27.600000381469727,
+   11.300000190734863,
+   1.2000000476837158
+  ],
+  [
+   27.299999237060547,
+   15.399999618530273,
+   7.0
+  ],
+  [
+   27.0,
+   15.199999809265137,
+   4.900000095367432
+  ],
+  [
+   12.699999809265137,
+   47.099998474121094,
+   7.400000095367432
+  ],
+  [
+   12.800000190734863,
+   46.599998474121094,
+   7.199999809265137
+  ],
+  [
+   12.800000190734863,
+   46.79999923706055,
+   7.099999904632568
+  ],
+  [
+   20.700000762939453,
+   31.200000762939453,
+   11.600000381469727
+  ],
+  [
+   20.600000381469727,
+   32.5,
+   19.899999618530273
+  ],
+  [
+   15.399999618530273,
+   17.600000381469727,
+   8.800000190734863
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.31
+}

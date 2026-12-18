@@ -1,0 +1,181 @@
+{
+ "durata_s": 62.0,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Cinecittà c'è la via di un generale che fece perdere a Roma tra i legioni e via Quintilio Varo. Ma chiera, pubblico Quintilio Varo è un uomo di fiducia di Augusto, è stato governatore in Africa e in Syria. Nel 7 d'Opocristo, Augusto lo manda in Germania per portare le leggi e le istituzioni di Roma tra il reno e il Lelba. Varo si fida di Arminio, un principede di Kyrushi che comanda la cavalleria alleata. Ma Arminio lo tradisce. Nel 7 de nuove, nella foresta di Teutuburgo, i Germani attaccano. Tre legioni vengono agnientate. Varo sconfitto si toglie la vita. Svetonio racconta che quella sconfitta diventa un incubo per Augusto. Anche nel sonor pettiva, Varo, Varo rendi mille legioni e tu se potessi farti restituire qualcosa. Che cosa scegli resti?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.9,
+    "t": "A Cinecittà c'è la via di un generale che fece perdere a Roma tra i legioni e via"
+   },
+   {
+    "da": 6.9,
+    "a": 8.8,
+    "t": "Quintilio Varo."
+   },
+   {
+    "da": 8.8,
+    "a": 14.8,
+    "t": "Ma chiera, pubblico Quintilio Varo è un uomo di fiducia di Augusto, è stato governatore"
+   },
+   {
+    "da": 14.8,
+    "a": 16.5,
+    "t": "in Africa e in Syria."
+   },
+   {
+    "da": 16.5,
+    "a": 23.3,
+    "t": "Nel 7 d'Opocristo, Augusto lo manda in Germania per portare le leggi e le istituzioni di Roma"
+   },
+   {
+    "da": 23.3,
+    "a": 25.1,
+    "t": "tra il reno e il Lelba."
+   },
+   {
+    "da": 25.7,
+    "a": 30.8,
+    "t": "Varo si fida di Arminio, un principede di Kyrushi che comanda la cavalleria alleata."
+   },
+   {
+    "da": 30.8,
+    "a": 33.0,
+    "t": "Ma Arminio lo tradisce."
+   },
+   {
+    "da": 33.0,
+    "a": 38.3,
+    "t": "Nel 7 de nuove, nella foresta di Teutuburgo, i Germani attaccano."
+   },
+   {
+    "da": 38.3,
+    "a": 41.4,
+    "t": "Tre legioni vengono agnientate."
+   },
+   {
+    "da": 41.4,
+    "a": 44.0,
+    "t": "Varo sconfitto si toglie la vita."
+   },
+   {
+    "da": 44.0,
+    "a": 48.9,
+    "t": "Svetonio racconta che quella sconfitta diventa un incubo per Augusto."
+   },
+   {
+    "da": 49.3,
+    "a": 57.8,
+    "t": "Anche nel sonor pettiva, Varo, Varo rendi mille legioni e tu se potessi farti restituire qualcosa."
+   },
+   {
+    "da": 57.8,
+    "a": 59.2,
+    "t": "Che cosa scegli resti?"
+   }
+  ],
+  "fine_voce_s": 59.2,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.200000762939453,
+    32.70000076293945,
+    10.699999809265137
+   ],
+   [
+    22.600000381469727,
+    32.0,
+    10.399999618530273
+   ],
+   [
+    21.5,
+    31.600000381469727,
+    8.600000381469727
+   ],
+   [
+    18.0,
+    29.700000762939453,
+    9.399999618530273
+   ],
+   [
+    13.600000381469727,
+    18.399999618530273,
+    9.699999809265137
+   ],
+   [
+    17.600000381469727,
+    19.399999618530273,
+    10.699999809265137
+   ],
+   [
+    8.300000190734863,
+    14.300000190734863,
+    16.200000762939453
+   ],
+   [
+    2.5,
+    15.399999618530273,
+    17.200000762939453
+   ],
+   [
+    9.800000190734863,
+    20.600000381469727,
+    12.800000190734863
+   ],
+   [
+    21.0,
+    35.0,
+    21.899999618530273
+   ],
+   [
+    20.200000762939453,
+    24.600000381469727,
+    17.799999237060547
+   ],
+   [
+    15.100000381469727,
+    23.399999618530273,
+    13.399999618530273
+   ],
+   [
+    16.200000762939453,
+    28.100000381469727,
+    17.600000381469727
+   ],
+   [
+    25.700000762939453,
+    17.600000381469727,
+    16.5
+   ],
+   [
+    17.799999237060547,
+    27.700000762939453,
+    2.4000000953674316
+   ],
+   [
+    14.300000190734863,
+    32.0,
+    16.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («A Cinecittà c'è la via di un generale che fece perdere a Roma tra i legioni e vi…»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cinecitta-6"
+}

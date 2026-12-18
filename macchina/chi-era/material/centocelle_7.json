@@ -1,0 +1,238 @@
+{
+ "slug": "centocelle_7",
+ "account": "Centocelle",
+ "color": "#6A4C8C",
+ "mun": "V",
+ "street": {
+  "kind": "Via",
+  "name": "di Acqua Bullicante"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "Al Pigneto c'è una via con un nome che ribolle. È via di Acqua Bullicante. Ma che cosa vuol dire? Bullicante significa che ribolle: il nome ricorda antiche risalite di acqua e gas di origine vulcanica, e la tenuta di Acqua Bollicante stava proprio qui vicino. Nel 1992, all'ex SNIA Viscosa sulla Prenestina, le ruspe scavavano per un centro commerciale con i parcheggi sotterranei. A circa dieci metri trovarono una falda d'acqua che viene dal vulcano dei Colli Albani. Lo scavo si riempì, e provando a pompare l'acqua nelle fogne si allagò largo Preneste. Da allora lì c'è un lago di circa diecimila metri quadrati. E tu, lo sapevi che il lago dell'ex SNIA è nato da un'acqua che il nome della via ricordava già?",
+ "voice": "/home/claude/davicino/work/centocelle_7/voice.wav",
+ "words": "/home/claude/davicino/work/centocelle_7/words.json",
+ "music": "/home/claude/davicino/music/otto_3.mp3",
+ "image_credits": "Immagini: Albarubescens (CC BY-SA 4.0); Musei Civici di Velletri (CC0); Flazaza (CC BY-SA 4.0); Giacomo Ficola (CC BY 3.0); mappa © OpenStreetMap.",
+ "sfx": [],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "file": "/home/claude/da-vicino-materiali/immagini/scritto-qui-centocelle-lago-ex-snia-il-laghetto-naturale-all-interno-della-citta.jpg",
+  "zoom": [
+   1.0,
+   1.08
+  ],
+  "dark": 0.35,
+  "zone": "Pigneto",
+  "text": [
+   "L'acqua che ribolle",
+   "e il lago nato da uno scavo"
+  ],
+  "credit": "Foto Albarubescens · CC BY-SA 4.0"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Significato di «bullicante», risalite di acqua e gas vulcanici, tenuta Acqua Bollicante, scavi del 1992 all'ex SNIA Viscosa, falda a circa 10 metri dei depositi dei Colli Albani, allagamento di largo Preneste, lago di circa 10.000 metri quadrati: studio geologico sull'ex SNIA (FIDAF), AGI. Scheda «Soggetti da vicino» centocelle--chi-era--via-di-acqua-bullicante (verifica: confermato).",
+ "opening": {
+  "file": "/home/claude/da-vicino-materiali/immagini/scritto-qui-centocelle-lago-ex-snia-il-laghetto-naturale-all-interno-della-citta.jpg",
+  "zoom": [
+   1.0,
+   1.08
+  ],
+  "dark": 0.35,
+  "zone": "Pigneto",
+  "text": [
+   "L'acqua che ribolle",
+   "e il lago nato da uno scavo"
+  ],
+  "credit": "Foto Albarubescens · CC BY-SA 4.0"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/centocelle_7.png",
+   "zone": "Pigneto · Municipio V",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Bullicante",
+    2
+   ],
+   "file": "/home/claude/davicino/data/img/c40c716ec4.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il lago Bullicante, nel Parco delle Energie",
+    "cue": [
+     "che",
+     3
+    ]
+   },
+   "credit": "Foto Albarubescens · CC BY-SA 4.0"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "di",
+    3
+   ],
+   "file": "/home/claude/davicino/data/img/057d852079.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "chip": {
+    "text": "Il vulcano dei Colli Albani, in un plastico",
+    "cue": [
+     "tenuta",
+     1
+    ]
+   },
+   "credit": "Musei Civici di Velletri · pubblico dominio"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "Nel",
+    1
+   ],
+   "big": "1992",
+   "small": [
+    "gli scavi",
+    "all'ex SNIA"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "SNIA",
+    1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/scritto-qui-centocelle-lago-ex-snia-lago-ex-snia-viscosa-in-rome-3.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "L'area dell'ex SNIA Viscosa, sulla Prenestina",
+    "cue": [
+     "le",
+     1
+    ]
+   },
+   "credit": "Foto Flazaza · CC BY-SA 4.0"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "A",
+    1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/scritto-qui-centocelle-lago-ex-snia-lago-ex-snia-viscosa-in-rome.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "L'acqua della falda, oggi lago",
+    "cue": [
+     "vulcano",
+     1
+    ]
+   },
+   "credit": "Foto Flazaza · CC BY-SA 4.0"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Lo",
+    1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/scritto-qui-centocelle-lago-ex-snia-il-laghetto-naturale-all-interno-della-citta.jpg",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "credit": "Foto Albarubescens · CC BY-SA 4.0"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "l'acqua",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/0e26577ed9.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Largo Preneste",
+    "cue": [
+     "largo",
+     1
+    ]
+   },
+   "credit": "Foto Giacomo Ficola · CC BY 3.0"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Da",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/c40c716ec4.jpg",
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "chip": {
+    "text": "Il lago dell'ex SNIA, oggi",
+    "cue": [
+     "diecimila",
+     1
+    ]
+   },
+   "credit": "Foto Albarubescens · CC BY-SA 4.0"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   5
+  ],
+  "question": [
+   "Sapevi che il nome della via",
+   "ricordava già quell'acqua?"
+  ],
+  "q_cue": [
+   "E",
+   5
+  ],
+  "file": "/home/claude/davicino/data/maps/centocelle_7.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

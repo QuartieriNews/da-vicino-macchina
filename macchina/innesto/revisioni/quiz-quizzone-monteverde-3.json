@@ -1,0 +1,74 @@
+{
+ "id": "quiz-quizzone-monteverde-3",
+ "rubrica": "il-quizzone",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-b/quiz-quizzone-monteverde-3.mp4",
+ "titolo": "Un boato scuote Roma, e il sismografo del Collegio Romano lo registra come un terremoto. Che cosa era successo?",
+ "contenuto": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Episodio storico potente, drammatico e radicato esattamente nel quartiere",
+   "La collocazione precisa (Piazza Piero Puricelli) dà un senso forte di riscoperta a chi ci abita",
+   "Perfetta applicazione del Quizzone citata esplicitamente tra gli esempi riusciti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Formulare in modo esplicito la domanda di raddoppio nel parlato (manca il quesito effettivo sulla macchina fotografica)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1225,
+   "token_out": 198,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8: la domanda arriva solo a 24 s dopo una lunghissima sigla e attesa (-1 grave).",
+   "Da 15 s a 37 s (22 secondi) lo schermo è quasi completamente vuoto con solo un box testuale su sfondo nero (-1 grave).",
+   "L'immagine della lapide di Escher al raddoppio (46 s) non c'entra con il conte fotografo (-0.5 lieve)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06-15 s tagliare drasticamente la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi dall'inizio.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 15-37 s inserire un'immagine di repertorio o d'epoca sullo sfondo anziché lasciare lo schermo vuoto e nero sotto il testo della domanda.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 46 s sostituire la foto della targa di Maurits Escher con una foto d'epoca o un ritratto del conte Giuseppe Primoli.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6247,
+   "token_out": 376,
+   "usd": 0.0061,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:31"
+}

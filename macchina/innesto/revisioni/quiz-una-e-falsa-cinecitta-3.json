@@ -1,0 +1,56 @@
+{
+ "id": "quiz-una-e-falsa-cinecitta-3",
+ "rubrica": "una-e-falsa",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-a/quiz-una-e-falsa-cinecitta-3.mp4",
+ "titolo": "Quadraro, da una torre quadrata · Don Bosco, una cupola di 40 metri · Gli sfollati e l'archivio bruciato",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Tutti e tre i fatti sono strettamente legati al territorio coperto dalla pagina",
+   "La bugia sul Quadraro è perfettamente verosimile e la spiegazione sull'origine da Guatralis regala una vera curiosità locale",
+   "Il fatto sugli sfollati a Cinecittà e la cupola di Don Bosco sono storicamente forti e sorprendenti per chi ci vive"
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1146,
+   "token_out": 155,
+   "usd": 0.00144,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca la dicitura «quartiere Cinecittà» nell'apertura (dice e scrive solo «Cinecittà»): difetto grave (-1 punto).",
+   "Ottimo ritmo, grafica delle carte chiara e correzione ben spiegata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la prima scritta e la voce iniziale in «Conosci davvero il quartiere Cinecittà?» invece di solo «Cinecittà».",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5814,
+   "token_out": 205,
+   "usd": 0.00513,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:41"
+}

@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Montesacro c'è (Piazza Sempione e Giovannoni), ma la domanda chiede un fatto del centro storico (via del Tritone)",
+   "La spiegazione finale aggiunge un buon dettaglio locale sul ruolo dell'architetto della Città Giardino",
+   "La domanda di raddoppio sulla cifra donata dal Papa è nozionistica e poco stimolante per i residenti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia il raddoppio: invece di chiedere la cifra donata dal Papa, chiedi quale elemento/arredo della chiesa demolita al Tritone è stato portato e conservato a Piazza Sempione",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1256,
+   "token_out": 227,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Perché la chiesa di piazza Sempione ha quel nome: curiosità per chi ci passa",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-montesacro-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Schermo usato a metà con il terzo basso vuoto per il 56% del video (-1 punto).",
+   "La prima domanda arriva troppo tardi, solo a 15 secondi (-1 punto).",
+   "Cartello con solo testo e sfondo scuro da 15 a 26 secondi senza immagini di supporto (-0.5 punti)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare la sigla e l'animazione della ruota: la domanda deve iniziare entro 12 secondi anziché a 15 s.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riempire il terzo basso dello schermo durante la domanda e la rivelazione, riposizionando o ingrandendo grafiche e riquadri.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere immagini d'epoca o elementi visivi tra 15 s e 26 s per evitare il cartello di solo testo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5993,
+   "token_out": 328,
+   "usd": 0.00572,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

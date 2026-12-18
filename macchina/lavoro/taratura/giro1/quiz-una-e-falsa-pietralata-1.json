@@ -1,0 +1,70 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I fatti sono tutti pertinenti e strettamente legati all'identità di Pietralata.",
+   "Il fatto su Elsa Morante è molto noto e poco sorprendente per chi conosce il quartiere o un minimo di letteratura romana.",
+   "La bugia sull'etimologia da 'pietra piatta' è verosimile e la spiegazione (Prata Lata) è corretta ed efficace, anche se classica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio più concreto o sorprendente sulla Morante (per esempio citando la scuola di Pietralata o la vita di Useppe) invece di limitarsi a dire genericamente che ne parla nel romanzo.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Specificare che le 'casette da sette lire' erano il canone d'affitto mensile o un affitto simbolico, per rendere l'aneddoto storico ancora più incisivo.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 887,
+   "token_out": 296,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Le casette «da sette lire» e l'origine del nome",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-pietralata-1",
+ "avvisi_codice": [
+  "picco audio -0.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.1 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Ottimo ritmo generale, carte chiare e leggibili, buona chiusura con la domanda nei commenti.",
+   "La metà inferiore dello schermo resta spesso vuota durante la presentazione delle carte e l'introduzione.",
+   "La coda finale dopo la fine della voce supera i 3 secondi (4,1 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 44 s tagliare la schermata finale di circa 1,5 secondi per ridurre la coda sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Da 0 a 24 s riorganizzare gli elementi a schermo o ingrandire le carte per evitare che la metà bassa risulti completamente vuota.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 5124,
+   "token_out": 241,
+   "usd": 0.00475,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

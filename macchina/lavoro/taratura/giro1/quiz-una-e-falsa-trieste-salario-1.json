@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I fatti sono tutti molto legati al territorio e rilevanti per chi vive nel quartiere.",
+   "La bugia sul nome di Villa Ada è credibile e la spiegazione (moglie del conte Telfener) insegna una vera curiosità toponomastica.",
+   "L'arresto di Mussolini a Villa Savoia/Ada e la Madonna di Priscilla sono fatti storici noti che potrebbero risultare poco sorprendenti per i residenti più informati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio curioso e poco noto all'arresto di Mussolini (ad esempio l'ambulanza usata per portarlo via) per aumentare la sorpresa del fatto vero.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 900,
+   "token_out": 227,
+   "usd": 0.00153,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere così",
+  "p": "Mussolini arrestato a Villa Ada, il nome della villa, la Madonna di Priscilla",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-trieste-salario-1",
+ "avvisi_codice": [
+  "picco audio 1.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.2 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Metà inferiore dello schermo vuota per quasi tutto il video, tranne durante il riepilogo.",
+   "Coda finale dopo l'ultima frase di 4,2 secondi (sopra il limite di 3 secondi) e picco audio a +1 dBFS.",
+   "La struttura del gioco funziona e il ritmo complessivo è corretto, ma la grafica non riempie bene il formato verticale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 43 s tagliare la schermata finale dei crediti di almeno 2 secondi per ridurre la coda sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Dall'inizio alla fine abbassare il volume generale o applicare un limiter per evitare il picco audio a +1 dBFS.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 0 a 22 s ingrandire le schede o posizionarle più al centro per non lasciare la metà inferiore dello schermo completamente vuota.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5034,
+   "token_out": 334,
+   "usd": 0.00503,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

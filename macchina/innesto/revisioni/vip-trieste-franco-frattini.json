@@ -1,0 +1,90 @@
+{
+ "id": "vip-trieste-franco-frattini",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-franco-frattini.mp4",
+ "titolo": "vip trieste franco frattini",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale della rubrica: aver solo studiato al liceo Giulio Cesare non basta come legame con il quartiere",
+   "Il testo si trasforma subito in un semplice curriculum politico/istituzionale senza aneddoti o vita vissuta nel quartiere",
+   "Manca completamente la domanda finale per stimolare l'interazione dei residenti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Trovare un legame abitativo reale (dove viveva o cresceva nel quartiere) o cambiare VIP, perché aver solo studiato al Giulio Cesare non rispetta le regole della rubrica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere aneddoti locali o ricordi legati al quartiere invece di elencare solo le cariche politiche e la passione per lo sci",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi abita in zona (es. compagni di scuola, ricordi di quegli anni)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Frattini è stato Ministro degli Esteri fino al 2011 (fine Governo Berlusconi IV), non fino al 2014"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1102,
+   "token_out": 376,
+   "usd": 0.00224,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi la voce dice solo 'Corso Trieste' e non 'quartieri Trieste e Salario' come da regola account.",
+   "Togli mezzo punto: cartello di solo testo da 14s a 22s (oltre 3 secondi).",
+   "Togli mezzo punto: chiusura del video senza alcuna domanda o invito a rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s la voce dice 'Corso Trieste': deve dire 'nei quartieri Trieste e Salario' (o formula simile) per rispettare la regola del nome",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 14-22 s il cartello testuale con le cariche dura circa 8 secondi: sostituire con immagini storiche o luoghi pertinenti",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "a 44-47 s aggiungere una domanda finale detta e scritta per coinvolgere il pubblico prima della sigla di chiusura",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5655,
+   "token_out": 319,
+   "usd": 0.00544,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Corso Trieste, l'iceoclassico Giulio Cesare. Negli anni 1970, qui studi a un rag…»): va detto «quartieri Trieste e Salario»",
+  "fatto da verificare: Frattini è stato Ministro degli Esteri fino al 2011 (fine Governo Berlusconi IV), non fino al 2014"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "picco audio -0.9 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:59"
+}

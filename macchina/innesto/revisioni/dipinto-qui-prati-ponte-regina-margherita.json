@@ -1,0 +1,62 @@
+{
+ "id": "dipinto-qui-prati-ponte-regina-margherita",
+ "rubrica": "dipinto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-prati-ponte-regina-margherita.mp4",
+ "titolo": "dipinto qui prati ponte regina margherita",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Ponte Regina Margherita è un punto di passaggio iconico e quotidiano per chi frequenta Prati",
+   "Mancano il testo del cartellino e l'indicazione del pittore scelto, rendendo difficile valutare l'effetto finale del gioco",
+   "Senza una curiosità locale sul ponte nella spiegazione finale, l'ingaggio resta solo visivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a video o nella didascalia un dettaglio storico/locale curioso su Ponte Regina Margherita al momento della rivelazione del quadro",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 845,
+   "token_out": 211,
+   "usd": 0.00143,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto per difetto grave: nella prima scritta in alto a 00:00 compare solo 'PRATI' anziché 'quartiere Prati' (regola dei nomi violata all'inizio).",
+   "Ottima esecuzione visiva dello stile Hokusai e perfetta transizione verso il confronto dal vero."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella targhetta iniziale della rubrica modificare 'PRATI' in 'quartiere Prati' per rispettare la regola dei nomi alla prima menzione.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 221,
+   "usd": 0.00317,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:30"
+}

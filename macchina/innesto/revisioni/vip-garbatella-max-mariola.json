@@ -1,0 +1,73 @@
+{
+ "id": "vip-garbatella-max-mariola",
+ "rubrica": "vip-del-quartiere",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-max-mariola.mp4",
+ "titolo": "vip garbatella max mariola",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con la Garbatella si esaurisce in una sola parola ('nato alla Garbatella') senza alcun dettaglio o luogo preciso.",
+   "Tutta la storia si sposta subito altrove (Nettuno, Genzano) e diventa una generica biografia dello chef.",
+   "Manca del tutto la domanda finale per ingaggiare il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli precisi sulle radici alla Garbatella (lotto, via, famiglia) per giustificare la rubrica 'VIP del quartiere'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una call to action / domanda finale che inviti chi abita nel quartiere a commentare",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1046,
+   "token_out": 265,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Parto da 8: tolgo 1 punto perché quasi tutto il video (da 0:16 a 0:46) è composto da cartelli grafici di solo testo e icone senza mostrare i luoghi o le foto della storia.",
+   "Tolgo 1 punto per cartelli di solo testo/grafica che superano ampiamente i 3 secondi ciascuno (es. 0:16-0:23, 0:24-0:32, 0:33-0:40).",
+   "Tolgo 1 punto perché il legame visivo con Garbatella è quasi del tutto assente a parte una singola foto a 0:12."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:16 a 0:46 sostituire le grafiche con foto o filmati reali dei luoghi (la bottega, le cucine, Genzano, Max Mariola e Garbatella).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:00 mostrare subito il volto di Max Mariola o un dettaglio riconoscibile invece di un piatto generico con cartello.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5574,
+   "token_out": 367,
+   "usd": 0.00556,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:31"
+}

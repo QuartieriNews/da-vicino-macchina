@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti sono tutti strettamente legati al territorio e curiosi per chi ci vive",
+   "La bugia su Santa Passera è ben congegnata ed è divertente e verosimile",
+   "La spiegazione finale liquida con un frettoloso 'non si sa perché' l'origine del nome, che in realtà deriva da una corruzione linguistica nota (Abba Ciro -> Abbas Cirus -> Appasira -> Passera)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Nella correzione finale spiega che 'Passera' nasce dalla storpiatura popolare del nome egiziano Abbas Ciro (San Ciro), invece di dire che 'non si sa bene perché'",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1098,
+   "token_out": 231,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Santa Passera, la santa mai esistita; la villa dei papi alla Magliana",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-marconi-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base da 8: tolto 1 punto per difetto grave (terzo basso dello schermo vuoto per oltre il 56% del video).",
+   "Tolto mezzo punto per difetto lieve: spiegazione finale da 37s a 49s con la schermata riassuntiva fissa senza mostrare le immagini della chiesa o dettagli pertinenti.",
+   "Ottimo l'aggancio iniziale nei primi 2 secondi e presente l'invito a commentare alla fine."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 05s a 26s ingrandire le schede o riorganizzare il layout per occupare meglio l'intero schermo ed evitare che la metà inferiore resti solo sfondo vuoto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 37s, durante la spiegazione della bugia su Santa Passera, mostrare a tutto schermo l'immagine o dettagli storici della chiesa anziché lasciare la lista riassuntiva fissa per 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5995,
+   "token_out": 322,
+   "usd": 0.0057,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

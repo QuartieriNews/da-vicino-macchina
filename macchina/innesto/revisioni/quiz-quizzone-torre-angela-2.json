@@ -1,0 +1,90 @@
+{
+ "id": "quiz-quizzone-torre-angela-2",
+ "rubrica": "il-quizzone",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-quizzone-torre-angela-2.mp4",
+ "titolo": "Un artista del Duecento si ritrae dentro un grande mosaico, e ci mette la firma. In quale basilica?",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Cultura generale pura: la domanda parte solo dal nome di una via (Jacopo Torriti a Torre Gaia) senza alcun legame reale con il territorio",
+   "La risposta riguarda la Basilica di San Giovanni in Laterano, totalmente fuori quartiere",
+   "Viola esplicitamente la regola: mai domande che nascono solo dal nome di una via e chiedono nozioni storiche scolastiche"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cancellare e riscrivere il quiz incentrandolo su un luogo, un monumento, un reperto o una storia avvenuta a Torre Gaia o Torre Angela, anziché interrogare sul personaggio di una targa stradale",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1331,
+   "token_out": 232,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto per difetto grave: la domanda con le opzioni arriva solo a 24 s (la lettura della domanda parte a 16 s), ben oltre il limite previsto di 12 s.",
+   "Ottima la pertinenza visiva dei mosaici e dell'iscrizione con firma, ma la sigla e la ruota iniziale tolgono troppo tempo all'aggancio del quiz."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06-16 s: accorciare la sigla e l'animazione della ruota per far comparire la domanda e le opzioni entro i primi 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6337,
+   "token_out": 243,
+   "usd": 0.00566,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:36",
+ "contenuto_v1": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "È il classico errore vietato dalle regole: pura storia dell'arte generale legata solo al nome di una via (via Jacopo Torriti).",
+   "Non c'è alcun legame reale o vissuto con Torre Gaia o Torre Angela, la risposta riguarda San Giovanni in Laterano.",
+   "La trascrizione evidenzia anche errori grotteschi nella pronuncia dei nomi ('gli acco-potoriti', 'Giacobus Torre di Victor Ock-Oppus Fechit')."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare totalmente soggetto: non usare artisti o personaggi storici che danno solo il nome a una via, ma scegliere un luogo, un edificio o un aneddoto radicato davvero nella zona.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "La datazione del mosaico dell'abside di San Giovanni in Laterano di Jacopo Torriti è tradizionalmente collocata intorno al 1291-1292, ma la firma e l'autoritratto più celebri con l'abito francescano si trovano nell'abside di Santa Maria Maggiore (1295-1296), non al Laterano."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1234,
+   "token_out": 334,
+   "usd": 0.00218,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

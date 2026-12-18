@@ -1,0 +1,72 @@
+{
+ "id": "quiz-una-e-falsa-marconi-2",
+ "rubrica": "una-e-falsa",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-una-e-falsa-marconi-2.mp4",
+ "titolo": "Cristofori, l'antenato del pianoforte · Majorana: è Ettore? · Oderisi, nel Purgatorio di Dante",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti si riducono tutti a pura toponomastica («a chi è intitolata la via»), senza aneddoti radicati nel territorio o nella storia vissuta del quartiere.",
+   "La bugia su Quirino/Ettore Majorana è ben congegnata, verosimile e la spiegazione offre un aneddoto curioso sul vero personaggio.",
+   "Il legame con Marconi è debole: sono solo nomi di personaggi storici sulle targhe stradali, non storie avvenute nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Evitare di basare tutti e tre i punti sull'origine dei nomi delle vie: sostituire almeno un fatto con un evento o luogo fisico del quartiere (es. gli stabilimenti storici o le vicende del Tevere a Marconi).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1134,
+   "token_out": 265,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi la scritta e la voce dicono solo «Marconi» invece di «quartiere Marconi».",
+   "Togli mezzo punto per difetto lieve: schermata della tabella finale ferma per 11,4 secondi (da 36.6 s a 48 s) durante la spiegazione della bugia.",
+   "Il ritmo è buono e la chiusura con la sfida è corretta, ma la parte centrale del verdetto è troppo statica visivamente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la prima scritta in «Tre cose sul quartiere Marconi:» e far dire alla voce «quartiere Marconi» invece del solo nome.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 00:36 e 00:48 inserire immagini di repertorio o ingrandimenti su Quirino Majorana per spezzare l'immagine della tabella rimasta ferma per oltre 11 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6286,
+   "token_out": 338,
+   "usd": 0.00598,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («3 cose su marconi, 2 sono vere, 1 è una bugea, 1 via Bartolomeo Cristofuri ricor…»): va detto «quartiere Marconi»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («3 cose su marconi, 2 sono vere, 1 è una bugea, 1 via Bartolomeo Cristofuri ricor…»): va detto «quartiere Marconi»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 11.4 s da 36.6 s"
+ ],
+ "quando": "2026-11-23 09:42"
+}

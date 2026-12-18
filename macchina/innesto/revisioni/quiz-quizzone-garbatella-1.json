@@ -1,0 +1,70 @@
+{
+ "id": "quiz-quizzone-garbatella-1",
+ "rubrica": "il-quizzone",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-quizzone-garbatella-1.mp4",
+ "titolo": "Una serie TV porta la Garbatella nelle case di tutta Italia. Quale?",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sui Cesaroni alla Garbatella è il cliché più noto e ovvio in assoluto, lo sa chiunque in tutta Italia.",
+   "Nessuna sfida né sorpresa per chi abita nel quartiere, manca una curiosità locale inedita nella spiegazione.",
+   "Il raddoppio sulla piazza della bottiglieria (Piazza Giovanni da Triora) è altrettanto arcinoto per chi vive lì."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Ribaltare il quiz: dare i Cesaroni come premessa e chiedere un dettaglio storico/locale reale del set (es. cosa c'era davvero al posto della bottiglieria prima della fiction).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella spiegazione un aneddoto locale meno scontato sull'impatto delle riprese nel quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1164,
+   "token_out": 292,
+   "usd": 0.00197,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 33s nella risposta c'è già scritta la soluzione del raddoppio ('Piazza Pantero Pantera'), rovinando la domanda successiva (-1 punto grave).",
+   "Ottimo ritmo della sigla con la ruota e aggancio chiaro nei primi 2 secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 33-38s rimuovere o oscurare la didascalia 'Piazza Pantero Pantera, Garbatella' sotto la foto, altrimenti spoilera la risposta della domanda di raddoppio a 40s.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5345,
+   "token_out": 228,
+   "usd": 0.00486,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "picco audio -0.7 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:28"
+}

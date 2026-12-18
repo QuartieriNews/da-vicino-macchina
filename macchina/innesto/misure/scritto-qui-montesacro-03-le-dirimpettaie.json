@@ -1,0 +1,161 @@
+{
+ "durata_s": 43.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Talenti, 1979. In cucina c'è una bambina sul seggio lone, non hanno emmeno un anno. Sua madre mette un disco, la cavalcata delle valkiri. I archi esplodono, la bambina spalanca la bocca e la mamma cinfila la papa. Tre anni dopo, sulla moquette blu, suona la porta. Sono le vicine della mamma, belle come die, vestite di colori accesi, e la bambina corre ad aprire. Chi sono queste tre signore? Questa storia è in un libro, le diri in pettaje di sare in abortone. E tu, a Talenti, chi erano le vicine della tua infanzia.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.3,
+    "t": "Talenti, 1979."
+   },
+   {
+    "da": 3.3,
+    "a": 7.5,
+    "t": "In cucina c'è una bambina sul seggio lone, non hanno emmeno un anno."
+   },
+   {
+    "da": 7.5,
+    "a": 11.7,
+    "t": "Sua madre mette un disco, la cavalcata delle valkiri."
+   },
+   {
+    "da": 11.7,
+    "a": 17.4,
+    "t": "I archi esplodono, la bambina spalanca la bocca e la mamma cinfila la papa."
+   },
+   {
+    "da": 17.4,
+    "a": 21.8,
+    "t": "Tre anni dopo, sulla moquette blu, suona la porta."
+   },
+   {
+    "da": 21.8,
+    "a": 27.3,
+    "t": "Sono le vicine della mamma, belle come die, vestite di colori accesi,"
+   },
+   {
+    "da": 27.3,
+    "a": 29.4,
+    "t": "e la bambina corre ad aprire."
+   },
+   {
+    "da": 29.8,
+    "a": 32.9,
+    "t": "Chi sono queste tre signore?"
+   },
+   {
+    "da": 32.9,
+    "a": 37.7,
+    "t": "Questa storia è in un libro, le diri in pettaje di sare in abortone."
+   },
+   {
+    "da": 37.7,
+    "a": 42.2,
+    "t": "E tu, a Talenti, chi erano le vicine della tua infanzia."
+   }
+  ],
+  "fine_voce_s": 42.2,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.399999618530273,
+    14.300000190734863,
+    3.0999999046325684
+   ],
+   [
+    3.5999999046325684,
+    20.700000762939453,
+    3.0999999046325684
+   ],
+   [
+    3.700000047683716,
+    18.799999237060547,
+    3.299999952316284
+   ],
+   [
+    9.899999618530273,
+    38.599998474121094,
+    19.200000762939453
+   ],
+   [
+    10.600000381469727,
+    30.100000381469727,
+    20.0
+   ],
+   [
+    5.699999809265137,
+    22.700000762939453,
+    3.799999952316284
+   ],
+   [
+    8.100000381469727,
+    19.5,
+    4.400000095367432
+   ],
+   [
+    10.100000381469727,
+    17.799999237060547,
+    4.0
+   ],
+   [
+    10.899999618530273,
+    23.5,
+    3.799999952316284
+   ],
+   [
+    10.800000190734863,
+    20.600000381469727,
+    8.100000381469727
+   ],
+   [
+    11.0,
+    23.399999618530273,
+    8.199999809265137
+   ],
+   [
+    10.600000381469727,
+    23.899999618530273,
+    5.400000095367432
+   ],
+   [
+    10.199999809265137,
+    23.200000762939453,
+    5.300000190734863
+   ],
+   [
+    9.699999809265137,
+    20.100000381469727,
+    4.800000190734863
+   ],
+   [
+    18.799999237060547,
+    30.5,
+    7.5
+   ],
+   [
+    18.799999237060547,
+    30.5,
+    7.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.38
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-montesacro-03-le-dirimpettaie"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "scritto-qui-centocelle-03-dove-finisce-roma",
+ "rubrica": "scritto-qui",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-centocelle-03-dove-finisce-roma-1080p.mp4",
+ "titolo": "scritto qui centocelle 03 dove finisce roma",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il libro è perfettamente a tema («Dove finisce Roma» di Paola Soriga è ambientato a Centocelle durante la Resistenza), ma manca del tutto un luogo fisico e riconoscibile del quartiere.",
+   "La promessa della rubrica («riconosci il posto») non viene mantenuta: si cita solo genericamente Centocelle senza ancorare la scena a una via o a uno scorcio preciso.",
+   "La trama è riassunta in modo troppo frettoloso, togliendo mordente ed emozione all'episodio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inserire all'inizio un luogo esatto e riconoscibile di Centocelle presente nel romanzo (es. una via precisa, la piazza o i lotti dove vive la protagonista) per far indovinare il posto a chi guarda.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere il nome dell'autrice nel parlato da 'Paola Suliga' a 'Paola Soriga'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il cognome dell'autrice citato come 'Suliga' invece di Paola Soriga (probabile errore di trascrizione o pronuncia errata nel parlato)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1012,
+   "token_out": 360,
+   "usd": 0.00211,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata con aggancio immediato sul quartiere nei primi 2 secondi.",
+   "La narrazione è fluida, con immagini d'archivio e grafiche pertinenti e ritmo incalzante.",
+   "Rivelazione del libro pulita ed elegante a fine video con chiaro invito finale a commentare."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4771,
+   "token_out": 143,
+   "usd": 0.00411,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il cognome dell'autrice citato come 'Suliga' invece di Paola Soriga (probabile errore di trascrizione o pronuncia errata nel parlato)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "fatto da verificare: Il cognome dell'autrice citato come 'Suliga' invece di Paola Soriga (probabile errore di trascrizione o pronuncia errata nel parlato)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:04"
+}

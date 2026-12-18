@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale: è pura cultura generale legata al personaggio storico che dà il nome alla piazza, senza attinenza con la vita o l'identità del quartiere.",
+   "La domanda riguarda le acciaierie di Terni e il raddoppio le navi Duilio e Dandolo: chi vive a Garbatella non ha alcun elemento locale per rispondere.",
+   "Partire dalla prima pietra di piazza Brin era un ottimo spunto, sprecato per parlare di navi e cannoni."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riscrivere completamente il quiz incentrandolo sulla posa della prima pietra a piazza Brin (es. il tipo di architettura dei lotti, la famosa epigrafe di fondazione, o il progetto della città giardino) invece che sulla biografia navale di Benedetto Brin.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1075,
+   "token_out": 262,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Chiedere chi posò la prima pietra, o che cosa si legge sulla lapide della piazza",
+  "p": "Parte da piazza Brin ma chiede delle acciaierie di Terni",
+  "r": 6.0,
+  "n": "Coda di 5,2 s"
+ },
+ "id": "quiz-quizzone-garbatella-3",
+ "avvisi_codice": [
+  "picco audio -0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.8 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda con le opzioni arriva troppo tardi, solo intorno al secondo 27.",
+   "La schermata della domanda (16-36 s) resta a lungo solo testo su sfondo scuro senza immagini di supporto.",
+   "Coda finale troppo lunga: quasi 5 secondi di fermo immagine dopo la fine del parlato."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16-27 s: snellire l'introduzione della domanda per far comparire le opzioni A-B-C molto prima di 27 s, riducendo i tempi morti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16-27 s: inserire un'immagine storica pertinente (piazza Brin o il ritratto di Benedetto Brin) invece di lasciare solo il cartello nero.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 54-58 s: tagliare la schermata finale di chiusura per portare la coda sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6200,
+   "token_out": 339,
+   "usd": 0.00592,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

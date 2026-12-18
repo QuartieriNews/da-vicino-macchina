@@ -1,0 +1,62 @@
+{
+ "id": "dipinto-qui-cinecitta-san-giovanni-bosco",
+ "rubrica": "dipinto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-cinecitta-san-giovanni-bosco.mp4",
+ "titolo": "dipinto qui cinecitta san giovanni bosco",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La Basilica di San Giovanni Bosco è uno dei punti più iconici e riconoscibili di Don Bosco e Cinecittà",
+   "Mancano dettagli sul pittore scelto e il cartellino finale, quindi l'effetto sorpresa del gioco è difficile da valutare appieno",
+   "Senza una didascalia o un piccolo aneddoto sul monumento la ricompensa per chi guarda resta limitata all'indovinello visivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella didascalia o a schermo una curiosità locale sulla basilica (es. la cupola imponente o le opere interne) per dare più valore oltre all'indovinello",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 858,
+   "token_out": 238,
+   "usd": 0.00154,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): violata la regola dei nomi all'inizio (nella targhetta in alto a 0s c'è solo «Cinecittà» anziché «quartiere Cinecittà»).",
+   "Ottima esecuzione visiva della rubrica: animazione fluida del quadro, cartellino ben leggibile e confronto finale impeccabile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella targhetta in alto a sinistra sostituire «CINECITTÀ» con «QUARTIERE CINECITTÀ» per rispettare la regola dei nomi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 238,
+   "usd": 0.00323,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:22"
+}

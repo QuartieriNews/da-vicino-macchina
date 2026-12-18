@@ -1,0 +1,183 @@
+{
+ "durata_s": 49.7,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Cassia 1990, una domanda che pochi in dovinano. E' ecco a voi il cuizione di Cassia! Gira la ruota! Tema di oggi strade! 1990, mondiali di calcio, a Vigna Clara apre una stazione per portare i tifusi all'olimpico. Quanto resta in servizio? Sei partite? 10 anni o 30 anni? 5 secondi? Sei partite? Poi chiube per tanti anni? Riapre davvero solo nel 2022. Rado P che si scontro a puntemi vio nel 312. Rispondine i commenti!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.0,
+    "t": "Cassia 1990, una domanda che pochi in dovinano."
+   },
+   {
+    "da": 5.0,
+    "a": 9.0,
+    "t": "E' ecco a voi il cuizione di Cassia!"
+   },
+   {
+    "da": 9.0,
+    "a": 12.7,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 12.7,
+    "a": 14.7,
+    "t": "Tema di oggi strade!"
+   },
+   {
+    "da": 14.7,
+    "a": 17.7,
+    "t": "1990, mondiali di calcio,"
+   },
+   {
+    "da": 17.7,
+    "a": 21.7,
+    "t": "a Vigna Clara apre una stazione per portare i tifusi all'olimpico."
+   },
+   {
+    "da": 21.7,
+    "a": 22.7,
+    "t": "Quanto resta in servizio?"
+   },
+   {
+    "da": 22.7,
+    "a": 26.7,
+    "t": "Sei partite? 10 anni o 30 anni?"
+   },
+   {
+    "da": 26.7,
+    "a": 27.7,
+    "t": "5 secondi?"
+   },
+   {
+    "da": 27.7,
+    "a": 33.7,
+    "t": "Sei partite?"
+   },
+   {
+    "da": 33.7,
+    "a": 35.7,
+    "t": "Poi chiube per tanti anni?"
+   },
+   {
+    "da": 35.7,
+    "a": 38.7,
+    "t": "Riapre davvero solo nel 2022."
+   },
+   {
+    "da": 38.7,
+    "a": 42.7,
+    "t": "Rado P che si scontro a puntemi vio nel 312."
+   },
+   {
+    "da": 42.7,
+    "a": 44.7,
+    "t": "Rispondine i commenti!"
+   }
+  ],
+  "fine_voce_s": 44.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 5.0,
+ "tagli_al_minuto": 3.6,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.700000762939453,
+    21.899999618530273,
+    6.5
+   ],
+   [
+    18.899999618530273,
+    24.200000762939453,
+    6.099999904632568
+   ],
+   [
+    7.900000095367432,
+    30.600000381469727,
+    6.099999904632568
+   ],
+   [
+    13.199999809265137,
+    14.100000381469727,
+    5.099999904632568
+   ],
+   [
+    13.5,
+    13.199999809265137,
+    14.399999618530273
+   ],
+   [
+    31.0,
+    3.200000047683716,
+    5.900000095367432
+   ],
+   [
+    31.0,
+    4.099999904632568,
+    4.800000190734863
+   ],
+   [
+    31.0,
+    3.299999952316284,
+    4.800000190734863
+   ],
+   [
+    31.0,
+    14.5,
+    6.0
+   ],
+   [
+    31.0,
+    15.600000381469727,
+    9.199999809265137
+   ],
+   [
+    31.0,
+    14.699999809265137,
+    7.0
+   ],
+   [
+    19.700000762939453,
+    28.600000381469727,
+    7.800000190734863
+   ],
+   [
+    19.799999237060547,
+    28.399999618530273,
+    9.100000381469727
+   ],
+   [
+    25.899999618530273,
+    14.899999618530273,
+    3.0
+   ],
+   [
+    25.399999618530273,
+    21.600000381469727,
+    13.699999809265137
+   ],
+   [
+    11.0,
+    17.299999237060547,
+    9.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 5.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Cassia 1990, una domanda che pochi in dovinano. E' ecco a voi il cuizione di Cas…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-cassia-1"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "chi-era-aurelio-5",
+ "rubrica": "chi-era",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-13-aurelio/Chi era - Aurelio 5 - Via Baldo degli Ubaldi.mp4",
+ "titolo": "Aurelio 5 - Via Baldo degli Ubaldi",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "È una sequenza biografica classica (nascita, studi, cattedre, morte) senza un vero aneddoto sorprendente.",
+   "Il legame con il quartiere è puramente toponomastico: non c'è una ragione locale o una storia vissuta all'Aurelio.",
+   "La cambiale è un dettaglio curioso, ma da sola non basta a riscattare un elenco nozionistico di date e città."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire l'elenco delle università e delle date con un singolo episodio o caso pratico curioso e concreto risolto da Baldo (per esempio una disputa bizzarra tra mercanti).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la domanda finale collegandola a un problema quotidiano reale della via (es. traffico, parcheggi in doppia fila) per stimolare i commenti locali in modo ironico.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1054,
+   "token_out": 309,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: violata la regola del quartiere nei primi 2 secondi (sia la scritta sia la voce dicono solo «Aurelio» anziché «quartiere Aurelio»).",
+   "Struttura biografica lineare anziché incentrata su un singolo episodio a sorpresa.",
+   "Ottimo ritmo visivo, targa, mappa e cartellini precisi e pertinenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la scritta in 'QUARTIERE AURELIO' e far dire alla voce 'Nel quartiere Aurelio' invece di 'All'Aurelio', come richiesto dalla regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:24 e a 00:34 evitare cartelli di solo testo a tutto schermo, inserendo documenti o illustrazioni a supporto del testo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6624,
+   "token_out": 309,
+   "usd": 0.00613,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di un professore che per primo studio alla cambiale è via…»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di un professore che per primo studio alla cambiale è via…»): va detto «quartiere Aurelio»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:50"
+}

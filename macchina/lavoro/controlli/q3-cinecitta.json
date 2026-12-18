@@ -1,0 +1,108 @@
+{
+ "durata_s": 58.17,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": 2.0,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Cine Città, 1969, una storia che i nonni ricordano. Ed ecco a voi il quizzone di Cine Città. Gira la ruota? Tema di oggi, come era? 1969, sotto gli archi degli Aquedotti vivono centinaia di famiglie nelle baracche. Un prete ha prepari i loro figli una scuola. Come la chiama? Scuola 725? Scuola Barbiana? O Scuola della Borgata? Cinque secondi? Scuola 725? L'apri d'Orroberto Sardelli, dentro una baraca. Livi avevano famiglie venute dal sud, dagli anni 30, ai primi anni 70. Tra doppi, la scuola si chiamava 725. Perché proprio quel numero? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.0,
+    "t": "Cine Città, 1969, una storia che i nonni ricordano."
+   },
+   {
+    "da": 6.0,
+    "a": 9.7,
+    "t": "Ed ecco a voi il quizzone di Cine Città."
+   },
+   {
+    "da": 9.7,
+    "a": 12.8,
+    "t": "Gira la ruota?"
+   },
+   {
+    "da": 12.8,
+    "a": 15.2,
+    "t": "Tema di oggi, come era?"
+   },
+   {
+    "da": 15.2,
+    "a": 21.4,
+    "t": "1969, sotto gli archi degli Aquedotti vivono centinaia di famiglie nelle baracche."
+   },
+   {
+    "da": 21.4,
+    "a": 24.2,
+    "t": "Un prete ha prepari i loro figli una scuola."
+   },
+   {
+    "da": 24.2,
+    "a": 25.4,
+    "t": "Come la chiama?"
+   },
+   {
+    "da": 25.4,
+    "a": 27.4,
+    "t": "Scuola 725?"
+   },
+   {
+    "da": 27.4,
+    "a": 28.7,
+    "t": "Scuola Barbiana?"
+   },
+   {
+    "da": 28.7,
+    "a": 30.3,
+    "t": "O Scuola della Borgata?"
+   },
+   {
+    "da": 30.3,
+    "a": 36.8,
+    "t": "Cinque secondi?"
+   },
+   {
+    "da": 36.8,
+    "a": 39.0,
+    "t": "Scuola 725?"
+   },
+   {
+    "da": 39.0,
+    "a": 42.3,
+    "t": "L'apri d'Orroberto Sardelli, dentro una baraca."
+   },
+   {
+    "da": 42.3,
+    "a": 47.0,
+    "t": "Livi avevano famiglie venute dal sud, dagli anni 30, ai primi anni 70."
+   },
+   {
+    "da": 47.0,
+    "a": 50.7,
+    "t": "Tra doppi, la scuola si chiamava 725."
+   },
+   {
+    "da": 50.7,
+    "a": 52.4,
+    "t": "Perché proprio quel numero?"
+   },
+   {
+    "da": 52.4,
+    "a": 53.9,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 53.9,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 7.2,
+ "avvisi": [
+  "picco audio 2.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.3 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

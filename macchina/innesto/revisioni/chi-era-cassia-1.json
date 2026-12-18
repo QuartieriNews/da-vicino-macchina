@@ -1,0 +1,67 @@
+{
+ "id": "chi-era-cassia-1",
+ "rubrica": "chi-era",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-15-cassia/Chi era - Cassia 1 - Via Vibio Mariano.mp4",
+ "titolo": "Cassia 1 - Via Vibio Mariano",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Perfetta aderenza al quartiere: spiega sia la via sia la famosa 'Tomba di Nerone'.",
+   "L'episodio storico del pallone aerostatico di Napoleone è una chicca sorprendente e poco conosciuta.",
+   "Manca del tutto la domanda finale per ingaggiare chi guarda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere in chiusura una domanda diretta rivolta al quartiere (es. 'Tu sapevi che Nerone non c'entrava nulla con questo monumento?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1032,
+   "token_out": 205,
+   "usd": 0.00154,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 per difetto grave: nei primi 2 secondi la voce non nomina il «quartiere Cassia» e manca la mappa OSM con la via in oro prescritta dal format.",
+   "-0.5 per difetto lieve: chiusura senza domanda o invito a rispondere per il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s far dire alla voce «Nel quartiere Cassia: via Vibio Mariano...» e inserire la mappa OSM con il tracciato della via in oro sotto la targa.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48-51 s chiudere con una domanda rivolta a chi guarda (detta e scritta), ad esempio chiedendo se conoscevano la vera storia del sarcofago.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6076,
+   "token_out": 284,
+   "usd": 0.00562,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:51"
+}

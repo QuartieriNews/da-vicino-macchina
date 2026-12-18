@@ -1,0 +1,138 @@
+{
+ "durata_s": 46.76,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "conosci davvero Torre Angela? Una di queste tre è falsa. Uno, qui c'è un ponte romano del secondo secolo avanti Cristo, ponte di nona. Due, Torre Angela prende il nome da una santa. Dre, l'università di Torvergata qui accanto è stata istituita nel 1972. Qual è falsa? Quattro secondi. Uno, vero, due, falso, viene dalla Torre di Angelo del Buffalo, padrone della tenuta nel 300. Dre, vero. L'avevi capito? Scrivine i commenti in numero che ha vi scelto.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 8.6,
+    "t": "conosci davvero Torre Angela? Una di queste tre è falsa. Uno, qui c'è un ponte romano del secondo"
+   },
+   {
+    "da": 8.6,
+    "a": 17.7,
+    "t": "secolo avanti Cristo, ponte di nona. Due, Torre Angela prende il nome da una santa. Dre, l'università di"
+   },
+   {
+    "da": 17.7,
+    "a": 29.7,
+    "t": "Torvergata qui accanto è stata istituita nel 1972. Qual è falsa? Quattro secondi. Uno,"
+   },
+   {
+    "da": 29.7,
+    "a": 37.6,
+    "t": "vero, due, falso, viene dalla Torre di Angelo del Buffalo, padrone della tenuta nel 300. Dre,"
+   },
+   {
+    "da": 37.6,
+    "a": 42.8,
+    "t": "vero. L'avevi capito? Scrivine i commenti in numero che ha vi scelto."
+   }
+  ],
+  "fine_voce_s": 42.8,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.399999618530273,
+    17.0,
+    1.100000023841858
+   ],
+   [
+    15.399999618530273,
+    20.0,
+    1.100000023841858
+   ],
+   [
+    15.899999618530273,
+    26.399999618530273,
+    6.199999809265137
+   ],
+   [
+    16.200000762939453,
+    26.700000762939453,
+    6.199999809265137
+   ],
+   [
+    9.800000190734863,
+    25.0,
+    6.5
+   ],
+   [
+    10.699999809265137,
+    26.600000381469727,
+    6.300000190734863
+   ],
+   [
+    11.199999809265137,
+    28.100000381469727,
+    6.400000095367432
+   ],
+   [
+    11.199999809265137,
+    28.399999618530273,
+    6.400000095367432
+   ],
+   [
+    16.5,
+    24.600000381469727,
+    1.399999976158142
+   ],
+   [
+    16.5,
+    24.600000381469727,
+    2.799999952316284
+   ],
+   [
+    15.899999618530273,
+    24.700000762939453,
+    1.100000023841858
+   ],
+   [
+    21.299999237060547,
+    29.5,
+    1.100000023841858
+   ],
+   [
+    21.299999237060547,
+    29.600000381469727,
+    1.100000023841858
+   ],
+   [
+    21.399999618530273,
+    34.70000076293945,
+    1.100000023841858
+   ],
+   [
+    9.399999618530273,
+    11.899999618530273,
+    1.100000023841858
+   ],
+   [
+    13.399999618530273,
+    16.899999618530273,
+    8.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-torre-angela-1"
+}

@@ -1,0 +1,23 @@
+# I 15 account «<Quartiere> da vicino»: zone che ogni account copre.
+# Fonte: elenco delle zone usato per Scritto qui (claude/scritto-qui-prompt-chatgpt.md, punto 1).
+# Un fatto che succede in una di queste zone è «del quartiere» per l'account.
+# apertura: come si nomina il quartiere la prima volta, all'inizio del reel (voce e prima scritta).
+# Regola di Riccardo del 21 novembre 2026: sette nomi da soli fanno pensare ad altro e vanno con «quartiere»;
+# dopo l'apertura basta il nome. Il nome dell'account non cambia («Marconi da vicino»).
+# attivo_dal: giorno in cui la pagina va online (calendario di apertura del 26 novembre, claude/account-da-vicino-kit.md);
+# prima di quella data l'account non ha uscite.
+prati: {nome: Prati, attivo_dal: 2026-11-30, apertura: "quartiere Prati", con_quartiere: true, nomi_ambigui: [Prati], municipio: I, zone: [Prati, Della Vittoria, Mazzini, piazza Cavour, via Cola di Rienzo, piazza Risorgimento, Trionfale basso, lungotevere]}
+trieste-salario: {nome: Trieste-Salario, attivo_dal: 2026-12-09, apertura: "quartieri Trieste e Salario", con_quartiere: true, nomi_ambigui: [Trieste, Salario], municipio: II, zone: [Trieste, Salario, Coppedè, Africano (viale Libia), Nomentano, Villa Ada, Villa Torlonia, Villa Paganini, Parioli solo al confine]}
+montesacro: {nome: Montesacro, attivo_dal: 2026-12-02, apertura: "Montesacro", municipio: III, zone: [Città Giardino, Talenti, Tufello, Val Melaina, Vigne Nuove, Serpentara, Nuovo Salario, Fidene, Bufalotta, Conca d'Oro, Ponte Tazio, Ponte Nomentano]}
+pietralata: {nome: Pietralata, attivo_dal: 2026-12-05, apertura: "Pietralata", municipio: IV, zone: [Pietralata, Tiburtino, Casal Bruciato, Ponte Mammolo, Rebibbia, Casal de' Pazzi, San Basilio, Portonaccio]}
+centocelle: {nome: Centocelle, attivo_dal: 2026-11-30, apertura: "Centocelle", municipio: V, zone: [Centocelle, Alessandrino, Quarticciolo, Tor Tre Teste, Gordiani, Prenestino, Villa De Sanctis, Torpignattara, Pigneto]}
+torre-angela: {nome: Torre Angela, attivo_dal: 2026-12-07, apertura: "Torre Angela", municipio: VI, zone: [Torre Angela, Tor Bella Monaca, Torre Maura, Torre Gaia, Giardinetti, Borghesiana, Finocchio, Ponte di Nona, Lunghezza, Tor Vergata]}
+cinecitta: {nome: Cinecittà, attivo_dal: 2026-12-06, apertura: "quartiere Cinecittà", con_quartiere: true, nomi_ambigui: [Cinecittà, Cine Città], municipio: VII, zone: [Cinecittà, Don Bosco, Tuscolano, Quadraro, Quarto Miglio, Appio Claudio, Lamaro, Romanina, Parco degli Acquedotti, Capannelle]}
+garbatella: {nome: Garbatella, attivo_dal: 2026-11-30, apertura: "Garbatella", municipio: VIII, zone: [Garbatella, Ostiense, San Paolo, Montagnola, Tor Marancia, Navigatori]}
+torrino: {nome: Torrino, attivo_dal: 2026-12-11, apertura: "quartiere Torrino", con_quartiere: true, nomi_ambigui: [Torrino], municipio: IX, zone: [Torrino, Mostacciano, Spinaceto, Tor de' Cenci, Decima, Vitinia, EUR, Laurentino, Fonte Ostiense, Mezzocammino]}
+ostia: {nome: Ostia, attivo_dal: 2026-11-30, apertura: "Ostia", municipio: X, zone: [Ostia Lido, Ostia Antica, Acilia, Casal Palocco, Infernetto, Castel Fusano, Idroscalo, Dragona, Axa]}
+marconi: {nome: Marconi, attivo_dal: 2026-12-04, apertura: "quartiere Marconi", con_quartiere: true, nomi_ambigui: [Marconi], municipio: XI, zone: [viale Marconi, Portuense, Magliana, Trullo, Corviale, Pian Due Torri, Villa Bonelli, ponte Marconi]}
+monteverde: {nome: Monteverde, attivo_dal: 2026-11-30, apertura: "Monteverde", municipio: XII, zone: [Monteverde Vecchio e Nuovo, Donna Olimpia, Gianicolense, Villa Pamphilj, Villa Sciarra, Colli Portuensi, Gianicolo]}
+aurelio: {nome: Aurelio, attivo_dal: 2026-12-08, apertura: "quartiere Aurelio", con_quartiere: true, nomi_ambigui: [Aurelio], municipio: XIII, zone: [Aurelio, Boccea, Valle Aurelia, Baldo degli Ubaldi, Gregorio VII, Cornelia, Casalotti, Montespaccato, Villa Carpegna]}
+primavalle: {nome: Primavalle, attivo_dal: 2026-12-03, apertura: "Primavalle", municipio: XIV, zone: [Primavalle, Torrevecchia, Monte Mario, Balduina, Trionfale, Ottavia, Pineta Sacchetti, Torresina, Santa Maria della Pietà]}
+cassia: {nome: Cassia, attivo_dal: 2026-12-10, apertura: "quartiere Cassia", con_quartiere: true, nomi_ambigui: [Cassia], municipio: XV, zone: [Cassia, Ponte Milvio, Vigna Clara, Corso Francia, Tor di Quinto, Tomba di Nerone, Grottarossa, Saxa Rubra, Prima Porta, Labaro, La Giustiniana, La Storta]}

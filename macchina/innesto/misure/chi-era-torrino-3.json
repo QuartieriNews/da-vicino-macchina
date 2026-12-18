@@ -1,0 +1,153 @@
+{
+ "durata_s": 62.63,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'Eur, a due passi dal Torrino, c'è la piazza di un uomo che da Roma accesi il Cristo di Río de Janeiro. È piazza guglielmo Marconi. Ma chiera. Guglielmo Marconi nasce a Bologna nel 1874 e diventa uno dei padri delle telecomunicazioni moderne. La radio. Il 12 ottobre 1931, dalla stazione radio di Roma, manda un segnale verso Pisa, che lo rilancia in Brasile e a Río si accendono le luce della statua del Cristo redentore. Marconi muore a Roma nel 1937. Due anni dopo, commissionano allo scultore Arturo Dazzi, un mobilisco per lui, al centro del nuovo quartiere. Ma arriva la guerra e i lavori si fermano. Nel dopoguerra c'è chi lo vole a battere. Dazzi resiste e il mobilisco viene inaugurato solo nel dicembre 1959 che cosa vi di passando sotto l'obilisco del Leur?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.5,
+    "t": "All'Eur, a due passi dal Torrino, c'è la piazza di un uomo che da Roma accesi il Cristo di Río"
+   },
+   {
+    "da": 7.5,
+    "a": 17.0,
+    "t": "de Janeiro. È piazza guglielmo Marconi. Ma chiera. Guglielmo Marconi nasce a Bologna nel 1874 e diventa"
+   },
+   {
+    "da": 17.0,
+    "a": 25.0,
+    "t": "uno dei padri delle telecomunicazioni moderne. La radio. Il 12 ottobre 1931, dalla stazione radio di Roma,"
+   },
+   {
+    "da": 25.0,
+    "a": 32.4,
+    "t": "manda un segnale verso Pisa, che lo rilancia in Brasile e a Río si accendono le luce della statua del"
+   },
+   {
+    "da": 32.4,
+    "a": 39.5,
+    "t": "Cristo redentore. Marconi muore a Roma nel 1937. Due anni dopo, commissionano allo scultore Arturo"
+   },
+   {
+    "da": 39.5,
+    "a": 46.0,
+    "t": "Dazzi, un mobilisco per lui, al centro del nuovo quartiere. Ma arriva la guerra e i lavori si fermano."
+   },
+   {
+    "da": 46.0,
+    "a": 53.2,
+    "t": "Nel dopoguerra c'è chi lo vole a battere. Dazzi resiste e il mobilisco viene inaugurato solo nel"
+   },
+   {
+    "da": 53.2,
+    "a": 59.3,
+    "t": "dicembre 1959 che cosa vi di passando sotto l'obilisco del Leur?"
+   }
+  ],
+  "fine_voce_s": 59.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.100000381469727,
+    12.0,
+    7.099999904632568
+   ],
+   [
+    7.699999809265137,
+    10.5,
+    7.199999809265137
+   ],
+   [
+    15.5,
+    30.100000381469727,
+    11.5
+   ],
+   [
+    14.300000190734863,
+    24.200000762939453,
+    14.5
+   ],
+   [
+    5.199999809265137,
+    7.0,
+    14.300000190734863
+   ],
+   [
+    19.299999237060547,
+    17.5,
+    19.299999237060547
+   ],
+   [
+    31.399999618530273,
+    29.700000762939453,
+    23.799999237060547
+   ],
+   [
+    7.0,
+    9.800000190734863,
+    14.699999809265137
+   ],
+   [
+    7.699999809265137,
+    15.399999618530273,
+    15.600000381469727
+   ],
+   [
+    6.800000190734863,
+    7.0,
+    19.899999618530273
+   ],
+   [
+    7.0,
+    9.899999618530273,
+    18.899999618530273
+   ],
+   [
+    20.100000381469727,
+    24.200000762939453,
+    18.899999618530273
+   ],
+   [
+    4.0,
+    6.599999904632568,
+    12.699999809265137
+   ],
+   [
+    5.099999904632568,
+    7.900000095367432,
+    14.800000190734863
+   ],
+   [
+    10.699999809265137,
+    27.700000762939453,
+    6.400000095367432
+   ],
+   [
+    16.700000762939453,
+    27.0,
+    17.799999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («All'Eur, a due passi dal Torrino, c'è la piazza di un uomo che da Roma accesi il…»): va detto «quartiere Torrino»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torrino-3"
+}

@@ -1,0 +1,166 @@
+{
+ "durata_s": 56.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Francoforte maggio 2026. Clio ferracuti è campionista di Europa di Carate. Class'E1996 è cresciuta alla garbatella, all'812, quello del palladium. Da Bambina gioca a billi e sui tombini e Anna scondino tra i lotti. Quattro anni è già sul tatami, nella palestra dei suoi genitori, in via benzoni. Ma i coetanei la prendono in giro, per loro è troppo robusta, e nelle partite di la mano è sempre l'ultima scelta. Sono un vulcano racculta, non riuscivo stare ferma e ho sfogato questa energia nel combattimento. A 12 anni il comite diventa la sua specialità, poi entra nelle fiamme euro, la squadra della polizia di Stato. Il 2023 vince il bronzo europeo, l'argento ai giochi europei e il bronzo mondiale, fino all'oro di Francoforte. E su ogni tatami dice rappresenta prima di tutto la garbatella.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 7.2,
+    "t": "Francoforte maggio 2026. Clio ferracuti è campionista di Europa di Carate."
+   },
+   {
+    "da": 7.2,
+    "a": 12.7,
+    "t": "Class'E1996 è cresciuta alla garbatella, all'812, quello del palladium."
+   },
+   {
+    "da": 12.7,
+    "a": 16.7,
+    "t": "Da Bambina gioca a billi e sui tombini e Anna scondino tra i lotti."
+   },
+   {
+    "da": 16.7,
+    "a": 21.7,
+    "t": "Quattro anni è già sul tatami, nella palestra dei suoi genitori, in via benzoni."
+   },
+   {
+    "da": 21.7,
+    "a": 26.1,
+    "t": "Ma i coetanei la prendono in giro, per loro è troppo robusta, e nelle partite di"
+   },
+   {
+    "da": 26.1,
+    "a": 31.5,
+    "t": "la mano è sempre l'ultima scelta. Sono un vulcano racculta, non riuscivo"
+   },
+   {
+    "da": 31.5,
+    "a": 35.1,
+    "t": "stare ferma e ho sfogato questa energia nel combattimento."
+   },
+   {
+    "da": 35.1,
+    "a": 39.4,
+    "t": "A 12 anni il comite diventa la sua specialità, poi entra nelle fiamme euro,"
+   },
+   {
+    "da": 39.4,
+    "a": 44.7,
+    "t": "la squadra della polizia di Stato. Il 2023 vince il bronzo europeo, l'argento ai"
+   },
+   {
+    "da": 44.7,
+    "a": 51.0,
+    "t": "giochi europei e il bronzo mondiale, fino all'oro di Francoforte. E su ogni tatami dice"
+   },
+   {
+    "da": 51.0,
+    "a": 54.0,
+    "t": "rappresenta prima di tutto la garbatella."
+   }
+  ],
+  "fine_voce_s": 54.0,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.300000190734863,
+    34.70000076293945,
+    22.600000381469727
+   ],
+   [
+    16.5,
+    22.299999237060547,
+    24.899999618530273
+   ],
+   [
+    20.299999237060547,
+    14.100000381469727,
+    25.299999237060547
+   ],
+   [
+    33.70000076293945,
+    35.79999923706055,
+    27.200000762939453
+   ],
+   [
+    30.100000381469727,
+    34.79999923706055,
+    24.399999618530273
+   ],
+   [
+    4.599999904632568,
+    22.200000762939453,
+    9.300000190734863
+   ],
+   [
+    4.0,
+    7.800000190734863,
+    10.0
+   ],
+   [
+    4.099999904632568,
+    15.5,
+    8.800000190734863
+   ],
+   [
+    4.0,
+    23.700000762939453,
+    6.900000095367432
+   ],
+   [
+    4.5,
+    22.0,
+    4.699999809265137
+   ],
+   [
+    14.899999618530273,
+    17.0,
+    21.100000381469727
+   ],
+   [
+    6.0,
+    14.0,
+    13.699999809265137
+   ],
+   [
+    7.599999904632568,
+    16.700000762939453,
+    10.5
+   ],
+   [
+    3.9000000953674316,
+    8.600000381469727,
+    5.099999904632568
+   ],
+   [
+    4.0,
+    2.5999999046325684,
+    7.599999904632568
+   ],
+   [
+    6.099999904632568,
+    25.0,
+    6.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-clio-ferracuti"
+}

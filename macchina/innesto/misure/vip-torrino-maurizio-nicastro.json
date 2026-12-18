@@ -1,0 +1,188 @@
+{
+ "durata_s": 50.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": 4.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Per me, Tex Will è restato un compagno di vita. Da bambino maorizioni castro è imparato a leggere proprio su Tex. E oggi si definisce uno dei più grandi collezionisti in Italia. Qui del consorzi Ottorino Mezzo Cammino che dal 2002 realizzare le opere del quartiere, sette scuole, dieci parchi. Quando c'è ad adare i nomi restrade, vanno milano da Sergio Bonelli, le dittore di Tex. Così nascono via gialluici Bonelli, via Hugo Pratt, piazza Guido Crepax. Le scuole prendono i nomi dei personaggi, l'upo Alberto, la Pimpa, Calimero. E nella rotonda di Piazza Andrea Pazienza, grandi pannelli raccontano il fume italiano, dal Signor Buona Ventura alle Wings. Penso di potrà fermare con orgoglio, di aver dedicato la mia vita a questo quartiere.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 3.9,
+    "t": "Per me, Tex Will è restato un compagno di vita."
+   },
+   {
+    "da": 3.9,
+    "a": 7.5,
+    "t": "Da bambino maorizioni castro è imparato a leggere proprio su Tex."
+   },
+   {
+    "da": 7.5,
+    "a": 11.7,
+    "t": "E oggi si definisce uno dei più grandi collezionisti in Italia."
+   },
+   {
+    "da": 11.7,
+    "a": 16.9,
+    "t": "Qui del consorzi Ottorino Mezzo Cammino che dal 2002 realizzare le opere del quartiere,"
+   },
+   {
+    "da": 16.9,
+    "a": 19.0,
+    "t": "sette scuole, dieci parchi."
+   },
+   {
+    "da": 19.0,
+    "a": 21.2,
+    "t": "Quando c'è ad adare i nomi restrade,"
+   },
+   {
+    "da": 21.2,
+    "a": 23.9,
+    "t": "vanno milano da Sergio Bonelli, le dittore di Tex."
+   },
+   {
+    "da": 23.9,
+    "a": 27.5,
+    "t": "Così nascono via gialluici Bonelli, via Hugo Pratt,"
+   },
+   {
+    "da": 27.5,
+    "a": 29.1,
+    "t": "piazza Guido Crepax."
+   },
+   {
+    "da": 29.5,
+    "a": 34.5,
+    "t": "Le scuole prendono i nomi dei personaggi, l'upo Alberto, la Pimpa, Calimero."
+   },
+   {
+    "da": 34.5,
+    "a": 37.0,
+    "t": "E nella rotonda di Piazza Andrea Pazienza,"
+   },
+   {
+    "da": 37.0,
+    "a": 39.7,
+    "t": "grandi pannelli raccontano il fume italiano,"
+   },
+   {
+    "da": 39.7,
+    "a": 42.9,
+    "t": "dal Signor Buona Ventura alle Wings."
+   },
+   {
+    "da": 42.9,
+    "a": 45.4,
+    "t": "Penso di potrà fermare con orgoglio,"
+   },
+   {
+    "da": 45.4,
+    "a": 47.6,
+    "t": "di aver dedicato la mia vita a questo quartiere."
+   }
+  ],
+  "fine_voce_s": 47.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.100000381469727,
+    18.899999618530273,
+    7.800000190734863
+   ],
+   [
+    3.0999999046325684,
+    28.100000381469727,
+    30.899999618530273
+   ],
+   [
+    22.899999618530273,
+    19.899999618530273,
+    11.399999618530273
+   ],
+   [
+    6.599999904632568,
+    20.0,
+    6.800000190734863
+   ],
+   [
+    28.299999237060547,
+    28.100000381469727,
+    36.70000076293945
+   ],
+   [
+    4.5,
+    14.0,
+    12.0
+   ],
+   [
+    8.399999618530273,
+    16.5,
+    9.800000190734863
+   ],
+   [
+    22.399999618530273,
+    17.399999618530273,
+    19.399999618530273
+   ],
+   [
+    4.300000190734863,
+    10.899999618530273,
+    11.100000381469727
+   ],
+   [
+    5.699999809265137,
+    10.199999809265137,
+    15.199999809265137
+   ],
+   [
+    4.400000095367432,
+    16.299999237060547,
+    15.0
+   ],
+   [
+    8.5,
+    12.399999618530273,
+    8.5
+   ],
+   [
+    4.300000190734863,
+    16.899999618530273,
+    11.800000190734863
+   ],
+   [
+    8.100000381469727,
+    12.600000381469727,
+    6.400000095367432
+   ],
+   [
+    4.599999904632568,
+    27.0,
+    23.899999618530273
+   ],
+   [
+    8.0,
+    23.100000381469727,
+    8.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio 4.8 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-torrino-maurizio-nicastro"
+}

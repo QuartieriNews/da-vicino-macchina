@@ -1,0 +1,161 @@
+{
+ "durata_s": 56.29,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Un campione del mondo del 1982 ha cominciato qui al quadraro. Fine anni 60, al Bettini Quadraro, squadra di di lettanti del quartiere, arriva un ragazzo di subiaco, classe 1952, fortissimo di testa, Francesco Graziani. Da qui passa alla rezzo, poi al Torino, 8 stagioni, 122 gol, e nel 1976 lo scudetto. Con Paolo Pulici forma i gemelli del gol. In una partita di coppa dei campioni, con il portiere espulso, valù importa per 20 minuti e non prende gol. Poi la Fiorentina, la Roma, due coppitalia. Al mondiale del 1982, in Spagna, segna al Cameroon il gol che vale il passaggio del turno. In finale, a Madrid, si fa male alla spalla dopo 7 minuti, ma è campione del mondo.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.7,
+    "t": "Un campione del mondo del 1982 ha cominciato qui al quadraro."
+   },
+   {
+    "da": 5.7,
+    "a": 10.7,
+    "t": "Fine anni 60, al Bettini Quadraro, squadra di di lettanti del quartiere,"
+   },
+   {
+    "da": 10.7,
+    "a": 17.8,
+    "t": "arriva un ragazzo di subiaco, classe 1952, fortissimo di testa, Francesco Graziani."
+   },
+   {
+    "da": 17.8,
+    "a": 26.4,
+    "t": "Da qui passa alla rezzo, poi al Torino, 8 stagioni, 122 gol, e nel 1976 lo scudetto."
+   },
+   {
+    "da": 27.2,
+    "a": 30.0,
+    "t": "Con Paolo Pulici forma i gemelli del gol."
+   },
+   {
+    "da": 30.0,
+    "a": 33.5,
+    "t": "In una partita di coppa dei campioni, con il portiere espulso,"
+   },
+   {
+    "da": 33.5,
+    "a": 37.5,
+    "t": "valù importa per 20 minuti e non prende gol."
+   },
+   {
+    "da": 37.5,
+    "a": 41.1,
+    "t": "Poi la Fiorentina, la Roma, due coppitalia."
+   },
+   {
+    "da": 41.1,
+    "a": 47.9,
+    "t": "Al mondiale del 1982, in Spagna, segna al Cameroon il gol che vale il passaggio del turno."
+   },
+   {
+    "da": 47.9,
+    "a": 53.9,
+    "t": "In finale, a Madrid, si fa male alla spalla dopo 7 minuti, ma è campione del mondo."
+   }
+  ],
+  "fine_voce_s": 53.9,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    12.0,
+    45.79999923706055,
+    32.400001525878906
+   ],
+   [
+    8.600000381469727,
+    29.5,
+    35.20000076293945
+   ],
+   [
+    5.0,
+    14.800000190734863,
+    9.699999809265137
+   ],
+   [
+    10.199999809265137,
+    33.70000076293945,
+    44.5
+   ],
+   [
+    11.5,
+    31.700000762939453,
+    45.5
+   ],
+   [
+    24.5,
+    8.199999809265137,
+    10.899999618530273
+   ],
+   [
+    6.900000095367432,
+    20.799999237060547,
+    7.800000190734863
+   ],
+   [
+    7.300000190734863,
+    21.200000762939453,
+    9.5
+   ],
+   [
+    22.899999618530273,
+    20.799999237060547,
+    23.600000381469727
+   ],
+   [
+    19.100000381469727,
+    17.600000381469727,
+    16.200000762939453
+   ],
+   [
+    19.100000381469727,
+    40.0,
+    13.800000190734863
+   ],
+   [
+    8.600000381469727,
+    27.600000381469727,
+    23.100000381469727
+   ],
+   [
+    29.899999618530273,
+    21.0,
+    32.099998474121094
+   ],
+   [
+    28.600000381469727,
+    20.100000381469727,
+    31.299999237060547
+   ],
+   [
+    25.700000762939453,
+    33.900001525878906,
+    26.399999618530273
+   ],
+   [
+    7.599999904632568,
+    27.200000762939453,
+    7.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cinecitta-francesco-graziani"
+}

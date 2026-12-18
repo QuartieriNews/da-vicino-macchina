@@ -1,0 +1,66 @@
+{
+ "id": "quiz-una-e-falsa-aurelio-2",
+ "rubrica": "una-e-falsa",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-una-e-falsa-aurelio-2.mp4",
+ "titolo": "Pio XI, papa alpinista · Malibran, tre ottave · Pio V, primo papa in bianco",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "I fatti riguardano solo personaggi a cui sono intitolate vie e piazze, non storie o luoghi fisici del quartiere.",
+   "La bugia sull'abito bianco di Pio V è un fatto di storia della Chiesa o cultura generale che non ha alcun legame reale con l'Aurelio.",
+   "Il legame con il territorio è puramente toponomastico e non regala scoperte sulla vita o l'identità del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia e i fatti sui personaggi storici con aneddoti su luoghi, edifici o memorie reali dell'Aurelio (es. le fornaci di Valle Aurelia, Villa Carpegna, la ferrovia vaticana).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "_uso": {
+   "token_in": 1128,
+   "token_out": 244,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): a 0-2 s sia la voce che la scritta dicono solo «Aurelio» invece di «quartiere Aurelio», violando la regola specifica dell'account.",
+   "Formato e ritmo ben impostati, ottima leggibilità delle carte e chiusura corretta con invito a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la scritta in «Conosci davvero il quartiere Aurelio?» e far pronunciare alla voce «quartiere Aurelio» invece di solo «Aurelio».",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6073,
+   "token_out": 229,
+   "usd": 0.00541,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Conoscita vero aurelio, una di queste tre è falsa. Uno, piazza più un dicesimo r…»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Conoscita vero aurelio, una di queste tre è falsa. Uno, piazza più un dicesimo r…»): va detto «quartiere Aurelio»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:39"
+}

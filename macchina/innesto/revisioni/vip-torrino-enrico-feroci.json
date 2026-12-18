@@ -1,0 +1,85 @@
+{
+ "id": "vip-torrino-enrico-feroci",
+ "rubrica": "vip-del-quartiere",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/torrino/vip-torrino-enrico-feroci.mp4",
+ "titolo": "vip torrino enrico feroci",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Castel di Leva e il Divino Amore sono fuori dal territorio coperto dalla pagina (Torrino, Mostacciano, Spinaceto, EUR, ecc.).",
+   "La regola della rubrica esclude chi vi ha solo lavorato: Feroci è stato rettore e parroco al santuario, non ci è cresciuto o vissuto storicamente come residente del quartiere.",
+   "Il testo si interrompe bruscamente e manca del tutto una domanda finale per la community."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il personaggio: il Divino Amore/Castel di Leva non rientra nelle zone di Torrino da vicino e l'incarico sacerdotale/lavorativo non soddisfa i requisiti della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti i residenti a commentare.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Castel di Leva / Santuario del Divino Amore non fa parte del territorio di Torrino da vicino (che copre Torrino, Mostacciano, Spinaceto, Tor de' Cenci, Decima, Vitinia, EUR, Laurentino, Fonte Ostiense, Mezzocammino)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1088,
+   "token_out": 373,
+   "usd": 0.00221,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché nei primi 2 secondi non si nomina il quartiere («quartiere Torrino»), assente sia a voce che nella scritta iniziale",
+   "Tolto 1 punto per abuso di cartelli di solo testo/sfondi generici anziché immagini dei luoghi (es. 14-27 s e 45-53 s), e tolto 1 punto perché manca completamente la domanda/sfida finale prevista dal format",
+   "Tolto 0,5 punti per cartelli di solo testo oltre 3 secondi (14-27 s)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 nei primi 2 secondi inserire a voce e a testo «quartiere Torrino» anziché aprire solo con Castel di Leva",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 49-53 s inserire la domanda finale a voce e a testo rivolta a chi guarda, invece di chiudere bruscamente sulla citazione",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "da 14 s a 27 s e da 45 s a 52 s sostituire le schermate di solo testo con foto o filmati dei luoghi storici (seminario, parrocchia di San Frumenzio, foto storiche)",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Santuario del Divino Amore (Castel di Leva) si trova nella zona Castel di Leva / Agro Romano, distante dal quartiere Torrino: verificare la pertinenza territoriale con il quartiere Torrino."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6110,
+   "token_out": 470,
+   "usd": 0.00634,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Castel di Leva / Santuario del Divino Amore non fa parte del territorio di Torrino da vicino (che copre Torrino, Mostacciano, Spinaceto, Tor de' Cenci, Decima, Vitinia, EUR, Laurentino, Fonte Ostiense, Mezzocammino)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:57"
+}

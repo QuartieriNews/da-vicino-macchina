@@ -1,0 +1,109 @@
+{
+ "id": "quiz-quizzone-cinecitta-1",
+ "rubrica": "il-quizzone",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-quizzone-cinecitta-1.mp4",
+ "titolo": "Nel 1959 Fellini fa ricostruire una strada di Roma dentro Cinecittà. Quale?",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "La ricostruzione di Via Veneto nel Teatro 5 per La Dolce Vita è un fatto celeberrimo di storia del cinema, poco sorprendente per chiunque ami Roma.",
+   "Il dettaglio del riutilizzo del set per Totò e Peppino («Totò, Peppino e... le fanatiche») è una buona chicca locale.",
+   "La domanda di raddoppio sull'anno di fondazione di Cinecittà (1937) è nozionismo scolastico, poco stimolante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci la domanda di raddoppio sull'anno di nascita degli studi con un dettaglio più curioso legato al quartiere o ai teatri di posa (es. quale celebre kolossal americano occupò tutto il set subito prima).",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Cita esplicitamente il leggendario Teatro 5, luogo simbolo e identitario per chi frequenta la zona di Cinecittà.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1293,
+   "token_out": 325,
+   "usd": 0.00219,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Regola dei nomi violata: nei primi secondi voce e testo dicono solo «Cinecittà» anziché «quartiere Cinecittà» (-1 punto).",
+   "La prima domanda arriva troppo tardi, solo al secondo 16 (-1 punto grave).",
+   "Grafica e ritmo coerenti con il format del quiz d'epoca, bella l'idea della ruota."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la prima scritta e la voce dicono solo «Cinecittà»: correggere in «quartiere Cinecittà» come da regola.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:16 la domanda arriva troppo tardi: accorciare la sigla e l'animazione della ruota per farla partire entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5700,
+   "token_out": 300,
+   "usd": 0.0054,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città 1959, una domanda che pochi indovinano. E ed ecco voi il cuizone di C…»): va detto «quartiere Cinecittà»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "reel 6.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città 1959, una domanda che pochi indovinano. E ed ecco voi il cuizone di C…»): va detto «quartiere Cinecittà»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:27",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La ricostruzione di Via Veneto nel Teatro 5 per La Dolce Vita è un aneddoto cinematografico celeberrimo, noto a tutta Italia e non solo a chi vive a Cinecittà.",
+   "La domanda di raddoppio sull'anno di nascita di Cinecittà (1937) è nozionismo scolastico/enciclopedico senza vera sorpresa.",
+   "Il legame con il quartiere vissuto oggi è minimo: riguarda la storia del cinema negli studios, senza dettagli sul territorio circostante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda di raddoppio con una curiosità più legata alla vita del quartiere o a un dettaglio meno noto dei teatri di posa (es. quale celebre scena all'aperto fu girata tra i palazzi del Tuscolano/Don Bosco).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere dettagli più precisi sull'aneddoto di Totò e Peppino (citare il film 'Totò, Peppino e... le fanatiche' o 'Chi si ferma è perduto') per dare una ricompensa informativa migliore.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Verificare quale film con Totò e Peppino abbia riutilizzato il set di Via Veneto: spesso si cita 'Totò, Peppino e... la dolce vita' (1961) di Camillo Mastrocinque."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1196,
+   "token_out": 420,
+   "usd": 0.00247,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

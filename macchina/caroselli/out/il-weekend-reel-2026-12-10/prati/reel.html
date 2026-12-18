@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset='utf-8'><style>:root{--bg:#F3ECE0;--ink:#1E1A17;--acc:#D9482B;--line:#E2D6C3;--card:#FFFDF8;--muted:#6E6258}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+body{font-family:Inter,sans-serif;color:var(--ink)}
+.paper{position:absolute;inset:0;background:radial-gradient(circle at 15% 8%,rgba(255,255,255,.6),transparent 50%),
+ radial-gradient(circle at 92% 88%,rgba(217,72,43,.07),transparent 45%)}
+.hdr{position:absolute;left:80px;right:80px;top:150px;display:flex;justify-content:space-between;align-items:center;
+ font:700 30px/1 Inter;letter-spacing:.14em;text-transform:uppercase;z-index:10}
+.hdr .rub{display:flex;gap:16px;align-items:center}
+.dot{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--acc)}
+.hdr .acc{opacity:.75}
+.prog{position:absolute;left:80px;right:80px;top:212px;display:flex;gap:10px;z-index:10}
+.prog i{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden;position:relative}
+.prog i b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--acc);border-radius:4px}
+.sc{position:absolute;left:0;top:0;width:1080px;height:1920px;visibility:hidden}
+.in{position:absolute;left:80px;right:80px;top:300px;bottom:330px;transform-origin:50% 40%}
+.band{position:absolute;left:0;right:0;top:1660px;height:110px;background:var(--acc);overflow:hidden;z-index:9;transform:rotate(-2deg);transform-origin:50% 50%;width:1200px;margin-left:-60px}
+.band .run{position:absolute;top:0;left:0;white-space:nowrap;font:400 64px/110px Anton;color:var(--bg);text-transform:uppercase;letter-spacing:.04em}
+.band .run span{padding:0 26px}.band .run i{font-style:normal;opacity:.55}
+.a{animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
+@keyframes left{from{opacity:0;transform:translateX(-140px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.3) rotate(-14deg)}65%{opacity:1;transform:scale(1.1) rotate(4deg)}100%{opacity:1;transform:none}}
+@keyframes grow{from{opacity:0;transform:scale(1.35)}to{opacity:1;transform:none}}
+@keyframes drop{0%{opacity:0;transform:translateY(-200px) rotate(-45deg)}55%{opacity:1;transform:translateY(12px) rotate(-45deg)}
+ 75%{transform:translateY(-8px) rotate(-45deg)}100%{opacity:1;transform:rotate(-45deg)}}
+@keyframes swing{from{opacity:0;transform:translateX(420px) rotate(50deg)}to{opacity:1;transform:rotate(12deg)}}
+@keyframes swing2{from{opacity:0;transform:translateX(-420px) rotate(-50deg)}to{opacity:1;transform:rotate(-9deg)}}
+@keyframes draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.ticket{position:absolute;width:380px;height:210px;background:var(--acc);border-radius:26px}
+.ticket:before,.ticket:after{content:"";position:absolute;top:72px;width:64px;height:64px;border-radius:50%;background:var(--bg)}
+.ticket:before{left:-32px}.ticket:after{right:-32px}
+.ticket.o{background:transparent;border:5px dashed var(--acc)}
+/* apertura */
+.cov{display:flex;flex-direction:column;justify-content:center;gap:36px}
+.kick{font:700 34px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.date{font:400 400px/.84 Anton;letter-spacing:-.01em}
+.month{font:400 170px/.9 Anton;color:var(--acc);text-transform:uppercase;margin-top:-10px}
+.cov h1{font:800 76px/1.08 Inter;letter-spacing:-.01em}
+.chips{display:flex;gap:16px;flex-wrap:wrap}
+.chip{display:inline-block;border:4px solid var(--ink);border-radius:999px;padding:12px 28px;font:700 34px Inter}
+.chip.r{background:var(--acc);border-color:var(--acc);color:#fff}
+/* evento */
+.num{position:absolute;right:-30px;top:560px;font:400 760px/1 Anton;color:transparent;-webkit-text-stroke:5px var(--line);z-index:0}
+.ev{height:100%;display:flex;flex-direction:column;position:relative;z-index:2}
+.when{align-self:flex-start;border:5px solid var(--ink);border-radius:24px;overflow:hidden;background:var(--card);max-width:920px}
+.when .d{background:var(--ink);color:var(--bg);padding:16px 30px 14px;font:400 70px/1 Anton;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.when .h{padding:16px 30px;font:800 42px/1.1 Inter;white-space:nowrap}
+.cat{margin-top:40px;font:700 32px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.ev h2{margin-top:18px;font:800 92px/1.04 Inter;letter-spacing:-.015em;max-height:290px}
+.ev h2 .w{display:inline-block}
+.ev p{margin-top:34px;font:500 48px/1.32 Inter;color:#3B332D;max-width:900px;max-height:250px}
+.where{margin-top:auto;position:relative;display:flex;gap:26px;align-items:center;background:var(--card);border-radius:28px;
+ padding:32px 34px;border:3px solid var(--line);width:840px;box-shadow:0 18px 40px rgba(30,26,23,.08)}
+.where>div:nth-child(2){padding-right:118px;min-width:0}
+.pin{flex:none;width:64px;height:64px;border-radius:50% 50% 50% 0;background:var(--acc);transform:rotate(-45deg)}
+.where b{display:block;font:800 46px/1.15 Inter;max-height:110px}
+.where span{display:block;font:500 37px/1.25 Inter;color:var(--muted);margin-top:6px}
+.badge{position:absolute;right:-24px;top:-96px;width:170px;height:170px;border-radius:50%;background:var(--acc);
+ display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(217,72,43,.35)}
+.badge svg{width:98px;height:98px}
+.badge svg *{stroke-dasharray:100;animation:draw 1s 2.1s both}
+.price{position:absolute;right:0;top:20px;background:var(--acc);color:#fff;font:800 40px Inter;padding:16px 30px;border-radius:999px;z-index:3}
+/* foto dell'evento */
+.foto{margin-top:30px;position:relative;width:920px;height:470px;border-radius:30px;overflow:hidden;border:8px solid #fff;
+ box-shadow:0 22px 50px rgba(30,26,23,.18);transform:rotate(-1.2deg);background:#222;flex:none}
+.foto .bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(26px) brightness(.75)}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 9s linear both}
+.foto.rit img{object-fit:contain;animation:kb2 9s linear both}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.13)}}
+@keyframes kb2{from{transform:scale(.98)}to{transform:scale(1.04)}}
+.foto .cr{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 12px;font:600 22px/1.2 Inter;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.ev.cf .cat{margin-top:28px}
+.ev.cf h2{font-size:78px;max-height:170px;margin-top:12px}
+.ev.cf p{font-size:42px;max-height:118px;margin-top:18px}
+/* finale */
+.fin{display:flex;flex-direction:column;justify-content:center;gap:34px}
+.fin h2{font:400 250px/.9 Anton;color:var(--acc)}
+.fin p{font:700 56px/1.2 Inter}
+.brand{display:flex;align-items:center;gap:22px;font:800 84px/1.05 Inter;letter-spacing:-.015em;white-space:nowrap}
+.brand .dot{width:34px;height:34px;flex:none}
+.src{margin-top:20px;font:500 32px/1.45 Inter;color:var(--muted);border-top:4px solid var(--line);padding-top:30px}
+</style></head><body><div class='paper'></div><div class='hdr'><div class='rub'><span class='dot'></span>Il weekend</div><div class='acc'>Prati da vicino</div></div><div class='prog'><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><div class='band'><div class='run'><span>Il weekend</span><i>●</i><span>12-13 dicembre</span><i>●</i><span>Prati da vicino</span><i>●</i><span>Il weekend</span><i>●</i><span>12-13 dicembre</span><i>●</i><span>Prati da vicino</span><i>●</i><span>Il weekend</span><i>●</i><span>12-13 dicembre</span><i>●</i><span>Prati da vicino</span><i>●</i><span>Il weekend</span><i>●</i><span>12-13 dicembre</span><i>●</i><span>Prati da vicino</span><i>●</i><span>Il weekend</span><i>●</i><span>12-13 dicembre</span><i>●</i><span>Prati da vicino</span><i>●</i><span>Il weekend</span><i>●</i><span>12-13 dicembre</span><i>●</i><span>Prati da vicino</span><i>●</i><span>Il weekend</span><i>●</i><span>12-13 dicembre</span><i>●</i><span>Prati da vicino</span><i>●</i><span>Il weekend</span><i>●</i><span>12-13 dicembre</span><i>●</i><span>Prati da vicino</span><i>●</i></div></div><section class='sc' id='sc0'><div class="ticket a" style="right:-70px;top:330px;animation:swing .9s .2s both cubic-bezier(.2,.8,.2,1)"></div><div class="ticket o a" style="right:-110px;bottom:440px;width:300px;height:170px;animation:swing2 .9s .5s both cubic-bezier(.2,.8,.2,1)"></div><div class="in cov"><div class="kick a" style="animation:left 0.5s 0.05s both cubic-bezier(.2,.8,.2,1)">Il weekend nel quartiere</div><div><div class="date a" style="animation:up 0.7s 0.15s both cubic-bezier(.2,.8,.2,1)">12-13</div><div class="month a" style="animation:up 0.6s 0.4s both cubic-bezier(.2,.8,.2,1)">dicembre</div></div><h1 class="a" data-maxh="260" style="animation:up 0.6s 0.75s both cubic-bezier(.2,.8,.2,1)">2 cose da fare nel quartiere Prati e dintorni</h1><div class="chips"><span class="chip a" style="animation:pop 0.5s 1.1s both cubic-bezier(.2,.8,.2,1)">Sabato e domenica</span><span class="chip r a" style="animation:pop 0.5s 1.25s both cubic-bezier(.2,.8,.2,1)">2 idee</span></div></div></section><section class='sc' id='sc1'><div class="num a" style="animation:grow 0.8s 0.05s both cubic-bezier(.2,.8,.2,1)">1</div><div class="in"><div class="ev"><div class="when a" style="animation:left 0.55s 0.15s both cubic-bezier(.2,.8,.2,1)"><div class="d" data-maxw="850">Dom 13</div><div class="h" data-maxw="850">ore 19:30</div></div><div class="cat a" style="animation:up 0.5s 0.35s both cubic-bezier(.2,.8,.2,1)">Concerto</div><h2 data-maxh="290"><span class="w a" style="animation:up 0.5s 0.45s both cubic-bezier(.2,.8,.2,1)">Rock</span> <span class="w a" style="animation:up 0.5s 0.52s both cubic-bezier(.2,.8,.2,1)">ballad</span> <span class="w a" style="animation:up 0.5s 0.59s both cubic-bezier(.2,.8,.2,1)">al</span> <span class="w a" style="animation:up 0.5s 0.66s both cubic-bezier(.2,.8,.2,1)">Fonclea</span> </h2><p class="a" data-maxh="250" style="animation:up 0.6s 1.0s both cubic-bezier(.2,.8,.2,1)">Gli Innocenti Evasori con Giulia Cacciamani: ballate rock dal vivo per una serata di solidarietà.</p><div class="where a" style="animation:up 0.6s 1.5s both cubic-bezier(.2,.8,.2,1)"><div class="pin a" style="animation:drop .7s 1.8s both"></div><div><b data-maxh="100">Fonclea</b><span>Via Crescenzio 82/A</span></div><div class="badge a" style="animation:pop 0.6s 2.0s both cubic-bezier(.2,.8,.2,1)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path pathLength="100" d="M9 18V5l11-2v13"/><circle pathLength="100" cx="6" cy="18" r="3"/><circle pathLength="100" cx="17" cy="16" r="3"/></svg></div></div></div></div></section><section class='sc' id='sc2'><div class="num a" style="animation:grow 0.8s 0.05s both cubic-bezier(.2,.8,.2,1)">2</div><div class="in"><div class="ev"><div class="when a" style="animation:left 0.55s 0.15s both cubic-bezier(.2,.8,.2,1)"><div class="d" data-maxw="850">Sab 12 · Dom 13</div><div class="h" data-maxw="850">sab 17:30 e 21 · dom 17:30</div></div><div class="cat a" style="animation:up 0.5s 0.35s both cubic-bezier(.2,.8,.2,1)">Teatro</div><h2 data-maxh="290"><span class="w a" style="animation:up 0.5s 0.45s both cubic-bezier(.2,.8,.2,1)">«L&#x27;illusione</span> <span class="w a" style="animation:up 0.5s 0.52s both cubic-bezier(.2,.8,.2,1)">coniugale»</span> <span class="w a" style="animation:up 0.5s 0.59s both cubic-bezier(.2,.8,.2,1)">al</span> <span class="w a" style="animation:up 0.5s 0.66s both cubic-bezier(.2,.8,.2,1)">Manzoni</span> </h2><p class="a" data-maxh="250" style="animation:up 0.6s 1.0s both cubic-bezier(.2,.8,.2,1)">Ultimo weekend per la commedia di Éric Assous con Rosita Celentano e Attilio Fontana.</p><div class="where a" style="animation:up 0.6s 1.5s both cubic-bezier(.2,.8,.2,1)"><div class="pin a" style="animation:drop .7s 1.8s both"></div><div><b data-maxh="100">Teatro Manzoni</b><span>Via Monte Zebio 14</span></div><div class="badge a" style="animation:pop 0.6s 2.0s both cubic-bezier(.2,.8,.2,1)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path pathLength="100" d="M3 4h8v6a4 4 0 0 1-8 0z"/><path pathLength="100" d="M13 9h8v6a4 4 0 0 1-8 0z"/><path pathLength="100" d="M5 7h.01M9 7h.01M15 12h.01M19 12h.01"/><path pathLength="100" d="M5.5 10.5q1.5 1 3 0M15.5 16.5q1.5-1 3 0"/></svg></div></div></div></div></section><section class='sc' id='sc3'><div class="ticket a" style="right:-90px;bottom:380px;animation:swing .9s .3s both cubic-bezier(.2,.8,.2,1)"></div><div class="in fin"><h2 class="a" style="animation:pop 0.7s 0.1s both cubic-bezier(.2,.8,.2,1)">Ci vai?</h2><p class="a" style="animation:up 0.6s 0.5s both cubic-bezier(.2,.8,.2,1)">Salva il reel e segui</p><div class="brand a" data-maxw="920" style="animation:up 0.6s 0.7s both cubic-bezier(.2,.8,.2,1)"><span class="dot"></span>Prati da vicino</div><div class="src a" style="animation:up 0.6s 1.1s both cubic-bezier(.2,.8,.2,1)">Fonti: 060608 Turismo Roma, RomaToday. Orari e programmi possono cambiare: controlla prima di andare.</div></div></section><script>
+const S = [{"start": 0.0, "dur": 7.03, "voce": 0.25}, {"start": 7.03, "dur": 6.37, "voce": 7.38}, {"start": 13.4, "dur": 8.35, "voce": 13.75}, {"start": 21.75, "dur": 7.67, "voce": 22.1}], TR = 0.4;
+const scs = [...document.querySelectorAll('.sc')];
+function fit(){
+  document.querySelectorAll('[data-maxh]').forEach(el=>{let f=parseFloat(getComputedStyle(el).fontSize);const m=+el.dataset.maxh;
+    while(el.scrollHeight>m+2 && f>20){f-=2;el.style.fontSize=f+'px';}});
+  document.querySelectorAll('[data-maxw]').forEach(el=>{let f=parseFloat(getComputedStyle(el).fontSize);const m=+el.dataset.maxw;
+    while(el.scrollWidth>m && f>20){f-=2;el.style.fontSize=f+'px';}});
+}
+fit();
+const anims = scs.map(sc=>sc.getAnimations({subtree:true}));
+anims.flat().forEach(a=>a.pause());
+const ease = x => x<=0?0:x>=1?1:1-Math.pow(1-x,3);
+window.setT = t => {
+  scs.forEach((sc,i)=>{
+    const s=S[i], loc=t-s.start, nx=S[i+1];
+    const vis = (loc>=0 || i===0) && (!nx || t<nx.start+TR);
+    if(!vis){sc.style.visibility='hidden';return;}
+    sc.style.visibility='visible';
+    let x=0, op=1;
+    if(i>0 && loc<TR) x=1080*(1-ease(loc/TR));
+    if(nx && t>=nx.start){const p=ease((t-nx.start)/TR); x=-420*p; op=1-p;}
+    sc.style.transform=`translateX(${x}px)`; sc.style.opacity=op;
+    const z=1+0.03*Math.min(1,Math.max(0,loc)/Math.max(1,s.dur));
+    sc.querySelector('.in').style.transform=`scale(${z})`;
+    anims[i].forEach(a=>{a.currentTime=Math.max(0,loc)*1000;});
+    const n=sc.querySelector('.num'); if(n) n.style.translate=`0 ${Math.sin(t*1.4)*12}px`;
+  });
+  const run=document.querySelector('.band .run'); if(run){const w=run.scrollWidth/2; run.style.transform=`translateX(${-((t*90)%w)}px)`;}
+  document.querySelectorAll('.prog b').forEach((b,i)=>{const s=S[i];b.style.width=(100*Math.max(0,Math.min(1,(t-s.start)/s.dur)))+'%';});
+};
+window.pronto = true;
+</script></body></html>

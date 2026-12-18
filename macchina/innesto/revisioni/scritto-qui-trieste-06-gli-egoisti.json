@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-trieste-06-gli-egoisti",
+ "rubrica": "scritto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A6/a/scritto-qui-trieste-06-gli-egoisti-1080p.mp4",
+ "titolo": "scritto qui trieste 06 gli egoisti",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La via Nomentana è un riferimento molto generico e lungo chilometri, manca un punto preciso e riconoscibile del quartiere.",
+   "La trama del romanzo di Tozzi è resa in modo suggestivo e rispetta le regole della rubrica svelando il titolo alla fine.",
+   "Il legame con il quartiere resta superficiale senza un punto di riferimento visivo o un dettaglio topografico specifico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il tratto della Nomentana in cui si svolge la passeggiata (es. all'altezza di Villa Torlonia, Porta Pia o Sant'Agnese) per agganciarlo a un punto riconoscibile da chi ci abita.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1007,
+   "token_out": 241,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto (difetto grave) perché nei primi 2 secondi non viene nominato il quartiere né compare la formula d'apertura obbligatoria «quartieri Trieste e Salario».",
+   "Narrazione fluida, ottimo ritmo con alternanza coerente di scorci del quartiere e rivelazione del libro puntuale e ben leggibile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la voce e la prima schermata dicono solo «Via Nomentana» senza nominare «quartieri Trieste e Salario»: correggere la scritta e la prima frase inserendo la dicitura corretta.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4691,
+   "token_out": 236,
+   "usd": 0.0044,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:19"
+}

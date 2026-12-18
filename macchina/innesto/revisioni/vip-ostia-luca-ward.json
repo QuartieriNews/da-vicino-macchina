@@ -1,0 +1,92 @@
+{
+ "id": "vip-ostia-luca-ward",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-luca-ward.mp4",
+ "titolo": "vip ostia luca ward",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Luca Ward è nato a Roma, non a Ostia, e il legame con il litorale è ridotto a una frase generica sul bagnino senza luoghi precisi.",
+   "Il testo è un semplice elenco biografico e di ruoli famosi, senza un vero racconto legato al quartiere.",
+   "Manca del tutto una domanda finale che inviti chi guarda a commentare o interagire."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il luogo esatto di Ostia dove faceva il bagnino (lo stabilimento o la spiaggia precisa) e dove viveva.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere alla fine una domanda che inviti all'interazione (es. 'Qual è la sua battuta che ricordate di più?' o 'Lo avete mai incrociato a Ostia?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare la lista di film doppiati per dare più spazio a un aneddoto legato a Ostia e alla sua giovinezza sul litorale.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "«è nato a Ostia nel 1960»: Luca Ward risulta nato a Roma (ha vissuto/lavorato a Ostia, ma la nascita specifica a Ostia è imprecisa/dubbia).",
+   "«nel 2006 registra la sua voce come Marchio per proteggerla dall'intelligenza artificiale»: nel 2006 l'IA generativa vocale non era un tema; ha registrato il timbro vocale come marchio/brevetto ma non per difendersi dall'IA a quella data."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1092,
+   "token_out": 482,
+   "usd": 0.00263,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Manca completamente la domanda finale a chiusura (da 8 a 7.5).",
+   "Ci sono immagini ripetute dello stesso luogo (Ostia Lido a 00:00 e 00:38; pontile a 00:13 e 00:42) senza varietà visiva (-0.5).",
+   "A 49 s la voce dice 'nel 2026 registra la sua voce', una data futura chiaramente errata (-0.5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 49 s correggere l'anno nel testo e nella voce: viene detto 'nel 2026', sostituire con la data corretta.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 53 s inserire una domanda finale detta e scritta per coinvolgere il pubblico prima della sigla di chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 38 s e 42 s sostituire le immagini ripetute della spiaggia e del pontile con locandine o foto pertinenti ai ruoli citati.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 49 s si dice che Luca Ward 'nel 2026 registra la sua voce': è una data futura o un refuso di datazione."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6027,
+   "token_out": 411,
+   "usd": 0.00606,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: «è nato a Ostia nel 1960»: Luca Ward risulta nato a Roma (ha vissuto/lavorato a Ostia, ma la nascita specifica a Ostia è imprecisa/dubbia).",
+  "fatto da verificare: «nel 2006 registra la sua voce come Marchio per proteggerla dall'intelligenza artificiale»: nel 2006 l'IA generativa vocale non era un tema; ha registrato il timbro vocale come marchio/brevetto ma non per difendersi dall'IA a quella data."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: «è nato a Ostia nel 1960»: Luca Ward risulta nato a Roma (ha vissuto/lavorato a Ostia, ma la nascita specifica a Ostia è imprecisa/dubbia).",
+  "fatto da verificare: «nel 2006 registra la sua voce come Marchio per proteggerla dall'intelligenza artificiale»: nel 2006 l'IA generativa vocale non era un tema; ha registrato il timbro vocale come marchio/brevetto ma non per difendersi dall'IA a quella data."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:44"
+}

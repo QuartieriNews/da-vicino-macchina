@@ -1,0 +1,1713 @@
+{
+ "piano": {
+  "prati": [
+   {
+    "giorno": "mar 15/12",
+    "data": "2026-12-15",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 16/12",
+    "data": "2026-12-16",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-prati-01",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ così? Le strade e il Cupolone",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 17/12",
+    "data": "2026-12-17",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 18/12",
+    "data": "2026-12-18",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 19/12",
+    "data": "2026-12-19",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "già nel pacco (i post dell'11/12)",
+    "chiusa": true
+   },
+   {
+    "giorno": "dom 20/12",
+    "data": "2026-12-20",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 21/12",
+    "data": "2026-12-21",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 22/12",
+    "data": "2026-12-22",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 23/12",
+    "data": "2026-12-23",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-prati-02",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ non cattolica? Il tempio valdese di piazza Cavour",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»); prima da correggere: «conosco» al posto di «conoscono»"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 24/12",
+    "data": "2026-12-24",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 25/12",
+    "data": "2026-12-25",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 26/12",
+    "data": "2026-12-26",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 27/12",
+    "data": "2026-12-27",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 28/12",
+    "data": "2026-12-28",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 29/12",
+    "data": "2026-12-29",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 30/12",
+    "data": "2026-12-30",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-prati-03",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ non più lì? Il tram 19 e piazza Risorgimento",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»); prima da correggere: data sbagliata del tram 19 (voce, timbro, didascalia)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 31/12",
+    "data": "2026-12-31",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 1/1",
+    "data": "2027-01-01",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 2/1",
+    "data": "2027-01-02",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 3/1",
+    "data": "2027-01-03",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 4/1",
+    "data": "2027-01-04",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 5/1",
+    "data": "2027-01-05",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 6/1",
+    "data": "2027-01-06",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 7/1",
+    "data": "2027-01-07",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 8/1",
+    "data": "2027-01-08",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 9/1",
+    "data": "2027-01-09",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 10/1",
+    "data": "2027-01-10",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   }
+  ],
+  "ostia": [
+   {
+    "giorno": "mar 15/12",
+    "data": "2026-12-15",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 16/12",
+    "data": "2026-12-16",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-ostia-01",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ adesso? Le cabine smontate e il lungomuro",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 17/12",
+    "data": "2026-12-17",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "scritto-qui-ostia-02-la-bambina-magica",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui ostia 02 la bambina magica",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 18/12",
+    "data": "2026-12-18",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 19/12",
+    "data": "2026-12-19",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "già nel pacco (i post dell'11/12)",
+    "chiusa": true
+   },
+   {
+    "giorno": "dom 20/12",
+    "data": "2026-12-20",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-ostia-villini-anco-marzio",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui ostia villini anco marzio",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "scorta approvata"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 21/12",
+    "data": "2026-12-21",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-ostia-3",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "L'ingegnere di viale Paolo Orlando vuole Roma città di mare, e fonda un comitato con un nome che dice tutto. Quale?",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "scorta approvata"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 22/12",
+    "data": "2026-12-22",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 23/12",
+    "data": "2026-12-23",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-ostia-02",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ i cancelli? La spiaggia libera di Castelporziano",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 24/12",
+    "data": "2026-12-24",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "scritto-qui-ostia-04-il-compagno",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui ostia 04 il compagno",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 25/12",
+    "data": "2026-12-25",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 26/12",
+    "data": "2026-12-26",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "scritto-qui-ostia-03-arrivederci-roma",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui ostia 03 arrivederci roma",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di I VIP del quartiere (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 27/12",
+    "data": "2026-12-27",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 28/12",
+    "data": "2026-12-28",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 29/12",
+    "data": "2026-12-29",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 30/12",
+    "data": "2026-12-30",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-ostia-03",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ qui? La sinagoga di Ostia antica",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»); prima da correggere: «la più antica d'Occidente» e il I secolo sono discussi; l'iscrizione viene da una necropoli"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 31/12",
+    "data": "2026-12-31",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 1/1",
+    "data": "2027-01-01",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 2/1",
+    "data": "2027-01-02",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 3/1",
+    "data": "2027-01-03",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 4/1",
+    "data": "2027-01-04",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 5/1",
+    "data": "2027-01-05",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 6/1",
+    "data": "2027-01-06",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 7/1",
+    "data": "2027-01-07",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 8/1",
+    "data": "2027-01-08",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 9/1",
+    "data": "2027-01-09",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 10/1",
+    "data": "2027-01-10",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   }
+  ],
+  "monteverde": [
+   {
+    "giorno": "mar 15/12",
+    "data": "2026-12-15",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 16/12",
+    "data": "2026-12-16",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-monteverde-02",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ il biscione? Villa Sciarra",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 17/12",
+    "data": "2026-12-17",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "quiz-quizzone-monteverde-2",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Ogni giorno a mezzogiorno, dal Gianicolo, spara un cannone. Chi aveva voluto la cannonata?",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 18/12",
+    "data": "2026-12-18",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 19/12",
+    "data": "2026-12-19",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "già nel pacco (i post dell'11/12)",
+    "chiusa": true
+   },
+   {
+    "giorno": "dom 20/12",
+    "data": "2026-12-20",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-monteverde-san-pancrazio",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui monteverde san pancrazio",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "scorta approvata"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 21/12",
+    "data": "2026-12-21",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 22/12",
+    "data": "2026-12-22",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 23/12",
+    "data": "2026-12-23",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-monteverde-03",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ chiuso? L'ex Forlanini",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 24/12",
+    "data": "2026-12-24",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 25/12",
+    "data": "2026-12-25",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 26/12",
+    "data": "2026-12-26",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 27/12",
+    "data": "2026-12-27",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 28/12",
+    "data": "2026-12-28",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 29/12",
+    "data": "2026-12-29",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 30/12",
+    "data": "2026-12-30",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-monteverde-01",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ qui? Porta Portese",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»); prima da correggere: la voce dice 1940, la scritta 1945"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 31/12",
+    "data": "2026-12-31",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 1/1",
+    "data": "2027-01-01",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 2/1",
+    "data": "2027-01-02",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 3/1",
+    "data": "2027-01-03",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 4/1",
+    "data": "2027-01-04",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 5/1",
+    "data": "2027-01-05",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 6/1",
+    "data": "2027-01-06",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 7/1",
+    "data": "2027-01-07",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 8/1",
+    "data": "2027-01-08",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 9/1",
+    "data": "2027-01-09",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 10/1",
+    "data": "2027-01-10",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   }
+  ],
+  "garbatella": [
+   {
+    "giorno": "mar 15/12",
+    "data": "2026-12-15",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 16/12",
+    "data": "2026-12-16",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-garbatella-03",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ una palude? Gli ex Mercati Generali",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 17/12",
+    "data": "2026-12-17",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "scritto-qui-garbatella-04-il-condominio-degli-amori-segreti",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui garbatella 04 il condominio degli amori segreti",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 18/12",
+    "data": "2026-12-18",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 19/12",
+    "data": "2026-12-19",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "già nel pacco (i post dell'11/12)",
+    "chiusa": true
+   },
+   {
+    "giorno": "dom 20/12",
+    "data": "2026-12-20",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-garbatella-teatro-palladium",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui garbatella teatro palladium",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "scorta approvata"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 21/12",
+    "data": "2026-12-21",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 22/12",
+    "data": "2026-12-22",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 23/12",
+    "data": "2026-12-23",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-garbatella-02",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ in piazza? I bagni pubblici di piazza Bartolomeo Romano",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 24/12",
+    "data": "2026-12-24",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "quiz-una-e-falsa-garbatella-3",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Commodilla, la scritta in volgare · Adautto, «l'aggiunto» · Alvaro Amici, disco d'oro",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 25/12",
+    "data": "2026-12-25",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 26/12",
+    "data": "2026-12-26",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 27/12",
+    "data": "2026-12-27",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 28/12",
+    "data": "2026-12-28",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 29/12",
+    "data": "2026-12-29",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 30/12",
+    "data": "2026-12-30",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-garbatella-01",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ alle 11:25? L'orologio dell'Albergo Rosso",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»); prima da correggere: la scritta d'apertura dice «è fermo»"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 31/12",
+    "data": "2026-12-31",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 1/1",
+    "data": "2027-01-01",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 2/1",
+    "data": "2027-01-02",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 3/1",
+    "data": "2027-01-03",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 4/1",
+    "data": "2027-01-04",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 5/1",
+    "data": "2027-01-05",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 6/1",
+    "data": "2027-01-06",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 7/1",
+    "data": "2027-01-07",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 8/1",
+    "data": "2027-01-08",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 9/1",
+    "data": "2027-01-09",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 10/1",
+    "data": "2027-01-10",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   }
+  ],
+  "centocelle": [
+   {
+    "giorno": "mar 15/12",
+    "data": "2026-12-15",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 16/12",
+    "data": "2026-12-16",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-centocelle-03",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ senza fili? La tranvia sotto l'Acquedotto Alessandrino",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 17/12",
+    "data": "2026-12-17",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "chi-era-centocelle-2",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Centocelle 2 - Via Domenico Panaroli",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 18/12",
+    "data": "2026-12-18",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 19/12",
+    "data": "2026-12-19",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "già nel pacco (i post dell'11/12)",
+    "chiusa": true
+   },
+   {
+    "giorno": "dom 20/12",
+    "data": "2026-12-20",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-centocelle-mausoleo-di-elena",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui centocelle mausoleo di elena",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "scorta approvata"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 21/12",
+    "data": "2026-12-21",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": {
+     "id": "quiz-quizzone-centocelle-3",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il primo dei Gordiani, che avevano una villa sulla Prenestina, diventa imperatore a quasi ottant'anni. Quanto dura il suo regno?",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "scorta approvata"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 22/12",
+    "data": "2026-12-22",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 23/12",
+    "data": "2026-12-23",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-centocelle-01",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ qui? Il basket sulla pista del primo aeroporto d'Italia",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»); prima da correggere: testata vecchia, fonti e didascalia mancanti"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 24/12",
+    "data": "2026-12-24",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "chi-era-centocelle-6",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Centocelle 6 - Via Prenestina",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 25/12",
+    "data": "2026-12-25",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": {
+     "id": "dipinto-qui-centocelle-san-felice-da-cantalice",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui centocelle san felice da cantalice",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di scorta (niente calcio) (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "sab 26/12",
+    "data": "2026-12-26",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "scritto-qui-centocelle-05-daniele-cortis",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui centocelle 05 daniele cortis",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di I VIP del quartiere (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 27/12",
+    "data": "2026-12-27",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": {
+     "id": "scritto-qui-centocelle-04-centocelle",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui centocelle 04 centocelle",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "scorta approvata"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 28/12",
+    "data": "2026-12-28",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 29/12",
+    "data": "2026-12-29",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 30/12",
+    "data": "2026-12-30",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-centocelle-02",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ sottoterra? Le ville romane del parco",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»); prima da correggere: «l'aerto», «coprire» e il 1923 contro il 1909"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 31/12",
+    "data": "2026-12-31",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "dipinto-qui-centocelle-villa-gordiani",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui centocelle villa gordiani",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 1/1",
+    "data": "2027-01-01",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 2/1",
+    "data": "2027-01-02",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 3/1",
+    "data": "2027-01-03",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 4/1",
+    "data": "2027-01-04",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 5/1",
+    "data": "2027-01-05",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 6/1",
+    "data": "2027-01-06",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 7/1",
+    "data": "2027-01-07",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 8/1",
+    "data": "2027-01-08",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 9/1",
+    "data": "2027-01-09",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": {
+     "id": "chi-era-centocelle-5",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Centocelle 5 - Via di Centocelle",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di I VIP del quartiere (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "dom 10/1",
+    "data": "2027-01-10",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   }
+  ],
+  "montesacro": [
+   {
+    "giorno": "mar 15/12",
+    "data": "2026-12-15",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 16/12",
+    "data": "2026-12-16",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-montesacro-01",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ adesso? I platani di Prati Fiscali",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 17/12",
+    "data": "2026-12-17",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": {
+     "id": "scritto-qui-montesacro-05-il-piacere",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui montesacro 05 il piacere",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "riserva al posto di Il weekend (scorta approvata)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "ven 18/12",
+    "data": "2026-12-18",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 19/12",
+    "data": "2026-12-19",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "già nel pacco (i post dell'11/12)",
+    "chiusa": true
+   },
+   {
+    "giorno": "dom 20/12",
+    "data": "2026-12-20",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-montesacro-piazza-sempione",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui montesacro piazza sempione",
+     "formato": "reel",
+     "livello": "confermato",
+     "stato_reel": "confermato",
+     "nota": "scorta approvata"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "lun 21/12",
+    "data": "2026-12-21",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 22/12",
+    "data": "2026-12-22",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mer 23/12",
+    "data": "2026-12-23",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-montesacro-03",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ l'aria? Il tornado di Conca d'Oro",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 24/12",
+    "data": "2026-12-24",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 25/12",
+    "data": "2026-12-25",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 26/12",
+    "data": "2026-12-26",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 27/12",
+    "data": "2026-12-27",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 28/12",
+    "data": "2026-12-28",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 29/12",
+    "data": "2026-12-29",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 30/12",
+    "data": "2026-12-30",
+    "formato": "reel",
+    "rubrica_giorno": "Perché…?",
+    "slot": {
+     "id": "perche-montesacro-02",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "PERCHÉ senza tram? Il Viadotto dei Presidenti",
+     "formato": "reel",
+     "livello": "da approvare",
+     "stato_reel": "da approvare",
+     "nota": "file da caricare (zip della chat di «Perché…?»)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "gio 31/12",
+    "data": "2026-12-31",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 1/1",
+    "data": "2027-01-01",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "sab 2/1",
+    "data": "2027-01-02",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 3/1",
+    "data": "2027-01-03",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 4/1",
+    "data": "2027-01-04",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 5/1",
+    "data": "2027-01-05",
+    "formato": "reel",
+    "rubrica_giorno": "scorta (niente calcio)",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mer 6/1",
+    "data": "2027-01-06",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 7/1",
+    "data": "2027-01-07",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 8/1",
+    "data": "2027-01-08",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "sab 9/1",
+    "data": "2027-01-09",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 10/1",
+    "data": "2027-01-10",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   }
+  ]
+ },
+ "rapporto": {
+  "prati": {
+   "avanzo": []
+  },
+  "ostia": {
+   "avanzo": []
+  },
+  "monteverde": {
+   "avanzo": []
+  },
+  "garbatella": {
+   "avanzo": []
+  },
+  "centocelle": {
+   "avanzo": []
+  },
+  "montesacro": {
+   "avanzo": []
+  }
+ }
+}

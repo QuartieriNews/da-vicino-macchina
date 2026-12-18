@@ -1,0 +1,156 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.3,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Corso Trieste, l'iceo Giulio Cesare, qui ha studiato il linguista che ha fatto un calcolo sorprendente. Nel 1861, quando nasce l'Italia, quanti parlano davvero italiano. Due persone è mezzo su cento, 630.000 su 25 milioni di abitanti. È tullio de Mauro, lo scrive nel 1963 nella storia linguistica dell'Italia Uita. Poi insegna l'inguistica alla sapienza e per anni spiega la lingua alla radio e in televisione. Dirige il grande edizionario italiano del luceo e nel 2000 diventa un ministro dell'istruzione. Muore nel 2017, 3 anni prima, per gli 80 anni del suo liceo, era tra gli ex studenti raccontati nel documentario Giulio Cesare, compagni di scuola. Voi, che ricordo avete del Giulio Cesare.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 7.9,
+    "t": "Corso Trieste, l'iceo Giulio Cesare, qui ha studiato il linguista che ha fatto un calcolo sorprendente."
+   },
+   {
+    "da": 7.9,
+    "a": 14.4,
+    "t": "Nel 1861, quando nasce l'Italia, quanti parlano davvero italiano."
+   },
+   {
+    "da": 14.4,
+    "a": 21.4,
+    "t": "Due persone è mezzo su cento, 630.000 su 25 milioni di abitanti."
+   },
+   {
+    "da": 21.4,
+    "a": 27.9,
+    "t": "È tullio de Mauro, lo scrive nel 1963 nella storia linguistica dell'Italia Uita."
+   },
+   {
+    "da": 28.4,
+    "a": 34.4,
+    "t": "Poi insegna l'inguistica alla sapienza e per anni spiega la lingua alla radio e in televisione."
+   },
+   {
+    "da": 34.4,
+    "a": 41.4,
+    "t": "Dirige il grande edizionario italiano del luceo e nel 2000 diventa un ministro dell'istruzione."
+   },
+   {
+    "da": 41.4,
+    "a": 46.4,
+    "t": "Muore nel 2017, 3 anni prima, per gli 80 anni del suo liceo,"
+   },
+   {
+    "da": 46.4,
+    "a": 52.4,
+    "t": "era tra gli ex studenti raccontati nel documentario Giulio Cesare, compagni di scuola."
+   },
+   {
+    "da": 52.4,
+    "a": 55.4,
+    "t": "Voi, che ricordo avete del Giulio Cesare."
+   }
+  ],
+  "fine_voce_s": 55.4,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 1.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.399999618530273,
+    36.20000076293945,
+    23.5
+   ],
+   [
+    20.899999618530273,
+    18.100000381469727,
+    24.799999237060547
+   ],
+   [
+    21.0,
+    20.100000381469727,
+    25.700000762939453
+   ],
+   [
+    35.0,
+    38.29999923706055,
+    32.0
+   ],
+   [
+    5.400000095367432,
+    11.600000381469727,
+    11.899999618530273
+   ],
+   [
+    5.199999809265137,
+    20.100000381469727,
+    9.300000190734863
+   ],
+   [
+    20.0,
+    14.0,
+    11.199999809265137
+   ],
+   [
+    8.199999809265137,
+    14.399999618530273,
+    8.199999809265137
+   ],
+   [
+    13.399999618530273,
+    16.399999618530273,
+    19.600000381469727
+   ],
+   [
+    7.800000190734863,
+    21.5,
+    10.5
+   ],
+   [
+    5.199999809265137,
+    20.399999618530273,
+    10.399999618530273
+   ],
+   [
+    37.5,
+    33.900001525878906,
+    30.100000381469727
+   ],
+   [
+    8.100000381469727,
+    18.0,
+    12.0
+   ],
+   [
+    8.5,
+    18.200000762939453,
+    11.800000190734863
+   ],
+   [
+    8.199999809265137,
+    18.100000381469727,
+    12.300000190734863
+   ],
+   [
+    13.699999809265137,
+    28.5,
+    7.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Corso Trieste, l'iceo Giulio Cesare, qui ha studiato il linguista che ha fatto u…»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "vip-trieste-tullio-de-mauro"
+}

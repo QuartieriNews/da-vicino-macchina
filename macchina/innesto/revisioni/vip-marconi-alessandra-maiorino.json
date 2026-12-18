@@ -1,0 +1,85 @@
+{
+ "id": "vip-marconi-alessandra-maiorino",
+ "rubrica": "vip-del-quartiere",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/marconi/vip-marconi-alessandra-maiorino.mp4",
+ "titolo": "vip marconi alessandra maiorino",
+ "contenuto": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale: non trattare politici in carica (è attualmente senatrice della Repubblica)",
+   "Il legame con la Magliana è generico e manca un luogo preciso (una via, una scuola, una piazza)",
+   "Manca completamente la domanda finale che invita a rispondere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente il soggetto: le regole vietano esplicitamente di trattare politici in carica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un luogo preciso della zona (via, piazza, scuola frequentata) e una domanda finale",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il soggetto è una senatrice attualmente in carica (rieletta nel 2022), violando la regola assoluta che vieta politici in carica"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1087,
+   "token_out": 276,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché nei primi 2 secondi non si nomina né si riconosce il «quartiere Marconi» (si parla solo di Magliana).",
+   "Tolto 1 punto perché manca completamente la domanda o l'aggancio interattivo finale previsto dalla rubrica.",
+   "Tolto mezzo punto per i numerosi cartelli di solo testo (a 12 s, 18 s e 36 s) al posto di immagini o video di luoghi ed eventi reali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s integrare «quartiere Marconi» nella frase e nella scritta iniziale, collegando chiaramente la citazione al quartiere secondo la regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 45 s aggiungere la domanda finale detta e scritta rivolta al pubblico come richiesto dalla struttura",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 12 s, 18 s e 36 s sostituire i cartelli di solo testo con immagini pertinenti (la sede universitaria di Roma Tre, foto di progetti educativi o del parlamento)",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il reel parla interamente della Magliana presentandolo nell'account del quartiere Marconi senza spiegare la contiguità o il legame territoriale tra i due quartieri."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5659,
+   "token_out": 417,
+   "usd": 0.00581,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il soggetto è una senatrice attualmente in carica (rieletta nel 2022), violando la regola assoluta che vieta politici in carica"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:32"
+}

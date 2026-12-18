@@ -1,0 +1,191 @@
+{
+ "durata_s": 43.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Non te verde nuovo, una sera. Tomaso scende dal 13 con sua madre. Da ventrare al furlaniini, dicono che è malato di tubercolosi. Lui è sicuro di non avere niente. Davanti un cancello sbarrato e infondo un palazzo ne pieno di colonne, grande come un teatro. Corridò i scali uffici. Poi deve salutare la madre. Lei lo abbraccia forte e se ne va in fretta, sbagliando strada per non far si vedere piangere. Questa storia è in un libro, una vita violenta di Pier Paolo Pasolini. E tu, ammonte verde, chi ti è stato vicino nei giorni difficili.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.0,
+    "t": "Non te verde nuovo, una sera."
+   },
+   {
+    "da": 3.0,
+    "a": 6.0,
+    "t": "Tomaso scende dal 13 con sua madre."
+   },
+   {
+    "da": 6.0,
+    "a": 8.0,
+    "t": "Da ventrare al furlaniini,"
+   },
+   {
+    "da": 8.0,
+    "a": 10.3,
+    "t": "dicono che è malato di tubercolosi."
+   },
+   {
+    "da": 10.3,
+    "a": 12.9,
+    "t": "Lui è sicuro di non avere niente."
+   },
+   {
+    "da": 12.9,
+    "a": 15.4,
+    "t": "Davanti un cancello sbarrato"
+   },
+   {
+    "da": 15.4,
+    "a": 18.2,
+    "t": "e infondo un palazzo ne pieno di colonne,"
+   },
+   {
+    "da": 18.2,
+    "a": 20.1,
+    "t": "grande come un teatro."
+   },
+   {
+    "da": 20.1,
+    "a": 23.0,
+    "t": "Corridò i scali uffici."
+   },
+   {
+    "da": 23.0,
+    "a": 25.3,
+    "t": "Poi deve salutare la madre."
+   },
+   {
+    "da": 25.3,
+    "a": 28.8,
+    "t": "Lei lo abbraccia forte e se ne va in fretta,"
+   },
+   {
+    "da": 28.8,
+    "a": 32.4,
+    "t": "sbagliando strada per non far si vedere piangere."
+   },
+   {
+    "da": 32.4,
+    "a": 34.7,
+    "t": "Questa storia è in un libro,"
+   },
+   {
+    "da": 34.7,
+    "a": 37.8,
+    "t": "una vita violenta di Pier Paolo Pasolini."
+   },
+   {
+    "da": 37.8,
+    "a": 39.6,
+    "t": "E tu, ammonte verde,"
+   },
+   {
+    "da": 39.6,
+    "a": 42.6,
+    "t": "chi ti è stato vicino nei giorni difficili."
+   }
+  ],
+  "fine_voce_s": 42.6,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 0.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.600000381469727,
+    44.0,
+    23.399999618530273
+   ],
+   [
+    7.5,
+    36.599998474121094,
+    13.0
+   ],
+   [
+    7.400000095367432,
+    34.20000076293945,
+    12.300000190734863
+   ],
+   [
+    24.0,
+    37.70000076293945,
+    20.899999618530273
+   ],
+   [
+    24.5,
+    34.20000076293945,
+    22.100000381469727
+   ],
+   [
+    3.5,
+    25.899999618530273,
+    16.700000762939453
+   ],
+   [
+    3.5,
+    30.600000381469727,
+    16.700000762939453
+   ],
+   [
+    16.0,
+    20.5,
+    6.099999904632568
+   ],
+   [
+    15.800000190734863,
+    23.600000381469727,
+    6.300000190734863
+   ],
+   [
+    5.300000190734863,
+    12.899999618530273,
+    4.099999904632568
+   ],
+   [
+    5.400000095367432,
+    14.399999618530273,
+    3.9000000953674316
+   ],
+   [
+    7.5,
+    30.899999618530273,
+    10.300000190734863
+   ],
+   [
+    5.800000190734863,
+    29.799999237060547,
+    14.800000190734863
+   ],
+   [
+    5.900000095367432,
+    27.100000381469727,
+    14.699999809265137
+   ],
+   [
+    14.800000190734863,
+    28.299999237060547,
+    12.699999809265137
+   ],
+   [
+    14.800000190734863,
+    28.299999237060547,
+    12.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-monteverde-04-il-forlanini"
+}

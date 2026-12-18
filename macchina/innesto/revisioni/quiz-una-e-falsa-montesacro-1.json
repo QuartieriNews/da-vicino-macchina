@@ -1,0 +1,69 @@
+{
+ "id": "quiz-una-e-falsa-montesacro-1",
+ "rubrica": "una-e-falsa",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-una-e-falsa-montesacro-1.mp4",
+ "titolo": "Nata come città giardino · La plebe sul Monte Sacro · Ponte Nomentano, opera di Napoleone",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "I due fatti veri (Città Giardino e la secessione della plebe) sono nozioni base risapute da chiunque viva a Montesacro.",
+   "La bugia su Napoleone che costruisce Ponte Nomentano è palesemente falsa e non richiede alcuna conoscenza del quartiere per essere smascherata.",
+   "Manca del tutto la ricompensa finale: la spiegazione è minima e non regala curiosità inedite."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia di Napoleone con un'affermazione verosimile e legata alla storia del ponte (ad esempio legata all'incontro tra Carlo Magno e Leone III o ai restauri ottocenteschi).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire i fatti veri con aneddoti più specifici e meno scontati su Città Giardino o sul Monte Sacro (es. la pianta a forma di fiore, Menenio Agrippa e l'apologo, la fontana dell'Acqua Sacra).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1107,
+   "token_out": 339,
+   "usd": 0.0021,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Tolto 1 punto per la metà inferiore dello schermo spesso poco valorizzata o vuota.",
+   "Formato coerente e buon ritmo complessivo tra le varie sezioni."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aumentare le dimensioni o riposizionare le schede per riempire meglio la parte bassa dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5539,
+   "token_out": 173,
+   "usd": 0.0048,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:43"
+}

@@ -1,0 +1,158 @@
+{
+ "durata_s": 60.02,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Accento Selle c'è una via che costeggera il primo aeroporto d'Italia, è via di Centocelle, ma chi è passato di qui? Uno degli uomini che hanno inventato la aereo, il 15 April 1909 su questi prati Wilbur Wright comincia le sue dimostrazioni con il Flyer, il primo ve Livolo a motore più pesante dell'aria che abbia mai volato. Con lui ci sono folle di personaggi importanti venuti a vedere. Wright, qui insegnà volare al primo pilota italiano, l'ufficale di Marina Mario Calderara è la prima scuola di Volo d'Italia. Il 24 April, Accento Selle, si girà anche un film su di lui e sulla sua macchina volante. Il campo diventa il primo aeroporto italiano nel 1920 da cui parte il ride Roma Tokyo. Oggi al posto delle piste c'è il parco archeologico di Centocelle e tu, se da quel pudissive gullare, dove andristi?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Accento Selle c'è una via che costeggera il primo aeroporto d'Italia, è via di Centocelle,"
+   },
+   {
+    "da": 7.0,
+    "a": 14.9,
+    "t": "ma chi è passato di qui? Uno degli uomini che hanno inventato la aereo, il 15 April 1909 su questi"
+   },
+   {
+    "da": 14.9,
+    "a": 21.4,
+    "t": "prati Wilbur Wright comincia le sue dimostrazioni con il Flyer, il primo ve Livolo a motore più"
+   },
+   {
+    "da": 21.4,
+    "a": 26.8,
+    "t": "pesante dell'aria che abbia mai volato. Con lui ci sono folle di personaggi importanti venuti"
+   },
+   {
+    "da": 26.8,
+    "a": 32.7,
+    "t": "a vedere. Wright, qui insegnà volare al primo pilota italiano, l'ufficale di Marina Mario"
+   },
+   {
+    "da": 32.7,
+    "a": 39.6,
+    "t": "Calderara è la prima scuola di Volo d'Italia. Il 24 April, Accento Selle, si girà anche un"
+   },
+   {
+    "da": 39.6,
+    "a": 45.3,
+    "t": "film su di lui e sulla sua macchina volante. Il campo diventa il primo aeroporto italiano"
+   },
+   {
+    "da": 45.3,
+    "a": 52.0,
+    "t": "nel 1920 da cui parte il ride Roma Tokyo. Oggi al posto delle piste c'è il parco archeologico"
+   },
+   {
+    "da": 52.0,
+    "a": 56.9,
+    "t": "di Centocelle e tu, se da quel pudissive gullare, dove andristi?"
+   }
+  ],
+  "fine_voce_s": 56.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    12.600000381469727,
+    18.299999237060547,
+    10.199999809265137
+   ],
+   [
+    16.5,
+    19.200000762939453,
+    15.699999809265137
+   ],
+   [
+    16.299999237060547,
+    15.699999809265137,
+    15.899999618530273
+   ],
+   [
+    13.5,
+    13.0,
+    16.899999618530273
+   ],
+   [
+    20.200000762939453,
+    23.600000381469727,
+    19.600000381469727
+   ],
+   [
+    16.700000762939453,
+    25.5,
+    9.800000190734863
+   ],
+   [
+    15.699999809265137,
+    15.800000190734863,
+    17.200000762939453
+   ],
+   [
+    5.0,
+    9.300000190734863,
+    14.899999618530273
+   ],
+   [
+    4.099999904632568,
+    14.5,
+    9.100000381469727
+   ],
+   [
+    21.399999618530273,
+    18.5,
+    16.5
+   ],
+   [
+    5.0,
+    8.100000381469727,
+    8.399999618530273
+   ],
+   [
+    4.400000095367432,
+    19.200000762939453,
+    13.899999618530273
+   ],
+   [
+    13.199999809265137,
+    13.300000190734863,
+    16.200000762939453
+   ],
+   [
+    7.0,
+    12.0,
+    16.5
+   ],
+   [
+    11.399999618530273,
+    24.899999618530273,
+    6.699999809265137
+   ],
+   [
+    13.399999618530273,
+    26.600000381469727,
+    14.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-centocelle-5"
+}

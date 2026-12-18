@@ -1,0 +1,56 @@
+{
+ "id": "dipinto-qui-centocelle-chiesa-dio-padre-misericordioso",
+ "rubrica": "dipinto-qui",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-centocelle-chiesa-dio-padre-misericordioso.mp4",
+ "titolo": "dipinto qui centocelle chiesa dio padre misericordioso",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La Chiesa di Dio Padre Misericordioso (le Vele di Meier a Tor Tre Teste) è un simbolo iconico e riconoscibilissimo dell'area coperta dalla pagina",
+   "L'architettura moderna a vele bianche si presta molto bene a una reinterpretazione pittorica",
+   "Mancano dettagli sul pittore scelto e sul testo del cartellino finale per valutarne a pieno la corrispondenza artistica"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare a schermo e nel cartellino finale che l'opera si trova a Tor Tre Teste (quartiere compreso nel territorio di Centocelle da vicino)",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 855,
+   "token_out": 232,
+   "usd": 0.00151,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura e tempistiche perfette rispetto al format della rubrica.",
+   "Composizione a strati di carta/decoupage in perfetto stile Matisse molto riuscita (+0,5).",
+   "Nessun difetto rilevato: cartellino chiaro e confronto finale preciso."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 135,
+   "usd": 0.00278,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:21"
+}

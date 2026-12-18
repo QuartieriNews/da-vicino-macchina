@@ -1,0 +1,71 @@
+{
+ "id": "quiz-quizzone-prati-4",
+ "rubrica": "il-quizzone",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-quizzone-prati-4.mp4",
+ "titolo": "quiz quizzone prati 4",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il concerto dei Beatles al Teatro Adriano nel 1965 è un fatto storico vero e iconico legato a piazza Cavour.",
+   "La domanda è fin troppo facile e celebre per chiunque mastichi un minimo di musica o storia romana.",
+   "La spiegazione non aggiunge aneddoti inediti su quell'evento a Prati, limitandosi a dire che l'Adriano ospitava spettacoli dal vivo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchisci la spiegazione post-risposta con un dettaglio locale vivido dell'evento (es. i fan arrampicati sui lampioni di piazza Cavour o l'afa record in sala).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1185,
+   "token_out": 236,
+   "usd": 0.00177,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: a 00:00 la prima scritta e la prima parola dicono solo 'Prati' anziché 'quartiere Prati', violando la regola dei nomi dell'account.",
+   "Togli 1 punto per difetto grave: la prima domanda arriva solo a 00:16 (dopo i 12 secondi previsti), a causa di sigla e ruota troppo lunghe.",
+   "Aggiungi 0.5 punti per l'ottima animazione della ruota e lo stile televisivo d'epoca coerente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 dire e scrivere 'Quartiere Prati' invece del solo nome 'Prati', come richiesto dalla regola dei nomi per questo account",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 00:06 e 00:16 accorciare la sigla del Quizzone e il giro della ruota per far comparire la prima domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6436,
+   "token_out": 348,
+   "usd": 0.00613,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati, 1965, una domanda per chi passa da Piazza Cavura. E' ecco a voi il cui so…»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati, 1965, una domanda per chi passa da Piazza Cavura. E' ecco a voi il cui so…»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:34"
+}

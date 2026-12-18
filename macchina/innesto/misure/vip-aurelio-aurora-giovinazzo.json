@@ -1,0 +1,161 @@
+{
+ "durata_s": 53.97,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Casa Lotti, agro romano, qui passa l'infanzia una bambina figlia di due restauratori. Aurora Giovinazzo, classe 2002. Con la sorella domiziana Girei Primispot, è 8 anni e sordi scientifici in caterina e le sue figlie. Nel 2011 è al cinema, in maturi di Paolo Genovese. E a nove anni comincia a ballare salsa, merengue e baciata. Diventa campionessa, con due titoli europei e cinque mondiali. In 2021 è la protagonista di Freaks Out, di Gabriele Maenitti. Candidatura al David di Donatello come migliora trice e un premio come migliora trice e sordiente a Venezia. No poi fersan ozzete che lascì gli due volte per nuovo limpo e per diamanti. Da Casa Lotti, al grande schermo, è passato di baciata.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 6.5,
+    "t": "Casa Lotti, agro romano, qui passa l'infanzia una bambina figlia di due restauratori."
+   },
+   {
+    "da": 6.5,
+    "a": 9.5,
+    "t": "Aurora Giovinazzo, classe 2002."
+   },
+   {
+    "da": 9.5,
+    "a": 16.5,
+    "t": "Con la sorella domiziana Girei Primispot, è 8 anni e sordi scientifici in caterina e le sue figlie."
+   },
+   {
+    "da": 16.5,
+    "a": 21.5,
+    "t": "Nel 2011 è al cinema, in maturi di Paolo Genovese."
+   },
+   {
+    "da": 21.5,
+    "a": 26.5,
+    "t": "E a nove anni comincia a ballare salsa, merengue e baciata."
+   },
+   {
+    "da": 26.5,
+    "a": 30.5,
+    "t": "Diventa campionessa, con due titoli europei e cinque mondiali."
+   },
+   {
+    "da": 30.5,
+    "a": 35.5,
+    "t": "In 2021 è la protagonista di Freaks Out, di Gabriele Maenitti."
+   },
+   {
+    "da": 35.5,
+    "a": 41.5,
+    "t": "Candidatura al David di Donatello come migliora trice e un premio come migliora trice e sordiente a Venezia."
+   },
+   {
+    "da": 41.5,
+    "a": 47.5,
+    "t": "No poi fersan ozzete che lascì gli due volte per nuovo limpo e per diamanti."
+   },
+   {
+    "da": 47.5,
+    "a": 51.5,
+    "t": "Da Casa Lotti, al grande schermo, è passato di baciata."
+   }
+  ],
+  "fine_voce_s": 51.5,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    12.600000381469727,
+    28.899999618530273,
+    15.399999618530273
+   ],
+   [
+    5.300000190734863,
+    11.0,
+    10.0
+   ],
+   [
+    25.0,
+    19.399999618530273,
+    9.5
+   ],
+   [
+    5.599999904632568,
+    12.699999809265137,
+    8.699999809265137
+   ],
+   [
+    5.599999904632568,
+    19.299999237060547,
+    7.800000190734863
+   ],
+   [
+    4.300000190734863,
+    7.699999809265137,
+    8.800000190734863
+   ],
+   [
+    4.199999809265137,
+    17.200000762939453,
+    7.400000095367432
+   ],
+   [
+    5.0,
+    20.600000381469727,
+    9.199999809265137
+   ],
+   [
+    8.0,
+    15.199999809265137,
+    2.9000000953674316
+   ],
+   [
+    3.799999952316284,
+    14.699999809265137,
+    8.600000381469727
+   ],
+   [
+    4.099999904632568,
+    24.5,
+    12.5
+   ],
+   [
+    4.199999809265137,
+    35.900001525878906,
+    6.800000190734863
+   ],
+   [
+    7.199999809265137,
+    15.100000381469727,
+    24.5
+   ],
+   [
+    5.599999904632568,
+    22.600000381469727,
+    10.699999809265137
+   ],
+   [
+    23.399999618530273,
+    36.0,
+    28.100000381469727
+   ],
+   [
+    15.300000190734863,
+    23.799999237060547,
+    10.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-aurelio-aurora-giovinazzo"
+}

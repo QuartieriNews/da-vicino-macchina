@@ -1,0 +1,56 @@
+{
+ "id": "chi-era-pietralata-3",
+ "rubrica": "chi-era",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-04-pietralata/Chi era - Pietralata 3 - Via di Rebibbia.mp4",
+ "titolo": "Pietralata 3 - Via di Rebibbia",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Il legame con il toponimo locale (la tenuta del cardinale Scipione Rebibba a Ponte Mammolo/Rebibbia) è forte e chiarissimo.",
+   "L'aneddoto della genealogia episcopale (oltre il 95-98% dei vescovi cattolici moderni risale a lui) è una sorpresa incredibile e poco nota.",
+   "La chiusura e l'interazione finale risultano un po' confuse e troncate nella trascrizione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riscrivere chiaramente la frase e la domanda finale invitando a interagire (es. 'Tu sapevi perché Rebibbia si chiama così? Scrivilo nei commenti').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1034,
+   "token_out": 248,
+   "usd": 0.00171,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, gancio forte e ritmo narrativo ben calibrato.",
+   "Tutti i criteri della rubrica sono rispettati: mappa, targa, cartellini informativi e chiusura con domanda.",
+   "Nessun difetto grave o lieve riscontrato."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6443,
+   "token_out": 134,
+   "usd": 0.00533,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:06"
+}

@@ -1,0 +1,143 @@
+{
+ "durata_s": 41.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -0.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Torre Maura via delle all'odole, lei ha 26 anni e fa la bidella in una scuola di borgata. Una mattina di settembre, sotto un diluvio, arriva un ragazzo fradiscio. Lei lo crede uno studenti in ritardo e gli asciuga gli occhiali, ma è il nuovo professore di lettere. Da quel giorno lei cominciavole ribene per quasi 40 anni. Può bastare un saluto ogni mattina. Questa storia è in un libro, tanto poco, di Marco Lodoli. E tu, a Torre Maura, quale insegnante ti è rimasto nel cuore?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.0,
+    "t": "Torre Maura via delle all'odole, lei ha 26 anni e fa la bidella in una scuola di"
+   },
+   {
+    "da": 7.0,
+    "a": 14.1,
+    "t": "borgata. Una mattina di settembre, sotto un diluvio, arriva un ragazzo fradiscio."
+   },
+   {
+    "da": 14.1,
+    "a": 19.1,
+    "t": "Lei lo crede uno studenti in ritardo e gli asciuga gli occhiali, ma è il nuovo"
+   },
+   {
+    "da": 19.1,
+    "a": 27.4,
+    "t": "professore di lettere. Da quel giorno lei cominciavole ribene per quasi 40 anni."
+   },
+   {
+    "da": 27.4,
+    "a": 34.2,
+    "t": "Può bastare un saluto ogni mattina. Questa storia è in un libro, tanto poco, di"
+   },
+   {
+    "da": 34.2,
+    "a": 39.8,
+    "t": "Marco Lodoli. E tu, a Torre Maura, quale insegnante ti è rimasto nel cuore?"
+   }
+  ],
+  "fine_voce_s": 39.8,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.0,
+    21.200000762939453,
+    11.600000381469727
+   ],
+   [
+    4.900000095367432,
+    20.799999237060547,
+    5.300000190734863
+   ],
+   [
+    8.100000381469727,
+    18.5,
+    12.600000381469727
+   ],
+   [
+    11.0,
+    22.200000762939453,
+    18.600000381469727
+   ],
+   [
+    11.0,
+    22.100000381469727,
+    18.899999618530273
+   ],
+   [
+    10.300000190734863,
+    21.600000381469727,
+    11.199999809265137
+   ],
+   [
+    10.600000381469727,
+    23.700000762939453,
+    11.600000381469727
+   ],
+   [
+    7.300000190734863,
+    44.79999923706055,
+    22.100000381469727
+   ],
+   [
+    7.800000190734863,
+    41.900001525878906,
+    22.799999237060547
+   ],
+   [
+    7.900000095367432,
+    28.399999618530273,
+    14.899999618530273
+   ],
+   [
+    9.800000190734863,
+    31.5,
+    5.800000190734863
+   ],
+   [
+    10.0,
+    39.0,
+    5.800000190734863
+   ],
+   [
+    11.800000190734863,
+    26.600000381469727,
+    15.899999618530273
+   ],
+   [
+    11.899999618530273,
+    22.100000381469727,
+    15.399999618530273
+   ],
+   [
+    15.899999618530273,
+    30.399999618530273,
+    11.300000190734863
+   ],
+   [
+    15.899999618530273,
+    30.5,
+    11.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio -0.9 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-torre-angela-02-tanto-poco"
+}

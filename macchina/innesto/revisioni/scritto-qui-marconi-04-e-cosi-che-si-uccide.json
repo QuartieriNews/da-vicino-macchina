@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-marconi-04-e-cosi-che-si-uccide",
+ "rubrica": "scritto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A3/a/scritto-qui-marconi-04-e-cosi-che-si-uccide-1080p.mp4",
+ "titolo": "scritto qui marconi 04 e cosi che si uccide",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I luoghi (ex Mira Lanza, via Stradivari, Ponte di Ferro) sono precisi e iconici per chi vive a Marconi.",
+   "L'episodio crea subito suspense e invoglia a scoprire la trama del romanzo di Zilahy.",
+   "La domanda finale sulla Mira Lanza stimola bene i ricordi e la conversazione degli abitanti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare meglio che l'ex Mira Lanza si trova proprio a ridosso del Tevere nel quartiere, collegando di più il personaggio alla quotidianità della zona prima che attraversi il ponte verso l'Ostiense.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1006,
+   "token_out": 229,
+   "usd": 0.00161,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Parto da 8. Tolgo 1 punto (difetto grave) perché nei primi 2 secondi non si dice né scrive «quartiere Marconi» (nella card compare solo «viale Marconi» e la voce dice solo «Lungotevere»).",
+   "La narrazione e le immagini del quartiere sono molto suggestive e perfettamente a tempo con la storia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la card d'apertura o l'audio inserendo esplicitamente «quartiere Marconi» come da regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4867,
+   "token_out": 214,
+   "usd": 0.00445,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:08"
+}

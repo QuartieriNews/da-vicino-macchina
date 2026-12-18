@@ -1,0 +1,151 @@
+{
+ "durata_s": 58.56,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Torre Angela c'è un viale per un'artista che invece di decorare palazzi apri scuole per i contadini. È viale duillo Campbellotti. Ma chiera. Duillo Campbellotti nasce a Roma nel 1876. Di sedira sono un'autodidatt, disegna mobili, vetrate, manifesti, scene per il teatro. In nei suoi lavori torna sempre la stessa cosa, la spiga di grano. Perché la sua passione è la campagna. La gromano come si chiamava questa zona prima delle case. Nel 1905, con la scrittrice simbilla l'eramo, jovanvicina e altri amici, apri le prime scuole per i contadini, ai margini delle palodi dell'azio. In 1911 porta una grande mostra di Roma il lavoro di quelle scuole. Oggi subi alle Campbellotti c'è una chiesa di Torre Angela. E tu, che cosa c'impari nel tuo quartiere?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "A Torre Angela c'è un viale per un'artista che invece di decorare palazzi apri scuole per i contadini."
+   },
+   {
+    "da": 7.0,
+    "a": 11.0,
+    "t": "È viale duillo Campbellotti. Ma chiera."
+   },
+   {
+    "da": 11.0,
+    "a": 22.0,
+    "t": "Duillo Campbellotti nasce a Roma nel 1876. Di sedira sono un'autodidatt, disegna mobili, vetrate, manifesti, scene per il teatro."
+   },
+   {
+    "da": 22.0,
+    "a": 27.0,
+    "t": "In nei suoi lavori torna sempre la stessa cosa, la spiga di grano."
+   },
+   {
+    "da": 27.0,
+    "a": 33.0,
+    "t": "Perché la sua passione è la campagna. La gromano come si chiamava questa zona prima delle case."
+   },
+   {
+    "da": 33.0,
+    "a": 43.0,
+    "t": "Nel 1905, con la scrittrice simbilla l'eramo, jovanvicina e altri amici, apri le prime scuole per i contadini, ai margini delle palodi dell'azio."
+   },
+   {
+    "da": 43.0,
+    "a": 49.0,
+    "t": "In 1911 porta una grande mostra di Roma il lavoro di quelle scuole."
+   },
+   {
+    "da": 49.0,
+    "a": 56.0,
+    "t": "Oggi subi alle Campbellotti c'è una chiesa di Torre Angela. E tu, che cosa c'impari nel tuo quartiere?"
+   }
+  ],
+  "fine_voce_s": 56.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.799999237060547,
+    23.700000762939453,
+    4.300000190734863
+   ],
+   [
+    27.399999618530273,
+    24.299999237060547,
+    4.400000095367432
+   ],
+   [
+    17.299999237060547,
+    31.100000381469727,
+    11.800000190734863
+   ],
+   [
+    20.100000381469727,
+    21.200000762939453,
+    21.5
+   ],
+   [
+    15.399999618530273,
+    16.799999237060547,
+    12.600000381469727
+   ],
+   [
+    10.600000381469727,
+    19.100000381469727,
+    17.399999618530273
+   ],
+   [
+    16.100000381469727,
+    25.399999618530273,
+    13.199999809265137
+   ],
+   [
+    16.5,
+    17.600000381469727,
+    13.899999618530273
+   ],
+   [
+    17.899999618530273,
+    20.700000762939453,
+    15.5
+   ],
+   [
+    17.5,
+    19.899999618530273,
+    18.899999618530273
+   ],
+   [
+    26.799999237060547,
+    34.900001525878906,
+    18.700000762939453
+   ],
+   [
+    14.199999809265137,
+    20.799999237060547,
+    16.0
+   ],
+   [
+    21.299999237060547,
+    21.100000381469727,
+    23.200000762939453
+   ],
+   [
+    13.199999809265137,
+    13.600000381469727,
+    17.899999618530273
+   ],
+   [
+    15.399999618530273,
+    24.799999237060547,
+    4.900000095367432
+   ],
+   [
+    18.600000381469727,
+    31.100000381469727,
+    20.299999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torre-angela-4"
+}

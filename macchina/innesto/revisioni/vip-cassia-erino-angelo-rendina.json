@@ -1,0 +1,74 @@
+{
+ "id": "vip-cassia-erino-angelo-rendina",
+ "rubrica": "vip-del-quartiere",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/cassia/vip-cassia-erino-angelo-rendina.mp4",
+ "titolo": "vip cassia erino angelo rendina",
+ "contenuto": {
+  "voto": 4.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale della rubrica: aver solo lavorato nel quartiere (all'ospedale Sant'Andrea) non basta.",
+   "Non c'è traccia di vita vissuta, casa o crescita nel quartiere Cassia/Grottarossa.",
+   "Manca del tutto la domanda finale che invita all'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare soggetto: la rubrica VIP richiede che il personaggio sia nato, cresciuto o abbia vissuto nel quartiere, mentre il professor Rendina ci ha solo lavorato.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale aperta che inviti chi guarda a commentare.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1111,
+   "token_out": 257,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi non viene nominato il 'quartiere Cassia' a voce né a schermo (regola dei nomi violata).",
+   "Togli 1 punto: abuso di cartelli grafici/testuali (0-6s, 19-21s, 27-43s) al posto dei luoghi reali e foto del chirurgo/ospedale.",
+   "Il ritmo è buono e la chiusura rispetta i tempi, ma mancano i luoghi visivi della storia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 citare esplicitamente 'quartiere Cassia' nella prima scritta e nella voce iniziale come da regola dei nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 00:00 e 00:06 e tra 00:27 e 00:43 sostituire i cartelli blu e le icone grafiche con immagini reali dell'ospedale Sant'Andrea, delle sale operatorie o della persona.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5748,
+   "token_out": 344,
+   "usd": 0.0056,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "picco audio -0.6 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:20"
+}

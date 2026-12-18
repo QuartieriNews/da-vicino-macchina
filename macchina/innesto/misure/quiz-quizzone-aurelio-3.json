@@ -1,0 +1,203 @@
+{
+ "durata_s": 57.47,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 8,
+ "voce": {
+  "testo": "Aurelio 1881, una domanda per chi passa da via di Bocea. E' ecqua voi il qui-zone di Aurelio! Gira la ruota! Tema di oggi, come era? 1881, finisce la costruzione del forte Bocea, uno dei 15 forti attorno a Roma. Fino al 2005 ha avuto un uso speciale. Quale? Carcere militare? O spedale militare? O scuola di cavalleria? Cinque secondi? Carcere militare? È stato un carcere giudiziario militare fino al 2005. Nel 2013 si è deciso di trasformarlo in un parco per la cultura. Radobi? Nel medioevo, a Bocea, c'era già un castello. Che fine fece? Rispondine i commenti?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.4,
+    "t": "Aurelio 1881, una domanda per chi passa da via di Bocea."
+   },
+   {
+    "da": 5.4,
+    "a": 9.0,
+    "t": "E' ecqua voi il qui-zone di Aurelio!"
+   },
+   {
+    "da": 9.0,
+    "a": 10.2,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 10.2,
+    "a": 14.6,
+    "t": "Tema di oggi, come era?"
+   },
+   {
+    "da": 14.6,
+    "a": 21.4,
+    "t": "1881, finisce la costruzione del forte Bocea, uno dei 15 forti attorno a Roma."
+   },
+   {
+    "da": 21.4,
+    "a": 24.6,
+    "t": "Fino al 2005 ha avuto un uso speciale."
+   },
+   {
+    "da": 24.6,
+    "a": 25.6,
+    "t": "Quale?"
+   },
+   {
+    "da": 25.6,
+    "a": 26.6,
+    "t": "Carcere militare?"
+   },
+   {
+    "da": 26.6,
+    "a": 28.1,
+    "t": "O spedale militare?"
+   },
+   {
+    "da": 28.1,
+    "a": 30.1,
+    "t": "O scuola di cavalleria?"
+   },
+   {
+    "da": 30.1,
+    "a": 31.1,
+    "t": "Cinque secondi?"
+   },
+   {
+    "da": 31.6,
+    "a": 38.2,
+    "t": "Carcere militare?"
+   },
+   {
+    "da": 38.2,
+    "a": 42.0,
+    "t": "È stato un carcere giudiziario militare fino al 2005."
+   },
+   {
+    "da": 42.0,
+    "a": 46.5,
+    "t": "Nel 2013 si è deciso di trasformarlo in un parco per la cultura."
+   },
+   {
+    "da": 46.5,
+    "a": 47.5,
+    "t": "Radobi?"
+   },
+   {
+    "da": 47.5,
+    "a": 50.6,
+    "t": "Nel medioevo, a Bocea, c'era già un castello."
+   },
+   {
+    "da": 50.6,
+    "a": 51.6,
+    "t": "Che fine fece?"
+   },
+   {
+    "da": 51.6,
+    "a": 53.0,
+    "t": "Rispondine i commenti?"
+   }
+  ],
+  "fine_voce_s": 53.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 8.4,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.899999618530273,
+    20.600000381469727,
+    2.9000000953674316
+   ],
+   [
+    20.600000381469727,
+    32.29999923706055,
+    2.700000047683716
+   ],
+   [
+    7.0,
+    30.100000381469727,
+    3.5999999046325684
+   ],
+   [
+    11.100000381469727,
+    18.700000762939453,
+    1.100000023841858
+   ],
+   [
+    28.399999618530273,
+    8.5,
+    0.699999988079071
+   ],
+   [
+    29.299999237060547,
+    8.800000190734863,
+    0.800000011920929
+   ],
+   [
+    29.600000381469727,
+    9.0,
+    0.800000011920929
+   ],
+   [
+    29.200000762939453,
+    14.600000381469727,
+    0.699999988079071
+   ],
+   [
+    29.0,
+    28.200000762939453,
+    0.800000011920929
+   ],
+   [
+    29.700000762939453,
+    29.0,
+    6.0
+   ],
+   [
+    15.5,
+    36.099998474121094,
+    2.200000047683716
+   ],
+   [
+    15.399999618530273,
+    37.599998474121094,
+    1.5
+   ],
+   [
+    15.699999809265137,
+    36.900001525878906,
+    5.300000190734863
+   ],
+   [
+    22.399999618530273,
+    32.400001525878906,
+    2.200000047683716
+   ],
+   [
+    22.600000381469727,
+    34.79999923706055,
+    12.699999809265137
+   ],
+   [
+    11.100000381469727,
+    16.200000762939453,
+    8.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.75
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Aurelio 1881, una domanda per chi passa da via di Bocea. E' ecqua voi il qui-zon…»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-aurelio-3"
+}

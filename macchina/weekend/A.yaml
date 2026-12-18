@@ -1,0 +1,95 @@
+# Il weekend · 5-6 dicembre 2026 · eventi scelti da 060608 Turismo Roma (turismoroma.it) e RomaToday, raccolti il 23 novembre.
+# Testi riscritti, nessuna frase copiata. Dove l'orario non è pubblicato: «orari sul sito».
+weekend: {giorni: "5-6", mese: "dicembre", etichetta: "Sabato e domenica"}
+account:
+  prati:
+    - {giorno: "Sab 5 · Dom 6", ora: "orari sul sito", categoria: "Cine-concerto", titolo: "Harry Potter con l'orchestra dal vivo",
+       frase: "Sul grande schermo l'ultimo film della saga, mentre l'Orchestra Italiana del Cinema suona la colonna sonora dal vivo.",
+       luogo: "Auditorium Conciliazione", indirizzo: "Via della Conciliazione 4", icona: musica, fonte: "060608"}
+    - {giorno: "Sab 5 · Dom 6", ora: "orari sul sito", categoria: "Teatro", titolo: "«L'illusione coniugale» al Manzoni",
+       frase: "Una commedia sulla coppia con Rosita Celentano e Attilio Fontana, in scena fino al 13 dicembre.",
+       luogo: "Teatro Manzoni", indirizzo: "Via Monte Zebio 14", icona: teatro, fonte: "RomaToday"}
+  trieste-salario:
+    - {giorno: "Sab 5 · Dom 6", ora: "orari sul sito", categoria: "Teatro", titolo: "«Racconti romani» a Villa Torlonia",
+       frase: "La Roma del Novecento letta a voce alta: si parte da «Il ladro dei lumi» di Elsa Morante.",
+       luogo: "Teatro di Villa Torlonia", indirizzo: "Via Lazzaro Spallanzani 1/a", icona: libro, fonte: "060608"}
+    - {giorno: "Sab 5 · Dom 6", ora: "sab 21 · dom 17", categoria: "Commedia", titolo: "«Figlie di papà» al Teatro Parioli",
+       frase: "Cinque sorelle che non sapevano di esserlo, un'eredità e trenta giorni da passare sotto lo stesso tetto.",
+       luogo: "Teatro Parioli Costanzo", indirizzo: "Via Giosuè Borsi 20", icona: teatro, fonte: "060608"}
+    - {giorno: "Sab 5 · Dom 6", ora: "10-19", categoria: "Mostra", titolo: "Marialba Russo al MACRO",
+       frase: "Feste popolari, travestimenti e riti nelle foto degli anni Settanta di una grande fotografa italiana.",
+       luogo: "MACRO", indirizzo: "Via Nizza 138", icona: foto, fonte: "060608"}
+  pietralata:
+    - {giorno: "Dom 6", ora: "ore 19:30", categoria: "Concerto", titolo: "Modena City Ramblers al Monk",
+       frase: "Folk irlandese e canzoni di lotta: la band emiliana torna a suonare a Roma.",
+       luogo: "Monk", indirizzo: "Via Giuseppe Mirri 35", prezzo: "da 18 €", icona: musica, fonte: "RomaToday"}
+    - {giorno: "Sab 5 · Dom 6", ora: "orari sul sito", categoria: "Mostra", titolo: "«Proximity» alla Fondazione D'ARC",
+       frase: "La prima personale in Italia del pittore bosniaco Radenko Milak: Roma vista attraverso le sue tracce, fino a Cinecittà.",
+       luogo: "Fondazione D'ARC", indirizzo: "Via dei Cluniacensi 128", prezzo: "Gratis", icona: arte, fonte: "RomaToday"}
+  centocelle:
+    - {giorno: "Sab 5 · Dom 6", ora: "orari sul sito", categoria: "Musica", titolo: "Roma Ukulele Festival",
+       frase: "Due giorni tutti per l'ukulele: concerti, incontri e musica da suonare insieme.",
+       luogo: "Teatro Tor Pignattara", indirizzo: "Via Amedeo Cencelli 68", icona: musica, fonte: "RomaToday"}
+    - {giorno: "Sab 5 · Dom 6", ora: "10-20", categoria: "Mercatino", titolo: "Fra', la fiera del regalo accessibile",
+       frase: "Oltre 200 banchi di artigiani e illustratori: ogni regalo costa al massimo 50 euro.",
+       luogo: "Fusolab", indirizzo: "Viale della Bella Villa 96", prezzo: "Gratis", icona: regalo, fonte: "RomaToday"}
+    - {giorno: "Sab 5", ora: "ore 21", categoria: "Serata", titolo: "Cool Britannia al Largo",
+       frase: "Una notte britpop anni Novanta: band tributo agli Oasis, poi dj set.",
+       luogo: "Largo Venue", indirizzo: "Via Biordo Michelotti 2", icona: musica, fonte: "060608"}
+  torre-angela:
+    - {giorno: "Sab 5", ora: "orari sul sito", categoria: "Comicità", titolo: "«A noi gli occhi, por favor»",
+       frase: "Francesca Reggiani e Chiara Becchimanzi scrivono uno spettacolo davanti al pubblico: satira e risate.",
+       luogo: "Teatro Tor Bella Monaca", indirizzo: "Via Bruno Cirino 5", icona: teatro, fonte: "060608"}
+    - {giorno: "Dom 6", ora: "orari sul sito", categoria: "Per bambini", titolo: "«Qui base Antartide… rispondete!»",
+       frase: "In una base scientifica arriva un SOS: è la Terra che chiede aiuto. Dai 7 ai 12 anni.",
+       luogo: "Teatro Tor Bella Monaca", indirizzo: "Via Bruno Cirino 5", icona: bambini, fonte: "060608"}
+    - {giorno: "Dom 6", ora: "orari sul sito", categoria: "Musica", titolo: "«Quando il cinema canta»",
+       frase: "Le canzoni dei film più amati suonate dal vivo, raccontate da Corrado Tedeschi.",
+       luogo: "Teatro Tor Bella Monaca", indirizzo: "Via Bruno Cirino 5", icona: musica, fonte: "060608"}
+  garbatella:
+    - {giorno: "Sab 5 · Dom 6", ora: "sab 19:30 e 21 · dom 18 e 20", categoria: "Jazz", titolo: "Danilo Rea alla Casa del Jazz",
+       frase: "Il pianista suona ogni sera con una giovane sezione ritmica diversa, senza prove alle spalle.",
+       luogo: "Casa del Jazz", indirizzo: "Viale di Porta Ardeatina 55", icona: musica, fonte: "060608"}
+    - {giorno: "Sab 5 · Dom 6", ora: "10-19", categoria: "Mercatino", titolo: "Bazaar per Sognatori",
+       frase: "Mercatino di Natale di artigiani: ceramiche, tessuti, gioielli ed erbe, appena oltre il Tevere.",
+       luogo: "Città dell'Altra Economia", indirizzo: "Largo Dino Frisullo 1", prezzo: "Gratis", icona: regalo, fonte: "RomaToday"}
+  torrino:
+    - {giorno: "Sab 5 · Dom 6", ora: "orari sul sito", categoria: "Libri", titolo: "Più libri più liberi alla Nuvola",
+       frase: "La fiera degli editori indipendenti compie 25 anni: autori, incontri e una sezione per ragazzi.",
+       luogo: "La Nuvola", indirizzo: "Viale Asia, EUR", icona: libro, fonte: "060608"}
+    - {giorno: "Sab 5", ora: "sera", categoria: "Concerto", titolo: "Lucio Corsi al Palazzo dello Sport",
+       frase: "Il primo tour nei palazzetti per il cantautore di «Volevo essere un duro».",
+       luogo: "Palazzo dello Sport", indirizzo: "Piazzale dello Sport 1", icona: musica, fonte: "RomaToday"}
+    - {giorno: "Sab 5 · Dom 6", ora: "tutto il giorno", categoria: "Natale", titolo: "Il villaggio sul lago dell'EUR",
+       frase: "Ruota panoramica, Casa di Babbo Natale, presepe monumentale e le luminarie di viale Europa.",
+       luogo: "Laghetto dell'EUR", indirizzo: "Tra viale Oceania e viale America", icona: albero, fonte: "RomaToday"}
+  ostia:
+    - {giorno: "Sab 5 · Dom 6", ora: "ore 17", categoria: "Opera", titolo: "«A nozze con Figaro»",
+       frase: "Le nozze di Figaro di Mozart in versione ridotta: un narratore, il coro e il pianoforte.",
+       luogo: "Teatro Domma", indirizzo: "Via di Macchia Saponara 106", icona: musica, fonte: "060608"}
+    - {giorno: "Dom 6", ora: "dalle 15:30", categoria: "Teatro", titolo: "Ostia va in scena al Teatro del Lido",
+       frase: "Un pomeriggio di spettacoli nati dai laboratori con chi vive qui: i muri, il lungomare, un ballo inventato insieme.",
+       luogo: "Teatro del Lido", indirizzo: "Via delle Sirene 22", icona: teatro, fonte: "060608"}
+  monteverde:
+    - {giorno: "Sab 5", ora: "orari sul sito", categoria: "Concerto", titolo: "Omaggio a Dario Fo",
+       frase: "L'orchestra della Scuola Popolare di Musica Donna Olimpia suona le canzoni dei suoi spettacoli.",
+       luogo: "Teatro Villa Pamphilj", indirizzo: "Largo 3 Giugno 1849, 1", icona: musica, fonte: "060608"}
+    - {giorno: "Sab 5 · Dom 6", ora: "orari sul sito", categoria: "Teatro", titolo: "«The Sleeping Queen» al Vascello",
+       frase: "La Bella Addormentata rovesciata: una regina intrappolata nel suo potere cerca di risvegliarsi.",
+       luogo: "Teatro Vascello", indirizzo: "Via Giacinto Carini 78", icona: teatro, fonte: "060608"}
+    - {giorno: "Sab 5 · Dom 6", ora: "sera", categoria: "Natale", titolo: "Christmas Garden all'Orto Botanico",
+       frase: "Due chilometri di luci e suoni tra le piante, ai piedi del Gianicolo.",
+       luogo: "Orto Botanico", indirizzo: "Largo Cristina di Svezia 23/A", icona: albero, fonte: "RomaToday"}
+  cinecitta:
+    - {giorno: "Dom 6", ora: "9:30-13:30", categoria: "Passeggiata", titolo: "Da Porta Furba ai murales di Torpignattara",
+       frase: "Camminata urbana di circa 8 km, dalla metro A Porta Furba alla metro C Malatesta, con la visita guidata ai murales.",
+       luogo: "Ritrovo alla metro A Porta Furba", indirizzo: "Metro A Porta Furba-Quadraro", prezzo: "16 €", icona: arte, fonte: "Facebook",
+       link: "https://www.facebook.com/events/1785024433195832/"}
+    - {giorno: "Dom 6", ora: "ore 17", categoria: "Per bambini", titolo: "Il Pifferaio Magico al Furio Camillo",
+       frase: "La fiaba diventa un grande giocattolo in scena: teatro su nero, una marionetta che balla e un flauto dal vivo.",
+       luogo: "Teatro Furio Camillo", indirizzo: "Via Camilla 44", icona: bambini, fonte: "Facebook",
+       link: "https://www.facebook.com/events/2656880768067645/"}
+    - {giorno: "Dom 6", ora: "17:30-21:30", categoria: "Ballo", titolo: "La Milonga del Tango Bar al Quadraro",
+       frase: "La milonga della prima domenica del mese al Bar Coppi: dj e, dalle 18, tapas. Ci si può tesserare sul posto (5 €).",
+       luogo: "Bar Coppi", indirizzo: "Largo dei Quintili 16", prezzo: "10 €, solo soci", icona: musica, fonte: "Facebook",
+       link: "https://www.facebook.com/events/2380856072653214/"}

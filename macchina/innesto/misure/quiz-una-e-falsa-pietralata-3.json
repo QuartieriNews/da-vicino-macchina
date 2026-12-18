@@ -1,0 +1,154 @@
+{
+ "durata_s": 54.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -0.9,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "conosci davvero Pietralata? Una di queste tre è falsa. Uno. La principessa di Via Galla Placidia fu presa in ostaggio dai visicoti e sposo il loro re, Ataurfo. Due, Rebibbia prende il nome da un cardinale da cui dicende quasi ogni vescovo di oggi. Dre, il forte Pietralata fu costruito durante la prima guerra mondiale. Qual è falsa? Quattro secondi. Due, vero. Dre, palzo. Fu costruito tra il 1881 e il 1885. E il più grande dei 15 forti di Roma. Ci sei cascato? Scrivi uno, bolle ti sembrava falsa.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.2,
+    "t": "conosci davvero Pietralata? Una di queste tre è falsa."
+   },
+   {
+    "da": 5.2,
+    "a": 11.7,
+    "t": "Uno. La principessa di Via Galla Placidia fu presa in ostaggio dai visicoti e sposo"
+   },
+   {
+    "da": 11.7,
+    "a": 14.0,
+    "t": "il loro re, Ataurfo."
+   },
+   {
+    "da": 14.0,
+    "a": 19.9,
+    "t": "Due, Rebibbia prende il nome da un cardinale da cui dicende quasi ogni vescovo di oggi."
+   },
+   {
+    "da": 19.9,
+    "a": 27.4,
+    "t": "Dre, il forte Pietralata fu costruito durante la prima guerra mondiale. Qual è falsa?"
+   },
+   {
+    "da": 27.4,
+    "a": 38.0,
+    "t": "Quattro secondi. Due, vero. Dre, palzo."
+   },
+   {
+    "da": 38.0,
+    "a": 46.1,
+    "t": "Fu costruito tra il 1881 e il 1885. E il più grande dei 15 forti di Roma."
+   },
+   {
+    "da": 46.1,
+    "a": 51.0,
+    "t": "Ci sei cascato? Scrivi uno, bolle ti sembrava falsa."
+   }
+  ],
+  "fine_voce_s": 51.0,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.200000762939453,
+    17.200000762939453,
+    1.0
+   ],
+   [
+    16.299999237060547,
+    20.5,
+    1.0
+   ],
+   [
+    23.700000762939453,
+    36.599998474121094,
+    6.300000190734863
+   ],
+   [
+    24.299999237060547,
+    37.20000076293945,
+    6.300000190734863
+   ],
+   [
+    14.5,
+    29.700000762939453,
+    6.400000095367432
+   ],
+   [
+    15.0,
+    30.100000381469727,
+    6.400000095367432
+   ],
+   [
+    17.299999237060547,
+    29.600000381469727,
+    6.5
+   ],
+   [
+    17.5,
+    29.399999618530273,
+    6.5
+   ],
+   [
+    16.5,
+    27.399999618530273,
+    3.4000000953674316
+   ],
+   [
+    16.5,
+    27.399999618530273,
+    2.0999999046325684
+   ],
+   [
+    15.399999618530273,
+    32.099998474121094,
+    1.0
+   ],
+   [
+    21.200000762939453,
+    36.79999923706055,
+    1.0
+   ],
+   [
+    21.200000762939453,
+    36.79999923706055,
+    1.0
+   ],
+   [
+    2.700000047683716,
+    0.800000011920929,
+    1.0
+   ],
+   [
+    9.699999809265137,
+    12.199999809265137,
+    1.0
+   ],
+   [
+    12.300000190734863,
+    17.299999237060547,
+    9.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "picco audio -0.9 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-pietralata-3"
+}

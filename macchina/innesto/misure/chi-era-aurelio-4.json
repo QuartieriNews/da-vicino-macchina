@@ -1,0 +1,151 @@
+{
+ "durata_s": 61.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'Aurelio c'è la piazza di un papa che dà giovane scalò il Monte Rosa dalla Pariteste, la più alta delle Alpi. È piazza più undicesimo. Ma chi era? A chi le ratti nasce ad esione il 1857, prete e studioso, ha una passione, la montagna. Il 31 luglio 1889 tra i primi italiani raggiunge la cima del Monte Rosa dalla Paritio Oriental. Poi chi giorni dopo sale il servino, e l'anno dopo il Monte Bianco, aprendo una via nuova. Scrive per il clebalpino italiano e dice che l'alpinismo non è roba da scavizzacoli, ma questioni di prudenza e di coraggio. Nel 1922 diventa papa, e dal 1929 è il primo sovrano di un nuovo stato, la città del Vaticano, il cui confine è a due passi dall'Aurelio. Quale vettavorre stiscalare?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 8.1,
+    "t": "All'Aurelio c'è la piazza di un papa che dà giovane scalò il Monte Rosa dalla Pariteste, la più alta delle Alpi."
+   },
+   {
+    "da": 8.1,
+    "a": 12.1,
+    "t": "È piazza più undicesimo. Ma chi era?"
+   },
+   {
+    "da": 12.1,
+    "a": 21.1,
+    "t": "A chi le ratti nasce ad esione il 1857, prete e studioso, ha una passione, la montagna."
+   },
+   {
+    "da": 21.1,
+    "a": 28.1,
+    "t": "Il 31 luglio 1889 tra i primi italiani raggiunge la cima del Monte Rosa dalla Paritio Oriental."
+   },
+   {
+    "da": 29.1,
+    "a": 34.1,
+    "t": "Poi chi giorni dopo sale il servino, e l'anno dopo il Monte Bianco, aprendo una via nuova."
+   },
+   {
+    "da": 35.1,
+    "a": 43.1,
+    "t": "Scrive per il clebalpino italiano e dice che l'alpinismo non è roba da scavizzacoli, ma questioni di prudenza e di coraggio."
+   },
+   {
+    "da": 43.1,
+    "a": 52.1,
+    "t": "Nel 1922 diventa papa, e dal 1929 è il primo sovrano di un nuovo stato, la città del Vaticano,"
+   },
+   {
+    "da": 52.1,
+    "a": 58.8,
+    "t": "il cui confine è a due passi dall'Aurelio. Quale vettavorre stiscalare?"
+   }
+  ],
+  "fine_voce_s": 58.8,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.600000381469727,
+    28.799999237060547,
+    7.300000190734863
+   ],
+   [
+    15.100000381469727,
+    18.200000762939453,
+    10.5
+   ],
+   [
+    17.600000381469727,
+    27.299999237060547,
+    10.399999618530273
+   ],
+   [
+    12.100000381469727,
+    21.399999618530273,
+    18.799999237060547
+   ],
+   [
+    22.899999618530273,
+    29.299999237060547,
+    22.0
+   ],
+   [
+    20.299999237060547,
+    19.899999618530273,
+    20.5
+   ],
+   [
+    30.799999237060547,
+    47.29999923706055,
+    26.0
+   ],
+   [
+    4.099999904632568,
+    9.699999809265137,
+    17.799999237060547
+   ],
+   [
+    2.9000000953674316,
+    13.600000381469727,
+    16.0
+   ],
+   [
+    14.800000190734863,
+    21.799999237060547,
+    17.399999618530273
+   ],
+   [
+    16.0,
+    22.299999237060547,
+    15.800000190734863
+   ],
+   [
+    22.299999237060547,
+    27.600000381469727,
+    21.0
+   ],
+   [
+    21.399999618530273,
+    24.200000762939453,
+    22.600000381469727
+   ],
+   [
+    29.700000762939453,
+    44.20000076293945,
+    21.299999237060547
+   ],
+   [
+    10.699999809265137,
+    16.100000381469727,
+    17.299999237060547
+   ],
+   [
+    19.299999237060547,
+    29.799999237060547,
+    21.700000762939453
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la piazza di un papa che dà giovane scalò il Monte Rosa dalla Pa…»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-aurelio-4"
+}

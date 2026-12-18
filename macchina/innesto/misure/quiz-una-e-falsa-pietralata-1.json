@@ -1,0 +1,204 @@
+{
+ "durata_s": 48.06,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": 0.2,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "TRE cose su Pietra Lata Una mela sono inventata Uno Negli anni del fascismo qui sourcerò le casette da sette lire, chiamate così per il loro costo DUE Pietra Lata prende il nome da una grande Pietra piatta TRE È il samorante raccunta Pietra Lata nel romanzo la storia Qual è falsa? Quattro secondi DUE FALSO Viene dall'attino prata Lata Grande prata TRE VERO La vi rida pedo Scrivine i commenti il numero che aveva scelto",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 2.9,
+    "t": "TRE cose su Pietra Lata"
+   },
+   {
+    "da": 2.9,
+    "a": 5.4,
+    "t": "Una mela sono inventata"
+   },
+   {
+    "da": 5.4,
+    "a": 6.9,
+    "t": "Uno"
+   },
+   {
+    "da": 6.9,
+    "a": 12.6,
+    "t": "Negli anni del fascismo qui sourcerò le casette da sette lire, chiamate così per il loro costo"
+   },
+   {
+    "da": 12.6,
+    "a": 14.1,
+    "t": "DUE"
+   },
+   {
+    "da": 14.1,
+    "a": 18.1,
+    "t": "Pietra Lata prende il nome da una grande Pietra piatta"
+   },
+   {
+    "da": 18.1,
+    "a": 19.6,
+    "t": "TRE"
+   },
+   {
+    "da": 19.6,
+    "a": 23.6,
+    "t": "È il samorante raccunta Pietra Lata nel romanzo la storia"
+   },
+   {
+    "da": 23.6,
+    "a": 25.8,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 25.8,
+    "a": 33.0,
+    "t": "Quattro secondi"
+   },
+   {
+    "da": 33.0,
+    "a": 34.0,
+    "t": "DUE"
+   },
+   {
+    "da": 34.0,
+    "a": 35.0,
+    "t": "FALSO"
+   },
+   {
+    "da": 35.0,
+    "a": 36.9,
+    "t": "Viene dall'attino prata Lata"
+   },
+   {
+    "da": 36.9,
+    "a": 37.9,
+    "t": "Grande prata"
+   },
+   {
+    "da": 37.9,
+    "a": 38.9,
+    "t": "TRE"
+   },
+   {
+    "da": 38.9,
+    "a": 39.9,
+    "t": "VERO"
+   },
+   {
+    "da": 39.9,
+    "a": 41.9,
+    "t": "La vi rida pedo"
+   },
+   {
+    "da": 41.9,
+    "a": 44.4,
+    "t": "Scrivine i commenti il numero che aveva scelto"
+   }
+  ],
+  "fine_voce_s": 44.4,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 3.7,
+ "tagli_al_minuto": 3.7,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.299999237060547,
+    15.5,
+    1.0
+   ],
+   [
+    16.299999237060547,
+    19.0,
+    1.0
+   ],
+   [
+    16.399999618530273,
+    27.0,
+    6.199999809265137
+   ],
+   [
+    16.200000762939453,
+    27.200000762939453,
+    6.199999809265137
+   ],
+   [
+    14.600000381469727,
+    28.799999237060547,
+    6.400000095367432
+   ],
+   [
+    14.699999809265137,
+    29.200000762939453,
+    6.400000095367432
+   ],
+   [
+    12.0,
+    28.299999237060547,
+    6.400000095367432
+   ],
+   [
+    11.800000190734863,
+    28.399999618530273,
+    6.400000095367432
+   ],
+   [
+    15.800000190734863,
+    27.700000762939453,
+    1.0
+   ],
+   [
+    15.800000190734863,
+    27.700000762939453,
+    3.299999952316284
+   ],
+   [
+    11.0,
+    27.100000381469727,
+    1.0
+   ],
+   [
+    20.700000762939453,
+    31.0,
+    1.0
+   ],
+   [
+    20.700000762939453,
+    32.099998474121094,
+    1.0
+   ],
+   [
+    2.299999952316284,
+    0.800000011920929,
+    1.0
+   ],
+   [
+    10.0,
+    12.5,
+    1.0
+   ],
+   [
+    12.300000190734863,
+    16.799999237060547,
+    8.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "picco audio 0.2 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-pietralata-1"
+}

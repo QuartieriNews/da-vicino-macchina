@@ -1,0 +1,67 @@
+{
+ "id": "dipinto-qui-aurelio-villa-carpegna",
+ "rubrica": "dipinto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-aurelio-villa-carpegna.mp4",
+ "titolo": "dipinto qui aurelio villa carpegna",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Villa Carpegna è un luogo iconico e pienamente nel territorio coperto dalla pagina",
+   "Mancano il testo, l'indicazione del pittore scelto e il cartellino, rendendo difficile valutare l'abbinamento artistico",
+   "Il format visivo funziona come gioco per i residenti ma senza voce serve un cartellino testuale impeccabile"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella grafica finale il cartellino completo con nome del luogo (Villa Carpegna), pittore di riferimento e anno di ispirazione",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una breve curiosità storica su Villa Carpegna nella didascalia per premiare chi indovina il luogo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 847,
+   "token_out": 272,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto grave: nei primi 2 secondi la scritta dice solo 'Aurelio' invece di 'quartiere Aurelio' (regola dei nomi).",
+   "Animazione pointilliste efficace e chiusura ben strutturata con confronto dal vero."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella prima etichetta in alto cambiare 'DIPINTO QUI · AURELIO' in 'DIPINTO QUI · QUARTIERE AURELIO' per rispettare la regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 217,
+   "usd": 0.00315,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:20"
+}

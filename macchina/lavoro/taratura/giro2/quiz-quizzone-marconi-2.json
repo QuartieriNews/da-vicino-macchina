@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La lunghezza del Serpentone (un chilometro) è un dato celeberrimo a Roma, c'è poca sorpresa",
+   "Il raddoppio sul piano dei servizi (il famoso quarto piano libero poi occupato) è molto più interessante e locale",
+   "Perfetta pertinenza territoriale per il Municipio XI coperto dalla pagina"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invertire la domanda principale con il raddoppio: chiedere quale piano fosse destinato a negozi e servizi (il quarto) crea più curiosità della sola lunghezza",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Correggere il refuso evidente della voce («quanto è il mingo» invece di «lungo»)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1193,
+   "token_out": 252,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: la prima domanda (lettura opzioni A, B, C) arriva solo a 22 secondi, ben oltre i 12 secondi previsti.",
+   "Togli mezzo punto per difetto lieve: cartello di solo testo da 16 a 22 secondi (oltre 3 secondi senza immagini di supporto).",
+   "Struttura del quiz, ritmo audio e chiusura con invito a commentare ben realizzati, ma l'introduzione è troppo prolissa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 14-22 s velocizzare o tagliare l'introduzione e far comparire le opzioni della domanda entro i 12 secondi dall'inizio del video",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16-22 s inserire un'immagine di Corviale sullo sfondo invece di lasciare solo la schermata grafica viola",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6040,
+   "token_out": 308,
+   "usd": 0.00568,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere, dichiarando «nel nostro municipio»",
+  "p": "Corviale lungo quasi un chilometro: noto, ma fa discutere",
+  "r": 7.5,
+  "n": "Veste VHS anni Ottanta"
+ },
+ "id": "quiz-quizzone-marconi-2",
+ "avvisi_codice": []
+}

@@ -1,0 +1,68 @@
+{
+ "durata_s": 58.03,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": 1.0,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "100 celle, 238. Una domanda per chi passa da via dei gordiani. Ed ecco a voi il quizzone di 100 celle. Gira la ruota. Tema di oggi, primati. 238 d.C. Il primo dei gordiani che avevano una villa sulla prenestina diventa imperatore a quasi 80 anni. Quanto dura il suo regno? 20 giorni, 2 anni o 10 anni? 5 secondi? 20 giorni! Il figlio muore in battaglia, il loro regno finisce specia subito. Ma la villa di famiglia c'è ancora, oggi è un parco. Raddoppi? Gli storici antichi raccontano il portico della villa. Di quante colonne? Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.0,
+    "t": "100 celle, 238. Una domanda per chi passa da via dei gordiani."
+   },
+   {
+    "da": 6.0,
+    "a": 11.0,
+    "t": "Ed ecco a voi il quizzone di 100 celle. Gira la ruota."
+   },
+   {
+    "da": 11.0,
+    "a": 21.7,
+    "t": "Tema di oggi, primati. 238 d.C. Il primo dei gordiani che avevano una villa sulla prenestina"
+   },
+   {
+    "da": 21.7,
+    "a": 26.7,
+    "t": "diventa imperatore a quasi 80 anni. Quanto dura il suo regno?"
+   },
+   {
+    "da": 26.7,
+    "a": 38.8,
+    "t": "20 giorni, 2 anni o 10 anni? 5 secondi? 20 giorni!"
+   },
+   {
+    "da": 38.8,
+    "a": 41.8,
+    "t": "Il figlio muore in battaglia, il loro regno finisce specia subito."
+   },
+   {
+    "da": 41.8,
+    "a": 45.8,
+    "t": "Ma la villa di famiglia c'è ancora, oggi è un parco."
+   },
+   {
+    "da": 45.8,
+    "a": 49.8,
+    "t": "Raddoppi? Gli storici antichi raccontano il portico della villa."
+   },
+   {
+    "da": 49.8,
+    "a": 52.8,
+    "t": "Di quante colonne? Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 52.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 5.2,
+ "tagli_al_minuto": 7.2,
+ "avvisi": [
+  "picco audio 1.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 5.2 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

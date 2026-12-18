@@ -1,0 +1,75 @@
+{
+ "id": "vip-ostia-matteo-miceli",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-matteo-miceli.mp4",
+ "titolo": "vip ostia matteo miceli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La storia del navigatore con le galline e l'orto a bordo è affascinante e curiosa.",
+   "Manca del tutto un luogo fisico e preciso di Ostia (una via, un circolo velico, una spiaggia o scuola specifica).",
+   "Manca completamente la call to action o domanda finale per coinvolgere la community."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il luogo esatto di Ostia dove è cresciuto o da dove usciva in barca (es. Lega Navale, Canale dei Pescatori, un dato stabilimento).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere alla fine una domanda che inviti il pubblico a commentare (es. 'Vi ricordate la sua impresa o lo avete mai incrociato al porto?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1075,
+   "token_out": 285,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 0,5 punti: a 00:03-00:08 c'è un cartello di solo testo che resta a schermo per oltre 5 secondi.",
+   "Togli 0,5 punti: tra 00:44 e 00:50 c'è una sequenza di cartelli di solo testo prolungata senza immagini di repertorio o luoghi.",
+   "Togli 0,5 punti: chiusura al secondo 51 senza alcuna domanda detta o scritta rivolta al pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:03 sostituire il cartello marrone di solo testo con immagini storiche del mare o della spiaggia di Ostia.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 00:45 sostituire il cartello del naufragio con una foto/mappa o immagine reale dell'evento/barca.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   },
+   {
+    "cosa": "A 00:51 inserire a schermo e nella voce una domanda finale (es. 'Conoscevate l'impresa di Matteo Miceli?') per rispettare la struttura richiesta.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6027,
+   "token_out": 391,
+   "usd": 0.00599,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:44"
+}

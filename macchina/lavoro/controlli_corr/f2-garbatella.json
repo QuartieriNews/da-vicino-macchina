@@ -1,0 +1,141 @@
+{
+ "durata_s": 49.4,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero Garbatella? Una di queste tre è falsa. 1. Secondo la tradizione il nome viene da uno stessa gentile, la garbata o stella. 2. Ci sono quattro grandi lotti chiamati alberghi, rosso, bianco, giallo e beige. 3. Le Sgarbatelle erano un gruppo di ragazze famose per i loro scherzi. Quale è falsa? 4 secondi. 2. Vero. 3. Falso! Erano una società di mutuo soccorso nata nel dopoguerra. Le donne del quartiere aiutavano le famiglie in difficoltà. L'avevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.6,
+    "t": "Conosci davvero Garbatella? Una di queste tre è falsa."
+   },
+   {
+    "da": 4.6,
+    "a": 11.6,
+    "t": "1. Secondo la tradizione il nome viene da uno stessa gentile, la garbata o stella."
+   },
+   {
+    "da": 11.6,
+    "a": 19.1,
+    "t": "2. Ci sono quattro grandi lotti chiamati alberghi, rosso, bianco, giallo e beige."
+   },
+   {
+    "da": 19.1,
+    "a": 24.4,
+    "t": "3. Le Sgarbatelle erano un gruppo di ragazze famose per i loro scherzi."
+   },
+   {
+    "da": 24.8,
+    "a": 35.9,
+    "t": "Quale è falsa? 4 secondi. 2. Vero. 3. Falso!"
+   },
+   {
+    "da": 35.9,
+    "a": 42.9,
+    "t": "Erano una società di mutuo soccorso nata nel dopoguerra. Le donne del quartiere aiutavano le famiglie in difficoltà."
+   },
+   {
+    "da": 42.9,
+    "a": 46.9,
+    "t": "L'avevi capito? Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 46.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 3.7 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.25 LUFS, picco -0.14)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   14.699999809265137,
+   15.5,
+   1.0
+  ],
+  [
+   14.699999809265137,
+   18.200000762939453,
+   1.0
+  ],
+  [
+   17.100000381469727,
+   28.799999237060547,
+   6.199999809265137
+  ],
+  [
+   17.0,
+   28.700000762939453,
+   6.199999809265137
+  ],
+  [
+   16.5,
+   29.399999618530273,
+   6.300000190734863
+  ],
+  [
+   16.799999237060547,
+   29.5,
+   6.300000190734863
+  ],
+  [
+   14.899999618530273,
+   32.0,
+   6.300000190734863
+  ],
+  [
+   15.100000381469727,
+   31.899999618530273,
+   6.300000190734863
+  ],
+  [
+   14.699999809265137,
+   29.600000381469727,
+   1.0
+  ],
+  [
+   15.100000381469727,
+   29.899999618530273,
+   2.9000000953674316
+  ],
+  [
+   14.300000190734863,
+   30.299999237060547,
+   1.0
+  ],
+  [
+   19.399999618530273,
+   37.79999923706055,
+   1.0
+  ],
+  [
+   19.799999237060547,
+   39.400001525878906,
+   1.0
+  ],
+  [
+   19.799999237060547,
+   39.400001525878906,
+   1.0
+  ],
+  [
+   9.100000381469727,
+   0.5,
+   1.0
+  ],
+  [
+   11.399999618530273,
+   12.199999809265137,
+   7.099999904632568
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.56
+}

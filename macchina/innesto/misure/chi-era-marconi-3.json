@@ -1,0 +1,156 @@
+{
+ "durata_s": 65.06,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ammarconi, c'è il vialle di uno scienziato che nel 1894 scrivevaggia della televisione è vialle Quirino Maiorana Quirino Maiorana nasce a Catagna nel 1871, in geniere fisico, a Roma diventa assistente del grande Pietro Blaserne. Nel 1894 pubblica un articolo sul problema della visione a distanza per mezzo dell'Electricità, un antenato della televisione. Dopo l'escoperte di Marconi si mette a lavorare sul l'aradio e dal 1903 fàlli prime prove di telefonia senza figli. Direggia a Roma l'istituto dei telefoni e dei telegraphi poi insegnate o rinno e a Bologna. I dera l'uzio di Ettore Maiorana, il fisico scomparso nel 1938. Oggi il suo viale è la seconda strada di Marconi, quella che chiamano il nuovo trastivere a fai su Vialle Maiorana.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.9,
+    "t": "Ammarconi, c'è il vialle di uno scienziato che nel 1894 scrivevaggia della televisione"
+   },
+   {
+    "da": 8.9,
+    "a": 18.1,
+    "t": "è vialle Quirino Maiorana Quirino Maiorana nasce a Catagna nel 1871, in geniere"
+   },
+   {
+    "da": 18.1,
+    "a": 22.4,
+    "t": "fisico, a Roma diventa assistente del grande Pietro Blaserne."
+   },
+   {
+    "da": 22.4,
+    "a": 30.5,
+    "t": "Nel 1894 pubblica un articolo sul problema della visione a distanza per mezzo dell'Electricità,"
+   },
+   {
+    "da": 30.5,
+    "a": 35.5,
+    "t": "un antenato della televisione. Dopo l'escoperte di Marconi si mette a lavorare sul"
+   },
+   {
+    "da": 35.5,
+    "a": 42.9,
+    "t": "l'aradio e dal 1903 fàlli prime prove di telefonia senza figli. Direggia a Roma l'istituto"
+   },
+   {
+    "da": 42.9,
+    "a": 46.7,
+    "t": "dei telefoni e dei telegraphi poi insegnate o rinno e a Bologna."
+   },
+   {
+    "da": 46.7,
+    "a": 54.7,
+    "t": "I dera l'uzio di Ettore Maiorana, il fisico scomparso nel 1938. Oggi il suo viale è la"
+   },
+   {
+    "da": 54.7,
+    "a": 62.1,
+    "t": "seconda strada di Marconi, quella che chiamano il nuovo trastivere a fai su Vialle Maiorana."
+   }
+  ],
+  "fine_voce_s": 62.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.399999618530273,
+    18.100000381469727,
+    4.0
+   ],
+   [
+    11.399999618530273,
+    12.5,
+    9.399999618530273
+   ],
+   [
+    19.899999618530273,
+    24.799999237060547,
+    11.399999618530273
+   ],
+   [
+    20.399999618530273,
+    25.0,
+    12.300000190734863
+   ],
+   [
+    20.200000762939453,
+    16.200000762939453,
+    21.899999618530273
+   ],
+   [
+    20.200000762939453,
+    19.600000381469727,
+    25.399999618530273
+   ],
+   [
+    12.300000190734863,
+    11.0,
+    13.399999618530273
+   ],
+   [
+    14.399999618530273,
+    11.199999809265137,
+    13.100000381469727
+   ],
+   [
+    13.800000190734863,
+    19.0,
+    10.199999809265137
+   ],
+   [
+    16.700000762939453,
+    17.5,
+    16.0
+   ],
+   [
+    19.600000381469727,
+    18.0,
+    13.199999809265137
+   ],
+   [
+    24.5,
+    22.299999237060547,
+    21.0
+   ],
+   [
+    19.399999618530273,
+    21.399999618530273,
+    23.600000381469727
+   ],
+   [
+    18.399999618530273,
+    33.5,
+    14.100000381469727
+   ],
+   [
+    9.300000190734863,
+    15.699999809265137,
+    9.5
+   ],
+   [
+    17.399999618530273,
+    28.799999237060547,
+    18.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-marconi-3"
+}

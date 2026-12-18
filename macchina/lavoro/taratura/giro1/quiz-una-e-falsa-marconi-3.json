@@ -1,0 +1,76 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia su Santa Passera è buona e tipica della curiosità locale, ma la spiegazione finale è imprecisa (deriva dalla corruzione linguistica di Abbàs Ciro / Sancti Cyri, non da un mistero totale).",
+   "Villa della Magliana e l'istituzione del Portuense (delibera 1911, formalizzato nel 1921) sconfinano parecchio fuori dal cuore di viale Marconi, pur rientrando nel quadrante storico.",
+   "Il fatto su Michelangelo alla Magliana è storicamente dubbio o marginale (lavorarono soprattutto Sangallo e scuola di Raffaello)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Nella spiegazione finale chiarisci che il nome bizzarro 'Passera' nasce dalla deformazione popolare del nome san Ciro (san Ciro -> sant'Eraciro -> sant'Apasira -> santa Passera), che è la vera curiosità sorprendente.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Focalizza i fatti più strettamente su Marconi (es. il Ponte dell'Industria, i mulini biondi, la stazione Trastevere al confine) anziché allargarti fino a Magliana antica.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 949,
+   "token_out": 367,
+   "usd": 0.00209,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Santa Passera, la santa mai esistita; la villa dei papi alla Magliana",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-marconi-3",
+ "avvisi_codice": [
+  "picco audio 2.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La metà inferiore dello schermo resta vuota per quasi tutto il video, soprattutto nelle carte e nella schermata finale.",
+   "La coda finale dopo la voce supera i 3 secondi (4,0 s) con una schermata statica di crediti troppo lunga.",
+   "Il picco audio a +2.0 dBFS è sopra la soglia di sicurezza e rischia di distorcere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 53 s tagliare la schermata finale dei crediti di circa 2 secondi per non superare i 3 secondi di coda senza voce.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 05 s, 12 s, 20 s e 37 s riposizionare o ingrandire le schede per riempire meglio la metà inferiore dello schermo ed evitare il grande vuoto marrone.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Abbassare il guadagno audio master per eliminare il picco di +2.0 dBFS e rimanere sotto lo 0 dBFS.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5941,
+   "token_out": 351,
+   "usd": 0.00577,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "durata_s": 42.8,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Saxa rubra. Giovanni è un volto noto del telegornale. Poi, dopo un ultima diretta, muore all'improvviso. Anni dopo, un collega e amico. Torna sulle sue carte, chiuse in un ufficio di Saxa rubra. Ci sono letteri scritte a mano, tutte per una donna. Angela, pronto a cambiare vita. Qui è Angela e che cosa è successo quella notte? Questa storia è in un libro, quella notte a Saxa rubra, di Maurizio Mannoni. E tu, passando da Saxa rubra, ci hai mai pensato?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 9.3,
+    "t": "Saxa rubra. Giovanni è un volto noto del telegornale. Poi, dopo un ultima diretta, muore all'improvviso."
+   },
+   {
+    "da": 9.3,
+    "a": 17.3,
+    "t": "Anni dopo, un collega e amico. Torna sulle sue carte, chiuse in un ufficio di Saxa rubra."
+   },
+   {
+    "da": 17.3,
+    "a": 27.4,
+    "t": "Ci sono letteri scritte a mano, tutte per una donna. Angela, pronto a cambiare vita."
+   },
+   {
+    "da": 27.4,
+    "a": 34.4,
+    "t": "Qui è Angela e che cosa è successo quella notte? Questa storia è in un libro, quella notte"
+   },
+   {
+    "da": 34.4,
+    "a": 41.4,
+    "t": "a Saxa rubra, di Maurizio Mannoni. E tu, passando da Saxa rubra, ci hai mai pensato?"
+   }
+  ],
+  "fine_voce_s": 41.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.899999618530273,
+    16.600000381469727,
+    2.799999952316284
+   ],
+   [
+    23.200000762939453,
+    34.20000076293945,
+    7.199999809265137
+   ],
+   [
+    22.799999237060547,
+    35.599998474121094,
+    7.199999809265137
+   ],
+   [
+    14.600000381469727,
+    42.5,
+    8.100000381469727
+   ],
+   [
+    25.5,
+    51.099998474121094,
+    26.299999237060547
+   ],
+   [
+    25.0,
+    46.70000076293945,
+    25.600000381469727
+   ],
+   [
+    11.399999618530273,
+    26.100000381469727,
+    10.0
+   ],
+   [
+    6.0,
+    11.600000381469727,
+    2.0999999046325684
+   ],
+   [
+    6.699999809265137,
+    18.399999618530273,
+    2.700000047683716
+   ],
+   [
+    16.600000381469727,
+    16.200000762939453,
+    10.100000381469727
+   ],
+   [
+    10.800000190734863,
+    39.099998474121094,
+    29.200000762939453
+   ],
+   [
+    11.699999809265137,
+    42.79999923706055,
+    29.899999618530273
+   ],
+   [
+    22.0,
+    47.5,
+    28.200000762939453
+   ],
+   [
+    22.799999237060547,
+    43.79999923706055,
+    29.0
+   ],
+   [
+    20.100000381469727,
+    29.600000381469727,
+    11.800000190734863
+   ],
+   [
+    20.100000381469727,
+    29.600000381469727,
+    11.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.19
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cassia-02-quella-notte-a-saxa-rubra"
+}

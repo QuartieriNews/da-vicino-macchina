@@ -1,0 +1,88 @@
+{
+ "id": "vip-marconi-guendalina-salimei",
+ "rubrica": "vip-del-quartiere",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/marconi/vip-marconi-guendalina-salimei.mp4",
+ "titolo": "vip marconi guendalina salimei",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non rispetta il criterio fondamentale della rubrica: l'architetta ha solo lavorato a un progetto per Corviale, non ci è nata, cresciuta né ha vissuto lì.",
+   "La narrazione si concentra sulla sua carriera professionale e sui dati dell'edificio, anziché sul legame vissuto con la comunità o il quartiere.",
+   "Manca completamente una domanda finale per stimolare l'interazione con chi abita in zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare soggetto del reel: la rubrica richiede persone nate, cresciute o vissute nel quartiere, lavorare a un progetto non basta da regolamento.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Se si vuole raccontare la storia del film 'Scusate se esisto' e del Chilometro Verde, spostare il contenuto in una rubrica su aneddoti/storia di Corviale anziché 'I VIP del quartiere'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale di confronto per il pubblico (es. chiedendo l'opinione sulla riqualificazione del quarto piano).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Viene presentata nella rubrica 'I VIP del quartiere' nonostante Guendalina Salimei abbia solo svolto un incarico professionale a Corviale e non risulti avervi mai vissuto o risieduto."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1084,
+   "token_out": 427,
+   "usd": 0.00241,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi non si cita il quartiere Marconi né a voce né nel testo principale.",
+   "Togli 1 punto: l'argomento trattato (il Corviale) non appartiene al quartiere Marconi, bensì a una zona totalmente diversa di Roma.",
+   "Togli 0.5 punti: troppi cartelli di solo testo/grafica animata con sfondo scuro generico tra 35s e 54s invece di mostrare immagini reali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s introdurre esplicitamente 'quartiere Marconi' e correggere la pertinenza territoriale, poiché il Corviale non fa parte del quartiere Marconi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 35 s e 50 s sostituire le schermate di solo testo scuro con foto della persona (Guendalina Salimei), della locandina del film o dei suoi progetti",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "a 51 s la domanda finale va recitata anche a voce e non solo mostrata a schermo in alto",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il complesso del Corviale si trova nel suburbio Gianicolense / zona Corviale, a chilometri di distanza dal quartiere Marconi: non è un luogo del quartiere."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6116,
+   "token_out": 424,
+   "usd": 0.00618,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Viene presentata nella rubrica 'I VIP del quartiere' nonostante Guendalina Salimei abbia solo svolto un incarico professionale a Corviale e non risulti avervi mai vissuto o risieduto."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:33"
+}

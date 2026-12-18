@@ -1,0 +1,963 @@
+[
+ {
+  "id": "quiz-quizzone-cassia-1",
+  "rubrica": "Il Quizzone",
+  "quartiere": "Cassia",
+  "account": "cassia",
+  "colore": "#4B4F7A",
+  "titolo": "Per i Mondiali apre a Vigna Clara una stazione per i tifosi dell'Olimpico. Quanto resta in servizio?",
+  "sottotitolo": "1990 · Mondiali di calcio · VHS, 1975-1999",
+  "durata_s": 48.0,
+  "video": "v/quiz-quizzone-cassia-1.mp4",
+  "copertina": "p/quiz-quizzone-cassia-1.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 7.0,
+  "motivi_contenuto": [
+   "La vicenda della stazione fantasma di Vigna Clara è un classico locale perfetto per il quiz: vera, sentita e con il giusto grado di assurdità.",
+   "La spiegazione post-risposta è un po' stringata e si limita a dire che ha riaperto nel 2022 senza aggiungere dettagli gustosi.",
+   "Il raddoppio sulla battaglia di Ponte Milvio vira troppo sulla storia romana generale e scolastica, allontanandosi dal tema dei trasporti/Mondiali."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Cambiare la domanda di raddoppio legandola sempre ai Mondiali del '90 o alla ferrovia di Vigna Clara/anello ferroviario, invece di andare sulla classica battaglia di Costantino nel 312.",
+    "tipo": "voce"
+   },
+   {
+    "cosa": "Arricchire la spiegazione finale spiegando brevemente perché rimase chiusa 32 anni (es. contenziosi dei residenti per le vibrazioni).",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8.",
+   "Meno 1 punto (grave): la domanda arriva solo al secondo 15, oltre la soglia prevista di 12 secondi per via di una sigla e giro ruota troppo lenti.",
+   "Struttura del quiz, grafica a tema anni '90 e audio molto ben realizzati."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "A 0:05-0:14 velocizzare la comparsa del titolo e il giro della ruota, in modo che la domanda compaia e venga letta entro il secondo 12.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.2 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.30 LUFS, picco 1.50)"
+  ],
+  "didascalia": "Il Quizzone di Cassia: Per i Mondiali apre a Vigna Clara una stazione per i tifosi dell'Olimpico. Quanto resta in servizio?\nScrivi A, B o C nei commenti. E il raddoppio?",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-quizzone-marconi-2",
+  "rubrica": "Il Quizzone",
+  "quartiere": "Marconi",
+  "account": "marconi",
+  "colore": "#7E5A2E",
+  "titolo": "A Corviale, nel nostro Municipio XI, si consegnano le prime case di un palazzo unico. Quanto è lungo?",
+  "sottotitolo": "Puntata 2 · 1982 · Corviale · VHS, 1975-1999",
+  "durata_s": 56.0,
+  "video": "v/quiz-quizzone-marconi-2.mp4",
+  "copertina": "p/quiz-quizzone-marconi-2.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 7,
+  "motivi_contenuto": [
+   "La lunghezza del Serpentone (un chilometro) è un dato celeberrimo a Roma, c'è poca sorpresa",
+   "Il raddoppio sul piano dei servizi (il famoso quarto piano libero poi occupato) è molto più interessante e locale",
+   "Perfetta pertinenza territoriale per il Municipio XI coperto dalla pagina"
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Invertire la domanda principale con il raddoppio: chiedere quale piano fosse destinato a negozi e servizi (il quarto) crea più curiosità della sola lunghezza",
+    "tipo": "voce"
+   },
+   {
+    "cosa": "Correggere il refuso evidente della voce («quanto è il mingo» invece di «lungo»)",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): la domanda arriva a 16-17 secondi (dopo il limite di 12 s a causa di sigla e ruota troppo lunghe).",
+   "Struttura del quiz rispettata, immagini pertinenti con foto d'epoca e grafica coerente."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "A 0:06-0:14 la sigla e l'animazione della ruota durano troppo e fanno iniziare la domanda solo a 0:16: accorciare la sequenza della ruota per far arrivare il quesito entro 12 secondi.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 3.9 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.26 LUFS, picco 0.67)"
+  ],
+  "didascalia": "Il Quizzone di Marconi: A Corviale, nel nostro Municipio XI, si consegnano le prime case di un palazzo unico. Quanto è lungo?\nScrivi A, B o C nei commenti. E il raddoppio?",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-quizzone-montesacro-2",
+  "rubrica": "Il Quizzone",
+  "quartiere": "Montesacro",
+  "account": "montesacro",
+  "colore": "#4F6B3A",
+  "titolo": "Vicino a Ponte Tazio, un grande regista gira alcune scene di un capolavoro. Quale?",
+  "sottotitolo": "Puntata 2 · 1948 · Ponte Tazio, sull'Aniene · bianco e nero, 1930-1974",
+  "durata_s": 53.1,
+  "video": "v/quiz-quizzone-montesacro-2.mp4",
+  "copertina": "p/quiz-quizzone-montesacro-2.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Il legame tra 'Ladri di biciclette' e Val Melaina/Montesacro è reale e celebre, ma molto noto a chiunque ami il cinema romano.",
+   "La spiegazione post-risposta è povera: non racconta quale scena specifica sia stata girata lì né regala un vero aneddoto locale.",
+   "Il raddoppio scivola nella storia romana generale (chi era Tito Tazio) invece di approfondire un dettaglio curioso del quartiere."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Arricchisci la spiegazione specificando la scena (es. Antonio che sale sull'autobus per andare al lavoro o le case popolari di Val Melaina) invece di limitarti all'anno del ponte.",
+    "tipo": "voce"
+   },
+   {
+    "cosa": "Cambia la domanda di raddoppio: anziché chiedere nozioni sul re sabino Tito Tazio, chiedi un dettaglio legato alle riprese nel quartiere o alla borgata Val Melaina nel film.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8.",
+   "-1 punto (grave): la domanda arriva a 16s, ben oltre il limite di 12s.",
+   "-1 punto (grave): terzo inferiore dello schermo vuoto per oltre metà video (56%).",
+   "+0.5 punti per l'ottima resa vintage coerente con l'anno 1948."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Accorciare la sigla e l'animazione della ruota tra 0:05 e 0:15 per far comparire la prima domanda entro i 12 secondi.",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "Riposizionare o ingrandire i box grafici (domanda, opzioni, foto di risposta) per riempire meglio la parte bassa dello schermo ed evitare il vuoto.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.7 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.29 LUFS, picco -0.15)"
+  ],
+  "didascalia": "Il Quizzone di Montesacro: Vicino a Ponte Tazio, un grande regista gira alcune scene di un capolavoro. Quale?\nScrivi A, B o C nei commenti. E il raddoppio?",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-quizzone-monteverde-1",
+  "rubrica": "Il Quizzone",
+  "quartiere": "Monteverde",
+  "account": "monteverde",
+  "colore": "#2F6B45",
+  "titolo": "Villa Pamphilj viene tagliata in due. Da cosa?",
+  "sottotitolo": "1960 · Villa Doria Pamphilj · bianco e nero, 1930-1974",
+  "durata_s": 47.9,
+  "video": "v/quiz-quizzone-monteverde-1.mp4",
+  "copertina": "p/quiz-quizzone-monteverde-1.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Il tema del taglio di Villa Pamphilj con la Via Olimpica per i Giochi del 1960 è perfetto per Monteverde, ma la risposta è fin troppo facile per chiunque conosca la zona.",
+   "La spiegazione aggiunge poco e si interrompe frettolosamente con refusi nel testo parlato ('paio pubblico' invece di parco pubblico).",
+   "La domanda di raddoppio sulla dimensione in ettari è arida e da nozionismo puro."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Correggere il testo vocale eliminando lo svarione ('paio pubblico' -> 'parco pubblico') e arricchire la spiegazione con un aneddoto sul ponte di raccordo o sulle proteste dell'epoca.",
+    "tipo": "voce"
+   },
+   {
+    "cosa": "Rendere il raddoppio più stimolante e narrativo rispetto alla semplice richiesta del numero di ettari (es. legarlo al ponte pedonale o al Casino del Bel Respiro).",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8: tolto 1 punto perché la prima domanda arriva solo a 15 s (oltre i 12 s previsti)",
+   "Tolto 1 punto per lo spazio vuoto: il terzo basso dello schermo resta vuoto per il 44% del video",
+   "Aggiunto mezzo punto (+0,5) per l'ottima grafica vintage coerente con l'anno 1960 e la ruota a tema"
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "A 0-14 s accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 15-30 s riempire o riorganizzare il layout verticale per non lasciare vuoto quasi metà schermo in basso",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.26 LUFS, picco -0.29)"
+  ],
+  "didascalia": "Il Quizzone di Monteverde: Villa Pamphilj viene tagliata in due. Da cosa?\nScrivi A, B o C nei commenti. E il raddoppio?",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-quizzone-monteverde-2",
+  "rubrica": "Il Quizzone",
+  "quartiere": "Monteverde",
+  "account": "monteverde",
+  "colore": "#2F6B45",
+  "titolo": "Ogni giorno a mezzogiorno, dal Gianicolo, spara un cannone. Chi aveva voluto la cannonata?",
+  "sottotitolo": "Puntata 2 · 1904 · il Gianicolo · seppia, prima del 1930",
+  "durata_s": 56.5,
+  "video": "v/quiz-quizzone-monteverde-2.mp4",
+  "copertina": "p/quiz-quizzone-monteverde-2.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Il cannone del Gianicolo è un simbolo identitario fortissimo e perfetto per la zona",
+   "La storia dell'origine papale (Pio IX) per sincronizzare le campane è molto nota a qualunque romano, togliendo mordente alla sfida",
+   "Il raddoppio sulle precedenti postazioni (Castel Sant'Angelo) è buono, ma la spiegazione resta un po' sbrigativa"
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Aggiungere nella spiegazione un dettaglio più curioso legato al Gianicolo o all'orario per alzare la sorpresa (es. il legame con la breccia o aneddoti sui colpi a salve)",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Base 8: la prima domanda arriva solo a 16 s (ritardo grave, -1 punto).",
+   "Metà inferiore dello schermo vuota per gran parte del video (terzo basso vuoto al 50%, difetto grave, -1 punto).",
+   "Ottima atmosfera visiva vintage coerente con l'epoca e buona scelta delle immagini (+0.5 punti)."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "A 00:06-00:15 accorciare la sigla del Quizzone e l'animazione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 00:16-00:35 e 00:36-00:45 riorganizzare il layout grafico (tabellone e risposte) per riempire meglio il terzo inferiore dello schermo ed evitare ampi vuoti.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.5 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.29 LUFS, picco 0.50)"
+  ],
+  "didascalia": "Il Quizzone di Monteverde: Ogni giorno a mezzogiorno, dal Gianicolo, spara un cannone. Chi aveva voluto la cannonata?\nScrivi A, B o C nei commenti. E il raddoppio?",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-quizzone-ostia-1",
+  "rubrica": "Il Quizzone",
+  "quartiere": "Ostia",
+  "account": "ostia",
+  "colore": "#1F6E9C",
+  "titolo": "Sul lungomare di Ostia si inaugura un simbolo della città. Quale?",
+  "sottotitolo": "27 ottobre 1940 · Lungomare di Ostia · bianco e nero, 1930-1974",
+  "durata_s": 47.6,
+  "video": "v/quiz-quizzone-ostia-1.mp4",
+  "copertina": "p/quiz-quizzone-ostia-1.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Il Pontile è il simbolo per eccellenza di Ostia, quindi la domanda principale risulta fin troppo facile e intuitiva.",
+   "La spiegazione post-risposta è molto stringata e aggiunge pochi dettagli davvero sorprendenti.",
+   "Il raddoppio sullo stabilimento balneare più antico è un'ottima domanda di riserva, molto radicata nella storia locale."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Arricchisci la spiegazione del Pontile raccontando perché fu fatto saltare in aria nel 1943 dai tedeschi per timore di uno sbarco alleato, rendendo il fatto più vivo.",
+    "tipo": "voce"
+   },
+   {
+    "cosa": "Rendi le opzioni del quiz principale meno scontate, sostituendo alternative deboli con strutture o opere balneari dell'epoca (es. Kursaal o la Rotonda).",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8: tolto 1 punto per il terzo inferiore dello schermo vuoto per oltre metà video (56%).",
+   "Tolto 1 punto perché la prima domanda viene formulata a 15-18 s (dopo la soglia di 12 s).",
+   "Aggiunto mezzo punto per l'ottima resa grafica a tema d'epoca con la ruota delle categorie e il timer sonoro."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "A 00:05-00:14 accorciare la sigla e il giro della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "Da 00:14 a 00:32 riorganizzare il layout del tabellone domanda/risposte per riempire meglio la parte inferiore dello schermo ed evitare il terzo basso vuoto.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.0 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.24 LUFS, picco -0.42)"
+  ],
+  "didascalia": "Il Quizzone di Ostia: Sul lungomare di Ostia si inaugura un simbolo della città. Quale?\nScrivi A, B o C nei commenti. E il raddoppio?",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-quizzone-ostia-3",
+  "rubrica": "Il Quizzone",
+  "quartiere": "Ostia",
+  "account": "ostia",
+  "colore": "#1F6E9C",
+  "titolo": "L'ingegnere di viale Paolo Orlando vuole Roma città di mare, e fonda un comitato con un nome che dice tutto. Quale?",
+  "sottotitolo": "Puntata 3 · 1904 · viale Paolo Orlando · seppia, prima del 1930",
+  "durata_s": 58.1,
+  "video": "v/quiz-quizzone-ostia-3.mp4",
+  "copertina": "p/quiz-quizzone-ostia-3.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Il legame con la nascita di Ostia moderna e con viale Paolo Orlando è forte e centrale per il territorio.",
+   "La domanda sulle tre opzioni del nome del comitato è un po' debole e sa di nozionismo mnemonico più che di vera intuizione locale.",
+   "Il raddoppio finale ('dove aveva cominciato a lavorare?') sposta il quiz fuori dal territorio su pura biografia dell'ingegnere."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Rendere il raddoppio più legato a Ostia (ad esempio chiedendo quale infrastruttura fondamentale promosse oltre al piano regolatore, come la ferrovia Roma-Lido)",
+    "tipo": "voce"
+   },
+   {
+    "cosa": "Arricchire la spiegazione post-risposta spiegando in una frase cosa prevedeva la sua visione per Ostia Lido rispetto a oggi",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "La prima domanda viene letta solo a partire da 16s (ritardo grave rispetto ai 12s previsti).",
+   "Metà dello schermo resta vuota per gran parte del reel (terzo basso vuoto nel 50% del tempo).",
+   "Conto del voto: partenza 8, -1 per domanda oltre i 12s, -1 per terzo basso vuoto a lungo, +0.5 per l'ottima grafica a tema TV d'epoca."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "A 00:06-00:15 tagliare o velocizzare la sigla e il giro della ruota per far comparire e leggere la domanda entro i 12 secondi iniziali.",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 00:16-00:35 e nella risposta a 00:38 ingrandire o riposizionare i cartelli e le immagini d'epoca per non lasciare vuoto il terzo inferiore dello schermo.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.57 LUFS, picco 0.45)"
+  ],
+  "didascalia": "Il Quizzone di Ostia: L'ingegnere di viale Paolo Orlando vuole Roma città di mare, e fonda un comitato con un nome che dice tutto. Quale?\nScrivi A, B o C nei commenti. E il raddoppio?",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-cassia-3",
+  "rubrica": "Una è falsa",
+  "quartiere": "Cassia",
+  "account": "cassia",
+  "colore": "#4B4F7A",
+  "titolo": "La mummia di Grottarossa · La tomba di Ovidio · Saxa Rubra, i sassi rossi",
+  "sottotitolo": "Puntata 3 · la bugia è la 2 · È la tomba dei Nasoni",
+  "durata_s": 57.1,
+  "video": "v/quiz-una-e-falsa-cassia-3.mp4",
+  "copertina": "p/quiz-una-e-falsa-cassia-3.jpg",
+  "voto_contenuto": 8.0,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Tutti e tre i fatti sono fortemente radicati nel quadrante (Grottarossa, Flaminia/Prima Porta, Saxa Rubra) e molto curiosi.",
+   "La mummia romana bambina con la bambola è un aneddoto potente e poco noto.",
+   "La bugia sulla tomba di Ovidio è ottima: storicamente creduta vera nel '600 per l'equivoco del cognome Nasone, e la spiegazione insegna la vera Tomba dei Nasoni."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Correggere la pronuncia/trascrizione dei nomi latini nella spiegazione ('Nasonio Ambrogio', non 'Nazonno Ambrosio').",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8: -1 grave per il terzo basso dello schermo vuoto per quasi tutto il video (69%), -0.5 lieve per la schermata finale con i timbri ferma per 9,2 secondi.",
+   "L'aggancio nei primi 2 secondi è chiaro e la sfida funziona bene con carte e timbri grafici.",
+   "La spiegazione sulla tomba dei Nasoni è interessante ma tiene bloccata troppo a lungo la schermata senza variazioni visive."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "In tutto il video: riorganizzare il layout o ingrandire le schede per riempire la metà inferiore dello schermo anziché lasciarla vuota.",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 39 s: inserire un'immagine di dettaglio o un cambio inquadratura durante la spiegazione della tomba per evitare che la grafica resti ferma 9,2 secondi.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 3.4 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.23 LUFS, picco 0.34)"
+  ],
+  "didascalia": "Una è falsa, a Cassia: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-centocelle-3",
+  "rubrica": "Una è falsa",
+  "quartiere": "Centocelle",
+  "account": "centocelle",
+  "colore": "#6A4C8C",
+  "titolo": "Panaroli e le piante del Colosseo · Tor Pignattara, dalle pignatte · Marcellino, ancora nelle catacombe",
+  "sottotitolo": "Puntata 3 · la bugia è la 3 · Partirono nel IX secolo",
+  "durata_s": 52.1,
+  "video": "v/quiz-una-e-falsa-centocelle-3.mp4",
+  "copertina": "p/quiz-una-e-falsa-centocelle-3.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 7,
+  "motivi_contenuto": [
+   "L'etimologia di Tor Pignattara dalle pignatte del mausoleo è arcinota a chiunque viva in zona, toglie mordente al gioco.",
+   "Il legame con via Panaroli è un semplice spunto toponomastico, anche se la storia delle piante del Colosseo è curiosa.",
+   "La bugia sulle reliquie di Marcellino traslate in Germania è ben costruita e la spiegazione finale aggiunge un dettaglio storico interessante."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Sostituire la curiosità su Tor Pignattara con un aneddoto meno celebre ed elementare per chi vive nel quartiere.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): il terzo inferiore dello schermo resta vuoto per oltre il 50% del video, lasciando troppo spazio viola inutilizzato.",
+   "Struttura, ritmo, chiarezza della voce, immagini per ogni carta e gancio iniziale sono ottimi e conformi al format."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "A partire da 0:00 per tutto il reel, ingrandire o riposizionare le schede e i testi per riempire meglio l'altezza verticale dello schermo, evitando di lasciare vuoto il terzo inferiore.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.0 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.38 LUFS, picco 0.56)"
+  ],
+  "didascalia": "Una è falsa, a Centocelle: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-marconi-3",
+  "rubrica": "Una è falsa",
+  "quartiere": "Marconi",
+  "account": "marconi",
+  "colore": "#7E5A2E",
+  "titolo": "Il Portuense, del 1911 · Bramante e Michelangelo alla Magliana · Santa Passera, martire romana",
+  "sottotitolo": "Puntata 3 · la bugia è la 3 · Nessuna santa si chiamava Passera",
+  "durata_s": 55.8,
+  "video": "v/quiz-una-e-falsa-marconi-3.mp4",
+  "copertina": "p/quiz-una-e-falsa-marconi-3.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "I tre fatti sono tutti strettamente legati al territorio e curiosi per chi ci vive",
+   "La bugia su Santa Passera è ben congegnata ed è divertente e verosimile",
+   "La spiegazione finale liquida con un frettoloso 'non si sa perché' l'origine del nome, che in realtà deriva da una corruzione linguistica nota (Abba Ciro -> Abbas Cirus -> Appasira -> Passera)"
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Nella correzione finale spiega che 'Passera' nasce dalla storpiatura popolare del nome egiziano Abbas Ciro (San Ciro), invece di dire che 'non si sa bene perché'",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Base da 8: tolto 1 punto per difetto grave (terzo basso dello schermo vuoto per oltre il 56% del video).",
+   "Tolto mezzo punto per difetto lieve: spiegazione finale da 37s a 49s con la schermata riassuntiva fissa senza mostrare le immagini della chiesa o dettagli pertinenti.",
+   "Ottimo l'aggancio iniziale nei primi 2 secondi e presente l'invito a commentare alla fine."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Da 05s a 26s ingrandire le schede o riorganizzare il layout per occupare meglio l'intero schermo ed evitare che la metà inferiore resti solo sfondo vuoto.",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 37s, durante la spiegazione della bugia su Santa Passera, mostrare a tutto schermo l'immagine o dettagli storici della chiesa anziché lasciare la lista riassuntiva fissa per 12 secondi.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.0 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.57 LUFS, picco 2.00)"
+  ],
+  "didascalia": "Una è falsa, a Marconi: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-montesacro-3",
+  "rubrica": "Una è falsa",
+  "quartiere": "Montesacro",
+  "account": "montesacro",
+  "colore": "#4F6B3A",
+  "titolo": "Il Tufello, dal tufillo · Piazza Talenti, per il costruttore · Talenti, le pecore negli anni Cinquanta",
+  "sottotitolo": "Puntata 3 · la bugia è la 2 · Ricorda il fratello Pier Carlo",
+  "durata_s": 54.6,
+  "video": "v/quiz-una-e-falsa-montesacro-3.mp4",
+  "copertina": "p/quiz-una-e-falsa-montesacro-3.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "I tre fatti sono strettamente locali e coprono bene zone diverse del quartiere (Tufello e Talenti).",
+   "La bugia su Piazza Talenti è verosimile e la spiegazione finale aggiunge un aneddoto storico non banale (Pier Carlo Talenti).",
+   "Il terzo fatto sulle pecore a Talenti negli anni Cinquanta è un po' generico: era comune a quasi tutta la periferia romana dell'epoca."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Sostituire o specificare meglio il fatto 3: che ci fossero pecore negli anni '50 è tipico di tutta Roma; sarebbe più forte un dettaglio specifico sulla tenuta Talenti o sui primi casali.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8.",
+   "-1 punto (grave): il terzo inferiore dello schermo resta vuoto per oltre il 60% del video, lasciando troppo spazio verde inutilizzato.",
+   "-0,5 punti (lieve): dai 35 ai 45 secondi la schermata con i tre riquadri resta immobile per ben 10 secondi durante la spiegazione."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionare gli elementi grafici per occupare meglio anche il terzo inferiore dello schermo durante tutto il video.",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 35 s inserire un'immagine dedicata a Pier Carlo o Achille Talenti o animare la spiegazione per non lasciare ferma la tabella riassuntiva per 10 secondi.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.34 LUFS, picco -0.57)"
+  ],
+  "didascalia": "Una è falsa, a Montesacro: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-pietralata-1",
+  "rubrica": "Una è falsa",
+  "quartiere": "Pietralata",
+  "account": "pietralata",
+  "colore": "#A1462F",
+  "titolo": "Le casette da sette lire · Il nome da una pietra piatta · Pietralata nella «Storia» di Morante",
+  "sottotitolo": "la bugia è la 2 · Da prata lata: grandi prati",
+  "durata_s": 46.5,
+  "video": "v/quiz-una-e-falsa-pietralata-1.mp4",
+  "copertina": "p/quiz-una-e-falsa-pietralata-1.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 7.0,
+  "motivi_contenuto": [
+   "I tre fatti sono tutti strettamente legati alla storia e all'identità di Pietralata.",
+   "La citazione de La Storia di Elsa Morante e l'etimologia sono nozioni piuttosto scolastiche e note a chi abita in zona.",
+   "La spiegazione finale è troppo secca e non aggiunge dettagli curiosi sulle casette da sette lire o sulla Morante."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Arricchisci la spiegazione finale: spiega che le casette da sette lire erano baracche di sfollati edificate dal regime o cita il rifugio di Useppe e Ida per rendere la ricompensa più ricca.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8.",
+   "Meno 1 punto per difetto grave: il terzo basso dello schermo rimane completamente vuoto per il 62% del video (carte e schermate troppo concentrate in alto).",
+   "Ritmo di gioco e audio eccellenti, aggancio chiaro fin da subito con quartiere e sfida ben comprensibili."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Dall'inizio alla fine del video (00:00-00:44): riposizionare o ingrandire le carte, la tabella del quiz e la schermata finale per occupare meglio l'intero schermo verticale ed evitare che il terzo inferiore rimanga vuoto.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.1 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.46 LUFS, picco -0.02)"
+  ],
+  "didascalia": "Una è falsa, a Pietralata: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-pietralata-3",
+  "rubrica": "Una è falsa",
+  "quartiere": "Pietralata",
+  "account": "pietralata",
+  "colore": "#A1462F",
+  "titolo": "Galla Placidia sposa Ataulfo · Rebiba, antenato dei vescovi · Il forte della Grande guerra",
+  "sottotitolo": "Puntata 3 · la bugia è la 3 · Fu costruito dal 1881 al 1885",
+  "durata_s": 53.4,
+  "video": "v/quiz-una-e-falsa-pietralata-3.mp4",
+  "copertina": "p/quiz-una-e-falsa-pietralata-3.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 7.0,
+  "motivi_contenuto": [
+   "La storia del cardinal Rebiba e dell'origine del nome Rebibbia è eccellente, curiosa e legatissima al territorio",
+   "Galla Placidia è solo un odonimo: la sua vita non ha un legame storico reale con Pietralata, ma solo con il nome della via",
+   "La bugia sul Forte Pietralata è verosimile e la correzione aggiunge un dettaglio identitario notevole (è il più grande dei forti di Roma)"
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Sostituire la curiosità su Galla Placidia con un fatto storico o un aneddoto legato fisicamente al quartiere (es. gli studi De Paolis, il campo di concentramento di Casal Bruciato o gli storici 'barocchetti')",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8. Tolto 1 punto (difetto grave) perché il terzo inferiore dello schermo resta vuoto per il 62% del video.",
+   "Struttura della rubrica rispettata in modo impeccabile: aggancio immediato, carte chiare e ottima chiusura col 'Ci sei cascato?'."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Dal secondo 0 al 45, ingrandire o riposizionare le carte e i box di testo per riempire meglio l'altezza verticale dello schermo ed evitare il fondo vuoto in basso.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.0 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.37 LUFS, picco 0.26)"
+  ],
+  "didascalia": "Una è falsa, a Pietralata: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-primavalle-2",
+  "rubrica": "Una è falsa",
+  "quartiere": "Primavalle",
+  "account": "primavalle",
+  "colore": "#9C3F5E",
+  "titolo": "Era «via del Pidocchio» · «Roma città aperta» a via Borromeo · Il Pineto: secondo parco di Roma",
+  "sottotitolo": "Puntata 2 · la bugia è la 2 · Lì girò «Europa '51»",
+  "durata_s": 53.9,
+  "video": "v/quiz-una-e-falsa-primavalle-2.mp4",
+  "copertina": "p/quiz-una-e-falsa-primavalle-2.jpg",
+  "voto_contenuto": 7.5,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Tutti e tre i fatti sono strettamente legati a Primavalle e zone limitrofe di competenza.",
+   "La bugia sul film di Rossellini è molto verosimile e la correzione con Europa '51 e le comparse locali è ottima.",
+   "Il dato sul Parco del Pineto come secondo parco più grande di Roma è impreciso (dopo Appia Antica, Veio, Castelfusano o Villa Doria Pamphilj a seconda dei criteri)."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Precisare il primato del Parco del Pineto (spesso citato come secondo parco urbano/seconda area verde per estensione dopo Villa Pamphilj nel Comune), per evitare contestazioni nei commenti.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Voto di partenza 8, -1 difetto grave (terzo basso dello schermo vuoto per il 62% del video), -0.5 difetto lieve (schermata finale dei verdetti ferma per circa 18 secondi).",
+   "Ottimo rispetto della struttura della rubrica: gancio immediato con nome del quartiere e chiusura con invito a commentare presenti.",
+   "Formato grafico chiaro e leggibile, ma l'impaginazione lascia troppa area vuota in basso durante quasi tutto il reel."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionare gli elementi grafici per riempire meglio la parte bassa dello schermo durante tutto il video",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 00:36 mostrare una locandina o una foto di scena di «Europa '51» a pieno schermo mentre si spiega la risposta falsa, per spezzare i 18 secondi di tabella fissa",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.1 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.16 LUFS, picco 0.17)"
+  ],
+  "didascalia": "Una è falsa, a Primavalle: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-torre-angela-2",
+  "rubrica": "Una è falsa",
+  "quartiere": "Torre Angela",
+  "account": "torre-angela",
+  "colore": "#A85A22",
+  "titolo": "Prenestina, da Preneste: Tivoli · Tor Bella Monaca, da Pietro Monaca · Torre Maura: vie con nomi di uccelli",
+  "sottotitolo": "Puntata 2 · la bugia è la 1 · Preneste è Palestrina",
+  "durata_s": 51.2,
+  "video": "v/quiz-una-e-falsa-torre-angela-2.mp4",
+  "copertina": "p/quiz-una-e-falsa-torre-angela-2.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 7,
+  "motivi_contenuto": [
+   "La bugia su Preneste/Palestrina è di cultura generale e non legata strettamente all'identità del quartiere.",
+   "La correzione della bugia è buona perché introduce via Gabina e l'antica città di Gabii, elemento identitario forte della zona.",
+   "Il fatto su Tor Bella Monaca (Pietro Monaca) è ottimo, mentre i nomi delle vie degli uccelli a Torre Maura è un'osservazione visibile a chiunque ci abiti."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Rendi la bugia più locale: invece di un banale errore geografico Preneste/Tivoli, costruisci l'inganno sulla storia della via Gabina o sulla presenza del parco archeologico di Gabii.",
+    "tipo": "voce"
+   },
+   {
+    "cosa": "Approfondisci il fatto sui nomi delle vie a Torre Maura, spiegando perché furono scelti i volatili o aggiungendo un dettaglio storico meno ovvio del semplice elenco stradale.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8. Tolto 1 punto per difetto grave: terzo inferiore dello schermo vuoto per oltre il 60% del video.",
+   "Struttura del format rispettata con ottimi tempi, carte chiare e presenza puntuale del 'Ci sei cascato?' finale.",
+   "Ritmo fluido, aggancio immediato nei primi 2 secondi e audio ben calibrato."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionare gli elementi verticalmente per riempire meglio la parte bassa dello schermo durante tutto il video.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.0 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.50 LUFS, picco 1.16)"
+  ],
+  "didascalia": "Una è falsa, a Torre Angela: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-torre-angela-3",
+  "rubrica": "Una è falsa",
+  "quartiere": "Torre Angela",
+  "account": "torre-angela",
+  "colore": "#A85A22",
+  "titolo": "Cambellotti e le scuole per i contadini · La lupa a Gabii · La Borghesiana, dai Borghese",
+  "sottotitolo": "Puntata 3 · la bugia è la 2 · A Gabii andarono a scuola",
+  "durata_s": 57.4,
+  "video": "v/quiz-una-e-falsa-torre-angela-3.mp4",
+  "copertina": "p/quiz-una-e-falsa-torre-angela-3.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 7.0,
+  "motivi_contenuto": [
+   "I tre fatti coprono bene la zona del VI Municipio e sono molto radicati nel territorio.",
+   "La bugia sulla lupa a Gabii è un po' facile da smascherare per cultura generale romana (la lupa è sul Tevere/Palatino per chiunque).",
+   "La correzione su Romolo e Remo mandati a studiare il greco a Gabii è ottima e riscatta la debolezza del quiz."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Rendere la bugia meno banale evitando l'allattamento della lupa (noto a tutti) e puntando invece su un dettaglio più sottile legato a Gabii e alle origini di Roma.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8. Togli 1 punto per difetto grave: terzo inferiore dello schermo vuoto per oltre il 60% del video (carte e schermata finale posizionate troppo in alto).",
+   "Ritmo e tempi perfetti: aggancio immediato, carte chiare, verdetto con spiegazione e ottima chiusura con call to action.",
+   "Audio ben bilanciato e grafiche coerenti con lo stile della rubrica."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Da 0:05 a 0:54 riorganizzare il layout verticale ingrandendo le card o centrandole meglio per riempire il terzo inferiore dello schermo che resta vuoto a lungo.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.0 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.23 LUFS, picco -0.02)"
+  ],
+  "didascalia": "Una è falsa, a Torre Angela: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-torrino-2",
+  "rubrica": "Una è falsa",
+  "quartiere": "Torrino",
+  "account": "torrino",
+  "colore": "#3E7A6C",
+  "titolo": "Mezzocammino: a metà strada · Un angolo di Giappone · Decima Malafede: oltre 6.000 ettari",
+  "sottotitolo": "Puntata 2 · la bugia è la 2 · È un angolo di Cina",
+  "durata_s": 57.3,
+  "video": "v/quiz-una-e-falsa-torrino-2.mp4",
+  "copertina": "p/quiz-una-e-falsa-torrino-2.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "I tre fatti appartengono pienamente al territorio coperto e sono curiosità azzeccate per chi ci vive.",
+   "La bugia sul Giappone è verosimile e la smentita con il quartiere cinese (Torrino Sud/Cina) è una chicca divertente.",
+   "L'etimologia di Mezzocammino è piuttosto nota a chi abita in zona, toglie un po' di effetto sorpresa."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Aggiungere un dettaglio visivo o aneddotico in più su Decima Malafede (es. che è la riserva naturale più grande del sistema RomaNatura) per rendere il terzo fatto meno arido.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8: tolto 1 punto perché il terzo inferiore dello schermo resta completamente vuoto per il 50% del video.",
+   "Tolto 0,5 punti per l'immagine della tabella finale rimasta ferma per oltre 8 secondi (da 36.9 s a 45 s durante la spiegazione).",
+   "Struttura del format rispettata con aggancio nei primi 2 secondi, ottima leggibilità delle carte e chiusura 'Ci sei cascato?' presente."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionare gli elementi grafici per occupare meglio la parte inferiore dello schermo durante tutto il video",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 37 s mostrare immagini delle vie con nomi cinesi (o mappe/cartelli) durante la spiegazione della bugia, anziché tenere la schermata di riepilogo ferma per oltre 8 secondi",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.22 LUFS, picco 1.94)"
+  ],
+  "didascalia": "Una è falsa, a Torrino: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-trieste-salario-1",
+  "rubrica": "Una è falsa",
+  "quartiere": "Trieste-Salario",
+  "account": "trieste-salario",
+  "colore": "#2F5D8A",
+  "titolo": "Villa Ada, nome di una regina · Mussolini arrestato a Villa Ada · La Madonna antichissima di Priscilla",
+  "sottotitolo": "la bugia è la 1 · Ada era la moglie del conte Telfener",
+  "durata_s": 45.7,
+  "video": "v/quiz-una-e-falsa-trieste-salario-1.mp4",
+  "copertina": "p/quiz-una-e-falsa-trieste-salario-1.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Fatti molto radicati nel quartiere (Villa Ada e Catacombe di Priscilla).",
+   "La bugia sul nome della regina è credibile perché Villa Ada fu effettivamente residenza reale dei Savoia.",
+   "Il finale è troncato e sbrigativo: manca una chiusa degna sul terzo fatto (la Madonna di Priscilla) e sulla spiegazione storica."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Aggiungi una frase di chiusura che confermi anche il fatto 3 (la Madonna di Priscilla del III secolo) invece di interrompere bruscamente dopo la spiegazione del punto due.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8.",
+   "-1 per difetto grave: terzo basso dello schermo vuoto per oltre il 60% del video.",
+   "-0.5 per difetto lieve: cartello iniziale di solo testo e grafica per oltre 3 secondi (da 0s a 5s)."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Aumentare le dimensioni delle schede e dei testi o riposizionarli per riempire meglio la parte bassa dello schermo durante tutto il video",
+    "tipo": "gratuita"
+   },
+   {
+    "cosa": "A 00:01 accorciare la schermata introduttiva con le tre carte coperte per mostrare prima la carta 1",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 4.2 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.20 LUFS, picco 1.03)"
+  ],
+  "didascalia": "Una è falsa, a Trieste-Salario: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ },
+ {
+  "id": "quiz-una-e-falsa-trieste-salario-3",
+  "rubrica": "Una è falsa",
+  "quartiere": "Trieste-Salario",
+  "account": "trieste-salario",
+  "colore": "#2F5D8A",
+  "titolo": "Winckelmann, morto a Roma · Villa Albani e il Parnaso di Mengs · Annibale al Ponte Salario",
+  "sottotitolo": "Puntata 3 · la bugia è la 1 · Fu ucciso a Trieste, nel 1768",
+  "durata_s": 57.7,
+  "video": "v/quiz-una-e-falsa-trieste-salario-3.mp4",
+  "copertina": "p/quiz-una-e-falsa-trieste-salario-3.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 7,
+  "motivi_contenuto": [
+   "Il gioco su Winckelmann morto a Trieste (città) per un quartiere che si chiama Trieste è molto intelligente e calzante.",
+   "I fatti veri su Villa Albani e sul Ponte Salario con Annibale sono storicamente rilevanti e fortemente legati al territorio.",
+   "La formulazione del fatto 1 è un po' debole prima dello svelamento, sembra una semplice nozione biografica prima di capire il nesso con la città di Trieste."
+  ],
+  "suggerimenti_contenuto": [
+   {
+    "cosa": "Esplicitare nella spiegazione finale il paradosso: la piazza è nel quartiere Trieste, ma lui è morto assassinato proprio nella città di Trieste, rendendo la coincidenza ancora più gustosa.",
+    "tipo": "voce"
+   }
+  ],
+  "motivi_reel": [
+   "Partenza da 8: tolto 1 punto per difetto grave (terzo basso dello schermo vuoto per il 62% del video, carte e tabelle troppo raggruppate in alto).",
+   "Struttura della rubrica e tempi rispettati molto bene: gancio chiaro, spiegazione precisa e chiusura completa con 'Ci sei cascato?'.",
+   "Immagini e testi sulle schede chiari, audio ben sincronizzato e privo di difetti lievi di ritmo."
+  ],
+  "suggerimenti_reel": [
+   {
+    "cosa": "Da 00:00 a 00:55 riposizionare o ingrandire le schede, la tabella dei verdetti e la schermata finale per riempire meglio il terzo inferiore dello schermo ed evitare il grande vuoto blu.",
+    "tipo": "gratuita"
+   }
+  ],
+  "correzioni_codice": [
+   "coda accorciata da 3.7 s a 2.5 s",
+   "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.19 LUFS, picco 0.77)"
+  ],
+  "didascalia": "Una è falsa, a Trieste-Salario: quale? Scrivi 1, 2 o 3 nei commenti.",
+  "didascalia_nota": "Bozza dal modello della rubrica: fonti e crediti arrivano con la fase 0.",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-11-20T23:55:00+01:00",
+  "origine": "taratura del 20 novembre (reel già fatti)"
+ }
+]

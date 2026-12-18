@@ -1,0 +1,151 @@
+{
+ "durata_s": 41.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Monte Verde, Donna O'Limpia, il Dopo Guerra. Il ricetto è un ragazzino di borgata, furti, bagnine il tevere, expedienti, ma un giorno, sotto ponte sisto, si tufa dalla barca per salvare una rondine che sta annegando. Vive con la madre in una scuola occupata dalle famiglie sfrattate, un giorno la scuola crolla, muore sua madre e poco dopo anche il suo amico marcello. E il ricetto cresce in fretta. Questa storia è in un libro, ragazzi di vita, di Pierpa o Lopasolini, e tu, da ragazzino, dove giocaviam Monte Verde.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.6,
+    "t": "Monte Verde, Donna O'Limpia, il Dopo Guerra."
+   },
+   {
+    "da": 4.6,
+    "a": 12.7,
+    "t": "Il ricetto è un ragazzino di borgata, furti, bagnine il tevere, expedienti, ma un giorno,"
+   },
+   {
+    "da": 12.7,
+    "a": 18.2,
+    "t": "sotto ponte sisto, si tufa dalla barca per salvare una rondine che sta annegando."
+   },
+   {
+    "da": 18.2,
+    "a": 24.5,
+    "t": "Vive con la madre in una scuola occupata dalle famiglie sfrattate, un giorno la scuola crolla,"
+   },
+   {
+    "da": 24.5,
+    "a": 28.3,
+    "t": "muore sua madre e poco dopo anche il suo amico marcello."
+   },
+   {
+    "da": 28.3,
+    "a": 31.1,
+    "t": "E il ricetto cresce in fretta."
+   },
+   {
+    "da": 31.1,
+    "a": 38.3,
+    "t": "Questa storia è in un libro, ragazzi di vita, di Pierpa o Lopasolini, e tu, da ragazzino, dove"
+   },
+   {
+    "da": 38.3,
+    "a": 39.5,
+    "t": "giocaviam Monte Verde."
+   }
+  ],
+  "fine_voce_s": 39.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    31.899999618530273,
+    31.600000381469727,
+    19.700000762939453
+   ],
+   [
+    22.200000762939453,
+    33.900001525878906,
+    18.600000381469727
+   ],
+   [
+    5.099999904632568,
+    40.099998474121094,
+    8.199999809265137
+   ],
+   [
+    4.699999809265137,
+    19.799999237060547,
+    9.0
+   ],
+   [
+    30.899999618530273,
+    35.20000076293945,
+    21.299999237060547
+   ],
+   [
+    36.29999923706055,
+    43.599998474121094,
+    25.899999618530273
+   ],
+   [
+    35.70000076293945,
+    45.5,
+    26.299999237060547
+   ],
+   [
+    6.599999904632568,
+    29.100000381469727,
+    11.100000381469727
+   ],
+   [
+    6.599999904632568,
+    33.599998474121094,
+    11.699999809265137
+   ],
+   [
+    2.799999952316284,
+    12.0,
+    8.100000381469727
+   ],
+   [
+    2.799999952316284,
+    22.700000762939453,
+    1.5
+   ],
+   [
+    3.5,
+    11.5,
+    2.4000000953674316
+   ],
+   [
+    3.5,
+    18.399999618530273,
+    2.299999952316284
+   ],
+   [
+    3.5,
+    16.200000762939453,
+    2.200000047683716
+   ],
+   [
+    18.200000762939453,
+    28.799999237060547,
+    5.800000190734863
+   ],
+   [
+    18.200000762939453,
+    28.899999618530273,
+    5.900000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.25
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-monteverde-01-ragazzi-di-vita"
+}

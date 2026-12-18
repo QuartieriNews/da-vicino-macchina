@@ -1,0 +1,96 @@
+{
+ "id": "quiz-quizzone-aurelio-2",
+ "rubrica": "il-quizzone",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-quizzone-aurelio-2.mp4",
+ "titolo": "Apre la fermata della metro Baldo degli Ubaldi. Ma Baldo degli Ubaldi, chi era?",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale: è una domanda basata solo sul nome di una via, pura cultura generale senza legame reale con il quartiere.",
+   "Non c'è alcuna ricompensa o aneddoto locale: Baldo degli Ubaldi non ha mai avuto a che fare con l'Aurelio.",
+   "Il raddoppio ('di che città era?') è un altro quiz nozionistico scolastico del tutto slegato dal territorio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente il soggetto: anziché chiedere la biografia del personaggio storico, fare una domanda sulla costruzione o sulle particolarità della stazione metro stessa (es. profondità, ritrovamenti, architettura).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1309,
+   "token_out": 242,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: a 0-2 s sia la voce che la grafica dicono solo «Aurelio» anziché «quartiere Aurelio».",
+   "Togli 1 punto per difetto grave: la domanda parte a 14-15 s, superando il limite di circa 12 secondi con apertura e ruota troppo lunghe."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s cambiare la scritta e la voce iniziale dicendo «quartiere Aurelio» invece di «Aurelio» da solo, come previsto dalla regola dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 2 e 14 s accorciare la sigla e la rotazione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5703,
+   "token_out": 293,
+   "usd": 0.00538,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Aurelio 2000 ci passate ogni giorno, ma lo sapete? E d'acqua voi il cui sono di …»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 5.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:26",
+ "contenuto_v1": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola esplicitamente la regola: è cultura generale mascherata dal nome di una via o stazione metro.",
+   "La risposta e la spiegazione non offrono alcun fatto curioso legato al territorio, solo nozioni biografiche sul giurista.",
+   "Anche la domanda di raddoppio chiede una nozione scolastica generale senza attinenza con la vita del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente il soggetto: anziché chiedere chi fosse il personaggio storico della via, fare una domanda sulla costruzione o particolarità della stazione metro (es. profondità, ritrovamenti, architettura sotterranea).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il prolungamento della metro A fino a Battistini con la stazione Baldo degli Ubaldi è stato inaugurato il 1° gennaio 2000 (o fine dicembre 1999/maggio 2000 per alcune tratte specifiche, verificare la data esatta di apertura al pubblico)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1212,
+   "token_out": 301,
+   "usd": 0.00204,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

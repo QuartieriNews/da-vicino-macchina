@@ -1,0 +1,66 @@
+{
+ "id": "quiz-quizzone-primavalle-2",
+ "rubrica": "il-quizzone",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-quizzone-primavalle-2.mp4",
+ "titolo": "Il cardinale Mezzofanti non uscì mai dall'Italia, ma parlava decine di lingue. Lord Byron lo chiamò in un modo. Quale?",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Cultura generale pura: il legame con Primavalle è solo il nome della via",
+   "Non c'è nulla che chi vive a Primavalle possa sapere per esperienza o attaccamento al territorio",
+   "Viola esplicitamente la regola contro le domande nate solo dall'odonimo (esattamente come il caso Pietralata-Mozart)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Bocciare il soggetto e rifare il quiz su un luogo, una storia o un fatto reale di Primavalle (es. le origini delle case popolari, il Forte Trionfale, l'ex manicomio di S. Maria della Pietà)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "_uso": {
+   "token_in": 1216,
+   "token_out": 222,
+   "usd": 0.00174,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda effettiva parte a circa 27s, introduzione e ruota risultano troppo lunghe rispetto al ritmo ideale.",
+   "Presente una schermata prevalentemente testuale e scura tra i secondi 16 e 38.",
+   "Struttura del format rispettata con pertinenza visiva nella seconda parte."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare la sigla e la fase della ruota per anticipare la domanda entro i primi 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire elementi visivi o immagini di sfondo durante la lettura della domanda tra 16s e 27s per evitare lo sfondo vuoto.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6255,
+   "token_out": 263,
+   "usd": 0.00568,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:35"
+}

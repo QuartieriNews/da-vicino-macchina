@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "È il classico errore vietato dalle regole: si usa il nome della piazza per fare una domanda di storia e geografia generale sulle acciaierie di Terni.",
+   "Nessun legame reale con la vita, i luoghi o l'esperienza quotidiana di chi vive a Garbatella.",
+   "Anche il raddoppio insiste sulla biografia militare di Brin anziché raccontare il quartiere (e storppia i nomi delle navi Duilio e Dandolo)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riscrivere completamente la domanda concentrandosi sulla nascita di Garbatella a Piazza Brin (ad esempio sulla prima pietra, sui lotti originari o sull'architettura della piazza) invece che sulla biografia di Brin a Terni.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1216,
+   "token_out": 245,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto per difetto grave: la domanda e le relative opzioni arrivano solo a 27 secondi (molto oltre il limite di 12 secondi).",
+   "-0.5 punti per difetto lieve: cartello di testo della domanda su sfondo scuro fermo per oltre 10 secondi (da 16 a 27 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16-27 s snellire l'introduzione alla prima domanda in modo che quesito e opzioni compaiano entro 12 secondi dall'inizio del video.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16-27 s inserire un'immagine di repertorio o una foto d'epoca sotto il testo della domanda per evitare il cartello a sfondo vuoto.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6043,
+   "token_out": 286,
+   "usd": 0.0056,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Chiedere chi posò la prima pietra, o che cosa si legge sulla lapide della piazza",
+  "p": "Parte da piazza Brin ma chiede delle acciaierie di Terni",
+  "r": 6.0,
+  "n": "Coda di 5,2 s"
+ },
+ "id": "quiz-quizzone-garbatella-3",
+ "avvisi_codice": []
+}

@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-marconi-01-la-torta-in-cielo",
+ "rubrica": "scritto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-marconi-01-la-torta-in-cielo-1080p.mp4",
+ "titolo": "scritto qui marconi 01 la torta in cielo",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Perfetta aderenza al format: Gianni Rodari ha davvero ambientato La torta in cielo al Trullo.",
+   "La narrazione incuriosisce e rivela il titolo solo alla fine come da promessa.",
+   "Il Trullo rientra a pieno titolo nell'account Marconi da vicino e l'ambientazione è iconica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Citare un dettaglio o un angolo ancora più preciso del Trullo (come Monte Cucco o via del Trullo) per rendere il legame visivo immediato per chi ci abita.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1001,
+   "token_out": 213,
+   "usd": 0.00155,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Aggiunto 0,5 punti per l'ottima animazione visiva del disco volante e degli elementi grafici che rendono il reel dinamico e memorabile.",
+   "Nessun difetto grave o lieve riscontrato: struttura, ritmi e riferimenti al quartiere Marconi / Trullo ben gestiti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4780,
+   "token_out": 147,
+   "usd": 0.00414,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:22"
+}

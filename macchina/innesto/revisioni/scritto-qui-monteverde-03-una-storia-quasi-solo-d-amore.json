@@ -1,0 +1,71 @@
+{
+ "id": "scritto-qui-monteverde-03-una-storia-quasi-solo-d-amore",
+ "rubrica": "scritto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A3/a/scritto-qui-monteverde-03-una-storia-quasi-solo-d-amore-1080p.mp4",
+ "titolo": "scritto qui monteverde 03 una storia quasi solo d amore",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il libro è perfettamente a tema ('Una storia quasi solo d'amore' di Paolo Di Paolo), ma il luogo a Monteverde Vecchio rimane generico ('davanti al teatro')",
+   "Manca il gioco di riconoscimento visivo di un posto preciso del quartiere prima di svelare il titolo",
+   "La trama è riassunta in modo un po' sbrigativo e la domanda finale non valorizza il legame con il quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il luogo esatto di Monteverde Vecchio (la via o la piazzetta dove si immagina/si trova la scuola di teatro) per far riconoscere il posto a chi guarda",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la chiusura: invece di una domanda generica ('dove ti sei innamorato?'), chiudere chiedendo se conoscevano questo romanzo ambientato tra le loro strade",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1000,
+   "token_out": 304,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Da 13 a 30 s si usano illustrazioni generiche e astratte invece di foto vere del quartiere e dei luoghi della storia (-1 punto).",
+   "La stessa immagine del parco di Villa Sciarra resta a schermo da 30 a 37 s e poi ritorna sullo sfondo della scheda finale, rendendo il visivo monotono (-0.5 punti)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 13 a 30 s sostituire le grafiche vettoriali generiche con fotografie o scorci reali di Monteverde e del teatro/scuola di recitazione.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 30 s inserire una foto diversa del quartiere per accompagnare la rivelazione del libro, evitando di riutilizzare lo scorcio di Villa Sciarra già visto all'inizio.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4691,
+   "token_out": 295,
+   "usd": 0.00462,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:10"
+}

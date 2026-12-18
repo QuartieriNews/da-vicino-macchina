@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Storia locale potentissima, identitaria e profondamente legata al Parco degli Acquedotti e all'area tra Cinecittà e Appio Claudio.",
+   "La domanda sulla Scuola 725 di don Roberto Sardelli è perfetta: non banale per un romano qualsiasi, ma memoria viva per il quartiere.",
+   "La domanda di raddoppio sul perché del numero '725' stimola benissimo la curiosità e i commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la trascrizione e la pronuncia dei nomi: 'don Roberto Sardelli' (non d'Orroberto) e 'Scuola di Barbiana' (opzione trabocchetto, utile specificare brevemente che è quella di Don Milani per non confonderla).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1089,
+   "token_out": 252,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.5,
+  "g": "Molto interessante",
+  "m": "Tenere così: è da prima settimana",
+  "p": "La Scuola 725 nelle baracche degli acquedotti: storia che i nonni ricordano",
+  "r": 7.0,
+  "n": "Foto pertinenti"
+ },
+ "id": "quiz-quizzone-cinecitta-3",
+ "avvisi_codice": [
+  "picco audio 2.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.3 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda con le opzioni arriva solo a 25 secondi: tutta l'introduzione è troppo lunga.",
+   "Il cartello della domanda è un blocco di solo testo su sfondo nero che dura circa 15 secondi senza immagini di supporto.",
+   "La coda finale dopo la voce dura 4,3 secondi, oltre la soglia massima di 3 secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 05-15 s snellire sigla, animazione della ruota e preambolo per mostrare la domanda con le opzioni entro 12 secondi dall'inizio",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 15-30 s inserire immagini storiche degli acquedotti o baracche sotto il testo invece di lasciare il riquadro nero per 15 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 53.9 s tagliare la schermata finale per ridurre la coda sotto i 3 secondi (attualmente 4,3 s)",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6118,
+   "token_out": 344,
+   "usd": 0.00588,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

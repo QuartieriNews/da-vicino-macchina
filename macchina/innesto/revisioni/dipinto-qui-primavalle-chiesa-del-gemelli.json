@@ -1,0 +1,54 @@
+{
+ "id": "dipinto-qui-primavalle-chiesa-del-gemelli",
+ "rubrica": "dipinto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/14-Primavalle/dipinto-qui-primavalle-chiesa-del-gemelli.mp4",
+ "titolo": "dipinto qui primavalle chiesa del gemelli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La chiesa del Policlinico Gemelli (San Giuseppe Moscati / Sacro Cuore) è un punto di riferimento noto per chi frequenta la zona Pineta Sacchetti/Trionfale.",
+   "Mancano il testo, l'indicazione dell'artista e il cartellino descrittivo per valutare appieno l'abbinamento artistico.",
+   "Il soggetto è molto specifico dell'area dell'ospedale, ma senza dettagli narrativi resta un quiz puramente visivo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nel cartellino finale la corretta intitolazione della chiesa, l'anno e il pittore di riferimento per completare la promessa della rubrica.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 850,
+   "token_out": 245,
+   "usd": 0.00156,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica pienamente rispettata, con animazione progressiva a mosaico dorato e cartellino chiaro.",
+   "Aggiunto mezzo punto (+0,5) per l'ottima resa visiva dell'effetto Klimt con i dettagli oro e mosaico che rendono il reel accattivante.",
+   "Nessun difetto grave o lieve riscontrato: ritmo corretto, confronto dal vero ben allineato e chiusura con call to action puntuale."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 178,
+   "usd": 0.00294,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:30"
+}

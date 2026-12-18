@@ -1,0 +1,81 @@
+{
+ "id": "vip-montesacro-silvio-piola",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/montesacro/vip-montesacro-silvio-piola.mp4",
+ "titolo": "vip montesacro silvio piola",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è ridotto a una menzione generica ('a Città Giardino') senza via, casa o aneddoto locale",
+   "La storia della finta morte è curiosa, ma non ha nulla a che fare con Montesacro",
+   "Manca completamente la domanda finale per ingaggiare il pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare dove viveva esattamente a Città Giardino (via o piazza) e raccontare un dettaglio o aneddoto della sua vita quotidiana lì",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi abita a Montesacro a commentare",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1103,
+   "token_out": 257,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 grave: nei primi 2 secondi la voce non dice il nome del quartiere (appare solo in sovrimpressione, la voce dice «L'11 gennaio 1945...»).",
+   "-1 grave: manca completamente la domanda/sfida finale di chiusura (chiusura senza invito né domanda, si ferma al record a 48 s) e troppa grafica astratta con numeri a pieno schermo.",
+   "Totale: 8 - 1 - 1 = 6."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s far pronunciare alla voce il nome del quartiere («A Montesacro...») anziché partire solo con la data.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 45-48 s inserire una domanda finale detta e scritta rivolta al pubblico per stimolare i commenti, come richiesto dalla rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 09-18 s e 29-36 s sostituire le schermate grafiche verdi di solo testo/numeri con immagini d'archivio di Silvio Piola o luoghi del quartiere.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5483,
+   "token_out": 389,
+   "usd": 0.00557,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "picco audio 1.5 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:38"
+}

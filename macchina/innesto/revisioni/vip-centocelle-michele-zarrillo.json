@@ -1,0 +1,78 @@
+{
+ "id": "vip-centocelle-michele-zarrillo",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-michele-zarrillo.mp4",
+ "titolo": "vip centocelle michele zarrillo",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca completamente un luogo preciso di Centocelle (via, piazza o scuola).",
+   "È solo una biografia/discografia di Zarrillo senza nessun aneddoto legato al quartiere.",
+   "La promessa della rubrica (dove ha vissuto e la storia locale) non viene mantenuta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere il luogo esatto di Centocelle dove Zarrillo è cresciuto o ha iniziato a suonare e un aneddoto legato al quartiere anziché elencare la carriera.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda finale chiedendo se qualcuno lo ricorda nel quartiere o nei primi concerti di zona.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La canzone di Renato Zero citata è 'Sesso o esse' (1979), non 'Cessso OS'."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1077,
+   "token_out": 295,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per la sequenza prolungata di soli cartelli di testo e numeri senza immagini reali tra 9 e 36 s (manca varietà e pertinenza visiva).",
+   "Togli 1 punto perché la storia non mostra luoghi precisi del quartiere legati alla vita del cantante, ma solo una foto generica della stazione ripetuta all'inizio e alla fine.",
+   "Il ritmo del racconto è buono e la chiusura rispetta i tempi previsti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "tra 9 e 36 s sostituire le schermate di testo a sfondo scuro con foto d'epoca, copertine di dischi o luoghi reali legati alla carriera e all'infanzia nel quartiere",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 51 s non ripetere la stessa foto della stazione già usata all'inizio, inserire un altro scorcio del quartiere",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6029,
+   "token_out": 321,
+   "usd": 0.00573,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La canzone di Renato Zero citata è 'Sesso o esse' (1979), non 'Cessso OS'."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "fatto da verificare: La canzone di Renato Zero citata è 'Sesso o esse' (1979), non 'Cessso OS'."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:24"
+}

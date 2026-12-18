@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-trieste-01-che-la-festa-cominci",
+ "rubrica": "scritto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-trieste-01-che-la-festa-cominci-1080p.mp4",
+ "titolo": "scritto qui trieste 01 che la festa cominci",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "La trama di Ammaniti ambientata a Villa Ada è perfetta per la rubrica: assurda, divertente e legatissima al luogo.",
+   "La struttura della rubrica è rispettata, svelando titolo e autore solo alla fine.",
+   "La domanda finale è debole e banale rispetto alla follia della trama appena raccontata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la call to action finale: invece di chiedere genericamente 'che festa organizzeresti', chiedi se conoscevano questo romanzo ambientato proprio dentro Villa Ada.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1005,
+   "token_out": 209,
+   "usd": 0.00154,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto GRAVE: nei primi 2 secondi non si usa la formula d'apertura obbligatoria «quartieri Trieste e Salario» sia nella voce che nel testo (dice solo 'Villa Ada' e 'due passi dal Trieste').",
+   "Narrazione ottima, ritmo incalzante e perfetta corrispondenza visiva tra testo e immagini.",
+   "Rivelazione del libro chiara, leggibile e ben impaginata, con chiusura interattiva nei tempi previsti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce per nominare esplicitamente i «quartieri Trieste e Salario» come da regola dei nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4687,
+   "token_out": 259,
+   "usd": 0.00449,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:30"
+}

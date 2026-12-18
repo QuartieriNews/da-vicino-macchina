@@ -1,0 +1,153 @@
+{
+ "durata_s": 55.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Al torrino c'è un viale per un poeta citato da Shakespeare ma molti pensarono a Virgilio è viale, peato, battista spagnoli, ma chi era? Battista spagnoli, detto il Mantovano, nasce a Mantovano nel 1448 e diventa frate carmilitano. Nel 1513 guiderà tutto l'ordine. Scrive più di 50.000 versi in latino. L'utero ricorderà che fu prima poeta che l'esse da Bambino e verrasmo lo chiama il Virgilio Cristiano. E in penne da mort perdute un personaggio di Shakespeare cita il primo verso di una sua ecloga attribuendolo al vecchio Mantovano. I diversi lettori hanno pensato a Virgilio il più celebre dei Mantovani. Invece era lui. E tu che cosa cambieresti di viale spagnoli?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Al torrino c'è un viale per un poeta citato da Shakespeare ma molti pensarono a Virgilio"
+   },
+   {
+    "da": 7.0,
+    "a": 15.0,
+    "t": "è viale, peato, battista spagnoli, ma chi era? Battista spagnoli, detto il Mantovano,"
+   },
+   {
+    "da": 15.0,
+    "a": 24.0,
+    "t": "nasce a Mantovano nel 1448 e diventa frate carmilitano. Nel 1513 guiderà tutto l'ordine."
+   },
+   {
+    "da": 25.0,
+    "a": 31.0,
+    "t": "Scrive più di 50.000 versi in latino. L'utero ricorderà che fu prima poeta che l'esse da Bambino"
+   },
+   {
+    "da": 31.0,
+    "a": 38.0,
+    "t": "e verrasmo lo chiama il Virgilio Cristiano. E in penne da mort perdute un personaggio di Shakespeare"
+   },
+   {
+    "da": 38.0,
+    "a": 43.0,
+    "t": "cita il primo verso di una sua ecloga attribuendolo al vecchio Mantovano."
+   },
+   {
+    "da": 43.0,
+    "a": 49.0,
+    "t": "I diversi lettori hanno pensato a Virgilio il più celebre dei Mantovani. Invece era lui."
+   },
+   {
+    "da": 49.0,
+    "a": 52.0,
+    "t": "E tu che cosa cambieresti di viale spagnoli?"
+   }
+  ],
+  "fine_voce_s": 52.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.5,
+    11.800000190734863,
+    3.0
+   ],
+   [
+    18.0,
+    12.0,
+    2.799999952316284
+   ],
+   [
+    20.799999237060547,
+    26.100000381469727,
+    10.100000381469727
+   ],
+   [
+    19.5,
+    23.299999237060547,
+    11.899999618530273
+   ],
+   [
+    23.200000762939453,
+    34.70000076293945,
+    19.5
+   ],
+   [
+    13.199999809265137,
+    16.200000762939453,
+    13.5
+   ],
+   [
+    24.700000762939453,
+    29.399999618530273,
+    18.200000762939453
+   ],
+   [
+    21.5,
+    24.5,
+    18.899999618530273
+   ],
+   [
+    14.800000190734863,
+    19.700000762939453,
+    18.399999618530273
+   ],
+   [
+    23.399999618530273,
+    34.0,
+    19.0
+   ],
+   [
+    19.399999618530273,
+    17.899999618530273,
+    20.799999237060547
+   ],
+   [
+    19.399999618530273,
+    20.0,
+    18.600000381469727
+   ],
+   [
+    21.5,
+    21.700000762939453,
+    20.0
+   ],
+   [
+    28.700000762939453,
+    37.400001525878906,
+    26.600000381469727
+   ],
+   [
+    16.0,
+    24.399999618530273,
+    4.0
+   ],
+   [
+    16.600000381469727,
+    26.799999237060547,
+    18.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Al torrino c'è un viale per un poeta citato da Shakespeare ma molti pensarono a …»): va detto «quartiere Torrino»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torrino-1"
+}

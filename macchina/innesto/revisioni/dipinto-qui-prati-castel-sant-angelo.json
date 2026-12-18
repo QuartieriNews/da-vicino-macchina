@@ -1,0 +1,79 @@
+{
+ "id": "dipinto-qui-prati-castel-sant-angelo",
+ "rubrica": "dipinto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-prati-castel-sant-angelo.mp4",
+ "titolo": "dipinto qui prati castel sant angelo",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Castel Sant'Angelo appartiene storicamente e toponomasticamente a Borgo, non a Prati, pur essendone ai margini",
+   "È un monumento famosissimo e iper-turistico di Roma, privo di quel senso intimo e quotidiano di quartiere che cerca la rubrica",
+   "Mancano testo, didascalia e indicazioni sul pittore, riducendo l'esperienza a un indovinello generico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Scegliere uno scorcio davvero identitario e interno a Prati (es. piazza dei Quiriti, via Cola di Rienzo, mercato Trionfale)",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire a schermo il cartellino con luogo esatto, pittore di riferimento e anno di ispirazione",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Castel Sant'Angelo si trova nel rione Borgo (R. XIV), non nel rione Prati (R. XXII)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 846,
+   "token_out": 327,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: -1 per mancato rispetto della regola del nome (a 00:00 la prima scritta riporta solo 'PRATI' anziché 'quartiere Prati')",
+   "Grafica e animazione del quadro nello stile di Van Gogh molto riuscite e coinvolgenti (+0,5)",
+   "-0,5 per l'assenza del foglio bianco iniziale nei primi 2 secondi: il dipinto è già quasi del tutto visibile all'apertura"
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la testatina in alto da «DIPINTO QUI · PRATI» a «DIPINTO QUI · QUARTIERE PRATI» per rispettare la regola del nome",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:00 iniziare con il foglio bianco/vuoto nei primissimi istanti prima che il quadro prenda forma",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 316,
+   "usd": 0.00352,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Castel Sant'Angelo si trova nel rione Borgo (R. XIV), non nel rione Prati (R. XXII)"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Castel Sant'Angelo si trova nel rione Borgo (R. XIV), non nel rione Prati (R. XXII)"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:29"
+}

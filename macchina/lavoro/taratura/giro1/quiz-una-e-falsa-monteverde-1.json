@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sui sette colli di Roma è troppo facile: è nozione di cultura generale scolastica, non un dettaglio che scopri conoscendo Monteverde.",
+   "La spiegazione finale non aggiunge nessun fatto storico o aneddoto nuovo: si limita a ribadire che il Gianicolo non è uno dei sette colli.",
+   "I due fatti veri (Pasolini a Monteverde e il Vascello nel 1849) sono arcinoti a chiunque viva nel quartiere e mancano di un taglio sorprendente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia sui sette colli con un dettaglio o aneddoto falso ma credibile legato specificamente alle vie o ai luoghi di Monteverde.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Nella spiegazione finale, spiegare il motivo storico o l'aneddoto dietro la smentita invece di ripetere solo che è falsa.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 902,
+   "token_out": 299,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere così; portare «Ci sei cascato?» in tutta la serie",
+  "p": "«Il Gianicolo è uno dei sette colli»: ci cascano in tanti",
+  "r": 7.0,
+  "n": "C'è la schermata «Ci sei cascato?»: funziona"
+ },
+ "id": "quiz-una-e-falsa-monteverde-1",
+ "avvisi_codice": [
+  "picco audio 1.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Struttura del quiz rispettata con ritmo fluido e chiusura «Ci sei cascato?» presente.",
+   "Audio in clipping con picco a +1.5 dBFS.",
+   "Coda finale dopo l'audio troppo lunga (4 secondi)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Abbassare il guadagno audio per eliminare il picco di +1.5 dBFS ed evitare distorsioni.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 46 s tagliare la schermata finale con i titoli di coda per ridurre il silenzio sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5305,
+   "token_out": 232,
+   "usd": 0.00485,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

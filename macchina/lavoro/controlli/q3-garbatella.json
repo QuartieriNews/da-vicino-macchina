@@ -1,0 +1,63 @@
+{
+ "durata_s": 58.67,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -0.3,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Garbatella 1920 una domanda per chi passa da piazza Brin ed ecco a voi il quizzone di garbatella! Gira la ruota! Tema di oggi storia 18 febbraio 1920 la garbatella nasce in piazza benedetto Brin Brin era un ingegnere navale e volle le acciaierie lontano dal mare Dove? A Terni? A Torino? O a Brescia? 5 secondi! A Terni! Lontano dalla costa! Le navi nemiche non potevano colpirle Brin fu anche ministro della Marina e degli esteri Radduppi, le sue corazzate Duglio e D'Angolo avevano cannoni enormi Da quante tonnellate? Rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Garbatella 1920 una domanda per chi passa da piazza Brin"
+   },
+   {
+    "da": 7.0,
+    "a": 13.8,
+    "t": "ed ecco a voi il quizzone di garbatella! Gira la ruota!"
+   },
+   {
+    "da": 13.8,
+    "a": 21.8,
+    "t": "Tema di oggi storia 18 febbraio 1920 la garbatella nasce in piazza benedetto Brin"
+   },
+   {
+    "da": 21.8,
+    "a": 26.8,
+    "t": "Brin era un ingegnere navale e volle le acciaierie lontano dal mare"
+   },
+   {
+    "da": 26.8,
+    "a": 41.9,
+    "t": "Dove? A Terni? A Torino? O a Brescia? 5 secondi! A Terni! Lontano dalla costa! Le navi nemiche non potevano colpirle"
+   },
+   {
+    "da": 41.9,
+    "a": 45.9,
+    "t": "Brin fu anche ministro della Marina e degli esteri"
+   },
+   {
+    "da": 45.9,
+    "a": 50.9,
+    "t": "Radduppi, le sue corazzate Duglio e D'Angolo avevano cannoni enormi"
+   },
+   {
+    "da": 50.9,
+    "a": 53.9,
+    "t": "Da quante tonnellate? Rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 53.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.8,
+ "tagli_al_minuto": 6.1,
+ "avvisi": [
+  "picco audio -0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.8 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con la nascita di Ostia moderna e Paolo Orlando è perfetto e molto identitario per chi vive lì.",
+   "La domanda sulle tre opzioni di nome del comitato è un po' debole e sa di indovinello formale su una sigla/denominazione.",
+   "Il raddoppio ('dove aveva cominciato a lavorare?') devia sulla biografia generica del personaggio invece di rimanere radicato su Ostia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia il raddoppio legandolo al territorio (es. chiedendo quale infrastruttura fondamentale di Ostia ha fortemente voluto Paolo Orlando, come la ferrovia Roma-Lido).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi il refuso nel parlato ('fince progettare' probabilmente era 'fece progettare').",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1070,
+   "token_out": 279,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Rendere le opzioni meno ovvie",
+  "p": "Paolo Orlando e «Pro Roma Marittima»: la risposta si indovina dalle opzioni",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-ostia-3",
+ "avvisi_codice": [
+  "picco audio 0.4 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda arriva troppo tardi (a 25 secondi anziché entro 12).",
+   "Cartello di solo testo su sfondo scuro troppo lungo durante la domanda (circa 9 secondi).",
+   "Immagine della rivelazione poco valorizzata (piccola cornice orizzontale anziché pieno schermo)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Tra 0 e 25 s tagliare e velocizzare l'introduzione: la ruota e la spiegazione preliminare ritardano troppo la comparsa delle opzioni della domanda",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 15 s inserire un'immagine storica o di repertorio di Ostia / viale Paolo Orlando invece del cartello nero di solo testo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 37 s ingrandire l'immagine storica della risposta a tutto schermo invece di lasciarla in un piccolo riquadro centrale",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6115,
+   "token_out": 326,
+   "usd": 0.00581,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

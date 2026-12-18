@@ -1,0 +1,84 @@
+{
+ "id": "vip-garbatella-clio-ferracuti",
+ "rubrica": "vip-del-quartiere",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-clio-ferracuti.mp4",
+ "titolo": "vip garbatella clio ferracuti",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo e ricchissimo di dettagli precisi (Lotto 12, Palladium, via Benzoni).",
+   "La storia personale di riscatto sportivo funziona molto bene ed è coinvolgente per chi abita in zona.",
+   "Manca completamente una domanda finale di interazione per chi guarda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale che inviti all'interazione (es. 'La conoscevi già o l'hai mai incrociata nei lotti?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la data dell'oro europeo di Francoforte: maggio 2026 è una data futura, si tratta degli Europei del 2022 a Gaziantep o di Francoforte/altra sede corretta",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "«Francoforte maggio 2026»: la data è nel futuro; inoltre l'oro europeo di Clio Ferracuti a Francoforte (o altra città) si riferisce a un campionato già disputato."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1085,
+   "token_out": 338,
+   "usd": 0.00208,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto per difetto grave: assenza di immagini reali della protagonista o del karate per interi passaggi chiave, sostituiti da sfondi generici o cartelli di testo (da 17 a 34 s e da 38 a 46 s).",
+   "Togliamo 0,5 punti per difetto lieve: cartelli grafici di solo testo/grafica statica che durano oltre 3 secondi (es. tra 22 e 30 s).",
+   "Togliamo 0,5 punti per difetto lieve: manca completamente la domanda o l'invito a rispondere nella chiusura (si ferma a una citazione)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a fine video (50-54 s) una domanda a voce e a schermo per stimolare i commenti, come richiesto dalla rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire le schermate di testo vuote tra 17 s e 30 s e tra 38 s e 46 s con foto reali dei luoghi citati (via Benzoni, palestre) o del contesto sportivo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la data nel parlato e nelle scritte (viene detto 'maggio 2026' a 0:02 e 'Francoforte 2026' a 0:48, date future errate per un evento già avvenuto).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 0:02 e 0:48 si cita 'maggio 2026' e 'Francoforte 2026' come evento passato: probabilmente si intendeva l'Europeo 2023 o simile."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6014,
+   "token_out": 517,
+   "usd": 0.00645,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: «Francoforte maggio 2026»: la data è nel futuro; inoltre l'oro europeo di Clio Ferracuti a Francoforte (o altra città) si riferisce a un campionato già disputato."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "fatto da verificare: «Francoforte maggio 2026»: la data è nel futuro; inoltre l'oro europeo di Clio Ferracuti a Francoforte (o altra città) si riferisce a un campionato già disputato."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:30"
+}

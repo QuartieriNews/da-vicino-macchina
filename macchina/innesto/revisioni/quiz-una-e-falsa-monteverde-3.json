@@ -1,0 +1,63 @@
+{
+ "id": "quiz-una-e-falsa-monteverde-3",
+ "rubrica": "una-e-falsa",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-b/quiz-una-e-falsa-monteverde-3.mp4",
+ "titolo": "Villa Sciarra, i pavoni bianchi · Forlanini e il bacillo · La stazione che si è spostata",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti sono tutti profondamente legati a luoghi identitari del quartiere (Villa Sciarra, ex Forlanini, Stazione Trastevere/Piazza Nievo).",
+   "La bugia su Carlo Forlanini è ben congegnata: plausibile e non smascherabile per banale nozionismo, con una correzione storica precisa che valorizza l'ospedale.",
+   "La voliera dei pavoni bianchi e lo spostamento della stazione sono aneddoti storici curiosi e molto vicini al vissuto di chi abita a Monteverde."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare meglio che l'ex stazione di Piazza Ippolito Nievo, pur chiamandosi Trastevere, segna proprio il confine storico e l'accesso fondamentale per Monteverde.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1147,
+   "token_out": 269,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli mezzo punto (-0,5) per schermata finale/tabella ferma per 10,7 s (da 38,6 s a 49,3 s) durante la spiegazione di Forlanini.",
+   "Struttura della rubrica e aggancio iniziale nei primi 2 secondi perfetti, con le tre carte e il richiamo finale.",
+   "Grafica pulita e leggibile, ottima animazione del conto alla rovescia e timbri precisi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 38-49 s: durante la spiegazione della bugia (Koch e Forlanini) mostrare un'immagine dedicata o animare/ingrandire la scheda 2 per evitare che l'intera schermata rimanga statica per quasi 11 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6379,
+   "token_out": 276,
+   "usd": 0.00582,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 10.7 s da 38.6 s"
+ ],
+ "quando": "2026-11-23 09:43"
+}

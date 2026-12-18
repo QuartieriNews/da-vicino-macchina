@@ -1,0 +1,63 @@
+{
+ "id": "quiz-una-e-falsa-primavalle-3",
+ "rubrica": "una-e-falsa",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-c/quiz-una-e-falsa-primavalle-3.mp4",
+ "titolo": "La villa dei Sacchetti · Il terreno del Gemelli, dono del papa · La statua di un imperatore",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Tutti e tre i fatti sono strettamente legati alla zona (Pineta Sacchetti e Gemelli) e ricchi di storia locale.",
+   "La bugia della statua è verosimile e non si scopre per banale cultura generale.",
+   "La spiegazione del dolio romano aggiunge una bella curiosità sulla vocazione agricola antica della zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio che la donazione di Pio XI nel 1934 fu a padre Gemelli per l'Università Cattolica, per dare ancora più precisione storica.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1135,
+   "token_out": 217,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 0,5 per la schermata finale della tabella rimasta ferma per 8,9 secondi (da 39,3 s a 48,2 s) durante la spiegazione.",
+   "Struttura, aggancio nei primi 2 secondi, leggibilità delle carte e chiusura 'Ci sei cascato?' pienamente rispettati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 39,3 s durante la spiegazione del dolio romano, inserire un'immagine del vaso o un dettaglio visivo invece di tenere la tabella ferma per quasi 9 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6186,
+   "token_out": 230,
+   "usd": 0.0055,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.9 s da 39.3 s"
+ ],
+ "quando": "2026-11-23 09:46"
+}

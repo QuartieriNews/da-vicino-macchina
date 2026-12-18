@@ -1,0 +1,161 @@
+{
+ "durata_s": 57.37,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.3,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il geologo di Sapiens ha studiato qui nel nostro municipio settimo. Vi ha pianuova, liceo classico Augusto, inaugurato nel 1937. È Mario Tozi, natua Roma nel 1959, apportato la terra in prima serata. Dopo il classico la laurea in scienze geologiche alla sapienza e il dottorato. Al CNR studia come si è evoluto il Mediterraneo. Dal 2006-2011 presiede il Parco Nazionale dell'Arcipella Gotoscano e dal 2013 è commissario del Parco della Piantica, non lontano dal suo vecchio riceo. Intanto la televisione, gaya, la gaya scienza con il triume d'usa fuori luogo e dal 2019 Sapiens, un solo pianeta su RAI-3. E tra i suoi libri ce ne è uno con un titolo perfetto, manuale geologico di sopravvivenza planetaria e voi chi ha fatto il liceo alla",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.4,
+    "t": "Il geologo di Sapiens ha studiato qui nel nostro municipio settimo. Vi ha"
+   },
+   {
+    "da": 5.4,
+    "a": 12.2,
+    "t": "pianuova, liceo classico Augusto, inaugurato nel 1937. È Mario Tozi, natua"
+   },
+   {
+    "da": 12.2,
+    "a": 18.5,
+    "t": "Roma nel 1959, apportato la terra in prima serata. Dopo il classico la"
+   },
+   {
+    "da": 18.5,
+    "a": 23.7,
+    "t": "laurea in scienze geologiche alla sapienza e il dottorato. Al CNR studia come"
+   },
+   {
+    "da": 23.7,
+    "a": 28.9,
+    "t": "si è evoluto il Mediterraneo. Dal 2006-2011 presiede il Parco Nazionale"
+   },
+   {
+    "da": 28.9,
+    "a": 33.2,
+    "t": "dell'Arcipella Gotoscano e dal 2013 è commissario del Parco della"
+   },
+   {
+    "da": 33.2,
+    "a": 39.1,
+    "t": "Piantica, non lontano dal suo vecchio riceo. Intanto la televisione, gaya, la gaya"
+   },
+   {
+    "da": 39.1,
+    "a": 44.8,
+    "t": "scienza con il triume d'usa fuori luogo e dal 2019 Sapiens, un solo pianeta"
+   },
+   {
+    "da": 44.8,
+    "a": 49.9,
+    "t": "su RAI-3. E tra i suoi libri ce ne è uno con un titolo perfetto, manuale"
+   },
+   {
+    "da": 49.9,
+    "a": 54.4,
+    "t": "geologico di sopravvivenza planetaria e voi chi ha fatto il liceo alla"
+   }
+  ],
+  "fine_voce_s": 54.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.899999618530273,
+    28.0,
+    17.700000762939453
+   ],
+   [
+    8.5,
+    14.399999618530273,
+    18.899999618530273
+   ],
+   [
+    8.5,
+    23.0,
+    11.699999809265137
+   ],
+   [
+    20.0,
+    3.9000000953674316,
+    9.899999618530273
+   ],
+   [
+    6.099999904632568,
+    21.700000762939453,
+    7.0
+   ],
+   [
+    7.599999904632568,
+    26.299999237060547,
+    11.100000381469727
+   ],
+   [
+    4.900000095367432,
+    6.699999809265137,
+    9.699999809265137
+   ],
+   [
+    4.900000095367432,
+    8.399999618530273,
+    11.0
+   ],
+   [
+    5.099999904632568,
+    12.100000381469727,
+    9.399999618530273
+   ],
+   [
+    29.100000381469727,
+    29.799999237060547,
+    25.600000381469727
+   ],
+   [
+    5.400000095367432,
+    3.700000047683716,
+    8.399999618530273
+   ],
+   [
+    11.899999618530273,
+    27.399999618530273,
+    10.0
+   ],
+   [
+    12.100000381469727,
+    32.099998474121094,
+    11.899999618530273
+   ],
+   [
+    6.0,
+    4.0,
+    11.0
+   ],
+   [
+    8.399999618530273,
+    39.79999923706055,
+    11.100000381469727
+   ],
+   [
+    13.199999809265137,
+    26.899999618530273,
+    7.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cinecitta-mario-tozzi"
+}

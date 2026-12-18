@@ -1,0 +1,77 @@
+{
+ "id": "vip-pietralata-loredana-lipperini",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-loredana-lipperini.mp4",
+ "titolo": "vip pietralata loredana lipperini",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca completamente un luogo preciso: 'tra Ponte Mammolo e Pietralata' è un'indicazione troppo vaga",
+   "Diventa presto un banale elenco di tappe del suo curriculum senza aneddoti legati alla vita nel quartiere",
+   "Manca del tutto la domanda finale che invita il pubblico a commentare e interagire"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un luogo esatto (via, piazza o punto di riferimento) dove la Lipperini è cresciuta o vive, citando un fatto o ricordo specifico legato a quel posto",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire alla fine una domanda rivolta a chi abita a Pietralata (ad esempio chiedendo se conoscevano il suo pseudonimo o se l'hanno mai incrociata in zona)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare l'elenco della carriera (Radio Radicale, blog, Rai) per fare spazio al legame reale con le strade del quartiere",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1075,
+   "token_out": 348,
+   "usd": 0.00211,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 difetto grave: a 44-49 s la chiusura non ha nessuna domanda finale, né a voce né scritta, violando la struttura chiave della rubrica.",
+   "-0.5 difetto lieve: a 43 s viene riutilizzata la stessa immagine della stazione metro Pietralata già vista nei primi secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 44 s sostituire la citazione finale con una domanda legata all'autrice o ai suoi libri su Pietralata, sia a voce che a schermo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 43 s sostituire la foto ripetuta della metro Pietralata con uno scorcio diverso del quartiere.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5483,
+   "token_out": 273,
+   "usd": 0.00514,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:47"
+}

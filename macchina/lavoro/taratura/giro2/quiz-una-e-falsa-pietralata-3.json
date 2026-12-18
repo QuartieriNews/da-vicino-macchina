@@ -1,0 +1,59 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La storia del cardinal Rebiba e dell'origine del nome Rebibbia è eccellente, curiosa e legatissima al territorio",
+   "Galla Placidia è solo un odonimo: la sua vita non ha un legame storico reale con Pietralata, ma solo con il nome della via",
+   "La bugia sul Forte Pietralata è verosimile e la correzione aggiunge un dettaglio identitario notevole (è il più grande dei forti di Roma)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la curiosità su Galla Placidia con un fatto storico o un aneddoto legato fisicamente al quartiere (es. gli studi De Paolis, il campo di concentramento di Casal Bruciato o gli storici 'barocchetti')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1092,
+   "token_out": 252,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Metà bassa dello schermo completamente vuota per gran parte del video (sia nell'intro a 0-5 s sia nella schermata finale a 46-51 s): -1 punto grave.",
+   "La struttura complessiva, il ritmo, la grafica delle carte e i timbri funzionano bene e rispettano la rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 e a 00:46 riempire o bilanciare meglio l'inquadratura: la metà inferiore dello schermo resta uno sfondo vuoto monocromatico.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 5686,
+   "token_out": 203,
+   "usd": 0.00503,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; cambiare la foto di Ponte Mammolo",
+  "p": "Rebibbia dal cardinale Rebiba, il forte",
+  "r": 6.0,
+  "n": "Una foto sferica deformata"
+ },
+ "id": "quiz-una-e-falsa-pietralata-3",
+ "avvisi_codice": [
+  "picco audio -0.6 dBFS"
+ ]
+}

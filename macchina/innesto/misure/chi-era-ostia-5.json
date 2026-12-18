@@ -1,0 +1,166 @@
+{
+ "durata_s": 59.94,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Ostia c'è una piazza dedicata agli uomini che hanno fatto nascere il lido, è piazza dei ravennati, ma chi erano? Erano braccianti della Romagna rimasti senza lavoro per la crisi delle risieie. A Ravenna fondano una associazione, la prima cooperativa di braccianti d'Italia. Nel 1884 vincono la pálto per bonificare la costa di Roma, partono in 420 uomini tra i 18 e i 30 anni, guidati da Federico Bazzini. Quando arrivano trovano solo acquitrimi, pozzangere e capanne con il tetto di Paglia. E la malaria che tra i braccianti uccide uno su cinque. Si stabiliscono ostia antica con le famiglie e cominciano a scavare canali e a prosciugare paludi. Dove c'erano le paludi? Oggi c'è ostia. E tu, quando passi da piazza dei ravennati, ci pensi che lì c'era una palude.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.3,
+    "t": "A Ostia c'è una piazza dedicata agli uomini che hanno fatto nascere il lido,"
+   },
+   {
+    "da": 5.3,
+    "a": 8.8,
+    "t": "è piazza dei ravennati, ma chi erano?"
+   },
+   {
+    "da": 8.8,
+    "a": 14.3,
+    "t": "Erano braccianti della Romagna rimasti senza lavoro per la crisi delle risieie."
+   },
+   {
+    "da": 14.3,
+    "a": 20.1,
+    "t": "A Ravenna fondano una associazione, la prima cooperativa di braccianti d'Italia."
+   },
+   {
+    "da": 20.1,
+    "a": 25.5,
+    "t": "Nel 1884 vincono la pálto per bonificare la costa di Roma,"
+   },
+   {
+    "da": 25.5,
+    "a": 32.1,
+    "t": "partono in 420 uomini tra i 18 e i 30 anni, guidati da Federico Bazzini."
+   },
+   {
+    "da": 32.1,
+    "a": 38.2,
+    "t": "Quando arrivano trovano solo acquitrimi, pozzangere e capanne con il tetto di Paglia."
+   },
+   {
+    "da": 38.2,
+    "a": 42.8,
+    "t": "E la malaria che tra i braccianti uccide uno su cinque."
+   },
+   {
+    "da": 42.8,
+    "a": 48.6,
+    "t": "Si stabiliscono ostia antica con le famiglie e cominciano a scavare canali e a prosciugare paludi."
+   },
+   {
+    "da": 48.6,
+    "a": 51.9,
+    "t": "Dove c'erano le paludi? Oggi c'è ostia."
+   },
+   {
+    "da": 51.9,
+    "a": 57.4,
+    "t": "E tu, quando passi da piazza dei ravennati, ci pensi che lì c'era una palude."
+   }
+  ],
+  "fine_voce_s": 57.4,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.700000762939453,
+    24.200000762939453,
+    7.199999809265137
+   ],
+   [
+    19.0,
+    18.600000381469727,
+    2.799999952316284
+   ],
+   [
+    21.399999618530273,
+    22.5,
+    15.899999618530273
+   ],
+   [
+    22.700000762939453,
+    22.399999618530273,
+    17.399999618530273
+   ],
+   [
+    28.899999618530273,
+    19.399999618530273,
+    13.5
+   ],
+   [
+    16.399999618530273,
+    19.100000381469727,
+    5.599999904632568
+   ],
+   [
+    18.100000381469727,
+    21.600000381469727,
+    22.399999618530273
+   ],
+   [
+    16.299999237060547,
+    14.899999618530273,
+    19.799999237060547
+   ],
+   [
+    15.899999618530273,
+    18.299999237060547,
+    19.0
+   ],
+   [
+    22.899999618530273,
+    23.0,
+    22.0
+   ],
+   [
+    22.5,
+    25.5,
+    19.899999618530273
+   ],
+   [
+    21.299999237060547,
+    22.399999618530273,
+    16.399999618530273
+   ],
+   [
+    21.399999618530273,
+    28.100000381469727,
+    18.299999237060547
+   ],
+   [
+    2.700000047683716,
+    26.899999618530273,
+    21.5
+   ],
+   [
+    16.700000762939453,
+    22.600000381469727,
+    0.30000001192092896
+   ],
+   [
+    16.0,
+    25.700000762939453,
+    16.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-ostia-5"
+}

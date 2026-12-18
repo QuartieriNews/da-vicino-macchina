@@ -1,0 +1,147 @@
+{
+ "durata_s": 57.3,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 36.9,
+   "durata_s": 8.1
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose su torrino una me la sono inventata uno mezzo cammino si chiama così perché era metà strada tra roma e la foce del temere due al torrino c'è un angolo di giappone tante vie hanno nodi di città e luoghi giapponesi la riserva di decima mala fede qui accanto è grandissima più di 6.000 ettari quale è falsa 4 secondi vero 2 falso l'angolo è di cina via cina via della seta via dei bambù e poi pechino nanchino la grande muraglia 3 vero ci sei cascato scrivi 1 2 o 3 quali ti sembrava falsa",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.9,
+    "t": "tre cose su torrino una me la sono inventata uno mezzo cammino si chiama"
+   },
+   {
+    "da": 7.9,
+    "a": 12.8,
+    "t": "così perché era metà strada tra roma e la foce del temere"
+   },
+   {
+    "da": 12.8,
+    "a": 18.5,
+    "t": "due al torrino c'è un angolo di giappone tante vie hanno nodi di città e"
+   },
+   {
+    "da": 18.5,
+    "a": 24.1,
+    "t": "luoghi giapponesi la riserva di decima mala fede qui accanto è"
+   },
+   {
+    "da": 24.1,
+    "a": 38.2,
+    "t": "grandissima più di 6.000 ettari quale è falsa 4 secondi vero 2 falso l'angolo è"
+   },
+   {
+    "da": 38.2,
+    "a": 44.0,
+    "t": "di cina via cina via della seta via dei bambù e poi pechino nanchino la grande"
+   },
+   {
+    "da": 44.0,
+    "a": 55.1,
+    "t": "muraglia 3 vero ci sei cascato scrivi 1 2 o 3 quali ti sembrava falsa"
+   }
+  ],
+  "fine_voce_s": 55.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.2,
+ "correzioni_codice": [
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.22 LUFS, picco 1.94)"
+ ],
+ "avvisi": [
+  "immagine ferma 8.1 s da 36.9 s"
+ ],
+ "dettaglio_fasce": [
+  [
+   14.699999809265137,
+   13.300000190734863,
+   1.0
+  ],
+  [
+   8.399999618530273,
+   21.200000762939453,
+   5.5
+  ],
+  [
+   10.300000190734863,
+   26.600000381469727,
+   6.5
+  ],
+  [
+   7.900000095367432,
+   19.100000381469727,
+   4.300000190734863
+  ],
+  [
+   12.399999618530273,
+   31.700000762939453,
+   6.199999809265137
+  ],
+  [
+   12.800000190734863,
+   32.20000076293945,
+   6.199999809265137
+  ],
+  [
+   16.700000762939453,
+   21.799999237060547,
+   6.300000190734863
+  ],
+  [
+   16.899999618530273,
+   21.700000762939453,
+   6.300000190734863
+  ],
+  [
+   15.100000381469727,
+   26.399999618530273,
+   3.0999999046325684
+  ],
+  [
+   15.100000381469727,
+   26.399999618530273,
+   2.0999999046325684
+  ],
+  [
+   19.799999237060547,
+   29.899999618530273,
+   1.0
+  ],
+  [
+   19.799999237060547,
+   30.799999237060547,
+   1.0
+  ],
+  [
+   19.799999237060547,
+   30.799999237060547,
+   1.0
+  ],
+  [
+   8.199999809265137,
+   0.5,
+   1.0
+  ],
+  [
+   8.300000190734863,
+   10.899999618530273,
+   1.0
+  ],
+  [
+   10.699999809265137,
+   15.300000190734863,
+   8.300000190734863
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.5
+}

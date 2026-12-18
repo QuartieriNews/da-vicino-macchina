@@ -1,0 +1,59 @@
+{
+ "id": "dipinto-qui-garbatella-albergo-rosso",
+ "rubrica": "dipinto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte2/08-Garbatella/dipinto-qui-garbatella-albergo-rosso.mp4",
+ "titolo": "dipinto qui garbatella albergo rosso",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'Albergo Rosso è un simbolo iconico e perfettamente riconoscibile della Garbatella",
+   "Mancano il testo, l'indicazione del pittore scelto e il cartellino finale per valutare appieno il gioco",
+   "Il soggetto è azzeccato ma senza elementi di contesto rischia di essere troppo scarno"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo il cartellino finale con luogo esatto, anno di costruzione dell'Albergo Rosso e pittore a cui è ispirato lo stile",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una breve curiosità locale sull'Albergo Rosso nella didascalia o come testo a schermo per dare una ricompensa a chi indovina",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 833,
+   "token_out": 276,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Formato perfettamente rispettato: aggancio nei primi 2 secondi, svelamento progressivo e confronto dal vero ben sincronizzato.",
+   "Aggiunto mezzo punto (+0,5) per l'ottima resa visiva del puntinismo di Seurat applicato all'Albergo Rosso."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 142,
+   "usd": 0.0028,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:23"
+}

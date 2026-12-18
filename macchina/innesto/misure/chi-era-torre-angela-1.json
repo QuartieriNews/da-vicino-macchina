@@ -1,0 +1,146 @@
+{
+ "durata_s": 55.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Torregaia c'è la via di un pittore che dipingeva con due mani insieme e via amicoaspertini. Ma chiera, un pittore del rinascimento, natua Bologna intorno al 1474, figlio e fratello di pittori. Giorgio Vasari lo descrive come un tipo eccentrico, così veloce da sembrare incredibile. Era ambideestro e dipingeva il chiaro con una mano e lo scuro con l'altra nel stesso momento. Da Giovane viene a Roma con il padre e riempiettate a cui un tere di disegni dall'antico. Sanno, cosa facissta a quale trovine? Uno di questi da qui, il codice Wolfegh, è arrivato fino a noi. Qual è angolo di Torregaia faristi dipingere a un pittore come noi?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.0,
+    "t": "A Torregaia c'è la via di un pittore che dipingeva con due mani insieme e via amicoaspertini."
+   },
+   {
+    "da": 9.0,
+    "a": 18.0,
+    "t": "Ma chiera, un pittore del rinascimento, natua Bologna intorno al 1474, figlio e fratello di pittori."
+   },
+   {
+    "da": 19.0,
+    "a": 25.0,
+    "t": "Giorgio Vasari lo descrive come un tipo eccentrico, così veloce da sembrare incredibile."
+   },
+   {
+    "da": 25.0,
+    "a": 32.0,
+    "t": "Era ambideestro e dipingeva il chiaro con una mano e lo scuro con l'altra nel stesso momento."
+   },
+   {
+    "da": 33.0,
+    "a": 38.0,
+    "t": "Da Giovane viene a Roma con il padre e riempiettate a cui un tere di disegni dall'antico."
+   },
+   {
+    "da": 39.0,
+    "a": 42.0,
+    "t": "Sanno, cosa facissta a quale trovine?"
+   },
+   {
+    "da": 43.0,
+    "a": 52.6,
+    "t": "Uno di questi da qui, il codice Wolfegh, è arrivato fino a noi. Qual è angolo di Torregaia faristi dipingere a un pittore come noi?"
+   }
+  ],
+  "fine_voce_s": 52.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.600000381469727,
+    18.200000762939453,
+    4.599999904632568
+   ],
+   [
+    20.5,
+    17.299999237060547,
+    4.699999809265137
+   ],
+   [
+    19.0,
+    25.899999618530273,
+    10.5
+   ],
+   [
+    27.399999618530273,
+    27.899999618530273,
+    22.799999237060547
+   ],
+   [
+    27.700000762939453,
+    30.100000381469727,
+    24.799999237060547
+   ],
+   [
+    11.300000190734863,
+    25.100000381469727,
+    18.0
+   ],
+   [
+    21.5,
+    26.600000381469727,
+    18.399999618530273
+   ],
+   [
+    7.900000095367432,
+    10.600000381469727,
+    15.199999809265137
+   ],
+   [
+    7.900000095367432,
+    14.899999618530273,
+    17.299999237060547
+   ],
+   [
+    23.200000762939453,
+    23.0,
+    20.299999237060547
+   ],
+   [
+    23.299999237060547,
+    23.100000381469727,
+    20.700000762939453
+   ],
+   [
+    24.600000381469727,
+    25.600000381469727,
+    19.299999237060547
+   ],
+   [
+    24.299999237060547,
+    24.700000762939453,
+    22.299999237060547
+   ],
+   [
+    24.600000381469727,
+    26.299999237060547,
+    24.600000381469727
+   ],
+   [
+    14.300000190734863,
+    30.600000381469727,
+    3.9000000953674316
+   ],
+   [
+    18.799999237060547,
+    31.200000762939453,
+    19.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torre-angela-1"
+}

@@ -1,0 +1,77 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti riguardano solo l'odonomastica (a chi sono intitolate le vie), rendendo il format un po' ripetitivo",
+   "La bugia su Quirino/Ettore Majorana è ben pensata e molto verosimile per chi vive nel quartiere",
+   "La correzione insegna un dettaglio storico interessante e poco noto sulla figura di Quirino"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Variare i soggetti: invece di tre vie intitolate a personaggi, inserire almeno un aneddoto legato a un luogo fisico o a un evento del quartiere",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Correggere il refuso 'via Lequirino Majorana' in 'via Quirino Majorana' nel testo e nell'eventuale grafica",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 918,
+   "token_out": 267,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Viale Majorana non è Ettore: trappola riuscita, vie di tutti i giorni",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-marconi-2",
+ "avvisi_codice": [
+  "picco audio 0.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s",
+  "immagine ferma 10.8 s da 37.2 s: aggiungere movimento o un cambio"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La schermata finale dei verdetti resta statica per quasi 11 secondi mentre si spiega la bugia.",
+   "La metà inferiore dello schermo rimane troppo vuota nella schermata dei verdetti e nel finale.",
+   "La schermata finale con le fonti e i crediti resta oltre 4 secondi dopo la fine della voce."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 37 s spezzare la fermezza della schermata dei verdetti (ferma 10.8 s): mostrare un'immagine di Quirino Majorana a tutto schermo mentre si racconta la spiegazione.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 54 s tagliare la coda finale dopo l'ultima frase: ora dura 4 secondi, va portata sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 27 s e 37 s riposizionare o ingrandire le schede per riempire meglio la metà inferiore dello schermo, che risulta troppo spoglia.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6054,
+   "token_out": 340,
+   "usd": 0.00582,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

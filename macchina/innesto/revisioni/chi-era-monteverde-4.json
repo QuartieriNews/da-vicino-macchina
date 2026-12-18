@@ -1,0 +1,73 @@
+{
+ "id": "chi-era-monteverde-4",
+ "rubrica": "chi-era",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/rifatti/chi-era-monteverde-4/chi-era-monteverde-4.mp4",
+ "titolo": "Monteverde 4 - Via Francesco Daverio",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo e tangibile: la battaglia del 3 giugno 1849 è avvenuta proprio a Villa Corsini / Gianicolo.",
+   "Il testo scivola un po' troppo nell'elenco di date e patrioti caduti, mancando di un aneddoto personale davvero sorprendente.",
+   "Ottimo per chi passa in via Daverio e non sa che è legata a una tragedia consumata a pochi metri da lì."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Dare più risalto al ruolo drammatico di Daverio durante l'assalto a Villa Corsini invece di citare troppi altri caduti (Dandolo, Morosini), per mantenere il focus su un episodio vivido.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più coinvolgente, ad esempio chiedendo se sapevano che la via porta il nome di uno dei primi eroi caduti proprio a Villa Pamphili/Corsini.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [
+   "Dettagli su Dandolo e Morosini (luoghi e date precise della loro morte non sono dettagliati nella voce Wikipedia di Daverio)"
+  ],
+  "_uso": {
+   "token_in": 1183,
+   "token_out": 360,
+   "usd": 0.00224,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per passaggio chiave senza immagine propria: a 46-48 s e a 51-54 s ci sono cartelli con solo testo su Enrico Dandolo ed Emilio Morosini invece di incisioni o immagini d'epoca.",
+   "Togli mezzo punto per cartello di solo testo a 18-23 s (1848 e Guida di Garibaldi) che dura oltre 3 secondi su sfondo verde vuoto.",
+   "Ottimo l'aggancio iniziale nei primi 2 secondi con il nome Monteverde e la targa sulla mappa OSM."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 18-23 s sostituire la schermata verde con numeri/testo con una stampa storica o mappa delle Cinque Giornate e delle valli varesine per evitare la schermata vuota.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 46 s e a 51 s sostituire i cartelli di solo testo con le stampe storiche o i busti del Gianicolo di Enrico Dandolo ed Emilio Morosini.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6618,
+   "token_out": 353,
+   "usd": 0.00629,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-27 22:22",
+ "rifatto": "27 novembre: voce nuova (apertura «quartiere», fatti corretti, domanda finale nuova)"
+}

@@ -1,0 +1,66 @@
+{
+ "id": "chi-era-pietralata-6",
+ "rubrica": "chi-era",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-04-pietralata/Chi era - Pietralata 6 - Via Feronia.mp4",
+ "titolo": "Pietralata 6 - Via Feronia",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Pietralata è solo toponomastico (la via fa parte del gruppo di strade dedicate a divinità), non c'è una storia locale legata al quartiere.",
+   "L'episodio mitologico di Erilo ed Evandro è curioso, ma è mitologia classica slegata dal vissuto della zona.",
+   "La domanda finale è generica e poco agganciata alla realtà del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare perché a Pietralata c'è un intero quadrante dedicato alle divinità romane e sabine (il contesto urbanistico locale della toponomastica).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la domanda finale più legata al quartiere, ad esempio chiedendo qual è la via delle divinità più strana o meno conosciuta di Pietralata.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'identificazione del Tempio C di Largo Argentina con Feronia è l'ipotesi prevalente, ma la critica archeologica moderna la considera ancora dibattuta (altri studiosi propongono Giuturna o altre divinità)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1053,
+   "token_out": 353,
+   "usd": 0.00211,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata perfettamente, ottimo gancio iniziale e mappa chiara.",
+   "Nessun difetto grave o lieve rilevato.",
+   "Narrazione fluida con immagini archeologiche e cartellini sempre pertinenti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6171,
+   "token_out": 121,
+   "usd": 0.00508,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: L'identificazione del Tempio C di Largo Argentina con Feronia è l'ipotesi prevalente, ma la critica archeologica moderna la considera ancora dibattuta (altri studiosi propongono Giuturna o altre divinità)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: L'identificazione del Tempio C di Largo Argentina con Feronia è l'ipotesi prevalente, ma la critica archeologica moderna la considera ancora dibattuta (altri studiosi propongono Giuturna o altre divinità)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:06"
+}

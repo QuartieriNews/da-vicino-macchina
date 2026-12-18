@@ -1,0 +1,75 @@
+{
+ "id": "vip-ostia-luca-serianni",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-luca-serianni.mp4",
+ "titolo": "vip ostia luca serianni",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Personaggio illustre e legame con Ostia fortissimo e sentito da tutta la comunità",
+   "Manca del tutto il racconto della sua vita nel quartiere: viene citato quasi solo per il tragico incidente e i funerali",
+   "Manca una domanda finale per stimolare l'interazione del pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli sulla sua quotidianità a Ostia (per esempio dove abitava o le sue passeggiate) invece di concentrarsi solo sull'incidente",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale per coinvolgere la community, chiedendo ad esempio se qualcuno lo incontrava per strada o ha studiato sui suoi testi",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1090,
+   "token_out": 265,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca completamente la domanda/invito a rispondere finale prevista dalla rubrica (-0,5 punti).",
+   "Presenza di troppi cartelli grafici di solo testo o con sfondo scuro/sfocato invece di mostrare immagini reali dei luoghi citati (-1 punto grave: diversi passaggi chiave senza immagine propria)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 49 s inserire una foto reale della residenza universitaria intitolata a Serianni al posto del cartello di solo testo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 27 s e a 34 s mostrare copertine o foto reali (della grammatica, del vocabolario, del Museo dell'Italiano) anziché cartelli testuali.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 50-52 s aggiungere una domanda finale scritta e parlata (es. «Conoscevi il legame di Luca Serianni con Ostia?») per stimolare i commenti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5846,
+   "token_out": 359,
+   "usd": 0.00573,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:44"
+}

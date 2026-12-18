@@ -1,0 +1,88 @@
+{
+ "id": "vip-montesacro-sabina-guzzanti",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/montesacro/vip-montesacro-sabina-guzzanti.mp4",
+ "titolo": "vip montesacro sabina guzzanti",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale: aver solo studiato nel quartiere (Liceo Orazio) non basta per la rubrica",
+   "Non c'è alcun racconto del quartiere o della sua vita lì: è solo una lista frettolosa della sua carriera",
+   "Manca del tutto una storia o un aneddoto locale sorprendente che ripaghi chi guarda"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Trova e racconta dove viveva Sabina Guzzanti a Montesacro (casa, via o piazza) o sostituisci il personaggio con un VIP che sia cresciuto/vissuto davvero nel quartiere",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Togli il mero elenco dei successi televisivi e cinematografici e racconta invece un aneddoto legato a Montesacro negli anni del liceo",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformula la domanda finale rendendola più stimolante, legandola a un ricordo d'epoca del quartiere e non solo all'aver frequentato la scuola",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il debutto come romanziera è avvenuto nel 2021 (con '2119. La disfatta dei sapiens') e non nel 2001",
+   "Draquila - L'Italia che trema è del 2010 e non si intitola 'Segundo Dracula'"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1100,
+   "token_out": 431,
+   "usd": 0.00244,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: da 0:31 a 0:49 c'è una lunghissima sequenza di cartelli di solo testo/grafica su tenda rossa senza immagini reali del film, di Sabina Guzzanti o dei luoghi.",
+   "Togli 1 punto: da 0:08 a 0:17 e da 0:21 a 0:27 lo sfondo è un filmato generico sfocato con solo scritte (passaggi chiave senza immagini pertinenti).",
+   "Togli 1 punto: cartelli grafici/solo testo che superano i 3 secondi continuativi occupando quasi tutto il video centrale (es. 0:31-0:49 oltre 18 secondi di sola grafica/testo)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0:08 e 0:21 sostituire lo sfondo scuro/sfocato con foto o spezzoni pertinenti della carriera e delle imitazioni di Sabina Guzzanti.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 0:31 a 0:49 eliminare la lunga sequenza di cartelli rossi con testo e mostrare locandine, foto dei festival o scene dei documentari citati.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:03 mostrare una foto reale dell'edificio del Liceo Orazio anziché la grafica del tocco su tenda rossa.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5754,
+   "token_out": 460,
+   "usd": 0.00604,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il debutto come romanziera è avvenuto nel 2021 (con '2119. La disfatta dei sapiens') e non nel 2001",
+  "fatto da verificare: Draquila - L'Italia che trema è del 2010 e non si intitola 'Segundo Dracula'"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:38"
+}

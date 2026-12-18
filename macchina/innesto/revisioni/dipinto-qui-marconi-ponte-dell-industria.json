@@ -1,0 +1,58 @@
+{
+ "id": "dipinto-qui-marconi-ponte-dell-industria",
+ "rubrica": "dipinto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/11-Marconi/dipinto-qui-marconi-ponte-dell-industria.mp4",
+ "titolo": "dipinto qui marconi ponte dell industria",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Ponte dell'Industria (Ponte di Ferro) è un luogo iconico e amatissimo sul confine del quartiere Marconi",
+   "Mancano il testo, il nome del pittore e il cartellino finale per valutare appieno il gioco e l'abbinamento artistico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che il cartellino a video mostri chiaramente luogo, pittore di riferimento e anno d'ispirazione per completare la sfida con chi guarda",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 838,
+   "token_out": 201,
+   "usd": 0.00138,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per la regola dei nomi (a 0 s la prima scritta riporta solo «Marconi» anziché «quartiere Marconi»).",
+   "Struttura del format e tempi rispettati perfettamente, con ottima leggibilità del cartellino e chiusura corretta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s nella prima scritta in alto cambiare «Marconi» in «quartiere Marconi» come prescritto dalla regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3115,
+   "token_out": 198,
+   "usd": 0.00308,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:24"
+}

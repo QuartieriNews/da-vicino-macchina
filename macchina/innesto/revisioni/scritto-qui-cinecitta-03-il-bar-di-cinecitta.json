@@ -1,0 +1,78 @@
+{
+ "id": "scritto-qui-cinecitta-03-il-bar-di-cinecitta",
+ "rubrica": "scritto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-cinecitta-03-il-bar-di-cinecitta-1080p.mp4",
+ "titolo": "scritto qui cinecitta 03 il bar di cinecitta",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il luogo è iconico e perfettamente legato al quartiere, con un'ambientazione d'epoca suggestiva.",
+   "Il racconto si ferma proprio sul più bello: non dà un vero assaggio della trama o di un aneddoto curioso, ma solo la premessa.",
+   "La promessa della rubrica è rispettata (il titolo arriva alla fine), ma manca la sorpresa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invece di fermarsi alla domanda 'chi vedrà dall'altra parte', racconta un incontro o un momento concreto descritto nel libro (senza spoilerare tutto) per creare vera curiosità.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambia la call to action finale: chiedere del primo giorno di lavoro a Cinecittà è debole e generico, meglio chiedere se conoscevano la storia del bar storico degli studi.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel febbraio 1936 la costruzione di Cinecittà era appena stata avviata (posa prima pietra a fine gennaio 1936) e il cantiere era all'inizio; verificare se nel libro la data esatta è 1936 o 1937 (anno di inaugurazione)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1019,
+   "token_out": 368,
+   "usd": 0.00214,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): nei primi 2 secondi la scritta dice 'Cinecittà' e la voce non nomina il 'quartiere Cinecittà' (violata la regola obbligatoria dei nomi).",
+   "-0.5 punti (lieve): uso prevalente di illustrazioni grafiche generiche (bici, cancello, bancone) da 0:04 a 0:31 invece di foto vere e pertinenti del quartiere o degli studi dell'epoca come richiesto dallo stile della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce specificando «quartiere Cinecittà» invece del solo nome.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 00:04 e 00:31 sostituire i disegni/grafiche vettoriali con immagini storiche o foto reali pertinenti dei luoghi di Cinecittà.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4786,
+   "token_out": 330,
+   "usd": 0.00483,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Via Tuscolana, febbraio 1936, Giovanni a 16 anni, arriva in bicicletta da Via Ur…»): va detto «quartiere Cinecittà»",
+  "fatto da verificare: Nel febbraio 1936 la costruzione di Cinecittà era appena stata avviata (posa prima pietra a fine gennaio 1936) e il cantiere era all'inizio; verificare se nel libro la data esatta è 1936 o 1937 (anno di inaugurazione)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Via Tuscolana, febbraio 1936, Giovanni a 16 anni, arriva in bicicletta da Via Ur…»): va detto «quartiere Cinecittà»",
+  "fatto da verificare: Nel febbraio 1936 la costruzione di Cinecittà era appena stata avviata (posa prima pietra a fine gennaio 1936) e il cantiere era all'inizio; verificare se nel libro la data esatta è 1936 o 1937 (anno di inaugurazione)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:05"
+}

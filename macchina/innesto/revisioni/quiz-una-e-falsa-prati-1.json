@@ -1,0 +1,112 @@
+{
+ "id": "quiz-una-e-falsa-prati-1",
+ "rubrica": "una-e-falsa",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-una-e-falsa-prati-1.mp4",
+ "titolo": "Vie con i nomi di eroi antichi · Via principale: Cola di Rienzo · Il ventesimo rione di Roma",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sul numero del rione (XX contro XXII) è nozionistica, pignola e priva di vera sorpresa.",
+   "I fatti veri sono nozioni toponomastiche elementari che non regalano aneddoti o curiosità vive sul quartiere.",
+   "La data '1111' per Cola di Rienzo è un errore evidente (anche se forse di trascrizione per 1911), ma il fatto in sé resta piatto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia sul numero di rione con una leggenda o un aneddoto urbanistico verosimile (es. l'orientamento delle vie per nascondere San Pietro)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire l'elenco banale dei nomi delle vie con fatti storici o curiosità specifiche e sorprendenti su Prati",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Dal 1111 la strada principale porta il nome di Cola di Rienzo: Cola di Rienzo è vissuto nel Trecento e Prati è stata urbanizzata a fine Ottocento; la delibera per la via è del 1911."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1205,
+   "token_out": 365,
+   "usd": 0.00227,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca la formula obbligatoria «quartiere Prati» nei primi 2 secondi a schermo e nella voce: solo «Prati» (-1 punto grave).",
+   "La grafica è pulita e rispetta il format con carte, timbri, conto alla rovescia e call to action finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la prima scritta e la voce iniziale in «Tre cose sul quartiere Prati» invece di «Tre cose su Prati», come previsto dalla regola dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5436,
+   "token_out": 217,
+   "usd": 0.00489,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («3 cose su prati. Una, me la sono inventata. Uno, le vie di prati portano i nomi …»): va detto «quartiere Prati»",
+  "fatto da verificare: Dal 1111 la strada principale porta il nome di Cola di Rienzo: Cola di Rienzo è vissuto nel Trecento e Prati è stata urbanizzata a fine Ottocento; la delibera per la via è del 1911."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («3 cose su prati. Una, me la sono inventata. Uno, le vie di prati portano i nomi …»): va detto «quartiere Prati»",
+  "fatto da verificare: Dal 1111 la strada principale porta il nome di Cola di Rienzo: Cola di Rienzo è vissuto nel Trecento e Prati è stata urbanizzata a fine Ottocento; la delibera per la via è del 1911."
+ ],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:45",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia è una pura pignoleria numerica (20º invece di 22º rione), poco avvincente e citata espressamente come esempio debole nelle linee guida.",
+   "I fatti veri sono nozioni di base e risapute per chiunque viva a Prati (i nomi delle vie, via Cola di Rienzo).",
+   "C'è un errore marchiano nella trascrizione/testo: 'dal 1111' invece del 1911."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia sul numero del rione con una curiosità urbana o storica più intrigante (es. la leggenda urbanistica sulla vista della cupola di San Pietro o la presenza di una palude/vigna specifica).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la data sballata 'dal 1111' per via Cola di Rienzo (presumibilmente 1911).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire i fatti veri con dettagli meno scontati rispetto al semplice elenco tematico delle vie.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La frase 'dal 1111 la strada principale porta il nome di Cola di Rienzo' contiene una data palesemente errata (nel 1111 Cola di Rienzo non era nemmeno nato; Prati è stato urbanizzato a fine Ottocento/inizio Novecento)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1108,
+   "token_out": 443,
+   "usd": 0.00249,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

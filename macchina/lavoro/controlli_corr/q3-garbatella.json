@@ -1,0 +1,146 @@
+{
+ "durata_s": 56.4,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -13.9,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Garbatella 1920 una domanda per chi passa da piazza Brin ed ecco a voi il quizzone di garbatella! Gira la ruota! Tema di oggi storia 18 febbraio 1920 la garbatella nasce in piazza benedetto Brin Brin era un ingegnere navale e volle le acciaierie lontano dal mare Dove? A Terni? A Torino? O a Brescia? 5 secondi! A Terni! Lontano dalla costa! Le navi nemiche non potevano colpirle Brin fu anche ministro della Marina e degli esteri Radduppi, le sue corazzate Duglio e D'Angolo avevano cannoni enormi Da quante tonnellate? Rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Garbatella 1920 una domanda per chi passa da piazza Brin"
+   },
+   {
+    "da": 7.0,
+    "a": 13.8,
+    "t": "ed ecco a voi il quizzone di garbatella! Gira la ruota!"
+   },
+   {
+    "da": 13.8,
+    "a": 21.8,
+    "t": "Tema di oggi storia 18 febbraio 1920 la garbatella nasce in piazza benedetto Brin"
+   },
+   {
+    "da": 21.8,
+    "a": 26.8,
+    "t": "Brin era un ingegnere navale e volle le acciaierie lontano dal mare"
+   },
+   {
+    "da": 26.8,
+    "a": 41.9,
+    "t": "Dove? A Terni? A Torino? O a Brescia? 5 secondi! A Terni! Lontano dalla costa! Le navi nemiche non potevano colpirle"
+   },
+   {
+    "da": 41.9,
+    "a": 45.9,
+    "t": "Brin fu anche ministro della Marina e degli esteri"
+   },
+   {
+    "da": 45.9,
+    "a": 50.9,
+    "t": "Radduppi, le sue corazzate Duglio e D'Angolo avevano cannoni enormi"
+   },
+   {
+    "da": 50.9,
+    "a": 53.9,
+    "t": "Da quante tonnellate? Rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 53.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.8 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.24 LUFS, picco -0.25)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   20.600000381469727,
+   23.100000381469727,
+   3.299999952316284
+  ],
+  [
+   22.899999618530273,
+   34.599998474121094,
+   4.599999904632568
+  ],
+  [
+   10.199999809265137,
+   27.299999237060547,
+   3.4000000953674316
+  ],
+  [
+   10.5,
+   19.0,
+   0.8999999761581421
+  ],
+  [
+   10.699999809265137,
+   18.399999618530273,
+   7.400000095367432
+  ],
+  [
+   26.299999237060547,
+   7.0,
+   1.2000000476837158
+  ],
+  [
+   26.600000381469727,
+   7.5,
+   1.2999999523162842
+  ],
+  [
+   26.299999237060547,
+   7.0,
+   1.100000023841858
+  ],
+  [
+   26.100000381469727,
+   14.600000381469727,
+   0.800000011920929
+  ],
+  [
+   25.799999237060547,
+   19.700000762939453,
+   6.199999809265137
+  ],
+  [
+   26.399999618530273,
+   19.700000762939453,
+   3.799999952316284
+  ],
+  [
+   12.0,
+   38.29999923706055,
+   2.0
+  ],
+  [
+   12.199999809265137,
+   39.099998474121094,
+   6.599999904632568
+  ],
+  [
+   23.700000762939453,
+   32.70000076293945,
+   6.599999904632568
+  ],
+  [
+   22.899999618530273,
+   34.0,
+   6.0
+  ],
+  [
+   23.399999618530273,
+   37.79999923706055,
+   15.600000381469727
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.56
+}

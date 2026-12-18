@@ -1,0 +1,153 @@
+{
+ "durata_s": 57.27,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 1,
+ "voce": {
+  "testo": "All'iceo classico augusto a pochi passi dalla Pia nuova si diploma nel 1982. Intanto corre, dal 1984, fai campionati regionali di atletica, nei 400 e negli 800 metri. Roberto Murassutt, Romano, class 1663, si laurea in storia contemporanea con una tesi sulla politica Roma nel Dopoqua. Da giovane guida la sezione del PC dell'Alberone. Nel 2001 il sindaco Balter Peltroni lo nominasse sorre all'urbanistica. Dal 2008 è deputato del Partito Democratico e dal 2019 al 2021 sotto segretario all'ambiente. Nel 2022 è letto nel colleggio del municipio settimo, quello del Tuscolano e di Cinecita. Escrive, saggi sulle borgate del Dopoquerra, un romanzo e poesie, come la raccolta sono nato quando c'era la fiat.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 6.6,
+    "t": "All'iceo classico augusto a pochi passi dalla Pia nuova si diploma nel 1982."
+   },
+   {
+    "da": 6.6,
+    "a": 15.6,
+    "t": "Intanto corre, dal 1984, fai campionati regionali di atletica, nei 400 e negli 800 metri."
+   },
+   {
+    "da": 15.6,
+    "a": 24.6,
+    "t": "Roberto Murassutt, Romano, class 1663, si laurea in storia contemporanea con una tesi sulla politica Roma nel Dopoqua."
+   },
+   {
+    "da": 24.6,
+    "a": 27.6,
+    "t": "Da giovane guida la sezione del PC dell'Alberone."
+   },
+   {
+    "da": 27.6,
+    "a": 31.6,
+    "t": "Nel 2001 il sindaco Balter Peltroni lo nominasse sorre all'urbanistica."
+   },
+   {
+    "da": 31.6,
+    "a": 38.6,
+    "t": "Dal 2008 è deputato del Partito Democratico e dal 2019 al 2021 sotto segretario all'ambiente."
+   },
+   {
+    "da": 38.6,
+    "a": 44.6,
+    "t": "Nel 2022 è letto nel colleggio del municipio settimo, quello del Tuscolano e di Cinecita."
+   },
+   {
+    "da": 44.6,
+    "a": 52.6,
+    "t": "Escrive, saggi sulle borgate del Dopoquerra, un romanzo e poesie, come la raccolta sono nato quando c'era la fiat."
+   }
+  ],
+  "fine_voce_s": 52.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 1.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    10.399999618530273,
+    14.699999809265137,
+    18.399999618530273
+   ],
+   [
+    9.199999809265137,
+    15.0,
+    16.200000762939453
+   ],
+   [
+    7.099999904632568,
+    22.5,
+    12.699999809265137
+   ],
+   [
+    6.800000190734863,
+    22.299999237060547,
+    12.399999618530273
+   ],
+   [
+    25.0,
+    15.800000190734863,
+    7.300000190734863
+   ],
+   [
+    8.800000190734863,
+    17.899999618530273,
+    11.899999618530273
+   ],
+   [
+    5.0,
+    17.700000762939453,
+    8.0
+   ],
+   [
+    7.300000190734863,
+    20.799999237060547,
+    11.5
+   ],
+   [
+    16.899999618530273,
+    19.700000762939453,
+    21.200000762939453
+   ],
+   [
+    14.199999809265137,
+    33.70000076293945,
+    32.29999923706055
+   ],
+   [
+    14.199999809265137,
+    34.599998474121094,
+    34.29999923706055
+   ],
+   [
+    42.0,
+    62.70000076293945,
+    52.29999923706055
+   ],
+   [
+    42.400001525878906,
+    61.20000076293945,
+    51.20000076293945
+   ],
+   [
+    11.0,
+    9.5,
+    13.0
+   ],
+   [
+    10.899999618530273,
+    23.399999618530273,
+    13.0
+   ],
+   [
+    7.900000095367432,
+    27.5,
+    7.900000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cinecitta-roberto-morassut"
+}

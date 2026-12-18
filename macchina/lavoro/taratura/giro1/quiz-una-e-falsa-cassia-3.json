@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La storia della mummia di Grottarossa è un fatto locale potente e molto suggestivo per chi vive in zona.",
+   "La bugia sulla tomba di Ovidio è ottima: storicamente plausibile (scambio di persona reale all'epoca degli scavi) e istruttiva nella spiegazione.",
+   "Il terzo fatto sull'origine del nome Saxa Rubra è corretto ma un po' didascalico rispetto agli altri due."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Pronuncia ed enunciazione corretta dei nomi storici nella spiegazione (Nasoni / Quinto Nasone Ambrosio anziché 'Nazonno').",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 953,
+   "token_out": 225,
+   "usd": 0.00156,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "La mummia di Grottarossa con la bambola d'avorio",
+  "r": 6.0,
+  "n": "Tabella finale ferma 10 s"
+ },
+ "id": "quiz-una-e-falsa-cassia-3",
+ "avvisi_codice": [
+  "picco audio 0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.4 s dopo la voce: accorciare sotto i 3 s",
+  "immagine ferma 9.3 s da 39.1 s: aggiungere movimento o un cambio"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La schermata finale con la spiegazione resta statica per oltre 9 secondi",
+   "Metà bassa dello schermo quasi del tutto vuota durante le carte e i verdetti",
+   "Coda finale dopo la voce superiore a 3 secondi"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 39 s la spiegazione della bugia è troppo lunga e la grafica resta ferma 9,3 secondi: accorciare il testo della voce o mostrare immagini della tomba",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Nel layout delle carte e della domanda, ingrandire gli elementi o riempire la parte inferiore dello schermo che resta vuota",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 54,6 s tagliare la schermata finale per ridurre la coda sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "_uso": {
+   "token_in": 6053,
+   "token_out": 287,
+   "usd": 0.00562,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

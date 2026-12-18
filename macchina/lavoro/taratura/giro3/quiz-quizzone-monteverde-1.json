@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il tema del taglio di Villa Pamphilj con la Via Olimpica per i Giochi del 1960 è perfetto per Monteverde, ma la risposta è fin troppo facile per chiunque conosca la zona.",
+   "La spiegazione aggiunge poco e si interrompe frettolosamente con refusi nel testo parlato ('paio pubblico' invece di parco pubblico).",
+   "La domanda di raddoppio sulla dimensione in ettari è arida e da nozionismo puro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere il testo vocale eliminando lo svarione ('paio pubblico' -> 'parco pubblico') e arricchire la spiegazione con un aneddoto sul ponte di raccordo o sulle proteste dell'epoca.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere il raddoppio più stimolante e narrativo rispetto alla semplice richiesta del numero di ettari (es. legarlo al ponte pedonale o al Casino del Bel Respiro).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1149,
+   "token_out": 315,
+   "usd": 0.00204,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere; cambiare la foto d'apertura",
+  "p": "Villa Pamphilj tagliata dall'Olimpica: chi è di zona lo sa",
+  "r": 6.0,
+  "n": "Apre su un cancello con un'auto parcheggiata"
+ },
+ "id": "quiz-quizzone-monteverde-1",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché la prima domanda arriva solo a 15 s (oltre i 12 s previsti)",
+   "Tolto 1 punto per lo spazio vuoto: il terzo basso dello schermo resta vuoto per il 44% del video",
+   "Aggiunto mezzo punto (+0,5) per l'ottima grafica vintage coerente con l'anno 1960 e la ruota a tema"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-14 s accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 15-30 s riempire o riorganizzare il layout verticale per non lasciare vuoto quasi metà schermo in basso",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5341,
+   "token_out": 287,
+   "usd": 0.00508,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

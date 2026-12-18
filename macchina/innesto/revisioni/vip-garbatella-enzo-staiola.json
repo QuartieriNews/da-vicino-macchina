@@ -1,0 +1,74 @@
+{
+ "id": "vip-garbatella-enzo-staiola",
+ "rubrica": "vip-del-quartiere",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-enzo-staiola.mp4",
+ "titolo": "vip garbatella enzo staiola",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio e il legame con Ladri di biciclette sono iconici e toccanti",
+   "Il legame con il quartiere è troppo generico: manca un luogo preciso dove è cresciuto (strada, lotto o casa)",
+   "Manca completamente la domanda finale per ingaggiare il pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare dove viveva di preciso alla Garbatella (il lotto, la via o la scuola frequentata) invece di un generico 'in queste strade'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti a rispondere, ad esempio chiedendo se qualcuno si ricordava di lui o lo incontrava nel quartiere",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1056,
+   "token_out": 265,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per la presenza di cartelli di solo testo/sipario rosso usati al posto dei luoghi reali o delle immagini pertinenti della storia (da 0:10 a 0:17 e da 0:23 a 0:43).",
+   "Togli 1 punto perché il passaggio chiave sul successo del film e la carriera è privo di immagini reali del film, dell'attore o del set.",
+   "Togli 0.5 punti perché manca completamente la domanda/invito a rispondere nella chiusura finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0:10 e da 0:23 a 0:43 sostituire i cartelli con sfondo a tenda rossa con immagini d'epoca di Roma, del film Ladri di biciclette o di Enzo Staiola.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:47 aggiungere una domanda finale detta e scritta per coinvolgere chi guarda (es. «Ti ricordi di lui in Ladri di biciclette?»).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5743,
+   "token_out": 349,
+   "usd": 0.00562,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:30"
+}

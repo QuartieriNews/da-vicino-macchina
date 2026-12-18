@@ -1,0 +1,82 @@
+{
+ "id": "chi-era-marconi-3",
+ "rubrica": "chi-era",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-11-marconi/Chi era - Marconi 3 - Viale Quirino Majorana.mp4",
+ "titolo": "Marconi 3 - Viale Quirino Majorana",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "La coincidenza con l'intuizione della tv nel 1894 e la parentela con Ettore Majorana sono spunti curiosi ma esposti come un elenco cronologico.",
+   "Il legame con il quartiere resta puramente toponomastico: Majorana non ha vissuto né operato a Marconi, è solo il nome della via.",
+   "Il finale si interrompe a metà frase e manca una vera domanda coinvolgente rivolta a chi abita lì."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una chiusura chiara con una domanda finale rivolta a chi vive la strada ogni giorno (es. 'Sapevi che il viale dello shopping è intitolato a chi aveva previsto la tv prima di tutti?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Invece del riassunto della carriera universitaria, dai più forza all'aneddoto: racconta l'esperimento del telefono senza fili o l'intuizione pionieristica della tv mettendola in contrasto con il viale caotico di oggi.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Definire viale Quirino Majorana come 'quella che chiamano il nuovo Trastevere' è poco chiaro e impreciso: il quartiere 'Nuovo Trastevere' o la stazione Trastevere confinano con la zona, ma non è una denominazione diffusa per identificare specificamente quel viale."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1040,
+   "token_out": 411,
+   "usd": 0.00232,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base da 8: tolto 1 punto perché nei primi 2 secondi compare e si dice solo «Marconi» anziché la dicitura obbligatoria «quartiere Marconi».",
+   "Tolto mezzo punto per la struttura a biografia per date (1871, 1894, 1903, 1938) anziché un singolo episodio narrativo con sorpresa.",
+   "Molteplici cartelli di solo testo/grafica su sfondo anonimo (date 1871, 1894, 1903, Ettore Majorana) spezzano il ritmo e appiattiscono il video."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in alto e la voce: dire e scrivere «Nel quartiere Marconi» anziché «A Marconi» / «MARCONI».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:14 a 00:52 sostituire i cartelli grafici con date e scritte (1871, 1894, 1903, Ettore Majorana) con immagini d'archivio, documenti storici o dettagli visivi pertinenti per evitare schermate vuote.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Riorganizzare il corpo centrale (00:08 - 00:50) concentrandosi sul singolo aneddoto della visione a distanza (televisione pionieristica) anziché snocciolare le tappe biografiche della carriera.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6896,
+   "token_out": 473,
+   "usd": 0.00695,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Definire viale Quirino Majorana come 'quella che chiamano il nuovo Trastevere' è poco chiaro e impreciso: il quartiere 'Nuovo Trastevere' o la stazione Trastevere confinano con la zona, ma non è una denominazione diffusa per identificare specificamente quel viale."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "fatto da verificare: Definire viale Quirino Majorana come 'quella che chiamano il nuovo Trastevere' è poco chiaro e impreciso: il quartiere 'Nuovo Trastevere' o la stazione Trastevere confinano con la zona, ma non è una denominazione diffusa per identificare specificamente quel viale."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:58"
+}

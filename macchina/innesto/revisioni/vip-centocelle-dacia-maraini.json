@@ -1,0 +1,90 @@
+{
+ "id": "vip-centocelle-dacia-maraini",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-dacia-maraini.mp4",
+ "titolo": "vip centocelle dacia maraini",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Viola la regola fondamentale della rubrica: Dacia Maraini non è nata, cresciuta né ha vissuto a Centocelle, ci ha solo lavorato fondando il teatro",
+   "Manca l'indicazione del luogo preciso (la via esatta del garage/sezione PCI)",
+   "Manca completamente una domanda finale per coinvolgere il quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare l'indirizzo esatto del garage di via di Centocelle in cui nacque il Teatro del Porcospino/Teatro di Centocelle",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi abita a Centocelle a commentare (es. se qualcuno ricorda quel garage o quegli spettacoli di strada)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Valutare di spostare il contenuto su un'altra rubrica di storia locale/cultura, poiché per 'I VIP del quartiere' la regola esclude chi ci ha solo lavorato",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Dacia Maraini ha fondato a Centocelle il teatro (Teatro della Maddalena / Teatro del Porcospino a Centocelle) lavorandoci, ma non vi ha mai abitato né vissuto, violando il criterio di ammissione della rubrica"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1075,
+   "token_out": 414,
+   "usd": 0.00236,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi non si nomina né mostra Centocelle a voce o con forza (arriva solo a 6 s).",
+   "Togli mezzo punto: troppi cartelli di solo testo lunghi (da 0 a 5 s, da 28 a 37 s oltre 3 secondi).",
+   "Togli mezzo punto: chiusura senza domanda o invito a rispondere per il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 anticipare a voce e a schermo il nome di Centocelle nell'aggancio invece di parlare solo del garage generico.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48 s aggiungere una domanda finale detta e scritta per coinvolgere chi guarda.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire le schermate di solo testo (00:00-00:05 e 00:28-00:37) con foto d'archivio, locandine o immagini di repertorio dei luoghi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5751,
+   "token_out": 367,
+   "usd": 0.00569,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Dacia Maraini ha fondato a Centocelle il teatro (Teatro della Maddalena / Teatro del Porcospino a Centocelle) lavorandoci, ma non vi ha mai abitato né vissuto, violando il criterio di ammissione della rubrica"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "fatto da verificare: Dacia Maraini ha fondato a Centocelle il teatro (Teatro della Maddalena / Teatro del Porcospino a Centocelle) lavorandoci, ma non vi ha mai abitato né vissuto, violando il criterio di ammissione della rubrica"
+ ],
+ "avvisi_codice": [
+  "coda di 4.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:22"
+}

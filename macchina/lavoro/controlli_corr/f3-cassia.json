@@ -1,0 +1,218 @@
+{
+ "durata_s": 57.1,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.0,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 39.2,
+   "durata_s": 9.2
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su Cassia 2 sono vere 1 è una bugia 1 a Grotta Rossa nel 1964 è stata trovata una mummia romana una bambina con la sua bambola d'avorio 2 sulla Via Flaminia c'è la tumba del poeta Ovidio 3 Saxa Rubra dove c'è il centro della Rai vuol dire Sassi Rossi per il Tufo Rosso della zona quale è falsa? 4 secondi vero? 2? Palsooo! quando la scoprirono nel 1674 lo credettero davvero per il Nume Ovidio si chiamava Nazone ma è la tomba di Quinto Nazonno Ambrosio e della sua famiglia 3 vero? l'avevi capito? scrivi nei commenti il numero che avevi scelto",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 2.0,
+    "t": "3 cose su Cassia"
+   },
+   {
+    "da": 2.0,
+    "a": 4.0,
+    "t": "2 sono vere"
+   },
+   {
+    "da": 4.0,
+    "a": 6.0,
+    "t": "1 è una bugia"
+   },
+   {
+    "da": 6.0,
+    "a": 10.0,
+    "t": "1 a Grotta Rossa nel 1964"
+   },
+   {
+    "da": 10.0,
+    "a": 12.0,
+    "t": "è stata trovata una mummia romana"
+   },
+   {
+    "da": 12.0,
+    "a": 15.0,
+    "t": "una bambina con la sua bambola d'avorio"
+   },
+   {
+    "da": 15.0,
+    "a": 19.0,
+    "t": "2 sulla Via Flaminia c'è la tumba del poeta Ovidio"
+   },
+   {
+    "da": 19.0,
+    "a": 23.0,
+    "t": "3 Saxa Rubra dove c'è il centro della Rai"
+   },
+   {
+    "da": 23.0,
+    "a": 26.0,
+    "t": "vuol dire Sassi Rossi per il Tufo Rosso della zona"
+   },
+   {
+    "da": 26.0,
+    "a": 28.0,
+    "t": "quale è falsa?"
+   },
+   {
+    "da": 28.0,
+    "a": 34.6,
+    "t": "4 secondi"
+   },
+   {
+    "da": 34.6,
+    "a": 36.6,
+    "t": "vero? 2?"
+   },
+   {
+    "da": 36.6,
+    "a": 38.6,
+    "t": "Palsooo!"
+   },
+   {
+    "da": 38.6,
+    "a": 40.6,
+    "t": "quando la scoprirono nel 1674"
+   },
+   {
+    "da": 40.6,
+    "a": 42.6,
+    "t": "lo credettero davvero per il Nume"
+   },
+   {
+    "da": 42.6,
+    "a": 44.6,
+    "t": "Ovidio si chiamava Nazone"
+   },
+   {
+    "da": 44.6,
+    "a": 46.6,
+    "t": "ma è la tomba di Quinto Nazonno Ambrosio"
+   },
+   {
+    "da": 46.6,
+    "a": 48.6,
+    "t": "e della sua famiglia"
+   },
+   {
+    "da": 48.6,
+    "a": 50.6,
+    "t": "3 vero?"
+   },
+   {
+    "da": 50.6,
+    "a": 52.6,
+    "t": "l'avevi capito?"
+   },
+   {
+    "da": 52.6,
+    "a": 54.6,
+    "t": "scrivi nei commenti il numero che avevi scelto"
+   }
+  ],
+  "fine_voce_s": 54.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 3.4 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.23 LUFS, picco 0.34)"
+ ],
+ "avvisi": [
+  "immagine ferma 9.2 s da 39.2 s"
+ ],
+ "dettaglio_fasce": [
+  [
+   15.899999618530273,
+   14.0,
+   0.800000011920929
+  ],
+  [
+   16.0,
+   17.899999618530273,
+   0.800000011920929
+  ],
+  [
+   13.0,
+   24.799999237060547,
+   8.699999809265137
+  ],
+  [
+   13.199999809265137,
+   24.799999237060547,
+   8.699999809265137
+  ],
+  [
+   15.100000381469727,
+   23.799999237060547,
+   6.300000190734863
+  ],
+  [
+   3.0,
+   4.0,
+   2.0999999046325684
+  ],
+  [
+   7.900000095367432,
+   30.700000762939453,
+   6.199999809265137
+  ],
+  [
+   10.5,
+   2.5,
+   0.800000011920929
+  ],
+  [
+   15.600000381469727,
+   25.899999618530273,
+   3.5
+  ],
+  [
+   14.699999809265137,
+   26.200000762939453,
+   0.800000011920929
+  ],
+  [
+   20.700000762939453,
+   30.5,
+   0.800000011920929
+  ],
+  [
+   21.0,
+   30.700000762939453,
+   0.800000011920929
+  ],
+  [
+   21.0,
+   30.700000762939453,
+   0.800000011920929
+  ],
+  [
+   21.100000381469727,
+   30.600000381469727,
+   0.800000011920929
+  ],
+  [
+   9.399999618530273,
+   0.800000011920929,
+   0.800000011920929
+  ],
+  [
+   9.800000190734863,
+   11.399999618530273,
+   6.699999809265137
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.69
+}

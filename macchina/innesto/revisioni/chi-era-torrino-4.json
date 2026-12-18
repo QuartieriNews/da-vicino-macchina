@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-torrino-4",
+ "rubrica": "chi-era",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-09-torrino/Chi era - Torrino 4 - Piazzale Enrico Mattei.mp4",
+ "titolo": "Torrino 4 - Piazzale Enrico Mattei",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La figura di Enrico Mattei e la storia del cane a sei zampe sono arcinote a livello nazionale, manca un aneddoto davvero inedito o sorprendente.",
+   "Il legame con il quartiere c'è (il Palazzo ENI all'EUR), ma viene raccontato come un elenco di dati da enciclopedia.",
+   "La domanda finale è confusa e slegata da una vera interazione sul quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la cronistoria aziendale (Agip, ENI, metano) con un aneddoto specifico e sorprendente su Mattei legato al cantiere o alla vita dell'EUR.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riscrivere la domanda finale coinvolgendo i residenti (es. chiedendo che impatto visivo ha per loro il 'palazzone ENI' sul lago dell'EUR).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'aereo di Mattei è precipitato a Bascapè (Pavia), ma le inchieste giudiziarie successive hanno accertato che fu un attentato con carica esplosiva, non un semplice incidente dalle cause mai chiarite."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1079,
+   "token_out": 364,
+   "usd": 0.00217,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Difetto GRAVE (-1): nei primi 2 secondi la scritta dice 'Dal Torrino all'EUR' e la voce esordisce con 'All'EUR', violando la regola del nome che impone 'quartiere Torrino' alla prima menzione.",
+   "Ottimo ritmo narrativo e transizioni puntuali con i cartellini esplicativi pertinenti.",
+   "Chiusura efficace con domanda sia a voce sia scritta prima del cartello finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta e la prima frase della voce nominando esplicitamente 'quartiere Torrino' invece di 'Dal Torrino all'EUR' / 'All'EUR'",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6981,
+   "token_out": 249,
+   "usd": 0.00617,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: L'aereo di Mattei è precipitato a Bascapè (Pavia), ma le inchieste giudiziarie successive hanno accertato che fu un attentato con carica esplosiva, non un semplice incidente dalle cause mai chiarite."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: L'aereo di Mattei è precipitato a Bascapè (Pavia), ma le inchieste giudiziarie successive hanno accertato che fu un attentato con carica esplosiva, non un semplice incidente dalle cause mai chiarite."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:14"
+}

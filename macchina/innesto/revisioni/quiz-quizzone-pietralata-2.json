@@ -1,0 +1,68 @@
+{
+ "id": "quiz-quizzone-pietralata-2",
+ "rubrica": "il-quizzone",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-quizzone-pietralata-2.mp4",
+ "titolo": "A Roma, un ragazzo di quattordici anni ascolta nella Cappella Sistina una musica segreta, e la ricopia a memoria. Chi è?",
+ "contenuto": {
+  "voto": 4.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "È esattamente l'esempio citato nelle linee guida di quiz debole: cultura generale scolastica che usa solo il nome di una via.",
+   "Non c'è alcun legame reale con Pietralata o Tiburtino III: l'episodio riguarda la Cappella Sistina e la biografia di Mozart.",
+   "Nessuna ricompensa o curiosità legata al quartiere per chi ci abita o ci passa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente il soggetto: abbandonare la storia di Mozart e la Cappella Sistina per scegliere un fatto storico, un edificio o una vicenda avvenuta realmente a Pietralata, Tiburtino III o zone limitrofe.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1221,
+   "token_out": 241,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché la prima domanda arriva solo a 17 secondi (apertura troppo lunga, oltre il limite di 12 s).",
+   "Tolto mezzo punto perché tra 17 e 28 secondi il cartello con il testo della domanda resta su sfondo vuoto per oltre 10 secondi (cartello di solo testo oltre 3 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06-16 s tagliare o velocizzare la sigla e il giro della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 17-27 s inserire un'immagine di contesto (es. Cappella Sistina o Roma nel '700) dietro o sotto il testo della domanda per evitare lo schermo nero/vuoto prolungato.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6437,
+   "token_out": 302,
+   "usd": 0.00596,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:33"
+}

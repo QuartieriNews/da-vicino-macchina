@@ -1,0 +1,166 @@
+{
+ "durata_s": 44.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Flamina, vicino a Ponte Milvio. Adriano Mace cammina come un matto. Ma Adriano Mace non esiste, è mattia pascal. Che tutti credono morto e che a Roma vive con un nome falso. Così, per la strada, guarda la sua umbra e gli pare l'umbra di un morto. Passa un carro e lui lo lascia passare sopra l'umbra. Poi arriva un cañolino, lui lo incida al salazzamba. Ma il cane scappa, chi è più umbra, lui o lei? Questa storia è in un libro. Il fum matto di appascal, di lui Gipirandello, e tu a Ponte Milvio. Qual è la tua passeggiata?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.3,
+    "t": "Via Flamina, vicino a Ponte Milvio."
+   },
+   {
+    "da": 3.3,
+    "a": 7.3,
+    "t": "Adriano Mace cammina come un matto."
+   },
+   {
+    "da": 7.3,
+    "a": 11.3,
+    "t": "Ma Adriano Mace non esiste, è mattia pascal."
+   },
+   {
+    "da": 11.3,
+    "a": 16.3,
+    "t": "Che tutti credono morto e che a Roma vive con un nome falso."
+   },
+   {
+    "da": 16.3,
+    "a": 21.3,
+    "t": "Così, per la strada, guarda la sua umbra e gli pare l'umbra di un morto."
+   },
+   {
+    "da": 21.3,
+    "a": 25.3,
+    "t": "Passa un carro e lui lo lascia passare sopra l'umbra."
+   },
+   {
+    "da": 26.3,
+    "a": 29.3,
+    "t": "Poi arriva un cañolino, lui lo incida al salazzamba."
+   },
+   {
+    "da": 29.3,
+    "a": 34.3,
+    "t": "Ma il cane scappa, chi è più umbra, lui o lei?"
+   },
+   {
+    "da": 34.3,
+    "a": 36.3,
+    "t": "Questa storia è in un libro."
+   },
+   {
+    "da": 36.3,
+    "a": 40.3,
+    "t": "Il fum matto di appascal, di lui Gipirandello, e tu a Ponte Milvio."
+   },
+   {
+    "da": 40.3,
+    "a": 42.3,
+    "t": "Qual è la tua passeggiata?"
+   }
+  ],
+  "fine_voce_s": 42.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.299999237060547,
+    36.0,
+    10.399999618530273
+   ],
+   [
+    4.900000095367432,
+    24.799999237060547,
+    12.300000190734863
+   ],
+   [
+    4.900000095367432,
+    20.200000762939453,
+    12.600000381469727
+   ],
+   [
+    4.699999809265137,
+    33.0,
+    20.700000762939453
+   ],
+   [
+    4.599999904632568,
+    39.900001525878906,
+    21.399999618530273
+   ],
+   [
+    4.5,
+    37.5,
+    22.100000381469727
+   ],
+   [
+    4.900000095367432,
+    22.700000762939453,
+    8.899999618530273
+   ],
+   [
+    4.900000095367432,
+    20.100000381469727,
+    9.0
+   ],
+   [
+    4.900000095367432,
+    32.5,
+    4.900000095367432
+   ],
+   [
+    5.199999809265137,
+    20.200000762939453,
+    4.300000190734863
+   ],
+   [
+    5.599999904632568,
+    20.0,
+    4.199999809265137
+   ],
+   [
+    5.0,
+    15.0,
+    5.599999904632568
+   ],
+   [
+    13.800000190734863,
+    33.79999923706055,
+    9.399999618530273
+   ],
+   [
+    13.100000381469727,
+    33.599998474121094,
+    9.300000190734863
+   ],
+   [
+    16.299999237060547,
+    25.299999237060547,
+    10.0
+   ],
+   [
+    16.200000762939453,
+    25.299999237060547,
+    10.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cassia-03-il-fu-mattia-pascal"
+}

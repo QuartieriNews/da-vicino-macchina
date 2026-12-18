@@ -1,0 +1,213 @@
+{
+ "durata_s": 50.47,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su 100 celle, una mela sono inventata. 1. Le vie di 100 celle hanno un'unomili di piante e fiori. C'è perfino via delle mandragore. 2. Via di 100 celle è la strada principale del quartiere. 3. Pasolini gira una scena di hack attone il suo primo film in piazza san felice da cantale. Qual è falsa? Atro secondi. 1. Vero. 2. Falso. Via di 100 celle è fuori dal quartiere. Sta sud della casina, trattuscolano e donbosco. 3. Vero. La vevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.3,
+    "t": "3 cose su 100 celle, una mela sono inventata."
+   },
+   {
+    "da": 4.3,
+    "a": 5.3,
+    "t": "1."
+   },
+   {
+    "da": 5.3,
+    "a": 9.6,
+    "t": "Le vie di 100 celle hanno un'unomili di piante e fiori."
+   },
+   {
+    "da": 9.6,
+    "a": 12.0,
+    "t": "C'è perfino via delle mandragore."
+   },
+   {
+    "da": 12.0,
+    "a": 13.3,
+    "t": "2."
+   },
+   {
+    "da": 13.3,
+    "a": 16.8,
+    "t": "Via di 100 celle è la strada principale del quartiere."
+   },
+   {
+    "da": 16.8,
+    "a": 18.1,
+    "t": "3."
+   },
+   {
+    "da": 18.1,
+    "a": 23.8,
+    "t": "Pasolini gira una scena di hack attone il suo primo film in piazza san felice da cantale."
+   },
+   {
+    "da": 23.8,
+    "a": 25.5,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 25.5,
+    "a": 26.8,
+    "t": "Atro secondi."
+   },
+   {
+    "da": 26.8,
+    "a": 31.7,
+    "t": "1."
+   },
+   {
+    "da": 31.7,
+    "a": 32.7,
+    "t": "Vero."
+   },
+   {
+    "da": 32.7,
+    "a": 33.7,
+    "t": "2."
+   },
+   {
+    "da": 33.7,
+    "a": 34.7,
+    "t": "Falso."
+   },
+   {
+    "da": 34.7,
+    "a": 37.2,
+    "t": "Via di 100 celle è fuori dal quartiere."
+   },
+   {
+    "da": 37.2,
+    "a": 40.7,
+    "t": "Sta sud della casina, trattuscolano e donbosco."
+   },
+   {
+    "da": 40.7,
+    "a": 41.7,
+    "t": "3."
+   },
+   {
+    "da": 41.7,
+    "a": 42.7,
+    "t": "Vero."
+   },
+   {
+    "da": 42.7,
+    "a": 44.7,
+    "t": "La vevi capito?"
+   },
+   {
+    "da": 44.7,
+    "a": 46.7,
+    "t": "Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 46.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 3.6,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.200000762939453,
+    15.399999618530273,
+    1.0
+   ],
+   [
+    4.099999904632568,
+    3.700000047683716,
+    1.899999976158142
+   ],
+   [
+    18.299999237060547,
+    32.099998474121094,
+    6.300000190734863
+   ],
+   [
+    18.299999237060547,
+    32.0,
+    6.300000190734863
+   ],
+   [
+    10.899999618530273,
+    25.299999237060547,
+    6.199999809265137
+   ],
+   [
+    8.699999809265137,
+    15.899999618530273,
+    4.699999809265137
+   ],
+   [
+    12.100000381469727,
+    24.600000381469727,
+    6.400000095367432
+   ],
+   [
+    12.100000381469727,
+    24.600000381469727,
+    6.400000095367432
+   ],
+   [
+    17.5,
+    28.299999237060547,
+    3.5
+   ],
+   [
+    17.5,
+    28.299999237060547,
+    2.4000000953674316
+   ],
+   [
+    16.899999618530273,
+    28.399999618530273,
+    1.0
+   ],
+   [
+    22.600000381469727,
+    33.29999923706055,
+    1.0
+   ],
+   [
+    22.600000381469727,
+    33.29999923706055,
+    1.0
+   ],
+   [
+    22.700000762939453,
+    37.70000076293945,
+    1.0
+   ],
+   [
+    9.899999618530273,
+    12.600000381469727,
+    1.0
+   ],
+   [
+    12.399999618530273,
+    17.0,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-centocelle-2"
+}

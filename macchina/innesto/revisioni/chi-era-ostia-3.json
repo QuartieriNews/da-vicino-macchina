@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-ostia-3",
+ "rubrica": "chi-era",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-10-ostia/Chi era - Ostia 3 - Viale Paolo Orlando.mp4",
+ "titolo": "Ostia 3 - Viale Paolo Orlando",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Ostia è perfetto ed essenziale: è letteralmente il 'padre' della nascita della città moderna e della ferrovia.",
+   "Il racconto assomiglia più a un riassunto biografico istituzionale che a un episodio sorprendente con un aneddoto specifico.",
+   "La domanda finale sul trenino è un po' generica, ma richiama bene la sua opera più usata dai residenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invece dell'elenco delle cariche (assessore, comitato), racconta un singolo aneddoto o la visione visionaria/ostinata contro chi prendeva Orlando per pazzo a voler portare Roma al mare.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Migliorare la domanda finale legandola più al luogo ('Sapevi che se oggi prendi il trenino alla stazione Lido Centro è grazie a lui?' o sulla via specifica).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1035,
+   "token_out": 309,
+   "usd": 0.00193,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 31-33 s c'è una sovrapposizione errata e illeggibile di testo ('PRO ROMA MARITTIMA' sovrapposto a 'ROMA MARITTIMA' e cartellino foto) (-1 grave).",
+   "Narrazione chiara, ottima targa/mappa e bell'aggancio sul tema di Ostia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 31-33 s correggere la transizione grafica tra il cartello 'PRO ROMA MARITTIMA' e la foto successiva per evitare scritte sovrapposte e illeggibili.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5987,
+   "token_out": 236,
+   "usd": 0.00538,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:04"
+}

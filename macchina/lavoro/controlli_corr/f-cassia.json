@@ -1,0 +1,131 @@
+{
+ "durata_s": 43.7,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "tre cose su Cassia, due sono vere, una è una bugia, uno la via Cassia arriva fino a Venezia, due la tomba di Nerone non è di Nerone, tre su Ponte Milvio gli innamorati appendevano Lucchetti, una moda nata da un film. Qual è falsa? Quattro secondi. Falso. La Cassia romana arrivava fino all'uni. Oggi la statale arriva a Firenze, due vero, tre vero. L'avevi capito? Scriviti nei commenti il numero che avvi scelto.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 9.0,
+    "t": "tre cose su Cassia, due sono vere, una è una bugia, uno la via Cassia arriva fino a Venezia,"
+   },
+   {
+    "da": 9.0,
+    "a": 17.1,
+    "t": "due la tomba di Nerone non è di Nerone, tre su Ponte Milvio gli innamorati appendevano"
+   },
+   {
+    "da": 17.1,
+    "a": 22.2,
+    "t": "Lucchetti, una moda nata da un film. Qual è falsa? Quattro secondi."
+   },
+   {
+    "da": 22.2,
+    "a": 36.8,
+    "t": "Falso. La Cassia romana arrivava fino all'uni. Oggi la statale arriva a Firenze, due vero, tre vero."
+   },
+   {
+    "da": 36.8,
+    "a": 41.2,
+    "t": "L'avevi capito? Scriviti nei commenti il numero che avvi scelto."
+   }
+  ],
+  "fine_voce_s": 41.2,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.0 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.45 LUFS, picco 1.28)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   15.899999618530273,
+   14.0,
+   0.800000011920929
+  ],
+  [
+   16.0,
+   17.899999618530273,
+   0.800000011920929
+  ],
+  [
+   22.0,
+   23.899999618530273,
+   6.199999809265137
+  ],
+  [
+   2.799999952316284,
+   1.5,
+   1.5
+  ],
+  [
+   24.899999618530273,
+   30.100000381469727,
+   6.400000095367432
+  ],
+  [
+   10.5,
+   26.899999618530273,
+   6.5
+  ],
+  [
+   10.5,
+   27.200000762939453,
+   6.5
+  ],
+  [
+   16.5,
+   20.799999237060547,
+   0.8999999761581421
+  ],
+  [
+   17.100000381469727,
+   29.200000762939453,
+   3.4000000953674316
+  ],
+  [
+   17.100000381469727,
+   29.200000762939453,
+   2.299999952316284
+  ],
+  [
+   20.700000762939453,
+   29.100000381469727,
+   0.800000011920929
+  ],
+  [
+   22.100000381469727,
+   29.600000381469727,
+   0.800000011920929
+  ],
+  [
+   22.100000381469727,
+   29.600000381469727,
+   0.800000011920929
+  ],
+  [
+   22.100000381469727,
+   38.20000076293945,
+   0.800000011920929
+  ],
+  [
+   9.699999809265137,
+   6.599999904632568,
+   0.800000011920929
+  ],
+  [
+   8.300000190734863,
+   8.899999618530273,
+   6.699999809265137
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.69
+}

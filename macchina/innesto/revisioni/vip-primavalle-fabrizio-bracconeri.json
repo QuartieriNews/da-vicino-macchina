@@ -1,0 +1,85 @@
+{
+ "id": "vip-primavalle-fabrizio-bracconeri",
+ "rubrica": "vip-del-quartiere",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/primavalle/vip-primavalle-fabrizio-bracconeri.mp4",
+ "titolo": "vip primavalle fabrizio bracconeri",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio è perfetto per Primavalle e la storia dell'incontro con Verdone nell'officina è ottima, ma mancano luoghi precisi del quartiere.",
+   "Diventa una semplice lista di ruoli televisivi e cinematografici senza legami col territorio.",
+   "Manca del tutto la domanda finale che invita il pubblico a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il luogo esatto a Primavalle: dove si trovava l'officina dello zio in cui conobbe Carlo Verdone o la via dove è cresciuto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale per stimolare i commenti, ad esempio chiedendo qual era il loro momento preferito di Bruno Sacchi o se qualcuno lo incontrava nel quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare l'elenco dei programmi tv successivi (College, talent 2006) per dare più spazio all'aneddoto locale dell'incontro con Verdone.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1060,
+   "token_out": 352,
+   "usd": 0.00211,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Da 8 tolgo 1 punto: sequenza lunghissima di cartelli di solo testo/sfondi sfocati senza immagini pertinenti dal secondo 8 al secondo 44.",
+   "Tolgo 0.5 punti per il cartello di solo testo su sfondo scuro che supera ampiamente i 3 secondi (da 8 a 22 s e da 29 a 36 s).",
+   "Tolgo 0.5 punti perché la domanda finale è solo scritta a schermo e non viene letta a voce."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Tra 8s e 44s sostituire le schermate di testo sfocate con foto o spezzoni dei film, delle serie e dei programmi citati o luoghi riconoscibili di Primavalle",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 46s far leggere alla voce la domanda finale 'Chi se lo ricorda a Primavalle?' invece di lasciarla solo scritta",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 41s correggere '2026' con l'anno corretto (probabilmente 2024 o 2025)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 41s si dice che 'Nel 2026 conduce su Rai 2 Lo spazio dei talenti', ma il 2026 è una data futura o errata per un programma televisivo già andato in onda."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5392,
+   "token_out": 442,
+   "usd": 0.0057,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:52"
+}

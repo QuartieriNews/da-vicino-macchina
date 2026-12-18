@@ -1,0 +1,72 @@
+{
+ "id": "vip-torre-angela-damiano-e-fabio-d-innocenzo",
+ "rubrica": "vip-del-quartiere",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/torre-angela/vip-torre-angela-damiano-e-fabio-d-innocenzo.mp4",
+ "titolo": "vip torre angela damiano e fabio d innocenzo",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Tor Bella Monaca si riduce all'anno di nascita: subito dopo la storia si sposta sul litorale e non torna più nel quartiere.",
+   "Manca completamente un luogo preciso di Tor Bella Monaca (una via, un palazzo, una piazza).",
+   "Non c'è una call to action o domanda finale per coinvolgere chi ascolta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli su dove vivevano esattamente a Tor Bella Monaca prima di trasferirsi sul litorale, o come il quartiere ha ispirato il loro immaginario/cinema.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire alla fine una domanda che inviti chi abita in zona a commentare (es. 'Conoscevi i loro film? Sapevi che sono nati qui?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1088,
+   "token_out": 290,
+   "usd": 0.0019,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): nei primi 2 secondi a voce si dice 'Tor Bella Monaca' invece del nome del quartiere dell'account, che è 'Torre Angela'.",
+   "Meno 0,5 punti (difetto lieve): manca la chiusura con una domanda detta e scritta (a 52-54 s c'è solo un riepilogo affermativo)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00-02 s nominare e scrivere a schermo 'Torre Angela' (il quartiere dell'account) invece di aprire solo con Tor Bella Monaca",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51-54 s sostituire la frase finale con una domanda detta e scritta rivolta a chi guarda (es. 'Qual è il vostro film preferito dei fratelli D'Innocenzo?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6027,
+   "token_out": 311,
+   "usd": 0.00569,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:53"
+}

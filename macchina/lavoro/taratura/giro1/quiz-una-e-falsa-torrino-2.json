@@ -1,0 +1,66 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia sull'angolo di Giappone è simpatica, verosimile e locale: svela la particolarità toponomastica della zona Torrino Nord/Cina.",
+   "Il fatto su Mezzocammino si riferisce più all'omonimo quartiere/fiume che al Torrino in senso stretto.",
+   "Il terzo fatto sulla riserva di Decima Malafede è un dato geografico/statistico poco sorprendente per chi vive nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il fatto su Decima Malafede con una curiosità storica o urbanistica più interna e sorprendente del Torrino (es. il laghetto, la torre di Decima o la nascita di Torrino Nord/Sud).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 914,
+   "token_out": 242,
+   "usd": 0.00159,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Mezzocammino a metà strada, Decima Malafede",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-torrino-2",
+ "avvisi_codice": [
+  "picco audio 1.9 dBFS: abbassare il volume (limite -1 dBFS)",
+  "immagine ferma 8.1 s da 36.9 s: aggiungere movimento o un cambio"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Struttura del format rispettata con ottima chiarezza grafica e chiusura con call to action presente.",
+   "La schermata dei verdetti a 37 s dura poco più di 8 secondi mentre viene spiegata la bugia.",
+   "Picco audio a 1.9 dBFS oltre la soglia massima consentita."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 36.9 s movimentare la schermata della spiegazione (es. mostrando immagini o ingrandendo la carta della risposta corretta) o velocizzare l'audio per non restare oltre gli 8 secondi sulla stessa schermata.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Normalizzare i picchi audio sotto 0 dBFS (attualmente a 1.9 dBFS) per evitare distorsioni.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5963,
+   "token_out": 276,
+   "usd": 0.00551,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

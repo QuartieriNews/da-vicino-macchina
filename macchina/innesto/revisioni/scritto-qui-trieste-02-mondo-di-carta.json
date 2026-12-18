@@ -1,0 +1,70 @@
+{
+ "id": "scritto-qui-trieste-02-mondo-di-carta",
+ "rubrica": "scritto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-trieste-02-mondo-di-carta-1080p.mp4",
+ "titolo": "scritto qui trieste 02 mondo di carta",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Indirizzo esatto del quartiere (via Nomentana 112) che crea subito aggancio locale per i residenti.",
+   "La trama della novella 'Mondo di carta' di Pirandello è sintetizzata bene e incuriosisce.",
+   "Manca una contestualizzazione visiva o fisica dell'edificio per renderlo del tutto riconoscibile oggi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Descrivere brevemente l'edificio o il tratto di via Nomentana (vicino a Porta Pia/Villa Torlonia) per aiutare chi guarda a visualizzare il punto esatto.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Citare il titolo specifico della novella ('Mondo di carta') oltre alla raccolta generale 'Novelle per un anno'.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1008,
+   "token_out": 280,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): a 0-2 s né la voce né la prima schermata dicono «quartieri Trieste e Salario» (la scritta cita solo «quartiere Trieste» e la voce solo «Via Nomentana»).",
+   "-0.5 punti (lieve): da 12 a 24 s (12 secondi consecutivi) l'illustrazione del libro rimane la stessa a schermo, superando la soglia di 8 secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-2 s correggere la prima schermata e la voce iniziale introducendo la formula corretta «quartieri Trieste e Salario».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 12-24 s variare l'inquadratura o inserire un'altra immagine del luogo per evitare che il libro stilizzato rimanga fermo per 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4513,
+   "token_out": 314,
+   "usd": 0.00456,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:30"
+}

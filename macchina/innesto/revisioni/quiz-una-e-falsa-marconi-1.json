@@ -1,0 +1,78 @@
+{
+ "id": "quiz-una-e-falsa-marconi-1",
+ "rubrica": "una-e-falsa",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-una-e-falsa-marconi-1.mp4",
+ "titolo": "Marconi era nato a Roma · Il ponte più lungo di Roma · Ponte Marconi, 1955",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sul luogo di nascita di Guglielmo Marconi è di pura cultura generale e troppo facile da indovinare",
+   "Sapere che Marconi è nato a Bologna non insegna nulla di nuovo o legato alla storia specifica del quartiere",
+   "I due fatti veri sono corretti ma concentrati solo sul ponte, rendendo il quiz poco stimolante per chi vive la zona"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci la bugia su Guglielmo Marconi con un fatto inventato ma verosimile legato alla vita del quartiere (es. una storia sul cinodromo, sui capannoni o su viale Marconi)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi un aneddoto o dettaglio più sorprendente sul ponte Marconi oltre alla semplice lunghezza e all'anno di inaugurazione",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1088,
+   "token_out": 287,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8: tolto 1 punto per mancata dicitura 'quartiere Marconi' all'inizio.",
+   "Tolto 1 punto per ampio spazio vuoto nella metà inferiore dello schermo.",
+   "Formato compresso verso la media come da istruzioni."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 inserire 'quartiere Marconi' nel parlato e nella prima schermata invece di solo 'Marconi'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Ribilanciare il layout visivo per occupare meglio la parte bassa dello schermo durante le carte",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5895,
+   "token_out": 238,
+   "usd": 0.00531,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Pei cosi su un marconi, due sono vere, una è una buccia, uno guglielmo marconi a…»): va detto «quartiere Marconi»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Pei cosi su un marconi, due sono vere, una è una buccia, uno guglielmo marconi a…»): va detto «quartiere Marconi»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:42"
+}

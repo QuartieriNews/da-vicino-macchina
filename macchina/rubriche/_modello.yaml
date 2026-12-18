@@ -1,0 +1,58 @@
+# MODELLO DI RUBRICA · macchina «da vicino» (versione 0, 20 novembre 2026)
+# Per creare una rubrica nuova: copia questo file con il nome della rubrica
+# (per esempio la-mia-rubrica.yaml), compila i campi e salvalo nella cartella rubriche/.
+# La macchina legge il file e crea il flusso: ricerca dei soggetti, produzione,
+# due revisori, coda di conferma, calendario.
+# I campi segnati «obbligatorio» servono per partire; gli altri migliorano il risultato.
+
+nome: ""                      # obbligatorio. Come si vede in pagina, es. «Chi era?»
+slug: ""                      # obbligatorio. Minuscolo con trattini, es. chi-era
+stato: bozza                  # bozza | prova | attiva | ferma
+promessa: ""                  # obbligatorio. In una frase: che cosa ottiene chi guarda
+pubblico: "chi abita nel quartiere o ci passa ogni giorno"
+
+calendario:
+  giorno: ""                  # lunedì … domenica (la settimana tipo)
+  riserva: false              # true se la rubrica copre i posti delle rubriche rimaste senza scorta
+  carosello: true             # la rubrica alterna reel e carosello, una settimana l'uno e una l'altro;
+                              # reel e carosello della stessa storia mai a meno di DISTANZA_STORIA_GIORNI (regole.py)
+
+reel:
+  durata_s: [40, 60]          # minimo e massimo
+  voce: Umbriel               # Umbriel (maschile) o Vindemiatrix (femminile), Gemini TTS
+  modello_voce: gemini-3.1-flash-tts-preview
+  musica: ""                  # etichetta del catalogo musica del magazzino (si riusa)
+  struttura:                  # obbligatorio. I momenti del reel, in ordine, con i tempi
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "nome del quartiere e la sfida o la promessa"}
+    # Nome del quartiere in apertura: si usa il campo «apertura» di dati/account.yaml
+    # (per Prati, Trieste e Salario, Cinecittà, Torrino, Marconi, Aurelio, Cassia: «quartiere …»; poi basta il nome).
+    - {momento: "", da_s: 0, a_s: 0, cosa: ""}
+    - {momento: uscita, da_s: 0, a_s: 0, cosa: "una domanda vera a chi guarda"}
+  stile: ""                   # aspetto grafico: caratteri, colori, elementi ricorrenti
+  codice: ""                  # dove sta il codice di produzione nel repository della macchina
+
+soggetti:
+  materia: limitata           # limitata (si esaurisce per quartiere) | illimitata
+  fonti: []                   # dove cercare i soggetti, in ordine (Wikidata, OpenStreetMap, …)
+  regole: []                  # che cosa deve avere un soggetto per entrare
+  esclusi: []                 # che cosa non si fa mai (es. persone viventi, cronaca, salute)
+  fatti_con_fonte: true       # ogni fatto detto nel reel deve avere una fonte che si apre
+  esaurito_quando: "la ricerca non trova soggetti nuovi che rispettano le regole"
+
+revisore_contenuto:           # volto 1: legge testo, didascalia e fonti
+  criteri: []                 # obbligatorio. Che cosa rende il contenuto interessante qui
+  esempi_buoni: []            # reel o soggetti riusciti, con il perché
+  esempi_cattivi: []          # reel o soggetti deboli, con il perché
+
+revisore_reel:                # volto 2: guarda il video con l'audio
+  criteri: []                 # obbligatorio. Che cosa rende il reel ben fatto qui
+  difetti_noti: []            # errori già visti in questa rubrica da controllare sempre
+
+didascalia:
+  modello: ""                 # schema della didascalia, con {quartiere}, {titolo}, {fonti}
+  hashtag: []
+  crediti: true               # crediti delle immagini in fondo
+
+soglie:                       # se mancano valgono quelle della macchina
+  contenuto: 6.5
+  reel: 6.5

@@ -1,0 +1,58 @@
+{
+ "id": "scritto-qui-torre-angela-03-tanto-poco-il-primo-giorno",
+ "rubrica": "scritto-qui",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-torre-angela-03-tanto-poco-il-primo-giorno-1080p.mp4",
+ "titolo": "scritto qui torre angela 03 tanto poco il primo giorno",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto è dolce, narrato con parole proprie e rivela titolo e autore alla fine come da format.",
+   "Il luogo è generico: dice solo 'Torre Maura, la scuola' senza specificare quale istituto sia, indebolendo il riconoscimento per chi ci abita.",
+   "La zona (Torre Maura) rientra nella copertura dell'account, ma manca la precisione del posto esatto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il nome della scuola o la via esatta di Torre Maura in cui è ambientata la scena per far scattare davvero il riconoscimento del luogo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1007,
+   "token_out": 227,
+   "usd": 0.00161,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Voto 7: base 8, -1 grave perché per lo stile richiesto servono foto vere del luogo mentre tra 04s e 31s ci sono solo illustrazioni/animazioni stilizzate."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 04s a 31s sostituire le illustrazioni con foto o riprese reali degli edifici scolastici e delle vie di Torre Maura pertinenti alla storia",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4690,
+   "token_out": 186,
+   "usd": 0.00421,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:16"
+}

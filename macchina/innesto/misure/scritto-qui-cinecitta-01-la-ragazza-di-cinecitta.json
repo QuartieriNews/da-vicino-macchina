@@ -1,0 +1,146 @@
+{
+ "durata_s": 40.7,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Quadraro, 1937, filomena quasi quattordici anni, lavora in uno steria e sogna di fare l'attrice. Nel quartiere c'è un solo cinema e billetto l'è non se lo può permettere. Così con l'ami conando cerca ogni modo per entrare. Intanto qui accanto nei campi stanno costruendo cinicità e un giorno le offre un'occasione, fare la comparsa. Questa storia è in un libro la ragazza di cinicità di Silvia Cinelli. E tu a cinicità hai mai fatto la comparsa?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 9.9,
+    "t": "Quadraro, 1937, filomena quasi quattordici anni, lavora in uno steria e sogna di fare l'attrice."
+   },
+   {
+    "da": 9.9,
+    "a": 14.8,
+    "t": "Nel quartiere c'è un solo cinema e billetto l'è non se lo può permettere."
+   },
+   {
+    "da": 14.8,
+    "a": 19.5,
+    "t": "Così con l'ami conando cerca ogni modo per entrare."
+   },
+   {
+    "da": 19.5,
+    "a": 27.6,
+    "t": "Intanto qui accanto nei campi stanno costruendo cinicità e un giorno le offre un'occasione,"
+   },
+   {
+    "da": 27.6,
+    "a": 29.6,
+    "t": "fare la comparsa."
+   },
+   {
+    "da": 29.9,
+    "a": 35.1,
+    "t": "Questa storia è in un libro la ragazza di cinicità di Silvia Cinelli."
+   },
+   {
+    "da": 35.1,
+    "a": 39.1,
+    "t": "E tu a cinicità hai mai fatto la comparsa?"
+   }
+  ],
+  "fine_voce_s": 39.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.299999237060547,
+    37.20000076293945,
+    24.700000762939453
+   ],
+   [
+    19.299999237060547,
+    39.900001525878906,
+    23.799999237060547
+   ],
+   [
+    13.5,
+    47.0,
+    23.100000381469727
+   ],
+   [
+    13.5,
+    24.899999618530273,
+    18.600000381469727
+   ],
+   [
+    4.900000095367432,
+    26.600000381469727,
+    17.799999237060547
+   ],
+   [
+    11.899999618530273,
+    28.700000762939453,
+    18.700000762939453
+   ],
+   [
+    14.199999809265137,
+    24.899999618530273,
+    14.399999618530273
+   ],
+   [
+    15.199999809265137,
+    26.899999618530273,
+    14.0
+   ],
+   [
+    19.200000762939453,
+    29.700000762939453,
+    41.5
+   ],
+   [
+    25.5,
+    34.599998474121094,
+    42.20000076293945
+   ],
+   [
+    5.099999904632568,
+    27.100000381469727,
+    17.799999237060547
+   ],
+   [
+    5.5,
+    26.100000381469727,
+    16.799999237060547
+   ],
+   [
+    5.800000190734863,
+    14.899999618530273,
+    8.300000190734863
+   ],
+   [
+    5.900000095367432,
+    16.0,
+    8.199999809265137
+   ],
+   [
+    18.399999618530273,
+    26.100000381469727,
+    12.199999809265137
+   ],
+   [
+    18.399999618530273,
+    26.100000381469727,
+    12.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cinecitta-01-la-ragazza-di-cinecitta"
+}

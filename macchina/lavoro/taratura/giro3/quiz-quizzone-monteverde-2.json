@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il cannone del Gianicolo è un simbolo identitario fortissimo e perfetto per la zona",
+   "La storia dell'origine papale (Pio IX) per sincronizzare le campane è molto nota a qualunque romano, togliendo mordente alla sfida",
+   "Il raddoppio sulle precedenti postazioni (Castel Sant'Angelo) è buono, ma la spiegazione resta un po' sbrigativa"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella spiegazione un dettaglio più curioso legato al Gianicolo o all'orario per alzare la sorpresa (es. il legame con la breccia o aneddoti sui colpi a salve)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1187,
+   "token_out": 224,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Il cannone del Gianicolo: «lo sentite ogni giorno, ma lo sapete?»",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-monteverde-2",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base 8: la prima domanda arriva solo a 16 s (ritardo grave, -1 punto).",
+   "Metà inferiore dello schermo vuota per gran parte del video (terzo basso vuoto al 50%, difetto grave, -1 punto).",
+   "Ottima atmosfera visiva vintage coerente con l'epoca e buona scelta delle immagini (+0.5 punti)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:15 accorciare la sigla del Quizzone e l'animazione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:16-00:35 e 00:36-00:45 riorganizzare il layout grafico (tabellone e risposte) per riempire meglio il terzo inferiore dello schermo ed evitare ampi vuoti.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6150,
+   "token_out": 309,
+   "usd": 0.00577,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

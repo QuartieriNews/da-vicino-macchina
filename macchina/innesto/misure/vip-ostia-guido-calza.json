@@ -1,0 +1,183 @@
+{
+ "durata_s": 52.49,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": 0.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Palazzi a più piani, botteghe sotto e appartamenti in affitto sopra. Le insule di ostia antica sono gli antenati dei nostri condomini. A capirlo più di 100 anni fa è Guido Calza. Nel 1912 arriva gli scavi come i spettore a 24 anni. Pripporta la luce il panificio di via dei Molini e la casa di Diana. Dal 1924, Li dirige. Con l'architetto Itaologi Smon di Rialza e Murichrollati e ricostruisce il Teatro. Tra il 1938 e il 1942, radduppi alla città riportata alla luce. In guerra protegge monumenti e opere dalle bombe e nel 1945 riapre il museo. Muore l'anno dopo e riposa qui, assantercolano, sulla tomba volle tre parole. Ubivixit-Vivet, dove visse vivrà.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 5.5,
+    "t": "Palazzi a più piani, botteghe sotto e appartamenti in affitto sopra."
+   },
+   {
+    "da": 5.5,
+    "a": 10.1,
+    "t": "Le insule di ostia antica sono gli antenati dei nostri condomini."
+   },
+   {
+    "da": 10.1,
+    "a": 13.4,
+    "t": "A capirlo più di 100 anni fa è Guido Calza."
+   },
+   {
+    "da": 13.4,
+    "a": 18.4,
+    "t": "Nel 1912 arriva gli scavi come i spettore a 24 anni."
+   },
+   {
+    "da": 18.4,
+    "a": 22.0,
+    "t": "Pripporta la luce il panificio di via dei Molini e la casa di Diana."
+   },
+   {
+    "da": 22.0,
+    "a": 24.6,
+    "t": "Dal 1924, Li dirige."
+   },
+   {
+    "da": 24.6,
+    "a": 27.5,
+    "t": "Con l'architetto Itaologi Smon di Rialza e Murichrollati"
+   },
+   {
+    "da": 27.5,
+    "a": 29.3,
+    "t": "e ricostruisce il Teatro."
+   },
+   {
+    "da": 29.6,
+    "a": 35.0,
+    "t": "Tra il 1938 e il 1942, radduppi alla città riportata alla luce."
+   },
+   {
+    "da": 35.0,
+    "a": 37.6,
+    "t": "In guerra protegge monumenti e opere dalle bombe"
+   },
+   {
+    "da": 37.6,
+    "a": 40.8,
+    "t": "e nel 1945 riapre il museo."
+   },
+   {
+    "da": 40.8,
+    "a": 44.3,
+    "t": "Muore l'anno dopo e riposa qui, assantercolano,"
+   },
+   {
+    "da": 44.3,
+    "a": 46.3,
+    "t": "sulla tomba volle tre parole."
+   },
+   {
+    "da": 46.3,
+    "a": 50.1,
+    "t": "Ubivixit-Vivet, dove visse vivrà."
+   }
+  ],
+  "fine_voce_s": 50.1,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    14.199999809265137,
+    33.099998474121094,
+    30.399999618530273
+   ],
+   [
+    14.100000381469727,
+    26.799999237060547,
+    34.79999923706055
+   ],
+   [
+    7.300000190734863,
+    22.700000762939453,
+    17.799999237060547
+   ],
+   [
+    7.199999809265137,
+    23.100000381469727,
+    17.100000381469727
+   ],
+   [
+    15.800000190734863,
+    6.599999904632568,
+    13.399999618530273
+   ],
+   [
+    4.800000190734863,
+    15.699999809265137,
+    13.699999809265137
+   ],
+   [
+    26.100000381469727,
+    25.899999618530273,
+    36.900001525878906
+   ],
+   [
+    8.699999809265137,
+    20.899999618530273,
+    19.299999237060547
+   ],
+   [
+    11.399999618530273,
+    61.79999923706055,
+    32.20000076293945
+   ],
+   [
+    9.300000190734863,
+    33.099998474121094,
+    37.099998474121094
+   ],
+   [
+    4.800000190734863,
+    10.600000381469727,
+    5.800000190734863
+   ],
+   [
+    7.400000095367432,
+    17.0,
+    10.199999809265137
+   ],
+   [
+    23.799999237060547,
+    18.5,
+    16.899999618530273
+   ],
+   [
+    19.200000762939453,
+    19.200000762939453,
+    18.299999237060547
+   ],
+   [
+    5.199999809265137,
+    15.100000381469727,
+    9.899999618530273
+   ],
+   [
+    7.800000190734863,
+    20.700000762939453,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio 0.4 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-ostia-guido-calza"
+}

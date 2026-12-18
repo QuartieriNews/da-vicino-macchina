@@ -1,0 +1,141 @@
+{
+ "durata_s": 43.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 1,
+ "voce": {
+  "testo": "Montemario ha due passi da prima valle, uno steria in cima alla salita, ci lavora un giovane cameriere, il padrone e sua figlia si fanno la guerra, lei è bella e decisa. Prima gli parla di nozze, poi gli è lo dice chiaro, il padre vai eliminato, è mangio e più o ve sempre. Lui prende un attizzato io di ferro, ma fuori nel fango, una scena gli spiegna la rabbia. Che cosa ha visto? Questa storia è in un libro racconti romani di Alberto Moravia. E tu tra prima valle e Montemario hai uno steria del cuore?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 7.2,
+    "t": "Montemario ha due passi da prima valle, uno steria in cima alla salita, ci lavora un"
+   },
+   {
+    "da": 7.2,
+    "a": 14.2,
+    "t": "giovane cameriere, il padrone e sua figlia si fanno la guerra, lei è bella e decisa."
+   },
+   {
+    "da": 14.2,
+    "a": 22.2,
+    "t": "Prima gli parla di nozze, poi gli è lo dice chiaro, il padre vai eliminato, è mangio e"
+   },
+   {
+    "da": 22.2,
+    "a": 29.2,
+    "t": "più o ve sempre. Lui prende un attizzato io di ferro, ma fuori nel fango, una scena gli"
+   },
+   {
+    "da": 29.2,
+    "a": 36.2,
+    "t": "spiegna la rabbia. Che cosa ha visto? Questa storia è in un libro racconti romani di Alberto"
+   },
+   {
+    "da": 36.2,
+    "a": 41.2,
+    "t": "Moravia. E tu tra prima valle e Montemario hai uno steria del cuore?"
+   }
+  ],
+  "fine_voce_s": 41.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 1.4,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.600000381469727,
+    34.400001525878906,
+    19.799999237060547
+   ],
+   [
+    16.899999618530273,
+    24.0,
+    8.600000381469727
+   ],
+   [
+    7.0,
+    25.600000381469727,
+    7.900000095367432
+   ],
+   [
+    7.0,
+    20.700000762939453,
+    17.600000381469727
+   ],
+   [
+    7.400000095367432,
+    16.600000381469727,
+    17.0
+   ],
+   [
+    4.400000095367432,
+    15.899999618530273,
+    15.300000190734863
+   ],
+   [
+    4.0,
+    20.100000381469727,
+    18.100000381469727
+   ],
+   [
+    2.0999999046325684,
+    13.399999618530273,
+    3.700000047683716
+   ],
+   [
+    6.099999904632568,
+    19.299999237060547,
+    7.099999904632568
+   ],
+   [
+    5.300000190734863,
+    20.0,
+    6.400000095367432
+   ],
+   [
+    13.800000190734863,
+    25.0,
+    15.399999618530273
+   ],
+   [
+    3.299999952316284,
+    8.399999618530273,
+    2.200000047683716
+   ],
+   [
+    15.600000381469727,
+    35.79999923706055,
+    7.599999904632568
+   ],
+   [
+    15.699999809265137,
+    34.5,
+    8.300000190734863
+   ],
+   [
+    15.699999809265137,
+    27.700000762939453,
+    11.0
+   ],
+   [
+    15.699999809265137,
+    27.700000762939453,
+    11.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-primavalle-01-pioggia-di-maggio"
+}

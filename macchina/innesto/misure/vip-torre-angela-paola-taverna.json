@@ -1,0 +1,166 @@
+{
+ "durata_s": 55.77,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Vive a Torre Maura, da segretaria avvice Presidente del Senato, prima uno studio legale, poi uno studio di grafica, poi 13 anni in un po' l'ambulatorio di analisi cliniche, è Paola Taverna, nata al quarticciolo, famiglia, racconta, di modeste capacità economiche, a 17 anni per dei padre. Nel 2005 comincia a frequentare in metà p.g. degli amici di Beppe Grillo, da cui nascerà il movimento 5 stessi, il 2013 è electa Senatrice, e per qualche mese ghi da il gruppo del movimento a Palazzo Madama. Un 18 diventa vicepresidente del Senato, e nel 2021 vicepresidente del movimento. In 2019, mentre si è del Senato, si laurea in scienze politiche alla sapienza, con una tesi sul reddito di cittadinanza e il salario minimo. Nel 2022, per la regola verducchio mandato, non si ricanida.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.9,
+    "t": "Vive a Torre Maura, da segretaria avvice Presidente del Senato, prima uno studio legale,"
+   },
+   {
+    "da": 6.9,
+    "a": 12.4,
+    "t": "poi uno studio di grafica, poi 13 anni in un po' l'ambulatorio di analisi cliniche,"
+   },
+   {
+    "da": 12.4,
+    "a": 19.4,
+    "t": "è Paola Taverna, nata al quarticciolo, famiglia, racconta, di modeste capacità economiche,"
+   },
+   {
+    "da": 19.4,
+    "a": 21.5,
+    "t": "a 17 anni per dei padre."
+   },
+   {
+    "da": 21.5,
+    "a": 26.6,
+    "t": "Nel 2005 comincia a frequentare in metà p.g. degli amici di Beppe Grillo, da cui nascerà il"
+   },
+   {
+    "da": 26.6,
+    "a": 32.5,
+    "t": "movimento 5 stessi, il 2013 è electa Senatrice, e per qualche mese ghi da il gruppo del"
+   },
+   {
+    "da": 32.5,
+    "a": 34.0,
+    "t": "movimento a Palazzo Madama."
+   },
+   {
+    "da": 34.0,
+    "a": 40.5,
+    "t": "Un 18 diventa vicepresidente del Senato, e nel 2021 vicepresidente del movimento."
+   },
+   {
+    "da": 40.5,
+    "a": 46.4,
+    "t": "In 2019, mentre si è del Senato, si laurea in scienze politiche alla sapienza, con una"
+   },
+   {
+    "da": 46.4,
+    "a": 49.2,
+    "t": "tesi sul reddito di cittadinanza e il salario minimo."
+   },
+   {
+    "da": 49.2,
+    "a": 53.4,
+    "t": "Nel 2022, per la regola verducchio mandato, non si ricanida."
+   }
+  ],
+  "fine_voce_s": 53.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    34.400001525878906,
+    40.20000076293945,
+    33.70000076293945
+   ],
+   [
+    20.399999618530273,
+    23.299999237060547,
+    12.899999618530273
+   ],
+   [
+    4.199999809265137,
+    26.100000381469727,
+    4.800000190734863
+   ],
+   [
+    4.199999809265137,
+    36.099998474121094,
+    4.900000095367432
+   ],
+   [
+    33.900001525878906,
+    16.799999237060547,
+    14.699999809265137
+   ],
+   [
+    4.199999809265137,
+    13.600000381469727,
+    8.199999809265137
+   ],
+   [
+    7.400000095367432,
+    14.0,
+    7.900000095367432
+   ],
+   [
+    7.5,
+    14.699999809265137,
+    14.600000381469727
+   ],
+   [
+    23.5,
+    29.5,
+    52.29999923706055
+   ],
+   [
+    23.399999618530273,
+    29.600000381469727,
+    55.099998474121094
+   ],
+   [
+    4.099999904632568,
+    21.5,
+    8.800000190734863
+   ],
+   [
+    4.199999809265137,
+    33.400001525878906,
+    6.5
+   ],
+   [
+    24.299999237060547,
+    27.200000762939453,
+    55.5
+   ],
+   [
+    14.100000381469727,
+    19.600000381469727,
+    12.199999809265137
+   ],
+   [
+    14.399999618530273,
+    22.600000381469727,
+    13.699999809265137
+   ],
+   [
+    8.899999618530273,
+    27.5,
+    9.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-torre-angela-paola-taverna"
+}

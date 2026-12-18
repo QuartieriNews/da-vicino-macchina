@@ -1,0 +1,138 @@
+{
+ "durata_s": 53.8,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Pei cosi su un marconi, due sono vere, una è una buccia, uno guglielmo marconi a cui sono dedicati in viale il ponte era nato a Roma, due. Ponte marconi è il più lungo di Roma, circa 235 metri, tre. Un te marconi è stato inaugurato nel 1955, quale è falsa? Quattro secondi, uno, falso, era nato a Bologna nel 1874, due, vero, tre, vero. Ci sei cascato? Scrivi uno, due e o tre, qual è di sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 9.6,
+    "t": "Pei cosi su un marconi, due sono vere, una è una buccia, uno guglielmo marconi a cui sono dedicati in"
+   },
+   {
+    "da": 9.6,
+    "a": 19.8,
+    "t": "viale il ponte era nato a Roma, due. Ponte marconi è il più lungo di Roma, circa 235 metri,"
+   },
+   {
+    "da": 19.8,
+    "a": 34.9,
+    "t": "tre. Un te marconi è stato inaugurato nel 1955, quale è falsa? Quattro secondi, uno,"
+   },
+   {
+    "da": 34.9,
+    "a": 47.5,
+    "t": "falso, era nato a Bologna nel 1874, due, vero, tre, vero. Ci sei cascato? Scrivi uno, due"
+   },
+   {
+    "da": 47.5,
+    "a": 49.5,
+    "t": "e o tre, qual è di sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 49.5,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 3.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.899999618530273,
+    14.899999618530273,
+    1.100000023841858
+   ],
+   [
+    15.899999618530273,
+    18.899999618530273,
+    1.100000023841858
+   ],
+   [
+    15.899999618530273,
+    31.799999237060547,
+    6.300000190734863
+   ],
+   [
+    15.600000381469727,
+    31.799999237060547,
+    6.300000190734863
+   ],
+   [
+    19.399999618530273,
+    31.899999618530273,
+    6.300000190734863
+   ],
+   [
+    18.899999618530273,
+    32.099998474121094,
+    6.300000190734863
+   ],
+   [
+    8.300000190734863,
+    27.399999618530273,
+    6.300000190734863
+   ],
+   [
+    7.900000095367432,
+    27.600000381469727,
+    6.300000190734863
+   ],
+   [
+    16.5,
+    26.5,
+    1.100000023841858
+   ],
+   [
+    16.5,
+    26.5,
+    3.200000047683716
+   ],
+   [
+    11.300000190734863,
+    26.5,
+    1.100000023841858
+   ],
+   [
+    21.299999237060547,
+    26.5,
+    1.100000023841858
+   ],
+   [
+    21.299999237060547,
+    30.799999237060547,
+    1.100000023841858
+   ],
+   [
+    9.399999618530273,
+    0.800000011920929,
+    1.100000023841858
+   ],
+   [
+    9.5,
+    12.100000381469727,
+    1.100000023841858
+   ],
+   [
+    11.5,
+    17.299999237060547,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Pei cosi su un marconi, due sono vere, una è una buccia, uno guglielmo marconi a…»): va detto «quartiere Marconi»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-marconi-1"
+}

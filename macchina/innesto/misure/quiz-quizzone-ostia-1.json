@@ -1,0 +1,163 @@
+{
+ "durata_s": 49.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Ostia 1940, vediamo chi se lo ricorda. Ecco a voi il cui zone di Ostia gira la ruota. Tema di oggi, come era? 27 ottubre 1940. Sul lungo mare di Ostia si inaugura un simbolo della città. Quare? Il faro? Il porto? O il pontile? Cinque secondi. Il pontile, distrutto in guerra e ricostrito più volte. L'ultima nel 1982. Radoppi? Qual è il stabilimento bannere più antico di Ostia? Prespondini nei commenti?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Ostia 1940, vediamo chi se lo ricorda."
+   },
+   {
+    "da": 5.2,
+    "a": 9.7,
+    "t": "Ecco a voi il cui zone di Ostia gira la ruota."
+   },
+   {
+    "da": 9.7,
+    "a": 17.1,
+    "t": "Tema di oggi, come era? 27 ottubre 1940."
+   },
+   {
+    "da": 17.1,
+    "a": 21.1,
+    "t": "Sul lungo mare di Ostia si inaugura un simbolo della città."
+   },
+   {
+    "da": 21.1,
+    "a": 25.4,
+    "t": "Quare? Il faro? Il porto? O il pontile?"
+   },
+   {
+    "da": 25.4,
+    "a": 26.9,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 26.9,
+    "a": 36.2,
+    "t": "Il pontile, distrutto in guerra e ricostrito più volte."
+   },
+   {
+    "da": 36.2,
+    "a": 38.8,
+    "t": "L'ultima nel 1982."
+   },
+   {
+    "da": 38.8,
+    "a": 43.2,
+    "t": "Radoppi? Qual è il stabilimento bannere più antico di Ostia?"
+   },
+   {
+    "da": 43.2,
+    "a": 45.2,
+    "t": "Prespondini nei commenti?"
+   }
+  ],
+  "fine_voce_s": 45.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 6.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    10.600000381469727,
+    24.600000381469727,
+    9.100000381469727
+   ],
+   [
+    11.300000190734863,
+    31.5,
+    10.199999809265137
+   ],
+   [
+    6.599999904632568,
+    30.899999618530273,
+    2.799999952316284
+   ],
+   [
+    11.199999809265137,
+    19.399999618530273,
+    1.2000000476837158
+   ],
+   [
+    11.800000190734863,
+    19.399999618530273,
+    9.199999809265137
+   ],
+   [
+    26.799999237060547,
+    1.2999999523162842,
+    0.5
+   ],
+   [
+    26.5,
+    1.2999999523162842,
+    0.5
+   ],
+   [
+    26.899999618530273,
+    6.099999904632568,
+    0.699999988079071
+   ],
+   [
+    26.200000762939453,
+    12.5,
+    0.5
+   ],
+   [
+    27.100000381469727,
+    13.399999618530273,
+    5.599999904632568
+   ],
+   [
+    19.0,
+    7.900000095367432,
+    0.5
+   ],
+   [
+    14.399999618530273,
+    25.200000762939453,
+    1.100000023841858
+   ],
+   [
+    14.5,
+    25.399999618530273,
+    5.5
+   ],
+   [
+    20.200000762939453,
+    26.399999618530273,
+    4.099999904632568
+   ],
+   [
+    20.0,
+    32.20000076293945,
+    13.800000190734863
+   ],
+   [
+    10.5,
+    15.899999618530273,
+    8.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-ostia-1"
+}

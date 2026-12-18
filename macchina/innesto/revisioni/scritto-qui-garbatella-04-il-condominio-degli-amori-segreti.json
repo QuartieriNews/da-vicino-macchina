@@ -1,0 +1,65 @@
+{
+ "id": "scritto-qui-garbatella-04-il-condominio-degli-amori-segreti",
+ "rubrica": "scritto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-garbatella-04-il-condominio-degli-amori-segreti-1080p.mp4",
+ "titolo": "scritto qui garbatella 04 il condominio degli amori segreti",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La trama del romanzo è raccontata in modo chiaro e incuriosisce il giusto con dinamiche di vicinato.",
+   "Manca l'indicazione precisa del luogo all'interno della Garbatella (quale lotto o via?), si dice solo genericamente 'Garbatella, lotto 5' o simile.",
+   "La promessa del format (riconoscere il posto preciso del quartiere) non viene del tutto mantenuta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare chiaramente il lotto, la via o l'angolo riconoscibile di Garbatella in cui è ambientato il romanzo, rendendo il posto identificabile per chi ci abita.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere il nome dell'autrice nel testo/grafica (Cinzia Giorgio per 'Il condominio degli amori segreti', trascritta male come Libia 8).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il libro 'Il condominio degli amori segreti' è di Cinzia Giorgio (la trascrizione dice 'Libia 8', da verificare bene a voce e a video)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 999,
+   "token_out": 348,
+   "usd": 0.00205,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8 senza difetti gravi o lievi: struttura, tempi e aggancio perfetti.",
+   "Ottimo ritmo narrativo e foto storiche/reali del lotto pertinenti e suggestive.",
+   "Rivelazione del libro pulita e call to action finale ben integrata."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4503,
+   "token_out": 133,
+   "usd": 0.00388,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il libro 'Il condominio degli amori segreti' è di Cinzia Giorgio (la trascrizione dice 'Libia 8', da verificare bene a voce e a video)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Il libro 'Il condominio degli amori segreti' è di Cinzia Giorgio (la trascrizione dice 'Libia 8', da verificare bene a voce e a video)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:08"
+}

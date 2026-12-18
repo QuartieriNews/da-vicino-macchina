@@ -1,0 +1,136 @@
+{
+ "durata_s": 41.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Corviale e di Ficio 2, Scalaa, Interno 12, un indirizzo normale per un inquilino impossibile, un drago, 74 metri quadri, troppo pochi per lui. La Coda esce dalla finestra del bagno e quando roccice i vicini anno paura. Come si mandavili a un vicino così? Questa storia è in un libro, storie dalla città iterna, il racconto ediantonio manzini, e tu accorviale che storia in vinteristi guardando quelle finestre.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 12.3,
+    "t": "Corviale e di Ficio 2, Scalaa, Interno 12, un indirizzo normale per un inquilino impossibile,"
+   },
+   {
+    "da": 12.3,
+    "a": 21.9,
+    "t": "un drago, 74 metri quadri, troppo pochi per lui. La Coda esce dalla finestra del bagno e quando"
+   },
+   {
+    "da": 21.9,
+    "a": 29.6,
+    "t": "roccice i vicini anno paura. Come si mandavili a un vicino così? Questa storia è in un libro,"
+   },
+   {
+    "da": 29.6,
+    "a": 38.0,
+    "t": "storie dalla città iterna, il racconto ediantonio manzini, e tu accorviale che storia"
+   },
+   {
+    "da": 38.0,
+    "a": 40.0,
+    "t": "in vinteristi guardando quelle finestre."
+   }
+  ],
+  "fine_voce_s": 40.0,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    10.399999618530273,
+    17.399999618530273,
+    8.199999809265137
+   ],
+   [
+    11.0,
+    39.20000076293945,
+    21.5
+   ],
+   [
+    16.700000762939453,
+    43.29999923706055,
+    21.899999618530273
+   ],
+   [
+    16.899999618530273,
+    20.899999618530273,
+    12.300000190734863
+   ],
+   [
+    16.799999237060547,
+    27.799999237060547,
+    12.399999618530273
+   ],
+   [
+    14.100000381469727,
+    35.20000076293945,
+    8.5
+   ],
+   [
+    13.5,
+    36.70000076293945,
+    8.199999809265137
+   ],
+   [
+    8.100000381469727,
+    28.399999618530273,
+    11.0
+   ],
+   [
+    13.199999809265137,
+    28.899999618530273,
+    11.5
+   ],
+   [
+    46.599998474121094,
+    38.0,
+    5.900000095367432
+   ],
+   [
+    46.400001525878906,
+    46.70000076293945,
+    5.699999809265137
+   ],
+   [
+    3.700000047683716,
+    25.0,
+    5.099999904632568
+   ],
+   [
+    3.700000047683716,
+    23.600000381469727,
+    5.099999904632568
+   ],
+   [
+    11.399999618530273,
+    28.0,
+    8.899999618530273
+   ],
+   [
+    17.600000381469727,
+    28.399999618530273,
+    11.100000381469727
+   ],
+   [
+    17.600000381469727,
+    28.399999618530273,
+    11.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-marconi-02-corviale-una-favola-romana"
+}

@@ -1,0 +1,141 @@
+{
+ "durata_s": 54.7,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Torrino 1598 una domanda per chi passa da Viale Spagnoli ed ecco a voi il quizzone di Torrino Gira la ruota! Tema di oggi Libri 1598 esce a stampa una commedia di Shakespeare in cui un personaggio cita il poeta di Viale Spagnoli quale? Pene d'amor perdute? Romeo e Giulietta? O la bisbetica domata? 5 secondi? Pene d'amor perdute! Il personaggio cita il primo verso di una sua ecloga e lo chiama il vecchio mantovano. Molti pensarono a Virgilio invece era lui! Raddoppi! Erasmodarotterdam lo chiamava in un modo. Quale? Rispondi nei commenti!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.5,
+    "t": "Torrino 1598 una domanda per chi passa da Viale Spagnoli ed ecco a voi il quizzone di Torrino"
+   },
+   {
+    "da": 9.5,
+    "a": 13.3,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 13.3,
+    "a": 23.1,
+    "t": "Tema di oggi Libri 1598 esce a stampa una commedia di Shakespeare in cui un personaggio cita il poeta di Viale Spagnoli"
+   },
+   {
+    "da": 23.1,
+    "a": 36.9,
+    "t": "quale? Pene d'amor perdute? Romeo e Giulietta? O la bisbetica domata? 5 secondi? Pene d'amor perdute!"
+   },
+   {
+    "da": 36.9,
+    "a": 43.7,
+    "t": "Il personaggio cita il primo verso di una sua ecloga e lo chiama il vecchio mantovano. Molti pensarono a"
+   },
+   {
+    "da": 43.7,
+    "a": 51.8,
+    "t": "Virgilio invece era lui! Raddoppi! Erasmodarotterdam lo chiamava in un modo. Quale? Rispondi nei"
+   },
+   {
+    "da": 51.8,
+    "a": 52.2,
+    "t": "commenti!"
+   }
+  ],
+  "fine_voce_s": 52.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.8 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.16 LUFS, picco -0.06)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   31.200000762939453,
+   27.600000381469727,
+   10.800000190734863
+  ],
+  [
+   37.20000076293945,
+   37.5,
+   15.600000381469727
+  ],
+  [
+   6.800000190734863,
+   29.600000381469727,
+   3.200000047683716
+  ],
+  [
+   10.399999618530273,
+   18.0,
+   1.100000023841858
+  ],
+  [
+   15.5,
+   7.199999809265137,
+   1.0
+  ],
+  [
+   31.0,
+   8.600000381469727,
+   1.0
+  ],
+  [
+   30.899999618530273,
+   8.600000381469727,
+   1.100000023841858
+  ],
+  [
+   31.399999618530273,
+   17.399999618530273,
+   1.0
+  ],
+  [
+   31.0,
+   29.200000762939453,
+   1.0
+  ],
+  [
+   31.299999237060547,
+   30.100000381469727,
+   5.900000095367432
+  ],
+  [
+   19.600000381469727,
+   6.599999904632568,
+   1.2000000476837158
+  ],
+  [
+   16.299999237060547,
+   23.200000762939453,
+   2.4000000953674316
+  ],
+  [
+   15.899999618530273,
+   23.299999237060547,
+   2.799999952316284
+  ],
+  [
+   22.100000381469727,
+   10.399999618530273,
+   8.300000190734863
+  ],
+  [
+   23.5,
+   29.200000762939453,
+   8.100000381469727
+  ],
+  [
+   23.100000381469727,
+   29.399999618530273,
+   16.700000762939453
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.62
+}

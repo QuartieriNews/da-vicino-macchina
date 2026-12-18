@@ -1,0 +1,168 @@
+{
+ "durata_s": 61.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Rebibbia, il nome viene da un uomo da cui dicendono quasi tutti i vescovi del mondo. È via di Rebibbia, ma chi era? Il numerico chiama la famiglia del cardinale Cipione Rebibba, che qui attorno a Ponte Mamolo aveva una grande tenta. Rebibba nasci in Sicilia nel 1504, studia legge e a Roma intral servizio del cardinale Carafa. Quando Carafa diventa papa, con il nome di Paolo Quarto, lo nomina governatura di Roma e poi cardinale. Ma la sorpresa arriva seco il tubo. Un mi vescovo è consacrato da un altro vescovo in una catina che si può rgotruire, risalendo quella catina, più del 98% dei vescovi di oggi arriva a lui, papa compreso. Un 3rebibba non si riesce ad andare a contestivi Rebibbia a chi non la copcio.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.9,
+    "t": "A Rebibbia, il nome viene da un uomo da cui dicendono quasi tutti i vescovi del mondo."
+   },
+   {
+    "da": 6.9,
+    "a": 9.9,
+    "t": "È via di Rebibbia, ma chi era?"
+   },
+   {
+    "da": 9.9,
+    "a": 15.4,
+    "t": "Il numerico chiama la famiglia del cardinale Cipione Rebibba, che qui attorno a Ponte"
+   },
+   {
+    "da": 15.4,
+    "a": 18.1,
+    "t": "Mamolo aveva una grande tenta."
+   },
+   {
+    "da": 18.1,
+    "a": 26.1,
+    "t": "Rebibba nasci in Sicilia nel 1504, studia legge e a Roma intral servizio del cardinale Carafa."
+   },
+   {
+    "da": 26.8,
+    "a": 32.9,
+    "t": "Quando Carafa diventa papa, con il nome di Paolo Quarto, lo nomina governatura di Roma e poi"
+   },
+   {
+    "da": 32.9,
+    "a": 33.9,
+    "t": "cardinale."
+   },
+   {
+    "da": 33.9,
+    "a": 37.0,
+    "t": "Ma la sorpresa arriva seco il tubo."
+   },
+   {
+    "da": 37.0,
+    "a": 42.9,
+    "t": "Un mi vescovo è consacrato da un altro vescovo in una catina che si può rgotruire,"
+   },
+   {
+    "da": 42.9,
+    "a": 50.0,
+    "t": "risalendo quella catina, più del 98% dei vescovi di oggi arriva a lui, papa compreso."
+   },
+   {
+    "da": 50.0,
+    "a": 58.2,
+    "t": "Un 3rebibba non si riesce ad andare a contestivi Rebibbia a chi non la copcio."
+   }
+  ],
+  "fine_voce_s": 58.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.200000762939453,
+    28.399999618530273,
+    9.699999809265137
+   ],
+   [
+    29.399999618530273,
+    28.600000381469727,
+    10.199999809265137
+   ],
+   [
+    18.0,
+    26.799999237060547,
+    14.600000381469727
+   ],
+   [
+    20.700000762939453,
+    32.900001525878906,
+    21.600000381469727
+   ],
+   [
+    23.5,
+    25.5,
+    22.399999618530273
+   ],
+   [
+    17.0,
+    19.0,
+    18.700000762939453
+   ],
+   [
+    19.600000381469727,
+    25.299999237060547,
+    21.0
+   ],
+   [
+    9.399999618530273,
+    32.20000076293945,
+    23.100000381469727
+   ],
+   [
+    27.299999237060547,
+    28.299999237060547,
+    23.899999618530273
+   ],
+   [
+    20.399999618530273,
+    22.399999618530273,
+    19.0
+   ],
+   [
+    20.600000381469727,
+    26.399999618530273,
+    17.600000381469727
+   ],
+   [
+    20.0,
+    23.700000762939453,
+    20.799999237060547
+   ],
+   [
+    16.600000381469727,
+    23.600000381469727,
+    15.399999618530273
+   ],
+   [
+    20.600000381469727,
+    29.600000381469727,
+    19.299999237060547
+   ],
+   [
+    11.800000190734863,
+    21.5,
+    3.799999952316284
+   ],
+   [
+    15.600000381469727,
+    28.0,
+    16.799999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-pietralata-3"
+}

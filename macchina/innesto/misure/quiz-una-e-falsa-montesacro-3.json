@@ -1,0 +1,159 @@
+{
+ "durata_s": 54.53,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 37.8,
+   "durata_s": 9.3
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su Montesacro, 2 sono vere, 1 è una bugea, 1 il tufello prende il nome dal tufillo la roccia delle collinette su cui fu costruita la burgata, 2 piazzata lenti ricorda il costruatore che progetto il quartiere, 3 negli anni 50 dove oggi c'è talenti pascolavano ancora le pecore, quale falsa, 4 secondi, 1, vero, 2, falso! La piazza ricorda a piercarlo talenti, in geniere morto nel 1925 in un incidente d'auto, il quartiere lo progetto su Fratello Minore a Chille, 3, vero? L'avvi capito? Cri nei commenti il numero che avevi scelto",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.4,
+    "t": "3 cose su Montesacro, 2 sono vere, 1 è una bugea, 1 il tufello prende il nome dal tufillo"
+   },
+   {
+    "da": 9.4,
+    "a": 15.5,
+    "t": "la roccia delle collinette su cui fu costruita la burgata, 2 piazzata lenti ricorda il"
+   },
+   {
+    "da": 15.5,
+    "a": 22.3,
+    "t": "costruatore che progetto il quartiere, 3 negli anni 50 dove oggi c'è talenti"
+   },
+   {
+    "da": 22.3,
+    "a": 34.6,
+    "t": "pascolavano ancora le pecore, quale falsa, 4 secondi, 1, vero, 2, falso!"
+   },
+   {
+    "da": 34.6,
+    "a": 41.3,
+    "t": "La piazza ricorda a piercarlo talenti, in geniere morto nel 1925 in un incidente d'auto,"
+   },
+   {
+    "da": 41.3,
+    "a": 47.1,
+    "t": "il quartiere lo progetto su Fratello Minore a Chille, 3, vero?"
+   },
+   {
+    "da": 47.1,
+    "a": 48.8,
+    "t": "L'avvi capito?"
+   },
+   {
+    "da": 48.8,
+    "a": 50.8,
+    "t": "Cri nei commenti il numero che avevi scelto"
+   }
+  ],
+  "fine_voce_s": 50.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.7,
+ "tagli_al_minuto": 3.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.200000762939453,
+    15.800000190734863,
+    1.100000023841858
+   ],
+   [
+    16.200000762939453,
+    19.799999237060547,
+    1.100000023841858
+   ],
+   [
+    22.600000381469727,
+    35.5,
+    6.300000190734863
+   ],
+   [
+    22.799999237060547,
+    35.599998474121094,
+    6.300000190734863
+   ],
+   [
+    17.5,
+    33.5,
+    6.5
+   ],
+   [
+    7.699999809265137,
+    24.700000762939453,
+    6.699999809265137
+   ],
+   [
+    7.699999809265137,
+    25.299999237060547,
+    6.699999809265137
+   ],
+   [
+    16.200000762939453,
+    28.899999618530273,
+    1.100000023841858
+   ],
+   [
+    16.200000762939453,
+    28.899999618530273,
+    3.200000047683716
+   ],
+   [
+    15.600000381469727,
+    27.899999618530273,
+    1.0
+   ],
+   [
+    21.299999237060547,
+    32.5,
+    1.0
+   ],
+   [
+    21.399999618530273,
+    32.5,
+    1.0
+   ],
+   [
+    21.399999618530273,
+    32.5,
+    1.0
+   ],
+   [
+    21.399999618530273,
+    37.400001525878906,
+    1.0
+   ],
+   [
+    9.800000190734863,
+    12.5,
+    1.0
+   ],
+   [
+    13.399999618530273,
+    17.899999618530273,
+    8.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 9.3 s da 37.8 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-montesacro-3"
+}

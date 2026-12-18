@@ -1,0 +1,70 @@
+{
+ "id": "scritto-qui-prati-02-non-e-la-fine-del-mondo",
+ "rubrica": "scritto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B3/b/scritto-qui-prati-02-non-e-la-fine-del-mondo-1080p.mp4",
+ "titolo": "scritto qui prati 02 non e la fine del mondo",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il luogo del quartiere è troppo vago: parla genericamente di Prati e 'palazzi eleganti' senza una via o un angolo preciso e riconoscibile.",
+   "La trama del libro di Alessia Gazzola è riassunta in modo molto rapido ed esile, senza un vero aggancio emotivo o curioso.",
+   "Manca l'effetto sorpresa promesso dalla rubrica: non si riconosce alcun posto specifico prima del finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Indicare la via o la piazza esatta di Prati citata nel romanzo in cui si trova la bottega/laboratorio, per dare riconoscibilità al posto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere a video o nel testo il riferimento al capitolo o alla pagina precisa del libro.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 999,
+   "token_out": 282,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: la regola dei nomi richiede «quartiere Prati» all'inizio, ma a 0 s compare solo «Prati» sia nella voce che nella prima scritta.",
+   "Il racconto è ben strutturato e visivamente curato con grafiche pertinenti (fascicolo, insegna sartoria, scheda libro finale).",
+   "Ritmo e tempi di lettura ottimi, chiusura perfetta con domanda di coinvolgimento nei tempi previsti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce dicendo «quartiere Prati» anziché solo «Prati».",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4597,
+   "token_out": 244,
+   "usd": 0.00436,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati, è matre intanni e fa la stagista nel cinema. Il contatto però noglielorin…»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Prati, è matre intanni e fa la stagista nel cinema. Il contatto però noglielorin…»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:27"
+}

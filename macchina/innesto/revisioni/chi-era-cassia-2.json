@@ -1,0 +1,74 @@
+{
+ "id": "chi-era-cassia-2",
+ "rubrica": "chi-era",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-15-cassia/Chi era - Cassia 2 - Via Flaminia.mp4",
+ "titolo": "Cassia 2 - Via Flaminia",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La storia di Gaio Flaminio e della battaglia del Trasimeno è un fatto storico scolastico notissimo, senza un aneddoto davvero inedito o sorprendente.",
+   "Il legame con il quartiere si riduce al fatto che la Flaminia attraversa Ponte Milvio, senza radici specifiche nella vita locale odierna.",
+   "La domanda finale («Che ricordo hai di...») è confusa e troncata, non stimola un vero commento legato al quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riscrivere la domanda finale per legarla al quartiere (es. 'Sapevi che la Flaminia a Ponte Milvio ha questa storia? Quale altra via consolare del quartiere vorresti scoprire?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un dettaglio più locale o curioso sul tratto a Ponte Milvio o Prima Porta invece di riassumere solo la celebre sconfitta al Trasimeno",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1045,
+   "token_out": 315,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché all'inizio compare 'Ponte Milvio' invece della regola 'quartiere Cassia' sia a voce che per iscritto.",
+   "Tolto mezzo punto perché tra 0:15 e 0:17 e tra 0:26 e 0:35 ci sono immagini inserite a riquadro con fondo vuoto che occupa gran parte dello schermo.",
+   "Il racconto e la mappa iniziale sono ben impostati e l'audio è pulito."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la prima scritta e la voce dicono solo Ponte Milvio: va inserito 'quartiere Cassia' all'apertura come da regola account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:15 e 00:26 evitare immagini piccole riquadrate con sfondo texturizzato vuoto: allargare a tutto schermo o sfocare lo sfondo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5988,
+   "token_out": 324,
+   "usd": 0.00571,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:51"
+}

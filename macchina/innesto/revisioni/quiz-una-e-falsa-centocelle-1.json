@@ -1,0 +1,104 @@
+{
+ "id": "quiz-una-e-falsa-centocelle-1",
+ "rubrica": "una-e-falsa",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-una-e-falsa-centocelle-1.mp4",
+ "titolo": "Forte dei papi contro i Saraceni · Il nome da una villa romana · Una scena della «Dolce vita»",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti sono tutti strettamente legati a Centocelle e alla zona Prenestina.",
+   "L'etimologia delle Cento Cellae è un fatto molto noto a chi vive nel quartiere, poco sorprendente.",
+   "La datazione del campo trincerato di Roma è imprecisa nel testo (si parla di 'dopo il 1867' anziché dopo il 1870/1877)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la datazione della spiegazione del Forte: i forti di Roma sono stati costruiti dal Regno d'Italia tra il 1877 e il 1891, non 'dopo il 1867' (Roma fu annessa nel 1870).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire il fatto sulla villa romana spiegando meglio cosa fossero le 'cento celle' (gli alloggi dei cavalieri imperiali, equites singulares), per dare una vera ricompensa di conoscenza.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Viene detto che il forte è uno dei 15 costruiti 'dopo il 1867': la costruzione dei 15 forti del campo trincerato iniziò nel 1877, dopo la presa di Roma del 1870 (nel 1867 Roma era ancora sotto il Papa)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1222,
+   "token_out": 411,
+   "usd": 0.00246,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 per difetto grave: la carta 1 mostra una foto del trenino Termini-Centocelle anziché un'immagine del Forte Prenestino di cui parla la frase (secondo 0:05).",
+   "Ottimo ritmo, rispetto preciso dei tempi e formula del quiz completata con l'invito nei commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0:05 sostituire la foto del trenino con una foto reale del Forte Prenestino per abbinarla correttamente all'affermazione.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5084,
+   "token_out": 217,
+   "usd": 0.00463,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Viene detto che il forte è uno dei 15 costruiti 'dopo il 1867': la costruzione dei 15 forti del campo trincerato iniziò nel 1877, dopo la presa di Roma del 1870 (nel 1867 Roma era ancora sotto il Papa)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Viene detto che il forte è uno dei 15 costruiti 'dopo il 1867': la costruzione dei 15 forti del campo trincerato iniziò nel 1877, dopo la presa di Roma del 1870 (nel 1867 Roma era ancora sotto il Papa)."
+ ],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:40",
+ "contenuto_v1": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I fatti sono tutti strettamente legati a Centocelle e alla sua storia.",
+   "La bugia sui papi e i Saraceni è un po' inverosimile e facile da intuire per chiunque conosca la cronologia di base.",
+   "La spiegazione finale è frettolosa e non valorizza a pieno i dettagli affascinanti della villa romana (Cento Celle) o della scena di Fellini."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la bugia sul Forte Prenestino più credibile (ad esempio attribuendolo a una caserma pontificia o a Umberto I per ragioni diverse) per non renderla palesemente anacronistica.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Arricchire la spiegazione finale citando la Villa ad Duas Lauros / Centocelle imperiale o il dettaglio della scena di Fellini a Tor de' Schiavi.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel testo si cita 'dopo il 1867' per il campo trincerato di Roma, ma i 15 forti furono edificati dopo la presa di Roma, tra il 1877 e il 1891."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1125,
+   "token_out": 370,
+   "usd": 0.00223,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "durata_s": 51.99,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -2.1,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Chaf, chaf, è il suono della pasta che si manteca in Padel. Lui lo chiama il suono dell'amore, anzi The Sound of Love. Lui è Max Mariola, nato alla garbatella e cresciuto a nettuno. La passione per la cucina agli e la passa la madre, Fiorella. Ma non nasce cuoco, lavora nella bottega di famiglia che restaura metalli preziosi. Quando il padre muore ricomincia da zero. A 22 anni entra in una cucina di gensano e per prima cosa pulisce il pavimento delle celle. Poi la scuola serale, la televisione con Gambero Rosso e 9 anni accanto al suo maestro, lo chef Fulvio Pierangellini. Il 18 apri il suo canale YouTube e le sue ricette fanno il giro del mondo. Tutto è cominciato con quel chaf, chaf.",
+  "segmenti": [
+   {
+    "da": 1.1,
+    "a": 6.6,
+    "t": "Chaf, chaf, è il suono della pasta che si manteca in Padel."
+   },
+   {
+    "da": 6.6,
+    "a": 11.1,
+    "t": "Lui lo chiama il suono dell'amore, anzi The Sound of Love."
+   },
+   {
+    "da": 11.1,
+    "a": 15.6,
+    "t": "Lui è Max Mariola, nato alla garbatella e cresciuto a nettuno."
+   },
+   {
+    "da": 15.6,
+    "a": 18.6,
+    "t": "La passione per la cucina agli e la passa la madre, Fiorella."
+   },
+   {
+    "da": 18.6,
+    "a": 23.6,
+    "t": "Ma non nasce cuoco, lavora nella bottega di famiglia che restaura metalli preziosi."
+   },
+   {
+    "da": 23.6,
+    "a": 26.6,
+    "t": "Quando il padre muore ricomincia da zero."
+   },
+   {
+    "da": 27.1,
+    "a": 32.6,
+    "t": "A 22 anni entra in una cucina di gensano e per prima cosa pulisce il pavimento delle celle."
+   },
+   {
+    "da": 32.6,
+    "a": 38.6,
+    "t": "Poi la scuola serale, la televisione con Gambero Rosso e 9 anni accanto al suo maestro,"
+   },
+   {
+    "da": 38.6,
+    "a": 40.6,
+    "t": "lo chef Fulvio Pierangellini."
+   },
+   {
+    "da": 40.6,
+    "a": 46.6,
+    "t": "Il 18 apri il suo canale YouTube e le sue ricette fanno il giro del mondo."
+   },
+   {
+    "da": 46.6,
+    "a": 49.6,
+    "t": "Tutto è cominciato con quel chaf, chaf."
+   }
+  ],
+  "fine_voce_s": 49.6,
+  "inizio_voce_s": 1.1
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    12.699999809265137,
+    26.399999618530273,
+    10.899999618530273
+   ],
+   [
+    11.899999618530273,
+    18.700000762939453,
+    16.700000762939453
+   ],
+   [
+    4.5,
+    2.9000000953674316,
+    12.100000381469727
+   ],
+   [
+    4.699999809265137,
+    18.200000762939453,
+    13.0
+   ],
+   [
+    22.799999237060547,
+    22.299999237060547,
+    17.899999618530273
+   ],
+   [
+    6.800000190734863,
+    17.200000762939453,
+    13.399999618530273
+   ],
+   [
+    5.800000190734863,
+    3.4000000953674316,
+    11.5
+   ],
+   [
+    4.800000190734863,
+    12.800000190734863,
+    12.199999809265137
+   ],
+   [
+    4.5,
+    12.600000381469727,
+    12.5
+   ],
+   [
+    4.599999904632568,
+    12.800000190734863,
+    12.399999618530273
+   ],
+   [
+    4.599999904632568,
+    11.300000190734863,
+    12.199999809265137
+   ],
+   [
+    4.400000095367432,
+    20.5,
+    12.699999809265137
+   ],
+   [
+    4.400000095367432,
+    27.5,
+    13.300000190734863
+   ],
+   [
+    6.800000190734863,
+    21.399999618530273,
+    11.600000381469727
+   ],
+   [
+    19.5,
+    2.799999952316284,
+    2.9000000953674316
+   ],
+   [
+    13.199999809265137,
+    25.100000381469727,
+    6.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-max-mariola"
+}

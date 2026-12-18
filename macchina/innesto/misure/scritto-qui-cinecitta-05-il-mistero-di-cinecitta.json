@@ -1,0 +1,141 @@
+{
+ "durata_s": 44.0,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Cine città, novembre 1939, nel teatro di Posa c'è Castell Sant'Angelo, in miniatura. Una grande piscina fa da tevere, intorno, gru, carrelli, poltrone di tela, tutto è pronto per girare. Ma il registro non arriva. Il produttore perde la pazienza, si gira lo stesso e la aiuto registra prende il suo posto. Intanto qualcuno va a cercare la protagonista che non si trova. Dove sono finiti. Questa storia è in un libro, il mistero di Cine città, di augusto di Angelis. E tu, a Cine città hai mai visto girare un film?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.3,
+    "t": "Cine città, novembre 1939, nel teatro di Posa c'è Castell Sant'Angelo, in miniatura."
+   },
+   {
+    "da": 8.3,
+    "a": 17.3,
+    "t": "Una grande piscina fa da tevere, intorno, gru, carrelli, poltrone di tela, tutto è pronto per girare."
+   },
+   {
+    "da": 17.3,
+    "a": 23.3,
+    "t": "Ma il registro non arriva. Il produttore perde la pazienza, si gira lo stesso e la aiuto"
+   },
+   {
+    "da": 23.3,
+    "a": 30.3,
+    "t": "registra prende il suo posto. Intanto qualcuno va a cercare la protagonista che non si trova."
+   },
+   {
+    "da": 30.3,
+    "a": 37.3,
+    "t": "Dove sono finiti. Questa storia è in un libro, il mistero di Cine città, di augusto"
+   },
+   {
+    "da": 37.3,
+    "a": 44.3,
+    "t": "di Angelis. E tu, a Cine città hai mai visto girare un film?"
+   }
+  ],
+  "fine_voce_s": 44.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": -0.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.200000762939453,
+    32.29999923706055,
+    16.399999618530273
+   ],
+   [
+    8.199999809265137,
+    29.399999618530273,
+    27.399999618530273
+   ],
+   [
+    9.100000381469727,
+    39.29999923706055,
+    28.399999618530273
+   ],
+   [
+    7.400000095367432,
+    17.5,
+    13.699999809265137
+   ],
+   [
+    9.399999618530273,
+    37.70000076293945,
+    13.600000381469727
+   ],
+   [
+    10.199999809265137,
+    33.400001525878906,
+    13.600000381469727
+   ],
+   [
+    24.600000381469727,
+    43.5,
+    23.200000762939453
+   ],
+   [
+    25.399999618530273,
+    47.5,
+    24.200000762939453
+   ],
+   [
+    22.100000381469727,
+    42.5,
+    13.100000381469727
+   ],
+   [
+    6.599999904632568,
+    16.299999237060547,
+    13.0
+   ],
+   [
+    6.0,
+    26.399999618530273,
+    12.600000381469727
+   ],
+   [
+    11.0,
+    24.299999237060547,
+    21.700000762939453
+   ],
+   [
+    3.9000000953674316,
+    34.70000076293945,
+    20.299999237060547
+   ],
+   [
+    3.9000000953674316,
+    30.100000381469727,
+    18.899999618530273
+   ],
+   [
+    18.399999618530273,
+    27.799999237060547,
+    14.399999618530273
+   ],
+   [
+    18.399999618530273,
+    27.899999618530273,
+    14.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Cine città, novembre 1939, nel teatro di Posa c'è Castell Sant'Angelo, in miniat…»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cinecitta-05-il-mistero-di-cinecitta"
+}

@@ -1,0 +1,81 @@
+{
+ "id": "vip-monteverde-frida-giannini",
+ "rubrica": "vip-del-quartiere",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/monteverde/vip-monteverde-frida-giannini.mp4",
+ "titolo": "vip monteverde frida giannini",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Legame con il quartiere fortissimo e dettagliato: luoghi precisi di Monteverde Vecchio come via Poerio e il vecchio bar Faustini.",
+   "La storia del ritorno al quartiere con la riapertura del locale è un aneddoto perfetto per chi vive la zona.",
+   "Manca completamente una domanda finale di chiusura che inviti il pubblico a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere in chiusura una domanda per il pubblico (es. 'Ci siete già stati da Bixio o ricordate il vecchio bar Faustini?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel testo viene detto 'Nel novembre 2025 riapre il bar', data futura evidentemente errata: il locale Bixio ha riaperto nel novembre 2024 (o fine 2023)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1065,
+   "token_out": 271,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Manca del tutto la chiusura con domanda finale (-0,5).",
+   "Ci sono troppi cartelli grafici/testuali generici prolungati al posto di mostrare i luoghi reali della storia (-1 punto grave: metà video su sfondi neutri con sola grafica/testo invece dei luoghi).",
+   "A 17 s viene mostrata una targa dedicata a Maurits Cornelis Escher mentre si parla di Frida Giannini (-0,5: immagine non pertinente al soggetto narrato)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 45-47 s aggiungere la domanda finale a voce e a schermo, invitando a rispondere nei commenti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 17 s sostituire la targa di Escher con una foto di Frida Giannini o un luogo a lei direttamente collegato.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 23 s e 40 s inserire immagini reali del quartiere o dei luoghi citati al posto delle schermate con icone e scritte su sfondo scuro.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 40 s si dice 'nel novembre 2025 riapre il bar della sua infanzia': la data è nel futuro o si intendeva un anno passato?"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5391,
+   "token_out": 417,
+   "usd": 0.00561,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel testo viene detto 'Nel novembre 2025 riapre il bar', data futura evidentemente errata: il locale Bixio ha riaperto nel novembre 2024 (o fine 2023)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "fatto da verificare: Nel testo viene detto 'Nel novembre 2025 riapre il bar', data futura evidentemente errata: il locale Bixio ha riaperto nel novembre 2024 (o fine 2023)."
+ ],
+ "avvisi_codice": [
+  "picco audio 2.3 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:40"
+}

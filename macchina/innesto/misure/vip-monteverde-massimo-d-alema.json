@@ -1,0 +1,211 @@
+{
+ "durata_s": 51.27,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ma questo non è un bambino, è un anno? Così secondo alcuni palmiro togliatti convento il discorso di un pioniere di nove anni a un congresso del partito a Monte Verdevecchio. Secondo la madre invece di sé, questo farà strada. Discorso il bambino se le era scritto da solo, si chiamava Massimo d'Alema. Figlio di un deputato comunista, a 14 anni entra nei giovani del PC, che guiderà dal 1975. Studi alla normale di Pisa e nel 1994 diventa la secretario del PDS. Il 21 ottobre 1998 è Presidente del Consiglio, il primo con un passato nel PC. E Francesco Consiga in Senato, gli regano un bambino di zucchero, scherzando sulla vecchia di ceria dei comunistiche mangiano i bambini. N 2006 sarà Ministro degli Esteri, e quella strada per lui era cominciata a Monte Verde.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 3.8,
+    "t": "Ma questo non è un bambino, è un anno?"
+   },
+   {
+    "da": 3.8,
+    "a": 6.0,
+    "t": "Così secondo alcuni palmiro togliatti"
+   },
+   {
+    "da": 6.0,
+    "a": 8.6,
+    "t": "convento il discorso di un pioniere di nove anni"
+   },
+   {
+    "da": 8.6,
+    "a": 10.8,
+    "t": "a un congresso del partito a Monte Verdevecchio."
+   },
+   {
+    "da": 10.8,
+    "a": 14.3,
+    "t": "Secondo la madre invece di sé, questo farà strada."
+   },
+   {
+    "da": 14.3,
+    "a": 16.8,
+    "t": "Discorso il bambino se le era scritto da solo,"
+   },
+   {
+    "da": 16.8,
+    "a": 18.8,
+    "t": "si chiamava Massimo d'Alema."
+   },
+   {
+    "da": 18.8,
+    "a": 20.6,
+    "t": "Figlio di un deputato comunista,"
+   },
+   {
+    "da": 20.6,
+    "a": 22.8,
+    "t": "a 14 anni entra nei giovani del PC,"
+   },
+   {
+    "da": 22.8,
+    "a": 25.4,
+    "t": "che guiderà dal 1975."
+   },
+   {
+    "da": 25.4,
+    "a": 29.0,
+    "t": "Studi alla normale di Pisa e nel 1994 diventa"
+   },
+   {
+    "da": 29.0,
+    "a": 31.0,
+    "t": "la secretario del PDS."
+   },
+   {
+    "da": 31.0,
+    "a": 34.5,
+    "t": "Il 21 ottobre 1998 è Presidente del Consiglio,"
+   },
+   {
+    "da": 34.5,
+    "a": 36.7,
+    "t": "il primo con un passato nel PC."
+   },
+   {
+    "da": 36.7,
+    "a": 38.4,
+    "t": "E Francesco Consiga in Senato,"
+   },
+   {
+    "da": 38.4,
+    "a": 39.9,
+    "t": "gli regano un bambino di zucchero,"
+   },
+   {
+    "da": 39.9,
+    "a": 41.2,
+    "t": "scherzando sulla vecchia di ceria"
+   },
+   {
+    "da": 41.2,
+    "a": 43.6,
+    "t": "dei comunistiche mangiano i bambini."
+   },
+   {
+    "da": 43.6,
+    "a": 46.0,
+    "t": "N 2006 sarà Ministro degli Esteri,"
+   },
+   {
+    "da": 46.0,
+    "a": 49.0,
+    "t": "e quella strada per lui era cominciata a Monte Verde."
+   }
+  ],
+  "fine_voce_s": 49.0,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.799999237060547,
+    10.5,
+    9.800000190734863
+   ],
+   [
+    4.800000190734863,
+    22.399999618530273,
+    12.899999618530273
+   ],
+   [
+    7.5,
+    22.5,
+    13.300000190734863
+   ],
+   [
+    9.699999809265137,
+    14.399999618530273,
+    16.100000381469727
+   ],
+   [
+    4.599999904632568,
+    11.899999618530273,
+    4.599999904632568
+   ],
+   [
+    21.0,
+    21.200000762939453,
+    9.300000190734863
+   ],
+   [
+    19.600000381469727,
+    9.300000190734863,
+    11.600000381469727
+   ],
+   [
+    5.099999904632568,
+    19.399999618530273,
+    11.300000190734863
+   ],
+   [
+    9.899999618530273,
+    38.70000076293945,
+    26.200000762939453
+   ],
+   [
+    10.5,
+    38.79999923706055,
+    29.200000762939453
+   ],
+   [
+    10.100000381469727,
+    35.599998474121094,
+    22.899999618530273
+   ],
+   [
+    7.099999904632568,
+    4.400000095367432,
+    12.899999618530273
+   ],
+   [
+    7.900000095367432,
+    20.5,
+    12.699999809265137
+   ],
+   [
+    7.300000190734863,
+    19.299999237060547,
+    8.0
+   ],
+   [
+    4.699999809265137,
+    11.899999618530273,
+    9.100000381469727
+   ],
+   [
+    7.699999809265137,
+    27.799999237060547,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-monteverde-massimo-d-alema"
+}

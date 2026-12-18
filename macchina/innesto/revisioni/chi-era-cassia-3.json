@@ -1,0 +1,60 @@
+{
+ "id": "chi-era-cassia-3",
+ "rubrica": "chi-era",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-15-cassia/Chi era - Cassia 3 - Via della Villa di Livia.mp4",
+ "titolo": "Cassia 3 - Via della Villa di Livia",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Legame fortissimo e identitario con Prima Porta e Labaro attraverso la toponomastica locale",
+   "Aneddoto storico e leggendario sorprendente e molto visivo (la gallina bianca e l'alloro)",
+   "Collega perfettamente due vie note della zona (Villa di Livia e Viale delle Galline Bianche)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Migliorare la domanda finale per stimolare i commenti, chiedendo per esempio se sapevano perché viale delle Galline Bianche a Labaro si chiama così",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1071,
+   "token_out": 211,
+   "usd": 0.00159,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: mancata menzione esplicita di 'quartiere Cassia' nell'apertura (-1)",
+   "Struttura narrativa e tempi complessivamente rispettati",
+   "Uso corretto dello schermo e buona leggibilità generale"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 indicare e pronunciare 'quartiere Cassia' anziché solo 'Prima Porta'",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6261,
+   "token_out": 184,
+   "usd": 0.00539,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:51"
+}

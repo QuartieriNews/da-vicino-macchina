@@ -1,0 +1,176 @@
+{
+ "durata_s": 61.52,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ammarconi c'è la via dell'uomo che inventò l'antenato del piano forte. È via Bartolomeo Christofori, ma chiera. Nascepadova nel 1655 e costruisce Clavicembali. Verso il 1688 il Principe Ferdinando de Medici lo porta a Firenze, a curare la sua collezione di strumenti. Il chiede qualcosa di nuovo, uno strumento che non pizzichile corde, ma le per cuota. Christofori inventa una meccanica ammartillitti e il forte piano, l'antenato del piano forte. Il suo unico ritratto tiene il mano proprio il disegno di quella meccanica. Dei suoi forte pianoi ne restano tre. Il uno del 1722 è qui a Roma, al museo degli strumenti musicali, da qual è finestra di Marconia e è sentito suonare un piano forte.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.6,
+    "t": "Ammarconi c'è la via dell'uomo che inventò l'antenato del piano forte."
+   },
+   {
+    "da": 5.6,
+    "a": 9.8,
+    "t": "È via Bartolomeo Christofori, ma chiera."
+   },
+   {
+    "da": 9.8,
+    "a": 15.5,
+    "t": "Nascepadova nel 1655 e costruisce Clavicembali."
+   },
+   {
+    "da": 15.5,
+    "a": 21.1,
+    "t": "Verso il 1688 il Principe Ferdinando de Medici lo porta a Firenze,"
+   },
+   {
+    "da": 21.1,
+    "a": 23.7,
+    "t": "a curare la sua collezione di strumenti."
+   },
+   {
+    "da": 23.7,
+    "a": 29.2,
+    "t": "Il chiede qualcosa di nuovo, uno strumento che non pizzichile corde,"
+   },
+   {
+    "da": 29.2,
+    "a": 31.2,
+    "t": "ma le per cuota."
+   },
+   {
+    "da": 31.2,
+    "a": 36.9,
+    "t": "Christofori inventa una meccanica ammartillitti e il forte piano,"
+   },
+   {
+    "da": 36.9,
+    "a": 39.2,
+    "t": "l'antenato del piano forte."
+   },
+   {
+    "da": 39.2,
+    "a": 44.5,
+    "t": "Il suo unico ritratto tiene il mano proprio il disegno di quella meccanica."
+   },
+   {
+    "da": 44.5,
+    "a": 46.9,
+    "t": "Dei suoi forte pianoi ne restano tre."
+   },
+   {
+    "da": 46.9,
+    "a": 53.3,
+    "t": "Il uno del 1722 è qui a Roma, al museo degli strumenti musicali,"
+   },
+   {
+    "da": 53.3,
+    "a": 60.9,
+    "t": "da qual è finestra di Marconia e è sentito suonare un piano forte."
+   }
+  ],
+  "fine_voce_s": 60.9,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 0.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    14.899999618530273,
+    16.399999618530273,
+    5.900000095367432
+   ],
+   [
+    17.299999237060547,
+    21.700000762939453,
+    10.899999618530273
+   ],
+   [
+    20.899999618530273,
+    28.799999237060547,
+    11.5
+   ],
+   [
+    10.5,
+    15.5,
+    11.600000381469727
+   ],
+   [
+    17.799999237060547,
+    22.0,
+    17.299999237060547
+   ],
+   [
+    26.200000762939453,
+    35.599998474121094,
+    19.700000762939453
+   ],
+   [
+    10.5,
+    14.699999809265137,
+    11.800000190734863
+   ],
+   [
+    10.5,
+    19.5,
+    12.5
+   ],
+   [
+    4.400000095367432,
+    12.0,
+    14.600000381469727
+   ],
+   [
+    4.699999809265137,
+    15.300000190734863,
+    13.699999809265137
+   ],
+   [
+    21.399999618530273,
+    22.700000762939453,
+    22.5
+   ],
+   [
+    25.700000762939453,
+    29.399999618530273,
+    16.299999237060547
+   ],
+   [
+    9.100000381469727,
+    12.300000190734863,
+    13.300000190734863
+   ],
+   [
+    9.399999618530273,
+    15.5,
+    8.699999809265137
+   ],
+   [
+    16.899999618530273,
+    24.899999618530273,
+    5.300000190734863
+   ],
+   [
+    17.299999237060547,
+    28.700000762939453,
+    19.299999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-marconi-2"
+}

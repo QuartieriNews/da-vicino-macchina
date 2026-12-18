@@ -1,0 +1,71 @@
+{
+ "id": "chi-era-primavalle-4",
+ "rubrica": "chi-era",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-14-primavalle/Chi era - Primavalle 4 - Via della Pineta Sacchetti.mp4",
+ "titolo": "Primavalle 4 - Via della Pineta Sacchetti",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è perfetto e spiega l'origine del nome di un luogo iconico della zona.",
+   "Manca un aneddoto specifico o un colpo di scena personale sui Sacchetti: si riduce a un breve riassunto della villa perduta.",
+   "La domanda finale è generica e poco stimolante per gli abitanti del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio sorprendente sul perché fu abbandonata (es. problemi di umidità, debiti o l'acquisto da parte dei Torlonia) per dare più forza alla storia.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Cambiare la domanda finale ancorandola al presente del quartiere, ad esempio chiedendo: 'Sapevi che sotto la pineta dove passeggi c'era questo capolavoro scomparso?'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1035,
+   "token_out": 295,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: lo schermo resta per metà vuoto (sfondo rosa con finestrella centrale) per gran parte del video (da 0:03 a 0:41).",
+   "Togli mezzo punto: a 0:14 compare il ritratto di una persona (il cardinale Giulio Sacchetti), contravvenendo al criterio che vieta fotografie/immagini di persone."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:03 a 0:41 allargare le immagini e le stampe storiche a tutto schermo (con eventuale pan/zoom o sfocatura dei bordi) per evitare l'effetto cornice vuota.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:14 sostituire il ritratto del cardinale con una veduta della proprietà, del palazzo o dello stemma dei Sacchetti, evitando volti/persone in primo piano.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5979,
+   "token_out": 318,
+   "usd": 0.00568,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:10"
+}

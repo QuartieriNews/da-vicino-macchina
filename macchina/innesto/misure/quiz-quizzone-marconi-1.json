@@ -1,0 +1,141 @@
+{
+ "durata_s": 54.99,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Marconi 1863, una domanda per veri romani. Ed ecco a voi il cui zone di Marconi! Gira la ruota! Tema di oggi strade. 24 settembre 1863, sul teviri si inaugura il punte di ferro, alla presenza di Papa Pionono, ma il suo vero nome è Quale? Ponte testaccio, ponte dell'industria o ponte subicio. 5 secondi, ponte dell'industria, costruto il di terra, arrivo a Roma a pezzi, serviva a far passare il tre. Rado B, qual è il ponte più lungo di Roma? Risponde nei commenti!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 12.4,
+    "t": "Marconi 1863, una domanda per veri romani. Ed ecco a voi il cui zone di Marconi! Gira la ruota!"
+   },
+   {
+    "da": 12.4,
+    "a": 21.4,
+    "t": "Tema di oggi strade. 24 settembre 1863, sul teviri si inaugura il"
+   },
+   {
+    "da": 21.4,
+    "a": 27.2,
+    "t": "punte di ferro, alla presenza di Papa Pionono, ma il suo vero nome è Quale? Ponte"
+   },
+   {
+    "da": 27.2,
+    "a": 40.3,
+    "t": "testaccio, ponte dell'industria o ponte subicio. 5 secondi, ponte dell'industria, costruto il"
+   },
+   {
+    "da": 40.3,
+    "a": 47.9,
+    "t": "di terra, arrivo a Roma a pezzi, serviva a far passare il tre. Rado B, qual è il ponte più"
+   },
+   {
+    "da": 47.9,
+    "a": 52.3,
+    "t": "lungo di Roma? Risponde nei commenti!"
+   }
+  ],
+  "fine_voce_s": 52.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 6.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    11.800000190734863,
+    17.299999237060547,
+    1.899999976158142
+   ],
+   [
+    10.300000190734863,
+    24.200000762939453,
+    2.799999952316284
+   ],
+   [
+    10.100000381469727,
+    24.600000381469727,
+    4.400000095367432
+   ],
+   [
+    10.899999618530273,
+    18.0,
+    1.0
+   ],
+   [
+    10.699999809265137,
+    18.399999618530273,
+    8.300000190734863
+   ],
+   [
+    30.600000381469727,
+    2.200000047683716,
+    1.100000023841858
+   ],
+   [
+    30.399999618530273,
+    2.0999999046325684,
+    1.100000023841858
+   ],
+   [
+    30.5,
+    2.299999952316284,
+    1.100000023841858
+   ],
+   [
+    30.100000381469727,
+    15.199999809265137,
+    1.100000023841858
+   ],
+   [
+    30.600000381469727,
+    21.5,
+    6.699999809265137
+   ],
+   [
+    30.200000762939453,
+    21.200000762939453,
+    4.900000095367432
+   ],
+   [
+    16.100000381469727,
+    26.5,
+    9.699999809265137
+   ],
+   [
+    16.399999618530273,
+    27.899999618530273,
+    7.199999809265137
+   ],
+   [
+    26.899999618530273,
+    7.800000190734863,
+    8.699999809265137
+   ],
+   [
+    27.0,
+    26.200000762939453,
+    18.600000381469727
+   ],
+   [
+    11.699999809265137,
+    16.399999618530273,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Marconi 1863, una domanda per veri romani. Ed ecco a voi il cui zone di Marconi!…»): va detto «quartiere Marconi»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-marconi-1"
+}

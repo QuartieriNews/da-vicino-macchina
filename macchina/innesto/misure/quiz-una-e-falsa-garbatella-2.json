@@ -1,0 +1,143 @@
+{
+ "durata_s": 50.55,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "conosci davvero garbatella una di queste 3 è falsa uno secondo la tradizione il nome viene da uno stessa gentile la garbata o stella due ci sono quattro grandi lotti chiamati albergi rosso bianco giallo e bezza tre le scarbatelle erano un gruppo di ragazze famose per i loro scherzi quale è falsa? quattro secondi due? falso erano una società di mutuo su corso nata nel dopo guerra le donne del quartiere aiutavano le famiglie in difficoltà l'avevi capito? schimini commenti il numero che avevi scelto",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.2,
+    "t": "conosci davvero garbatella una di queste 3 è falsa uno secondo la tradizione il nome viene da uno"
+   },
+   {
+    "da": 8.2,
+    "a": 16.5,
+    "t": "stessa gentile la garbata o stella due ci sono quattro grandi lotti chiamati albergi rosso"
+   },
+   {
+    "da": 16.5,
+    "a": 24.1,
+    "t": "bianco giallo e bezza tre le scarbatelle erano un gruppo di ragazze famose per i loro scherzi"
+   },
+   {
+    "da": 24.1,
+    "a": 37.5,
+    "t": "quale è falsa? quattro secondi due? falso erano una società di mutuo"
+   },
+   {
+    "da": 37.5,
+    "a": 42.1,
+    "t": "su corso nata nel dopo guerra le donne del quartiere aiutavano le famiglie in difficoltà"
+   },
+   {
+    "da": 42.1,
+    "a": 46.6,
+    "t": "l'avevi capito? schimini commenti il numero che avevi scelto"
+   }
+  ],
+  "fine_voce_s": 46.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.6,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.5,
+    16.700000762939453,
+    1.100000023841858
+   ],
+   [
+    15.5,
+    19.700000762939453,
+    1.100000023841858
+   ],
+   [
+    17.600000381469727,
+    29.5,
+    6.300000190734863
+   ],
+   [
+    17.399999618530273,
+    29.5,
+    6.199999809265137
+   ],
+   [
+    16.799999237060547,
+    29.600000381469727,
+    6.300000190734863
+   ],
+   [
+    17.100000381469727,
+    30.0,
+    6.300000190734863
+   ],
+   [
+    15.5,
+    32.70000076293945,
+    6.300000190734863
+   ],
+   [
+    15.5,
+    32.599998474121094,
+    6.300000190734863
+   ],
+   [
+    15.199999809265137,
+    30.100000381469727,
+    1.100000023841858
+   ],
+   [
+    15.199999809265137,
+    30.100000381469727,
+    2.799999952316284
+   ],
+   [
+    14.600000381469727,
+    34.5,
+    1.100000023841858
+   ],
+   [
+    20.100000381469727,
+    39.400001525878906,
+    1.100000023841858
+   ],
+   [
+    20.100000381469727,
+    39.79999923706055,
+    1.100000023841858
+   ],
+   [
+    20.100000381469727,
+    39.900001525878906,
+    1.100000023841858
+   ],
+   [
+    9.300000190734863,
+    12.0,
+    1.100000023841858
+   ],
+   [
+    12.199999809265137,
+    16.600000381469727,
+    8.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-garbatella-2"
+}

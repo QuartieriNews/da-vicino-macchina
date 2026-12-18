@@ -1,0 +1,73 @@
+{
+ "id": "dipinto-qui-marconi-gazometro",
+ "rubrica": "dipinto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-marconi-gazometro.mp4",
+ "titolo": "dipinto qui marconi gazometro",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il Gazometro si trova formalmente a Ostiense e non rientra nelle zone coperte dalla pagina Marconi (Portuense, Magliana, Trullo, ecc.), anche se è visibile dall'argine.",
+   "Mancano del tutto le informazioni su quale pittore sia stato scelto e come sia stato interpretato il quadro.",
+   "È un simbolo celebre di tutta Roma, poco identitario in modo esclusivo per chi vive strettamente a Marconi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Scegliere un luogo situato strettamente nell'area Marconi/Portuense/Magliana, come il Ponte di Ferro, Villa Bonelli o Pian Due Torri.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Esplicitare bene cartellino con luogo esatto, pittore coerente con le geometrie industriali e anno.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Gazometro si trova nel quartiere Ostiense e non nel territorio di competenza di Marconi da vicino."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 837,
+   "token_out": 323,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto per difetto grave: nella prima scritta in alto compare solo «MARCONI» invece di «quartiere Marconi» (regola dei nomi).",
+   "Composizione del mosaico in stile Klimt molto bella e ottima chiusura col confronto dal vero."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella barra in alto sostituire «MARCONI» con «quartiere Marconi» per rispettare la regola della prima menzione.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3115,
+   "token_out": 206,
+   "usd": 0.00311,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il Gazometro si trova nel quartiere Ostiense e non nel territorio di competenza di Marconi da vicino."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:24"
+}

@@ -1,0 +1,176 @@
+{
+ "durata_s": 43.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Cine città 1947. Negli studi del cinema c'è un campo profugi. Qui si incontrano quattro ragazzi. Ines, bambina, Hermete e Simone. Ines ha per sui genitori. Bambina non parla. Simone invece porta con sé la tempesta di Shakespeare e convince gli altri a metterla in scena. Nasi così una compagnia. Può una storia ridare fiducia a chi ha perso tanto. Questa storia è in un libro. La compagnia di Cine città di Altea Villa. E tu, a Cine città. Sei mai salito su un palco scenico.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.9,
+    "t": "Cine città 1947."
+   },
+   {
+    "da": 3.9,
+    "a": 7.3,
+    "t": "Negli studi del cinema c'è un campo profugi."
+   },
+   {
+    "da": 7.3,
+    "a": 9.9,
+    "t": "Qui si incontrano quattro ragazzi."
+   },
+   {
+    "da": 9.9,
+    "a": 13.9,
+    "t": "Ines, bambina, Hermete e Simone."
+   },
+   {
+    "da": 13.9,
+    "a": 16.0,
+    "t": "Ines ha per sui genitori."
+   },
+   {
+    "da": 16.0,
+    "a": 18.0,
+    "t": "Bambina non parla."
+   },
+   {
+    "da": 18.0,
+    "a": 25.0,
+    "t": "Simone invece porta con sé la tempesta di Shakespeare e convince gli altri a metterla in scena."
+   },
+   {
+    "da": 25.0,
+    "a": 27.7,
+    "t": "Nasi così una compagnia."
+   },
+   {
+    "da": 28.1,
+    "a": 32.1,
+    "t": "Può una storia ridare fiducia a chi ha perso tanto."
+   },
+   {
+    "da": 32.1,
+    "a": 34.1,
+    "t": "Questa storia è in un libro."
+   },
+   {
+    "da": 34.1,
+    "a": 37.9,
+    "t": "La compagnia di Cine città di Altea Villa."
+   },
+   {
+    "da": 37.9,
+    "a": 40.0,
+    "t": "E tu, a Cine città."
+   },
+   {
+    "da": 40.0,
+    "a": 43.0,
+    "t": "Sei mai salito su un palco scenico."
+   }
+  ],
+  "fine_voce_s": 43.0,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 0.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.100000381469727,
+    21.100000381469727,
+    11.899999618530273
+   ],
+   [
+    8.5,
+    22.0,
+    11.800000190734863
+   ],
+   [
+    4.300000190734863,
+    34.79999923706055,
+    11.699999809265137
+   ],
+   [
+    8.800000190734863,
+    37.099998474121094,
+    14.600000381469727
+   ],
+   [
+    9.600000381469727,
+    32.099998474121094,
+    15.100000381469727
+   ],
+   [
+    14.0,
+    27.200000762939453,
+    16.700000762939453
+   ],
+   [
+    16.5,
+    30.0,
+    16.100000381469727
+   ],
+   [
+    14.100000381469727,
+    18.299999237060547,
+    16.200000762939453
+   ],
+   [
+    3.200000047683716,
+    16.700000762939453,
+    3.200000047683716
+   ],
+   [
+    3.200000047683716,
+    11.800000190734863,
+    3.200000047683716
+   ],
+   [
+    10.399999618530273,
+    24.200000762939453,
+    4.800000190734863
+   ],
+   [
+    10.600000381469727,
+    22.299999237060547,
+    5.199999809265137
+   ],
+   [
+    12.699999809265137,
+    25.0,
+    18.299999237060547
+   ],
+   [
+    12.5,
+    18.100000381469727,
+    18.200000762939453
+   ],
+   [
+    19.5,
+    27.700000762939453,
+    13.600000381469727
+   ],
+   [
+    19.5,
+    27.700000762939453,
+    13.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Cine città 1947. Negli studi del cinema c'è un campo profugi. Qui si incontrano …»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cinecitta-02-la-compagnia-di-cinecitta"
+}

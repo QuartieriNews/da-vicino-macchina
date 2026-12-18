@@ -1,0 +1,68 @@
+{
+ "durata_s": 57.26,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": 2.0,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tre cose su marconi. Una me la sono inventata. Uno, il Portuenze è uno dei primi 15 quartieri di Roma. È nato nel 1911. Due, Villa della Magliana era una risidenza dei papi. Leone decimo ci fece lavorare Bramante e Michelangelo. Tre, la Chiesa di Santa Passera, sul Tevere, è dedicata a una martire romana di nome Passera. Quale è falsa? 4 secondi. Due, vero. Tre, falso. Nessuna Santa si è mai chiamata Passera. Nel Medioevo la Chiesa era detta di Abaciro Sanciro. L'altricento cominciarono a chiamarla Santa Passera e non si sa bene perché. L'avevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.1,
+    "t": "Tre cose su marconi. Una me la sono inventata."
+   },
+   {
+    "da": 4.1,
+    "a": 11.0,
+    "t": "Uno, il Portuenze è uno dei primi 15 quartieri di Roma. È nato nel 1911."
+   },
+   {
+    "da": 11.0,
+    "a": 18.2,
+    "t": "Due, Villa della Magliana era una risidenza dei papi. Leone decimo ci fece lavorare Bramante"
+   },
+   {
+    "da": 18.2,
+    "a": 19.2,
+    "t": "e Michelangelo."
+   },
+   {
+    "da": 19.2,
+    "a": 25.2,
+    "t": "Tre, la Chiesa di Santa Passera, sul Tevere, è dedicata a una martire romana di nome"
+   },
+   {
+    "da": 25.2,
+    "a": 39.8,
+    "t": "Passera. Quale è falsa? 4 secondi. Due, vero. Tre, falso. Nessuna Santa si è mai chiamata"
+   },
+   {
+    "da": 39.8,
+    "a": 45.7,
+    "t": "Passera. Nel Medioevo la Chiesa era detta di Abaciro Sanciro. L'altricento cominciarono"
+   },
+   {
+    "da": 45.7,
+    "a": 48.7,
+    "t": "a chiamarla Santa Passera e non si sa bene perché."
+   },
+   {
+    "da": 48.7,
+    "a": 53.3,
+    "t": "L'avevi capito? Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 53.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.1,
+ "avvisi": [
+  "picco audio 2.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

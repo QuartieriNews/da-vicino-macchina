@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "È la classica cultura generale scolastica (la Congiura dei Pazzi contro i Medici) travestita da quiz di quartiere.",
+   "Il legame con Pietralata è solo toponomastico: l'evento cruciale si svolge interamente a Firenze.",
+   "La domanda sui Medici è banale per chiunque conosca la storia, ma non premia chi vive o frequenta il quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spostare il focus della domanda su cosa c'era o cosa resta del casale dei Pazzi a Pietralata, anziché fare un'interrogazione scolastica su Firenze.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1062,
+   "token_out": 218,
+   "usd": 0.00161,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.5,
+  "g": "Medio",
+  "m": "Capovolgere: «Da chi prende il nome Casal de' Pazzi?»",
+  "p": "Il fatto locale (il casale dei Pazzi) è nella premessa; la domanda è storia di Firenze",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-pietralata-3",
+ "avvisi_codice": [
+  "picco audio 1.6 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.7 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La domanda comincia a 16 s, troppo tardi rispetto allo standard di rubrica",
+   "La schermata della domanda è un cartello di solo testo che resta fermo per quasi 15 secondi",
+   "La coda finale dopo la voce dura 4,7 secondi, ben oltre il limite di 3"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare sigla e ruota tra 0:06 e 0:15 per far partire la domanda entro i 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:16 inserire un'immagine di contesto sotto il testo della domanda per evitare un cartello vuoto prolungato",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Tagliare la schermata finale a 0:53 per ridurre la coda sotto i 3 secondi ed evitare il clipping audio",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5844,
+   "token_out": 315,
+   "usd": 0.00556,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

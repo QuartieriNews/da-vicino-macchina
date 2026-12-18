@@ -1,0 +1,64 @@
+{
+ "id": "quiz-una-e-falsa-torrino-2",
+ "rubrica": "una-e-falsa",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/rifatti/quiz-una-e-falsa-torrino-2/quiz-una-e-falsa-torrino-2.mp4",
+ "titolo": "Mezzocammino: a metà strada · Un angolo di Giappone · Decima Malafede: oltre 6.000 ettari",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I fatti coprono bene le diverse aree di competenza della pagina (Mezzocammino, Torrino, Decima).",
+   "La toponomastica legata alla Cina al Torrino è una curiosità perfetta e la bugia sul Giappone è molto verosimile.",
+   "Il terzo fatto sull'estensione di Decima Malafede è un dato numerico un po' freddo e meno memorabile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci il dato puro dei 6.000 ettari di Decima Malafede con una curiosità storica o naturalistica più sorprendente (es. la presenza di reperti o fauna specifica).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1249,
+   "token_out": 238,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 0,5 punti per difetto lieve: la schermata finale con la spiegazione della bugia (36.9 s - 45.0 s) resta ferma per oltre 8 secondi con solo testo che scorre nella voce.",
+   "Formato, aggancio e grafiche ben realizzati, con rispetto del nome quartiere nei primi secondi e chiusura completa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 37 s durante la spiegazione della bugia (le vie dedicate alla Cina), inserire immagini o cartelli delle vie citate per spezzare gli 8,1 secondi di schermata ferma.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6196,
+   "token_out": 240,
+   "usd": 0.00555,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.1 s da 36.9 s"
+ ],
+ "quando": "2026-11-29 22:09",
+ "rifatto": "29 novembre: rifatta solo l'apertura, con «quartiere» nella prima frase della voce e nella prima scritta"
+}

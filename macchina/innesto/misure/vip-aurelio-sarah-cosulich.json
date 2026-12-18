@@ -1,0 +1,168 @@
+{
+ "durata_s": 57.96,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -2.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Bill Lakerpeña, a due passi da Via Urelia, qui assede la quadriennale di Roma, la grande mostra che dal 1931 racconta l'arte italiana. Nel 2017 arriva la prima di rettrice artistica della sua storia, Sara Coslice, per cinque edizioni a dire a tua artissima, la fiera d'arte contemporanea di Torino, nell'uglio 2018 proprio qui parte Chiuretete, laboratori per Giovanni artisti e curatori, poi a Lecce, Torino, Milano, Muore e Napoli. Le candidature diventano un archivio, 503 dossi sulla giovane arti italiana. Nel 2020 constepano con l'icelli Kagol firma la quadriennale fuori, 43 artisti al palazzo dell'esposizione. Nel 2021 passa la Pina Coteca Gnelli, all'ingotto. La missione rimane quella dell'arte italiana e i protagonisti restano gli artisti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Bill Lakerpeña, a due passi da Via Urelia, qui assede la quadriennale di Roma, la grande"
+   },
+   {
+    "da": 7.0,
+    "a": 10.4,
+    "t": "mostra che dal 1931 racconta l'arte italiana."
+   },
+   {
+    "da": 10.4,
+    "a": 17.5,
+    "t": "Nel 2017 arriva la prima di rettrice artistica della sua storia, Sara Coslice, per cinque"
+   },
+   {
+    "da": 17.5,
+    "a": 22.7,
+    "t": "edizioni a dire a tua artissima, la fiera d'arte contemporanea di Torino, nell'uglio 2018"
+   },
+   {
+    "da": 22.7,
+    "a": 28.6,
+    "t": "proprio qui parte Chiuretete, laboratori per Giovanni artisti e curatori, poi a Lecce,"
+   },
+   {
+    "da": 28.6,
+    "a": 31.6,
+    "t": "Torino, Milano, Muore e Napoli."
+   },
+   {
+    "da": 31.6,
+    "a": 37.0,
+    "t": "Le candidature diventano un archivio, 503 dossi sulla giovane arti italiana."
+   },
+   {
+    "da": 37.0,
+    "a": 43.1,
+    "t": "Nel 2020 constepano con l'icelli Kagol firma la quadriennale fuori, 43 artisti al palazzo"
+   },
+   {
+    "da": 43.1,
+    "a": 44.1,
+    "t": "dell'esposizione."
+   },
+   {
+    "da": 44.1,
+    "a": 48.6,
+    "t": "Nel 2021 passa la Pina Coteca Gnelli, all'ingotto."
+   },
+   {
+    "da": 48.6,
+    "a": 53.6,
+    "t": "La missione rimane quella dell'arte italiana e i protagonisti restano gli artisti."
+   }
+  ],
+  "fine_voce_s": 53.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.799999237060547,
+    22.0,
+    24.299999237060547
+   ],
+   [
+    35.70000076293945,
+    26.700000762939453,
+    27.0
+   ],
+   [
+    4.300000190734863,
+    22.200000762939453,
+    10.0
+   ],
+   [
+    4.300000190734863,
+    5.699999809265137,
+    11.100000381469727
+   ],
+   [
+    31.799999237060547,
+    34.70000076293945,
+    29.200000762939453
+   ],
+   [
+    19.5,
+    26.899999618530273,
+    17.799999237060547
+   ],
+   [
+    3.299999952316284,
+    7.5,
+    12.5
+   ],
+   [
+    3.9000000953674316,
+    9.399999618530273,
+    12.199999809265137
+   ],
+   [
+    4.0,
+    16.700000762939453,
+    12.699999809265137
+   ],
+   [
+    6.699999809265137,
+    22.899999618530273,
+    17.100000381469727
+   ],
+   [
+    4.400000095367432,
+    8.600000381469727,
+    12.399999618530273
+   ],
+   [
+    4.400000095367432,
+    24.100000381469727,
+    11.600000381469727
+   ],
+   [
+    7.5,
+    29.0,
+    17.0
+   ],
+   [
+    4.699999809265137,
+    7.5,
+    6.900000095367432
+   ],
+   [
+    4.699999809265137,
+    27.399999618530273,
+    6.900000095367432
+   ],
+   [
+    10.199999809265137,
+    24.200000762939453,
+    10.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-aurelio-sarah-cosulich"
+}

@@ -1,0 +1,156 @@
+{
+ "durata_s": 42.8,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Garbatella. In una casa del quartiere trovano una ragazza. Morta. È una giù vaneostes delle teopianer lines. In casa c'è il suo diario. È scritto in Amarico e in una lingua antichissima delle teopia. Il mare sallocafuni pensa a un uomo che lo ha già aiutato. Rasta farì, un senzate e teopé. Ta farì cominci a tradurre. Ma quelle pagine risvegiano il suo passato. E le ultime. Che cosa nascondono? Questa storia è in un libro. Rasta farì il fiore reciso di massimo mongai. E tu. Alla Garbatella. Quante lingue si parla non nel tuo lotto?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.3,
+    "t": "Garbatella. In una casa del quartiere trovano una ragazza."
+   },
+   {
+    "da": 5.3,
+    "a": 11.3,
+    "t": "Morta. È una giù vaneostes delle teopianer lines. In casa c'è il suo diario."
+   },
+   {
+    "da": 11.3,
+    "a": 15.3,
+    "t": "È scritto in Amarico e in una lingua antichissima delle teopia."
+   },
+   {
+    "da": 15.3,
+    "a": 19.3,
+    "t": "Il mare sallocafuni pensa a un uomo che lo ha già aiutato."
+   },
+   {
+    "da": 19.3,
+    "a": 22.3,
+    "t": "Rasta farì, un senzate e teopé."
+   },
+   {
+    "da": 22.3,
+    "a": 27.3,
+    "t": "Ta farì cominci a tradurre. Ma quelle pagine risvegiano il suo passato."
+   },
+   {
+    "da": 27.3,
+    "a": 30.3,
+    "t": "E le ultime. Che cosa nascondono?"
+   },
+   {
+    "da": 30.3,
+    "a": 36.3,
+    "t": "Questa storia è in un libro. Rasta farì il fiore reciso di massimo mongai."
+   },
+   {
+    "da": 36.3,
+    "a": 41.3,
+    "t": "E tu. Alla Garbatella. Quante lingue si parla non nel tuo lotto?"
+   }
+  ],
+  "fine_voce_s": 41.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.299999237060547,
+    23.0,
+    20.5
+   ],
+   [
+    10.699999809265137,
+    26.200000762939453,
+    20.399999618530273
+   ],
+   [
+    6.099999904632568,
+    26.0,
+    17.100000381469727
+   ],
+   [
+    3.700000047683716,
+    39.0,
+    19.5
+   ],
+   [
+    26.100000381469727,
+    57.70000076293945,
+    21.0
+   ],
+   [
+    26.0,
+    64.69999694824219,
+    24.399999618530273
+   ],
+   [
+    14.399999618530273,
+    31.700000762939453,
+    11.699999809265137
+   ],
+   [
+    24.200000762939453,
+    33.099998474121094,
+    11.100000381469727
+   ],
+   [
+    23.399999618530273,
+    32.70000076293945,
+    11.300000190734863
+   ],
+   [
+    30.0,
+    49.20000076293945,
+    21.600000381469727
+   ],
+   [
+    23.600000381469727,
+    39.29999923706055,
+    13.800000190734863
+   ],
+   [
+    10.699999809265137,
+    20.299999237060547,
+    15.199999809265137
+   ],
+   [
+    10.100000381469727,
+    21.399999618530273,
+    18.299999237060547
+   ],
+   [
+    10.399999618530273,
+    23.299999237060547,
+    18.600000381469727
+   ],
+   [
+    19.299999237060547,
+    29.0,
+    14.0
+   ],
+   [
+    19.299999237060547,
+    29.0,
+    14.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-garbatella-02-ras-tafari-e-il-fiore-reciso"
+}

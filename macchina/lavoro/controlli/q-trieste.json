@@ -1,0 +1,57 @@
+{
+ "durata_s": 52.6,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": 0.5,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Trieste salario 1924 una domanda che pochi indovinano ed ecco a voi il quizzone di Trieste salario gira la ruota tema di oggi come era nel 1924 nel quartiere Coppede nasce una fontana quali animali la decorano l'erane le tartarughe o i delfini 5 secondi l'erane è la fontana dell'erane disegnata da gino coppede e si racconta che nel 65 i Beatles ci fecero il bagno raddoppi secondo la leggenda da quale locale arrivavano i Beatles? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.3,
+    "t": "Trieste salario 1924 una domanda che pochi indovinano ed ecco a voi il quizzone di"
+   },
+   {
+    "da": 8.3,
+    "a": 18.1,
+    "t": "Trieste salario gira la ruota tema di oggi come era nel 1924 nel quartiere"
+   },
+   {
+    "da": 18.1,
+    "a": 25.7,
+    "t": "Coppede nasce una fontana quali animali la decorano l'erane le tartarughe o i"
+   },
+   {
+    "da": 25.7,
+    "a": 35.7,
+    "t": "delfini 5 secondi l'erane è la fontana dell'erane"
+   },
+   {
+    "da": 35.7,
+    "a": 42.2,
+    "t": "disegnata da gino coppede e si racconta che nel 65 i Beatles ci fecero il bagno"
+   },
+   {
+    "da": 42.2,
+    "a": 46.8,
+    "t": "raddoppi secondo la leggenda da quale locale arrivavano i Beatles?"
+   },
+   {
+    "da": 46.8,
+    "a": 49.8,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 49.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 5.7,
+ "avvisi": [
+  "picco audio 0.5 dBFS: abbassare il volume (limite -1 dBFS)"
+ ]
+}

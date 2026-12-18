@@ -1,0 +1,63 @@
+{
+ "id": "quiz-quizzone-prati-2",
+ "rubrica": "il-quizzone",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/rifatti/quiz-quizzone-prati-2/quiz-quizzone-prati-2.mp4",
+ "titolo": "In via Col di Lana, Della Vittoria, a due passi da Prati, un vecchio teatro diventa uno studio della Rai. Con quale programma debutta?",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il Teatro Delle Vittorie in via Col di Lana è un simbolo storico e identitario della zona Della Vittoria/Prati",
+   "La domanda sulla trasmissione di debutto (Canzonissima 1961) stimola la memoria storica e locale",
+   "La spiegazione finale aggiunge poco contesto storico o aneddoti vivaci sull'edificio prima della fine del quiz"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi nella spiegazione il nome esplicito del Teatro delle Vittorie e qualche aneddoto sul suo passato (es. cinema-teatro di varietà o i grandi show nati lì)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1332,
+   "token_out": 226,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché la prima domanda arriva dopo il limite dei 12 secondi (circa a 15 s).",
+   "Struttura e aggancio iniziale corretti, con nome del quartiere ben specificato.",
+   "Immagini e stile coerenti con il tema d'epoca, buon ritmo complessivo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 10 s accorciare la sequenza della ruota per far comparire la domanda entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6072,
+   "token_out": 208,
+   "usd": 0.00533,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-29 22:10",
+ "rifatto": "29 novembre: rifatta solo l'apertura, con «quartiere» nella prima frase della voce e nella prima scritta"
+}

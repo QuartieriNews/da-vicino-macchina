@@ -1,0 +1,258 @@
+{
+ "slug": "torreangela_3",
+ "account": "Torre Angela",
+ "color": "#A85A22",
+ "mun": "VI",
+ "street": {
+  "kind": "Via",
+  "name": "di Tor Bella Monaca"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "A Tor Bella Monaca la monaca non è mai esistita. È via di Tor Bella Monaca. Ma chi era? La zona prende il nome da una torre, citata per la prima volta nel 1317. Il proprietario? Un certo Pietro Monaca: un uomo, e non una suora. Un altro della famiglia la fa chiamare torre di Paolo Monaco. Nel Cinquecento la torre passa alla basilica di Santa Maria Maggiore, e il nome comincia a cambiare: torre Pala monacha, poi, nel Seicento, Torre Bella Monica, Torre Belle Monache. Da queste parole storpiate nasce una leggenda: qui si sarebbe fermata santa Rita da Cascia, in viaggio verso Roma per il giubileo del 1450. La torre esiste ancora, su via di Torrenova. Nel Novecento l'hanno inglobata in una villa privata. E tu, la conoscevi la storia del nome di Tor Bella Monaca?",
+ "voice": "/home/claude/davicino/work/torreangela_3/voice.wav",
+ "words": "/home/claude/davicino/work/torreangela_3/words.json",
+ "music": "/home/claude/davicino/music/medievale_a.mp3",
+ "image_credits": "Immagini: Giovanni Guida, 2020 (CC BY 3.0); mappa © OpenStreetMap; indeciso42, 1988 (CC BY-SA 4.0); indeciso42 (CC BY-SA 4.0); Fotografia del 1900 circa, Rijksmuseum (CC0); Castro Pretorio (CC BY-SA 4.0).",
+ "sfx": [
+  {
+   "file": "/home/claude/davicino/data/sfx/bells_n.wav",
+   "cue": [
+    "Maggiore,",
+    1
+   ],
+   "gain_db": -18,
+   "offset": 0.0,
+   "dur": 3.5,
+   "fade_out": 1.5
+  }
+ ],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "credit": "Giovanni Guida, 2020 · CC BY 3.0",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.38,
+  "zone": "Tor Bella Monaca",
+  "text": [
+   "A Tor Bella Monaca",
+   "la monaca non è mai esistita"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-torreangela-rita-da-cascia-in-volo-verso-l-assoluto-illustrazione-di-g-g.jpg"
+ },
+ "subs_from": [
+  "È",
+  2
+ ],
+ "fonti": "Torre citata nel 1317, proprietà di Pietro Monaca, torre di Paolo Monaco, possesso di Santa Maria Maggiore nel XVI secolo, torre Pala monacha, Torre Bella Monica e Torre Belle Monache nel XVII secolo, leggenda della sosta di santa Rita per il giubileo del 1450, torre inglobata nel 1923 in una villa privata: voce Tor Bella Monaca (data/wiki/torbellamonaca.json). Torre su via di Torrenova: voce Torre Angela (data/wiki/torreangela_q.json).",
+ "opening": {
+  "credit": "Giovanni Guida, 2020 · CC BY 3.0",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.38,
+  "zone": "Tor Bella Monaca",
+  "text": [
+   "A Tor Bella Monaca",
+   "la monaca non è mai esistita"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-torreangela-rita-da-cascia-in-volo-verso-l-assoluto-illustrazione-di-g-g.jpg"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    2
+   ],
+   "file": "/home/claude/davicino/data/maps/torreangela_3.png",
+   "zone": "Tor Bella Monaca · Municipio VI",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "citata",
+    1
+   ],
+   "chip": {
+    "text": "1317 · la prima notizia della torre",
+    "cue": [
+     "1317.",
+     1
+    ]
+   },
+   "credit": "Foto indeciso42, 1988 · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/vip-tor-bella-monaca-04.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "un",
+    2
+   ],
+   "big": "UN UOMO",
+   "small": [
+    "non una suora"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Un",
+    3
+   ],
+   "chip": {
+    "text": "Via di Tor Bella Monaca, 1988",
+    "cue": [
+     "Monaco.",
+     1
+    ]
+   },
+   "credit": "Foto indeciso42 · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/vip-tor-bella-monaca-03.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Nel",
+    2
+   ],
+   "chip": {
+    "text": "La torre passa a Santa Maria Maggiore",
+    "cue": [
+     "Maggiore,",
+     1
+    ]
+   },
+   "credit": "Fotografia del 1900 circa, Rijksmuseum · CC0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-torreangela-exterieur-van-de-basiliek-van-santa-maria-maggiore-met-links.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "monacha,",
+    1
+   ],
+   "big": "PALA MONACHA",
+   "small": [
+    "nel Cinquecento"
+   ]
+  },
+  {
+   "type": "date",
+   "cue": [
+    "Bella",
+    3
+   ],
+   "big": "BELLA MONICA",
+   "small": [
+    "Belle Monache, nel Seicento"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Monache.",
+    1
+   ],
+   "chip": {
+    "text": "Santa Rita da Cascia (illustrazione di Giovanni Guida)",
+    "cue": [
+     "Rita",
+     1
+    ]
+   },
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "credit": "Giovanni Guida, 2020 · CC BY 3.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-torreangela-rita-da-cascia-in-volo-verso-l-assoluto-illustrazione-di-g-g.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "in",
+    1
+   ],
+   "chip": {
+    "text": "Santa Rita da Cascia alle Vergini, a Roma",
+    "cue": [
+     "Roma",
+     1
+    ]
+   },
+   "credit": "Foto Castro Pretorio · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-torreangela-santa-rita-da-cascia-alle-vergini-cupola.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "La",
+    6
+   ],
+   "chip": {
+    "text": "Via di Torrenova",
+    "cue": [
+     "Torrenova.",
+     1
+    ]
+   },
+   "file": "/home/claude/davicino/data/maps/torreangela_3_torrenova.png",
+   "credit": "© OpenStreetMap",
+   "zoom": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Nel",
+    4
+   ],
+   "chip": {
+    "text": "Tor Bella Monaca nel Novecento (1988)",
+    "cue": [
+     "Novecento",
+     1
+    ]
+   },
+   "credit": "Foto indeciso42 · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/vip-tor-bella-monaca-02.jpg"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   5
+  ],
+  "question": [
+   "La conoscevi la storia",
+   "del nome di Tor Bella Monaca?"
+  ],
+  "q_cue": [
+   "E",
+   5
+  ],
+  "credit": "Foto indeciso42, 1988 · CC BY-SA 4.0",
+  "zoom": [
+   1.1,
+   1.0
+  ],
+  "chip": "Tor Bella Monaca",
+  "file": "/home/claude/da-vicino-materiali/immagini/vip-tor-bella-monaca-01.jpg"
+ }
+}

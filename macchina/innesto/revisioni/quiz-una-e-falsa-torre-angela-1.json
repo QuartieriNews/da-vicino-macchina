@@ -1,0 +1,82 @@
+{
+ "id": "quiz-una-e-falsa-torre-angela-1",
+ "rubrica": "una-e-falsa",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-una-e-falsa-torre-angela-1.mp4",
+ "titolo": "Un ponte romano: Ponte di Nona · Il nome da una santa · Tor Vergata, istituita nel 1972",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti sono tutti ben radicati nel territorio di competenza dell'account.",
+   "La spiegazione sull'origine del nome da Angelo Del Bufalo è interessante e sfata una convinzione comune.",
+   "Il fatto sull'università di Tor Vergata si riduce a un dato nozionistico/cronologico poco avvincente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la data dell'istituzione di Tor Vergata con un aneddoto più visivo o curioso legato al campus o alla sua storia prima dell'ateneo (ad esempio la croce del Giubileo 2000 o Villa Gentile).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1197,
+   "token_out": 231,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave riscontrato, la struttura del format è rispettata bene.",
+   "Tutto lo schermo è sfruttato con il layout a carte tipico della rubrica, testi ben leggibili anche senza audio.",
+   "Ritmo coerente, verdetti chiari e buona chiusura con invito all'interazione."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5169,
+   "token_out": 144,
+   "usd": 0.00442,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:46",
+ "contenuto_v1": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti sono tutti ben radicati nel territorio di competenza",
+   "La data di istituzione di Tor Vergata è un fatto nozionistico poco sorprendente",
+   "La risoluzione della bugia (Angelo Del Bufalo) è corretta e interessante per chi vive in zona"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la data dell'università con una curiosità più viva o aneddotica su Tor Vergata o su Tor Bella Monaca",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'Università di Roma Tor Vergata è stata formalmente istituita con la legge n. 771 del 22 novembre 1979 (non nel 1972, anno in cui fu approvata una prima legge di indirizzo per la divisione degli atenei romani mai attuata con quel nome)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1100,
+   "token_out": 272,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La leggenda dell'ostessa gentile Carlotta è arcinota a chiunque conosca anche minimamente la Garbatella.",
+   "La bugia sulle 'Sgarbatelle' è interessante e la correzione riscatta una storia locale femminile poco nota.",
+   "Il fatto sui quattro alberghi suburbani (manca la citazione del quarto colore reale, che è l'Albergo Spento/Giallo) poteva essere valorizzato meglio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la prima curiosità (la garbata ostessa) con un fatto meno inflazionato del quartiere per aumentare l'effetto sorpresa.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Nella risoluzione chiarire bene il nome corretto dei quattro alberghi suburbani (Rosso, Bianco, Giallo e Spento).",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 928,
+   "token_out": 283,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere",
+  "p": "L'ostessa «garbata», gli Alberghi, le «Sgarbatelle»",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-garbatella-2",
+ "avvisi_codice": [
+  "picco audio -0.1 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.7 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La metà inferiore dello schermo resta vuota per quasi tutto il video, sia durante le carte sia durante la schermata finale dei risultati.",
+   "La coda finale dopo la voce supera i 3 secondi (3,7 s), rallentando la chiusura.",
+   "Il format è chiaro, le carte sono leggibili e il ritmo della voce con i timbri funziona bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A partire da 0:05 ingrandire o centrare le schede e il riassunto finale per riempire meglio la metà bassa dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare la schermata finale con i titoli di coda a 49 secondi per mantenere la coda sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5306,
+   "token_out": 262,
+   "usd": 0.00496,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

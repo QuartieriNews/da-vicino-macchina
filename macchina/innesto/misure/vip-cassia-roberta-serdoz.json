@@ -1,0 +1,158 @@
+{
+ "durata_s": 57.37,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il suangolo preferito di Vignaclara, Piazza Carly, l'ora conta nel 2008 al giornale online del quartiere Roberta Sardoz, che ha Vignaclara Abida, e nel traffico di Piazza dei giuocchi del Fici dice resta paralizzata. Entra in Ra in 1992, nella redazione di Mixer, il programma di Giovanni Minoli. Dal 1998 è al TG3, inviata di Chronaca dai terremoti ai soccorsi in mare sulla nave Aquarius. Nel 2003, Vincere il Premio Sandvin Sand, con un servizio per primo piano. Ho tradito il mio giornale una sola volta raccutta per partecipare alla nascita di SkyTG24. Nel 2021 diventa capore da trice dell'attigie R-lazio, poi vice dire trice dell'attigie R. In quel intervista diceva, ogni comunità dovrebbe avere la sua Gazetta. Voi la leggete!",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.3,
+    "t": "Il suangolo preferito di Vignaclara, Piazza Carly,"
+   },
+   {
+    "da": 4.3,
+    "a": 9.3,
+    "t": "l'ora conta nel 2008 al giornale online del quartiere Roberta Sardoz,"
+   },
+   {
+    "da": 9.3,
+    "a": 16.3,
+    "t": "che ha Vignaclara Abida, e nel traffico di Piazza dei giuocchi del Fici dice resta paralizzata."
+   },
+   {
+    "da": 16.3,
+    "a": 22.3,
+    "t": "Entra in Ra in 1992, nella redazione di Mixer, il programma di Giovanni Minoli."
+   },
+   {
+    "da": 22.3,
+    "a": 30.3,
+    "t": "Dal 1998 è al TG3, inviata di Chronaca dai terremoti ai soccorsi in mare sulla nave Aquarius."
+   },
+   {
+    "da": 30.3,
+    "a": 35.3,
+    "t": "Nel 2003, Vincere il Premio Sandvin Sand, con un servizio per primo piano."
+   },
+   {
+    "da": 35.3,
+    "a": 42.3,
+    "t": "Ho tradito il mio giornale una sola volta raccutta per partecipare alla nascita di SkyTG24."
+   },
+   {
+    "da": 42.3,
+    "a": 48.3,
+    "t": "Nel 2021 diventa capore da trice dell'attigie R-lazio, poi vice dire trice dell'attigie R."
+   },
+   {
+    "da": 48.3,
+    "a": 54.3,
+    "t": "In quel intervista diceva, ogni comunità dovrebbe avere la sua Gazetta. Voi la leggete!"
+   }
+  ],
+  "fine_voce_s": 54.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.399999618530273,
+    31.0,
+    28.399999618530273
+   ],
+   [
+    30.600000381469727,
+    29.0,
+    23.600000381469727
+   ],
+   [
+    25.5,
+    11.699999809265137,
+    9.100000381469727
+   ],
+   [
+    12.199999809265137,
+    20.0,
+    26.200000762939453
+   ],
+   [
+    17.700000762939453,
+    19.799999237060547,
+    29.600000381469727
+   ],
+   [
+    5.0,
+    7.699999809265137,
+    10.800000190734863
+   ],
+   [
+    7.900000095367432,
+    10.600000381469727,
+    11.0
+   ],
+   [
+    6.900000095367432,
+    9.0,
+    6.199999809265137
+   ],
+   [
+    6.300000190734863,
+    9.800000190734863,
+    10.5
+   ],
+   [
+    7.099999904632568,
+    23.0,
+    14.800000190734863
+   ],
+   [
+    5.0,
+    22.799999237060547,
+    9.0
+   ],
+   [
+    4.900000095367432,
+    17.799999237060547,
+    11.699999809265137
+   ],
+   [
+    5.0,
+    15.0,
+    12.0
+   ],
+   [
+    5.0,
+    21.399999618530273,
+    12.0
+   ],
+   [
+    14.699999809265137,
+    29.399999618530273,
+    23.799999237060547
+   ],
+   [
+    9.5,
+    21.5,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cassia-roberta-serdoz"
+}

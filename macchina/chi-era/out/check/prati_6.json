@@ -1,0 +1,130 @@
+{
+ "slug": "prati_6",
+ "durata": 67.85,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 4.92,
+   "durata": 4.92,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 4.92,
+   "a": 8.24,
+   "durata": 3.31,
+   "immagine": "prati_6.png"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 8.24,
+   "a": 13.78,
+   "durata": 5.54,
+   "immagine": "chi-era-prati-muzio-clementi.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 13.78,
+   "a": 18.13,
+   "durata": 4.34,
+   "immagine": "chi-era-prati-trois-sonates-pour-clavecin-ou-pianoforte-composes-par-muzio-clementi-oeuvre-14e.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 18.13,
+   "a": 21.65,
+   "durata": 3.52,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 21.65,
+   "a": 26.33,
+   "durata": 4.69,
+   "immagine": "chi-era-prati-wien-josefplatz-view-nw-on-hofburg-redoutensaaltrakt-by-nicolo-pacassi-franz-hil.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 26.33,
+   "a": 30.72,
+   "durata": 4.38,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 30.72,
+   "a": 33.08,
+   "durata": 2.36,
+   "immagine": "chi-era-prati-vii-sonates-i-toccata-et-ii-caprices-pour-le-pianoforte-par-muzio-clementi-bpt6k.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 33.08,
+   "a": 35.67,
+   "durata": 2.59,
+   "immagine": "chi-era-prati-hofburg-josefsplatz-wien-austria-panoramio-1.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 35.67,
+   "a": 37.34,
+   "durata": 1.68,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 37.34,
+   "a": 40.09,
+   "durata": 2.74,
+   "immagine": "chi-era-prati-airs-varis-pour-piano-muzio-clementi-wolfgang-amadeus-mozart-btv1b10872838k-1-of.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 40.09,
+   "a": 46.22,
+   "durata": 6.13,
+   "immagine": "chi-era-prati-muzio-clementi.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 46.22,
+   "a": 49.04,
+   "durata": 2.82,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 49.04,
+   "a": 53.78,
+   "durata": 4.74,
+   "immagine": "chi-era-prati-six-sonates-pour-le-clavecin-ou-piano-forte-par-muzio-clementi-opera-39-btv1b108.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 53.78,
+   "a": 56.49,
+   "durata": 2.71,
+   "immagine": "chi-era-prati-clementi-company-london-square-piano-1.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 56.49,
+   "a": 61.4,
+   "durata": 4.91,
+   "immagine": "chi-era-prati-tomba-muzio-clementi.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 61.4,
+   "a": 65.65,
+   "durata": 4.25,
+   "immagine": ""
+  }
+ ],
+ "problemi": [
+  "cartello di solo testo di 3.52 s (massimo 3)",
+  "cartello di solo testo di 4.38 s (massimo 3)"
+ ]
+}

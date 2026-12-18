@@ -1,0 +1,54 @@
+{
+ "id": "chi-era-centocelle-3",
+ "rubrica": "chi-era",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-reel-4-revisione-16-novembre/revisione-16-novembre/05-centocelle-3-via-dei-gordiani.mp4",
+ "titolo": "05 centocelle 3 via dei gordiani",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con la zona (Villa Gordiani e via dei Gordiani) è chiarissimo e perfettamente pertinente.",
+   "L'aneddoto dell'imperatore ottantenne che regna solo 20 giorni incuriosisce ed è poco noto a chi frequenta il parco.",
+   "Il finale sfuma con una domanda tronca o poco chiara, perdendo l'occasione di stimolare bene l'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riformulare chiaramente la domanda finale legandola a cosa si visita o si nota oggi nel parco (es. 'Ci sei mai stato o conosci i resti della villa?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1026,
+   "token_out": 232,
+   "usd": 0.00164,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata con ottimo aggancio, mappa puntuale, ritmo serrato e chiusura con domanda sul luogo.",
+   "Nessun difetto grave o lieve rilevato.",
+   "Uso bilanciato dello schermo e ottima leggibilità delle scritte e dei cartellini."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5897,
+   "token_out": 135,
+   "usd": 0.00493,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:53"
+}

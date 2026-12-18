@@ -1,0 +1,76 @@
+{
+ "id": "chi-era-torrino-1",
+ "rubrica": "chi-era",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-09-torrino/Chi era - Torrino 1 - Viale Beato Battista Spagnoli.mp4",
+ "titolo": "Torrino 1 - Viale Beato Battista Spagnoli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La curiosità su Shakespeare e il fraintendimento con Virgilio è interessante e poco nota.",
+   "Il legame con il quartiere è puramente toponomastico: non c'è una connessione storica reale tra il personaggio e il Torrino.",
+   "La domanda finale è generica sull'urbanistica della via e non valorizza la storia appena raccontata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Migliorare la domanda finale legandola al contenuto, ad esempio chiedendo se conoscevano la citazione di Shakespeare o se sapevano chi fosse il Mantovano.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Spiegare brevemente perché al Torrino/Mezzocammino molte vie sono dedicate a poeti e scrittori, per dare un senso al contesto locale.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1031,
+   "token_out": 280,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi la scritta dice solo 'Torrino' e la voce 'Al Torrino' anziché 'quartiere Torrino'.",
+   "Togli mezzo punto per difetto lieve: a 25 s cartello di solo testo ('50.000 versi in latino') tenuto per circa 3 secondi a tutto schermo.",
+   "Il racconto e la varietà visiva sono ben curati nel complesso."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s la prima scritta recita 'Torrino' e la voce dice 'Al Torrino': correggere la scritta in 'QUARTIERE TORRINO' e rieseguire la prima riga di doppiaggio con 'Nel quartiere Torrino...'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 25 s sostituire il cartello grafico verde '50.000 versi' con l'immagine di un manoscritto o volume d'epoca per non avere uno sfondo vuoto",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5987,
+   "token_out": 339,
+   "usd": 0.00576,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Al torrino c'è un viale per un poeta citato da Shakespeare ma molti pensarono a …»): va detto «quartiere Torrino»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Al torrino c'è un viale per un poeta citato da Shakespeare ma molti pensarono a …»): va detto «quartiere Torrino»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:13"
+}

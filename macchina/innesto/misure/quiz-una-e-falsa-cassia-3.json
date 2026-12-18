@@ -1,0 +1,159 @@
+{
+ "durata_s": 58.0,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 37.3,
+   "durata_s": 11.1
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su Cassia. 2 sono vere. 1 è una buccia. 1 agrottarossa nel 1964 è stata trovata una mummia romana, una bambina con la sua bambola da voglio. 2 sulla via Flamina c'è la tomba del poeta o video. 3. Saxarubra dove c'è il centro della rai vuol dire sassirossi per il tuforosso della zona. Qual è falsa? 4 secondi? Vero? 2? Palso. Quando la scoprirono nel 1674, lo credete roda vero per il nome o video si chiama Bambasone. Ma è la tomba di quinto naso no ambrosio e della sua famiglia. 3. Vero? La vi vi capito? Scriviti i commenti il numero che avevi scelto?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 10.4,
+    "t": "3 cose su Cassia. 2 sono vere. 1 è una buccia. 1 agrottarossa nel 1964 è stata"
+   },
+   {
+    "da": 10.4,
+    "a": 16.8,
+    "t": "trovata una mummia romana, una bambina con la sua bambola da voglio. 2 sulla via"
+   },
+   {
+    "da": 16.8,
+    "a": 22.5,
+    "t": "Flamina c'è la tomba del poeta o video. 3. Saxarubra dove c'è il centro della"
+   },
+   {
+    "da": 22.5,
+    "a": 29.1,
+    "t": "rai vuol dire sassirossi per il tuforosso della zona. Qual è falsa? 4 secondi?"
+   },
+   {
+    "da": 29.1,
+    "a": 40.7,
+    "t": "Vero? 2? Palso. Quando la scoprirono nel 1674, lo credete"
+   },
+   {
+    "da": 40.7,
+    "a": 45.9,
+    "t": "roda vero per il nome o video si chiama Bambasone. Ma è la tomba di quinto"
+   },
+   {
+    "da": 45.9,
+    "a": 51.4,
+    "t": "naso no ambrosio e della sua famiglia. 3. Vero? La vi vi capito?"
+   },
+   {
+    "da": 51.4,
+    "a": 54.0,
+    "t": "Scriviti i commenti il numero che avevi scelto?"
+   }
+  ],
+  "fine_voce_s": 54.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    15.0,
+    1.0
+   ],
+   [
+    16.700000762939453,
+    19.399999618530273,
+    1.0
+   ],
+   [
+    13.199999809265137,
+    25.100000381469727,
+    8.699999809265137
+   ],
+   [
+    13.399999618530273,
+    25.200000762939453,
+    8.699999809265137
+   ],
+   [
+    16.299999237060547,
+    25.0,
+    6.400000095367432
+   ],
+   [
+    7.599999904632568,
+    29.600000381469727,
+    6.300000190734863
+   ],
+   [
+    8.0,
+    31.299999237060547,
+    6.400000095367432
+   ],
+   [
+    16.200000762939453,
+    27.100000381469727,
+    0.8999999761581421
+   ],
+   [
+    16.200000762939453,
+    26.299999237060547,
+    3.4000000953674316
+   ],
+   [
+    15.100000381469727,
+    26.399999618530273,
+    0.8999999761581421
+   ],
+   [
+    21.200000762939453,
+    30.799999237060547,
+    0.8999999761581421
+   ],
+   [
+    21.299999237060547,
+    30.799999237060547,
+    0.8999999761581421
+   ],
+   [
+    21.299999237060547,
+    30.799999237060547,
+    0.8999999761581421
+   ],
+   [
+    21.299999237060547,
+    35.20000076293945,
+    0.8999999761581421
+   ],
+   [
+    10.199999809265137,
+    12.800000190734863,
+    0.8999999761581421
+   ],
+   [
+    11.100000381469727,
+    17.600000381469727,
+    9.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 11.1 s da 37.3 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («3 cose su Cassia. 2 sono vere. 1 è una buccia. 1 agrottarossa nel 1964 è stata…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-cassia-3"
+}

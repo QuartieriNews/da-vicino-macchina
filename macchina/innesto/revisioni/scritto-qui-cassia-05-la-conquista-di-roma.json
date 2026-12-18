@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-cassia-05-la-conquista-di-roma",
+ "rubrica": "scritto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A1/a/scritto-qui-cassia-05-la-conquista-di-roma-1080p.mp4",
+ "titolo": "scritto qui cassia 05 la conquista di roma",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Ponte Milvio e viale di Tor di Quinto di fine Ottocento sono luoghi precisissimi e riconoscibili per chi vive in zona.",
+   "Il racconto evoca bene l'atmosfera dell'appuntamento segreto senza perdersi in citazioni letterali.",
+   "La rivelazione dell'opera di Matilde Serao arriva puntuale alla fine rispettando la promessa della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la pronuncia/trascrizione finale in voce per rendere la call to action naturale e grammaticalmente corretta ('quanto hai aspettato qualcuno')",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1024,
+   "token_out": 219,
+   "usd": 0.00159,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (difetto grave): nei primi 2 secondi non viene detto né scritto «quartiere Cassia», ma solo «Ponte Milvio» (violata la regola del nome per l'account).",
+   "Ottimo montaggio con xilografie storiche e foto pertinenti, chiusura con scheda e invito all'azione puntuali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00-00:02 inserire «quartiere Cassia» nella prima scritta a schermo e nella prima frase pronunciata dalla voce («Ponte Milvio, quartiere Cassia...»)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4963,
+   "token_out": 230,
+   "usd": 0.00458,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:04"
+}

@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Corviale non è a Marconi: usare il municipio per giustificare il quiz fa perdere totalmente l'identità del quartiere",
+   "Che il Serpentone sia lungo circa un chilometro è una nozione stranota a qualsiasi romano, non c'è sfida né sorpresa",
+   "Errore evidente di trascrizione/lettura nel testo ('Quanto è il mingo?')"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente l'argomento incentrandolo su Marconi (es. il Porto Fluviale, i cantieri del Ponte dell'Industria, o l'ex Mira Lanza) invece che su Corviale",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1044,
+   "token_out": 218,
+   "usd": 0.0016,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere, dichiarando «nel nostro municipio»",
+  "p": "Corviale lungo quasi un chilometro: noto, ma fa discutere",
+  "r": 7.5,
+  "n": "Veste VHS anni Ottanta"
+ },
+ "id": "quiz-quizzone-marconi-2",
+ "avvisi_codice": [
+  "picco audio 0.7 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.9 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda arriva troppo tardi (a circa 16 secondi, con opzioni solo a 23s)",
+   "La coda finale dura 3,9 secondi, oltre il limite di 3",
+   "Buona impostazione grafica e audio pulito, ma l'inizio è lento"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-16s tagliare i tempi di sigla e ruota per far arrivare la prima domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 53.5s accorciare il cartello finale per ridurre la coda sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 36s ingrandire l'immagine della risposta per sfruttare meglio tutto lo schermo verticale",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6024,
+   "token_out": 296,
+   "usd": 0.00563,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

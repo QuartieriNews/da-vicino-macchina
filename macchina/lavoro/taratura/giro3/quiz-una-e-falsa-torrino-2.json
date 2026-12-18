@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti appartengono pienamente al territorio coperto e sono curiosità azzeccate per chi ci vive.",
+   "La bugia sul Giappone è verosimile e la smentita con il quartiere cinese (Torrino Sud/Cina) è una chicca divertente.",
+   "L'etimologia di Mezzocammino è piuttosto nota a chi abita in zona, toglie un po' di effetto sorpresa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio visivo o aneddotico in più su Decima Malafede (es. che è la riserva naturale più grande del sistema RomaNatura) per rendere il terzo fatto meno arido.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1070,
+   "token_out": 232,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Mezzocammino a metà strada, Decima Malafede",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-torrino-2",
+ "avvisi_codice": [
+  "immagine ferma 8.1 s da 36.9 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché il terzo inferiore dello schermo resta completamente vuoto per il 50% del video.",
+   "Tolto 0,5 punti per l'immagine della tabella finale rimasta ferma per oltre 8 secondi (da 36.9 s a 45 s durante la spiegazione).",
+   "Struttura del format rispettata con aggancio nei primi 2 secondi, ottima leggibilità delle carte e chiusura 'Ci sei cascato?' presente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionare gli elementi grafici per occupare meglio la parte inferiore dello schermo durante tutto il video",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 37 s mostrare immagini delle vie con nomi cinesi (o mappe/cartelli) durante la spiegazione della bugia, anziché tenere la schermata di riepilogo ferma per oltre 8 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6099,
+   "token_out": 313,
+   "usd": 0.00575,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

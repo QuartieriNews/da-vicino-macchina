@@ -1,0 +1,58 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il cannone del Gianicolo è un simbolo identitario fortissimo e perfetto per la zona",
+   "La storia dell'origine papale (Pio IX) per sincronizzare le campane è molto nota a qualunque romano, togliendo mordente alla sfida",
+   "Il raddoppio sulle precedenti postazioni (Castel Sant'Angelo) è buono, ma la spiegazione resta un po' sbrigativa"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella spiegazione un dettaglio più curioso legato al Gianicolo o all'orario per alzare la sorpresa (es. il legame con la breccia o aneddoti sui colpi a salve)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1187,
+   "token_out": 224,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto grave: la prima domanda arriva solo a 16s (troppo tardi rispetto al limite di 12s a causa della sigla e della ruota).",
+   "Grafica d'epoca coerente, ritmo incalzante e presenza di immagini dedicate e pertinenti per le risposte."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06s-16s accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6121,
+   "token_out": 203,
+   "usd": 0.00535,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Il cannone del Gianicolo: «lo sentite ogni giorno, ma lo sapete?»",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-monteverde-2",
+ "avvisi_codice": []
+}

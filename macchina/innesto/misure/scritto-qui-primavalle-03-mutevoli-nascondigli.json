@@ -1,0 +1,141 @@
+{
+ "durata_s": 41.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Montemario di notte. Leo malinverno, giornalista, scende l'ambretta per la panoramica, la strada tutta curve, nello specchietto due fari. Dietro di lui c'è una passat malconcia, e alla guida c'è un uomo che tutta Roma cerca, il tatuatore, un assassino, accelera, ma le curve si stringono e la passat non lo molla, fìndovesi può scappare su quella strada. Questa storia è in un libro, mutevolina scondiglie di Mariano Sabatini. Tu, ammonte Mario, la panoramica, la fai di giorno o di...",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.3,
+    "t": "Montemario di notte. Leo malinverno, giornalista, scende l'ambretta per la panoramica,"
+   },
+   {
+    "da": 7.3,
+    "a": 15.3,
+    "t": "la strada tutta curve, nello specchietto due fari. Dietro di lui c'è una passat malconcia,"
+   },
+   {
+    "da": 15.3,
+    "a": 22.3,
+    "t": "e alla guida c'è un uomo che tutta Roma cerca, il tatuatore, un assassino, accelera,"
+   },
+   {
+    "da": 22.3,
+    "a": 29.3,
+    "t": "ma le curve si stringono e la passat non lo molla, fìndovesi può scappare su quella strada."
+   },
+   {
+    "da": 29.3,
+    "a": 35.3,
+    "t": "Questa storia è in un libro, mutevolina scondiglie di Mariano Sabatini."
+   },
+   {
+    "da": 35.3,
+    "a": 40.3,
+    "t": "Tu, ammonte Mario, la panoramica, la fai di giorno o di..."
+   }
+  ],
+  "fine_voce_s": 40.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.5,
+    41.29999923706055,
+    28.5
+   ],
+   [
+    15.300000190734863,
+    28.600000381469727,
+    12.199999809265137
+   ],
+   [
+    15.100000381469727,
+    36.29999923706055,
+    12.399999618530273
+   ],
+   [
+    14.199999809265137,
+    29.200000762939453,
+    11.699999809265137
+   ],
+   [
+    5.199999809265137,
+    25.0,
+    2.4000000953674316
+   ],
+   [
+    5.0,
+    28.799999237060547,
+    3.200000047683716
+   ],
+   [
+    22.200000762939453,
+    39.5,
+    24.299999237060547
+   ],
+   [
+    22.600000381469727,
+    37.79999923706055,
+    24.700000762939453
+   ],
+   [
+    8.0,
+    10.5,
+    6.900000095367432
+   ],
+   [
+    8.0,
+    13.699999809265137,
+    6.900000095367432
+   ],
+   [
+    30.299999237060547,
+    51.099998474121094,
+    29.5
+   ],
+   [
+    12.100000381469727,
+    26.899999618530273,
+    10.800000190734863
+   ],
+   [
+    12.199999809265137,
+    26.600000381469727,
+    11.100000381469727
+   ],
+   [
+    12.399999618530273,
+    24.600000381469727,
+    11.300000190734863
+   ],
+   [
+    16.200000762939453,
+    30.5,
+    13.100000381469727
+   ],
+   [
+    16.299999237060547,
+    30.600000381469727,
+    13.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-primavalle-03-mutevoli-nascondigli"
+}

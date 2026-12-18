@@ -1,0 +1,181 @@
+{
+ "durata_s": 58.84,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ammarconi, c'è la via del luomo che inventò la prima macchina per scrivere, senza che nessuno gli lo riconoscisse. È via Giuseppe Ravizzà. Ma chi era? Giuseppe Ravizzà nasce a Novara nel 1811. Si laurea in legge contro voglia per accontentare il suo tutore, ma alla toganno la indossa quasi mai. Poco più che 20 ne simite a studiare come scrivere a macchina. Nel 1837 costruisce il primo prototipo con i tasti di un piano forte. Per questo lo chiama Cembalo scrivano nel 1855 lo prevetta. L'anno dopo lo presenta all'esposizione di Torino e fince la medaglia dopo. Lo mitte in vendita a 200 lire, ma lo comprano in pochi. E finché è vivo nessuno gli riconosce di essere arrivato per primo, in via Ravizzà. Scriviancura qualcosa a mano.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.8,
+    "t": "Ammarconi, c'è la via del luomo che inventò la prima macchina per scrivere, senza che nessuno gli"
+   },
+   {
+    "da": 5.8,
+    "a": 6.8,
+    "t": "lo riconoscisse."
+   },
+   {
+    "da": 6.8,
+    "a": 9.0,
+    "t": "È via Giuseppe Ravizzà."
+   },
+   {
+    "da": 9.0,
+    "a": 10.5,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 10.5,
+    "a": 14.1,
+    "t": "Giuseppe Ravizzà nasce a Novara nel 1811."
+   },
+   {
+    "da": 14.1,
+    "a": 19.7,
+    "t": "Si laurea in legge contro voglia per accontentare il suo tutore, ma alla toganno la indossa"
+   },
+   {
+    "da": 19.7,
+    "a": 20.7,
+    "t": "quasi mai."
+   },
+   {
+    "da": 20.7,
+    "a": 25.0,
+    "t": "Poco più che 20 ne simite a studiare come scrivere a macchina."
+   },
+   {
+    "da": 26.0,
+    "a": 32.0,
+    "t": "Nel 1837 costruisce il primo prototipo con i tasti di un piano forte."
+   },
+   {
+    "da": 32.0,
+    "a": 38.0,
+    "t": "Per questo lo chiama Cembalo scrivano nel 1855 lo prevetta."
+   },
+   {
+    "da": 38.0,
+    "a": 43.0,
+    "t": "L'anno dopo lo presenta all'esposizione di Torino e fince la medaglia dopo."
+   },
+   {
+    "da": 43.0,
+    "a": 47.0,
+    "t": "Lo mitte in vendita a 200 lire, ma lo comprano in pochi."
+   },
+   {
+    "da": 47.0,
+    "a": 54.5,
+    "t": "E finché è vivo nessuno gli riconosce di essere arrivato per primo, in via Ravizzà."
+   },
+   {
+    "da": 54.5,
+    "a": 56.5,
+    "t": "Scriviancura qualcosa a mano."
+   }
+  ],
+  "fine_voce_s": 56.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.399999618530273,
+    26.899999618530273,
+    3.5999999046325684
+   ],
+   [
+    27.5,
+    26.600000381469727,
+    3.5
+   ],
+   [
+    20.700000762939453,
+    25.299999237060547,
+    13.600000381469727
+   ],
+   [
+    22.100000381469727,
+    22.200000762939453,
+    21.600000381469727
+   ],
+   [
+    18.799999237060547,
+    16.799999237060547,
+    22.0
+   ],
+   [
+    19.899999618530273,
+    22.200000762939453,
+    12.100000381469727
+   ],
+   [
+    15.0,
+    24.100000381469727,
+    17.200000762939453
+   ],
+   [
+    13.399999618530273,
+    14.5,
+    17.399999618530273
+   ],
+   [
+    10.5,
+    12.899999618530273,
+    14.300000190734863
+   ],
+   [
+    9.5,
+    14.399999618530273,
+    7.900000095367432
+   ],
+   [
+    11.300000190734863,
+    20.299999237060547,
+    11.699999809265137
+   ],
+   [
+    23.700000762939453,
+    23.5,
+    19.799999237060547
+   ],
+   [
+    22.899999618530273,
+    34.599998474121094,
+    14.0
+   ],
+   [
+    18.399999618530273,
+    16.100000381469727,
+    22.100000381469727
+   ],
+   [
+    15.5,
+    23.799999237060547,
+    4.699999809265137
+   ],
+   [
+    17.200000762939453,
+    28.700000762939453,
+    19.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-marconi-5"
+}

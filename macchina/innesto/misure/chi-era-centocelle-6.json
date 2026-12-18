@@ -1,0 +1,173 @@
+{
+ "durata_s": 58.2,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Accento Celle passa la strada di un oracolo, dove il futuro lo pescava un bambino. È via prenestina, ma da dove viene il nome? All'inizio si chiamava via gallina, perché arrivava solo fino a Gabi. Poi fu allungata fino a prenest, lo dierna palestrina, e prese il nome che è ancora oggi. Uscendo da porta maggiore, passa vicino a Villa Gordiani, e vavanti fino a oltre fiusgi. A prenesti sorgevano un santuario enorme, dedicato alla fortuna primigegna. Arrivavano fedeli da ogni parte, perché era un responsuale. Le risposte erano in cise sull' tavolette, le sorti. Ma i fedeli non potevano tocarle. A istrarle era un bambino, che rappresentava a jove bambino. Molto venerato dalle madre di prenesti. E tu, se lungo la prenestina potessi chiedere qualcosa alla fortuna.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.9,
+    "t": "Accento Celle passa la strada di un oracolo, dove il futuro lo pescava un bambino."
+   },
+   {
+    "da": 5.9,
+    "a": 9.6,
+    "t": "È via prenestina, ma da dove viene il nome?"
+   },
+   {
+    "da": 9.6,
+    "a": 14.3,
+    "t": "All'inizio si chiamava via gallina, perché arrivava solo fino a Gabi."
+   },
+   {
+    "da": 14.3,
+    "a": 20.1,
+    "t": "Poi fu allungata fino a prenest, lo dierna palestrina, e prese il nome che è ancora oggi."
+   },
+   {
+    "da": 20.1,
+    "a": 26.3,
+    "t": "Uscendo da porta maggiore, passa vicino a Villa Gordiani, e vavanti fino a oltre fiusgi."
+   },
+   {
+    "da": 26.3,
+    "a": 31.7,
+    "t": "A prenesti sorgevano un santuario enorme, dedicato alla fortuna primigegna."
+   },
+   {
+    "da": 31.7,
+    "a": 36.0,
+    "t": "Arrivavano fedeli da ogni parte, perché era un responsuale."
+   },
+   {
+    "da": 36.0,
+    "a": 40.2,
+    "t": "Le risposte erano in cise sull' tavolette, le sorti."
+   },
+   {
+    "da": 40.2,
+    "a": 42.3,
+    "t": "Ma i fedeli non potevano tocarle."
+   },
+   {
+    "da": 42.3,
+    "a": 46.4,
+    "t": "A istrarle era un bambino, che rappresentava a jove bambino."
+   },
+   {
+    "da": 46.4,
+    "a": 49.3,
+    "t": "Molto venerato dalle madre di prenesti."
+   },
+   {
+    "da": 49.3,
+    "a": 54.1,
+    "t": "E tu, se lungo la prenestina potessi chiedere qualcosa alla fortuna."
+   }
+  ],
+  "fine_voce_s": 54.1,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 4.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.5,
+    18.0,
+    5.0
+   ],
+   [
+    21.0,
+    18.0,
+    5.199999809265137
+   ],
+   [
+    20.600000381469727,
+    29.600000381469727,
+    9.199999809265137
+   ],
+   [
+    17.5,
+    22.299999237060547,
+    19.600000381469727
+   ],
+   [
+    22.5,
+    34.900001525878906,
+    27.799999237060547
+   ],
+   [
+    20.799999237060547,
+    24.700000762939453,
+    18.100000381469727
+   ],
+   [
+    13.300000190734863,
+    27.899999618530273,
+    14.899999618530273
+   ],
+   [
+    19.899999618530273,
+    23.100000381469727,
+    15.600000381469727
+   ],
+   [
+    20.200000762939453,
+    27.0,
+    16.399999618530273
+   ],
+   [
+    15.300000190734863,
+    28.700000762939453,
+    22.5
+   ],
+   [
+    10.600000381469727,
+    21.299999237060547,
+    17.299999237060547
+   ],
+   [
+    22.299999237060547,
+    29.0,
+    17.100000381469727
+   ],
+   [
+    10.800000190734863,
+    24.0,
+    16.200000762939453
+   ],
+   [
+    15.0,
+    24.200000762939453,
+    4.699999809265137
+   ],
+   [
+    15.199999809265137,
+    26.100000381469727,
+    4.900000095367432
+   ],
+   [
+    13.5,
+    26.799999237060547,
+    14.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-centocelle-6"
+}

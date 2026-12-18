@@ -1,0 +1,171 @@
+{
+ "durata_s": 56.0,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Marconi, 1982, un primato che pochi conoscono. Ed ecco a voi il quizzone di Marconi! Gira la ruota! Tema di oggi, primati. Ottobre 1982, a Corviale, si consegnano le prime case di un palazzo unico. Quanto è il mingo? 300 metri, quasi un chilometro o 2 chilometri. 5 secondi, quasi un chilometro. 986 metri e 9 piani in un unico edificio. Per tutti è il serpentone. Raddoppi, nel progetto, un piano intero era tutto per negozi e botteghe. Quale? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Marconi, 1982, un primato che pochi conoscono."
+   },
+   {
+    "da": 7.0,
+    "a": 10.0,
+    "t": "Ed ecco a voi il quizzone di Marconi!"
+   },
+   {
+    "da": 10.0,
+    "a": 12.0,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 12.0,
+    "a": 16.5,
+    "t": "Tema di oggi, primati."
+   },
+   {
+    "da": 16.5,
+    "a": 22.5,
+    "t": "Ottobre 1982, a Corviale, si consegnano le prime case di un palazzo unico."
+   },
+   {
+    "da": 22.5,
+    "a": 24.5,
+    "t": "Quanto è il mingo?"
+   },
+   {
+    "da": 24.5,
+    "a": 29.5,
+    "t": "300 metri, quasi un chilometro o 2 chilometri."
+   },
+   {
+    "da": 29.5,
+    "a": 37.5,
+    "t": "5 secondi, quasi un chilometro."
+   },
+   {
+    "da": 37.5,
+    "a": 42.5,
+    "t": "986 metri e 9 piani in un unico edificio."
+   },
+   {
+    "da": 42.5,
+    "a": 45.5,
+    "t": "Per tutti è il serpentone."
+   },
+   {
+    "da": 45.5,
+    "a": 50.5,
+    "t": "Raddoppi, nel progetto, un piano intero era tutto per negozi e botteghe."
+   },
+   {
+    "da": 50.5,
+    "a": 51.5,
+    "t": "Quale?"
+   },
+   {
+    "da": 51.5,
+    "a": 53.5,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 53.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 3.9 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.26 LUFS, picco 0.67)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   15.0,
+   20.5,
+   2.4000000953674316
+  ],
+  [
+   16.200000762939453,
+   30.399999618530273,
+   1.7999999523162842
+  ],
+  [
+   7.900000095367432,
+   30.600000381469727,
+   4.900000095367432
+  ],
+  [
+   12.699999809265137,
+   13.5,
+   6.300000190734863
+  ],
+  [
+   13.300000190734863,
+   14.199999809265137,
+   15.399999618530273
+  ],
+  [
+   27.899999618530273,
+   6.300000190734863,
+   4.599999904632568
+  ],
+  [
+   27.100000381469727,
+   6.300000190734863,
+   4.699999809265137
+  ],
+  [
+   27.100000381469727,
+   17.0,
+   5.900000095367432
+  ],
+  [
+   27.100000381469727,
+   22.5,
+   4.699999809265137
+  ],
+  [
+   27.799999237060547,
+   22.399999618530273,
+   8.699999809265137
+  ],
+  [
+   20.100000381469727,
+   8.5,
+   5.0
+  ],
+  [
+   21.0,
+   28.600000381469727,
+   6.800000190734863
+  ],
+  [
+   21.399999618530273,
+   28.700000762939453,
+   10.699999809265137
+  ],
+  [
+   28.5,
+   28.100000381469727,
+   3.299999952316284
+  ],
+  [
+   28.0,
+   28.399999618530273,
+   3.4000000953674316
+  ],
+  [
+   27.899999618530273,
+   31.399999618530273,
+   13.699999809265137
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.25
+}

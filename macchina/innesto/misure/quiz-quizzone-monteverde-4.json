@@ -1,0 +1,178 @@
+{
+ "durata_s": 63.93,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Monte Verde 1849, una domanda per chi passa da porta San Pancrazio. Ed ecco a voi il cui sono di Monte Verde, gira la ruota! Tema di oggi storia! 1849, le trupe francesi attaccano la repubblica romana per riportare il Papa Roma che guida alla difesa qui a porta San Pancrazio. Giuseppe Garibaldi Giuseppe Mazzini o Goffredo Mamelli. Cinque secondi? Giuseppe Garibaldi si combattede a aprile a giuglio e il bombardamenti francesi distrusse la porta. Quella di oggi la ricostruì Virginia Vespignani nel 1854. Tra doppi, il 27.870 da questa porta entrarono anche i soldati italiani. Quale generale li guidava? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.5,
+    "t": "Monte Verde 1849, una domanda per chi passa da porta San Pancrazio."
+   },
+   {
+    "da": 6.5,
+    "a": 12.2,
+    "t": "Ed ecco a voi il cui sono di Monte Verde, gira la ruota!"
+   },
+   {
+    "da": 12.2,
+    "a": 16.0,
+    "t": "Tema di oggi storia!"
+   },
+   {
+    "da": 16.0,
+    "a": 24.0,
+    "t": "1849, le trupe francesi attaccano la repubblica romana per riportare il Papa Roma che guida"
+   },
+   {
+    "da": 24.0,
+    "a": 26.7,
+    "t": "alla difesa qui a porta San Pancrazio."
+   },
+   {
+    "da": 26.7,
+    "a": 30.4,
+    "t": "Giuseppe Garibaldi Giuseppe Mazzini o Goffredo Mamelli."
+   },
+   {
+    "da": 30.6,
+    "a": 31.9,
+    "t": "Cinque secondi?"
+   },
+   {
+    "da": 31.9,
+    "a": 42.8,
+    "t": "Giuseppe Garibaldi si combattede a aprile a giuglio e il bombardamenti francesi distrusse"
+   },
+   {
+    "da": 42.8,
+    "a": 43.8,
+    "t": "la porta."
+   },
+   {
+    "da": 43.8,
+    "a": 48.5,
+    "t": "Quella di oggi la ricostruì Virginia Vespignani nel 1854."
+   },
+   {
+    "da": 48.5,
+    "a": 56.4,
+    "t": "Tra doppi, il 27.870 da questa porta entrarono anche i soldati italiani."
+   },
+   {
+    "da": 56.4,
+    "a": 58.1,
+    "t": "Quale generale li guidava?"
+   },
+   {
+    "da": 58.1,
+    "a": 59.3,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 59.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 5.6,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.700000762939453,
+    30.700000762939453,
+    8.5
+   ],
+   [
+    23.600000381469727,
+    39.599998474121094,
+    10.5
+   ],
+   [
+    7.0,
+    31.399999618530273,
+    3.299999952316284
+   ],
+   [
+    11.100000381469727,
+    19.100000381469727,
+    1.2000000476837158
+   ],
+   [
+    29.700000762939453,
+    5.900000095367432,
+    1.100000023841858
+   ],
+   [
+    30.299999237060547,
+    6.099999904632568,
+    1.100000023841858
+   ],
+   [
+    29.5,
+    6.099999904632568,
+    1.0
+   ],
+   [
+    29.899999618530273,
+    26.299999237060547,
+    1.0
+   ],
+   [
+    30.200000762939453,
+    27.100000381469727,
+    5.900000095367432
+   ],
+   [
+    15.5,
+    12.0,
+    1.7999999523162842
+   ],
+   [
+    16.200000762939453,
+    26.799999237060547,
+    2.700000047683716
+   ],
+   [
+    16.200000762939453,
+    26.600000381469727,
+    7.400000095367432
+   ],
+   [
+    24.600000381469727,
+    12.800000190734863,
+    11.600000381469727
+   ],
+   [
+    24.600000381469727,
+    37.20000076293945,
+    12.0
+   ],
+   [
+    25.5,
+    34.599998474121094,
+    11.800000190734863
+   ],
+   [
+    13.699999809265137,
+    18.299999237060547,
+    8.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-monteverde-4"
+}

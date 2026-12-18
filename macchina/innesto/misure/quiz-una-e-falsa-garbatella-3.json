@@ -1,0 +1,178 @@
+{
+ "durata_s": 53.73,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tricose su garbatella, una mella sonventata, uno, nelle cata convedi comodilla qui vicino, c'è una delle più antiche scritte involgare l'antennato dell'Italiano. Santa da Otto vuol dire l'aggiunto, era uno sconosciuto che si dichiarò cristiano e morì con il marti refilce. Sì, tri? Alvaro a minci ricevete il disco d'oro per stranelli romani, che vendete un milione di copie. Quale falsa? Quattro secondi. Uno, vero, due, vero, tre, falso. Il disco vendete davvero milioni di copie, ma il disco d'oro non gli fu consegnato, quei testi erano considerati troppo sbocati. Ci sega scato, scrivi uno, due o tre. Quali disembrano falsa?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 8.0,
+    "t": "Tricose su garbatella, una mella sonventata, uno, nelle cata convedi comodilla qui vicino,"
+   },
+   {
+    "da": 8.0,
+    "a": 11.8,
+    "t": "c'è una delle più antiche scritte involgare l'antennato dell'Italiano."
+   },
+   {
+    "da": 11.8,
+    "a": 17.5,
+    "t": "Santa da Otto vuol dire l'aggiunto, era uno sconosciuto che si dichiarò cristiano e morì"
+   },
+   {
+    "da": 17.5,
+    "a": 18.7,
+    "t": "con il marti refilce."
+   },
+   {
+    "da": 18.7,
+    "a": 19.7,
+    "t": "Sì, tri?"
+   },
+   {
+    "da": 19.7,
+    "a": 25.2,
+    "t": "Alvaro a minci ricevete il disco d'oro per stranelli romani, che vendete un milione di copie."
+   },
+   {
+    "da": 25.2,
+    "a": 27.2,
+    "t": "Quale falsa?"
+   },
+   {
+    "da": 27.2,
+    "a": 28.2,
+    "t": "Quattro secondi."
+   },
+   {
+    "da": 28.2,
+    "a": 37.4,
+    "t": "Uno, vero, due, vero, tre, falso."
+   },
+   {
+    "da": 37.4,
+    "a": 41.6,
+    "t": "Il disco vendete davvero milioni di copie, ma il disco d'oro non gli fu consegnato,"
+   },
+   {
+    "da": 41.6,
+    "a": 44.0,
+    "t": "quei testi erano considerati troppo sbocati."
+   },
+   {
+    "da": 44.0,
+    "a": 48.6,
+    "t": "Ci sega scato, scrivi uno, due o tre."
+   },
+   {
+    "da": 48.6,
+    "a": 49.8,
+    "t": "Quali disembrano falsa?"
+   }
+  ],
+  "fine_voce_s": 49.8,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.4,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.5,
+    15.100000381469727,
+    1.100000023841858
+   ],
+   [
+    20.299999237060547,
+    29.899999618530273,
+    6.5
+   ],
+   [
+    20.700000762939453,
+    31.399999618530273,
+    6.599999904632568
+   ],
+   [
+    6.0,
+    5.400000095367432,
+    2.299999952316284
+   ],
+   [
+    22.700000762939453,
+    29.5,
+    6.199999809265137
+   ],
+   [
+    22.399999618530273,
+    29.5,
+    6.199999809265137
+   ],
+   [
+    12.899999618530273,
+    33.70000076293945,
+    6.400000095367432
+   ],
+   [
+    13.100000381469727,
+    34.20000076293945,
+    6.400000095367432
+   ],
+   [
+    16.799999237060547,
+    28.200000762939453,
+    3.299999952316284
+   ],
+   [
+    16.799999237060547,
+    28.200000762939453,
+    2.299999952316284
+   ],
+   [
+    16.399999618530273,
+    32.79999923706055,
+    1.100000023841858
+   ],
+   [
+    21.799999237060547,
+    37.099998474121094,
+    1.100000023841858
+   ],
+   [
+    21.799999237060547,
+    37.20000076293945,
+    1.100000023841858
+   ],
+   [
+    2.200000047683716,
+    0.800000011920929,
+    1.100000023841858
+   ],
+   [
+    9.199999809265137,
+    11.699999809265137,
+    1.100000023841858
+   ],
+   [
+    12.199999809265137,
+    17.5,
+    9.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-garbatella-3"
+}

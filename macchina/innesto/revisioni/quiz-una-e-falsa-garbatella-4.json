@@ -1,0 +1,70 @@
+{
+ "id": "quiz-una-e-falsa-garbatella-4",
+ "rubrica": "una-e-falsa",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-una-e-falsa-garbatella-4.mp4",
+ "titolo": "quiz una e falsa garbatella 4",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "I fatti scelti sono tutti molto noti a chiunque viva a Roma (la Montemartini, Nanni Moretti a Garbatella, il Gazometro).",
+   "La bugia sul Gazometro alle Olimpiadi del '60 è credibile, ma la spiegazione finale aggiunge poco oltre alla data.",
+   "Manca una vera chicca o un dettaglio sorprendente per chi abita davvero in zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchisci la spiegazione della bugia con un aneddoto più curioso sul Gazometro anziché dire solo che è del 1936 e serviva per il gas.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Sostituisci il fatto su Caro Diario o sulla Centrale Montemartini con qualcosa di meno scontato per i residenti del quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1102,
+   "token_out": 290,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 0,5 per la schermata finale con tabella ferma per 9,9 secondi (da 35,9 a 45,8 s) durante la spiegazione della bugia.",
+   "Struttura, aggancio nei primi 2 secondi, leggibilità delle carte e chiusura 'Ci sei cascato?' impeccabili."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 36 s, mentre la voce spiega la storia del Gazometro, mostrare una foto o dettaglio d'epoca del Gazometro invece di lasciare la tabella ferma per quasi 10 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6015,
+   "token_out": 229,
+   "usd": 0.00537,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 9.9 s da 35.9 s"
+ ],
+ "quando": "2026-11-23 09:42"
+}

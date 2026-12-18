@@ -1,0 +1,146 @@
+{
+ "durata_s": 40.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "La orientino 38. Busta pazzesca a 24 anni e qui ci vive da sempre. Ammira chia un lavoro vero con i soldi veri. Lei e chi le sta intorno si arrangiano, lavori in nero sotto pagati a tempo. Suozio spartaco fa le electricista con allacci molto creativi e c'è che aspetta dall'ufficio di collogamento ormai la pensione. Si può ridere del precariato. Questa storia è in un libro lavoretti di manuela pinetti e giallugi c'è carelli. E tu, all'Aurintino, quale è il lavoretto più strano che hai fatto?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 9.5,
+    "t": "La orientino 38. Busta pazzesca a 24 anni e qui ci vive da sempre. Ammira chia un lavoro"
+   },
+   {
+    "da": 9.5,
+    "a": 14.3,
+    "t": "vero con i soldi veri. Lei e chi le sta intorno si arrangiano, lavori"
+   },
+   {
+    "da": 14.3,
+    "a": 19.9,
+    "t": "in nero sotto pagati a tempo. Suozio spartaco fa le electricista con"
+   },
+   {
+    "da": 19.9,
+    "a": 24.6,
+    "t": "allacci molto creativi e c'è che aspetta dall'ufficio di collogamento ormai"
+   },
+   {
+    "da": 24.6,
+    "a": 30.3,
+    "t": "la pensione. Si può ridere del precariato. Questa storia è in un libro"
+   },
+   {
+    "da": 30.3,
+    "a": 37.4,
+    "t": "lavoretti di manuela pinetti e giallugi c'è carelli. E tu, all'Aurintino, quale"
+   },
+   {
+    "da": 37.4,
+    "a": 41.2,
+    "t": "è il lavoretto più strano che hai fatto?"
+   }
+  ],
+  "fine_voce_s": 41.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": -0.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    27.399999618530273,
+    24.100000381469727,
+    10.600000381469727
+   ],
+   [
+    10.899999618530273,
+    34.70000076293945,
+    11.5
+   ],
+   [
+    11.0,
+    28.0,
+    11.899999618530273
+   ],
+   [
+    22.799999237060547,
+    30.0,
+    13.399999618530273
+   ],
+   [
+    24.399999618530273,
+    37.599998474121094,
+    10.100000381469727
+   ],
+   [
+    31.299999237060547,
+    47.20000076293945,
+    12.300000190734863
+   ],
+   [
+    31.399999618530273,
+    53.599998474121094,
+    12.600000381469727
+   ],
+   [
+    26.200000762939453,
+    62.20000076293945,
+    26.200000762939453
+   ],
+   [
+    26.799999237060547,
+    60.70000076293945,
+    27.299999237060547
+   ],
+   [
+    15.5,
+    20.899999618530273,
+    11.199999809265137
+   ],
+   [
+    20.200000762939453,
+    19.700000762939453,
+    10.399999618530273
+   ],
+   [
+    11.300000190734863,
+    29.5,
+    11.300000190734863
+   ],
+   [
+    11.0,
+    25.700000762939453,
+    11.5
+   ],
+   [
+    11.300000190734863,
+    40.0,
+    11.5
+   ],
+   [
+    16.700000762939453,
+    32.70000076293945,
+    10.300000190734863
+   ],
+   [
+    16.700000762939453,
+    32.70000076293945,
+    10.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-torrino-05-lavoretti"
+}

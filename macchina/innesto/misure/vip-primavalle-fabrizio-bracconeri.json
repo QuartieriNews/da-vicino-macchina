@@ -1,0 +1,151 @@
+{
+ "durata_s": 50.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Prima valle, qui nasce e cresce Fabrizio Bracconeri. Taragazzo lavora nell'officina dello zio, tra i clienti c'è un regista, Carlo Verdone. Fabrizio gli chiede più volte una parte, e in 1983 eccollo in acqua e sapone, direto proprio da Verdone. Arriva la candidatura al nastro d'argento come miglioratore esorgiente, poi il ruolo che lo rende famoso. Bruno Sacchi, nei ragazzi della terza C, su Italia 1. Seguono la serie College, le commedie dei panzina, i dai anni 90 tante edizioni di forum su canale 50. Da anni parla in pubblico di autismo e di sostinio alle famiglie, e nel 2006 conduce su RAI 2 un spazio dei talenti. Da prima valle alla televisione.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.0,
+    "t": "Prima valle, qui nasce e cresce Fabrizio Bracconeri."
+   },
+   {
+    "da": 5.0,
+    "a": 11.0,
+    "t": "Taragazzo lavora nell'officina dello zio, tra i clienti c'è un regista, Carlo Verdone."
+   },
+   {
+    "da": 11.0,
+    "a": 19.0,
+    "t": "Fabrizio gli chiede più volte una parte, e in 1983 eccollo in acqua e sapone, direto proprio da Verdone."
+   },
+   {
+    "da": 19.0,
+    "a": 25.0,
+    "t": "Arriva la candidatura al nastro d'argento come miglioratore esorgiente, poi il ruolo che lo rende famoso."
+   },
+   {
+    "da": 25.0,
+    "a": 29.0,
+    "t": "Bruno Sacchi, nei ragazzi della terza C, su Italia 1."
+   },
+   {
+    "da": 29.0,
+    "a": 36.0,
+    "t": "Seguono la serie College, le commedie dei panzina, i dai anni 90 tante edizioni di forum su canale 50."
+   },
+   {
+    "da": 36.0,
+    "a": 45.0,
+    "t": "Da anni parla in pubblico di autismo e di sostinio alle famiglie, e nel 2006 conduce su RAI 2 un spazio dei talenti."
+   },
+   {
+    "da": 45.0,
+    "a": 48.0,
+    "t": "Da prima valle alla televisione."
+   }
+  ],
+  "fine_voce_s": 48.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.600000381469727,
+    37.5,
+    10.100000381469727
+   ],
+   [
+    31.200000762939453,
+    27.799999237060547,
+    16.899999618530273
+   ],
+   [
+    14.199999809265137,
+    23.200000762939453,
+    26.399999618530273
+   ],
+   [
+    5.5,
+    30.200000762939453,
+    7.400000095367432
+   ],
+   [
+    5.400000095367432,
+    29.5,
+    9.699999809265137
+   ],
+   [
+    4.5,
+    20.700000762939453,
+    9.800000190734863
+   ],
+   [
+    4.400000095367432,
+    21.5,
+    8.699999809265137
+   ],
+   [
+    5.099999904632568,
+    10.399999618530273,
+    7.400000095367432
+   ],
+   [
+    4.900000095367432,
+    22.899999618530273,
+    11.100000381469727
+   ],
+   [
+    5.0,
+    10.100000381469727,
+    7.300000190734863
+   ],
+   [
+    5.199999809265137,
+    22.200000762939453,
+    7.400000095367432
+   ],
+   [
+    5.199999809265137,
+    28.299999237060547,
+    11.199999809265137
+   ],
+   [
+    5.699999809265137,
+    28.600000381469727,
+    11.300000190734863
+   ],
+   [
+    4.400000095367432,
+    8.899999618530273,
+    7.900000095367432
+   ],
+   [
+    27.799999237060547,
+    23.600000381469727,
+    23.0
+   ],
+   [
+    12.300000190734863,
+    24.700000762939453,
+    6.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-primavalle-fabrizio-bracconeri"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "quiz-una-e-falsa-monteverde-4",
+ "rubrica": "una-e-falsa",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-una-e-falsa-monteverde-4.mp4",
+ "titolo": "quiz una e falsa monteverde 4",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Due affermazioni su tre riguardano lo stesso identico soggetto (il Faro del Gianicolo), togliendo varietà e svelando quasi subito il gioco.",
+   "L'idea che un faro sul colle del Gianicolo servisse a guidare le navi sul Tevere è palesemente assurda e facile da smascherare.",
+   "La spiegazione finale della bugia ripete semplicemente ciò che era già stato detto nel primo fatto (è solo un monumento commemorativo)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci il terzo fatto (il faro per le navi) con una bugia credibile e legata a un altro luogo del quartiere (es. Villa Pamphilj o Donna Olimpia), evitando di dedicare due affermazioni allo stesso monumento.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchisci la smentita finale con una curiosità nuova e premiante invece di ribadire quanto già detto nel primo punto.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1080,
+   "token_out": 321,
+   "usd": 0.00201,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 0,5 punti per la tabella finale rimasta ferma per 8,5 secondi (da 36.5 s a 45 s) durante la spiegazione.",
+   "Formato, ritmo, carte e call to action finale ben impostati e chiari."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 36.5 s la schermata con le tre carte e il verdetto resta ferma per 8,5 secondi: inserire a tutto schermo un'immagine ravvicinata o d'epoca del Faro del Gianicolo mentre si spiega la bugia, per spezzare la staticità.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5650,
+   "token_out": 238,
+   "usd": 0.00513,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "picco audio -0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "immagine ferma 8.5 s da 36.5 s"
+ ],
+ "quando": "2026-11-23 09:44"
+}

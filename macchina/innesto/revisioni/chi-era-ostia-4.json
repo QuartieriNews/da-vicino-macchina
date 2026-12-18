@@ -1,0 +1,61 @@
+{
+ "id": "chi-era-ostia-4",
+ "rubrica": "chi-era",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-10-ostia/Chi era - Ostia 4 - Via Santa Monica.mp4",
+ "titolo": "Ostia 4 - Via Santa Monica",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il testo si interrompe bruscamente sul finale prima di raccontare l'evento cruciale legato a Ostia (la morte di Monica e l'estasi con Agostino).",
+   "Manca completamente la domanda finale rivolta a chi vive nel quartiere.",
+   "È una biografia classica e scolastica senza una vera sorpresa locale per gli abitanti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Completare il finale raccontando la celebre estasi di Ostia e la morte/sepoltura di Santa Monica a Ostia Antica, vero motivo del legame profondo con il territorio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere la domanda finale che inviti i residenti a commentare, per esempio chiedendo se sapevano che la santa è morta proprio a Ostia.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1028,
+   "token_out": 283,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro nei primi 2 secondi con quartiere ben visibile e ottima introduzione narrativa.",
+   "Targa e mappa contestualizzano perfettamente la via; alternanza di dipinti storici e luoghi ben sincronizzata.",
+   "Nessun difetto grave o lieve rilevato nel montaggio e nel rispetto dei tempi della rubrica."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6534,
+   "token_out": 148,
+   "usd": 0.00546,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:04"
+}

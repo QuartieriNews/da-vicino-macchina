@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti sono strettamente locali e coprono bene zone diverse del quartiere (Tufello e Talenti).",
+   "La bugia su Piazza Talenti è verosimile e la spiegazione finale aggiunge un aneddoto storico non banale (Pier Carlo Talenti).",
+   "Il terzo fatto sulle pecore a Talenti negli anni Cinquanta è un po' generico: era comune a quasi tutta la periferia romana dell'epoca."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire o specificare meglio il fatto 3: che ci fossero pecore negli anni '50 è tipico di tutta Roma; sarebbe più forte un dettaglio specifico sulla tenuta Talenti o sui primi casali.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1089,
+   "token_out": 238,
+   "usd": 0.00171,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Tufello, Talenti, le pecore negli anni Cinquanta: molto locale",
+  "r": 6.0,
+  "n": "Tabella finale ferma 10 s"
+ },
+ "id": "quiz-una-e-falsa-montesacro-3",
+ "avvisi_codice": [
+  "immagine ferma 10.0 s da 35.0 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): il terzo inferiore dello schermo resta vuoto per oltre il 60% del video, lasciando troppo spazio verde inutilizzato.",
+   "-0,5 punti (lieve): dai 35 ai 45 secondi la schermata con i tre riquadri resta immobile per ben 10 secondi durante la spiegazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionare gli elementi grafici per occupare meglio anche il terzo inferiore dello schermo durante tutto il video.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 35 s inserire un'immagine dedicata a Pier Carlo o Achille Talenti o animare la spiegazione per non lasciare ferma la tabella riassuntiva per 10 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5842,
+   "token_out": 279,
+   "usd": 0.00543,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

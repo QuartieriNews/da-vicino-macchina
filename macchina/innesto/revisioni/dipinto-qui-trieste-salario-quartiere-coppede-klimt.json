@@ -1,0 +1,60 @@
+{
+ "id": "dipinto-qui-trieste-salario-quartiere-coppede-klimt",
+ "rubrica": "dipinto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-trieste-salario-quartiere-coppede-klimt.mp4",
+ "titolo": "dipinto qui trieste salario quartiere coppede klimt",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il quartiere Coppedè è un simbolo perfetto e riconoscibilissimo del Trieste-Salario",
+   "L'accostamento tra lo stile Liberty/eclettico di Coppedè e l'oro di Gustav Klimt è molto azzeccato per forme e decorazioni"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che la didascalia o il testo a schermo aggiungano una curiosità locale sul dettaglio di Coppedè ritratto per arricchire la risposta finale",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 858,
+   "token_out": 201,
+   "usd": 0.0014,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi la scritta dice solo 'Trieste-Salario' invece di 'quartieri Trieste e Salario' come da regola dei nomi.",
+   "Aggiungi mezzo punto per l'ottima resa visiva del mosaico d'oro in stile Klimt che si compone a tessere e si confronta perfettamente con la foto reale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s correggere la scritta in alto in 'quartieri Trieste e Salario' anziché solo 'Trieste-Salario'",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 224,
+   "usd": 0.00318,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:33"
+}

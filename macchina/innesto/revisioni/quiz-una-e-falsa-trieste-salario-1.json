@@ -1,0 +1,57 @@
+{
+ "id": "quiz-una-e-falsa-trieste-salario-1",
+ "rubrica": "una-e-falsa",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/rifatti/quiz-una-e-falsa-trieste-salario-1/quiz-una-e-falsa-trieste-salario-1.mp4",
+ "titolo": "Villa Ada, nome di una regina · Mussolini arrestato a Villa Ada · La Madonna antichissima di Priscilla",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti sono tutti strettamente legati al quartiere (Villa Ada e Catacombe di Priscilla).",
+   "La bugia sul nome della regina è credibile perché la villa è stata residenza reale dei Savoia.",
+   "L'arresto di Mussolini a Villa Ada e l'immagine antichissima a Priscilla sono fatti storici noti ma sempre efficaci."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Pronunciare correttamente il nome del conte Telfener (nella trascrizione suona 'Teufner') e aggiungere un dettaglio in più sulla villa per arricchire la spiegazione.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1212,
+   "token_out": 221,
+   "usd": 0.00174,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8 punti: struttura e tempi perfetti, rispetta in pieno le regole della rubrica.",
+   "Regola del nome rispettata subito («quartieri Trieste e Salario»), animazioni fluide e chiare.",
+   "Nessun difetto visivo grave o lieve riscontrato: schermata finale viva e chiusura efficace con call to action."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5269,
+   "token_out": 148,
+   "usd": 0.00451,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-29 22:10",
+ "rifatto": "29 novembre: rifatta solo l'apertura, con «quartiere» nella prima frase della voce e nella prima scritta"
+}

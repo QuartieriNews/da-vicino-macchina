@@ -1,0 +1,156 @@
+{
+ "durata_s": 55.09,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "13 maggio 1981, in piazza San Pietro spara no a Giovanni Paolo II. La ambulanza accorre al policlinico Gemelli e a operarlo d'urgenza e Francesco Crucitti. Cala presa di reggio, figlio di un ferroviere, il padre lo voleva ingegnere, lui sceglia la chirurgia. Si laurea Bologna ha 22 anni con la Lode, si specializza Padova e nel 1966 arriva al Gemelli, aperto da poco. Ci restrà tutta la vita, più di 15.000 interventi. Dopo l'attentato il Papa vuole sempre lui, il primo chirurgo nella storia ha operare un Papa quattro volte. Pultima nel 1996, quando Crucitti è già malato e opera sorretto da Augusto. Muore nel 1998, il Giovanni Paolo II va a casa sua a benedirlo. Dal 2008, la strada davanti al Gemelli si chiama Via Francesco Crucitti.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 6.7,
+    "t": "13 maggio 1981, in piazza San Pietro spara no a Giovanni Paolo II."
+   },
+   {
+    "da": 6.7,
+    "a": 11.7,
+    "t": "La ambulanza accorre al policlinico Gemelli e a operarlo d'urgenza e Francesco Crucitti."
+   },
+   {
+    "da": 11.7,
+    "a": 18.7,
+    "t": "Cala presa di reggio, figlio di un ferroviere, il padre lo voleva ingegnere, lui sceglia la chirurgia."
+   },
+   {
+    "da": 18.7,
+    "a": 26.7,
+    "t": "Si laurea Bologna ha 22 anni con la Lode, si specializza Padova e nel 1966 arriva al Gemelli, aperto da poco."
+   },
+   {
+    "da": 26.7,
+    "a": 30.7,
+    "t": "Ci restrà tutta la vita, più di 15.000 interventi."
+   },
+   {
+    "da": 30.7,
+    "a": 36.7,
+    "t": "Dopo l'attentato il Papa vuole sempre lui, il primo chirurgo nella storia ha operare un Papa quattro volte."
+   },
+   {
+    "da": 36.7,
+    "a": 41.7,
+    "t": "Pultima nel 1996, quando Crucitti è già malato e opera sorretto da Augusto."
+   },
+   {
+    "da": 41.7,
+    "a": 47.7,
+    "t": "Muore nel 1998, il Giovanni Paolo II va a casa sua a benedirlo."
+   },
+   {
+    "da": 47.7,
+    "a": 52.7,
+    "t": "Dal 2008, la strada davanti al Gemelli si chiama Via Francesco Crucitti."
+   }
+  ],
+  "fine_voce_s": 52.7,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.299999237060547,
+    14.699999809265137,
+    4.300000190734863
+   ],
+   [
+    4.199999809265137,
+    25.5,
+    8.5
+   ],
+   [
+    9.199999809265137,
+    22.5,
+    10.100000381469727
+   ],
+   [
+    28.399999618530273,
+    21.100000381469727,
+    18.100000381469727
+   ],
+   [
+    7.099999904632568,
+    12.800000190734863,
+    8.800000190734863
+   ],
+   [
+    6.0,
+    7.099999904632568,
+    11.100000381469727
+   ],
+   [
+    8.699999809265137,
+    7.699999809265137,
+    15.100000381469727
+   ],
+   [
+    8.899999618530273,
+    9.5,
+    17.100000381469727
+   ],
+   [
+    6.900000095367432,
+    23.600000381469727,
+    11.0
+   ],
+   [
+    3.799999952316284,
+    15.0,
+    9.399999618530273
+   ],
+   [
+    3.799999952316284,
+    39.79999923706055,
+    9.899999618530273
+   ],
+   [
+    6.0,
+    9.199999809265137,
+    10.0
+   ],
+   [
+    5.400000095367432,
+    16.0,
+    7.400000095367432
+   ],
+   [
+    6.099999904632568,
+    20.399999618530273,
+    6.400000095367432
+   ],
+   [
+    21.700000762939453,
+    23.100000381469727,
+    21.200000762939453
+   ],
+   [
+    6.199999809265137,
+    24.399999618530273,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-primavalle-francesco-crucitti"
+}

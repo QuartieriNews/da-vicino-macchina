@@ -1,0 +1,148 @@
+{
+ "durata_s": 50.17,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero Trieste Salario? Una di queste tre è falsa. Uno, l'inseguimento di Guardi e L'Adri, tra Toto e Fabrizzi, parte dalla fine di Viale Somalia. Due, Piazza Vescovio prende il nome da un viscovo. Due, Via Nemorenze prende il nome dal lago di Nemi e tante via intorno a nonomi di laghi. Qual è falsa? Quattro secondi. Due, falso, viene da viscovio un antichissima località della Sabina. A Torre in Sabina. E l'accento giusto è su L'Aio Vescovio. Due, ci sei cascato. Scrivi uno, due o tre. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.0,
+    "t": "Conosci davvero Trieste Salario? Una di queste tre è falsa."
+   },
+   {
+    "da": 5.0,
+    "a": 11.0,
+    "t": "Uno, l'inseguimento di Guardi e L'Adri, tra Toto e Fabrizzi, parte dalla fine di Viale Somalia."
+   },
+   {
+    "da": 11.0,
+    "a": 15.0,
+    "t": "Due, Piazza Vescovio prende il nome da un viscovo."
+   },
+   {
+    "da": 15.0,
+    "a": 22.0,
+    "t": "Due, Via Nemorenze prende il nome dal lago di Nemi e tante via intorno a nonomi di laghi."
+   },
+   {
+    "da": 22.0,
+    "a": 34.4,
+    "t": "Qual è falsa? Quattro secondi. Due, falso, viene da viscovio un antichissima località della Sabina."
+   },
+   {
+    "da": 34.4,
+    "a": 39.4,
+    "t": "A Torre in Sabina. E l'accento giusto è su L'Aio Vescovio."
+   },
+   {
+    "da": 39.4,
+    "a": 46.8,
+    "t": "Due, ci sei cascato. Scrivi uno, due o tre. Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 46.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.4,
+ "tagli_al_minuto": 3.6,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.0,
+    18.899999618530273,
+    1.0
+   ],
+   [
+    17.0,
+    22.5,
+    1.0
+   ],
+   [
+    18.899999618530273,
+    31.299999237060547,
+    6.300000190734863
+   ],
+   [
+    18.600000381469727,
+    31.200000762939453,
+    6.300000190734863
+   ],
+   [
+    15.600000381469727,
+    24.5,
+    6.800000190734863
+   ],
+   [
+    12.0,
+    28.899999618530273,
+    6.5
+   ],
+   [
+    12.100000381469727,
+    28.600000381469727,
+    6.5
+   ],
+   [
+    17.700000762939453,
+    27.5,
+    1.0
+   ],
+   [
+    17.899999618530273,
+    27.5,
+    3.200000047683716
+   ],
+   [
+    16.899999618530273,
+    27.899999618530273,
+    0.8999999761581421
+   ],
+   [
+    23.0,
+    33.099998474121094,
+    0.8999999761581421
+   ],
+   [
+    23.0,
+    33.099998474121094,
+    0.8999999761581421
+   ],
+   [
+    23.0,
+    33.099998474121094,
+    0.8999999761581421
+   ],
+   [
+    10.199999809265137,
+    0.800000011920929,
+    0.8999999761581421
+   ],
+   [
+    10.300000190734863,
+    12.600000381469727,
+    0.8999999761581421
+   ],
+   [
+    14.899999618530273,
+    17.799999237060547,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 3.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Conosci davvero Trieste Salario? Una di queste tre è falsa. Uno, l'inseguimento …»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-trieste-salario-2"
+}

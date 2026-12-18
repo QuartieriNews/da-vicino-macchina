@@ -1,0 +1,246 @@
+{
+ "slug": "monteverde_4",
+ "account": "Monteverde",
+ "color": "#2F6B45",
+ "mun": "XII",
+ "street": {
+  "kind": "Via",
+  "name": "Francesco Daverio"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "A Monteverde c'è la via di un ragazzo di Varese che morì a due passi da qui, difendendo Roma. È via Francesco Daverio. Ma chi era? Francesco Daverio nasce a Varese nel 1815. Nel 1848 combatte nelle Cinque Giornate di Milano. Poi Mazzini lo manda da Garibaldi come guida, perché conosce le strade del Varesotto: è lui a guidare la ritirata verso la Svizzera. L'anno dopo è a Roma, a difendere la Repubblica Romana dai Francesi. Il 3 giugno 1849 muore sul Gianicolo, nella battaglia per il Casino dei Quattro Venti di Villa Corsini. Quasi nelle stesse ore, lì, cade un altro varesino, Enrico Dandolo. Meno di un mese dopo, vicino a Porta San Pancrazio, muore anche il terzo, Emilio Morosini. E tu, sapevi che via Daverio ricorda la battaglia di Villa Corsini, sul Gianicolo?",
+ "voice": "/home/claude/davicino/work/monteverde_4/voice.wav",
+ "words": "/home/claude/davicino/work/monteverde_4/words.json",
+ "music": "/home/claude/davicino/music/otto_1.mp3",
+ "image_credits": "Immagini: Nino Costa; Lalupa (CC BY-SA 4.0); mappa © OpenStreetMap; Docfra (CC BY-SA 3.0); Mario Gabinio (CC BY 3.0); Edoardo Matania, 1895; pubblico dominio; Giuseppe Vasi; Mister No (CC BY 3.0).",
+ "sfx": [],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "credit": "Nino Costa · pubblico dominio",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.25,
+  "zone": "Monteverde",
+  "text": [
+   "Un ragazzo di Varese",
+   "morto a due passi da qui"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-porta-san-pancrazio-3-giugno-1849.jpg"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Nascita a Varese nel 1815, Cinque Giornate, mandato da Mazzini come guida a Garibaldi, ritirata verso la Svizzera, difesa della Repubblica Romana, morte il 3 giugno 1849 sul Gianicolo quasi nelle stesse ore di Enrico Dandolo a Villa Corsini, Emilio Morosini caduto meno di un mese dopo presso Porta San Pancrazio: voce Francesco Daverio (data/wiki/daverio.json). Via Francesco Daverio a Monteverde: OpenStreetMap.",
+ "opening": {
+  "credit": "Nino Costa · pubblico dominio",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.25,
+  "zone": "Monteverde",
+  "text": [
+   "Un ragazzo di Varese",
+   "morto a due passi da qui"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-porta-san-pancrazio-3-giugno-1849.jpg"
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": [
+    "che",
+    1
+   ],
+   "credit": "Foto Lalupa · CC BY-SA 4.0",
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-p-za-s-pietro-in-montorio-targa-in-memoria-della-difesa-di-roma-del-1849-1877-p1.jpg"
+  },
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/monteverde_4.png",
+   "zone": "Monteverde · Municipio XII",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Francesco",
+    2
+   ],
+   "chip": {
+    "text": "Varese, dal Sacro Monte",
+    "cue": [
+     "1815.",
+     1
+    ]
+   },
+   "credit": "Foto Docfra · CC BY-SA 3.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-sacro-monte-di-varese-panorama.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "Cinque",
+    1
+   ],
+   "big": "1848",
+   "small": [
+    "le Cinque Giornate di Milano"
+   ]
+  },
+  {
+   "type": "date",
+   "cue": [
+    "Mazzini",
+    1
+   ],
+   "big": "GUIDA DI GARIBALDI",
+   "small": [
+    "mandato da Mazzini"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "perché",
+    1
+   ],
+   "chip": {
+    "text": "Il panorama dal Sacro Monte di Varese",
+    "cue": [
+     "Varesotto:",
+     1
+    ]
+   },
+   "credit": "Foto Mario Gabinio · CC BY 3.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-gabinio-dintorni-di-varese-dalla-stazione-superiore-del-tram-del-s-o-monte-vares.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "L'anno",
+    1
+   ],
+   "chip": {
+    "text": "La difesa del Vascello, 1849",
+    "cue": [
+     "Francesi.",
+     1
+    ]
+   },
+   "credit": "Edoardo Matania, 1895 · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-giacomo-medici-difende-dal-vascello-la-repubblica-romana.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Il",
+    1
+   ],
+   "chip": {
+    "text": "Il busto di Daverio sul Gianicolo",
+    "cue": [
+     "Gianicolo,",
+     1
+    ]
+   },
+   "credit": "pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-22-francesco-daverio.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "quasi",
+    1
+   ],
+   "chip": {
+    "text": "Villa Corsini nel 1849, disegno di Nino Costa",
+    "cue": [
+     "Corsini",
+     1
+    ]
+   },
+   "credit": "Nino Costa · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-villa-corsini-a-roma-nel-1849.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "Enrico",
+    1
+   ],
+   "big": "ENRICO DANDOLO",
+   "small": [
+    "un altro varesino"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Meno",
+    1
+   ],
+   "chip": {
+    "text": "Porta San Pancrazio, stampa di Giuseppe Vasi",
+    "cue": [
+     "Pancrazio,",
+     1
+    ]
+   },
+   "credit": "Giuseppe Vasi · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-porta-san-pancrazio-77563956.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "muore",
+    2
+   ],
+   "big": "EMILIO MOROSINI",
+   "small": [
+    "il terzo varesino"
+   ]
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   4
+  ],
+  "question": [
+   "Sapevi che via Daverio",
+   "ricorda Villa Corsini?"
+  ],
+  "q_cue": [
+   "E",
+   4
+  ],
+  "credit": "Foto Mister No · CC BY 3.0",
+  "zoom": [
+   1.12,
+   1.0
+  ],
+  "chip": "Il Gianicolo, il muro della Repubblica Romana",
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-monteverde-gianicolo-parque-panoramio.jpg"
+ }
+}

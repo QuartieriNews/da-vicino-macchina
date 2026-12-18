@@ -1,0 +1,54 @@
+{
+ "id": "chi-era-montesacro-4",
+ "rubrica": "chi-era",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-reel-4-revisione-16-novembre/revisione-16-novembre/03-montesacro-4-piazza-pier-carlo-talenti.mp4",
+ "titolo": "03 montesacro 4 piazza pier carlo talenti",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Centra perfettamente la rubrica spiegando l'origine del nome del quartiere e della sua piazza principale.",
+   "La curiosità sul fratello scomparso e sui dettagli storici (la compagnia di trasporti SIGRA, il biglietto a 15 lire) è ricca e locale.",
+   "Il legame con il quartiere è totale e risponde a una curiosità quotidiana di chi ci vive."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda finale più stimolante e specifica, per esempio chiedendo se conoscevano la storia del servizio di trasporti privato o che ricordi hanno della piazza.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1098,
+   "token_out": 225,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata, buon aggancio nei primi 2 secondi con quartiere e targa.",
+   "Ottimo ritmo con mappe e immagini d'epoca pertinenti che illustrano chiaramente la storia del quartiere.",
+   "Nessun difetto grave o lieve rilevato nel montaggio e nella scansione temporale."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6989,
+   "token_out": 143,
+   "usd": 0.00578,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:00"
+}

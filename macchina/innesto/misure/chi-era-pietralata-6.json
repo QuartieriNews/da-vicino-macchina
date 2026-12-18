@@ -1,0 +1,176 @@
+{
+ "durata_s": 58.08,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Pietralata c'è la via di un'adea che proteggeva gli schiavi liberati, e via feronia. Ma chi era? Feronia era un'adea dei popolitalici, protettrice dei boschi e dei raccolti. La pregavano i malati, gli schiavi che erano riusciti a liberarsi. Il suo santoario più grande era un bosco sacro vicino a Capena, il Lukus feronia. Il suo culto arriva a Roma nel terzo secolo avanti Cristo, e feronia ha un tempio anch'incentro. Nell'area sacra di largo Argentina, il tempio che oggi chiamiamo Tempio C. Il mito racconta era la madre di Erilo e che gli aveva procurato tre corpi e tre anime. Così quando il rei vandolo affrontò dovette ucciderlo tre volte. A Pietralata insieme a feronia ci sono le vini di molte altre divinità romane e i greche. E tu quali di ovo arresti come vicino di casa?",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 5.2,
+    "t": "A Pietralata c'è la via di un'adea che proteggeva gli schiavi liberati,"
+   },
+   {
+    "da": 5.2,
+    "a": 6.8,
+    "t": "e via feronia."
+   },
+   {
+    "da": 6.8,
+    "a": 8.2,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 8.2,
+    "a": 13.5,
+    "t": "Feronia era un'adea dei popolitalici, protettrice dei boschi e dei raccolti."
+   },
+   {
+    "da": 13.5,
+    "a": 17.8,
+    "t": "La pregavano i malati, gli schiavi che erano riusciti a liberarsi."
+   },
+   {
+    "da": 17.8,
+    "a": 23.7,
+    "t": "Il suo santoario più grande era un bosco sacro vicino a Capena, il Lukus feronia."
+   },
+   {
+    "da": 23.7,
+    "a": 27.4,
+    "t": "Il suo culto arriva a Roma nel terzo secolo avanti Cristo,"
+   },
+   {
+    "da": 27.4,
+    "a": 30.3,
+    "t": "e feronia ha un tempio anch'incentro."
+   },
+   {
+    "da": 30.3,
+    "a": 35.1,
+    "t": "Nell'area sacra di largo Argentina, il tempio che oggi chiamiamo Tempio C."
+   },
+   {
+    "da": 35.1,
+    "a": 41.4,
+    "t": "Il mito racconta era la madre di Erilo e che gli aveva procurato tre corpi e tre anime."
+   },
+   {
+    "da": 41.4,
+    "a": 46.3,
+    "t": "Così quando il rei vandolo affrontò dovette ucciderlo tre volte."
+   },
+   {
+    "da": 46.3,
+    "a": 52.0,
+    "t": "A Pietralata insieme a feronia ci sono le vini di molte altre divinità romane e i greche."
+   },
+   {
+    "da": 52.0,
+    "a": 55.4,
+    "t": "E tu quali di ovo arresti come vicino di casa?"
+   }
+  ],
+  "fine_voce_s": 55.4,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.299999237060547,
+    25.200000762939453,
+    6.699999809265137
+   ],
+   [
+    16.700000762939453,
+    18.899999618530273,
+    7.5
+   ],
+   [
+    10.699999809265137,
+    12.899999618530273,
+    18.299999237060547
+   ],
+   [
+    11.300000190734863,
+    17.200000762939453,
+    21.100000381469727
+   ],
+   [
+    21.799999237060547,
+    21.700000762939453,
+    21.399999618530273
+   ],
+   [
+    23.600000381469727,
+    20.799999237060547,
+    24.600000381469727
+   ],
+   [
+    24.0,
+    24.0,
+    20.799999237060547
+   ],
+   [
+    9.199999809265137,
+    14.899999618530273,
+    16.799999237060547
+   ],
+   [
+    18.899999618530273,
+    26.899999618530273,
+    16.600000381469727
+   ],
+   [
+    26.299999237060547,
+    30.299999237060547,
+    19.200000762939453
+   ],
+   [
+    27.0,
+    29.5,
+    19.799999237060547
+   ],
+   [
+    23.200000762939453,
+    24.200000762939453,
+    17.700000762939453
+   ],
+   [
+    23.0,
+    24.5,
+    20.700000762939453
+   ],
+   [
+    11.800000190734863,
+    23.700000762939453,
+    13.800000190734863
+   ],
+   [
+    13.699999809265137,
+    27.0,
+    5.0
+   ],
+   [
+    15.5,
+    27.799999237060547,
+    15.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-pietralata-6"
+}

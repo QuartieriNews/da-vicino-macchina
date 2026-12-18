@@ -1,0 +1,70 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il tema del taglio di Villa Pamphilj per le Olimpiadi del 1960 tocca direttamente la vita quotidiana del quartiere",
+   "Le opzioni della domanda (canale, ferrovia) sono un po' troppo deboli e rendono la risposta quasi ovvia per chi ci vive",
+   "La domanda di raddoppio sugli ettari è nozionistica e poco stimolante"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere le opzioni di risposta più insidiose e credibili per chi abita a Monteverde invece di canale o ferrovia",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Cambiare il raddoppio sostituendo la stima degli ettari con una curiosità visibile del parco (es. il ponte che ricuce le due parti)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 997,
+   "token_out": 273,
+   "usd": 0.00177,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere; cambiare la foto d'apertura",
+  "p": "Villa Pamphilj tagliata dall'Olimpica: chi è di zona lo sa",
+  "r": 6.0,
+  "n": "Apre su un cancello con un'auto parcheggiata"
+ },
+ "id": "quiz-quizzone-monteverde-1",
+ "avvisi_codice": [
+  "picco audio -0.3 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Format rispettato con precisione: aggancio immediato, ruota tematica e countdown ben ritmato.",
+   "Ottimo stile d'epoca coerente con il 1960 e gestione corretta dei tempi e della coda finale.",
+   "La schermata della domanda ha uno sfondo nero statico che si potrebbe arricchire visivamente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 15-29 s inserire un'immagine di repertorio o una mappa d'epoca di sfondo alla domanda invece del solo riquadro nero",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "a 30 s anticipare di mezzo secondo la comparsa della foto del Casino del Bel Respiro per non lasciarla coperta solo dal cartello",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5204,
+   "token_out": 266,
+   "usd": 0.0049,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

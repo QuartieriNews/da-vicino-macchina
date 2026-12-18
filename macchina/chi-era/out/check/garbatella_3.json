@@ -1,0 +1,116 @@
+{
+ "slug": "garbatella_3",
+ "durata": 69.84,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 6.04,
+   "durata": 6.04,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 6.04,
+   "a": 9.94,
+   "durata": 3.9,
+   "immagine": "garbatella_3.png"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 9.94,
+   "a": 14.4,
+   "durata": 4.46,
+   "immagine": "chi-era-garbatella-martyrium-der-hl-felix-und-adauctus-carlo-carloni-wallraf-ri.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 14.4,
+   "a": 19.38,
+   "durata": 4.98,
+   "immagine": "chi-era-garbatella-parrocchiale-san-felice-del-benaco-paliotto.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 19.38,
+   "a": 24.08,
+   "durata": 4.7,
+   "immagine": "chi-era-garbatella-parrocchiale-san-felice-del-benaco-pala-del-romanino.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 24.08,
+   "a": 26.4,
+   "durata": 2.32,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 26.4,
+   "a": 30.0,
+   "durata": 3.6,
+   "immagine": "chi-era-garbatella-damasus-i-damaso-i-santo-e-papa.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 30.0,
+   "a": 32.74,
+   "durata": 2.74,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 32.74,
+   "a": 42.54,
+   "durata": 9.8,
+   "immagine": "garbatella_3_cat.png"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 42.54,
+   "a": 47.4,
+   "durata": 4.86,
+   "immagine": "chi-era-garbatella-parrocchiale-san-felice-del-benaco-la-gloria-dei-martiri.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 47.4,
+   "a": 50.14,
+   "durata": 2.74,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 50.14,
+   "a": 56.1,
+   "durata": 5.96,
+   "immagine": "chi-era-garbatella-agnello-che-benedice-i-pani-meta-del-iv-secolo-affresco-40x2.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 56.1,
+   "a": 59.83,
+   "durata": 3.73,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 59.83,
+   "a": 65.3,
+   "durata": 5.47,
+   "immagine": "garbatella_3_cat.png"
+  },
+  {
+   "scena": "Closing3",
+   "da": 65.3,
+   "a": 67.64,
+   "durata": 2.34,
+   "immagine": ""
+  }
+ ],
+ "problemi": [
+  "PhotoScene ferma 9.8 s (massimo 8)",
+  "cartello di solo testo di 3.73 s (massimo 3)"
+ ]
+}

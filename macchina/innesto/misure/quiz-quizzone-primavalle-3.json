@@ -1,0 +1,188 @@
+{
+ "durata_s": 59.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Prima vale, 1525, una domanda per chi passa da via Pietro Benbo. E ecco a voi il cuocione di prima valle! Gira la ruota! Tema di oggi, libri! 1525, il cardinale di via Pietro Benbo pubblica un libro decisivo per la lingua che parliamo e scriviamo. Quale? Il rose della vulgar lingua, il principe o il cortegiano? Cinque secondi! Prose della vulgar lingua, un libro decisivo per l'italiano di oggi. Benbo divento cardinale nel 1539. Rado B. Afferra, scrisse letteri appassionati a una principessa famosissima. Chi? Respondi nei commenti!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.7,
+    "t": "Prima vale, 1525, una domanda per chi passa da via Pietro Benbo."
+   },
+   {
+    "da": 6.7,
+    "a": 10.9,
+    "t": "E ecco a voi il cuocione di prima valle!"
+   },
+   {
+    "da": 10.9,
+    "a": 12.9,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 12.9,
+    "a": 16.9,
+    "t": "Tema di oggi, libri!"
+   },
+   {
+    "da": 16.9,
+    "a": 24.1,
+    "t": "1525, il cardinale di via Pietro Benbo pubblica un libro decisivo per la lingua che parliamo"
+   },
+   {
+    "da": 24.1,
+    "a": 25.1,
+    "t": "e scriviamo."
+   },
+   {
+    "da": 25.1,
+    "a": 26.1,
+    "t": "Quale?"
+   },
+   {
+    "da": 26.1,
+    "a": 31.0,
+    "t": "Il rose della vulgar lingua, il principe o il cortegiano?"
+   },
+   {
+    "da": 31.0,
+    "a": 37.9,
+    "t": "Cinque secondi!"
+   },
+   {
+    "da": 37.9,
+    "a": 42.8,
+    "t": "Prose della vulgar lingua, un libro decisivo per l'italiano di oggi."
+   },
+   {
+    "da": 42.8,
+    "a": 46.1,
+    "t": "Benbo divento cardinale nel 1539."
+   },
+   {
+    "da": 46.1,
+    "a": 48.1,
+    "t": "Rado B."
+   },
+   {
+    "da": 48.1,
+    "a": 52.1,
+    "t": "Afferra, scrisse letteri appassionati a una principessa famosissima."
+   },
+   {
+    "da": 52.1,
+    "a": 53.1,
+    "t": "Chi?"
+   },
+   {
+    "da": 53.1,
+    "a": 54.7,
+    "t": "Respondi nei commenti!"
+   }
+  ],
+  "fine_voce_s": 54.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 6.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.399999618530273,
+    23.0,
+    8.5
+   ],
+   [
+    24.0,
+    32.70000076293945,
+    11.300000190734863
+   ],
+   [
+    7.099999904632568,
+    31.5,
+    3.4000000953674316
+   ],
+   [
+    10.800000190734863,
+    18.899999618530273,
+    0.8999999761581421
+   ],
+   [
+    11.300000190734863,
+    18.799999237060547,
+    7.300000190734863
+   ],
+   [
+    28.600000381469727,
+    6.900000095367432,
+    0.699999988079071
+   ],
+   [
+    29.100000381469727,
+    7.400000095367432,
+    1.2999999523162842
+   ],
+   [
+    28.600000381469727,
+    14.600000381469727,
+    1.100000023841858
+   ],
+   [
+    28.200000762939453,
+    25.0,
+    1.100000023841858
+   ],
+   [
+    27.899999618530273,
+    24.600000381469727,
+    5.5
+   ],
+   [
+    14.899999618530273,
+    10.399999618530273,
+    4.099999904632568
+   ],
+   [
+    16.0,
+    25.0,
+    7.199999809265137
+   ],
+   [
+    15.600000381469727,
+    25.0,
+    7.300000190734863
+   ],
+   [
+    25.200000762939453,
+    34.79999923706055,
+    12.899999618530273
+   ],
+   [
+    25.5,
+    37.70000076293945,
+    22.200000762939453
+   ],
+   [
+    12.899999618530273,
+    17.600000381469727,
+    9.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.38
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-primavalle-3"
+}

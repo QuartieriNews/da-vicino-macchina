@@ -1,0 +1,70 @@
+{
+ "id": "dipinto-qui-marconi-ponte-testaccio",
+ "rubrica": "dipinto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/11-Marconi/dipinto-qui-marconi-ponte-testaccio.mp4",
+ "titolo": "dipinto qui marconi ponte testaccio",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Ponte Testaccio collega Testaccio a Portuense/Ostiense, ma è molto al limite e poco identitario per la comunità di Marconi rispetto ad altri ponti come Ponte Marconi o Ponte di Ferro.",
+   "Mancano del tutto le informazioni essenziali: non si conoscono il pittore scelto, l'anno e i dettagli del cartellino per valutare l'abbinamento visivo.",
+   "Senza didascalia o testo non c'è alcun aneddoto o ricompensa locale per chi guarda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inserire a schermo o nella didascalia il cartellino completo (luogo esatto, autore a cui si ispira, anno e stile) per rispettare le regole della rubrica.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella didascalia un dettaglio storico o curioso che leghi chiaramente la prospettiva del ponte alla sponda Portuense/Marconi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Ponte Testaccio si trova al confine tra Portuense/Ostiense e Testaccio: l'attribuzione diretta all'account Marconi risulta forzata e debole rispetto ai luoghi centrali del quartiere."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 838,
+   "token_out": 369,
+   "usd": 0.00201,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base 8: tolto 1 punto per la regola dei nomi non rispettata (all'inizio compare solo 'Marconi' anziché 'quartiere Marconi').",
+   "La transizione e la rivelazione del dipinto alla maniera di Munch su Ponte Testaccio funzionano bene visivamente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella prima etichetta in alto scrivere «quartiere Marconi» invece del solo «Marconi».",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3115,
+   "token_out": 193,
+   "usd": 0.00306,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Ponte Testaccio si trova al confine tra Portuense/Ostiense e Testaccio: l'attribuzione diretta all'account Marconi risulta forzata e debole rispetto ai luoghi centrali del quartiere."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:24"
+}

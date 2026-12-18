@@ -1,0 +1,70 @@
+{
+ "id": "chi-era-trieste-salario-4",
+ "rubrica": "chi-era",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-reel-4-revisione-16-novembre/revisione-16-novembre/02-trieste-4-via-di-santa-costanza.mp4",
+ "titolo": "02 trieste 4 via di santa costanza",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo ed è proprio su un monumento iconico della zona (il mausoleo di Santa Costanza).",
+   "Svela una curiosità storica reale: la 'santa' era in realtà la principessa Costantina, beatificata per leggenda popolare.",
+   "La narrazione è un po' troppo biografica ed elenca matrimoni e date invece di concentrarsi subito sul colpo di scena della falsa santità."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Tagliare l'elenco dei mariti (Annibaliano, Costanzo Gallo) per dare più spazio e colore al contrasto tra la figura storica spietata descritta dalle fonti (come Ammiano Marcellino) e la leggenda della santa miracolata.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più stimolante, ad esempio chiedendo se conoscevano il mistero dei mosaici della vendemmia scambiati per pagani.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1060,
+   "token_out": 325,
+   "usd": 0.00201,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): nei primi 2 secondi la scritta dice solo 'TRIESTE' e la voce dice 'Al Trieste' invece di 'quartieri Trieste e Salario'.",
+   "-0.5 punti (lieve): a 18 s cartello di solo testo ('RE DEI RE') che spezza il ritmo visivo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in 'TRIESTE E SALARIO' e la prima frase della voce in 'Nei quartieri Trieste e Salario' secondo la regola dei nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 18 s sostituire la schermata di solo testo 'RE DEI RE' con un'immagine storica o una moneta/raffigurazione pertinente.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6720,
+   "token_out": 291,
+   "usd": 0.00613,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:16"
+}

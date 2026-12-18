@@ -1,0 +1,61 @@
+{
+ "id": "il-weekend-prati-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "prati",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/prati/reel.mp4",
+ "titolo": "Il weekend nel quartiere Prati e dintorni: 12-13 dicembre",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Eventi perfettamente nel quartiere (via Crescenzio e via Monte Zebio)",
+   "Solo due proposte e senza un vero consiglio o motivo forte per andarci",
+   "Dati pratici completi ed esatti tra testo, didascalia e fonti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio che spieghi il valore della serata al Fonclea (ad esempio per quale causa è la solidarietà)",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Aggiungere una terza proposta di genere diverso per arricchire il weekend (es. una passeggiata, mostra o mercatino locale)",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [
+   "I dettagli sullo spettacolo teatrale (presenza di Rosita Celentano e Attilio Fontana, e che siano le ultime repliche) e la dicitura 'serata di solidarietà' per il Fonclea non compaiono esplicitamente nei sintetici estratti delle fonti allegate"
+  ],
+  "_uso": {
+   "token_in": 1190,
+   "token_out": 317,
+   "usd": 0.00208,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve rilevato.",
+   "Regola del nome rispettata subito («quartiere Prati» nei primi secondi sia in voce che a schermo).",
+   "Grafica pulita, ottima leggibilità delle informazioni su orari e luoghi, ritmo coerente con la voce."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3566,
+   "token_out": 138,
+   "usd": 0.00319,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 18:37"
+}

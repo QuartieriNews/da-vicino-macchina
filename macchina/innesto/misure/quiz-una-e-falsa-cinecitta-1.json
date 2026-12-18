@@ -1,0 +1,158 @@
+{
+ "durata_s": 48.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "3 cose su CineCittà, una me la sono inventata. 1. Benur, il film degli 11 Oscar, è stato girato a CineCittà. 2. Il parco degli acquedotti prende il nome da setti acquedotti, romani e papali. 3. L'isto di CineCittà sono nati nel Dopo Guerra. Qual è falsa? 4 secondi. 2. Vero. 3. FALSO. Linaurò Mussolini, il 28 April 1937. Ci sei cascato. Scrivi 1, 2, 3. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.5,
+    "t": "3 cose su CineCittà, una me la sono inventata."
+   },
+   {
+    "da": 4.5,
+    "a": 10.5,
+    "t": "1. Benur, il film degli 11 Oscar, è stato girato a CineCittà."
+   },
+   {
+    "da": 10.5,
+    "a": 17.0,
+    "t": "2. Il parco degli acquedotti prende il nome da setti acquedotti, romani e papali."
+   },
+   {
+    "da": 17.0,
+    "a": 22.2,
+    "t": "3. L'isto di CineCittà sono nati nel Dopo Guerra."
+   },
+   {
+    "da": 22.2,
+    "a": 25.3,
+    "t": "Qual è falsa? 4 secondi."
+   },
+   {
+    "da": 25.3,
+    "a": 34.7,
+    "t": "2. Vero. 3. FALSO."
+   },
+   {
+    "da": 34.7,
+    "a": 38.7,
+    "t": "Linaurò Mussolini, il 28 April 1937."
+   },
+   {
+    "da": 38.7,
+    "a": 40.7,
+    "t": "Ci sei cascato."
+   },
+   {
+    "da": 40.7,
+    "a": 44.7,
+    "t": "Scrivi 1, 2, 3. Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 44.7,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.5,
+ "tagli_al_minuto": 5.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.399999618530273,
+    16.899999618530273,
+    0.800000011920929
+   ],
+   [
+    18.399999618530273,
+    21.5,
+    0.800000011920929
+   ],
+   [
+    14.0,
+    31.600000381469727,
+    6.300000190734863
+   ],
+   [
+    14.199999809265137,
+    31.700000762939453,
+    6.199999809265137
+   ],
+   [
+    20.200000762939453,
+    30.399999618530273,
+    6.5
+   ],
+   [
+    20.299999237060547,
+    30.5,
+    6.5
+   ],
+   [
+    22.799999237060547,
+    29.299999237060547,
+    6.300000190734863
+   ],
+   [
+    22.600000381469727,
+    29.399999618530273,
+    6.300000190734863
+   ],
+   [
+    18.600000381469727,
+    31.399999618530273,
+    4.099999904632568
+   ],
+   [
+    18.600000381469727,
+    31.399999618530273,
+    2.5
+   ],
+   [
+    16.0,
+    35.900001525878906,
+    0.699999988079071
+   ],
+   [
+    22.899999618530273,
+    39.400001525878906,
+    0.699999988079071
+   ],
+   [
+    22.899999618530273,
+    40.79999923706055,
+    0.699999988079071
+   ],
+   [
+    11.399999618530273,
+    0.800000011920929,
+    0.699999988079071
+   ],
+   [
+    11.600000381469727,
+    14.100000381469727,
+    0.699999988079071
+   ],
+   [
+    12.399999618530273,
+    19.299999237060547,
+    8.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 3.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («3 cose su CineCittà, una me la sono inventata. 1. Benur, il film degli 11 Oscar,…»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-cinecitta-1"
+}

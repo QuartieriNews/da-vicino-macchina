@@ -1,0 +1,136 @@
+{
+ "durata_s": 45.23,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "3 cose su Cassia. 2 sono vere, 1 è una buccia. 1 la via Cassia arriva fino a Venezia. 2 la tomba di nero ne non è di nero ne. 3 su punte milvio gli enamorati appendevano lucchetti. Una moda nata da un film. Qual è falsa? 4 secondi. Falso. La Cassia romana arriva fino all'unie. Oggi la statale arriva a Firenze. 2, 0, 3, 0. La vi capito, scrivini e commenti il numero che avevi scitto.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 10.9,
+    "t": "3 cose su Cassia. 2 sono vere, 1 è una buccia. 1 la via Cassia arriva fino a Venezia. 2 la"
+   },
+   {
+    "da": 10.9,
+    "a": 17.8,
+    "t": "tomba di nero ne non è di nero ne. 3 su punte milvio gli enamorati appendevano lucchetti."
+   },
+   {
+    "da": 17.8,
+    "a": 30.4,
+    "t": "Una moda nata da un film. Qual è falsa? 4 secondi. Falso. La Cassia romana arriva"
+   },
+   {
+    "da": 30.4,
+    "a": 39.7,
+    "t": "fino all'unie. Oggi la statale arriva a Firenze. 2, 0, 3, 0. La vi capito, scrivini e"
+   },
+   {
+    "da": 39.7,
+    "a": 43.1,
+    "t": "commenti il numero che avevi scitto."
+   }
+  ],
+  "fine_voce_s": 43.1,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 5.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    15.0,
+    1.0
+   ],
+   [
+    16.700000762939453,
+    19.399999618530273,
+    1.0
+   ],
+   [
+    23.0,
+    24.700000762939453,
+    6.300000190734863
+   ],
+   [
+    23.700000762939453,
+    29.299999237060547,
+    6.199999809265137
+   ],
+   [
+    25.0,
+    30.399999618530273,
+    6.300000190734863
+   ],
+   [
+    11.100000381469727,
+    27.700000762939453,
+    6.599999904632568
+   ],
+   [
+    11.0,
+    28.0,
+    6.599999904632568
+   ],
+   [
+    17.200000762939453,
+    29.399999618530273,
+    0.8999999761581421
+   ],
+   [
+    17.200000762939453,
+    29.399999618530273,
+    3.4000000953674316
+   ],
+   [
+    11.699999809265137,
+    29.399999618530273,
+    0.8999999761581421
+   ],
+   [
+    22.299999237060547,
+    29.799999237060547,
+    0.8999999761581421
+   ],
+   [
+    22.299999237060547,
+    29.799999237060547,
+    0.8999999761581421
+   ],
+   [
+    22.399999618530273,
+    34.5,
+    0.8999999761581421
+   ],
+   [
+    2.299999952316284,
+    0.800000011920929,
+    0.8999999761581421
+   ],
+   [
+    10.199999809265137,
+    13.100000381469727,
+    0.8999999761581421
+   ],
+   [
+    11.100000381469727,
+    17.5,
+    8.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («3 cose su Cassia. 2 sono vere, 1 è una buccia. 1 la via Cassia arriva fino a Ven…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-cassia-1"
+}

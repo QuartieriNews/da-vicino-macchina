@@ -1,0 +1,184 @@
+{
+ "durata_s": 55.26,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 35.2,
+   "durata_s": 8.7
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero Monteverde, una di questi tre è falsa. Uno, Donna Olimpia che da il nome alla via, era la sorella di un papa. Due via Eduardo Yenner ricorda il medico inglese che inventò il vaccino contro il vaillolo. Sì, tre. Lo spedale San Camillo porta il nome di un ex soldato, giocatore d'azardo, diventato santo. Qual è falsa? Quattro secondi. Falso, era la cognata di papa in lo senso decimo. Ha viva sposato suo fratello. Per il potere che aveva, a Roma la chiamavano la tapissa. Due, vero, tre. L'avevi capito. Scrivine i commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.6,
+    "t": "Conosci davvero Monteverde, una di questi tre è falsa."
+   },
+   {
+    "da": 5.6,
+    "a": 12.0,
+    "t": "Uno, Donna Olimpia che da il nome alla via, era la sorella di un papa."
+   },
+   {
+    "da": 12.0,
+    "a": 19.1,
+    "t": "Due via Eduardo Yenner ricorda il medico inglese che inventò il vaccino contro il vaillolo."
+   },
+   {
+    "da": 19.1,
+    "a": 20.4,
+    "t": "Sì, tre."
+   },
+   {
+    "da": 20.4,
+    "a": 26.7,
+    "t": "Lo spedale San Camillo porta il nome di un ex soldato, giocatore d'azardo, diventato santo."
+   },
+   {
+    "da": 26.7,
+    "a": 28.6,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 28.6,
+    "a": 29.6,
+    "t": "Quattro secondi."
+   },
+   {
+    "da": 34.7,
+    "a": 38.3,
+    "t": "Falso, era la cognata di papa in lo senso decimo."
+   },
+   {
+    "da": 38.3,
+    "a": 40.1,
+    "t": "Ha viva sposato suo fratello."
+   },
+   {
+    "da": 40.1,
+    "a": 43.9,
+    "t": "Per il potere che aveva, a Roma la chiamavano la tapissa."
+   },
+   {
+    "da": 43.9,
+    "a": 48.0,
+    "t": "Due, vero, tre."
+   },
+   {
+    "da": 48.0,
+    "a": 49.1,
+    "t": "L'avevi capito."
+   },
+   {
+    "da": 49.1,
+    "a": 51.5,
+    "t": "Scrivine i commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 51.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 3.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    18.200000762939453,
+    1.0
+   ],
+   [
+    16.700000762939453,
+    21.700000762939453,
+    1.0
+   ],
+   [
+    13.199999809265137,
+    24.700000762939453,
+    6.5
+   ],
+   [
+    13.300000190734863,
+    24.700000762939453,
+    6.5
+   ],
+   [
+    25.5,
+    35.599998474121094,
+    6.400000095367432
+   ],
+   [
+    25.899999618530273,
+    35.79999923706055,
+    6.400000095367432
+   ],
+   [
+    15.699999809265137,
+    28.700000762939453,
+    6.599999904632568
+   ],
+   [
+    15.399999618530273,
+    28.899999618530273,
+    6.699999809265137
+   ],
+   [
+    17.0,
+    27.799999237060547,
+    1.2000000476837158
+   ],
+   [
+    17.0,
+    27.799999237060547,
+    2.5
+   ],
+   [
+    21.399999618530273,
+    27.799999237060547,
+    1.0
+   ],
+   [
+    21.399999618530273,
+    27.799999237060547,
+    1.0
+   ],
+   [
+    21.399999618530273,
+    27.799999237060547,
+    0.8999999761581421
+   ],
+   [
+    21.399999618530273,
+    37.29999923706055,
+    0.8999999761581421
+   ],
+   [
+    10.399999618530273,
+    13.199999809265137,
+    0.8999999761581421
+   ],
+   [
+    13.300000190734863,
+    18.399999618530273,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.7 s da 35.2 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-monteverde-2"
+}

@@ -1,0 +1,70 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Ponte di Ferro è un simbolo identitario per chi frequenta la zona di Marconi e Portuense.",
+   "La domanda sul vero nome (Ponte dell'Industria) è abbastanza facile per chi vive lì, ma la chicca dei pezzi arrivati dall'Inghilterra è un buon aneddoto.",
+   "La domanda di raddoppio sul 'ponte più lungo di Roma' si allontana dal quartiere e diventa cultura generale cittadina."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda di raddoppio con una legata all'infrastruttura locale (es. quale linea ferroviaria ci passava sopra originariamente, oppure l'anno dell'incendio recente).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1171,
+   "token_out": 238,
+   "usd": 0.00177,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere così",
+  "p": "Il ponte di ferro costruito in Inghilterra: «una domanda per veri romani»",
+  "r": 7.0,
+  "n": "La frase d'aggancio è anche scritta a schermo: funziona"
+ },
+ "id": "quiz-quizzone-marconi-1",
+ "avvisi_codice": [
+  "picco audio -0.1 dBFS"
+ ],
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 per domanda che arriva troppo tardi (a 17 s invece di 12), 1 per il terzo inferiore vuoto nel 62% del video, e 0,5 per il cartello di solo testo di oltre 10 secondi durante la domanda.",
+   "A 17-27 s c'è una schermata nera con solo testo che dura 10 secondi senza immagini a supporto.",
+   "Buona l'atmosfera vintage e la grafica della ruota, ma la struttura visiva e i tempi vanno resi più snelli ed equilibrati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 08-17 s la sigla e l'introduzione sono troppo lunghe: anticipare la domanda entro i primi 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 17-27 s evitare il cartello di solo testo scuro per 10 secondi: inserire immagini del Ponte di ferro sotto o accanto al testo della domanda per riempire anche il terzo inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riorganizzare l'inquadratura generale delle grafiche per non lasciare il terzo inferiore vuoto per la maggior parte del reel.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5803,
+   "token_out": 397,
+   "usd": 0.00584,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

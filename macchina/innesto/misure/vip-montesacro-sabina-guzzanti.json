@@ -1,0 +1,151 @@
+{
+ "durata_s": 53.89,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.4,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Monte Sacro, Liceo Orazio, qui fa la maturità classica una ragazza che negli anni 90 intivu in i miti rattuti. Moana Pozzi, Valeria Marini, Massimo d'Alema, Silvio Berlusconi, Esa Bina Guzzanti, Romana, classe 1963. Nel 1985 si diploma alla Academia d'Arte Traamarica. La notorieta arriva con Serena d'andini, la titu delle ragazze, poi avanti, spesso accanto al fratello Corrano. Nel 2005 porta alla mostra di Venezia, il documentario viva Zapatero, 12 minuti di Applausi e un astro d'argento. Segundo Dracula, al Festival di Cannes e la trattativa di nuovo a Venezia. Nel 2011 dedica un docu film a Franca Valeri, Franca la prima e nel 2001 debutà anche come Romanziere. E voi chi ha andato all'orazio.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.6,
+    "t": "Monte Sacro, Liceo Orazio, qui fa la maturità classica una ragazza che negli anni 90"
+   },
+   {
+    "da": 6.6,
+    "a": 12.7,
+    "t": "intivu in i miti rattuti. Moana Pozzi, Valeria Marini, Massimo d'Alema, Silvio Berlusconi,"
+   },
+   {
+    "da": 12.7,
+    "a": 20.5,
+    "t": "Esa Bina Guzzanti, Romana, classe 1963. Nel 1985 si diploma alla Academia d'Arte"
+   },
+   {
+    "da": 20.5,
+    "a": 26.2,
+    "t": "Traamarica. La notorieta arriva con Serena d'andini, la titu delle ragazze, poi avanti,"
+   },
+   {
+    "da": 26.2,
+    "a": 31.6,
+    "t": "spesso accanto al fratello Corrano. Nel 2005 porta alla mostra di Venezia, il documentario"
+   },
+   {
+    "da": 31.6,
+    "a": 37.9,
+    "t": "viva Zapatero, 12 minuti di Applausi e un astro d'argento. Segundo Dracula, al Festival"
+   },
+   {
+    "da": 37.9,
+    "a": 44.7,
+    "t": "di Cannes e la trattativa di nuovo a Venezia. Nel 2011 dedica un docu film a Franca Valeri,"
+   },
+   {
+    "da": 44.7,
+    "a": 51.3,
+    "t": "Franca la prima e nel 2001 debutà anche come Romanziere. E voi chi ha andato all'orazio."
+   }
+  ],
+  "fine_voce_s": 51.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.199999809265137,
+    27.799999237060547,
+    26.399999618530273
+   ],
+   [
+    8.399999618530273,
+    21.299999237060547,
+    16.799999237060547
+   ],
+   [
+    6.599999904632568,
+    10.5,
+    8.399999618530273
+   ],
+   [
+    6.300000190734863,
+    47.0,
+    8.300000190734863
+   ],
+   [
+    23.299999237060547,
+    47.20000076293945,
+    8.300000190734863
+   ],
+   [
+    5.699999809265137,
+    8.199999809265137,
+    7.400000095367432
+   ],
+   [
+    5.300000190734863,
+    17.799999237060547,
+    8.199999809265137
+   ],
+   [
+    5.099999904632568,
+    24.399999618530273,
+    11.100000381469727
+   ],
+   [
+    20.0,
+    13.300000190734863,
+    36.5
+   ],
+   [
+    5.599999904632568,
+    13.0,
+    7.599999904632568
+   ],
+   [
+    5.900000095367432,
+    34.400001525878906,
+    11.699999809265137
+   ],
+   [
+    5.800000190734863,
+    14.899999618530273,
+    5.400000095367432
+   ],
+   [
+    8.699999809265137,
+    19.899999618530273,
+    8.600000381469727
+   ],
+   [
+    8.899999618530273,
+    25.799999237060547,
+    15.199999809265137
+   ],
+   [
+    8.699999809265137,
+    26.5,
+    9.699999809265137
+   ],
+   [
+    12.800000190734863,
+    27.600000381469727,
+    8.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-montesacro-sabina-guzzanti"
+}

@@ -1,0 +1,161 @@
+{
+ "durata_s": 50.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Nella sua casa al divino amore, alle porte di Roma, venivano a sonare grandi musicisti, tra loro anche Astor Piazzolla. È la casa di Franco Archi Bucci, Romano, classe 1926, figlio di un violinoista. Da ragazzo è nella resistenza, lancia volantini nei cinema e sparge chiodia a quattro punte sulla via Flamina. Dopo la guerra lavura confederico caffè per il piano Marshall, e participa ai negoziati del trattato di Roma. Poi fonda il centro di studie piani economici, e lavura con quattro premiobel per l'economia. Dal 1981, il centro assede proprio qui, nella casa del divino amore. Per anni, un luogo di musica e di cultura.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.8,
+    "t": "Nella sua casa al divino amore, alle porte di Roma, venivano a sonare grandi musicisti,"
+   },
+   {
+    "da": 6.8,
+    "a": 9.5,
+    "t": "tra loro anche Astor Piazzolla."
+   },
+   {
+    "da": 9.5,
+    "a": 16.6,
+    "t": "È la casa di Franco Archi Bucci, Romano, classe 1926, figlio di un violinoista."
+   },
+   {
+    "da": 16.6,
+    "a": 22.5,
+    "t": "Da ragazzo è nella resistenza, lancia volantini nei cinema e sparge chiodia a quattro"
+   },
+   {
+    "da": 22.5,
+    "a": 24.0,
+    "t": "punte sulla via Flamina."
+   },
+   {
+    "da": 24.0,
+    "a": 29.6,
+    "t": "Dopo la guerra lavura confederico caffè per il piano Marshall, e participa ai negoziati"
+   },
+   {
+    "da": 29.6,
+    "a": 31.5,
+    "t": "del trattato di Roma."
+   },
+   {
+    "da": 31.5,
+    "a": 38.3,
+    "t": "Poi fonda il centro di studie piani economici, e lavura con quattro premiobel per l'economia."
+   },
+   {
+    "da": 38.3,
+    "a": 43.9,
+    "t": "Dal 1981, il centro assede proprio qui, nella casa del divino amore."
+   },
+   {
+    "da": 43.9,
+    "a": 47.5,
+    "t": "Per anni, un luogo di musica e di cultura."
+   }
+  ],
+  "fine_voce_s": 47.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.899999618530273,
+    33.70000076293945,
+    25.5
+   ],
+   [
+    8.699999809265137,
+    16.399999618530273,
+    28.700000762939453
+   ],
+   [
+    8.399999618530273,
+    15.5,
+    26.0
+   ],
+   [
+    23.399999618530273,
+    16.100000381469727,
+    15.199999809265137
+   ],
+   [
+    22.899999618530273,
+    15.5,
+    17.799999237060547
+   ],
+   [
+    9.600000381469727,
+    15.199999809265137,
+    14.399999618530273
+   ],
+   [
+    5.099999904632568,
+    19.899999618530273,
+    13.300000190734863
+   ],
+   [
+    5.099999904632568,
+    28.200000762939453,
+    11.300000190734863
+   ],
+   [
+    5.0,
+    12.5,
+    10.5
+   ],
+   [
+    4.900000095367432,
+    19.799999237060547,
+    7.5
+   ],
+   [
+    5.0,
+    13.300000190734863,
+    10.899999618530273
+   ],
+   [
+    4.800000190734863,
+    6.199999809265137,
+    11.0
+   ],
+   [
+    10.899999618530273,
+    17.600000381469727,
+    11.800000190734863
+   ],
+   [
+    12.100000381469727,
+    19.100000381469727,
+    14.699999809265137
+   ],
+   [
+    18.0,
+    18.899999618530273,
+    14.100000381469727
+   ],
+   [
+    15.399999618530273,
+    22.799999237060547,
+    7.900000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-torrino-franco-archibugi"
+}

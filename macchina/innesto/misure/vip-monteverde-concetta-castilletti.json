@@ -1,0 +1,168 @@
+{
+ "durata_s": 57.17,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Portuensse, istituto spallanzani. Fineggennagio 2020 arrivano i campioni dei primi due casi in Italia di un virus nuovo. Un abbiolo galimette in cultura e in 24 ore il virus è isolato. È concetta Castilletti, nel gruppo con Francesca Colavita e Maria Rosaria Capobianchi. Natta Arragusa nel 1963, si laure a Catania e si specializza in virologia alla sapienza. Ha studiato SARS, Ebola, influenza suina, Cicunugna e la sopra annumina non mani d'oro. Ma non sempre va bene. Il virus dell'accauno è neuvono nemmai riuscita a isolarlo, nemmeno con speciali uova inbrionate, comprate fuori roma. Lei lo spiega così. Per isolare un virus, ci vuole sì fortuna. Però se non sei capace in un possiede certe abilità.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.9,
+    "t": "Via Portuensse, istituto spallanzani."
+   },
+   {
+    "da": 3.9,
+    "a": 10.2,
+    "t": "Fineggennagio 2020 arrivano i campioni dei primi due casi in Italia di un virus nuovo."
+   },
+   {
+    "da": 10.2,
+    "a": 15.7,
+    "t": "Un abbiolo galimette in cultura e in 24 ore il virus è isolato."
+   },
+   {
+    "da": 15.7,
+    "a": 21.7,
+    "t": "È concetta Castilletti, nel gruppo con Francesca Colavita e Maria Rosaria Capobianchi."
+   },
+   {
+    "da": 21.7,
+    "a": 28.6,
+    "t": "Natta Arragusa nel 1963, si laure a Catania e si specializza in virologia alla sapienza."
+   },
+   {
+    "da": 28.7,
+    "a": 35.6,
+    "t": "Ha studiato SARS, Ebola, influenza suina, Cicunugna e la sopra annumina non mani d'oro."
+   },
+   {
+    "da": 35.6,
+    "a": 37.4,
+    "t": "Ma non sempre va bene."
+   },
+   {
+    "da": 37.4,
+    "a": 40.9,
+    "t": "Il virus dell'accauno è neuvono nemmai riuscita a isolarlo,"
+   },
+   {
+    "da": 40.9,
+    "a": 44.6,
+    "t": "nemmeno con speciali uova inbrionate, comprate fuori roma."
+   },
+   {
+    "da": 44.6,
+    "a": 49.7,
+    "t": "Lei lo spiega così. Per isolare un virus, ci vuole sì fortuna."
+   },
+   {
+    "da": 49.7,
+    "a": 53.4,
+    "t": "Però se non sei capace in un possiede certe abilità."
+   }
+  ],
+  "fine_voce_s": 53.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    10.699999809265137,
+    32.400001525878906,
+    12.5
+   ],
+   [
+    6.199999809265137,
+    11.899999618530273,
+    9.699999809265137
+   ],
+   [
+    6.300000190734863,
+    11.899999618530273,
+    6.800000190734863
+   ],
+   [
+    27.100000381469727,
+    34.599998474121094,
+    29.0
+   ],
+   [
+    4.599999904632568,
+    16.200000762939453,
+    6.800000190734863
+   ],
+   [
+    21.399999618530273,
+    18.600000381469727,
+    2.5
+   ],
+   [
+    6.0,
+    5.900000095367432,
+    34.0
+   ],
+   [
+    13.199999809265137,
+    19.0,
+    9.5
+   ],
+   [
+    5.900000095367432,
+    13.300000190734863,
+    10.300000190734863
+   ],
+   [
+    6.400000095367432,
+    22.799999237060547,
+    7.800000190734863
+   ],
+   [
+    6.099999904632568,
+    15.899999618530273,
+    9.699999809265137
+   ],
+   [
+    11.399999618530273,
+    11.5,
+    20.799999237060547
+   ],
+   [
+    14.600000381469727,
+    11.399999618530273,
+    16.200000762939453
+   ],
+   [
+    5.199999809265137,
+    8.199999809265137,
+    9.800000190734863
+   ],
+   [
+    4.199999809265137,
+    11.899999618530273,
+    9.199999809265137
+   ],
+   [
+    8.100000381469727,
+    27.899999618530273,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-monteverde-concetta-castilletti"
+}

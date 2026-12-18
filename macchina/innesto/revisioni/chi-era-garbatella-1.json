@@ -1,0 +1,61 @@
+{
+ "id": "chi-era-garbatella-1",
+ "rubrica": "chi-era",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-08-garbatella/Chi era - Garbatella 1 - Piazza Benedetto Brin.mp4",
+ "titolo": "Garbatella 1 - Piazza Benedetto Brin",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Spiega bene il senso della toponomastica navale del quartiere collegandola al progetto del porto fluviale",
+   "La figura di Brin è interessante ma viene raccontata più come elenco di meriti che come vero episodio narrativo con suspense",
+   "La domanda finale sui lotti è slegata dalla figura di Benedetto Brin e dalla piazza"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Allineare la domanda finale alla figura o alla piazza, ad esempio chiedendo se sapevano che le vie del quartiere prendono il nome dal mare per via del porto mai nato",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Costruire un gancio narrativo più forte sull'episodio delle corazzate o sulla fondazione della Garbatella anziché elencare le tappe della carriera di Brin",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1001,
+   "token_out": 285,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve riscontrato, la struttura è pienamente rispettata.",
+   "Aggancio immediato sul quartiere con targa e mappa OSM ben integrate nei primi 10 secondi.",
+   "Ottimo ritmo visivo con documenti d'epoca e dipinti pertinenti, chiusura corretta con domanda sul luogo."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5989,
+   "token_out": 146,
+   "usd": 0.00504,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:56"
+}

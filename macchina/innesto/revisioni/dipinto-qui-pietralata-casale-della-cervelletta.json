@@ -1,0 +1,64 @@
+{
+ "id": "dipinto-qui-pietralata-casale-della-cervelletta",
+ "rubrica": "dipinto-qui",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte1/04-Pietralata/dipinto-qui-pietralata-casale-della-cervelletta.mp4",
+ "titolo": "dipinto qui pietralata casale della cervelletta",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il Casale della Cervelletta si trova a Colli Aniene / Tor Cervara, non rientra nell'area coperta da Pietralata da vicino",
+   "Mancano il testo del reel, l'indicazione del pittore scelto e il cartellino finale per valutare il gioco"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il Casale della Cervelletta con un luogo appartenente al territorio della pagina (es. Casale De' Pazzi, Parco delle Valli/Aniene a Pietralata, Ex Fabbrica di Penicillina)",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Esplicitare l'abbinamento stilistico con il pittore e mostrare il cartellino con luogo, anno e autore",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Casale della Cervelletta non appartiene al quadrante coperto da Pietralata da vicino (è a Colli Aniene / Tor Cervara)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 852,
+   "token_out": 317,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Punto di partenza 8.",
+   "Struttura della rubrica rispettata alla perfezione: aggancio immediato, animazione fluida in stile leonardesco e confronto dal vero ben riuscito.",
+   "Aggiunto mezzo punto (+0,5) per l'ottima resa visiva del disegno in stile codice vinciano con scrittura a specchio."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 147,
+   "usd": 0.00282,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il Casale della Cervelletta non appartiene al quadrante coperto da Pietralata da vicino (è a Colli Aniene / Tor Cervara)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:28"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "quiz-quizzone-trieste-salario-4",
+ "rubrica": "il-quizzone",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-quizzone-trieste-salario-4.mp4",
+ "titolo": "quiz quizzone trieste salario 4",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Villa Torlonia è perfetto per la zona, ma l'affitto a una lira è un aneddoto storico molto noto a Roma",
+   "La spiegazione aggiunge il bel dettaglio della Casina delle Civette",
+   "La domanda di raddoppio sulle catacombe ebraiche sotto la villa è intrigante e ben contestualizzata"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere le opzioni di risposta più ingannevoli, poiché 'una lira' è la classica risposta simbolica che molti indovinano a intuito",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1211,
+   "token_out": 213,
+   "usd": 0.00171,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: -1 punto per violazione grave della regola dei nomi (a 00:00 dice e scrive solo «Trieste-Salario» anziché «quartieri Trieste e Salario»).",
+   "-1 punto per difetto grave: la domanda e le opzioni arrivano tardi (la lettura della domanda parte a 15 s e le opzioni compaiono a 23 s, ben oltre la soglia dei 12 s).",
+   "Ritmo coerente con la rubrica televisiva d'epoca e ottima impaginazione grafica delle schermate."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta e la prima frase della voce pronunciando e scrivendo «quartieri Trieste e Salario» invece di «Trieste-Salario»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 00:05 e 00:15 accorciare la sigla e il giro della ruota per far comparire la domanda e le opzioni entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6349,
+   "token_out": 347,
+   "usd": 0.00606,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1925, una domanda per chi passa dalla nomenthana. E' l'equivo a …»): va detto «quartieri Trieste e Salario»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1925, una domanda per chi passa dalla nomenthana. E' l'equivo a …»): va detto «quartieri Trieste e Salario»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:38"
+}

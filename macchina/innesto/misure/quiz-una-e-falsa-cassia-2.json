@@ -1,0 +1,209 @@
+{
+ "durata_s": 54.8,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 37.4,
+   "durata_s": 8.2
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tricosi su Cassia, una me la sono inventata. Sì, uno. Nel 1804, un pallone partito da parigi per l'incorronazione di Napoleone si schiantò sull'atomba di Nero, sull'atomba di Nero. Sì, due. La via Flamina, che attraversa il nostro municipio, prende il nome da un imperatore. Sì, tre. Secondo una tradizione. L'abaro prende il nome dallo stendardo che cadde di mano a costantino. Quale è falsa? Quattro secondi? Due? Falsso. Prende il nome da Gaioflaminio, il console che l'avvio nel 220 avanti Cristo e che nore a lago trasineno combattendo contro ammibale. Trei? L'avevi capito? Scrivini e commenti il numero che avevi scinto.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.7,
+    "t": "Tricosi su Cassia, una me la sono inventata."
+   },
+   {
+    "da": 4.7,
+    "a": 6.0,
+    "t": "Sì, uno."
+   },
+   {
+    "da": 6.0,
+    "a": 12.8,
+    "t": "Nel 1804, un pallone partito da parigi per l'incorronazione di Napoleone si schiantò sull'atomba di"
+   },
+   {
+    "da": 12.8,
+    "a": 14.9,
+    "t": "Nero, sull'atomba di Nero."
+   },
+   {
+    "da": 14.9,
+    "a": 16.1,
+    "t": "Sì, due."
+   },
+   {
+    "da": 16.1,
+    "a": 20.9,
+    "t": "La via Flamina, che attraversa il nostro municipio, prende il nome da un imperatore."
+   },
+   {
+    "da": 20.9,
+    "a": 22.1,
+    "t": "Sì, tre."
+   },
+   {
+    "da": 22.1,
+    "a": 23.8,
+    "t": "Secondo una tradizione."
+   },
+   {
+    "da": 23.8,
+    "a": 27.7,
+    "t": "L'abaro prende il nome dallo stendardo che cadde di mano a costantino."
+   },
+   {
+    "da": 27.7,
+    "a": 29.2,
+    "t": "Quale è falsa?"
+   },
+   {
+    "da": 29.4,
+    "a": 36.0,
+    "t": "Quattro secondi?"
+   },
+   {
+    "da": 36.0,
+    "a": 36.8,
+    "t": "Due?"
+   },
+   {
+    "da": 36.8,
+    "a": 37.8,
+    "t": "Falsso."
+   },
+   {
+    "da": 37.8,
+    "a": 43.3,
+    "t": "Prende il nome da Gaioflaminio, il console che l'avvio nel 220 avanti Cristo e che nore a lago"
+   },
+   {
+    "da": 43.3,
+    "a": 45.6,
+    "t": "trasineno combattendo contro ammibale."
+   },
+   {
+    "da": 45.6,
+    "a": 48.0,
+    "t": "Trei?"
+   },
+   {
+    "da": 48.0,
+    "a": 49.0,
+    "t": "L'avevi capito?"
+   },
+   {
+    "da": 49.0,
+    "a": 51.0,
+    "t": "Scrivini e commenti il numero che avevi scinto."
+   }
+  ],
+  "fine_voce_s": 51.0,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 3.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    14.899999618530273,
+    1.0
+   ],
+   [
+    20.299999237060547,
+    25.600000381469727,
+    6.5
+   ],
+   [
+    27.299999237060547,
+    33.29999923706055,
+    8.5
+   ],
+   [
+    28.0,
+    34.29999923706055,
+    8.5
+   ],
+   [
+    12.0,
+    23.600000381469727,
+    6.0
+   ],
+   [
+    13.300000190734863,
+    25.100000381469727,
+    6.400000095367432
+   ],
+   [
+    13.399999618530273,
+    29.5,
+    6.400000095367432
+   ],
+   [
+    13.600000381469727,
+    29.299999237060547,
+    6.400000095367432
+   ],
+   [
+    17.200000762939453,
+    27.799999237060547,
+    1.0
+   ],
+   [
+    17.299999237060547,
+    27.899999618530273,
+    3.200000047683716
+   ],
+   [
+    14.5,
+    27.399999618530273,
+    0.8999999761581421
+   ],
+   [
+    20.600000381469727,
+    31.899999618530273,
+    0.8999999761581421
+   ],
+   [
+    20.600000381469727,
+    31.899999618530273,
+    0.8999999761581421
+   ],
+   [
+    20.600000381469727,
+    36.5,
+    0.8999999761581421
+   ],
+   [
+    10.199999809265137,
+    12.199999809265137,
+    0.8999999761581421
+   ],
+   [
+    11.100000381469727,
+    17.399999618530273,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.2 s da 37.4 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Tricosi su Cassia, una me la sono inventata. Sì, uno. Nel 1804, un pallone parti…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-cassia-2"
+}

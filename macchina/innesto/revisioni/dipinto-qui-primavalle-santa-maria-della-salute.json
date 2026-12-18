@@ -1,0 +1,57 @@
+{
+ "id": "dipinto-qui-primavalle-santa-maria-della-salute",
+ "rubrica": "dipinto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-primavalle-santa-maria-della-salute.mp4",
+ "titolo": "dipinto qui primavalle santa maria della salute",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Santa Maria della Salute a piazza Alfonso Capecelatro è un punto di riferimento iconico e identitario di Primavalle",
+   "Mancano il testo, la didascalia e l'indicazione del pittore per valutare l'effetto complessivo del gioco visivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che nel reel o nel cartellino finale siano chiaramente indicati il pittore scelto e un dettaglio/curiosità architettonica sulla parrocchia",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 850,
+   "token_out": 198,
+   "usd": 0.00138,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Conto: base 8 + 0.5 per la transizione fluida dello svelamento pittorico in stile Hokusai = 8.5.",
+   "Format rispettato con precisione: aggancio immediato, quadro che si compone bene e cartellino museale chiaro.",
+   "Confronto finale dal vero ben riuscito ed efficace invito nei commenti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 151,
+   "usd": 0.00284,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:31"
+}

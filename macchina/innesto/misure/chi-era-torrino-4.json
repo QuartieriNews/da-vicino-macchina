@@ -1,0 +1,176 @@
+{
+ "durata_s": 65.64,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'Eor c'è il piazzale dell'uomo che sceglise come simbolo un cania 6 zampi. È piazzale ricomattei, ma chiera. E ricomattei è il manager che dopo la guerra, guida L'Aggipp, la società italiana del petrolio, e poi fonda Lenny, l'entenazione al Hydrocarboli. Poi il metano, una scoperta dopo l'altra, la produzione cresce oltre ogni previsione. Nel 1952, L'Aggipp si da un nuovo simbolo, il cania 6 zampi. E per la Sede dell'Eni tra il 1959 e il 1962, All'Eor si alza il palazzo di vetro, 85 metri e mezzo, 22 piani. Per 50 anni, dopo San Pietro, è stato l'idificio più alto di Roma. Nel 1962, il suo aereo precipità a Bascabe, vicino a Pavia. Le cause non sono mai state chiarite. E' tutta. Che cosa vi dita l'aggitto dell'Emore?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.4,
+    "t": "All'Eor c'è il piazzale dell'uomo che sceglise come simbolo un cania 6 zampi."
+   },
+   {
+    "da": 6.4,
+    "a": 9.9,
+    "t": "È piazzale ricomattei, ma chiera."
+   },
+   {
+    "da": 9.9,
+    "a": 16.0,
+    "t": "E ricomattei è il manager che dopo la guerra, guida L'Aggipp, la società italiana del petrolio,"
+   },
+   {
+    "da": 16.0,
+    "a": 19.6,
+    "t": "e poi fonda Lenny, l'entenazione al Hydrocarboli."
+   },
+   {
+    "da": 19.6,
+    "a": 26.3,
+    "t": "Poi il metano, una scoperta dopo l'altra, la produzione cresce oltre ogni previsione."
+   },
+   {
+    "da": 26.6,
+    "a": 33.2,
+    "t": "Nel 1952, L'Aggipp si da un nuovo simbolo, il cania 6 zampi."
+   },
+   {
+    "da": 33.2,
+    "a": 41.6,
+    "t": "E per la Sede dell'Eni tra il 1959 e il 1962, All'Eor si alza il palazzo di vetro,"
+   },
+   {
+    "da": 41.6,
+    "a": 45.4,
+    "t": "85 metri e mezzo, 22 piani."
+   },
+   {
+    "da": 45.4,
+    "a": 50.9,
+    "t": "Per 50 anni, dopo San Pietro, è stato l'idificio più alto di Roma."
+   },
+   {
+    "da": 50.9,
+    "a": 56.5,
+    "t": "Nel 1962, il suo aereo precipità a Bascabe, vicino a Pavia."
+   },
+   {
+    "da": 56.5,
+    "a": 59.7,
+    "t": "Le cause non sono mai state chiarite."
+   },
+   {
+    "da": 59.7,
+    "a": 60.6,
+    "t": "E' tutta."
+   },
+   {
+    "da": 60.6,
+    "a": 62.6,
+    "t": "Che cosa vi dita l'aggitto dell'Emore?"
+   }
+  ],
+  "fine_voce_s": 62.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    32.79999923706055,
+    25.5,
+    3.5999999046325684
+   ],
+   [
+    33.20000076293945,
+    25.600000381469727,
+    3.799999952316284
+   ],
+   [
+    17.700000762939453,
+    44.5,
+    23.600000381469727
+   ],
+   [
+    18.399999618530273,
+    45.400001525878906,
+    30.100000381469727
+   ],
+   [
+    17.600000381469727,
+    19.5,
+    23.200000762939453
+   ],
+   [
+    9.800000190734863,
+    27.600000381469727,
+    11.699999809265137
+   ],
+   [
+    9.199999809265137,
+    29.100000381469727,
+    9.300000190734863
+   ],
+   [
+    18.399999618530273,
+    20.899999618530273,
+    20.399999618530273
+   ],
+   [
+    6.699999809265137,
+    12.699999809265137,
+    12.5
+   ],
+   [
+    3.4000000953674316,
+    31.799999237060547,
+    10.100000381469727
+   ],
+   [
+    20.600000381469727,
+    23.799999237060547,
+    19.799999237060547
+   ],
+   [
+    2.700000047683716,
+    12.300000190734863,
+    13.600000381469727
+   ],
+   [
+    17.200000762939453,
+    33.900001525878906,
+    18.0
+   ],
+   [
+    16.700000762939453,
+    37.900001525878906,
+    21.399999618530273
+   ],
+   [
+    22.799999237060547,
+    20.799999237060547,
+    19.5
+   ],
+   [
+    16.600000381469727,
+    26.899999618530273,
+    17.700000762939453
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torrino-4"
+}

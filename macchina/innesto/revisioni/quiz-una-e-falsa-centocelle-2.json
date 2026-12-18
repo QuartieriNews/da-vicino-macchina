@@ -1,0 +1,61 @@
+{
+ "id": "quiz-una-e-falsa-centocelle-2",
+ "rubrica": "una-e-falsa",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-una-e-falsa-centocelle-2.mp4",
+ "titolo": "Perfino via delle Mandragore · Via di Centocelle, la via principale · Accattone in piazza San Felice",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia su Via di Centocelle che si trova fuori quartiere è carina e locale, ma per chi ci vive può risultare un po' troppo ovvia.",
+   "Il fatto su Accattone a San Felice da Cantalice è celebre e poco sorprendente per chi bazzica la zona.",
+   "La correzione della bugia spiega bene dove si trova la via ma non regala un aneddoto forte o memorabile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi un dettaglio più curioso sulla scena di Pasolini (per esempio quale scena o che cosa succede nella piazza) invece di citare solo il film.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Arricchisci la spiegazione su Via di Centocelle spiegando perché si chiama così se sta dall'altra parte della Casilina.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1148,
+   "token_out": 287,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica pienamente rispettata con carte, countdown, timbri e spiegazione chiara.",
+   "Il quartiere e la sfida sono subito evidenti nei primi 2 secondi e l'aggancio funziona bene.",
+   "L'invito all'azione finale con i bottoni 1-2-3 stimola l'interazione senza tempi morti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5448,
+   "token_out": 153,
+   "usd": 0.00466,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:40"
+}

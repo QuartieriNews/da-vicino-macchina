@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-ostia-regina-pacis",
+ "rubrica": "dipinto-qui",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-ostia-regina-pacis.mp4",
+ "titolo": "dipinto qui ostia regina pacis",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Santa Maria Regina Pacis è uno dei simboli più iconici e riconoscibili di Ostia",
+   "Mancano testo, didascalia e indicazione del pittore scelto, riducendo l'interesse del quiz",
+   "Funziona come spunto visivo locale ma senza contesto offre poca ricompensa a chi guarda"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a video o nel cartellino finale l'indicazione chiara del pittore a cui è ispirato lo stile e l'anno di costruzione della chiesa",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una breve curiosità storica locale nel testo a schermo o didascalia per dare una ricompensa a chi indovina",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 844,
+   "token_out": 270,
+   "usd": 0.00165,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "+0,5 per l'animazione a mosaico dorato in perfetto stile Klimt che si compone con grande eleganza.",
+   "Rispetta pienamente tutti i criteri della rubrica: tempi giusti, cartellino leggibile e confronto dal vero impeccabile."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 135,
+   "usd": 0.00278,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:27"
+}

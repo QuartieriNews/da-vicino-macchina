@@ -1,0 +1,181 @@
+{
+ "durata_s": 61.18,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Torre Angela c'è la via di un ragazzo che volo troppo in alto. È via Icaro. Ma chi era? Nel mitogreco Icaro è il figlio di Dedalo, l'archidetto che accretta aveva costruito il labirinto del minotauro. Il reminosse, perché non ne svelino i segreti, li rinchiude tutti e due nell'abirinto. Per scappare, Dedalo costruisce delle ali di pelle e le attacca il loro corpi con la cera. Racco manda al figlio di non volare troppo in alto. Ma Icaro si fa prendere dall'edrezza del volo e si avvicina al sole. Il calore scioglie la cera e il ragazzo cade in mare. Dedalo arriva in Sicilia e l'idea dica un tempo ad appollo in memoria del figlio. A Torre Angela, a pochi passi davia Icaro c'è anche via Dedalo. Padre e figlio di nuovo vicini. L'epunto di Torre Angela ti piacerebbe volare.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.4,
+    "t": "A Torre Angela c'è la via di un ragazzo che volo troppo in alto."
+   },
+   {
+    "da": 5.4,
+    "a": 7.2,
+    "t": "È via Icaro."
+   },
+   {
+    "da": 7.2,
+    "a": 8.4,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 8.4,
+    "a": 13.8,
+    "t": "Nel mitogreco Icaro è il figlio di Dedalo, l'archidetto che accretta aveva costruito"
+   },
+   {
+    "da": 13.8,
+    "a": 15.8,
+    "t": "il labirinto del minotauro."
+   },
+   {
+    "da": 15.8,
+    "a": 22.3,
+    "t": "Il reminosse, perché non ne svelino i segreti, li rinchiude tutti e due nell'abirinto."
+   },
+   {
+    "da": 22.3,
+    "a": 28.8,
+    "t": "Per scappare, Dedalo costruisce delle ali di pelle e le attacca il loro corpi con la cera."
+   },
+   {
+    "da": 28.8,
+    "a": 31.8,
+    "t": "Racco manda al figlio di non volare troppo in alto."
+   },
+   {
+    "da": 31.8,
+    "a": 36.3,
+    "t": "Ma Icaro si fa prendere dall'edrezza del volo e si avvicina al sole."
+   },
+   {
+    "da": 36.3,
+    "a": 40.2,
+    "t": "Il calore scioglie la cera e il ragazzo cade in mare."
+   },
+   {
+    "da": 40.2,
+    "a": 46.2,
+    "t": "Dedalo arriva in Sicilia e l'idea dica un tempo ad appollo in memoria del figlio."
+   },
+   {
+    "da": 46.2,
+    "a": 51.2,
+    "t": "A Torre Angela, a pochi passi davia Icaro c'è anche via Dedalo."
+   },
+   {
+    "da": 51.2,
+    "a": 54.2,
+    "t": "Padre e figlio di nuovo vicini."
+   },
+   {
+    "da": 54.2,
+    "a": 58.3,
+    "t": "L'epunto di Torre Angela ti piacerebbe volare."
+   }
+  ],
+  "fine_voce_s": 58.3,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.100000381469727,
+    18.5,
+    5.800000190734863
+   ],
+   [
+    12.199999809265137,
+    13.800000190734863,
+    7.599999904632568
+   ],
+   [
+    22.399999618530273,
+    25.399999618530273,
+    20.899999618530273
+   ],
+   [
+    22.399999618530273,
+    27.899999618530273,
+    23.299999237060547
+   ],
+   [
+    12.899999618530273,
+    17.200000762939453,
+    14.899999618530273
+   ],
+   [
+    22.100000381469727,
+    24.899999618530273,
+    21.5
+   ],
+   [
+    21.799999237060547,
+    24.600000381469727,
+    22.799999237060547
+   ],
+   [
+    21.299999237060547,
+    24.899999618530273,
+    21.899999618530273
+   ],
+   [
+    22.5,
+    25.299999237060547,
+    22.5
+   ],
+   [
+    22.399999618530273,
+    27.799999237060547,
+    25.600000381469727
+   ],
+   [
+    22.5,
+    26.399999618530273,
+    21.5
+   ],
+   [
+    22.399999618530273,
+    29.899999618530273,
+    23.399999618530273
+   ],
+   [
+    12.199999809265137,
+    13.699999809265137,
+    12.699999809265137
+   ],
+   [
+    12.100000381469727,
+    18.5,
+    16.899999618530273
+   ],
+   [
+    13.100000381469727,
+    20.0,
+    4.099999904632568
+   ],
+   [
+    18.5,
+    31.0,
+    18.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torre-angela-6"
+}

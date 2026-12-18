@@ -1,0 +1,68 @@
+{
+ "durata_s": 49.7,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": 1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Cassia, 1990. Una domanda che pochi indovinano. Ed ecco a voi il quizzone di Cassia. Gira la ruota! Tema di oggi, strade. 1990. Mondiali di calcio. A Vignaclara apre una stazione per portare i diffusi all'Olimpico. Quanto resta in servizio? 6 partite? 10 anni o 30 anni? 5 secondi... 6 partite! Poi chiude per tanti anni. Riapre davvero solo nel 2022. Rattoppi? Chi si scontrò a Punta Eivio nel 312? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.9,
+    "t": "Cassia, 1990. Una domanda che pochi indovinano."
+   },
+   {
+    "da": 4.9,
+    "a": 10.3,
+    "t": "Ed ecco a voi il quizzone di Cassia. Gira la ruota!"
+   },
+   {
+    "da": 10.3,
+    "a": 17.7,
+    "t": "Tema di oggi, strade. 1990. Mondiali di calcio."
+   },
+   {
+    "da": 17.7,
+    "a": 21.3,
+    "t": "A Vignaclara apre una stazione per portare i diffusi all'Olimpico."
+   },
+   {
+    "da": 21.3,
+    "a": 26.1,
+    "t": "Quanto resta in servizio? 6 partite? 10 anni o 30 anni?"
+   },
+   {
+    "da": 26.1,
+    "a": 34.3,
+    "t": "5 secondi... 6 partite!"
+   },
+   {
+    "da": 34.5,
+    "a": 38.9,
+    "t": "Poi chiude per tanti anni. Riapre davvero solo nel 2022."
+   },
+   {
+    "da": 38.9,
+    "a": 43.5,
+    "t": "Rattoppi? Chi si scontrò a Punta Eivio nel 312?"
+   },
+   {
+    "da": 43.5,
+    "a": 45.5,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 45.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.2,
+ "tagli_al_minuto": 3.6,
+ "avvisi": [
+  "picco audio 1.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.2 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

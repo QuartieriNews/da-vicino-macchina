@@ -1,0 +1,171 @@
+{
+ "durata_s": 51.85,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -2.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "La villada, tra i sentieri ancora selvatici, può capitare di incontrare un premio novel. Giorgio Parisi vive nel quartiere Trieste da 40 anni e lo considera la sua zona. Romano, class'em1948, da studente alla sapienza, deve conquistarsi il posto a sedere. All'ezione sono più di 400. La aula grande ne tiene 280. Così, ti arriva per primo, ti ha nel posto agli amici. A studiato per fino gli stormi di stormi nel cielo di Roma. E nel 2021, vince il novel per la fisica. Per la scoperta dell'interazione fra disordine e fluttuazioni nei sistemi fisici, dalla scala atomica, a quella planetaria. Nel tempo libero, salsa e ballipopolari greci. Adesso le persone mi riconoscono per strada, racconta, mi salutano e mi cercano.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 7.5,
+    "t": "La villada, tra i sentieri ancora selvatici, può capitare di incontrare un premio novel."
+   },
+   {
+    "da": 7.5,
+    "a": 12.9,
+    "t": "Giorgio Parisi vive nel quartiere Trieste da 40 anni e lo considera la sua zona."
+   },
+   {
+    "da": 12.9,
+    "a": 19.4,
+    "t": "Romano, class'em1948, da studente alla sapienza, deve conquistarsi il posto a sedere."
+   },
+   {
+    "da": 19.4,
+    "a": 21.4,
+    "t": "All'ezione sono più di 400."
+   },
+   {
+    "da": 21.4,
+    "a": 23.7,
+    "t": "La aula grande ne tiene 280."
+   },
+   {
+    "da": 23.7,
+    "a": 26.8,
+    "t": "Così, ti arriva per primo, ti ha nel posto agli amici."
+   },
+   {
+    "da": 26.8,
+    "a": 30.0,
+    "t": "A studiato per fino gli stormi di stormi nel cielo di Roma."
+   },
+   {
+    "da": 30.0,
+    "a": 33.5,
+    "t": "E nel 2021, vince il novel per la fisica."
+   },
+   {
+    "da": 33.5,
+    "a": 39.0,
+    "t": "Per la scoperta dell'interazione fra disordine e fluttuazioni nei sistemi fisici, dalla"
+   },
+   {
+    "da": 39.0,
+    "a": 41.2,
+    "t": "scala atomica, a quella planetaria."
+   },
+   {
+    "da": 41.2,
+    "a": 44.9,
+    "t": "Nel tempo libero, salsa e ballipopolari greci."
+   },
+   {
+    "da": 44.9,
+    "a": 49.4,
+    "t": "Adesso le persone mi riconoscono per strada, racconta, mi salutano e mi cercano."
+   }
+  ],
+  "fine_voce_s": 49.4,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.399999618530273,
+    22.100000381469727,
+    16.600000381469727
+   ],
+   [
+    25.600000381469727,
+    20.399999618530273,
+    15.100000381469727
+   ],
+   [
+    35.5,
+    50.400001525878906,
+    46.400001525878906
+   ],
+   [
+    39.400001525878906,
+    45.599998474121094,
+    43.20000076293945
+   ],
+   [
+    24.799999237060547,
+    16.799999237060547,
+    19.600000381469727
+   ],
+   [
+    13.600000381469727,
+    14.699999809265137,
+    19.299999237060547
+   ],
+   [
+    8.100000381469727,
+    24.600000381469727,
+    9.0
+   ],
+   [
+    8.199999809265137,
+    25.100000381469727,
+    8.600000381469727
+   ],
+   [
+    7.699999809265137,
+    22.399999618530273,
+    15.899999618530273
+   ],
+   [
+    7.199999809265137,
+    4.900000095367432,
+    8.800000190734863
+   ],
+   [
+    9.100000381469727,
+    19.600000381469727,
+    13.399999618530273
+   ],
+   [
+    9.5,
+    28.700000762939453,
+    12.399999618530273
+   ],
+   [
+    9.699999809265137,
+    28.799999237060547,
+    13.5
+   ],
+   [
+    6.199999809265137,
+    14.199999809265137,
+    7.0
+   ],
+   [
+    4.199999809265137,
+    15.300000190734863,
+    10.600000381469727
+   ],
+   [
+    12.800000190734863,
+    28.600000381469727,
+    7.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "vip-trieste-giorgio-parisi"
+}

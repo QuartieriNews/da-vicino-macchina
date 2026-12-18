@@ -1,0 +1,76 @@
+{
+ "id": "vip-primavalle-francesco-crucitti",
+ "rubrica": "vip-del-quartiere",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/primavalle/vip-primavalle-francesco-crucitti.mp4",
+ "titolo": "vip primavalle francesco crucitti",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale della rubrica: Crucitti al Gemelli ci ha solo lavorato, non è nato, cresciuto o vissuto nel quartiere.",
+   "Non c'è alcun riferimento a dove abitasse davvero in zona, se non una generica intitolazione stradale ex post.",
+   "Manca completamente la domanda finale che invita a rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Dimostrare che Crucitti ha vissuto (e dove di preciso) a Primavalle/Trionfale, altrimenti il soggetto va scartato perché 'chi ci ha solo lavorato non basta'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi guarda a commentare (es. 'Sapevate a chi era intitolata la via?')",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Viene detto che ha operato 'sorretto da Augusto' (probabilmente un errore di trascrizione per 'un busto' o un assistente, da verificare)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1094,
+   "token_out": 326,
+   "usd": 0.00204,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: -0.5 per cartello di solo testo/grafica oltre 3 s (da 37s a 47s si susseguono schermate di solo testo a pieno schermo per oltre 10 secondi), -0.5 per chiusura senza domanda o invito a rispondere a 50-52s, -0.5 per un tratto lento/troppo testuale nella seconda parte.",
+   "Il racconto è ben ritmato nella prima parte e chiaro, ma manca completamente la domanda finale prevista dalla rubrica prima della sigla.",
+   "Troppe schermate di solo testo e numeri (da 37s a 47s) senza mostrare immagini d'archivio o fotografie dei fatti narrati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 50-52 s aggiungere a voce e a schermo una domanda di chiusura (es. 'Conoscevi la storia del chirurgo del Papa?') prima della schermata finale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 37 s a 47 s sostituire i cartelli blu con solo testo inserendo fotografie o filmati d'archivio di Giovanni Paolo II e di Crucitti.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5847,
+   "token_out": 373,
+   "usd": 0.00578,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Viene detto che ha operato 'sorretto da Augusto' (probabilmente un errore di trascrizione per 'un busto' o un assistente, da verificare)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:52"
+}

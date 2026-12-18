@@ -1,0 +1,72 @@
+{
+ "durata_s": 58.1,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": 0.4,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Ostia 1904 una domanda per chi passa da Viale Paolo Orlando ed ecco a voi il quizzone di Ostia! Gira la ruota! Tema di oggi parole! Intorno al 1904 l'ingegnere di Viale Paolo Orlando vuole Roma città di mare e fonda un comitato con un nome che dice tutto. Quale? Però Roma marittima? Roma al mare? O amici del lido? 5 secondi Roma marittima! Roma doveva essere anche una città di porto ed industrie, sul mare. Nel 1910 fince progettare il piano della nuova Ostia. Raddoppi? Prima di occuparsi di Ostia, dove aveva cominciato a lavorare? Rispondi nei commenti!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.7,
+    "t": "Ostia 1904 una domanda per chi passa da Viale Paolo Orlando ed ecco a voi il"
+   },
+   {
+    "da": 7.7,
+    "a": 13.0,
+    "t": "quizzone di Ostia! Gira la ruota!"
+   },
+   {
+    "da": 13.0,
+    "a": 15.1,
+    "t": "Tema di oggi parole!"
+   },
+   {
+    "da": 15.1,
+    "a": 21.6,
+    "t": "Intorno al 1904 l'ingegnere di Viale Paolo Orlando vuole Roma città di mare e"
+   },
+   {
+    "da": 21.6,
+    "a": 25.4,
+    "t": "fonda un comitato con un nome che dice tutto. Quale?"
+   },
+   {
+    "da": 25.4,
+    "a": 37.8,
+    "t": "Però Roma marittima? Roma al mare? O amici del lido? 5 secondi Roma marittima!"
+   },
+   {
+    "da": 37.8,
+    "a": 43.9,
+    "t": "Roma doveva essere anche una città di porto ed industrie, sul mare. Nel 1910"
+   },
+   {
+    "da": 43.9,
+    "a": 46.8,
+    "t": "fince progettare il piano della nuova Ostia."
+   },
+   {
+    "da": 46.8,
+    "a": 51.9,
+    "t": "Raddoppi? Prima di occuparsi di Ostia, dove aveva cominciato a lavorare?"
+   },
+   {
+    "da": 51.9,
+    "a": 55.4,
+    "t": "Rispondi nei commenti!"
+   }
+  ],
+  "fine_voce_s": 55.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 7.2,
+ "avvisi": [
+  "picco audio 0.4 dBFS: abbassare il volume (limite -1 dBFS)"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "durata_s": 58.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 36.6,
+   "durata_s": 11.4
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su marconi, 2 sono vere, 1 è una bugea, 1 via Bartolomeo Cristofuri ricorda l'uomo che inventò l'antenato del piano forte, 2 via le qui rino maiorana ricorda etto rimaiorana, il fisico scomparso nel 1938, 3 via o dei risi da gubio ricorda un miniatore che dante incontra in purgatorio, quale è falsa quattro secondi, 1 falso, ricorda suo zio qui rino maiorana, un fisico che già nel 1894 scriveva della visione a distanza e fece le prime prove di telefono senza fili, 3 vero, l'avevi capito, scrivi nei commenti il numero che avevi scelto,",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 9.6,
+    "t": "3 cose su marconi, 2 sono vere, 1 è una bugea, 1 via Bartolomeo Cristofuri ricorda"
+   },
+   {
+    "da": 9.6,
+    "a": 15.8,
+    "t": "l'uomo che inventò l'antenato del piano forte, 2 via le qui rino maiorana ricorda"
+   },
+   {
+    "da": 15.8,
+    "a": 23.6,
+    "t": "etto rimaiorana, il fisico scomparso nel 1938, 3 via o dei risi da gubio ricorda"
+   },
+   {
+    "da": 23.6,
+    "a": 36.5,
+    "t": "un miniatore che dante incontra in purgatorio, quale è falsa quattro secondi, 1 falso,"
+   },
+   {
+    "da": 36.5,
+    "a": 44.2,
+    "t": "ricorda suo zio qui rino maiorana, un fisico che già nel 1894 scriveva della visione"
+   },
+   {
+    "da": 44.2,
+    "a": 52.0,
+    "t": "a distanza e fece le prime prove di telefono senza fili, 3 vero, l'avevi capito, scrivi"
+   },
+   {
+    "da": 52.0,
+    "a": 54.2,
+    "t": "nei commenti il numero che avevi scelto,"
+   }
+  ],
+  "fine_voce_s": 54.2,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.899999618530273,
+    14.899999618530273,
+    1.100000023841858
+   ],
+   [
+    15.899999618530273,
+    18.899999618530273,
+    1.100000023841858
+   ],
+   [
+    12.600000381469727,
+    29.399999618530273,
+    6.099999904632568
+   ],
+   [
+    14.0,
+    23.399999618530273,
+    5.400000095367432
+   ],
+   [
+    17.299999237060547,
+    29.5,
+    6.400000095367432
+   ],
+   [
+    17.200000762939453,
+    29.799999237060547,
+    6.400000095367432
+   ],
+   [
+    18.700000762939453,
+    27.899999618530273,
+    6.599999904632568
+   ],
+   [
+    17.100000381469727,
+    15.5,
+    1.100000023841858
+   ],
+   [
+    17.100000381469727,
+    25.899999618530273,
+    3.299999952316284
+   ],
+   [
+    15.5,
+    26.600000381469727,
+    1.100000023841858
+   ],
+   [
+    21.100000381469727,
+    31.100000381469727,
+    1.100000023841858
+   ],
+   [
+    21.200000762939453,
+    31.100000381469727,
+    1.100000023841858
+   ],
+   [
+    21.200000762939453,
+    31.100000381469727,
+    1.100000023841858
+   ],
+   [
+    21.200000762939453,
+    35.29999923706055,
+    1.100000023841858
+   ],
+   [
+    9.600000381469727,
+    12.399999618530273,
+    1.0
+   ],
+   [
+    11.5,
+    17.100000381469727,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 11.4 s da 36.6 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («3 cose su marconi, 2 sono vere, 1 è una bugea, 1 via Bartolomeo Cristofuri ricor…»): va detto «quartiere Marconi»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-marconi-2"
+}

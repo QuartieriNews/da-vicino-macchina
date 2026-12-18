@@ -1,0 +1,83 @@
+{
+ "durata_s": 63.47,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": 0.3,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Trieste Salario 1893, una domanda per chi passa da Viale Regina Margerita. Ed ecco a voi il quizzone di Trieste Salario. Gira la ruota, tema di oggi, primati. Nel 1893 la Regina che dà il nome al Viale inaugura un rifugio di montagna che ha ancora oggi un primato, quale? Il più antico d'Italia, il più alto d'Europa o il più grande delle Alpi? Cinque secondi. Il più alto d'Europa è la capanna Regina Margerita sul Monterosa, a più di 4.500 metri. La Regina era presente all'inaugurazione il 18 agosto. Raddoppi nel 1889 a Napoli li dedicarono un piatto. Quale? Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Trieste Salario 1893, una domanda per chi passa da Viale Regina Margerita."
+   },
+   {
+    "da": 7.0,
+    "a": 11.5,
+    "t": "Ed ecco a voi il quizzone di Trieste Salario."
+   },
+   {
+    "da": 11.5,
+    "a": 16.8,
+    "t": "Gira la ruota, tema di oggi, primati."
+   },
+   {
+    "da": 16.8,
+    "a": 24.2,
+    "t": "Nel 1893 la Regina che dà il nome al Viale inaugura un rifugio di montagna che ha ancora"
+   },
+   {
+    "da": 24.2,
+    "a": 26.2,
+    "t": "oggi un primato, quale?"
+   },
+   {
+    "da": 26.2,
+    "a": 32.2,
+    "t": "Il più antico d'Italia, il più alto d'Europa o il più grande delle Alpi?"
+   },
+   {
+    "da": 32.2,
+    "a": 33.2,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 33.2,
+    "a": 46.5,
+    "t": "Il più alto d'Europa è la capanna Regina Margerita sul Monterosa, a più di 4.500 metri."
+   },
+   {
+    "da": 46.5,
+    "a": 50.5,
+    "t": "La Regina era presente all'inaugurazione il 18 agosto."
+   },
+   {
+    "da": 50.5,
+    "a": 56.5,
+    "t": "Raddoppi nel 1889 a Napoli li dedicarono un piatto."
+   },
+   {
+    "da": 56.5,
+    "a": 57.5,
+    "t": "Quale?"
+   },
+   {
+    "da": 57.5,
+    "a": 58.5,
+    "t": "Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 58.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 5.0,
+ "tagli_al_minuto": 5.7,
+ "avvisi": [
+  "picco audio 0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 5.0 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

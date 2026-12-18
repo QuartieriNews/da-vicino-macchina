@@ -1,0 +1,176 @@
+{
+ "durata_s": 50.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "C'er combalazione ostiense, garbatella. Un ragazzo di 14 anni entra in una palestra di box solo per tenersi in forma. Il maestro erroberto chiaccherini e scatta la passione. È Giovanni de Caroli Sromano, classe 1984. La mamma i vivieta di combattere esordisce da tile tante a 18 anni, da professionista 23. Per 20 anni si allena la montagnola, al timbox Roma 11. 9 gennaia 2016, offenborg Germania. Contro il tedesco Vincent Fiegenbud, simbattuto e in casa sua, ci credono in pochi. Vince per capa o tecnico all'undicesima ripresa. È campione del mondo dei super medi WBA. Siamo partiti con un sogno carapoco più grande di un granello di sardia. Siamo tornati a casa con un castello.",
+  "segmenti": [
+   {
+    "da": 0.8,
+    "a": 3.9,
+    "t": "C'er combalazione ostiense, garbatella."
+   },
+   {
+    "da": 3.9,
+    "a": 8.3,
+    "t": "Un ragazzo di 14 anni entra in una palestra di box solo per tenersi in forma."
+   },
+   {
+    "da": 8.3,
+    "a": 11.8,
+    "t": "Il maestro erroberto chiaccherini e scatta la passione."
+   },
+   {
+    "da": 11.8,
+    "a": 15.8,
+    "t": "È Giovanni de Caroli Sromano, classe 1984."
+   },
+   {
+    "da": 15.8,
+    "a": 19.9,
+    "t": "La mamma i vivieta di combattere esordisce da tile tante a 18 anni,"
+   },
+   {
+    "da": 19.9,
+    "a": 21.9,
+    "t": "da professionista 23."
+   },
+   {
+    "da": 21.9,
+    "a": 25.9,
+    "t": "Per 20 anni si allena la montagnola, al timbox Roma 11."
+   },
+   {
+    "da": 25.9,
+    "a": 29.9,
+    "t": "9 gennaia 2016, offenborg Germania."
+   },
+   {
+    "da": 29.9,
+    "a": 34.9,
+    "t": "Contro il tedesco Vincent Fiegenbud, simbattuto e in casa sua, ci credono in pochi."
+   },
+   {
+    "da": 34.9,
+    "a": 37.9,
+    "t": "Vince per capa o tecnico all'undicesima ripresa."
+   },
+   {
+    "da": 37.9,
+    "a": 41.9,
+    "t": "È campione del mondo dei super medi WBA."
+   },
+   {
+    "da": 41.9,
+    "a": 45.9,
+    "t": "Siamo partiti con un sogno carapoco più grande di un granello di sardia."
+   },
+   {
+    "da": 45.9,
+    "a": 47.9,
+    "t": "Siamo tornati a casa con un castello."
+   }
+  ],
+  "fine_voce_s": 47.9,
+  "inizio_voce_s": 0.8
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    30.5,
+    44.70000076293945,
+    43.20000076293945
+   ],
+   [
+    4.0,
+    10.100000381469727,
+    8.399999618530273
+   ],
+   [
+    4.0,
+    20.700000762939453,
+    5.5
+   ],
+   [
+    12.300000190734863,
+    23.799999237060547,
+    29.200000762939453
+   ],
+   [
+    39.5,
+    33.599998474121094,
+    26.600000381469727
+   ],
+   [
+    3.9000000953674316,
+    11.300000190734863,
+    10.0
+   ],
+   [
+    3.9000000953674316,
+    17.799999237060547,
+    8.600000381469727
+   ],
+   [
+    36.400001525878906,
+    41.400001525878906,
+    24.100000381469727
+   ],
+   [
+    3.200000047683716,
+    4.699999809265137,
+    13.5
+   ],
+   [
+    6.699999809265137,
+    4.800000190734863,
+    13.800000190734863
+   ],
+   [
+    4.5,
+    13.199999809265137,
+    9.600000381469727
+   ],
+   [
+    4.0,
+    9.699999809265137,
+    9.0
+   ],
+   [
+    4.0,
+    24.399999618530273,
+    6.699999809265137
+   ],
+   [
+    4.199999809265137,
+    6.900000095367432,
+    7.300000190734863
+   ],
+   [
+    4.099999904632568,
+    25.100000381469727,
+    8.399999618530273
+   ],
+   [
+    6.599999904632568,
+    25.5,
+    6.599999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-giovanni-de-carolis"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-centocelle-02-delitto-sul-lago",
+ "rubrica": "scritto-qui",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B1/b/scritto-qui-centocelle-02-delitto-sul-lago-1080p.mp4",
+ "titolo": "scritto qui centocelle 02 delitto sul lago",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il Lago Ex SNIA/Bullicante è un luogo iconico, vicinissimo e molto sentito dalla comunità locale",
+   "La trama del romanzo poliziesco incuriosisce e sfrutta bene le particolarità del luogo e del protagonista",
+   "L'incipit 'A due passi da Centocelle' allontana un po' il focus invece di radicarlo subito come cuore dell'area coperta"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invece di dire 'A due passi da Centocelle', identifica subito il Lago Ex SNIA con il suo legame territoriale (tra Prenestino e Pigneto, zone coperte a pieno titolo dall'account).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1011,
+   "token_out": 243,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Aggiunto mezzo punto (+0,5) per l'ottima trovata grafica della scheda medica/cartella clinica a 16s che visualizza l'insensibilità del protagonista in modo chiaro e originale.",
+   "Nessun difetto rilevato: aggancio immediato sul quartiere, ritmo curato, immagini reali del lago ex Snia e rivelazione finale nitida."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4868,
+   "token_out": 162,
+   "usd": 0.00426,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:19"
+}

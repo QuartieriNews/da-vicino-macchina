@@ -1,0 +1,65 @@
+{
+ "id": "scritto-qui-torre-angela-05-il-poeta-e-lo-spazzino",
+ "rubrica": "scritto-qui",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-torre-angela-05-il-poeta-e-lo-spazzino-1080p.mp4",
+ "titolo": "scritto qui torre angela 05 il poeta e lo spazzino",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio e il tema del libro sono curiosi e adatti al quartiere.",
+   "Il luogo a Torre Angela resta generico (un magazzino qualunque) senza un punto preciso o riconoscibile per chi ci abita.",
+   "La trama è solo abbozzata e il finale della narrazione risulta un po' confuso prima dello svelamento del titolo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare dove si trova o a cosa si riferisce esattamente questo magazzino a Torre Angela (via, zona riconoscibile o contesto del racconto) per dare una ricompensa geografica a chi ascolta.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere più chiaro l'aneddoto centrale collegando meglio l'episodio del magazzino alla vita del protagonista prima di svelare autore e titolo.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1009,
+   "token_out": 287,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 19 s viene riutilizzata la stessa immagine della metro di Torre Angela già vista all'inizio (-0,5).",
+   "Struttura, ritmo, chiarezza del testo e aggancio con rivelazione finale ben realizzati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 19 s sostituire l'immagine della metro di Torre Angela (già usata a 00 s) con uno scorcio diverso del quartiere o una foto pertinente a un magazzino/deposito.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4691,
+   "token_out": 213,
+   "usd": 0.00432,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:17"
+}

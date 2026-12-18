@@ -1,0 +1,188 @@
+{
+ "durata_s": 55.24,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Apponte Milvio passa la strada di un console morto nella nibbia, contro Annibale. È via Flamina. Ma chi era? Flamina viene da Flamimio. Gaio Flamimio, un politico romano del terzo secolo avanti Cristo, l'uomo del popolo contro il Senato. Nel 220 avanti Cristo, Dacensore, abbia la strada che porta il suo nome. Da Roma, per Ponte Milvio, fino a Rimini. Nel 200 di 17 console, mentre Annibale scende verso Roma, per non far si trattinere dal Senato, partidina scosto verso il suo esercito. Ma all'ago trasmeno, ostacolati dalla nibbia, i romani cadoni in una terribile emboscata e Flamimio muore. Più di 22 secoli dopo, la sua strada passa ancora da Ponte Milvio. E tu? Che ricordo ai diventati?",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 6.1,
+    "t": "Apponte Milvio passa la strada di un console morto nella nibbia, contro Annibale."
+   },
+   {
+    "da": 6.1,
+    "a": 8.1,
+    "t": "È via Flamina."
+   },
+   {
+    "da": 8.1,
+    "a": 9.4,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 9.4,
+    "a": 11.1,
+    "t": "Flamina viene da Flamimio."
+   },
+   {
+    "da": 11.1,
+    "a": 16.1,
+    "t": "Gaio Flamimio, un politico romano del terzo secolo avanti Cristo, l'uomo del popolo"
+   },
+   {
+    "da": 16.1,
+    "a": 17.5,
+    "t": "contro il Senato."
+   },
+   {
+    "da": 17.5,
+    "a": 23.1,
+    "t": "Nel 220 avanti Cristo, Dacensore, abbia la strada che porta il suo nome."
+   },
+   {
+    "da": 23.1,
+    "a": 27.1,
+    "t": "Da Roma, per Ponte Milvio, fino a Rimini."
+   },
+   {
+    "da": 27.1,
+    "a": 33.7,
+    "t": "Nel 200 di 17 console, mentre Annibale scende verso Roma, per non far si trattinere dal Senato,"
+   },
+   {
+    "da": 33.7,
+    "a": 36.0,
+    "t": "partidina scosto verso il suo esercito."
+   },
+   {
+    "da": 36.0,
+    "a": 42.5,
+    "t": "Ma all'ago trasmeno, ostacolati dalla nibbia, i romani cadoni in una terribile emboscata"
+   },
+   {
+    "da": 42.5,
+    "a": 44.5,
+    "t": "e Flamimio muore."
+   },
+   {
+    "da": 44.5,
+    "a": 49.0,
+    "t": "Più di 22 secoli dopo, la sua strada passa ancora da Ponte Milvio."
+   },
+   {
+    "da": 49.0,
+    "a": 50.0,
+    "t": "E tu?"
+   },
+   {
+    "da": 50.0,
+    "a": 51.6,
+    "t": "Che ricordo ai diventati?"
+   }
+  ],
+  "fine_voce_s": 51.6,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 3.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.100000381469727,
+    25.299999237060547,
+    5.599999904632568
+   ],
+   [
+    24.799999237060547,
+    26.100000381469727,
+    5.699999809265137
+   ],
+   [
+    17.5,
+    31.0,
+    17.600000381469727
+   ],
+   [
+    7.300000190734863,
+    28.399999618530273,
+    13.399999618530273
+   ],
+   [
+    25.100000381469727,
+    24.700000762939453,
+    15.5
+   ],
+   [
+    18.0,
+    12.399999618530273,
+    15.800000190734863
+   ],
+   [
+    18.0,
+    16.399999618530273,
+    19.0
+   ],
+   [
+    4.400000095367432,
+    16.100000381469727,
+    15.100000381469727
+   ],
+   [
+    21.700000762939453,
+    33.29999923706055,
+    18.0
+   ],
+   [
+    22.100000381469727,
+    36.900001525878906,
+    16.100000381469727
+   ],
+   [
+    12.5,
+    16.100000381469727,
+    15.399999618530273
+   ],
+   [
+    23.399999618530273,
+    19.799999237060547,
+    16.299999237060547
+   ],
+   [
+    24.0,
+    21.799999237060547,
+    19.799999237060547
+   ],
+   [
+    12.100000381469727,
+    8.0,
+    10.800000190734863
+   ],
+   [
+    12.5,
+    19.200000762939453,
+    7.099999904632568
+   ],
+   [
+    13.199999809265137,
+    25.100000381469727,
+    16.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cassia-2"
+}

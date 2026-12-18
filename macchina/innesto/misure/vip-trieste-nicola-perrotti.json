@@ -1,0 +1,156 @@
+{
+ "durata_s": 55.93,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Corso 3.146 durante la guerra. In questo palazzo abita un medico e alcuni suoi pazienti sono molto particolari. Si chiamano Pietro Nenni e Sandro Pertini. Qui in segreto si rikostruisce il partito socialista e chi entra può sempre dire di venire dal dottore. Il dottore è Nicola Perrotti, si indaco di pelle a 23 anni. In 1926, a Teatro resta seduto durante un inno fascista, unico insieme alla moglie. Lo picchiano e gli fanno bere l'olio di ricino. Ippure perfino la polizia fascista lo descrive generoso con i poveri che cura gratis. Dopo la guerra guida alla sanità pubblica, quasi un ministro, ed è un pioniere dell'apsiconavisi. Le 1932, Freud in persona scrive che promette di diventare un elemento di sicuro valore.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 10.8,
+    "t": "Corso 3.146 durante la guerra. In questo palazzo abita un medico e alcuni suoi pazienti sono molto particolari."
+   },
+   {
+    "da": 10.8,
+    "a": 14.1,
+    "t": "Si chiamano Pietro Nenni e Sandro Pertini."
+   },
+   {
+    "da": 14.1,
+    "a": 20.4,
+    "t": "Qui in segreto si rikostruisce il partito socialista e chi entra può sempre dire di venire dal dottore."
+   },
+   {
+    "da": 20.4,
+    "a": 25.6,
+    "t": "Il dottore è Nicola Perrotti, si indaco di pelle a 23 anni."
+   },
+   {
+    "da": 25.6,
+    "a": 31.9,
+    "t": "In 1926, a Teatro resta seduto durante un inno fascista, unico insieme alla moglie."
+   },
+   {
+    "da": 31.9,
+    "a": 34.9,
+    "t": "Lo picchiano e gli fanno bere l'olio di ricino."
+   },
+   {
+    "da": 34.9,
+    "a": 41.3,
+    "t": "Ippure perfino la polizia fascista lo descrive generoso con i poveri che cura gratis."
+   },
+   {
+    "da": 41.3,
+    "a": 47.2,
+    "t": "Dopo la guerra guida alla sanità pubblica, quasi un ministro, ed è un pioniere dell'apsiconavisi."
+   },
+   {
+    "da": 47.2,
+    "a": 53.6,
+    "t": "Le 1932, Freud in persona scrive che promette di diventare un elemento di sicuro valore."
+   }
+  ],
+  "fine_voce_s": 53.6,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.899999618530273,
+    36.599998474121094,
+    37.29999923706055
+   ],
+   [
+    16.600000381469727,
+    35.0,
+    40.599998474121094
+   ],
+   [
+    26.299999237060547,
+    38.099998474121094,
+    31.200000762939453
+   ],
+   [
+    8.300000190734863,
+    19.5,
+    7.699999809265137
+   ],
+   [
+    8.0,
+    22.299999237060547,
+    9.800000190734863
+   ],
+   [
+    7.900000095367432,
+    22.200000762939453,
+    7.400000095367432
+   ],
+   [
+    23.0,
+    3.299999952316284,
+    25.5
+   ],
+   [
+    6.199999809265137,
+    11.300000190734863,
+    13.600000381469727
+   ],
+   [
+    5.199999809265137,
+    18.399999618530273,
+    9.399999618530273
+   ],
+   [
+    5.099999904632568,
+    18.600000381469727,
+    10.399999618530273
+   ],
+   [
+    7.0,
+    16.799999237060547,
+    12.300000190734863
+   ],
+   [
+    7.0,
+    28.899999618530273,
+    8.800000190734863
+   ],
+   [
+    8.300000190734863,
+    24.299999237060547,
+    13.100000381469727
+   ],
+   [
+    8.100000381469727,
+    24.200000762939453,
+    12.5
+   ],
+   [
+    5.300000190734863,
+    13.100000381469727,
+    10.600000381469727
+   ],
+   [
+    7.400000095367432,
+    28.5,
+    7.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-trieste-nicola-perrotti"
+}

@@ -1,0 +1,163 @@
+{
+ "durata_s": 50.76,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Torrino 1958, solo chi è di zonalo sa. Ed ecco poi il cui zone di Torrino gira la ruota. Tema di oggi parole. 1958, all'euro vicino al Torrino finisce la costruzione di un serbatoio d'acqua con un ristorante in cima. Come lo chiamano tutti? Il fungo, il faro o il bicchiere? Cinque secondi. Il fungo costruito in vista delle olivia di del 60 dall'acqua lago e aggerdini dell'euro. Rado P, a che altezza è il ristorante del fungo? Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.2,
+    "t": "Torrino 1958, solo chi è di zonalo sa."
+   },
+   {
+    "da": 6.2,
+    "a": 10.7,
+    "t": "Ed ecco poi il cui zone di Torrino gira la ruota."
+   },
+   {
+    "da": 12.9,
+    "a": 14.9,
+    "t": "Tema di oggi parole."
+   },
+   {
+    "da": 15.4,
+    "a": 23.4,
+    "t": "1958, all'euro vicino al Torrino finisce la costruzione di un serbatoio d'acqua con un ristorante in cima."
+   },
+   {
+    "da": 23.4,
+    "a": 24.9,
+    "t": "Come lo chiamano tutti?"
+   },
+   {
+    "da": 24.9,
+    "a": 27.9,
+    "t": "Il fungo, il faro o il bicchiere?"
+   },
+   {
+    "da": 27.9,
+    "a": 28.9,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 28.9,
+    "a": 40.7,
+    "t": "Il fungo costruito in vista delle olivia di del 60 dall'acqua lago e aggerdini dell'euro."
+   },
+   {
+    "da": 41.2,
+    "a": 44.7,
+    "t": "Rado P, a che altezza è il ristorante del fungo?"
+   },
+   {
+    "da": 44.7,
+    "a": 46.2,
+    "t": "Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 46.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 7.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    11.899999618530273,
+    23.399999618530273,
+    7.699999809265137
+   ],
+   [
+    12.100000381469727,
+    31.200000762939453,
+    6.0
+   ],
+   [
+    6.900000095367432,
+    31.799999237060547,
+    2.9000000953674316
+   ],
+   [
+    10.5,
+    20.100000381469727,
+    1.100000023841858
+   ],
+   [
+    11.699999809265137,
+    19.0,
+    9.300000190734863
+   ],
+   [
+    31.399999618530273,
+    6.099999904632568,
+    0.800000011920929
+   ],
+   [
+    31.299999237060547,
+    6.099999904632568,
+    0.800000011920929
+   ],
+   [
+    31.399999618530273,
+    6.199999809265137,
+    1.0
+   ],
+   [
+    31.0,
+    18.200000762939453,
+    0.5
+   ],
+   [
+    30.5,
+    18.299999237060547,
+    5.800000190734863
+   ],
+   [
+    30.700000762939453,
+    18.200000762939453,
+    3.200000047683716
+   ],
+   [
+    13.899999618530273,
+    28.0,
+    4.5
+   ],
+   [
+    13.699999809265137,
+    27.899999618530273,
+    5.400000095367432
+   ],
+   [
+    20.899999618530273,
+    22.899999618530273,
+    1.899999976158142
+   ],
+   [
+    20.399999618530273,
+    23.600000381469727,
+    12.300000190734863
+   ],
+   [
+    11.699999809265137,
+    15.899999618530273,
+    8.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Torrino 1958, solo chi è di zonalo sa. Ed ecco poi il cui zone di Torrino gira l…»): va detto «quartiere Torrino»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-torrino-1"
+}

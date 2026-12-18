@@ -1,0 +1,166 @@
+{
+ "durata_s": 44.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Numentana, una sera di nippia, il signor varigitorna a casa piedi e sognia di scappare via, per sempre. Davanti a casa c'è il carretto dell'attagno, varigissale a casitta e da una frusta dal cavallo. Il cavallo fa un salto e parte al galopo. Dietro bidoni e urci dell'atterimbalsano. Barigirriide nel terrore. Il carretto vola sul ponte nomenfin dove arriverà. Questa storia è in un libro, novelle per un anno, di Luigi Pirandello. E tu ammonte sacro. Da che cosa scapperesti?",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 3.4,
+    "t": "Via Numentana, una sera di nippia,"
+   },
+   {
+    "da": 3.4,
+    "a": 10.4,
+    "t": "il signor varigitorna a casa piedi e sognia di scappare via, per sempre."
+   },
+   {
+    "da": 11.4,
+    "a": 14.4,
+    "t": "Davanti a casa c'è il carretto dell'attagno,"
+   },
+   {
+    "da": 14.4,
+    "a": 18.4,
+    "t": "varigissale a casitta e da una frusta dal cavallo."
+   },
+   {
+    "da": 18.4,
+    "a": 21.4,
+    "t": "Il cavallo fa un salto e parte al galopo."
+   },
+   {
+    "da": 21.4,
+    "a": 25.4,
+    "t": "Dietro bidoni e urci dell'atterimbalsano."
+   },
+   {
+    "da": 26.4,
+    "a": 28.4,
+    "t": "Barigirriide nel terrore."
+   },
+   {
+    "da": 28.4,
+    "a": 33.7,
+    "t": "Il carretto vola sul ponte nomenfin dove arriverà."
+   },
+   {
+    "da": 33.7,
+    "a": 38.7,
+    "t": "Questa storia è in un libro, novelle per un anno, di Luigi Pirandello."
+   },
+   {
+    "da": 38.7,
+    "a": 40.7,
+    "t": "E tu ammonte sacro."
+   },
+   {
+    "da": 40.7,
+    "a": 42.7,
+    "t": "Da che cosa scapperesti?"
+   }
+  ],
+  "fine_voce_s": 42.7,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    29.799999237060547,
+    30.0,
+    13.0
+   ],
+   [
+    12.199999809265137,
+    21.0,
+    8.899999618530273
+   ],
+   [
+    8.399999618530273,
+    20.399999618530273,
+    8.600000381469727
+   ],
+   [
+    12.899999618530273,
+    39.099998474121094,
+    11.699999809265137
+   ],
+   [
+    4.5,
+    22.100000381469727,
+    3.5
+   ],
+   [
+    4.400000095367432,
+    15.600000381469727,
+    3.4000000953674316
+   ],
+   [
+    4.099999904632568,
+    19.899999618530273,
+    2.799999952316284
+   ],
+   [
+    4.099999904632568,
+    25.399999618530273,
+    2.9000000953674316
+   ],
+   [
+    3.9000000953674316,
+    22.600000381469727,
+    3.200000047683716
+   ],
+   [
+    3.9000000953674316,
+    15.800000190734863,
+    2.9000000953674316
+   ],
+   [
+    5.900000095367432,
+    18.899999618530273,
+    3.9000000953674316
+   ],
+   [
+    14.699999809265137,
+    26.799999237060547,
+    9.800000190734863
+   ],
+   [
+    25.0,
+    26.600000381469727,
+    5.300000190734863
+   ],
+   [
+    24.700000762939453,
+    20.399999618530273,
+    5.199999809265137
+   ],
+   [
+    18.299999237060547,
+    25.200000762939453,
+    10.699999809265137
+   ],
+   [
+    18.299999237060547,
+    25.299999237060547,
+    10.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-montesacro-04-fuga"
+}

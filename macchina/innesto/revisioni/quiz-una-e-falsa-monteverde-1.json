@@ -1,0 +1,105 @@
+{
+ "id": "quiz-una-e-falsa-monteverde-1",
+ "rubrica": "una-e-falsa",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-una-e-falsa-monteverde-1.mp4",
+ "titolo": "Garibaldi difese il Vascello · Il Gianicolo è uno dei sette colli · Pasolini abitò in via Fonteiana",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sui sette colli di Roma è nozionismo scolastico generico, non un aneddoto legato alla vita del quartiere.",
+   "La smentita non aggiunge alcuna curiosità o fatto sorprendente su Monteverde.",
+   "I fatti veri (Garibaldi al Gianicolo/Vascello e Pasolini a Donna Olimpia/Fonteiana) sono notissimi a chiunque viva in zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci la bugia con un aneddoto locale verosimile (es. l'origine di un toponimo o la storia di Villa Pamphilj o Villa Sciarra) invece di una nozione di scuola elementare sui sette colli.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchisci la smentita finale spiegando un dettaglio poco noto sul quartiere invece di limitarti a dire che è falso.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi dettagli meno scontati alla presenza di Pasolini o alla difesa del Vascello (es. citare Medici o aneddoti di vita vissuta di Pasolini al bar).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1211,
+   "token_out": 371,
+   "usd": 0.0023,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto: metà bassa dello schermo vuota per gran parte del video (da 0s a 25s e nel finale il terzo inferiore è totalmente vuoto).",
+   "Ottimo ritmo, aggancio chiaro nei primi 2 secondi e presenza corretta del «Ci sei cascato?» con invito all'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:00 a 0:25 riposizionare o ingrandire le carte grafiche per riempire meglio la metà inferiore dello schermo ed evitare ampi spazi vuoti.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5447,
+   "token_out": 220,
+   "usd": 0.00491,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:43",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sui sette colli è di cultura generale romana scolastica, non specifica di quartiere.",
+   "Non c'è alcuna ricompensa o spiegazione nella smentita (si dice solo 'non è tra i sette colli').",
+   "I fatti veri (Pasolini a Fonteiana e la Repubblica Romana) sono nozioni arcinote senza dettagli inediti o sorprendenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci la bugia sui sette colli con una diceria verosimile e locale, ad esempio legata a Villa Pamphilj o Donna Olimpia Pamphilj.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi dettagli sorprendenti alla spiegazione dei fatti veri (es. cosa scrisse Pasolini mentre viveva lì o l'aneddoto sui 'Ragazzi di vita' ambientato nei grattacieli di Donna Olimpia).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Al Vascello la difesa eroica fu guidata da Giacomo Medici con i suoi volontari, mentre Garibaldi coordinava la difesa generale dal Gianicolo (San Pietro in Montorio/Villa Spada)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1114,
+   "token_out": 352,
+   "usd": 0.00216,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

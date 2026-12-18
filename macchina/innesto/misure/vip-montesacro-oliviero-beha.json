@@ -1,0 +1,161 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Vi ricordate Radio Zorro? La inventato un ragazzo del vice-horazio a Montesacro, natua affirense nel 1949, da ragazzo corre in 1500 metri in 3 minuti e 55, e o Liviero Bea. Si laurea in storia medievale, poi parte per Madrid e dallì scrive per tutto sport. Da 1976 è inviato di repubblica, sport e società. Nel 1987 debutta in tv con Andrea Barbato, un vattensiero. Nel 1991 inventa un terno all'otto, il primo programma che fa incontrare domanda e oferta di lavoro. Il 2.2.600 persone trovano un impiego. Poi Radio Zorro, sul Radio 1, o il 300.000 richieste di intervento. Nel 2009 è tra i fondatori del fatto quotidiano, nuore nel 2017. Montesacro era il suo quartiere.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 5.9,
+    "t": "Vi ricordate Radio Zorro? La inventato un ragazzo del vice-horazio a Montesacro,"
+   },
+   {
+    "da": 5.9,
+    "a": 14.4,
+    "t": "natua affirense nel 1949, da ragazzo corre in 1500 metri in 3 minuti e 55, e o Liviero"
+   },
+   {
+    "da": 14.4,
+    "a": 20.4,
+    "t": "Bea. Si laurea in storia medievale, poi parte per Madrid e dallì scrive per tutto sport."
+   },
+   {
+    "da": 20.4,
+    "a": 25.4,
+    "t": "Da 1976 è inviato di repubblica, sport e società."
+   },
+   {
+    "da": 25.4,
+    "a": 30.4,
+    "t": "Nel 1987 debutta in tv con Andrea Barbato, un vattensiero."
+   },
+   {
+    "da": 30.4,
+    "a": 37.4,
+    "t": "Nel 1991 inventa un terno all'otto, il primo programma che fa incontrare domanda e oferta di lavoro."
+   },
+   {
+    "da": 37.4,
+    "a": 41.4,
+    "t": "Il 2.2.600 persone trovano un impiego."
+   },
+   {
+    "da": 41.4,
+    "a": 46.4,
+    "t": "Poi Radio Zorro, sul Radio 1, o il 300.000 richieste di intervento."
+   },
+   {
+    "da": 46.4,
+    "a": 52.4,
+    "t": "Nel 2009 è tra i fondatori del fatto quotidiano, nuore nel 2017."
+   },
+   {
+    "da": 52.4,
+    "a": 54.4,
+    "t": "Montesacro era il suo quartiere."
+   }
+  ],
+  "fine_voce_s": 54.4,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    35.29999923706055,
+    29.200000762939453,
+    17.100000381469727
+   ],
+   [
+    35.900001525878906,
+    25.5,
+    20.899999618530273
+   ],
+   [
+    36.099998474121094,
+    27.0,
+    19.299999237060547
+   ],
+   [
+    7.599999904632568,
+    21.600000381469727,
+    29.299999237060547
+   ],
+   [
+    19.399999618530273,
+    13.899999618530273,
+    7.599999904632568
+   ],
+   [
+    4.699999809265137,
+    32.5,
+    6.199999809265137
+   ],
+   [
+    4.0,
+    13.800000190734863,
+    9.300000190734863
+   ],
+   [
+    4.699999809265137,
+    7.599999904632568,
+    9.0
+   ],
+   [
+    4.699999809265137,
+    21.0,
+    12.300000190734863
+   ],
+   [
+    4.0,
+    15.0,
+    11.0
+   ],
+   [
+    4.099999904632568,
+    15.0,
+    10.199999809265137
+   ],
+   [
+    5.199999809265137,
+    21.799999237060547,
+    8.399999618530273
+   ],
+   [
+    3.9000000953674316,
+    11.0,
+    9.699999809265137
+   ],
+   [
+    4.099999904632568,
+    15.800000190734863,
+    9.100000381469727
+   ],
+   [
+    4.900000095367432,
+    15.0,
+    27.799999237060547
+   ],
+   [
+    8.300000190734863,
+    27.700000762939453,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-montesacro-oliviero-beha"
+}

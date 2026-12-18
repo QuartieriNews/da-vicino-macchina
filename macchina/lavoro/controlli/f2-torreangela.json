@@ -1,0 +1,68 @@
+{
+ "durata_s": 52.67,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": 1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tre cose su Torre Angela. Due sono vere. Una è una bugia. Uno, la via prenestina prende il nome da Preneste, l'antico nome di Tivoli. Due, Torbela Monaca non prende il nome da una suora. La Torre era di un certo Pietro Monaca. Tre, a Torre Moura, qui vicino, le strade portano nomi di Uccelli. Quale falscia? Quattro secondi. Falso, Preneste e Palestrina. E all'inizio la strada si chiamava via Gabbina. Portava la città di Gabbi. Due, vero, tre, vero. Ci si è cascato? Scrivi uno, due o tre. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.7,
+    "t": "Tre cose su Torre Angela. Due sono vere. Una è una bugia."
+   },
+   {
+    "da": 5.7,
+    "a": 11.4,
+    "t": "Uno, la via prenestina prende il nome da Preneste, l'antico nome di Tivoli."
+   },
+   {
+    "da": 11.4,
+    "a": 18.2,
+    "t": "Due, Torbela Monaca non prende il nome da una suora. La Torre era di un certo Pietro"
+   },
+   {
+    "da": 18.2,
+    "a": 19.2,
+    "t": "Monaca."
+   },
+   {
+    "da": 19.2,
+    "a": 24.1,
+    "t": "Tre, a Torre Moura, qui vicino, le strade portano nomi di Uccelli."
+   },
+   {
+    "da": 24.6,
+    "a": 26.9,
+    "t": "Quale falscia? Quattro secondi."
+   },
+   {
+    "da": 26.9,
+    "a": 37.8,
+    "t": "Falso, Preneste e Palestrina. E all'inizio la strada si chiamava via Gabbina."
+   },
+   {
+    "da": 37.8,
+    "a": 42.5,
+    "t": "Portava la città di Gabbi. Due, vero, tre, vero."
+   },
+   {
+    "da": 42.5,
+    "a": 48.7,
+    "t": "Ci si è cascato? Scrivi uno, due o tre. Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 48.7,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.4,
+ "avvisi": [
+  "picco audio 1.2 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

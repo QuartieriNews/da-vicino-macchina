@@ -1,0 +1,72 @@
+{
+ "id": "quiz-una-e-falsa-aurelio-1",
+ "rubrica": "una-e-falsa",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-una-e-falsa-aurelio-1.mp4",
+ "titolo": "Villa Carpegna, di un cardinale · L'Aurelia arrivava a Napoli · Gregorio VII, il papa di Canossa",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia è troppo facile: qualsiasi romano sa che la via Aurelia va a nord verso la Toscana e non a Napoli.",
+   "Il fatto su Gregorio VII e Canossa è pura storia generale da scuola media, non insegna nulla di specifico sul quartiere.",
+   "L'unico aneddoto locale è Villa Carpegna, ma è ridotto a una data e a un dato anagrafico poco memorabile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia dell'Aurelia a Napoli con una credibile e radicata nel quartiere (ad esempio sulla vecchia ferrovia di Valle Aurelia o sulle fornaci).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire il fatto generico su Papa Gregorio VII con una curiosità reale sul quartiere (la nascita del borgo delle fornaci, il viadotto o Villa Veschi).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1110,
+   "token_out": 302,
+   "usd": 0.00197,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per la violazione della regola del nome all'apertura («Aurelio» anziché «quartiere Aurelio» a 0-2 s).",
+   "La grafica delle carte, i timbri e la dinamica del gioco sono chiari e ben ritmati.",
+   "La struttura complessiva rispetta tempi, call to action e animazioni della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 nella scritta e nella voce correggere 'Conosci davvero Aurelio?' in 'Conosci davvero il quartiere Aurelio?' come previsto dalla regola dei nomi per questo account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5348,
+   "token_out": 236,
+   "usd": 0.0049,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Conosci davvero aurelio? Una di queste tre è falsa. Uno, via la carpegna prende …»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Conosci davvero aurelio? Una di queste tre è falsa. Uno, via la carpegna prende …»): va detto «quartiere Aurelio»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:38"
+}

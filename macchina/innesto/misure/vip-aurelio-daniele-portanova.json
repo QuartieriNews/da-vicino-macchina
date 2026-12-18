@@ -1,0 +1,161 @@
+{
+ "durata_s": 53.67,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.3,
+ "picco_dbfs": -2.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il mio sogno da quando sono unato ad oggi è stato sempre lo stesso vestire la maglia della squadra per cui tivo la Lazio. Da nale portanova classe 1970-88 quella maglia non la ma intossata ma in serie A c'è arrivato partendo da Monte Spaccato ma cinque anni gioca già nella squadra della burgada fuò il casalotti le giovani di la Roma e il la gavetta tra messina e Napoli. Nel 2004 il Siena esordio in serie A cinque stagioni e 158 presenze poi vologna il Genoa dove diventa capitano quando segna la Lazio trattiene le suttanza. Nel 2012 arriva il momento più turo una squalifica per omessa denuncia nell'inchiesta sul calcio scommesse e ha fatto tanto male di rà chiude tornando a Siena dalla serie D promozione escudetto dei dilettanti con una doppietta infinale e alla Lazio dice ci sarebbe andato gratis addirittura ci pagherai sopra io.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 6.4,
+    "t": "Il mio sogno da quando sono unato ad oggi è stato sempre lo stesso vestire la maglia della"
+   },
+   {
+    "da": 6.4,
+    "a": 12.8,
+    "t": "squadra per cui tivo la Lazio. Da nale portanova classe 1970-88 quella maglia non la ma"
+   },
+   {
+    "da": 12.8,
+    "a": 18.0,
+    "t": "intossata ma in serie A c'è arrivato partendo da Monte Spaccato ma cinque anni gioca già nella"
+   },
+   {
+    "da": 18.0,
+    "a": 23.0,
+    "t": "squadra della burgada fuò il casalotti le giovani di la Roma e il la gavetta tra messina e Napoli."
+   },
+   {
+    "da": 23.0,
+    "a": 30.2,
+    "t": "Nel 2004 il Siena esordio in serie A cinque stagioni e 158 presenze poi vologna il Genoa dove"
+   },
+   {
+    "da": 30.2,
+    "a": 35.2,
+    "t": "diventa capitano quando segna la Lazio trattiene le suttanza. Nel 2012 arriva il momento"
+   },
+   {
+    "da": 35.2,
+    "a": 39.6,
+    "t": "più turo una squalifica per omessa denuncia nell'inchiesta sul calcio scommesse e ha fatto"
+   },
+   {
+    "da": 39.6,
+    "a": 44.7,
+    "t": "tanto male di rà chiude tornando a Siena dalla serie D promozione escudetto dei"
+   },
+   {
+    "da": 44.7,
+    "a": 49.9,
+    "t": "dilettanti con una doppietta infinale e alla Lazio dice ci sarebbe andato gratis addirittura"
+   },
+   {
+    "da": 49.9,
+    "a": 51.0,
+    "t": "ci pagherai sopra io."
+   }
+  ],
+  "fine_voce_s": 51.0,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.5,
+    6.300000190734863,
+    7.0
+   ],
+   [
+    3.700000047683716,
+    23.299999237060547,
+    7.300000190734863
+   ],
+   [
+    6.099999904632568,
+    20.600000381469727,
+    5.400000095367432
+   ],
+   [
+    27.600000381469727,
+    17.100000381469727,
+    34.29999923706055
+   ],
+   [
+    11.199999809265137,
+    16.399999618530273,
+    35.79999923706055
+   ],
+   [
+    43.900001525878906,
+    36.599998474121094,
+    30.799999237060547
+   ],
+   [
+    7.5,
+    7.800000190734863,
+    10.899999618530273
+   ],
+   [
+    8.100000381469727,
+    8.5,
+    10.800000190734863
+   ],
+   [
+    6.0,
+    20.5,
+    8.399999618530273
+   ],
+   [
+    4.699999809265137,
+    14.699999809265137,
+    8.100000381469727
+   ],
+   [
+    4.900000095367432,
+    9.100000381469727,
+    9.600000381469727
+   ],
+   [
+    5.0,
+    27.200000762939453,
+    11.600000381469727
+   ],
+   [
+    8.399999618530273,
+    20.0,
+    31.399999618530273
+   ],
+   [
+    10.5,
+    22.5,
+    9.100000381469727
+   ],
+   [
+    11.300000190734863,
+    32.900001525878906,
+    9.300000190734863
+   ],
+   [
+    17.0,
+    23.700000762939453,
+    10.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-aurelio-daniele-portanova"
+}

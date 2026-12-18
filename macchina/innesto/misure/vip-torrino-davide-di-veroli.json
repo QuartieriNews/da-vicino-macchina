@@ -1,0 +1,158 @@
+{
+ "durata_s": 58.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Mostacciano. Qui cresce Davide di Veroli, giocando a calcio dietro casa, il suo idolo resta Francesco Totti. Ma dai cinque ai ventanni studi a Danza Classica, anche Alice Eocoreutico. A sette anni, seguendo la sorella, prende anche la spada. La Danza racconta gli ha dato equilibrio e percezione del corpo, pur tirando di spada cerco di metterci la plomb da ballerino. Nel 2018, a Bueno Cyrus, è il porta bandiera Zurro alle Olympia di Giovaniri e Vince Loro. Nel 2023, la stagione perfetta. Campione europeu, Argento Mundiale a Milano e con la squadra oro davanti al pubblico di casa. Poi la coppa del mondo, che all'Italia della spada mancava da 12 anni. Il fratello da mia, in tanto, è campione del mondo anterventivi fiorito.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.5,
+    "t": "Mostacciano. Qui cresce Davide di Veroli, giocando a calcio dietro casa, il suo idolo"
+   },
+   {
+    "da": 6.5,
+    "a": 11.9,
+    "t": "resta Francesco Totti. Ma dai cinque ai ventanni studi a Danza Classica, anche"
+   },
+   {
+    "da": 11.9,
+    "a": 17.6,
+    "t": "Alice Eocoreutico. A sette anni, seguendo la sorella, prende anche la spada. La"
+   },
+   {
+    "da": 17.6,
+    "a": 22.9,
+    "t": "Danza racconta gli ha dato equilibrio e percezione del corpo, pur tirando di spada"
+   },
+   {
+    "da": 22.9,
+    "a": 28.9,
+    "t": "cerco di metterci la plomb da ballerino. Nel 2018, a Bueno Cyrus, è il porta"
+   },
+   {
+    "da": 28.9,
+    "a": 34.5,
+    "t": "bandiera Zurro alle Olympia di Giovaniri e Vince Loro. Nel 2023, la stagione"
+   },
+   {
+    "da": 34.5,
+    "a": 40.3,
+    "t": "perfetta. Campione europeu, Argento Mundiale a Milano e con la squadra oro davanti al"
+   },
+   {
+    "da": 40.3,
+    "a": 44.6,
+    "t": "pubblico di casa. Poi la coppa del mondo, che all'Italia della spada mancava da"
+   },
+   {
+    "da": 44.6,
+    "a": 50.0,
+    "t": "12 anni. Il fratello da mia, in tanto, è campione del mondo anterventivi fiorito."
+   }
+  ],
+  "fine_voce_s": 50.0,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 8.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.799999237060547,
+    37.29999923706055,
+    28.799999237060547
+   ],
+   [
+    19.299999237060547,
+    11.800000190734863,
+    7.800000190734863
+   ],
+   [
+    3.799999952316284,
+    13.800000190734863,
+    8.100000381469727
+   ],
+   [
+    3.799999952316284,
+    21.200000762939453,
+    6.300000190734863
+   ],
+   [
+    5.199999809265137,
+    15.800000190734863,
+    14.300000190734863
+   ],
+   [
+    4.199999809265137,
+    40.0,
+    9.899999618530273
+   ],
+   [
+    3.700000047683716,
+    14.699999809265137,
+    9.899999618530273
+   ],
+   [
+    4.300000190734863,
+    17.799999237060547,
+    7.599999904632568
+   ],
+   [
+    4.400000095367432,
+    28.700000762939453,
+    8.600000381469727
+   ],
+   [
+    7.800000190734863,
+    2.700000047683716,
+    9.100000381469727
+   ],
+   [
+    7.800000190734863,
+    19.100000381469727,
+    8.600000381469727
+   ],
+   [
+    9.5,
+    7.099999904632568,
+    16.5
+   ],
+   [
+    6.0,
+    16.299999237060547,
+    11.600000381469727
+   ],
+   [
+    3.700000047683716,
+    20.600000381469727,
+    5.099999904632568
+   ],
+   [
+    20.600000381469727,
+    32.29999923706055,
+    32.70000076293945
+   ],
+   [
+    8.0,
+    23.0,
+    8.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 8.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-torrino-davide-di-veroli"
+}

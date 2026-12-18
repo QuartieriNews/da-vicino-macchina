@@ -1,0 +1,72 @@
+{
+ "id": "vip-centocelle-tazio-secchiaroli",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-tazio-secchiaroli.mp4",
+ "titolo": "vip centocelle tazio secchiaroli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio e il legame storico con la nascita del termine 'paparazzo' sono affascinanti e forti.",
+   "Manca del tutto un riferimento locale preciso a Centocelle: non c'è una via, una piazza o un luogo specifico della sua infanzia.",
+   "Manca completamente la domanda finale per stimolare i commenti del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi il luogo esatto di Centocelle in cui viveva o scattava le prime foto (via o zona precisa).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserisci una call to action o domanda finale che inviti chi vive a Centocelle a commentare.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1080,
+   "token_out": 259,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Tolsi 1 punto per cartelli di solo testo troppo frequenti ed estesi al posto di mostrare immagini storiche o luoghi.",
+   "Tolto mezzo punto per chiusura senza domanda finale né invito all'interazione a 49 s (il racconto finisce bruscamente senza ingaggio).",
+   "Totale: 8 - 1 - 0.5 = 6.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "da 03 s a 11 s e da 22 s a 30 s sostituire le schermate di solo testo su sfondo vuoto con foto d'epoca, documenti o immagini di Centocelle e del fotogiornalismo",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 49 s aggiungere una domanda finale scritta e parlata (es. 'Conoscevi la storia del paparazzo di Centocelle?') per stimolare i commenti prima della schermata di chiusura",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5756,
+   "token_out": 325,
+   "usd": 0.00554,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:24"
+}

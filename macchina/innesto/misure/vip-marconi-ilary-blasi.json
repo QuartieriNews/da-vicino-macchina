@@ -1,0 +1,186 @@
+{
+ "durata_s": 57.49,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Portuensse, una zona racconta popularissima. Qui nasce nel 1981, il riblasi. Nel 1984, a tre anni, compare con la famiglia in uno spot dell'olio, accanto a Mariangela Melato. E' il primo di tanti, giocato in biscotti, panettoni. A cinque anni, debuta al cinema e a 17 partecipà a Miss Italia. Il 10 settembre 2001 arriva la televisione vera. È una delle letterine di passaparola. Poi, che tempo che facca un fabbio fazio, festival di sarremo del 2006, e per anni le iene sul taglia 1. Dal 2016, conduce le prime tre edizioni del grande fratello VIP. Poi, dal 2021, l'isola dei famosi. Nel 2026, torna al grande fratello VIP. E in autunno viene annunciata alla vida di OK il prezzo è giusto. Voi, vi ricordate di lei al Portuensse.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.6,
+    "t": "Portuensse, una zona racconta popularissima."
+   },
+   {
+    "da": 4.6,
+    "a": 8.5,
+    "t": "Qui nasce nel 1981, il riblasi."
+   },
+   {
+    "da": 8.5,
+    "a": 15.0,
+    "t": "Nel 1984, a tre anni, compare con la famiglia in uno spot dell'olio, accanto a Mariangela"
+   },
+   {
+    "da": 15.0,
+    "a": 16.0,
+    "t": "Melato."
+   },
+   {
+    "da": 16.0,
+    "a": 19.5,
+    "t": "E' il primo di tanti, giocato in biscotti, panettoni."
+   },
+   {
+    "da": 19.5,
+    "a": 24.5,
+    "t": "A cinque anni, debuta al cinema e a 17 partecipà a Miss Italia."
+   },
+   {
+    "da": 24.5,
+    "a": 28.3,
+    "t": "Il 10 settembre 2001 arriva la televisione vera."
+   },
+   {
+    "da": 28.3,
+    "a": 30.9,
+    "t": "È una delle letterine di passaparola."
+   },
+   {
+    "da": 30.9,
+    "a": 36.1,
+    "t": "Poi, che tempo che facca un fabbio fazio, festival di sarremo del 2006, e per anni le"
+   },
+   {
+    "da": 36.1,
+    "a": 38.1,
+    "t": "iene sul taglia 1."
+   },
+   {
+    "da": 38.1,
+    "a": 42.2,
+    "t": "Dal 2016, conduce le prime tre edizioni del grande fratello VIP."
+   },
+   {
+    "da": 42.2,
+    "a": 45.0,
+    "t": "Poi, dal 2021, l'isola dei famosi."
+   },
+   {
+    "da": 45.0,
+    "a": 48.1,
+    "t": "Nel 2026, torna al grande fratello VIP."
+   },
+   {
+    "da": 48.1,
+    "a": 52.4,
+    "t": "E in autunno viene annunciata alla vida di OK il prezzo è giusto."
+   },
+   {
+    "da": 52.4,
+    "a": 54.9,
+    "t": "Voi, vi ricordate di lei al Portuensse."
+   }
+  ],
+  "fine_voce_s": 54.9,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    41.79999923706055,
+    23.700000762939453,
+    35.400001525878906
+   ],
+   [
+    37.29999923706055,
+    26.600000381469727,
+    22.299999237060547
+   ],
+   [
+    36.0,
+    18.799999237060547,
+    19.0
+   ],
+   [
+    8.699999809265137,
+    27.899999618530273,
+    6.800000190734863
+   ],
+   [
+    5.400000095367432,
+    12.0,
+    6.5
+   ],
+   [
+    5.599999904632568,
+    26.299999237060547,
+    2.9000000953674316
+   ],
+   [
+    4.300000190734863,
+    23.299999237060547,
+    5.699999809265137
+   ],
+   [
+    8.800000190734863,
+    24.100000381469727,
+    14.899999618530273
+   ],
+   [
+    8.899999618530273,
+    24.100000381469727,
+    14.600000381469727
+   ],
+   [
+    4.900000095367432,
+    16.600000381469727,
+    7.0
+   ],
+   [
+    4.699999809265137,
+    24.200000762939453,
+    10.199999809265137
+   ],
+   [
+    5.400000095367432,
+    14.600000381469727,
+    2.799999952316284
+   ],
+   [
+    5.599999904632568,
+    25.700000762939453,
+    10.100000381469727
+   ],
+   [
+    5.5,
+    10.0,
+    10.300000190734863
+   ],
+   [
+    5.599999904632568,
+    20.600000381469727,
+    9.899999618530273
+   ],
+   [
+    14.100000381469727,
+    23.899999618530273,
+    8.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-marconi-ilary-blasi"
+}

@@ -1,0 +1,141 @@
+{
+ "durata_s": 45.0,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ponte Milvio, 1885. Francesco è un giovane deputato, arrivato a Roma dalla basilicata. Aspetta Donna Angelica sotto il Ponte da due ore. Passaggi ad avanti all'osteria arriva in via di tordi quinto, torna indietro. Non vede i salici nei mandorli in fiore. Lei lascia la carrozza prima del Ponte e attraversa a piedi. Arriva sempre in ritardo e non si scusa mai, allui basta vederla. Findove la aspettera. Questa storia è in un libro, la conquista di Roma, di Matilde Serrao. E tu, a Ponte Milvio, quanto gli ha aspettato qualcuno.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 8.9,
+    "t": "Ponte Milvio, 1885. Francesco è un giovane deputato, arrivato a Roma dalla basilicata. Aspetta"
+   },
+   {
+    "da": 8.9,
+    "a": 15.5,
+    "t": "Donna Angelica sotto il Ponte da due ore. Passaggi ad avanti all'osteria arriva in via di"
+   },
+   {
+    "da": 15.5,
+    "a": 23.2,
+    "t": "tordi quinto, torna indietro. Non vede i salici nei mandorli in fiore. Lei lascia la carrozza"
+   },
+   {
+    "da": 23.2,
+    "a": 30.1,
+    "t": "prima del Ponte e attraversa a piedi. Arriva sempre in ritardo e non si scusa mai, allui"
+   },
+   {
+    "da": 30.1,
+    "a": 37.8,
+    "t": "basta vederla. Findove la aspettera. Questa storia è in un libro, la conquista di Roma,"
+   },
+   {
+    "da": 37.8,
+    "a": 42.3,
+    "t": "di Matilde Serrao. E tu, a Ponte Milvio, quanto gli ha aspettato qualcuno."
+   }
+  ],
+  "fine_voce_s": 42.3,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.600000381469727,
+    28.700000762939453,
+    12.600000381469727
+   ],
+   [
+    38.29999923706055,
+    46.099998474121094,
+    26.100000381469727
+   ],
+   [
+    40.29999923706055,
+    49.400001525878906,
+    25.799999237060547
+   ],
+   [
+    4.900000095367432,
+    25.299999237060547,
+    18.600000381469727
+   ],
+   [
+    19.100000381469727,
+    30.799999237060547,
+    17.399999618530273
+   ],
+   [
+    22.799999237060547,
+    36.599998474121094,
+    20.399999618530273
+   ],
+   [
+    16.899999618530273,
+    53.79999923706055,
+    21.399999618530273
+   ],
+   [
+    19.399999618530273,
+    63.5,
+    22.100000381469727
+   ],
+   [
+    16.600000381469727,
+    52.099998474121094,
+    38.5
+   ],
+   [
+    57.79999923706055,
+    58.5,
+    59.0
+   ],
+   [
+    53.599998474121094,
+    58.599998474121094,
+    52.79999923706055
+   ],
+   [
+    5.0,
+    17.899999618530273,
+    16.799999237060547
+   ],
+   [
+    4.599999904632568,
+    27.0,
+    16.299999237060547
+   ],
+   [
+    4.699999809265137,
+    22.399999618530273,
+    15.699999809265137
+   ],
+   [
+    18.700000762939453,
+    25.799999237060547,
+    10.800000190734863
+   ],
+   [
+    18.700000762939453,
+    25.899999618530273,
+    10.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cassia-05-la-conquista-di-roma"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "vip-aurelio-emanuele-stablum",
+ "rubrica": "vip-del-quartiere",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/aurelio/vip-aurelio-emanuele-stablum.mp4",
+ "titolo": "vip aurelio emanuele stablum",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La storia di Emanuele Stablum all'IDI (via dei Monti di Creta) è potente, toccante e legatissima al territorio.",
+   "Il personaggio ci lavorava come medico religioso (regola della rubrica: chi ci ha solo lavorato/studiato non basta, anche se qui era una comunità religiosa in cui verosimilmente viveva).",
+   "Manca del tutto la domanda finale che invita chi guarda a rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere alla fine una domanda che inviti all'interazione (es. 'Conoscevi questa storia incredibile legata all'IDI di via dei Monti di Creta?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specificare chiaramente che Padre Stablum viveva proprio nella comunità religiosa annessa all'ospedale, per chiarire il criterio del 'vissuto lì'",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La data citata all'inizio (6.8.1943 o simile nella trascrizione): il rastrellamento del ghetto di Roma avvenne il 16 ottobre 1943, e l'occupazione nazista iniziò dopo l'8 settembre 1943.",
+   "Il numero dei salvati: dice 'un centinaio tra cui 152 ebrei' (la cifra di 152 è superiore a 'un centinaio', va chiarito il conteggio complessivo)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1087,
+   "token_out": 425,
+   "usd": 0.00241,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Difetto GRAVE (-1): nei primi 2 secondi non viene nominato il quartiere né a voce né con testo esplicito («quartiere Aurelio»), solo al secondo 6 si cita via dei Monti di Creta.",
+   "Difetto GRAVE (-1): a 29-35 s e 43-50 s si susseguono troppi cartelli grafici/testuali animati invece di mostrare immagini dei luoghi o documenti storici.",
+   "Manca del tutto la chiusura con una domanda finale (difetto lieve, ma la struttura termina secca sul riconoscimento)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s inserire subito a voce e a schermo «quartiere Aurelio» per rispettare la regola di apertura",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 29 s e a 43 s sostituire le schermate di solo testo con foto dell'ospedale o documenti d'epoca",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "a 50 s aggiungere la domanda finale detta e scritta prima della sigla di chiusura",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5936,
+   "token_out": 344,
+   "usd": 0.00574,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La data citata all'inizio (6.8.1943 o simile nella trascrizione): il rastrellamento del ghetto di Roma avvenne il 16 ottobre 1943, e l'occupazione nazista iniziò dopo l'8 settembre 1943.",
+  "fatto da verificare: Il numero dei salvati: dice 'un centinaio tra cui 152 ebrei' (la cifra di 152 è superiore a 'un centinaio', va chiarito il conteggio complessivo)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "fatto da verificare: La data citata all'inizio (6.8.1943 o simile nella trascrizione): il rastrellamento del ghetto di Roma avvenne il 16 ottobre 1943, e l'occupazione nazista iniziò dopo l'8 settembre 1943.",
+  "fatto da verificare: Il numero dei salvati: dice 'un centinaio tra cui 152 ebrei' (la cifra di 152 è superiore a 'un centinaio', va chiarito il conteggio complessivo)."
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:18"
+}

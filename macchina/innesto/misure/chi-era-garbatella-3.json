@@ -1,0 +1,176 @@
+{
+ "durata_s": 69.84,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Tra la garbatella e sampaolo c'è la via di un santo di cui nessuno conosce il nome. È via di Santa da Uttto, una leggenda del settimo secolo racconta che mentre il prete felice viene ucciso, uno sconosciuto esce dalla folla e chiede di morire con lui. Di quel uomo nessuno sai il nome, lo chiamano ad A Uttto, dall'attino Ad A Uttus, l'aggiunto. Ma un carme più antico di Papa Damasso, dice che erano fratelli e preti tutti e due. Lì seppelliscono insieme, qui di Cino, nelle cata combo di Comodilla, che prendono il nome da una donna che forse donò il terreno. Nella cripta dei due santi, qualcuno graffia su loro un appesso per i prete. Non dicere un'e seconda abbocce. Non dire le prieri segrete ad alta voce. È una delle più antiche scritte involgare che conosciamo, l'antenato del italiano. L'ingresso delle cata-cube è nel parco di Comodilla, alla garbatella. E tu, ci sei mai stato.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.8,
+    "t": "Tra la garbatella e sampaolo c'è la via di un santo di cui nessuno conosce il nome."
+   },
+   {
+    "da": 5.8,
+    "a": 14.6,
+    "t": "È via di Santa da Uttto, una leggenda del settimo secolo racconta che mentre il prete felice viene ucciso,"
+   },
+   {
+    "da": 14.6,
+    "a": 19.0,
+    "t": "uno sconosciuto esce dalla folla e chiede di morire con lui."
+   },
+   {
+    "da": 19.0,
+    "a": 26.8,
+    "t": "Di quel uomo nessuno sai il nome, lo chiamano ad A Uttto, dall'attino Ad A Uttus, l'aggiunto."
+   },
+   {
+    "da": 27.2,
+    "a": 33.4,
+    "t": "Ma un carme più antico di Papa Damasso, dice che erano fratelli e preti tutti e due."
+   },
+   {
+    "da": 33.4,
+    "a": 38.2,
+    "t": "Lì seppelliscono insieme, qui di Cino, nelle cata combo di Comodilla,"
+   },
+   {
+    "da": 38.2,
+    "a": 41.8,
+    "t": "che prendono il nome da una donna che forse donò il terreno."
+   },
+   {
+    "da": 41.8,
+    "a": 47.4,
+    "t": "Nella cripta dei due santi, qualcuno graffia su loro un appesso per i prete."
+   },
+   {
+    "da": 47.4,
+    "a": 51.0,
+    "t": "Non dicere un'e seconda abbocce."
+   },
+   {
+    "da": 51.0,
+    "a": 54.2,
+    "t": "Non dire le prieri segrete ad alta voce."
+   },
+   {
+    "da": 54.2,
+    "a": 59.2,
+    "t": "È una delle più antiche scritte involgare che conosciamo, l'antenato del italiano."
+   },
+   {
+    "da": 59.2,
+    "a": 64.2,
+    "t": "L'ingresso delle cata-cube è nel parco di Comodilla, alla garbatella."
+   },
+   {
+    "da": 64.2,
+    "a": 67.2,
+    "t": "E tu, ci sei mai stato."
+   }
+  ],
+  "fine_voce_s": 67.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.5,
+    24.200000762939453,
+    7.099999904632568
+   ],
+   [
+    19.0,
+    26.200000762939453,
+    11.0
+   ],
+   [
+    22.700000762939453,
+    23.200000762939453,
+    20.700000762939453
+   ],
+   [
+    11.0,
+    18.600000381469727,
+    13.0
+   ],
+   [
+    13.800000190734863,
+    11.5,
+    10.5
+   ],
+   [
+    13.699999809265137,
+    13.0,
+    18.399999618530273
+   ],
+   [
+    20.899999618530273,
+    22.799999237060547,
+    17.100000381469727
+   ],
+   [
+    11.399999618530273,
+    18.399999618530273,
+    16.600000381469727
+   ],
+   [
+    12.0,
+    19.0,
+    17.299999237060547
+   ],
+   [
+    12.100000381469727,
+    24.700000762939453,
+    17.600000381469727
+   ],
+   [
+    13.600000381469727,
+    21.100000381469727,
+    20.700000762939453
+   ],
+   [
+    18.299999237060547,
+    22.399999618530273,
+    16.5
+   ],
+   [
+    17.799999237060547,
+    25.100000381469727,
+    13.800000190734863
+   ],
+   [
+    19.5,
+    24.399999618530273,
+    16.899999618530273
+   ],
+   [
+    13.600000381469727,
+    19.899999618530273,
+    16.299999237060547
+   ],
+   [
+    15.5,
+    27.700000762939453,
+    15.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-garbatella-3"
+}

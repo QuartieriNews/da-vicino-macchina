@@ -1,0 +1,71 @@
+{
+ "id": "scritto-qui-monteverde-01-ragazzi-di-vita",
+ "rubrica": "scritto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B3/b/scritto-qui-monteverde-01-ragazzi-di-vita-1080p.mp4",
+ "titolo": "scritto qui monteverde 01 ragazzi di vita",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Ragazzi di vita a Donna Olimpia è un classico assoluto, ma proprio per questo risaputo",
+   "La narrazione è un riassunto sbrigativo di troppi episodi invece di concentrarsi su una scena vivida legata al luogo esatto",
+   "Il legame con il quartiere c'è (la scuola crollata a Donna Olimpia), ma viene solo sfiorato"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Focalizza il racconto su un solo episodio ambientato chiaramente a Donna Olimpia (il crollo delle 'Scuole' o la vita tra i palazzoni) invece di disperdersi tra Ponte Sisto e il Tevere",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specifica che la scuola occupata era proprio quella di via Donna Olimpia (i famosi 'Grattacieli'), così chi abita lì riconosce subito l'angolo esatto",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1008,
+   "token_out": 310,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Da 8 tolgo 1 punto per la schermata completamente nera e vuota tra 24 s e 27 s durante il passaggio chiave della morte dei personaggi.",
+   "Tolgo mezzo punto per la grafica animata generica a mattoncini/disegno a 22-24 s che stona con lo stile di foto storiche e reali del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 24 s sostituire lo schermo nero con un'immagine d'epoca o un dettaglio visivo pertinente al crollo o al dopoguerra a Monteverde",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 22 s sostituire la grafica illustrata del muro con una fotografia reale o d'archivio della scuola o del contesto urbano",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4588,
+   "token_out": 279,
+   "usd": 0.00449,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:24"
+}

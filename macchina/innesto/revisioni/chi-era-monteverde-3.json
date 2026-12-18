@@ -1,0 +1,59 @@
+{
+ "id": "chi-era-monteverde-3",
+ "rubrica": "chi-era",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-12-monteverde/Chi era - Monteverde 3 - Via Camillo de Lellis.mp4",
+ "titolo": "Monteverde 3 - Via Camillo de Lellis",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è forte grazie all'ospedale San Camillo e alla via omonima",
+   "La svolta da scavezzacollo e giocatore d'azzardo a patrono dei malati funziona come gancio",
+   "Il racconto centrale scivola nella classica biografia per tappe senza un vero aneddoto dettagliato"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invece di elencare tutta la vita (nascita, soldato, cacciato, risoldato), concentrati su un singolo episodio vivido del gioco d'azzardo o del lavoro in corsia per dare più forza alla trasformazione.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Riformula la domanda finale: 'che ricordo hai del San Camillo' rischia di raccogliere solo aneddoti clinici tristi; chiedi piuttosto se conoscevano il passato da giocatore d'azzardo del santo dell'ospedale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1040,
+   "token_out": 312,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro nei primi 2 secondi con quartiere ben visibile e ottima grafica su mappa e targa.",
+   "Racconto scorrevole ed efficace incentrato sull'episodio del giocatore d'azzardo poi patrono dell'ospedale.",
+   "Nessun difetto grave o lieve rilevato: ritmi ben tenuti, uso appropriato dello schermo e chiusura coerente con domanda sul luogo."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6528,
+   "token_out": 164,
+   "usd": 0.00551,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:02"
+}

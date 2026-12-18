@@ -1,0 +1,67 @@
+{
+ "id": "quiz-quizzone-garbatella-4",
+ "rubrica": "il-quizzone",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-quizzone-garbatella-4.mp4",
+ "titolo": "quiz quizzone garbatella 4",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La basilica di San Paolo fuori le Mura rientra a pieno titolo nel territorio della pagina ed è un punto di riferimento quotidiano",
+   "La domanda sull'incendio del 1823 è abbastanza nota nella storia romana, ma il dettaglio dello stagnino e della dinamica aggiunge interesse",
+   "La domanda di raddoppio sulla leggenda dei tondi dei papi è perfetta per stimolare i commenti tra chi frequenta la basilica"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la pronuncia/trascrizione di San Paolo e dei termini tecnici come stagnaro per mantenere un tono curato",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1180,
+   "token_out": 225,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: la prima domanda arriva a 16 secondi, ben oltre il limite di 12 (-1 punto).",
+   "Da 16 a 38 secondi (22 secondi consecutivi) c'è una schermata grafica di solo testo/quiz senza immagini reali di contesto (-0,5 punti).",
+   "Buona impostazione visiva d'epoca coerente con il 1823, ma ritmo iniziale e della domanda troppo disteso."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:15 accorciare la sigla e il giro della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:16-00:38 inserire un'immagine di sfondo della basilica o dell'evento dietro al cartello della domanda invece dello sfondo nero piatto prolungato.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6980,
+   "token_out": 316,
+   "usd": 0.00642,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:28"
+}

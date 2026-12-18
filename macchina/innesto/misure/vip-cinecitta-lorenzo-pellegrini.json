@@ -1,0 +1,176 @@
+{
+ "durata_s": 57.35,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il capitano della Conferencing è cresciuto a Cineci Tast, è l'orenzo per le grini e la sua prima scuola calcio era riservata i figli dei dipendenti della banca d'Italia. A nove anni entra nelle giovani di Roma. Se di cianni deve fermarsi per un problema al cuore, ma torna e nel 2015 a 18 anni esordisce in serie A. Due stagioni al sassuolo, poi la Roma lo riprende per 10 milioni. Scegli è la maglia numero 7, quella che era stata di Bruno Conti. Un 2021 di venta capitano. In 25 maggio 2020 due attirana al sala Conferencing. La Roma non vinceva un trofo da quattor di cianni. E il mio orgioca ore del torneo. E anche il primo italiano ha da aver segnato in tutte le coppe europee. Al europei del 2024, con la nazionale, dosce la numero 10. E io, la avete visto giocare da ragazzino.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.0,
+    "t": "Il capitano della Conferencing è cresciuto a Cineci Tast, è l'orenzo per le grini e la sua prima scuola calcio era"
+   },
+   {
+    "da": 8.0,
+    "a": 10.5,
+    "t": "riservata i figli dei dipendenti della banca d'Italia."
+   },
+   {
+    "da": 10.5,
+    "a": 13.7,
+    "t": "A nove anni entra nelle giovani di Roma."
+   },
+   {
+    "da": 13.7,
+    "a": 22.3,
+    "t": "Se di cianni deve fermarsi per un problema al cuore, ma torna e nel 2015 a 18 anni esordisce in serie A."
+   },
+   {
+    "da": 22.3,
+    "a": 26.3,
+    "t": "Due stagioni al sassuolo, poi la Roma lo riprende per 10 milioni."
+   },
+   {
+    "da": 26.7,
+    "a": 30.3,
+    "t": "Scegli è la maglia numero 7, quella che era stata di Bruno Conti."
+   },
+   {
+    "da": 30.3,
+    "a": 33.0,
+    "t": "Un 2021 di venta capitano."
+   },
+   {
+    "da": 33.0,
+    "a": 37.9,
+    "t": "In 25 maggio 2020 due attirana al sala Conferencing."
+   },
+   {
+    "da": 37.9,
+    "a": 40.4,
+    "t": "La Roma non vinceva un trofo da quattor di cianni."
+   },
+   {
+    "da": 40.4,
+    "a": 43.5,
+    "t": "E il mio orgioca ore del torneo."
+   },
+   {
+    "da": 43.5,
+    "a": 47.3,
+    "t": "E anche il primo italiano ha da aver segnato in tutte le coppe europee."
+   },
+   {
+    "da": 47.3,
+    "a": 52.3,
+    "t": "Al europei del 2024, con la nazionale, dosce la numero 10."
+   },
+   {
+    "da": 52.3,
+    "a": 55.3,
+    "t": "E io, la avete visto giocare da ragazzino."
+   }
+  ],
+  "fine_voce_s": 55.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.899999618530273,
+    43.5,
+    23.799999237060547
+   ],
+   [
+    30.299999237060547,
+    24.700000762939453,
+    25.200000762939453
+   ],
+   [
+    7.099999904632568,
+    22.899999618530273,
+    12.600000381469727
+   ],
+   [
+    12.600000381469727,
+    31.600000381469727,
+    35.599998474121094
+   ],
+   [
+    6.900000095367432,
+    16.299999237060547,
+    14.699999809265137
+   ],
+   [
+    4.900000095367432,
+    12.5,
+    9.699999809265137
+   ],
+   [
+    5.0,
+    21.299999237060547,
+    8.800000190734863
+   ],
+   [
+    5.800000190734863,
+    7.900000095367432,
+    8.600000381469727
+   ],
+   [
+    7.199999809265137,
+    19.299999237060547,
+    9.899999618530273
+   ],
+   [
+    16.200000762939453,
+    17.299999237060547,
+    18.0
+   ],
+   [
+    14.600000381469727,
+    16.399999618530273,
+    17.899999618530273
+   ],
+   [
+    4.800000190734863,
+    16.0,
+    6.699999809265137
+   ],
+   [
+    27.399999618530273,
+    26.899999618530273,
+    30.899999618530273
+   ],
+   [
+    4.900000095367432,
+    16.899999618530273,
+    8.399999618530273
+   ],
+   [
+    5.0,
+    25.5,
+    7.300000190734863
+   ],
+   [
+    13.100000381469727,
+    27.200000762939453,
+    7.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cinecitta-lorenzo-pellegrini"
+}

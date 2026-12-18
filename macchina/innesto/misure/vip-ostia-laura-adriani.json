@@ -1,0 +1,186 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.6,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 1,
+ "voce": {
+  "testo": "Ma lo sai che pure io si avevo ristorante a Ostia come eri stuccia, così al provino un attrice di Ostia si presenta a Gabriele Mucino. Lui risponde. Ah, quindi sei de Ostia? Un giorno dopo la chiama. Sei tu. È Laura Adriani, la Ginevra di Accazza Tutti Bene, la serie. È nata a Ostia Antica, in una famiglia di origini umili. Il padre da ragazzo cantava nel coro di Roma, il fratello è diventato cantante Dopiera. Lei nel 2002 è Già in Scena all'Opera, e Marza pane in Anse le Gretele. Crisce a Ostia, e nel 2007 esordicienti nella miniserie Caravaggio. A 19 anni va a vivere a Prati, ma a chi le chiede da dove viene risponde ancora. Ma come ragà? Io so de Ostia. E voi, qual è il restaurante di Ostia dove vi sentite a casa?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.1,
+    "t": "Ma lo sai che pure io si avevo ristorante a Ostia come eri stuccia, così al provino"
+   },
+   {
+    "da": 6.1,
+    "a": 9.5,
+    "t": "un attrice di Ostia si presenta a Gabriele Mucino."
+   },
+   {
+    "da": 9.5,
+    "a": 10.5,
+    "t": "Lui risponde."
+   },
+   {
+    "da": 10.5,
+    "a": 13.3,
+    "t": "Ah, quindi sei de Ostia?"
+   },
+   {
+    "da": 13.3,
+    "a": 15.7,
+    "t": "Un giorno dopo la chiama."
+   },
+   {
+    "da": 15.7,
+    "a": 16.7,
+    "t": "Sei tu."
+   },
+   {
+    "da": 16.7,
+    "a": 21.6,
+    "t": "È Laura Adriani, la Ginevra di Accazza Tutti Bene, la serie."
+   },
+   {
+    "da": 21.6,
+    "a": 25.3,
+    "t": "È nata a Ostia Antica, in una famiglia di origini umili."
+   },
+   {
+    "da": 25.5,
+    "a": 31.3,
+    "t": "Il padre da ragazzo cantava nel coro di Roma, il fratello è diventato cantante Dopiera."
+   },
+   {
+    "da": 31.3,
+    "a": 37.3,
+    "t": "Lei nel 2002 è Già in Scena all'Opera, e Marza pane in Anse le Gretele."
+   },
+   {
+    "da": 37.3,
+    "a": 43.1,
+    "t": "Crisce a Ostia, e nel 2007 esordicienti nella miniserie Caravaggio."
+   },
+   {
+    "da": 43.1,
+    "a": 48.5,
+    "t": "A 19 anni va a vivere a Prati, ma a chi le chiede da dove viene risponde ancora."
+   },
+   {
+    "da": 48.5,
+    "a": 49.5,
+    "t": "Ma come ragà?"
+   },
+   {
+    "da": 49.5,
+    "a": 50.5,
+    "t": "Io so de Ostia."
+   },
+   {
+    "da": 50.5,
+    "a": 54.9,
+    "t": "E voi, qual è il restaurante di Ostia dove vi sentite a casa?"
+   }
+  ],
+  "fine_voce_s": 54.9,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 1.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.200000762939453,
+    11.199999809265137,
+    8.300000190734863
+   ],
+   [
+    11.800000190734863,
+    22.100000381469727,
+    20.0
+   ],
+   [
+    12.0,
+    19.899999618530273,
+    16.600000381469727
+   ],
+   [
+    3.5,
+    14.100000381469727,
+    8.5
+   ],
+   [
+    3.5999999046325684,
+    20.899999618530273,
+    7.900000095367432
+   ],
+   [
+    22.700000762939453,
+    6.300000190734863,
+    16.799999237060547
+   ],
+   [
+    15.699999809265137,
+    64.0,
+    35.0
+   ],
+   [
+    7.800000190734863,
+    27.700000762939453,
+    10.5
+   ],
+   [
+    7.900000095367432,
+    27.799999237060547,
+    8.800000190734863
+   ],
+   [
+    8.800000190734863,
+    26.899999618530273,
+    14.0
+   ],
+   [
+    4.0,
+    13.100000381469727,
+    19.700000762939453
+   ],
+   [
+    3.5999999046325684,
+    7.900000095367432,
+    5.099999904632568
+   ],
+   [
+    36.79999923706055,
+    35.79999923706055,
+    42.70000076293945
+   ],
+   [
+    24.600000381469727,
+    23.899999618530273,
+    31.299999237060547
+   ],
+   [
+    16.700000762939453,
+    7.0,
+    11.199999809265137
+   ],
+   [
+    17.299999237060547,
+    20.600000381469727,
+    8.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-ostia-laura-adriani"
+}

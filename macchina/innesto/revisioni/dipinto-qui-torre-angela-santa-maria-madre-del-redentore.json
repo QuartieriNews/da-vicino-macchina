@@ -1,0 +1,56 @@
+{
+ "id": "dipinto-qui-torre-angela-santa-maria-madre-del-redentore",
+ "rubrica": "dipinto-qui",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-torre-angela-santa-maria-madre-del-redentore.mp4",
+ "titolo": "dipinto qui torre angela santa maria madre del redentore",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La chiesa di Santa Maria Madre del Redentore a Tor Bella Monaca è un simbolo architettonico iconico e riconoscibilissimo della zona",
+   "Manca l'indicazione del pittore scelto nel titolo o testo per giudicare l'abbinamento stilistico",
+   "Funziona come indovinello visivo per il quartiere ma senza dettagli resta un reel minimale"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che a video o nella didascalia compaia il cartellino finale chiaro con luogo esatto, anno e autore pittorico di riferimento",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 853,
+   "token_out": 218,
+   "usd": 0.00146,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica perfettamente rispettata in tutti i passaggi temporali previsti.",
+   "Composizione del disegno e confronto split-screen finale chiari, puliti e ben leggibili.",
+   "+0,5 per l'ottima resa grafica dello stile Hokusai applicato all'architettura contemporanea del quartiere."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 145,
+   "usd": 0.00281,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:31"
+}

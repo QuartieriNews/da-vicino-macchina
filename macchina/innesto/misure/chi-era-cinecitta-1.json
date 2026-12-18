@@ -1,0 +1,208 @@
+{
+ "durata_s": 57.89,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Viale San Giovanni Bosco ci passi sotto la grande cuvola ma chi era? Giovanni Bosco nasce nel 1815 vicino a Castelluavo Dasti figlio di contadini e a due anni per del padre annove anni fa un sogno che non dimenticherà più dedicarsi ai ragazzi impara ai giochi di prestigio e le acrobazzie dei saltimbanchi e un giorno ne battè uno di professione così attirai coetanei ma prima dell'ospettacolo li fa pregare per pagarsi gli studi, fa gli garzone, il cameriere, rostalliere diventato preti a Torino nel 1846 trova a veri ragazzi di strada una tettoria con un pezzo di brato a Valdocco li nascono i salisiani ora lo sai la basilica consacrata qui nel 1959 porta il suono me e anche questo viare",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 2.6,
+    "t": "Viale San Giovanni Bosco"
+   },
+   {
+    "da": 2.6,
+    "a": 5.1,
+    "t": "ci passi sotto la grande cuvola"
+   },
+   {
+    "da": 5.1,
+    "a": 6.8,
+    "t": "ma chi era?"
+   },
+   {
+    "da": 6.8,
+    "a": 11.7,
+    "t": "Giovanni Bosco nasce nel 1815 vicino a Castelluavo Dasti"
+   },
+   {
+    "da": 11.7,
+    "a": 15.6,
+    "t": "figlio di contadini e a due anni per del padre"
+   },
+   {
+    "da": 15.6,
+    "a": 18.8,
+    "t": "annove anni fa un sogno che non dimenticherà più"
+   },
+   {
+    "da": 18.8,
+    "a": 21.2,
+    "t": "dedicarsi ai ragazzi"
+   },
+   {
+    "da": 21.2,
+    "a": 24.7,
+    "t": "impara ai giochi di prestigio e le acrobazzie dei saltimbanchi"
+   },
+   {
+    "da": 24.7,
+    "a": 27.4,
+    "t": "e un giorno ne battè uno di professione"
+   },
+   {
+    "da": 27.4,
+    "a": 29.2,
+    "t": "così attirai coetanei"
+   },
+   {
+    "da": 29.2,
+    "a": 32.2,
+    "t": "ma prima dell'ospettacolo li fa pregare"
+   },
+   {
+    "da": 32.2,
+    "a": 36.7,
+    "t": "per pagarsi gli studi, fa gli garzone, il cameriere, rostalliere"
+   },
+   {
+    "da": 36.7,
+    "a": 40.4,
+    "t": "diventato preti a Torino nel 1846"
+   },
+   {
+    "da": 40.4,
+    "a": 43.8,
+    "t": "trova a veri ragazzi di strada una tettoria con un pezzo di brato"
+   },
+   {
+    "da": 43.8,
+    "a": 45.0,
+    "t": "a Valdocco"
+   },
+   {
+    "da": 45.0,
+    "a": 47.5,
+    "t": "li nascono i salisiani"
+   },
+   {
+    "da": 47.5,
+    "a": 48.5,
+    "t": "ora lo sai"
+   },
+   {
+    "da": 48.5,
+    "a": 52.6,
+    "t": "la basilica consacrata qui nel 1959 porta il suono me"
+   },
+   {
+    "da": 52.6,
+    "a": 54.2,
+    "t": "e anche questo viare"
+   }
+  ],
+  "fine_voce_s": 54.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.299999237060547,
+    24.700000762939453,
+    17.100000381469727
+   ],
+   [
+    19.200000762939453,
+    24.799999237060547,
+    14.600000381469727
+   ],
+   [
+    22.299999237060547,
+    36.099998474121094,
+    21.299999237060547
+   ],
+   [
+    22.5,
+    37.0,
+    19.0
+   ],
+   [
+    8.399999618530273,
+    18.399999618530273,
+    12.600000381469727
+   ],
+   [
+    8.0,
+    22.100000381469727,
+    11.300000190734863
+   ],
+   [
+    22.700000762939453,
+    30.0,
+    20.600000381469727
+   ],
+   [
+    7.900000095367432,
+    9.699999809265137,
+    11.300000190734863
+   ],
+   [
+    7.599999904632568,
+    10.199999809265137,
+    13.600000381469727
+   ],
+   [
+    20.600000381469727,
+    27.700000762939453,
+    19.899999618530273
+   ],
+   [
+    16.399999618530273,
+    25.100000381469727,
+    22.799999237060547
+   ],
+   [
+    24.5,
+    26.399999618530273,
+    22.200000762939453
+   ],
+   [
+    25.299999237060547,
+    30.0,
+    14.5
+   ],
+   [
+    18.399999618530273,
+    24.299999237060547,
+    16.700000762939453
+   ],
+   [
+    19.200000762939453,
+    25.5,
+    18.700000762939453
+   ],
+   [
+    14.5,
+    32.20000076293945,
+    16.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cinecitta-1"
+}

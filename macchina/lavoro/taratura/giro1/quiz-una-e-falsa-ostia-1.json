@@ -1,0 +1,66 @@
+{
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia su Giulio Cesare è troppo facile: per cultura generale e storia di base si sa che Ostia Antica è molto più antica dell'età cesariana.",
+   "La correzione insegna un dato da sussidiario scolastico (Anco Marzio) che non stupisce chi vive sul litorale.",
+   "I due fatti veri (i ravennati e l'affresco di Raffaello) sono ottimi e molto identitari per Ostia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia su Cesare con una più verosimile e legata al territorio, ad esempio attribuendo la fondazione di Ostia moderna o del Pontile a un architetto o a un anno leggermente errato ma plausibile.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 904,
+   "token_out": 243,
+   "usd": 0.00159,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere; mettere una foto della bonifica",
+  "p": "I 420 braccianti di Ravenna: storia fondativa",
+  "r": 6.0,
+  "n": "Sotto i braccianti c'è un tramonto generico"
+ },
+ "id": "quiz-una-e-falsa-ostia-1",
+ "avvisi_codice": [
+  "picco audio 0.7 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.8 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Struttura del format rispettata con ottimo ritmo e grafica pulita.",
+   "Ampie porzioni inferiori dello schermo restano completamente vuote in varie schermate.",
+   "Coda finale dopo la voce troppo lunga (3,8 secondi invece di massimo 3)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00-00:04 e 00:25-00:45 occupare meglio la metà bassa dello schermo alzando le dimensioni degli elementi o riequilibrando il layout",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 50.0 s tagliare la schermata finale dei titoli per ridurre la coda sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5663,
+   "token_out": 256,
+   "usd": 0.00521,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

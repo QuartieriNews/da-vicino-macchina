@@ -1,0 +1,52 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'etimologia di Tor Pignattara dalle pignatte del mausoleo è arcinota a chiunque viva in zona, toglie mordente al gioco.",
+   "Il legame con via Panaroli è un semplice spunto toponomastico, anche se la storia delle piante del Colosseo è curiosa.",
+   "La bugia sulle reliquie di Marcellino traslate in Germania è ben costruita e la spiegazione finale aggiunge un dettaglio storico interessante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la curiosità su Tor Pignattara con un aneddoto meno celebre ed elementare per chi vive nel quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1094,
+   "token_out": 227,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura perfetta, tempi rispettati e aggancio chiarissimo nei primi 2 secondi",
+   "Uso dello schermo bilanciato rispetto al format a schede, ottima leggibilità delle scritte",
+   "Call to action finale efficace e puntuale («L'avevi capito? Scrivi nei commenti...»)"
+  ],
+  "modifiche": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5595,
+   "token_out": 133,
+   "usd": 0.0047,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere",
+  "p": "Le piante del Colosseo, le pignatte: gradevole, in parte fuori quartiere",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-centocelle-3",
+ "avvisi_codice": []
+}

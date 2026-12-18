@@ -1,0 +1,143 @@
+{
+ "durata_s": 43.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -0.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Monte Mario, primavera, dicevo vuole che sua cucina Anna veda Roma dall'alto. Anna viene da fuori, straniera, di buon mattino lui porta la sulle tre ragazze. Non mi dai campanilli, le torri, monmenti. Anna si si è desumprato verde e guarda la campagna, piena di sole. Questa vista dice, mi farebbe diventare con templativa che cosa vede Anna, che gli altri non vedono. Questa storia è in un libro, la fancciulla straniera di Giulia turcoturcati l'Azzari e tu da Monte Mario che cosa riconosci per primo?",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 7.9,
+    "t": "Monte Mario, primavera, dicevo vuole che sua cucina Anna veda Roma dall'alto. Anna viene da fuori,"
+   },
+   {
+    "da": 7.9,
+    "a": 15.0,
+    "t": "straniera, di buon mattino lui porta la sulle tre ragazze. Non mi dai campanilli, le torri,"
+   },
+   {
+    "da": 15.0,
+    "a": 23.3,
+    "t": "monmenti. Anna si si è desumprato verde e guarda la campagna, piena di sole. Questa vista dice,"
+   },
+   {
+    "da": 23.3,
+    "a": 29.4,
+    "t": "mi farebbe diventare con templativa che cosa vede Anna, che gli altri non vedono."
+   },
+   {
+    "da": 29.4,
+    "a": 38.5,
+    "t": "Questa storia è in un libro, la fancciulla straniera di Giulia turcoturcati l'Azzari e tu"
+   },
+   {
+    "da": 38.5,
+    "a": 41.7,
+    "t": "da Monte Mario che cosa riconosci per primo?"
+   }
+  ],
+  "fine_voce_s": 41.7,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 1.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.899999618530273,
+    22.5,
+    17.0
+   ],
+   [
+    6.099999904632568,
+    28.5,
+    27.899999618530273
+   ],
+   [
+    12.100000381469727,
+    34.099998474121094,
+    28.299999237060547
+   ],
+   [
+    3.799999952316284,
+    20.0,
+    17.899999618530273
+   ],
+   [
+    3.799999952316284,
+    28.899999618530273,
+    15.300000190734863
+   ],
+   [
+    15.199999809265137,
+    30.399999618530273,
+    15.5
+   ],
+   [
+    12.300000190734863,
+    36.79999923706055,
+    25.299999237060547
+   ],
+   [
+    11.5,
+    30.100000381469727,
+    25.0
+   ],
+   [
+    19.899999618530273,
+    28.700000762939453,
+    6.5
+   ],
+   [
+    21.0,
+    36.400001525878906,
+    6.800000190734863
+   ],
+   [
+    8.100000381469727,
+    26.399999618530273,
+    15.800000190734863
+   ],
+   [
+    21.0,
+    33.29999923706055,
+    10.5
+   ],
+   [
+    20.299999237060547,
+    30.899999618530273,
+    9.800000190734863
+   ],
+   [
+    19.600000381469727,
+    35.900001525878906,
+    9.199999809265137
+   ],
+   [
+    19.0,
+    27.899999618530273,
+    9.800000190734863
+   ],
+   [
+    19.0,
+    28.0,
+    9.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio -0.6 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-primavalle-05-la-fanciulla-straniera"
+}

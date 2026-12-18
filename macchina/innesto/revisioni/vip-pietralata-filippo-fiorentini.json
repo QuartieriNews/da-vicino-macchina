@@ -1,0 +1,81 @@
+{
+ "id": "vip-pietralata-filippo-fiorentini",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-filippo-fiorentini.mp4",
+ "titolo": "vip pietralata filippo fiorentini",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale della rubrica: Fiorentini qui ha solo lavorato e impiantato la fabbrica, non ci è nato, cresciuto né ha vissuto.",
+   "Non c'è una domanda finale né una vera chiusura che inviti il pubblico del quartiere a commentare.",
+   "Il racconto è incentrato sulla storia aziendale e sul bombardamento, non sul legame personale del personaggio con la vita del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare soggetto della rubrica: Filippo Fiorentini ha solo aperto lo stabilimento a Pietralata, ma la regola esclude chi ci ha soltanto lavorato. Questa storia andrebbe usata per un format sulla storia del quartiere, non per i VIP.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale di ingaggio rivolta agli abitanti (es. se qualcuno in famiglia ha lavorato alla Fiorentini o ricorda lo stabilimento).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il numero delle vittime del bombardamento del rifugio Fiorentini: solitamente le fonti storiche riportano un numero diverso (attorno a 120-140 morti) rispetto a '117' (100 di ciascette)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1100,
+   "token_out": 373,
+   "usd": 0.00222,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Nei primi 2 secondi c'è solo una data generica: il quartiere 'Pietralata' non viene citato né a voce né in evidenza a schermo (-1 punto grave).",
+   "Ci sono troppi cartelli grafici di solo testo su sfondo scuro che superano i 3 secondi (es. a 11-15 s, 20-25 s, 27-32 s, 32-36 s) invece di mostrare immagini reali (-0.5 punti lieve).",
+   "Manca completamente la domanda finale o l'invito all'interazione nella chiusura (-0.5 punti lieve). Calcolo: 8 - 1 - 0.5 - 0.5 = 6.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s: anticipare subito a voce e con una scritta grande il legame con Pietralata, invece di limitarsi a dire '3 marzo 1944'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 20 s e 36 s: sostituire i cartelli grafici di solo testo (le scritte 'Produce', '1935', ecc.) con foto storiche di macchinari, cantiere o fabbrica.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 52-55 s: inserire a voce e a schermo una domanda di chiusura (es. 'Conoscevate la storia di Filippo Fiorentini?') per stimolare i commenti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6029,
+   "token_out": 469,
+   "usd": 0.00628,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il numero delle vittime del bombardamento del rifugio Fiorentini: solitamente le fonti storiche riportano un numero diverso (attorno a 120-140 morti) rispetto a '117' (100 di ciascette)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:46"
+}

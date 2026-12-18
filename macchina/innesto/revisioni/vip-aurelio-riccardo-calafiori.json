@@ -1,0 +1,91 @@
+{
+ "id": "vip-aurelio-riccardo-calafiori",
+ "rubrica": "vip-del-quartiere",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/aurelio/vip-aurelio-riccardo-calafiori.mp4",
+ "titolo": "vip aurelio riccardo calafiori",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con il quartiere si riduce solo a dove ha fatto i primi calci (Petriana) da bambino, violando il principio di non limitarsi a dove si è solo giocato/studiato senza raccontare la vita nel quartiere.",
+   "L'affermazione sulla vittoria della Premier League nel 2026 è una previsione o un'invenzione assurda spacciata per fatto storico.",
+   "Manca completamente una domanda finale di ingaggio rivolta agli abitanti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Eliminare l'invenzione della vittoria della Premier League nel 2026 e correggere il finale con la carriera attuale reale all'Arsenal.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specificare se Calafiori è cresciuto o ha vissuto nel quartiere (via, scuola o aneddoto locale reale), anziché citare solo la scuola calcio Petriana.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale per coinvolgere la community (es. 'Te lo ricordavi sui campi della Petriana?').",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel 2026 vince la Premier League con l'Arsenal: siamo nel 2024, è un evento futuro e inventato."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1088,
+   "token_out": 404,
+   "usd": 0.00233,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché all'inizio non viene detto né scritto «quartiere Aurelio» come richiede la regola dell'account (solo 'Aurelio' nel badge piccolo, non pronunciato).",
+   "Tolto 1 punto perché nei primi 15 secondi ci sono cartelli grafici di solo testo e non si vede né il quartiere né il calciatore.",
+   "A 47 s la domanda finale è solo scritta e non viene pronunciata dalla voce (-0,5 punti)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 integrare a voce e nella scritta principale «quartiere Aurelio» per rispettare la regola dei nomi dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:00 a 00:16 sostituire la lunga sequenza grafica di numeri/testo su campo verde con foto o riprese reali del campo Petriana o di Calafiori.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:47 far pronunciare anche a voce la domanda finale «Chi ha giocato con lui alla Petriana?» anziché lasciarla solo scritta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 00:42 si afferma che nel 2026 Calafiori vince la Premier League con l'Arsenal, ma il 2026 non è ancora trascorso."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5659,
+   "token_out": 434,
+   "usd": 0.00587,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel 2026 vince la Premier League con l'Arsenal: siamo nel 2024, è un evento futuro e inventato."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "picco audio -0.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 3.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:18"
+}

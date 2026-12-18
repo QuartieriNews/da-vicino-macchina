@@ -1,0 +1,67 @@
+{
+ "id": "quiz-quizzone-pietralata-1",
+ "rubrica": "il-quizzone",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-quizzone-pietralata-1.mp4",
+ "titolo": "Pasolini pubblica un romanzo il cui protagonista vive a Pietralata. Quale?",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Pietralata c'è ed è forte nella trama del libro, ma la domanda sconfina nella cultura generale/scolastica",
+   "La scelta tra i tre titoli di Pasolini è fin troppo facile o nozionistica per chiunque conosca un minimo l'autore",
+   "La domanda di raddoppio sulla baraccopoli è ottima e più radicata nel territorio rispetto al quesito principale"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invece di chiedere il titolo del romanzo (nozione da scuola), parti dal libro e chiedi un dettaglio legato ai luoghi reali di Pietralata descritti da Pasolini",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1195,
+   "token_out": 231,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto per difetto grave: a 00:14-00:30 la domanda è presentata su sfondo nero con oltre metà schermo vuoto per 16 secondi.",
+   "Meno 1 punto per difetto grave: la domanda arriva a 15 secondi (troppo tardi rispetto al limite di 12 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:05-00:13 accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:14-00:30 aggiungere un'immagine pertinente di sfondo o ingrandire/riposizionare gli elementi per non lasciare metà schermo nera e vuota",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5436,
+   "token_out": 302,
+   "usd": 0.00521,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:32"
+}

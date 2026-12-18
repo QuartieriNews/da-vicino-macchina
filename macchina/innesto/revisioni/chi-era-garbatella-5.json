@@ -1,0 +1,59 @@
+{
+ "id": "chi-era-garbatella-5",
+ "rubrica": "chi-era",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-08-garbatella/Chi era - Garbatella 5 - Via delle Sette Chiese.mp4",
+ "titolo": "Garbatella 5 - Via delle Sette Chiese",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La via è centralissima per il quartiere e il tema è perfetto per spiegare l'origine del nome a chi ci passa ogni giorno.",
+   "Manca un vero aneddoto o episodio sorprendente: è un elenco di informazioni storiche già abbastanza note a Roma.",
+   "La domanda finale sulle sette chiese è un po' generica e distoglie l'attenzione dal quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un episodio o dettaglio curioso legato al passaggio di San Filippo Neri proprio su quel tratto (es. l'incontro con San Carlo Borromeo o la merenda con i ragazzi).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Modificare la domanda finale legandola alla via o al quartiere (es. «Sapevi che questa via un tempo si chiamava via Paradisi?» o «Quante volte l'hai percorsa a piedi?»).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1039,
+   "token_out": 303,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, aggancio immediato nei primi 2 secondi con quartiere e frase ben visibili.",
+   "Targa e mappa contestualizzano perfettamente la via, buon ritmo e pertinenza delle immagini storiche e attuali.",
+   "Chiusura efficace che torna sul luogo con domanda stimolante, nessuna penalità applicata."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6261,
+   "token_out": 148,
+   "usd": 0.00525,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:57"
+}

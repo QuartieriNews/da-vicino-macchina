@@ -1,0 +1,186 @@
+{
+ "durata_s": 56.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.4,
+ "picco_dbfs": -1.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Allora, l'avete trovato il tesoro? All'essandro Bedini, archeologo, se lo sentiva chiedere spesso, sprofondato nel fango di Inverno o immerso in una nugola di polvere testate. Nel 1993, Valerano sulla Via Laurentina, la risposta è sì. In un sarcófago c'è una ragazza di 16-18 anni, se pulta nel secondo secolo dopo Cristo con i suoi gioielli. Cullane d'oro, cammei, forcine d'ambra, i gemmi arrivate dall'untano, diamanti dall'india, zaffiri dall'osciri langa, smeraldi dall'ecitto. Oggi sono al museo nazionale romano, nel medagliere di Palazzo Massimo. Ma di tesori Bedini ne trova più di uno. Da gli anni 70 scava alle necropoli di Castelli de'ecima e della Laurentina, le tombe dei principi dell'azio antico, al tempo dei primi re di Roma. E mentre la città cresce oltre il raccordo, lui ne salva le tracce più antiche.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 3.1,
+    "t": "Allora, l'avete trovato il tesoro?"
+   },
+   {
+    "da": 3.1,
+    "a": 7.1,
+    "t": "All'essandro Bedini, archeologo, se lo sentiva chiedere spesso,"
+   },
+   {
+    "da": 7.1,
+    "a": 11.6,
+    "t": "sprofondato nel fango di Inverno o immerso in una nugola di polvere testate."
+   },
+   {
+    "da": 11.6,
+    "a": 17.1,
+    "t": "Nel 1993, Valerano sulla Via Laurentina, la risposta è sì."
+   },
+   {
+    "da": 17.1,
+    "a": 20.1,
+    "t": "In un sarcófago c'è una ragazza di 16-18 anni,"
+   },
+   {
+    "da": 20.1,
+    "a": 23.6,
+    "t": "se pulta nel secondo secolo dopo Cristo con i suoi gioielli."
+   },
+   {
+    "da": 24.1,
+    "a": 26.6,
+    "t": "Cullane d'oro, cammei, forcine d'ambra,"
+   },
+   {
+    "da": 26.6,
+    "a": 31.6,
+    "t": "i gemmi arrivate dall'untano, diamanti dall'india, zaffiri dall'osciri langa,"
+   },
+   {
+    "da": 31.6,
+    "a": 33.6,
+    "t": "smeraldi dall'ecitto."
+   },
+   {
+    "da": 33.6,
+    "a": 37.6,
+    "t": "Oggi sono al museo nazionale romano, nel medagliere di Palazzo Massimo."
+   },
+   {
+    "da": 37.6,
+    "a": 41.1,
+    "t": "Ma di tesori Bedini ne trova più di uno."
+   },
+   {
+    "da": 41.1,
+    "a": 45.1,
+    "t": "Da gli anni 70 scava alle necropoli di Castelli de'ecima e della Laurentina,"
+   },
+   {
+    "da": 45.1,
+    "a": 49.6,
+    "t": "le tombe dei principi dell'azio antico, al tempo dei primi re di Roma."
+   },
+   {
+    "da": 49.6,
+    "a": 52.6,
+    "t": "E mentre la città cresce oltre il raccordo,"
+   },
+   {
+    "da": 52.6,
+    "a": 54.6,
+    "t": "lui ne salva le tracce più antiche."
+   }
+  ],
+  "fine_voce_s": 54.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.5,
+    12.199999809265137,
+    6.599999904632568
+   ],
+   [
+    44.20000076293945,
+    26.899999618530273,
+    19.399999618530273
+   ],
+   [
+    5.199999809265137,
+    13.100000381469727,
+    9.800000190734863
+   ],
+   [
+    21.5,
+    21.899999618530273,
+    13.800000190734863
+   ],
+   [
+    16.399999618530273,
+    18.299999237060547,
+    17.100000381469727
+   ],
+   [
+    4.800000190734863,
+    14.800000190734863,
+    10.5
+   ],
+   [
+    4.599999904632568,
+    24.5,
+    6.5
+   ],
+   [
+    11.199999809265137,
+    9.300000190734863,
+    8.899999618530273
+   ],
+   [
+    12.100000381469727,
+    13.100000381469727,
+    9.100000381469727
+   ],
+   [
+    13.199999809265137,
+    12.899999618530273,
+    26.700000762939453
+   ],
+   [
+    14.199999809265137,
+    13.199999809265137,
+    24.299999237060547
+   ],
+   [
+    8.399999618530273,
+    20.700000762939453,
+    5.800000190734863
+   ],
+   [
+    30.700000762939453,
+    39.5,
+    23.600000381469727
+   ],
+   [
+    18.799999237060547,
+    13.600000381469727,
+    10.0
+   ],
+   [
+    23.299999237060547,
+    14.899999618530273,
+    12.600000381469727
+   ],
+   [
+    7.199999809265137,
+    22.200000762939453,
+    7.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-torrino-alessandro-bedini"
+}

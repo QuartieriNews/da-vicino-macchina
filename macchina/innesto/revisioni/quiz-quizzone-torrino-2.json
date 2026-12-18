@@ -1,0 +1,105 @@
+{
+ "id": "quiz-quizzone-torrino-2",
+ "rubrica": "il-quizzone",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-quizzone-torrino-2.mp4",
+ "titolo": "Dalla stazione radio di Roma, Guglielmo Marconi accende le luci di un monumento dall'altra parte del mondo. Quale?",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda principale è cultura generale su Marconi e Rio de Janeiro: il legame con l'EUR è solo la piazza intitolata a lui.",
+   "Il quartiere (Torrino/EUR) fa solo da pretesto geografico iniziale, non c'è una vera esperienza locale nella risposta.",
+   "La storia dell'accensione del Cristo Redentore è celeberrima e non aggiunge alcuna curiosità sul territorio romano."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invertire la struttura: rendere l'obelisco di Marconi all'EUR il fulcro della domanda principale (dettagli storici, bassorilievi o aneddoti di cantiere), evitando il quiz scolastico sull'evento in Brasile.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'esperimento del 1931 fu condotto da Marconi dal suo panfilo Elettra ancorato a Genova (o secondo altre cronache da Villa Griffone/Coltano), mentre il reel cita genericamente la 'stazione radio di Roma' per forzare un legame con la città."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1334,
+   "token_out": 321,
+   "usd": 0.0022,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La voce e il testo iniziale non usano la dicitura obbligatoria 'quartiere Torrino'.",
+   "La prima domanda viene formulata dopo i 12 secondi previsti.",
+   "Il layout e la struttura generale del quiz risultano comunque coerenti con la rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 dire e scrivere 'quartiere Torrino' invece di solo 'Torrino'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:15 anticipare l'arrivo della prima domanda riducendo la fase della ruota",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6345,
+   "token_out": 242,
+   "usd": 0.00567,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Torrino 1931, una domanda per chi passa da Piazza Marcoli. Ed ecco a voi il cui …»): va detto «quartiere Torrino»",
+  "fatto da verificare: L'esperimento del 1931 fu condotto da Marconi dal suo panfilo Elettra ancorato a Genova (o secondo altre cronache da Villa Griffone/Coltano), mentre il reel cita genericamente la 'stazione radio di Roma' per forzare un legame con la città."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 5.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:37",
+ "contenuto_v1": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sull'accensione del Cristo Redentore da parte di Marconi è pura cultura generale legata al personaggio, non al quartiere EUR/Torrino",
+   "Nel 1931 l'EUR non esisteva nemmeno: il legame con la piazza è solo toponomastico e posticcio",
+   "La vera domanda locale è relegata al raddoppio finale sull'obelisco di Marconi"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inverti la struttura del quiz: fai la domanda principale sull'obelisco dell'EUR (es. perché ci mise vent'anni a essere finito, o i dettagli dei bassorilievi) e usa l'aneddoto di Rio solo come curiosità di contorno sulla figura di Marconi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi la pronuncia/trascrizione del cognome 'Marconi' e di 'EUR' (nel testo dice Marcoli e l'euro)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel 1931 Marconi trasmise il segnale dal suo laboratorio/stazione radio (spesso indicata la stazione di Coltano o l'ufficio di Roma/panfilo Elettra), ma l'EUR e Piazza Marconi sono nati anni dopo per l'E42, quindi l'evento non ha alcun legame fisico con il quartiere"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1237,
+   "token_out": 400,
+   "usd": 0.00243,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

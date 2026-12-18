@@ -1,0 +1,186 @@
+{
+ "durata_s": 51.47,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -1.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Sono cresciuta e vivoggi nella Roma Pasoliniana. Quella di ragazzi di vita, il romanzo delle borgate. Qui tra ponte mammo le pietralate. Lo scrive l'oredana L'Iperini nel suo libro Roma dal Bordo. Romana, classe 1956, è tra le prime vucidi radio radicale. Nel 1979, passarai. Dal 1990 scrive sulle pagine culturali di repubblica e dal 2004, tiene il blog L'Iperatura. Per anni è una delle vucidi Fahrenheit, sul radio 3. Scrivesse agi, romanzi e libri per ragazzi. E per anni, firma romanzi gotici con un altro nome. Lara Manni. Lo rivella solo nel 2014. Perché le storie dice, ci aiutano a uscire dalle prigioni che noi stessi ci costruiamo.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 4.8,
+    "t": "Sono cresciuta e vivoggi nella Roma Pasoliniana."
+   },
+   {
+    "da": 4.8,
+    "a": 8.7,
+    "t": "Quella di ragazzi di vita, il romanzo delle borgate."
+   },
+   {
+    "da": 8.7,
+    "a": 11.6,
+    "t": "Qui tra ponte mammo le pietralate."
+   },
+   {
+    "da": 11.6,
+    "a": 15.4,
+    "t": "Lo scrive l'oredana L'Iperini nel suo libro Roma dal Bordo."
+   },
+   {
+    "da": 15.4,
+    "a": 20.6,
+    "t": "Romana, classe 1956, è tra le prime vucidi radio radicale."
+   },
+   {
+    "da": 20.6,
+    "a": 23.4,
+    "t": "Nel 1979, passarai."
+   },
+   {
+    "da": 23.4,
+    "a": 27.4,
+    "t": "Dal 1990 scrive sulle pagine culturali di repubblica"
+   },
+   {
+    "da": 27.4,
+    "a": 30.4,
+    "t": "e dal 2004, tiene il blog L'Iperatura."
+   },
+   {
+    "da": 30.4,
+    "a": 33.5,
+    "t": "Per anni è una delle vucidi Fahrenheit, sul radio 3."
+   },
+   {
+    "da": 33.5,
+    "a": 36.2,
+    "t": "Scrivesse agi, romanzi e libri per ragazzi."
+   },
+   {
+    "da": 36.2,
+    "a": 39.4,
+    "t": "E per anni, firma romanzi gotici con un altro nome."
+   },
+   {
+    "da": 39.4,
+    "a": 40.9,
+    "t": "Lara Manni."
+   },
+   {
+    "da": 40.9,
+    "a": 43.4,
+    "t": "Lo rivella solo nel 2014."
+   },
+   {
+    "da": 43.4,
+    "a": 47.2,
+    "t": "Perché le storie dice, ci aiutano a uscire dalle prigioni"
+   },
+   {
+    "da": 47.2,
+    "a": 49.1,
+    "t": "che noi stessi ci costruiamo."
+   }
+  ],
+  "fine_voce_s": 49.1,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.699999809265137,
+    21.399999618530273,
+    17.100000381469727
+   ],
+   [
+    9.899999618530273,
+    38.0,
+    19.899999618530273
+   ],
+   [
+    12.5,
+    23.600000381469727,
+    35.400001525878906
+   ],
+   [
+    16.799999237060547,
+    35.900001525878906,
+    48.0
+   ],
+   [
+    22.299999237060547,
+    17.600000381469727,
+    12.399999618530273
+   ],
+   [
+    12.399999618530273,
+    17.200000762939453,
+    10.399999618530273
+   ],
+   [
+    12.5,
+    33.5,
+    10.399999618530273
+   ],
+   [
+    22.600000381469727,
+    15.399999618530273,
+    40.70000076293945
+   ],
+   [
+    23.700000762939453,
+    23.600000381469727,
+    41.29999923706055
+   ],
+   [
+    6.300000190734863,
+    4.400000095367432,
+    11.600000381469727
+   ],
+   [
+    9.800000190734863,
+    11.699999809265137,
+    15.899999618530273
+   ],
+   [
+    7.800000190734863,
+    24.399999618530273,
+    15.399999618530273
+   ],
+   [
+    8.600000381469727,
+    23.799999237060547,
+    19.299999237060547
+   ],
+   [
+    6.699999809265137,
+    19.799999237060547,
+    14.800000190734863
+   ],
+   [
+    10.0,
+    23.600000381469727,
+    19.399999618530273
+   ],
+   [
+    7.599999904632568,
+    24.799999237060547,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-pietralata-loredana-lipperini"
+}

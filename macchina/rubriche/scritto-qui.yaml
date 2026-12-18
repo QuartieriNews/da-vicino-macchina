@@ -1,0 +1,66 @@
+nome: "Scritto qui"
+slug: scritto-qui
+stato: prova
+promessa: "Un libro ha messo una storia proprio qui: riconosci il posto, e alla fine scopri quale libro è."
+pubblico: "chi abita nel quartiere o ci passa ogni giorno"
+
+calendario:
+  giorno: domenica
+  riserva: false
+  carosello: true
+
+reel:
+  durata_s: [35, 50]
+  voce: "Gemini TTS (voce della rubrica)"
+  modello_voce: gemini-3.1-flash-tts-preview
+  musica: "dal catalogo scritto-qui del magazzino"
+  struttura:
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "il luogo del quartiere riconoscibile, con il nome di apertura di dati/account.yaml"}
+    - {momento: episodio, da_s: 2, a_s: 32, cosa: "un solo episodio del libro raccontato con parole nostre, ambientato in un luogo preciso del quartiere"}
+    - {momento: rivelazione, da_s: 32, a_s: 40, cosa: "solo alla fine titolo e autore"}
+    - {momento: uscita, da_s: 40, a_s: 43, cosa: "una domanda o un invito a leggere, coda al massimo 3 secondi"}
+  stile: "foto vere del luogo, rivelazione del libro in chiusura"
+  codice: "claude/scritto-qui-codice.md e successivi"
+
+soggetti:
+  materia: limitata
+  fonti:
+    - "documenti dei libri (claude/scritto-qui-libri*.md, claude/scritto-qui-libri-pagine.md)"
+    - "Google Books, schede editoriali, recensioni"
+  regole:
+    - "libro di narrativa ambientato in un luogo preciso del quartiere o delle sue zone (dati/account.yaml)"
+    - "capitolo o pagina annotati che legano la storia al quartiere: senza, il reel non esce"
+    - "la storia si racconta con parole nostre: niente citazioni lunghe dal libro"
+  esclusi:
+    - "libri in cui il quartiere è solo nominato"
+    - "trame inventate o non verificate"
+  fatti_con_fonte: true
+  esaurito_quando: "non restano libri con un luogo preciso del quartiere e una pagina che lo conferma"
+
+revisore_contenuto:
+  criteri:
+    - "il luogo del quartiere è preciso e riconoscibile da chi ci abita"
+    - "l'episodio è raccontato con parole nostre e fa venire voglia di leggere il libro"
+    - "titolo e autore arrivano solo alla fine"
+    - "nessuna citazione lunga dal libro"
+    - "il legame con il quartiere ha una fonte (capitolo o pagina)"
+  esempi_buoni: []
+  esempi_cattivi: []
+
+revisore_reel:
+  criteri:
+    - "nei primi 2 secondi il luogo e il nome del quartiere"
+    - "immagini del luogo vero, pertinenti alla storia"
+    - "nessun cartello di solo testo oltre 3 secondi, stessa immagine al massimo 8"
+    - "la rivelazione del libro è chiara e leggibile"
+    - "coda al massimo 3 secondi; tutto lo schermo è usato; audio senza picchi"
+  difetti_noti: []
+
+didascalia:
+  modello: "Scritto qui: {luogo}.\n{episodio in una riga}\n\n{titolo} di {autore}.\n\n{domanda}\n\n{crediti}"
+  hashtag: []
+  crediti: true
+
+soglie:
+  contenuto: 6.5
+  reel: 6.5

@@ -1,0 +1,56 @@
+{
+ "id": "quiz-una-e-falsa-garbatella-3",
+ "rubrica": "una-e-falsa",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-a/quiz-una-e-falsa-garbatella-3.mp4",
+ "titolo": "Commodilla, la scritta in volgare · Adautto, «l'aggiunto» · Alvaro Amici, disco d'oro",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I fatti storici sulle Catacombe di Commodilla (la celebre iscrizione in volgare e l'etimologia di Adautto) sono autentici e fortemente legati all'area di San Paolo/Garbatella.",
+   "La bugia su Alvaro Amici, simbolo della Garbatella, è perfettamente verosimile e la spiegazione del mancato disco d'oro aggiunge una curiosità godibile.",
+   "Il primo e il secondo fatto riguardano entrambi lo stesso luogo (Commodilla), si poteva diversificare di più la provenienza dei tre aneddoti nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "In futuro conviene pescare i tre fatti da contesti o epoche diverse del quartiere invece di dedicarne due allo stesso sito (Catacombe di Commodilla).",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1149,
+   "token_out": 265,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica perfettamente rispettata, con hook rapido, carte chiare e chiusura completa.",
+   "Nessun difetto grave o lieve rilevato su ritmo, immagini o tempi di sosta.",
+   "Formato pulito ed efficace, ottima leggibilità delle schede."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5805,
+   "token_out": 137,
+   "usd": 0.00487,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:42"
+}

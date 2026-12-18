@@ -1,0 +1,166 @@
+{
+ "durata_s": 55.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A prima valle c'è la via di un uomo che parlava 78 lingue e via Giuseppe Mezzo Fanti. Ma chiera? Nasha Bologna nel 1774, figlio di un faligname, è una memoria fuori dal comune. A scuola conosce dei Gesuiti stranieri in esilio e parlando con loro in paralo sbedese, il tedesco, lo spagnolo, e alcune lingue dei nativi d'America. Divene in taprete, e professore di braico, arabo e greco. Il cinese gli resiste quattro mesi. L'orbiron lo chiama un mostro delle lingue. Ne parla quasi alla perfezione 38, il 340 un po' meno, senza mai uscire dall'Italia. Nel 1838 diventa cardinale. E tu quanto lingue senti parlare oggi per le strade di prima valle.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 7.1,
+    "t": "A prima valle c'è la via di un uomo che parlava 78 lingue e via Giuseppe Mezzo Fanti."
+   },
+   {
+    "da": 7.1,
+    "a": 8.6,
+    "t": "Ma chiera?"
+   },
+   {
+    "da": 8.6,
+    "a": 16.1,
+    "t": "Nasha Bologna nel 1774, figlio di un faligname, è una memoria fuori dal comune."
+   },
+   {
+    "da": 16.1,
+    "a": 23.6,
+    "t": "A scuola conosce dei Gesuiti stranieri in esilio e parlando con loro in paralo sbedese, il tedesco, lo spagnolo,"
+   },
+   {
+    "da": 23.6,
+    "a": 25.6,
+    "t": "e alcune lingue dei nativi d'America."
+   },
+   {
+    "da": 25.6,
+    "a": 30.6,
+    "t": "Divene in taprete, e professore di braico, arabo e greco."
+   },
+   {
+    "da": 30.6,
+    "a": 33.6,
+    "t": "Il cinese gli resiste quattro mesi."
+   },
+   {
+    "da": 33.6,
+    "a": 36.6,
+    "t": "L'orbiron lo chiama un mostro delle lingue."
+   },
+   {
+    "da": 36.6,
+    "a": 44.6,
+    "t": "Ne parla quasi alla perfezione 38, il 340 un po' meno, senza mai uscire dall'Italia."
+   },
+   {
+    "da": 44.6,
+    "a": 48.6,
+    "t": "Nel 1838 diventa cardinale."
+   },
+   {
+    "da": 48.6,
+    "a": 52.6,
+    "t": "E tu quanto lingue senti parlare oggi per le strade di prima valle."
+   }
+  ],
+  "fine_voce_s": 52.6,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    29.799999237060547,
+    31.299999237060547,
+    11.5
+   ],
+   [
+    14.300000190734863,
+    16.899999618530273,
+    7.599999904632568
+   ],
+   [
+    16.5,
+    22.0,
+    13.800000190734863
+   ],
+   [
+    16.600000381469727,
+    29.700000762939453,
+    17.799999237060547
+   ],
+   [
+    16.700000762939453,
+    29.399999618530273,
+    17.0
+   ],
+   [
+    18.100000381469727,
+    37.599998474121094,
+    16.399999618530273
+   ],
+   [
+    20.600000381469727,
+    36.900001525878906,
+    14.600000381469727
+   ],
+   [
+    17.299999237060547,
+    23.100000381469727,
+    21.0
+   ],
+   [
+    33.900001525878906,
+    38.29999923706055,
+    23.899999618530273
+   ],
+   [
+    15.600000381469727,
+    18.899999618530273,
+    16.0
+   ],
+   [
+    8.600000381469727,
+    17.5,
+    7.699999809265137
+   ],
+   [
+    16.299999237060547,
+    19.200000762939453,
+    13.699999809265137
+   ],
+   [
+    16.200000762939453,
+    20.5,
+    18.5
+   ],
+   [
+    36.0,
+    34.79999923706055,
+    12.600000381469727
+   ],
+   [
+    15.800000190734863,
+    31.299999237060547,
+    4.0
+   ],
+   [
+    13.5,
+    27.200000762939453,
+    15.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-primavalle-2"
+}

@@ -1,0 +1,151 @@
+{
+ "durata_s": 51.2,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tre cose su Torre Angela. Due sono vere. Una è una bugia. Uno, la via prenestina prende il nome da Preneste, l'antico nome di Tivoli. Due, Torbela Monaca non prende il nome da una suora. La Torre era di un certo Pietro Monaca. Tre, a Torre Moura, qui vicino, le strade portano nomi di Uccelli. Quale falscia? Quattro secondi. Falso, Preneste e Palestrina. E all'inizio la strada si chiamava via Gabbina. Portava la città di Gabbi. Due, vero, tre, vero. Ci si è cascato? Scrivi uno, due o tre. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.7,
+    "t": "Tre cose su Torre Angela. Due sono vere. Una è una bugia."
+   },
+   {
+    "da": 5.7,
+    "a": 11.4,
+    "t": "Uno, la via prenestina prende il nome da Preneste, l'antico nome di Tivoli."
+   },
+   {
+    "da": 11.4,
+    "a": 18.2,
+    "t": "Due, Torbela Monaca non prende il nome da una suora. La Torre era di un certo Pietro"
+   },
+   {
+    "da": 18.2,
+    "a": 19.2,
+    "t": "Monaca."
+   },
+   {
+    "da": 19.2,
+    "a": 24.1,
+    "t": "Tre, a Torre Moura, qui vicino, le strade portano nomi di Uccelli."
+   },
+   {
+    "da": 24.6,
+    "a": 26.9,
+    "t": "Quale falscia? Quattro secondi."
+   },
+   {
+    "da": 26.9,
+    "a": 37.8,
+    "t": "Falso, Preneste e Palestrina. E all'inizio la strada si chiamava via Gabbina."
+   },
+   {
+    "da": 37.8,
+    "a": 42.5,
+    "t": "Portava la città di Gabbi. Due, vero, tre, vero."
+   },
+   {
+    "da": 42.5,
+    "a": 48.7,
+    "t": "Ci si è cascato? Scrivi uno, due o tre. Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 48.7,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.0 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.50 LUFS, picco 1.16)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   14.600000381469727,
+   14.300000190734863,
+   1.0
+  ],
+  [
+   14.699999809265137,
+   17.5,
+   1.0
+  ],
+  [
+   23.200000762939453,
+   33.099998474121094,
+   6.300000190734863
+  ],
+  [
+   22.799999237060547,
+   33.099998474121094,
+   6.300000190734863
+  ],
+  [
+   16.799999237060547,
+   30.600000381469727,
+   6.300000190734863
+  ],
+  [
+   17.200000762939453,
+   30.899999618530273,
+   6.300000190734863
+  ],
+  [
+   11.5,
+   23.0,
+   6.5
+  ],
+  [
+   11.699999809265137,
+   23.299999237060547,
+   6.5
+  ],
+  [
+   16.700000762939453,
+   28.5,
+   3.0999999046325684
+  ],
+  [
+   17.299999237060547,
+   28.799999237060547,
+   2.200000047683716
+  ],
+  [
+   21.700000762939453,
+   28.5,
+   1.0
+  ],
+  [
+   21.799999237060547,
+   28.600000381469727,
+   1.0
+  ],
+  [
+   21.799999237060547,
+   32.0,
+   1.0
+  ],
+  [
+   21.799999237060547,
+   36.900001525878906,
+   1.0
+  ],
+  [
+   8.800000190734863,
+   10.800000190734863,
+   1.0
+  ],
+  [
+   8.800000190734863,
+   10.899999618530273,
+   1.0
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.62
+}

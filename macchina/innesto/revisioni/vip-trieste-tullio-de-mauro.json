@@ -1,0 +1,77 @@
+{
+ "id": "vip-trieste-tullio-de-mauro",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-tullio-de-mauro.mp4",
+ "titolo": "vip trieste tullio de mauro",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale della rubrica: aver solo studiato nel quartiere (al Giulio Cesare) non basta.",
+   "Manca del tutto una casa, un luogo di vita o un aneddoto legato alle strade del quartiere Trieste.",
+   "La maggior parte del testo è una biografia generale o accademica non legata alla zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Integrare l'indirizzo dove De Mauro ha vissuto o abitato nel quartiere, altrimenti il soggetto non rispetta le regole della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un episodio o dettaglio legato alla sua vita quotidiana nel quartiere oltre agli anni di scuola.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "La regola della rubrica esclude esplicitamente chi ha 'solo lavorato o studiato' nel quartiere: se non ha vissuto a Trieste-Salario il soggetto non è valido."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1080,
+   "token_out": 307,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Manca la formula obbligatoria «quartieri Trieste e Salario» all'inizio sia nel parlato che nel testo scritto (-1).",
+   "Presenza di schermate grafiche con icone e testo al posto dei luoghi reali della storia tra i secondi 15-28, 33-38 e 41-51 (-0.5).",
+   "Chiusura corretta con domanda a tema e rispetto dei tempi tecnici di durata e coda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0s cambiare la prima scritta e la voce: dire «Nei quartieri Trieste e Salario, corso Trieste, liceo Giulio Cesare...» invece di dire solo «Corso Trieste»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "ai secondi 15-28, 33-38 e 41-51 sostituire le schermate grafiche color pergamena con fotografie e filmati reali (Tullio De Mauro, libri storici, la sede Rai o il liceo)",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6122,
+   "token_out": 341,
+   "usd": 0.00587,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Corso Trieste, l'iceo Giulio Cesare, qui ha studiato il linguista che ha fatto u…»): va detto «quartieri Trieste e Salario»",
+  "fatto da verificare: La regola della rubrica esclude esplicitamente chi ha 'solo lavorato o studiato' nel quartiere: se non ha vissuto a Trieste-Salario il soggetto non è valido."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:00"
+}

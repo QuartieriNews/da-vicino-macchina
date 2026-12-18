@@ -1,0 +1,183 @@
+{
+ "durata_s": 52.86,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -1.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Piri ki! È que qua, carta di Indy Rinda. Se queste parole vi fanno sorridere, il merito è di un signore che abitava qui, sulla nomentana, al civico 761, peppino de Philipo. Figlio del comediografo Eduardo Scarpetta, debuta a 6 anni proprio a Roma al Teatro Valle nel ruolo del piccolo peppiniello. 1931, fonda con i fratelli Eduardo e Titina, la compagnia dei de Philipo. Torne in tutta Italia, teatri, sempre pieni, poi cinema e contoto, forma una delle coppie comiche più celebri del cinema italiano, dalla banda degli onesti, attoto peppino e la mala finina. Lavor anche con felini. E il tipo inventa pappagone, il servitore con una lingua tutta sua entrata nel parlato di tutti gli italiani. Al 761 dell'anomentana, lo ricorda una targa.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 1.7,
+    "t": "Piri ki!"
+   },
+   {
+    "da": 1.7,
+    "a": 4.7,
+    "t": "È que qua, carta di Indy Rinda."
+   },
+   {
+    "da": 4.7,
+    "a": 9.0,
+    "t": "Se queste parole vi fanno sorridere, il merito è di un signore che abitava qui, sulla"
+   },
+   {
+    "da": 9.0,
+    "a": 13.7,
+    "t": "nomentana, al civico 761, peppino de Philipo."
+   },
+   {
+    "da": 13.7,
+    "a": 18.7,
+    "t": "Figlio del comediografo Eduardo Scarpetta, debuta a 6 anni proprio a Roma al Teatro Valle"
+   },
+   {
+    "da": 18.7,
+    "a": 20.7,
+    "t": "nel ruolo del piccolo peppiniello."
+   },
+   {
+    "da": 20.7,
+    "a": 25.7,
+    "t": "1931, fonda con i fratelli Eduardo e Titina, la compagnia dei de Philipo."
+   },
+   {
+    "da": 25.7,
+    "a": 31.3,
+    "t": "Torne in tutta Italia, teatri, sempre pieni, poi cinema e contoto, forma una delle coppie"
+   },
+   {
+    "da": 31.3,
+    "a": 36.7,
+    "t": "comiche più celebri del cinema italiano, dalla banda degli onesti, attoto peppino e la"
+   },
+   {
+    "da": 36.7,
+    "a": 37.7,
+    "t": "mala finina."
+   },
+   {
+    "da": 37.7,
+    "a": 38.7,
+    "t": "Lavor anche con felini."
+   },
+   {
+    "da": 38.7,
+    "a": 43.6,
+    "t": "E il tipo inventa pappagone, il servitore con una lingua tutta sua entrata nel parlato"
+   },
+   {
+    "da": 43.6,
+    "a": 44.6,
+    "t": "di tutti gli italiani."
+   },
+   {
+    "da": 44.6,
+    "a": 48.4,
+    "t": "Al 761 dell'anomentana, lo ricorda una targa."
+   }
+  ],
+  "fine_voce_s": 48.4,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    12.199999809265137,
+    12.600000381469727,
+    2.9000000953674316
+   ],
+   [
+    12.199999809265137,
+    34.29999923706055,
+    13.0
+   ],
+   [
+    12.399999618530273,
+    34.400001525878906,
+    13.199999809265137
+   ],
+   [
+    43.79999923706055,
+    32.5,
+    33.0
+   ],
+   [
+    24.799999237060547,
+    31.399999618530273,
+    16.299999237060547
+   ],
+   [
+    36.29999923706055,
+    50.5,
+    36.0
+   ],
+   [
+    15.199999809265137,
+    14.800000190734863,
+    11.0
+   ],
+   [
+    15.399999618530273,
+    19.399999618530273,
+    11.600000381469727
+   ],
+   [
+    15.399999618530273,
+    30.899999618530273,
+    17.700000762939453
+   ],
+   [
+    11.5,
+    32.29999923706055,
+    16.399999618530273
+   ],
+   [
+    12.199999809265137,
+    32.099998474121094,
+    16.799999237060547
+   ],
+   [
+    31.799999237060547,
+    36.70000076293945,
+    26.799999237060547
+   ],
+   [
+    9.0,
+    20.299999237060547,
+    15.899999618530273
+   ],
+   [
+    9.0,
+    20.200000762939453,
+    16.0
+   ],
+   [
+    6.900000095367432,
+    21.700000762939453,
+    8.699999809265137
+   ],
+   [
+    8.300000190734863,
+    28.0,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-montesacro-peppino-de-filippo"
+}

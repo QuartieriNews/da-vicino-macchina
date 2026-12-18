@@ -1,0 +1,141 @@
+{
+ "durata_s": 41.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Villaggio Giuliano dal Mata. Qui vive Oreste, Esule dall'Istria, è arrivato a Roma nel 1952. Prima di morire chiede di vedere un amico, il commissario Ponsetti. Ma è troppo tardi. Ghi ecce a Nidopo, suo figlio apre la cassa forte di casa. Dentro c'è una pistola della guerra, ancora carica, e la lettera di una donna a un certo ulyse. Chi era davvero Oreste? Questa storia è in un libro. La vendetta di Oreste, vi giovani ricciardi, e tu alla laurintina. Quale storia hai sentito raccontare?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 8.7,
+    "t": "Villaggio Giuliano dal Mata. Qui vive Oreste, Esule dall'Istria, è arrivato a Roma nel 1952."
+   },
+   {
+    "da": 8.7,
+    "a": 13.4,
+    "t": "Prima di morire chiede di vedere un amico, il commissario Ponsetti."
+   },
+   {
+    "da": 13.4,
+    "a": 19.2,
+    "t": "Ma è troppo tardi. Ghi ecce a Nidopo, suo figlio apre la cassa forte di casa."
+   },
+   {
+    "da": 19.2,
+    "a": 26.7,
+    "t": "Dentro c'è una pistola della guerra, ancora carica, e la lettera di una donna a un certo ulyse."
+   },
+   {
+    "da": 26.7,
+    "a": 33.5,
+    "t": "Chi era davvero Oreste? Questa storia è in un libro. La vendetta di Oreste,"
+   },
+   {
+    "da": 33.5,
+    "a": 39.6,
+    "t": "vi giovani ricciardi, e tu alla laurintina. Quale storia hai sentito raccontare?"
+   }
+  ],
+  "fine_voce_s": 39.6,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 1.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    33.70000076293945,
+    43.70000076293945,
+    11.199999809265137
+   ],
+   [
+    23.299999237060547,
+    45.20000076293945,
+    11.800000190734863
+   ],
+   [
+    27.399999618530273,
+    35.5,
+    16.0
+   ],
+   [
+    14.5,
+    28.899999618530273,
+    11.199999809265137
+   ],
+   [
+    13.5,
+    39.099998474121094,
+    11.199999809265137
+   ],
+   [
+    12.5,
+    27.5,
+    10.899999618530273
+   ],
+   [
+    20.600000381469727,
+    25.5,
+    9.699999809265137
+   ],
+   [
+    14.100000381469727,
+    31.399999618530273,
+    6.699999809265137
+   ],
+   [
+    3.5999999046325684,
+    27.799999237060547,
+    1.600000023841858
+   ],
+   [
+    18.600000381469727,
+    41.5,
+    20.200000762939453
+   ],
+   [
+    19.0,
+    42.0,
+    4.300000190734863
+   ],
+   [
+    19.0,
+    46.099998474121094,
+    3.9000000953674316
+   ],
+   [
+    26.600000381469727,
+    31.299999237060547,
+    18.100000381469727
+   ],
+   [
+    26.899999618530273,
+    35.599998474121094,
+    17.600000381469727
+   ],
+   [
+    19.700000762939453,
+    26.600000381469727,
+    9.699999809265137
+   ],
+   [
+    19.700000762939453,
+    26.600000381469727,
+    9.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-torrino-04-la-vendetta-di-oreste"
+}

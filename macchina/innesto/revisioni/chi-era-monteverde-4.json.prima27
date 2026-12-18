@@ -1,0 +1,76 @@
+{
+ "id": "chi-era-monteverde-4",
+ "rubrica": "chi-era",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-12-monteverde/Chi era - Monteverde 4 - Via Francesco Daverio.mp4",
+ "titolo": "Monteverde 4 - Via Francesco Daverio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il territorio è perfetto, dato che Daverio è morto proprio sul Gianicolo durante i combattimenti del 1849.",
+   "La struttura è una cronologia biografica classica, manca un aneddoto specifico che crei una vera sorpresa.",
+   "La domanda finale è tronca o mal formulata nella trascrizione e non stimola una vera conversazione locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio vivo o sorprendente sulla battaglia di Villa Corsini invece di fare il solo elenco delle date di morte dei tre varesini.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Formulare chiaramente la domanda finale sul luogo, chiedendo ad esempio se chi vive a Monteverde conosceva il legame tra via Daverio e Villa Corsini al Gianicolo.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Daverio morì il 3 giugno 1849 durante l'assalto a Villa Corsini (Casino dei Quattro Venti), non genericamente 'sotto il fuoco nemico sul Gianicolo', ed era capo di stato maggiore di Garibaldi: specificarlo darebbe forza al racconto."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1044,
+   "token_out": 350,
+   "usd": 0.0021,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8: tolto 1 punto perché a 19s-24s c'è una schermata di solo sfondo verde con testo per circa 5 secondi (difetto grave)",
+   "Tolto mezzo punto perché a 45s-47s e 51s-54s si ripetono schermate quasi identiche di solo testo verde (difetto lieve)",
+   "Contenuto storico interessante e mappa/targa ben inserite, ma l'uso di schermate verdi vuote toglie valore visivo al racconto"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 19s e a 51s sostituire i cartelli a tutto schermo su fondo verde con incisioni d'epoca, dipinti o mappe dei moti/combattimenti.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 45s inserire un ritratto d'epoca o un'illustrazione di Enrico Dandolo o della battaglia invece della schermata di solo testo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6529,
+   "token_out": 326,
+   "usd": 0.00612,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Daverio morì il 3 giugno 1849 durante l'assalto a Villa Corsini (Casino dei Quattro Venti), non genericamente 'sotto il fuoco nemico sul Gianicolo', ed era capo di stato maggiore di Garibaldi: specificarlo darebbe forza al racconto."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Daverio morì il 3 giugno 1849 durante l'assalto a Villa Corsini (Casino dei Quattro Venti), non genericamente 'sotto il fuoco nemico sul Gianicolo', ed era capo di stato maggiore di Garibaldi: specificarlo darebbe forza al racconto."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:03"
+}

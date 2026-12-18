@@ -1,0 +1,85 @@
+{
+ "slug": "centocelle_7",
+ "durata": 55.1,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 4.68,
+   "durata": 4.68,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 4.68,
+   "a": 9.43,
+   "durata": 4.76,
+   "immagine": "centocelle_7.png"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 9.43,
+   "a": 15.01,
+   "durata": 5.58,
+   "immagine": "c40c716ec4.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 15.01,
+   "a": 21.05,
+   "durata": 6.04,
+   "immagine": "057d852079.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 21.05,
+   "a": 22.91,
+   "durata": 1.86,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 22.91,
+   "a": 29.65,
+   "durata": 6.74,
+   "immagine": "scritto-qui-centocelle-lago-ex-snia-lago-ex-snia-viscosa-in-rome-3.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 29.65,
+   "a": 36.02,
+   "durata": 6.38,
+   "immagine": "scritto-qui-centocelle-lago-ex-snia-lago-ex-snia-viscosa-in-rome.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 36.02,
+   "a": 38.38,
+   "durata": 2.36,
+   "immagine": "scritto-qui-centocelle-lago-ex-snia-il-laghetto-naturale-all-interno-della-citta.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 38.38,
+   "a": 41.48,
+   "durata": 3.1,
+   "immagine": "0e26577ed9.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 41.48,
+   "a": 46.88,
+   "durata": 5.4,
+   "immagine": "c40c716ec4.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 46.88,
+   "a": 52.9,
+   "durata": 6.02,
+   "immagine": ""
+  }
+ ],
+ "problemi": []
+}

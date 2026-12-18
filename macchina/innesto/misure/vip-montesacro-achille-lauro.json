@@ -1,0 +1,163 @@
+{
+ "durata_s": 51.36,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Sono due zone di visse solo da un ponte che attraversa al fiume anine. Da una parte il quartiere Trieste, parico, dall'altra concadoro, una zona popolare, dove cresce un ragazzo timido, l'Auro dei Marinis. Erano i tempi del Catechismo, di mia mamma che mi chiedeva di sorridere, anche se non avevo nessuna voglia di farlo. NATO, verona nel 1990, a quattro orticiani va a vivere con il fratello maggiore Federico, che lo porta nel repander ground. Nel 2019 arriva a Sarremo Corròl-Srois, nel 2020 torna con Menefrego. Nel 2021, mille confede, ziovi e taberti, resta prima in classifica per cinque settimane. Nel 2026 conduce una serata di Sarremo e della sua periferia dice, mi ha dato molto più di quello che mi ha tolto.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 4.7,
+    "t": "Sono due zone di visse solo da un ponte che attraversa al fiume anine."
+   },
+   {
+    "da": 4.7,
+    "a": 10.7,
+    "t": "Da una parte il quartiere Trieste, parico, dall'altra concadoro, una zona popolare, dove cresce"
+   },
+   {
+    "da": 10.7,
+    "a": 13.7,
+    "t": "un ragazzo timido, l'Auro dei Marinis."
+   },
+   {
+    "da": 13.7,
+    "a": 18.4,
+    "t": "Erano i tempi del Catechismo, di mia mamma che mi chiedeva di sorridere, anche se non"
+   },
+   {
+    "da": 18.4,
+    "a": 20.4,
+    "t": "avevo nessuna voglia di farlo."
+   },
+   {
+    "da": 20.4,
+    "a": 26.0,
+    "t": "NATO, verona nel 1990, a quattro orticiani va a vivere con il fratello maggiore Federico,"
+   },
+   {
+    "da": 26.0,
+    "a": 28.0,
+    "t": "che lo porta nel repander ground."
+   },
+   {
+    "da": 28.0,
+    "a": 33.0,
+    "t": "Nel 2019 arriva a Sarremo Corròl-Srois, nel 2020 torna con Menefrego."
+   },
+   {
+    "da": 33.0,
+    "a": 39.0,
+    "t": "Nel 2021, mille confede, ziovi e taberti, resta prima in classifica per cinque settimane."
+   },
+   {
+    "da": 39.0,
+    "a": 47.0,
+    "t": "Nel 2026 conduce una serata di Sarremo e della sua periferia dice, mi ha dato molto più di quello che mi ha tolto."
+   }
+  ],
+  "fine_voce_s": 47.0,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    4.0,
+    8.199999809265137,
+    9.100000381469727
+   ],
+   [
+    4.800000190734863,
+    31.899999618530273,
+    11.899999618530273
+   ],
+   [
+    35.29999923706055,
+    34.099998474121094,
+    50.20000076293945
+   ],
+   [
+    6.0,
+    18.0,
+    9.800000190734863
+   ],
+   [
+    19.700000762939453,
+    4.300000190734863,
+    6.800000190734863
+   ],
+   [
+    5.300000190734863,
+    25.5,
+    6.5
+   ],
+   [
+    4.699999809265137,
+    24.5,
+    7.400000095367432
+   ],
+   [
+    4.099999904632568,
+    16.700000762939453,
+    3.5999999046325684
+   ],
+   [
+    4.199999809265137,
+    29.0,
+    7.0
+   ],
+   [
+    4.199999809265137,
+    17.399999618530273,
+    8.899999618530273
+   ],
+   [
+    13.800000190734863,
+    8.199999809265137,
+    6.199999809265137
+   ],
+   [
+    13.699999809265137,
+    15.5,
+    12.199999809265137
+   ],
+   [
+    9.0,
+    9.0,
+    15.5
+   ],
+   [
+    9.699999809265137,
+    8.699999809265137,
+    17.799999237060547
+   ],
+   [
+    4.900000095367432,
+    24.899999618530273,
+    6.099999904632568
+   ],
+   [
+    8.399999618530273,
+    28.0,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-montesacro-achille-lauro"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "scritto-qui-torrino-02-arrivederci-roma",
+ "rubrica": "scritto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-torrino-02-arrivederci-roma-1080p.mp4",
+ "titolo": "scritto qui torrino 02 arrivederci roma",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il luogo è preciso (Viale Pasteur all'EUR) e l'aneddoto di trama è incuriosente",
+   "Manca una vera descrizione riconoscibile del contesto urbano di viale Pasteur per chi ci passa ogni giorno",
+   "La domanda finale sulle vie in cui si lavora è un po' generica"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio visivo o caratteristico di Viale Pasteur (gli uffici, i palazzi del dopoguerra, il viavai) per far riconoscere meglio l'atmosfera del posto prima di svelare l'azione",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Migliorare la domanda finale legandola più al mistero del libro o alla routine degli uffici dell'Eur",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1023,
+   "token_out": 278,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto (difetto grave) perché nei primi 2 secondi la voce dice solo 'EUR' e nella copertina 'a due passi dal Torrino', violando la regola del nome 'quartiere Torrino' all'apertura.",
+   "Tolto 0.5 punti (difetto lieve) per l'animazione grafica dell'anello su sfondo nero da 18 s a 28 s (10 secondi totali di grafica/illustrazione fuori dallo stile fotografico e dal quartiere)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la voce dice solo 'EUR' e la scritta dice 'a due passi dal Torrino': per regola dell'account deve esplicitare 'quartiere Torrino' sia a voce sia nel testo di apertura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 18 a 28 s l'illustrazione dell'anello su sfondo nero dura 10 secondi: accorciarla o alternarla a foto del quartiere per mantenere lo stile fotografico dei luoghi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4873,
+   "token_out": 347,
+   "usd": 0.00496,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:30"
+}

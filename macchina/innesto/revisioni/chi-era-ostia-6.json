@@ -1,0 +1,82 @@
+{
+ "id": "chi-era-ostia-6",
+ "rubrica": "chi-era",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-10-ostia/Chi era - Ostia 6 - Lungomare Duilio.mp4",
+ "titolo": "Ostia 6 - Lungomare Duilio",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Ostia è puramente toponomastico: si racconta solo la celebre battaglia di Milazzo di storia romana scolastica.",
+   "Manca un vero aneddoto sorprendente o una connessione reale tra il personaggio storico e la storia locale di Ostia.",
+   "La domanda finale è generica e poco coinvolgente per i residenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un aggancio locale sul perché a Ostia fu intitolato il lungomare proprio a Duilio (ad esempio la toponomastica navale del lido durante lo sviluppo balneare degli anni '20/'30).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la data del consolato e della battaglia di Milazzo, avvenuta nel 260 a.C. e non nel 266 a.C.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda finale chiedendo quale tratto o stabilimento del lungomare Duilio frequentano di più o se conoscevano l'invenzione del 'corvo'.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Gaio Duilio fu console e vinse la battaglia di Milazzo nel 260 a.C., non nel 266 a.C."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1051,
+   "token_out": 402,
+   "usd": 0.0023,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 0.5 per ripetizione della stessa immagine (la sezione della nave a 0:14 e 0:31, il corvo a 0:19 e 0:28).",
+   "Togli 0.5 per uso non ottimale dello schermo con sfondo a texture blu e cartelli di testo/immagini piccole fluttuanti (es. a 0:10, 0:25, 0:36).",
+   "Narrazione chiara e ottimo aggancio iniziale, ritmo fluido e rispetto dei tempi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0:28 e 0:31 evitare di riproporre le stesse identiche immagini già viste a 0:14 e 0:19: inserire altre illustrazioni o dettagli dello scontro navale.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Nelle scene con sfondo blu punteggiato (0:10, 0:25, 0:36) usare immagini a tutto schermo o mappe invece di semplici cartelli di testo centrati.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5988,
+   "token_out": 359,
+   "usd": 0.00584,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Gaio Duilio fu console e vinse la battaglia di Milazzo nel 260 a.C., non nel 266 a.C."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: Gaio Duilio fu console e vinse la battaglia di Milazzo nel 260 a.C., non nel 266 a.C."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:05"
+}

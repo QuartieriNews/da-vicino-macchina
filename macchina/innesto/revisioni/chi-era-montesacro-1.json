@@ -1,0 +1,79 @@
+{
+ "id": "chi-era-montesacro-1",
+ "rubrica": "chi-era",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-03-montesacro/Chi era - Montesacro 1 - Piazza Menenio Agrippa.mp4",
+ "titolo": "Montesacro 1 - Piazza Menenio Agrippa",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è fondativo e perfetto per Montesacro.",
+   "L'apologo delle membra e dello stomaco è famosissimo, manca un vero elemento di sorpresa inedito.",
+   "Manca completamente la domanda finale di ingaggio rivolta a chi abita o passa lì."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere in chiusura una domanda diretta sul quartiere per stimolare i commenti, ad esempio chiedendo qual è lo scorcio preferito della piazza o se conoscevano l'origine del nome del colle.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire il racconto con un dettaglio meno scolastico sulla secessione o sulla statua/struttura della piazza stessa per dare più valore locale al residente.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1036,
+   "token_out": 277,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Manca completamente la mappa stradale con la via/piazza evidenziata in oro nei primi secondi (-1 punto grave).",
+   "Molte scene mostrano solo incisioni piccole al centro su sfondo generico a trama verde, sprecando gran parte dello schermo (-1 punto grave).",
+   "La chiusura a 50s non contiene alcuna domanda o invito a rispondere per il pubblico (-0.5 punti lieve). Calcolo: 8 - 1 - 1 - 0.5 = 5.5, arrotondato a 6."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 2s inserire la mappa OpenStreetMap con Piazza Menenio Agrippa evidenziata in oro insieme alla targa stradale.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 6s a 40s riempire l'intero schermo verticale (9:16) con le immagini storiche ed evocative anziché riquadri piccoli su sfondo verde.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50s aggiungere una domanda scritta e parlata rivolta agli abitanti (es. 'Conoscevi la storia di questa piazza?') per stimolare i commenti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6171,
+   "token_out": 385,
+   "usd": 0.00607,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:59"
+}

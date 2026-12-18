@@ -1,0 +1,181 @@
+{
+ "durata_s": 56.7,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Prati c'è la via di un uomo che per cinque anni vi aggio con il corpo della moglie. È via Pietro della Valle, ma chiera. Un nobile romano nato nel 1586. Nel 1614, dopo una delusione d'amore, parte per l'oriente. Constantinopoli, il Cairo, Gerusalemme. Abbagdad sposa una donna cristiana, settimani, e con lei arriva in Persia. A Persepoli copia cinque segni di una scrittura misteriosa. È il primo europeo ad descrivere il cune di forme. Poi ma animoore. Lui la fa mummificare e la porta con si per cinque anni, fino a Roma, dove la si perisce all'aracoili. Dall'oriente porta in Europa anche i primi gatti d'angora. Di tu mi hai mai visto uno in via Pietro della Valle.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.4,
+    "t": "A Prati c'è la via di un uomo che per cinque anni vi aggio con il corpo della moglie."
+   },
+   {
+    "da": 6.4,
+    "a": 9.6,
+    "t": "È via Pietro della Valle, ma chiera."
+   },
+   {
+    "da": 9.6,
+    "a": 13.7,
+    "t": "Un nobile romano nato nel 1586."
+   },
+   {
+    "da": 13.7,
+    "a": 18.7,
+    "t": "Nel 1614, dopo una delusione d'amore, parte per l'oriente."
+   },
+   {
+    "da": 18.7,
+    "a": 22.1,
+    "t": "Constantinopoli, il Cairo, Gerusalemme."
+   },
+   {
+    "da": 22.1,
+    "a": 26.0,
+    "t": "Abbagdad sposa una donna cristiana, settimani,"
+   },
+   {
+    "da": 26.0,
+    "a": 28.2,
+    "t": "e con lei arriva in Persia."
+   },
+   {
+    "da": 28.2,
+    "a": 32.4,
+    "t": "A Persepoli copia cinque segni di una scrittura misteriosa."
+   },
+   {
+    "da": 32.4,
+    "a": 36.6,
+    "t": "È il primo europeo ad descrivere il cune di forme."
+   },
+   {
+    "da": 36.6,
+    "a": 38.4,
+    "t": "Poi ma animoore."
+   },
+   {
+    "da": 38.4,
+    "a": 43.8,
+    "t": "Lui la fa mummificare e la porta con si per cinque anni, fino a Roma,"
+   },
+   {
+    "da": 43.8,
+    "a": 46.6,
+    "t": "dove la si perisce all'aracoili."
+   },
+   {
+    "da": 46.6,
+    "a": 50.7,
+    "t": "Dall'oriente porta in Europa anche i primi gatti d'angora."
+   },
+   {
+    "da": 50.7,
+    "a": 53.9,
+    "t": "Di tu mi hai mai visto uno in via Pietro della Valle."
+   }
+  ],
+  "fine_voce_s": 53.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.600000381469727,
+    30.200000762939453,
+    8.600000381469727
+   ],
+   [
+    23.600000381469727,
+    29.600000381469727,
+    9.0
+   ],
+   [
+    19.799999237060547,
+    25.399999618530273,
+    15.300000190734863
+   ],
+   [
+    22.700000762939453,
+    34.70000076293945,
+    16.899999618530273
+   ],
+   [
+    20.399999618530273,
+    26.600000381469727,
+    17.899999618530273
+   ],
+   [
+    24.100000381469727,
+    22.700000762939453,
+    15.899999618530273
+   ],
+   [
+    20.700000762939453,
+    27.899999618530273,
+    18.299999237060547
+   ],
+   [
+    20.299999237060547,
+    33.70000076293945,
+    21.200000762939453
+   ],
+   [
+    15.0,
+    36.900001525878906,
+    24.899999618530273
+   ],
+   [
+    15.5,
+    38.400001525878906,
+    25.100000381469727
+   ],
+   [
+    20.5,
+    22.600000381469727,
+    14.0
+   ],
+   [
+    20.700000762939453,
+    24.0,
+    18.5
+   ],
+   [
+    27.399999618530273,
+    31.899999618530273,
+    12.399999618530273
+   ],
+   [
+    9.800000190734863,
+    16.899999618530273,
+    13.699999809265137
+   ],
+   [
+    15.699999809265137,
+    28.0,
+    5.199999809265137
+   ],
+   [
+    13.399999618530273,
+    23.200000762939453,
+    16.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via di un uomo che per cinque anni vi aggio con il corpo della mo…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-prati-2"
+}

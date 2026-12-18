@@ -1,0 +1,84 @@
+{
+ "id": "chi-era-trieste-salario-1",
+ "rubrica": "chi-era",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-02-trieste/Chi era - Trieste-Salario 1 - Viale Regina Margherita.mp4",
+ "titolo": "Trieste-Salario 1 - Viale Regina Margherita",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non c'è alcun legame reale con il quartiere se non l'intitolazione della strada.",
+   "È un elenco di aneddoti notissimi a tutti gli italiani (pizza Margherita, Carducci) senza sorpresa.",
+   "Manca del tutto la domanda finale che invita all'interazione sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Trova un aneddoto specifico che colleghi la Regina Margherita a questa zona di Roma (es. passaggi a Villa Ada/Savoia, la costruzione del viale per collegare i nuovi quartieri) anziché raccontare la solita storia della pizza.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi una domanda finale rivolta a chi vive o passa per viale Regina Margherita (ad esempio legata a un punto riconoscibile del viale o alle sue abitudini).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1035,
+   "token_out": 291,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca del tutto la mappa vera OSM con la via evidenziata in oro nei primi secondi (-1 difetto grave).",
+   "Apertura non conforme: la prima frase non nomina affatto i «quartieri Trieste e Salario» e non si capisce il quartiere (-1 difetto grave).",
+   "Troppo spazio vuoto con texture blu per gran parte del video, cartello di solo testo a 46s (-0.5) e chiusura senza domanda o invito a rispondere (-0.5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la voce deve iniziare nominando «Nei quartieri Trieste e Salario...» per rispettare la regola dei nomi dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:02 inserire la mappa reale OSM con Viale Regina Margherita evidenziata in oro sotto la targa, come previsto dal formato.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:46 sostituire il cartello di solo testo su fondo blu (1880 Puccini) con un'immagine o documento d'epoca a schermo intero.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 00:52 inserire nella chiusura una domanda diretta sul luogo, sia detta che scritta, per stimolare i commenti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6538,
+   "token_out": 444,
+   "usd": 0.00657,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:15"
+}

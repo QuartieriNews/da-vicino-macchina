@@ -1,0 +1,63 @@
+{
+ "durata_s": 57.51,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -0.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Montesacro 1925. Una domanda per chi passa da Piazza Sempione. Ed ecco a voi il quizzone di Montesacro. Gira la ruota! Tema di oggi? Come era? 1925. In Piazza Sempione apre la Chiesa dei Sant'Iangeli Custodi. Il nome ricorda un'altra Chiesa di Roma, che stava per essere demolita. Dove si trovava? In via del Tritone? In Piazza Venezia? O in via dei fori? Cinque secondi. In via del Tritone! La strada veniva allargata e la vecchia Chiesa doveva sparire. La nuova la progetto Gustavo Giovannoni, l'architetto della città giardino. Raddopi, il Papa di Allura, aiutò a costruirla. Con quanto? Rispondi nei commenti!",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.8,
+    "t": "Montesacro 1925. Una domanda per chi passa da Piazza Sempione."
+   },
+   {
+    "da": 5.8,
+    "a": 11.0,
+    "t": "Ed ecco a voi il quizzone di Montesacro. Gira la ruota!"
+   },
+   {
+    "da": 11.0,
+    "a": 19.6,
+    "t": "Tema di oggi? Come era? 1925. In Piazza Sempione apre la Chiesa dei"
+   },
+   {
+    "da": 19.6,
+    "a": 24.5,
+    "t": "Sant'Iangeli Custodi. Il nome ricorda un'altra Chiesa di Roma, che stava per essere demolita."
+   },
+   {
+    "da": 24.5,
+    "a": 30.0,
+    "t": "Dove si trovava? In via del Tritone? In Piazza Venezia? O in via dei fori?"
+   },
+   {
+    "da": 30.0,
+    "a": 41.7,
+    "t": "Cinque secondi. In via del Tritone! La strada veniva allargata e la vecchia Chiesa doveva sparire."
+   },
+   {
+    "da": 41.7,
+    "a": 46.1,
+    "t": "La nuova la progetto Gustavo Giovannoni, l'architetto della città giardino."
+   },
+   {
+    "da": 46.1,
+    "a": 52.8,
+    "t": "Raddopi, il Papa di Allura, aiutò a costruirla. Con quanto? Rispondi nei commenti!"
+   }
+  ],
+  "fine_voce_s": 52.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 6.3,
+ "avvisi": [
+  "picco audio -0.4 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.7 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

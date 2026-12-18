@@ -1,0 +1,173 @@
+{
+ "durata_s": 66.9,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ammonte sacro c'è una piazza che ricorda una strada buluta da napoleone che però lui non percorse mai è piazza semplione ma che cos'è il semplione? è un passo delle alpi tra la svezzera e l'Italia. Nel 1800 napoleone buona parte decide di trasformare la vecchia mola tiera in una strada verly carrozze il passaggio li sembra più comodo del gran zambernardo. Nel maggio del 1805 si fa incoronare Rinditalia e vuole tornare a parigi proprio dal semplione ma la strada non è pronta. Si inaugura solo il 9 ottobre 1805 con qualche mese di ritardo in napoleone sul semplione non ci passere al mai. Un secolo dopo nel 1906 sotto il passo si abre il traforo del semplione. Per 76 anni la galleria ferroviaria più lunga del mondo. Piazza semplione, la traversi di cursa?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Ammonte sacro c'è una piazza che ricorda una strada buluta da napoleone che però lui non percorse mai"
+   },
+   {
+    "da": 7.0,
+    "a": 11.0,
+    "t": "è piazza semplione ma che cos'è il semplione?"
+   },
+   {
+    "da": 11.0,
+    "a": 15.0,
+    "t": "è un passo delle alpi tra la svezzera e l'Italia."
+   },
+   {
+    "da": 15.0,
+    "a": 22.0,
+    "t": "Nel 1800 napoleone buona parte decide di trasformare la vecchia mola tiera in una strada verly carrozze"
+   },
+   {
+    "da": 22.0,
+    "a": 26.0,
+    "t": "il passaggio li sembra più comodo del gran zambernardo."
+   },
+   {
+    "da": 26.0,
+    "a": 33.5,
+    "t": "Nel maggio del 1805 si fa incoronare Rinditalia e vuole tornare a parigi proprio dal"
+   },
+   {
+    "da": 33.5,
+    "a": 36.0,
+    "t": "semplione ma la strada non è pronta."
+   },
+   {
+    "da": 36.0,
+    "a": 44.0,
+    "t": "Si inaugura solo il 9 ottobre 1805 con qualche mese di ritardo in napoleone sul semplione"
+   },
+   {
+    "da": 44.0,
+    "a": 46.0,
+    "t": "non ci passere al mai."
+   },
+   {
+    "da": 46.0,
+    "a": 53.0,
+    "t": "Un secolo dopo nel 1906 sotto il passo si abre il traforo del semplione."
+   },
+   {
+    "da": 54.0,
+    "a": 60.5,
+    "t": "Per 76 anni la galleria ferroviaria più lunga del mondo."
+   },
+   {
+    "da": 60.5,
+    "a": 63.5,
+    "t": "Piazza semplione, la traversi di cursa?"
+   }
+  ],
+  "fine_voce_s": 63.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.899999618530273,
+    27.299999237060547,
+    6.800000190734863
+   ],
+   [
+    22.700000762939453,
+    27.100000381469727,
+    6.599999904632568
+   ],
+   [
+    19.5,
+    28.200000762939453,
+    9.699999809265137
+   ],
+   [
+    12.600000381469727,
+    31.299999237060547,
+    32.70000076293945
+   ],
+   [
+    17.799999237060547,
+    17.799999237060547,
+    23.299999237060547
+   ],
+   [
+    21.0,
+    25.399999618530273,
+    20.299999237060547
+   ],
+   [
+    4.5,
+    37.79999923706055,
+    20.299999237060547
+   ],
+   [
+    4.800000190734863,
+    38.900001525878906,
+    22.700000762939453
+   ],
+   [
+    22.200000762939453,
+    28.799999237060547,
+    18.5
+   ],
+   [
+    23.299999237060547,
+    22.600000381469727,
+    22.299999237060547
+   ],
+   [
+    24.0,
+    26.700000762939453,
+    23.299999237060547
+   ],
+   [
+    24.600000381469727,
+    26.799999237060547,
+    18.799999237060547
+   ],
+   [
+    24.299999237060547,
+    24.299999237060547,
+    20.5
+   ],
+   [
+    20.899999618530273,
+    21.299999237060547,
+    22.200000762939453
+   ],
+   [
+    11.0,
+    17.299999237060547,
+    7.5
+   ],
+   [
+    17.399999618530273,
+    31.399999618530273,
+    18.700000762939453
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-montesacro-6"
+}

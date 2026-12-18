@@ -1,0 +1,62 @@
+{
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sulla Congiura dei Pazzi contro i Medici è pura storia generale da scuola media, non un quiz di quartiere.",
+   "Il legame con la zona è puramente toponomastico: si cita il casale solo come pretesto per fare una domanda su Firenze.",
+   "Manca una vera ricompensa locale o un dettaglio curioso sulla tenuta e sui resti del casale oggi visibili a Casal de' Pazzi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sposta il fuoco del quiz dal fatto storico fiorentino al casale romano: chiedi che fine ha fatto o cosa resta oggi della tenuta dei Pazzi nel quartiere, tenendo la congiura solo come contesto iniziale rapido.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1219,
+   "token_out": 238,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Voto 7: base 8 meno 1 punto grave (la domanda arriva a 16s, ben oltre i 12s previsti).",
+   "La schermata della prima domanda (16-35s) resta con il fondo nero e vuoto per troppi secondi prima della comparsa delle opzioni.",
+   "Ottimo stile d'epoca coerente col tema storico e grafiche molto pulite e leggibili."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06-15s accorciare la sigla del quiz e l'animazione della ruota per far comparire la domanda entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16-26s mostrare subito le tre opzioni A B C o un'illustrazione invece di lasciare il riquadro nero vuoto mentre la voce legge la domanda.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 5770,
+   "token_out": 283,
+   "usd": 0.00539,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.5,
+  "g": "Medio",
+  "m": "Capovolgere: «Da chi prende il nome Casal de' Pazzi?»",
+  "p": "Il fatto locale (il casale dei Pazzi) è nella premessa; la domanda è storia di Firenze",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-pietralata-3",
+ "avvisi_codice": []
+}

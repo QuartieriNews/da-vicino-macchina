@@ -1,0 +1,146 @@
+{
+ "durata_s": 42.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Pietralata, dopo la guerra, torquato il padre di Tomaso chiede una casa da anni, ma vive ancora in una baracca, vicino al fiume. Poi, sulla tipburtina, poco più su del forte, spuntano i palazzi dell'ina casa. Agente li chiamà, alice nel paese delle meraviglie. Un giorno la notizia, un appartamento toccallui e sulla porta della baracca, butta un secchio d'acqua. L'inuncio vuole tornare mai più. Questa storia è in un libro, una vita violenta di Pier Paolo Pasolini. Appietralata, te ricordi il giorno del traslocco.",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 9.6,
+    "t": "Pietralata, dopo la guerra, torquato il padre di Tomaso chiede una casa da anni, ma vive ancora in una baracca, vicino al fiume."
+   },
+   {
+    "da": 9.6,
+    "a": 16.2,
+    "t": "Poi, sulla tipburtina, poco più su del forte, spuntano i palazzi dell'ina casa."
+   },
+   {
+    "da": 16.2,
+    "a": 19.8,
+    "t": "Agente li chiamà, alice nel paese delle meraviglie."
+   },
+   {
+    "da": 19.8,
+    "a": 28.1,
+    "t": "Un giorno la notizia, un appartamento toccallui e sulla porta della baracca, butta un secchio d'acqua."
+   },
+   {
+    "da": 28.1,
+    "a": 31.1,
+    "t": "L'inuncio vuole tornare mai più."
+   },
+   {
+    "da": 31.1,
+    "a": 38.2,
+    "t": "Questa storia è in un libro, una vita violenta di Pier Paolo Pasolini."
+   },
+   {
+    "da": 38.2,
+    "a": 41.5,
+    "t": "Appietralata, te ricordi il giorno del traslocco."
+   }
+  ],
+  "fine_voce_s": 41.5,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 1.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.100000381469727,
+    16.700000762939453,
+    5.199999809265137
+   ],
+   [
+    11.199999809265137,
+    16.899999618530273,
+    5.5
+   ],
+   [
+    4.5,
+    18.0,
+    5.699999809265137
+   ],
+   [
+    6.800000190734863,
+    27.899999618530273,
+    7.099999904632568
+   ],
+   [
+    5.0,
+    41.0,
+    8.899999618530273
+   ],
+   [
+    6.699999809265137,
+    41.0,
+    8.699999809265137
+   ],
+   [
+    7.599999904632568,
+    42.5,
+    9.5
+   ],
+   [
+    4.699999809265137,
+    38.0,
+    13.199999809265137
+   ],
+   [
+    3.9000000953674316,
+    18.399999618530273,
+    5.900000095367432
+   ],
+   [
+    3.9000000953674316,
+    15.0,
+    5.5
+   ],
+   [
+    5.099999904632568,
+    19.200000762939453,
+    6.400000095367432
+   ],
+   [
+    4.400000095367432,
+    21.5,
+    5.5
+   ],
+   [
+    5.400000095367432,
+    31.799999237060547,
+    7.099999904632568
+   ],
+   [
+    5.0,
+    29.200000762939453,
+    6.900000095367432
+   ],
+   [
+    14.0,
+    28.299999237060547,
+    14.800000190734863
+   ],
+   [
+    14.0,
+    28.299999237060547,
+    14.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-pietralata-04-ina-casa"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "vip-trieste-angelo-de-fiore",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-angelo-de-fiore.mp4",
+ "titolo": "vip trieste angelo de fiore",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Figura poco nota al grande pubblico ma di enorme valore storico e morale, con targa e indirizzo esatto nel quartiere (via Clitunno).",
+   "La storia del suo coraggio durante l'occupazione nazista a Roma è potente e ricca di dettagli avvincenti.",
+   "Manca del tutto una domanda finale che inviti all'interazione, come richiesto dal format della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere in chiusura una domanda per il pubblico, ad esempio chiedendo se conoscevano la targa di via Clitunno o la storia di questo Giusto tra le Nazioni.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1094,
+   "token_out": 231,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 difetto grave: nei primi 2 secondi la voce non cita i quartieri Trieste e Salario (compare solo a 03 s detta come «quartiere Trieste» invece della dicitura obbligatoria «quartieri Trieste e Salario»).",
+   "-1 per difetti lievi e assenze strutturali: manca del tutto la domanda/call to action finale di chiusura a 45-55 s (-0.5) e abuso di cartelli di solo testo/grafica astratta tra 13 s e 27 s e da 31 s a 48 s oltre 3 s (-0.5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-3 s inserire e far pronunciare «quartieri Trieste e Salario» fin dalla prima frase/scritta iniziale invece di omettere e dire solo «quartiere Trieste».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 45-49 s inserire una domanda finale detta e scritta per coinvolgere il pubblico prima della schermata di chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 14-27 s e 31-48 s sostituire i cartelli di solo testo su fondo pergamena con immagini d'archivio, documenti storici o foto di luoghi reali.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5577,
+   "token_out": 424,
+   "usd": 0.00577,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:59"
+}

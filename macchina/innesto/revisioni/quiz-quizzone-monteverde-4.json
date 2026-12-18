@@ -1,0 +1,112 @@
+{
+ "id": "quiz-quizzone-monteverde-4",
+ "rubrica": "il-quizzone",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-quizzone-monteverde-4.mp4",
+ "titolo": "quiz quizzone monteverde 4",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Garibaldi a difesa di Porta San Pancrazio e del Gianicolo nel 1849 è nozione da sussidiario scolastico per qualunque romano, non una sfida di quartiere.",
+   "La domanda ha risposte troppo ovvie (Mazzini era politico, Mameli è morto giovane lì ma non guidava la difesa).",
+   "Il raddoppio sulla breccia del 1870 da Porta San Pancrazio (Cadorna/Bixio) è un altro quiz di pura storia generale italiana."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare la domanda principale concentrandosi su un dettaglio visivo o una curiosità specifica di Porta San Pancrazio/Gianicolo (es. i segni delle cannonate, il museo garibaldino, la frase di Vespignani) invece di chiedere chi guidava la difesa.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Formulare un raddoppio più ancorato al vissuto del quartiere attuale anziché a nomi di generali storici.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel 1870 l'attacco principale e l'ingresso avvennero a Porta Pia; a Porta San Pancrazio Nino Bixio condusse un'azione diversiva a cannonate, ma i bersaglieri entrarono dalla breccia di Porta Pia: dire semplicemente che i soldati 'entrarono da questa porta' rischia di essere inesatto o fuorviante rispetto all'evento storico."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1282,
+   "token_out": 421,
+   "usd": 0.00254,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: la domanda arriva a 16 s (dopo i 12 previsti).",
+   "Togli 1 punto: metà dello schermo rimane completamente nera/vuota da 16 a 36 s (cartello domanda su fondo nero con terzo inferiore vuoto).",
+   "Struttura del format rispettata ma apertura lenta e composizione grafica sbilanciata nella fase del quiz."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16 s la domanda arriva tardi: accorciare la sigla e la rotazione della ruota per farla partire entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 16 s a 36 s occupare meglio l'intero schermo verticale: inserire un'immagine di Porta San Pancrazio o della battaglia di sfondo anziché lasciare metà schermo nero.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6798,
+   "token_out": 306,
+   "usd": 0.00625,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel 1870 l'attacco principale e l'ingresso avvennero a Porta Pia; a Porta San Pancrazio Nino Bixio condusse un'azione diversiva a cannonate, ma i bersaglieri entrarono dalla breccia di Porta Pia: dire semplicemente che i soldati 'entrarono da questa porta' rischia di essere inesatto o fuorviante rispetto all'evento storico."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "fatto da verificare: Nel 1870 l'attacco principale e l'ingresso avvennero a Porta Pia; a Porta San Pancrazio Nino Bixio condusse un'azione diversiva a cannonate, ma i bersaglieri entrarono dalla breccia di Porta Pia: dire semplicemente che i soldati 'entrarono da questa porta' rischia di essere inesatto o fuorviante rispetto all'evento storico."
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:31",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Garibaldi a difesa della Repubblica Romana al Gianicolo è nozione scolastica risaputa da chiunque, non c'è sfida per il quartiere",
+   "La spiegazione post-risposta è molto scarna e aggiunge solo una data e il nome dell'architetto senza vera sorpresa",
+   "Il tema risorgimentale è ultra-noto e manca una vera curiosità locale insolita"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda principale rendendola più specifica e sorprendente su Porta San Pancrazio o Villa del Vascello, evitando la domanda banale su Garibaldi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi il nome dell'architetto (Virginio Vespignani, non Virginia) e la data della presa di Roma nel raddoppio (20 settembre 1870)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Viene citata 'Virginia Vespignani': l'architetto era Virginio Vespignani",
+   "Si parla del '27.870' (probabile errore di trascrizione/lettura per 20 settembre 1870), ma soprattutto il 20 settembre 1870 i bersaglieri entrarono da Porta Pia, mentre a Porta San Pancrazio ci fu solo un'azione diversiva della divisione di Nino Bixio che cannoneggiò la porta senza sfondare"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1185,
+   "token_out": 416,
+   "usd": 0.00245,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

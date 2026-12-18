@@ -1,0 +1,72 @@
+{
+ "id": "vip-primavalle-franco-califano",
+ "rubrica": "vip-del-quartiere",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/primavalle/vip-primavalle-franco-califano.mp4",
+ "titolo": "vip primavalle franco califano",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere c'è ed è preciso (via Sisto IV a Primavalle), ma viene liquidato subito",
+   "La seconda metà del reel diventa una classica bio-wikipedia sui suoi successi musicali, senza più alcun legame con Primavalle",
+   "Manca completamente la domanda finale che invita all'interazione"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli o aneddoti sulla giovinezza trascorsa a Primavalle (cosa faceva nel quartiere, aneddoti locali) togliendo l'elenco standard dei suoi successi noti a tutti",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una call to action o domanda finale che inviti chi vive a Primavalle a commentare (es. 'Sapevi che il Califfo è cresciuto qui a Primavalle?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1084,
+   "token_out": 298,
+   "usd": 0.00193,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): troppi passaggi chiave e luoghi della storia mostrati solo con testo su sfondo scuro vuoto invece che con foto o video reali (es. 00-13 s e 20-33 s).",
+   "-1 punto (grave): la chiusura include una domanda scritta a schermo («Chi se lo ricorda in via Sisto IV?»), ma non viene pronunciata a voce, lasciando la chiusura tronca sull'epitaffio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 00:00 a 00:13 e da 00:20 a 00:33 sostituire i cartelli grafici di solo testo/icone con fotografie d'epoca di Franco Califano, di Primavalle o delle copertine dei dischi a schermo intero.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:48 pronunciare a voce la domanda finale («E voi lo ricordate in via Sisto IV?») invece di lasciarla solo come scritta in alto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5755,
+   "token_out": 348,
+   "usd": 0.00562,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:53"
+}

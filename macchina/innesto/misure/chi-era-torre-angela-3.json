@@ -1,0 +1,166 @@
+{
+ "durata_s": 60.44,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A torbella monaca, la monaca non è mai esistita, è via di torbella monaca, ma chi era? La zona prende il nome da una torre citata per la prima volta nel 1317. Il proprietario, un certo pietro monaca, un uomo e non una suora. Un altro della famiglia la facchiamare torre di Paolo Monaco. Nel 500 la torre passa alla basilica di Santa Maria Maggiore e il nome comincia a cambiare. Torre Paolo Monaca, poi nel 600 torre bell'a monica, torre bell'a monache, da queste parole storpiate, nasce una leggenda. Qui si sarebbe fermata Santa Rita da Caccia, in viaggio verso Roma per il giubileo del 1950. La torre si stia ancora, subia di torre nova. Nel 900 l'anno inglobbata in una villa privata. La conosce la storia del nome torre bell'a monaca.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.0,
+    "t": "A torbella monaca, la monaca non è mai esistita, è via di torbella monaca, ma chi era?"
+   },
+   {
+    "da": 9.0,
+    "a": 15.0,
+    "t": "La zona prende il nome da una torre citata per la prima volta nel 1317."
+   },
+   {
+    "da": 15.0,
+    "a": 21.0,
+    "t": "Il proprietario, un certo pietro monaca, un uomo e non una suora."
+   },
+   {
+    "da": 21.0,
+    "a": 25.0,
+    "t": "Un altro della famiglia la facchiamare torre di Paolo Monaco."
+   },
+   {
+    "da": 25.0,
+    "a": 30.0,
+    "t": "Nel 500 la torre passa alla basilica di Santa Maria Maggiore e il nome comincia a cambiare."
+   },
+   {
+    "da": 30.0,
+    "a": 37.0,
+    "t": "Torre Paolo Monaca, poi nel 600 torre bell'a monica, torre bell'a monache,"
+   },
+   {
+    "da": 37.0,
+    "a": 40.0,
+    "t": "da queste parole storpiate, nasce una leggenda."
+   },
+   {
+    "da": 40.0,
+    "a": 47.0,
+    "t": "Qui si sarebbe fermata Santa Rita da Caccia, in viaggio verso Roma per il giubileo del 1950."
+   },
+   {
+    "da": 47.0,
+    "a": 50.0,
+    "t": "La torre si stia ancora, subia di torre nova."
+   },
+   {
+    "da": 50.0,
+    "a": 53.0,
+    "t": "Nel 900 l'anno inglobbata in una villa privata."
+   },
+   {
+    "da": 53.0,
+    "a": 58.0,
+    "t": "La conosce la storia del nome torre bell'a monaca."
+   }
+  ],
+  "fine_voce_s": 58.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    27.799999237060547,
+    37.0,
+    15.0
+   ],
+   [
+    16.200000762939453,
+    27.600000381469727,
+    12.399999618530273
+   ],
+   [
+    16.200000762939453,
+    27.600000381469727,
+    15.100000381469727
+   ],
+   [
+    8.899999618530273,
+    30.700000762939453,
+    19.5
+   ],
+   [
+    9.899999618530273,
+    32.400001525878906,
+    16.600000381469727
+   ],
+   [
+    21.100000381469727,
+    24.5,
+    20.399999618530273
+   ],
+   [
+    11.5,
+    27.899999618530273,
+    17.600000381469727
+   ],
+   [
+    20.100000381469727,
+    22.299999237060547,
+    25.0
+   ],
+   [
+    23.299999237060547,
+    24.399999618530273,
+    22.200000762939453
+   ],
+   [
+    20.600000381469727,
+    25.299999237060547,
+    18.200000762939453
+   ],
+   [
+    28.799999237060547,
+    54.099998474121094,
+    38.400001525878906
+   ],
+   [
+    15.399999618530273,
+    18.0,
+    19.100000381469727
+   ],
+   [
+    13.199999809265137,
+    17.600000381469727,
+    13.199999809265137
+   ],
+   [
+    12.800000190734863,
+    33.0,
+    19.299999237060547
+   ],
+   [
+    13.100000381469727,
+    27.200000762939453,
+    4.599999904632568
+   ],
+   [
+    18.899999618530273,
+    31.5,
+    19.299999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torre-angela-3"
+}

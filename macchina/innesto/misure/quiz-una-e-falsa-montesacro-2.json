@@ -1,0 +1,158 @@
+{
+ "durata_s": 51.69,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conoscita vero Montessacro, una di queste tre è falsa. Uno, Agnolf Lajano, che abitò a Montessacro, vince il primo premio strega nel 1947. Due, sulla tomba del poeta di Via Sannazzaro, a Pollo e Minerva sono diventati davide e giudittata con cadoro sulla metrobio uno, aperto nel 2005. Qual è falsa? Quattro secondi. Uno, vero, due, vero, tre, falso. Nel 2005 sono parti di campieri, la fermata aperto di 13 giugno 2012. L'avevi capito? Scrivine i commenti di numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.0,
+    "t": "Conoscita vero Montessacro, una di queste tre è falsa."
+   },
+   {
+    "da": 5.0,
+    "a": 13.0,
+    "t": "Uno, Agnolf Lajano, che abitò a Montessacro, vince il primo premio strega nel 1947."
+   },
+   {
+    "da": 13.0,
+    "a": 23.0,
+    "t": "Due, sulla tomba del poeta di Via Sannazzaro, a Pollo e Minerva sono diventati davide e giudittata"
+   },
+   {
+    "da": 23.0,
+    "a": 26.5,
+    "t": "con cadoro sulla metrobio uno, aperto nel 2005."
+   },
+   {
+    "da": 27.1,
+    "a": 33.7,
+    "t": "Qual è falsa? Quattro secondi."
+   },
+   {
+    "da": 33.7,
+    "a": 38.0,
+    "t": "Uno, vero, due, vero, tre, falso."
+   },
+   {
+    "da": 38.0,
+    "a": 43.6,
+    "t": "Nel 2005 sono parti di campieri, la fermata aperto di 13 giugno 2012."
+   },
+   {
+    "da": 43.6,
+    "a": 45.6,
+    "t": "L'avevi capito?"
+   },
+   {
+    "da": 45.6,
+    "a": 48.0,
+    "t": "Scrivine i commenti di numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 48.0,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 3.7,
+ "tagli_al_minuto": 3.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.100000381469727,
+    17.299999237060547,
+    1.100000023841858
+   ],
+   [
+    16.200000762939453,
+    20.600000381469727,
+    1.100000023841858
+   ],
+   [
+    12.199999809265137,
+    26.100000381469727,
+    6.300000190734863
+   ],
+   [
+    12.5,
+    26.5,
+    6.300000190734863
+   ],
+   [
+    17.700000762939453,
+    28.399999618530273,
+    6.599999904632568
+   ],
+   [
+    17.5,
+    28.899999618530273,
+    6.599999904632568
+   ],
+   [
+    17.399999618530273,
+    29.0,
+    6.599999904632568
+   ],
+   [
+    19.700000762939453,
+    28.600000381469727,
+    6.400000095367432
+   ],
+   [
+    14.600000381469727,
+    22.200000762939453,
+    1.100000023841858
+   ],
+   [
+    14.5,
+    29.200000762939453,
+    3.4000000953674316
+   ],
+   [
+    12.899999618530273,
+    29.200000762939453,
+    1.0
+   ],
+   [
+    13.699999809265137,
+    34.099998474121094,
+    1.0
+   ],
+   [
+    19.399999618530273,
+    38.79999923706055,
+    1.0
+   ],
+   [
+    19.5,
+    38.900001525878906,
+    1.0
+   ],
+   [
+    9.800000190734863,
+    12.5,
+    1.0
+   ],
+   [
+    13.399999618530273,
+    18.299999237060547,
+    9.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-montesacro-2"
+}

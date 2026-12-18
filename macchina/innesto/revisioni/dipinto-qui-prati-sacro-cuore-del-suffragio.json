@@ -1,0 +1,65 @@
+{
+ "id": "dipinto-qui-prati-sacro-cuore-del-suffragio",
+ "rubrica": "dipinto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte1/01-Prati/dipinto-qui-prati-sacro-cuore-del-suffragio.mp4",
+ "titolo": "dipinto qui prati sacro cuore del suffragio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La Chiesa del Sacro Cuore del Suffragio (il 'piccolo Duomo di Milano' sul Lungotevere Prati) è un simbolo perfetto e molto riconoscibile del quartiere",
+   "Mancano il testo, la voce e la didascalia: non è specificato quale pittore sia stato scelto né ci sono dettagli per arricchire la curiosità",
+   "L'idea funziona per la rubrica, ma senza elementi su stile e cartellino il contenuto resta a metà"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella didascalia o a schermo una curiosità locale (come il Museo delle Anime del Purgatorio o lo stile neogotico unico sul Tevere) per dare vero valore a chi guarda",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specificare chiaramente il pittore scelto (ad esempio Monet per le cattedrali o uno stile goticheggiante) e verificare il cartellino finale",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 847,
+   "token_out": 321,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): nei primi secondi l'intestazione riporta solo «PRATI» invece di «quartiere Prati», violando la regola dei nomi dell'account.",
+   "Animazione a ritagli in stile Matisse molto riuscita, transizioni fluide e confronto finale chiaro con call to action presente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere l'etichetta in alto da «PRATI» a «QUARTIERE PRATI» per rispettare la regola dei nomi nella prima scritta.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 222,
+   "usd": 0.00317,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:30"
+}

@@ -1,0 +1,171 @@
+{
+ "durata_s": 56.03,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Tra i 15 e i 18 anni legge almeno 8 volte il Giovane Ulden. Marco Lombardo radice habitat piazza bainzizza in una famiglia di intellettuali. Padre matematico, la madre virologa, balle media al Belli e all'iceo mamiani. Nel 1966 parte per Firenzia a spalare il fango dell'alluvione. Nel 1976, con Lidia Rivera, firma con due pseudonimi, Rocco e Antonia, un romanzo ambientato al mamiani, orci con le ali, diventa un caso, due milioni a mezzo di copie in 30 anni. Lui, per stoggiere al clamore, parte come medico volontario nella guerra in Libano, poi diventa neuropsi chiatra degli adolescenti e apre le porte del suo reparto. Muore nel 1989 a 40 anni. D'Aulden aveva preso un sogno, stare sul bordo del dirupo e salvare dalla caduta, quanti più ragazzi fossibili.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.0,
+    "t": "Tra i 15 e i 18 anni legge almeno 8 volte il Giovane Ulden."
+   },
+   {
+    "da": 5.0,
+    "a": 10.1,
+    "t": "Marco Lombardo radice habitat piazza bainzizza in una famiglia di intellettuali."
+   },
+   {
+    "da": 10.1,
+    "a": 15.3,
+    "t": "Padre matematico, la madre virologa, balle media al Belli e all'iceo mamiani."
+   },
+   {
+    "da": 15.3,
+    "a": 20.0,
+    "t": "Nel 1966 parte per Firenzia a spalare il fango dell'alluvione."
+   },
+   {
+    "da": 20.0,
+    "a": 26.1,
+    "t": "Nel 1976, con Lidia Rivera, firma con due pseudonimi, Rocco e Antonia,"
+   },
+   {
+    "da": 26.1,
+    "a": 30.9,
+    "t": "un romanzo ambientato al mamiani, orci con le ali, diventa un caso,"
+   },
+   {
+    "da": 30.9,
+    "a": 33.9,
+    "t": "due milioni a mezzo di copie in 30 anni."
+   },
+   {
+    "da": 33.9,
+    "a": 38.5,
+    "t": "Lui, per stoggiere al clamore, parte come medico volontario nella guerra in Libano,"
+   },
+   {
+    "da": 38.5,
+    "a": 43.3,
+    "t": "poi diventa neuropsi chiatra degli adolescenti e apre le porte del suo reparto."
+   },
+   {
+    "da": 43.3,
+    "a": 46.6,
+    "t": "Muore nel 1989 a 40 anni."
+   },
+   {
+    "da": 46.6,
+    "a": 51.9,
+    "t": "D'Aulden aveva preso un sogno, stare sul bordo del dirupo e salvare dalla caduta,"
+   },
+   {
+    "da": 51.9,
+    "a": 53.9,
+    "t": "quanti più ragazzi fossibili."
+   }
+  ],
+  "fine_voce_s": 53.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.399999618530273,
+    37.400001525878906,
+    24.399999618530273
+   ],
+   [
+    23.700000762939453,
+    27.700000762939453,
+    23.799999237060547
+   ],
+   [
+    25.299999237060547,
+    22.5,
+    19.899999618530273
+   ],
+   [
+    5.900000095367432,
+    26.0,
+    14.199999809265137
+   ],
+   [
+    8.699999809265137,
+    20.399999618530273,
+    17.899999618530273
+   ],
+   [
+    6.0,
+    21.5,
+    12.199999809265137
+   ],
+   [
+    3.5999999046325684,
+    12.0,
+    9.600000381469727
+   ],
+   [
+    3.700000047683716,
+    12.0,
+    10.0
+   ],
+   [
+    5.0,
+    16.799999237060547,
+    8.399999618530273
+   ],
+   [
+    5.800000190734863,
+    24.299999237060547,
+    12.600000381469727
+   ],
+   [
+    7.300000190734863,
+    13.100000381469727,
+    12.899999618530273
+   ],
+   [
+    8.5,
+    25.100000381469727,
+    17.899999618530273
+   ],
+   [
+    4.900000095367432,
+    11.899999618530273,
+    6.699999809265137
+   ],
+   [
+    3.9000000953674316,
+    1.899999976158142,
+    7.699999809265137
+   ],
+   [
+    4.099999904632568,
+    25.899999618530273,
+    6.400000095367432
+   ],
+   [
+    6.099999904632568,
+    19.5,
+    6.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-prati-marco-lombardo-radice"
+}

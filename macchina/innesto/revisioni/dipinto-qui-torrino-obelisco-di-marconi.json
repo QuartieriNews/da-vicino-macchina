@@ -1,0 +1,66 @@
+{
+ "id": "dipinto-qui-torrino-obelisco-di-marconi",
+ "rubrica": "dipinto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte2/09-Torrino/dipinto-qui-torrino-obelisco-di-marconi.mp4",
+ "titolo": "dipinto qui torrino obelisco di marconi",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'Obelisco di Marconi all'EUR è un simbolo perfettamente riconoscibile per la zona coperta dalla pagina.",
+   "Manca completamente l'indicazione del pittore scelto, rendendo impossibile valutare l'abbinamento stilistico e il cartellino.",
+   "È un soggetto molto visto e noto a tutta Roma, senza particolari spunti sorprendenti se non c'è una forte scelta artistica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare chiaramente a video o nei testi il nome del pittore di riferimento per completare la promessa del format 'Dipinto qui'.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un cartellino finale con luogo, anno di realizzazione del monumento o dell'opera e autore per dare valore informativo a chi guarda.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 849,
+   "token_out": 281,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): a 00:00 la prima scritta riporta solo «Torrino» anziché «quartiere Torrino» violando la regola dei nomi dell'account."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la targhetta iniziale in alto sostituendo «Torrino» con «quartiere Torrino».",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 186,
+   "usd": 0.00304,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:32"
+}

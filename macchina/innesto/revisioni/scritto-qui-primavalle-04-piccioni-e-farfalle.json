@@ -1,0 +1,66 @@
+{
+ "id": "scritto-qui-primavalle-04-piccioni-e-farfalle",
+ "rubrica": "scritto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-primavalle-04-piccioni-e-farfalle-1080p.mp4",
+ "titolo": "scritto qui primavalle 04 piccioni e farfalle",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il luogo è generico ('un pub del quartiere') e non riconoscibile da chi ci vive.",
+   "La trama incuriosisce ma il legame concreto con le strade o angoli di Primavalle è quasi assente.",
+   "Manca il gioco del riconoscimento del posto promesso dal format."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il pub o la via precisa di Primavalle in cui è ambientata la scena, elemento chiave della rubrica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la pronuncia/trascrizione dei nomi (D'Alembert/Maurizio Machio) a schermo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'autore è Maurizio Machio (spesso accreditato senza doppia 'c' nel cognome, da verificare nei testi a schermo)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1015,
+   "token_out": 284,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica perfettamente rispettata, con rivelazione del libro e chiusura chiare.",
+   "Ottimo ritmo nel montaggio con transizioni frequenti, foto pertinenti dei luoghi e dei murales di Primavalle.",
+   "Nessun difetto grave o lieve rilevato: uso dello schermo corretto, leggibilità ottima e audio pulito."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4778,
+   "token_out": 152,
+   "usd": 0.00415,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: L'autore è Maurizio Machio (spesso accreditato senza doppia 'c' nel cognome, da verificare nei testi a schermo)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: L'autore è Maurizio Machio (spesso accreditato senza doppia 'c' nel cognome, da verificare nei testi a schermo)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:15"
+}

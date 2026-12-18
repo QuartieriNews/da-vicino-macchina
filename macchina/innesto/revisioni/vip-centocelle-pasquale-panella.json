@@ -1,0 +1,70 @@
+{
+ "id": "vip-centocelle-pasquale-panella",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-pasquale-panella.mp4",
+ "titolo": "vip centocelle pasquale panella",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio e il legame con Battisti sono fortissimi e sorprendenti",
+   "Manca del tutto il dettaglio topografico: non viene citata una via, una scuola o un angolo preciso di Centocelle",
+   "Manca completamente la domanda finale per ingaggiare il pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il luogo preciso di Centocelle in cui viveva o insegnava Panella (via o scuola elementare)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale di chiusura per invitare i residenti a commentare (es. 'Sapevate che i testi di Battisti nascevano qui a Centocelle?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1100,
+   "token_out": 258,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Manca completamente la domanda/sfida finale con invito a interagire nei commenti (-0.5).",
+   "La stessa immagine (il Parco di Centocelle e la stazione del 1928) viene ripetuta a distanza di pochi secondi per riempire il video (-0.5).",
+   "A 11 s c'è un cartello su sfondo beige piatto che dura circa 2 secondi, ma a 28 s e 51 s le immagini non rappresentano visivamente ciò di cui si parla (-0.5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 52 s aggiungere la domanda finale parlata e scritta per chiudere il video chiedendo il parere dei residenti (es. 'Conoscevi questo legame tra Panella e Centocelle?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 40 s e 51 s sostituire le immagini ripetute del Parco e della vecchia stazione con foto/video dei dischi 'bianchi' o di ritratti/citazioni dei testi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6028,
+   "token_out": 343,
+   "usd": 0.00581,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:24"
+}

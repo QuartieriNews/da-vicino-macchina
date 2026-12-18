@@ -1,0 +1,71 @@
+{
+ "id": "chi-era-torre-angela-5",
+ "rubrica": "chi-era",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-06-torreangela/Chi era - Torre Angela 5 - Via di Torrenova.mp4",
+ "titolo": "Torre Angela 5 - Via di Torrenova",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo: racconta l'origine di una via e di un castello notissimo della zona.",
+   "L'aggancio con la famosissima vicenda di Beatrice Cenci e la confisca dei beni papali è una sorpresa ottima.",
+   "La chiusura e la spiegazione danno un senso nuovo a un luogo visto quotidianamente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere il finale specificando meglio il luogo della morte di Gian Francesco Aldobrandini (morì nella guerra contro i turchi in Ungheria, a Varadino, non 'in New Delhi' che è chiaramente uno stravolgimento).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la domanda finale più diretta e coinvolgente, chiedendo se chi ascolta sapeva che quel castello sulla Casilina apparteneva ai Cenci.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Gian Francesco Aldobrandini morì durante la campagna contro i turchi in Ungheria nel 1601, non certamente in India/New Delhi (anche se dovuto a cattiva trascrizione vocale, il testo recitato deve indicare chiaramente l'Ungheria)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1057,
+   "token_out": 366,
+   "usd": 0.00217,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata con ottimo aggancio, mappa chiara e bella narrazione dell'episodio.",
+   "A 26s e 39s le immagini verticali sono contornate da ampie fasce di sfondo vuoto, ma rimangono sotto la soglia di penalità grave.",
+   "Nessun difetto grave o lieve rilevato nel computo finale: voto 8.0."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 26s (ritratto di Beatrice Cenci) e 39s (Clemente VIII) ingrandire l'immagine a tutto schermo o sfocare lo sfondo per riempire meglio l'inquadratura verticale.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6625,
+   "token_out": 248,
+   "usd": 0.0059,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Gian Francesco Aldobrandini morì durante la campagna contro i turchi in Ungheria nel 1601, non certamente in India/New Delhi (anche se dovuto a cattiva trascrizione vocale, il testo recitato deve indicare chiaramente l'Ungheria)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Gian Francesco Aldobrandini morì durante la campagna contro i turchi in Ungheria nel 1601, non certamente in India/New Delhi (anche se dovuto a cattiva trascrizione vocale, il testo recitato deve indicare chiaramente l'Ungheria)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:12"
+}

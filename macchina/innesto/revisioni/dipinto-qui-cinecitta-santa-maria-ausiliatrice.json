@@ -1,0 +1,59 @@
+{
+ "id": "dipinto-qui-cinecitta-santa-maria-ausiliatrice",
+ "rubrica": "dipinto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte2/07-Cinecitta/dipinto-qui-cinecitta-santa-maria-ausiliatrice.mp4",
+ "titolo": "dipinto qui cinecitta santa maria ausiliatrice",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Santa Maria Ausiliatrice è un punto di riferimento iconico del Tuscolano/Appio, pienamente riconoscibile per il quartiere",
+   "Mancano testo, didascalia e dettagli sul pittore scelto per valutare appieno l'effetto sorpresa del gioco"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella grafica o nella didascalia un piccolo dettaglio storico o curioso sulla chiesa per arricchire la ricompensa finale",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 858,
+   "token_out": 191,
+   "usd": 0.00136,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Tolto 1 punto (difetto grave): a 0s la prima scritta riporta solo «Cinecittà» anziché «quartiere Cinecittà», violando la regola dei nomi.",
+   "Composizione del dipinto in stile Klimt visivamente molto gradevole e ben sincronizzata con la musica lenta.",
+   "Cartellino da museo chiaro, leggibile e confronto finale con la foto reale ben eseguito."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella targhetta iniziale correggere «Cinecittà» in «quartiere Cinecittà» per rispettare la regola dei nomi del canale.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 239,
+   "usd": 0.00324,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:22"
+}

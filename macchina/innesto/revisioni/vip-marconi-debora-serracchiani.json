@@ -1,0 +1,80 @@
+{
+ "id": "vip-marconi-debora-serracchiani",
+ "rubrica": "vip-del-quartiere",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/marconi/vip-marconi-debora-serracchiani.mp4",
+ "titolo": "vip marconi debora serracchiani",
+ "contenuto": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola una regola categorica (Mai): Debora Serracchiani è una politica in carica (deputata della Repubblica).",
+   "Manca completamente una domanda finale per invitare a commentare.",
+   "Non c'è un aneddoto o un dettaglio di quartiere vissuto: è solo un elenco biografico da curriculum."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente il soggetto: le regole vietano categoricamente i politici in carica fino a nuova decisione.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Debora Serracchiani è attualmente deputata alla Camera (politica in carica), espressamente vietata dai criteri della rubrica.",
+   "Casetta Mattei non fa parte del territorio coperto da Marconi da vicino (che include Corviale, ma non Casetta Mattei)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1100,
+   "token_out": 262,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi non compare né si nomina il «quartiere Marconi» (si parla di Corviale / Casetta Mattei), -0.5 lieve per cartelli di solo testo oltre 3 secondi (da 11 a 16 s e da 23 a 33 s), -1 grave per assenza totale della domanda finale a voce e a schermo (chiusura senza call to action/domanda)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 inserire la dicitura corretta «quartiere Marconi» sia nella scritta che nel parlato di apertura, chiarendo il legame con il quartiere di riferimento.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50 s aggiungere la domanda finale prevista dalla rubrica, sia pronunciata a voce sia scritta a schermo, per coinvolgere il pubblico.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 11-16 s e 23-33 s sostituire o intervallare i cartelli di solo testo con immagini storiche o di contesto per non superare i 3 secondi di solo testo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il reel parla di Corviale e Casetta Mattei, ma l'account è dedicato al quartiere Marconi: non viene spiegato alcun legame con Marconi."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6020,
+   "token_out": 421,
+   "usd": 0.00609,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Debora Serracchiani è attualmente deputata alla Camera (politica in carica), espressamente vietata dai criteri della rubrica.",
+  "fatto da verificare: Casetta Mattei non fa parte del territorio coperto da Marconi da vicino (che include Corviale, ma non Casetta Mattei)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:33"
+}

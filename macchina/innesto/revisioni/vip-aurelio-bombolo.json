@@ -1,0 +1,78 @@
+{
+ "id": "vip-aurelio-bombolo",
+ "rubrica": "vip-del-quartiere",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/aurelio/vip-aurelio-bombolo.mp4",
+ "titolo": "vip aurelio bombolo",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è ridotto a una sola frase generica ('trova casa a Boccea') senza vie o luoghi precisi.",
+   "La biografia racconta aneddoti noti del cinema italiano, ma quasi nulla della sua vita quotidiana a Boccea.",
+   "Manca del tutto la domanda finale per ingaggiare il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare dove viveva Bombolo a Boccea (via, piazza o zona esatta) o un aneddoto legato alle sue abitudini nel quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale di chiusura che inviti chi vive a Boccea a commentare (es. se qualcuno se lo ricorda o sapeva che abitava lì).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1083,
+   "token_out": 277,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8. Tolto 1 punto (grave): la prima scritta e la prima frase non menzionano «quartiere Aurelio» ma dicono solo «Boccea».",
+   "Tolto 1 punto (grave): gran parte del video usa cartelli di solo testo generici (0-5 s, 23-30 s, 33-46 s) su sfondo tenda o sfocato, senza mostrare i luoghi reali della storia o immagini pertinenti.",
+   "Tolto 0.5 punto (lieve): la domanda di chiusura non è detta a voce (la voce legge solo la frase sulla tomba), compare solo come testo in alto a 47 s."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere scritta e voce iniziale inserendo «quartiere Aurelio» come richiesto dalla regola dei nomi (invece di nominare solo Boccea).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:01-00:20 e a 00:33-00:46 sostituire le schermate di solo testo/tenda rossa con immagini reali dei luoghi raccontati (il locale, foto storiche o locandine con crediti).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:47 recitare a voce la domanda finale («Chi se lo ricorda a Boccea?») invece di lasciarla solo come testo a schermo.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5664,
+   "token_out": 421,
+   "usd": 0.00583,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:17"
+}

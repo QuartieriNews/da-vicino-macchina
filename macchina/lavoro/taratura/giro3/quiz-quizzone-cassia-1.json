@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La vicenda della stazione fantasma di Vigna Clara è un classico locale perfetto per il quiz: vera, sentita e con il giusto grado di assurdità.",
+   "La spiegazione post-risposta è un po' stringata e si limita a dire che ha riaperto nel 2022 senza aggiungere dettagli gustosi.",
+   "Il raddoppio sulla battaglia di Ponte Milvio vira troppo sulla storia romana generale e scolastica, allontanandosi dal tema dei trasporti/Mondiali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare la domanda di raddoppio legandola sempre ai Mondiali del '90 o alla ferrovia di Vigna Clara/anello ferroviario, invece di andare sulla classica battaglia di Costantino nel 312.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire la spiegazione finale spiegando brevemente perché rimase chiusa 32 anni (es. contenziosi dei residenti per le vibrazioni).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1211,
+   "token_out": 317,
+   "usd": 0.0021,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.5,
+  "g": "Molto interessante",
+  "m": "Tenere così; aggiungere la foto della stazione",
+  "p": "La stazione di Vigna Clara aperta per sei partite: storia locale perfetta",
+  "r": 6.5,
+  "n": "Veste VHS; risposta senza immagine"
+ },
+ "id": "quiz-quizzone-cassia-1",
+ "avvisi_codice": [
+  "picco audio -0.3 dBFS"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (grave): la domanda arriva solo al secondo 15, oltre la soglia prevista di 12 secondi per via di una sigla e giro ruota troppo lenti.",
+   "Struttura del quiz, grafica a tema anni '90 e audio molto ben realizzati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0:05-0:14 velocizzare la comparsa del titolo e il giro della ruota, in modo che la domanda compaia e venga letta entro il secondo 12.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5343,
+   "token_out": 210,
+   "usd": 0.00479,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

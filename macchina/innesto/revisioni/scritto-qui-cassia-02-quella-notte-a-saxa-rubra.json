@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-cassia-02-quella-notte-a-saxa-rubra",
+ "rubrica": "scritto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B1/b/scritto-qui-cassia-02-quella-notte-a-saxa-rubra-1080p.mp4",
+ "titolo": "scritto qui cassia 02 quella notte a saxa rubra",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il centro di produzione Rai di Saxa Rubra è perfetto e molto riconoscibile per chi vive in zona.",
+   "La trama incuriosisce e rispetta le regole del format, svelando titolo e autore alla fine.",
+   "Manca qualche dettaglio visivo o d'atmosfera specifico del luogo per rendere la scena ancora più viva."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un riferimento visivo preciso e quotidiano agli studi o alle strade attorno a Saxa Rubra per radicare meglio l'ambientazione.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1007,
+   "token_out": 210,
+   "usd": 0.00154,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (difetto grave): violata la regola dei nomi per l'account Cassia (in apertura sia la scritta che la voce dicono solo 'Saxa Rubra' e 'la Cassia' invece di 'quartiere Cassia').",
+   "Narrazione fluida, immagini e grafica delle lettere pertinenti e buon ritmo visivo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la scritta del cartello iniziale e la battuta della voce inserendo 'quartiere Cassia' anziché solo 'la Cassia' o 'Saxa Rubra', come da regola dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4776,
+   "token_out": 236,
+   "usd": 0.00447,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:18"
+}

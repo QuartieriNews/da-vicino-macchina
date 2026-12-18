@@ -1,0 +1,75 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "I fatti non parlano quasi per nulla di Torre Angela: citano la Prenestina, Tor Bella Monaca e Torre Maura.",
+   "La bugia su Preneste/Tivoli è nozionismo di cultura generale (Tibur è Tivoli), non una curiosità locale di quartiere.",
+   "Il fatto sulle vie degli uccelli a Torre Maura è un'osservazione stradale banale e riguarda una zona limitrofa, non Torre Angela."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Centrare le tre affermazioni su storie, toponimi ed edifici specifici di Torre Angela (es. la tenuta, la chiesa, la borgata) anziché parlare dei quartieri confinanti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la bugia etimologica generica (Tivoli/Palestrina) con un dettaglio verosimile legato alla storia o ai luoghi interni di Torre Angela.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 931,
+   "token_out": 300,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere così",
+  "p": "Preneste non è Tivoli, la «monaca» era Pietro Monaca: bugia credibile",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-torre-angela-2",
+ "avvisi_codice": [
+  "picco audio 1.2 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Schermo semivuoto: nei primi secondi e nella fase delle schede/domanda la metà inferiore resta completamente scoperta",
+   "Picco audio a 1.2 dBFS sopra lo zero digitale, con rischio di distorsione",
+   "Coda finale silenziosa di 4 secondi, troppo lunga dopo l'ultima battuta"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01-00:05 e 00:24-00:43 riempire o riorganizzare la grafica: c'è troppa area vuota nella metà inferiore dello schermo",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48.7 s tagliare la schermata finale per ridurre la coda sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Normalizzare l'audio per evitare picchi sopra 0 dBFS",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "_uso": {
+   "token_in": 5570,
+   "token_out": 302,
+   "usd": 0.00531,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

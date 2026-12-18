@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-monteverde-casino-del-bel-respiro",
+ "rubrica": "dipinto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-monteverde-casino-del-bel-respiro.mp4",
+ "titolo": "dipinto qui monteverde casino del bel respiro",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Casino del Bel Respiro a Villa Pamphilj è un simbolo iconico e perfettamente riconoscibile del quartiere",
+   "Mancano il testo e la didascalia per verificare il pittore scelto e il cartellino con i dati corretti",
+   "Senza una spiegazione o un dettaglio storico/curioso sul luogo, il contenuto rischia di fermarsi a un semplice indovinello visivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o nella didascalia un cartellino completo (nome del luogo, pittore a cui si ispira lo stile e anno di costruzione del Casino)",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una curiosità specifica locale nella didascalia (come i giardini segreti dell'Algardi o l'uso di Stato attuale) per dare valore a chi indovina",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 844,
+   "token_out": 298,
+   "usd": 0.00175,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica perfettamente rispettata in tutti i passaggi temporali.",
+   "Composizione del dipinto fluida, animazione a collage stile Matisse visivamente efficace e d'impatto (+0,5).",
+   "Cartellino museale chiaro, confronto finale dipinto/realtà impeccabile e nessun difetto riscontrato."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 150,
+   "usd": 0.00283,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:26"
+}

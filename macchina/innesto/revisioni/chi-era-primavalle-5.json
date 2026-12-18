@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-primavalle-5",
+ "rubrica": "chi-era",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-14-primavalle/Chi era - Primavalle 5 - Via Federico Borromeo.mp4",
+ "titolo": "Primavalle 5 - Via Federico Borromeo",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con Primavalle si limita solo al nome della via: nulla racconta perché si trovi lì o cosa colleghi la figura al quartiere.",
+   "È un riassunto scolastico della vita del personaggio (già notissimo per I promessi sposi), senza un vero episodio sorprendente.",
+   "La domanda finale è generica sui libri e non valorizza la via o la vita nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Trova e racconta il motivo per cui la toponomastica di Primavalle è dedicata a cardinali ed eruditi cattolici (il piano urbanistico della zona popolare), oppure inserisci un legame concreto con la via di oggi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituisci l'elenco cronologico di date con un episodio curioso (per esempio i metodi rocamboleschi con cui i suoi emissari scovavano manoscritti rari o il suo scontro con i monaci per i codici).",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Cambia la domanda finale legandola alla via di Primavalle (es. chiedendo se chi ci abita sapeva che fosse il Borromeo di Manzoni).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1049,
+   "token_out": 391,
+   "usd": 0.00225,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto grave: a 24-26 s compare una schermata con sfondo vuoto e solo la data '1595', lasciando metà schermo vuota e senza un'immagine propria del passaggio chiave.",
+   "Struttura generale molto chiara, aggancio efficace nei primi 2 secondi e ottima leggibilità delle scritte e della mappa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 24 s sostituire la schermata di solo testo con la data '1595' inserendo un'immagine o incisione d'epoca della nomina o di Milano",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6080,
+   "token_out": 229,
+   "usd": 0.00542,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:10"
+}

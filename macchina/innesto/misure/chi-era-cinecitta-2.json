@@ -1,0 +1,166 @@
+{
+ "durata_s": 60.42,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'appio Claudio c'è un viale per lo schiavo che fece tre mare Roma e via le Spartac. Ma chi era? Un guerriero della traccia, lo d'Iarna Bulkaria, catturato dai Romani e venduta una scuola di gladiatori di Kavua. Nel 73 avanti Cristo fuggi con 70 compagni, armati di coltelli e spiedi presi alla menza. Si rifugiano sul Vesuvio e dall'isconfigono le truppe mandate a catturarli. Allora si uniscono schiavi, pastori e conta di nivoveri diventano un esercito che battere i Romani almeno nove volte. Sulu nel 71 grasso di ferma, tissimi brygioni rivengono crucefissi lungo la viapia, da Kavua a Roma. Con la stessa apia passa a meno di 3 km da qui, ci vai a camminare la domenica.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 7.1,
+    "t": "All'appio Claudio c'è un viale per lo schiavo che fece tre mare Roma e via le Spartac."
+   },
+   {
+    "da": 7.1,
+    "a": 8.1,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 8.1,
+    "a": 15.1,
+    "t": "Un guerriero della traccia, lo d'Iarna Bulkaria, catturato dai Romani e venduta una scuola di"
+   },
+   {
+    "da": 15.1,
+    "a": 16.1,
+    "t": "gladiatori di Kavua."
+   },
+   {
+    "da": 16.1,
+    "a": 25.1,
+    "t": "Nel 73 avanti Cristo fuggi con 70 compagni, armati di coltelli e spiedi presi alla menza."
+   },
+   {
+    "da": 25.1,
+    "a": 30.1,
+    "t": "Si rifugiano sul Vesuvio e dall'isconfigono le truppe mandate a catturarli."
+   },
+   {
+    "da": 30.1,
+    "a": 37.1,
+    "t": "Allora si uniscono schiavi, pastori e conta di nivoveri diventano un esercito che battere"
+   },
+   {
+    "da": 37.1,
+    "a": 39.1,
+    "t": "i Romani almeno nove volte."
+   },
+   {
+    "da": 39.1,
+    "a": 48.3,
+    "t": "Sulu nel 71 grasso di ferma, tissimi brygioni rivengono crucefissi lungo la viapia,"
+   },
+   {
+    "da": 48.3,
+    "a": 50.3,
+    "t": "da Kavua a Roma."
+   },
+   {
+    "da": 50.3,
+    "a": 57.7,
+    "t": "Con la stessa apia passa a meno di 3 km da qui, ci vai a camminare la domenica."
+   }
+  ],
+  "fine_voce_s": 57.7,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.600000381469727,
+    23.899999618530273,
+    3.700000047683716
+   ],
+   [
+    17.299999237060547,
+    24.700000762939453,
+    6.800000190734863
+   ],
+   [
+    11.5,
+    16.100000381469727,
+    8.100000381469727
+   ],
+   [
+    11.0,
+    25.0,
+    10.699999809265137
+   ],
+   [
+    28.600000381469727,
+    42.099998474121094,
+    28.899999618530273
+   ],
+   [
+    24.0,
+    29.899999618530273,
+    20.399999618530273
+   ],
+   [
+    24.700000762939453,
+    30.899999618530273,
+    18.5
+   ],
+   [
+    16.799999237060547,
+    12.600000381469727,
+    17.0
+   ],
+   [
+    10.5,
+    19.399999618530273,
+    12.699999809265137
+   ],
+   [
+    10.899999618530273,
+    25.100000381469727,
+    12.0
+   ],
+   [
+    26.0,
+    29.299999237060547,
+    16.5
+   ],
+   [
+    26.299999237060547,
+    29.700000762939453,
+    18.5
+   ],
+   [
+    23.100000381469727,
+    27.799999237060547,
+    15.699999809265137
+   ],
+   [
+    23.0,
+    31.0,
+    15.699999809265137
+   ],
+   [
+    21.5,
+    36.79999923706055,
+    4.400000095367432
+   ],
+   [
+    14.600000381469727,
+    32.5,
+    18.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cinecitta-2"
+}

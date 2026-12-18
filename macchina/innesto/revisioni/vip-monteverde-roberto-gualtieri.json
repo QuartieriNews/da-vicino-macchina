@@ -1,0 +1,74 @@
+{
+ "id": "vip-monteverde-roberto-gualtieri",
+ "rubrica": "vip-del-quartiere",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/monteverde/vip-monteverde-roberto-gualtieri.mp4",
+ "titolo": "vip monteverde roberto gualtieri",
+ "contenuto": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale: mai politici in carica (Gualtieri è l'attuale sindaco di Roma).",
+   "Il legame con Monteverde è generico ('vive a Monteverde Vecchio') senza un luogo, via o aneddoto locale preciso.",
+   "È un semplice riassunto del suo curriculum politico, privo di curiosità o storie che parlino davvero al quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cancellare il reel o sostituire il personaggio: c'è il divieto esplicito di trattare politici in carica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1089,
+   "token_out": 213,
+   "usd": 0.00162,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Nei primi 2 secondi a voce non si nomina il quartiere (appare solo in testata piccola), togliendo 1 punto.",
+   "Troppi cartelli grafici di solo testo/grafica semplice al posto di mostrare i luoghi reali (Sapienza, Parlamento, Ministero), togliendo 0,5 punti.",
+   "Manca completamente la domanda finale con invito a rispondere al secondo 50, togliendo 0,5 punti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 dire chiaramente 'A Monteverde...' o legare subito il quartiere all'aggancio a voce.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:17 e 00:21 sostituire le schermate grafiche con immagini reali dei luoghi (La Sapienza, Parlamento Europeo).",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 00:50 inserire una domanda scritta e parlata per la chiusura (es. 'Lo avete mai incrociato per il quartiere?') anziché chiudere solo con una citazione.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6022,
+   "token_out": 369,
+   "usd": 0.0059,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:41"
+}

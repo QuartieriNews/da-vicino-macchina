@@ -1,0 +1,88 @@
+{
+ "id": "vip-montesacro-gustavo-giovannoni",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/montesacro/vip-montesacro-gustavo-giovannoni.mp4",
+ "titolo": "vip montesacro gustavo giovannoni",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non rispetta la regola della rubrica: Gustavo Giovannoni ha progettato il quartiere (ci ha lavorato), ma non viene detto che ci sia nato, cresciuto o vissuto con un indirizzo preciso.",
+   "Il testo si interrompe bruscamente e manca totalmente la domanda finale che invita a commentare.",
+   "Si sofferma su ruoli istituzionali esterni (Scuola di architettura, Parco d'Abruzzo) invece che su dettagli ed episodi locali che sorprendano chi abita a Montesacro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Dimostrare che Giovannoni ha vissuto stabilmente nel quartiere indicando l'indirizzo esatto; se ci ha solo lavorato come progettista, il soggetto non è adatto per la rubrica 'VIP' e va spostato su un'altra rubrica di storia urbanistica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Completare il finale tronco e inserire una call to action / domanda finale aperta che inviti il pubblico a commentare.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Togliere i riferimenti alla carriera accademica generale o al Parco d'Abruzzo e concentrarsi su un aneddoto curioso o poco noto legato specificamente alla progettazione di Città Giardino.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Non viene attestato che Gustavo Giovannoni abbia mai abitato o vissuto a Montesacro: la regola della rubrica esclude chi vi ha unicamente lavorato o progettato opere."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1103,
+   "token_out": 454,
+   "usd": 0.00253,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: manca del tutto la domanda finale di chiusura (-1 punto grave).",
+   "Presenza di troppi cartelli di solo testo (a 06 s, 26 s e 45 s) che tolgono spazio alle immagini reali dei luoghi (-0.5 punti lievi).",
+   "Il racconto è chiaro e ben ritmato, ma a 29 s lo sfondo nero/astratto sotto il testo 'sventramenti/diradamento' non mostra un luogo concreto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 48 s aggiungere la domanda di chiusura sia detta a voce che scritta (es. 'Conoscevi la storia di Giovannoni?'), tagliando la lunga coda muta finale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 06 s, 26 s e 45 s sostituire i cartelli di solo testo con immagini storiche, progetti o foto d'epoca della persona e dei luoghi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 29 s sostituire lo sfondo scuro/sfocato con un esempio visivo reale di sventramento o diradamento urbano",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6027,
+   "token_out": 391,
+   "usd": 0.00599,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Non viene attestato che Gustavo Giovannoni abbia mai abitato o vissuto a Montesacro: la regola della rubrica esclude chi vi ha unicamente lavorato o progettato opere."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 7.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:37"
+}

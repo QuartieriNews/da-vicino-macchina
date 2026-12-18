@@ -1,0 +1,168 @@
+{
+ "durata_s": 56.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.3,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Quando iniziai non avrei mai pensato di poter dire a una donna con un tumore che dopo la guarigione avrebbe potuto avere un bambino. Ad dirlo è Giovanni Scambia, uno dei massimi specialisti al mondo di tumori ginecologici. Calabrese di Catanzaro si laurea collode a Roma all'Università Catolica nel 1983. Due anni dopo, a 25 anni, vince una bursa di ricerca dell'Irk. Al Gemelli resta la vita. Dirige la ginecologia oncologica, poi diventa direttore scientifico del policlinico. Fonda una scuola per insegnare ai chirurghi la Lapa Roscovia, e firma più di 1.100 pubblicazioni. Nel 2025, il suo reparto è quarto al mondo. Buore nel febbraio di quell'anno, nel suo spedale. Ai giovani lascia un augurio, meravigliarsi dei progressi e delle conquiste.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 8.1,
+    "t": "Quando iniziai non avrei mai pensato di poter dire a una donna con un tumore che dopo la guarigione avrebbe potuto avere un bambino."
+   },
+   {
+    "da": 9.3,
+    "a": 14.5,
+    "t": "Ad dirlo è Giovanni Scambia, uno dei massimi specialisti al mondo di tumori ginecologici."
+   },
+   {
+    "da": 14.9,
+    "a": 20.9,
+    "t": "Calabrese di Catanzaro si laurea collode a Roma all'Università Catolica nel 1983."
+   },
+   {
+    "da": 21.3,
+    "a": 25.9,
+    "t": "Due anni dopo, a 25 anni, vince una bursa di ricerca dell'Irk."
+   },
+   {
+    "da": 26.5,
+    "a": 28.5,
+    "t": "Al Gemelli resta la vita."
+   },
+   {
+    "da": 29.1,
+    "a": 33.5,
+    "t": "Dirige la ginecologia oncologica, poi diventa direttore scientifico del policlinico."
+   },
+   {
+    "da": 33.9,
+    "a": 36.9,
+    "t": "Fonda una scuola per insegnare ai chirurghi la Lapa Roscovia,"
+   },
+   {
+    "da": 37.1,
+    "a": 39.5,
+    "t": "e firma più di 1.100 pubblicazioni."
+   },
+   {
+    "da": 40.3,
+    "a": 42.9,
+    "t": "Nel 2025, il suo reparto è quarto al mondo."
+   },
+   {
+    "da": 43.9,
+    "a": 46.9,
+    "t": "Buore nel febbraio di quell'anno, nel suo spedale."
+   },
+   {
+    "da": 47.5,
+    "a": 52.1,
+    "t": "Ai giovani lascia un augurio, meravigliarsi dei progressi e delle conquiste."
+   }
+  ],
+  "fine_voce_s": 52.1,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    6.5,
+    3.5,
+    7.599999904632568
+   ],
+   [
+    7.199999809265137,
+    16.600000381469727,
+    9.100000381469727
+   ],
+   [
+    7.099999904632568,
+    27.799999237060547,
+    4.300000190734863
+   ],
+   [
+    22.299999237060547,
+    16.100000381469727,
+    13.300000190734863
+   ],
+   [
+    14.800000190734863,
+    32.0,
+    44.099998474121094
+   ],
+   [
+    5.900000095367432,
+    28.100000381469727,
+    8.800000190734863
+   ],
+   [
+    6.0,
+    14.699999809265137,
+    9.800000190734863
+   ],
+   [
+    8.100000381469727,
+    22.299999237060547,
+    8.899999618530273
+   ],
+   [
+    5.699999809265137,
+    13.399999618530273,
+    12.800000190734863
+   ],
+   [
+    6.099999904632568,
+    25.299999237060547,
+    11.300000190734863
+   ],
+   [
+    15.300000190734863,
+    25.100000381469727,
+    34.599998474121094
+   ],
+   [
+    5.5,
+    9.600000381469727,
+    8.100000381469727
+   ],
+   [
+    9.899999618530273,
+    18.0,
+    25.100000381469727
+   ],
+   [
+    10.5,
+    18.700000762939453,
+    24.899999618530273
+   ],
+   [
+    4.099999904632568,
+    15.399999618530273,
+    12.399999618530273
+   ],
+   [
+    6.400000095367432,
+    24.700000762939453,
+    6.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-primavalle-giovanni-scambia"
+}

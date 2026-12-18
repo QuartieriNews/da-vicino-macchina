@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia su Preneste/Palestrina è di cultura generale e non legata strettamente all'identità del quartiere.",
+   "La correzione della bugia è buona perché introduce via Gabina e l'antica città di Gabii, elemento identitario forte della zona.",
+   "Il fatto su Tor Bella Monaca (Pietro Monaca) è ottimo, mentre i nomi delle vie degli uccelli a Torre Maura è un'osservazione visibile a chiunque ci abiti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendi la bugia più locale: invece di un banale errore geografico Preneste/Tivoli, costruisci l'inganno sulla storia della via Gabina o sulla presenza del parco archeologico di Gabii.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Approfondisci il fatto sui nomi delle vie a Torre Maura, spiegando perché furono scelti i volatili o aggiungendo un dettaglio storico meno ovvio del semplice elenco stradale.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1089,
+   "token_out": 312,
+   "usd": 0.00199,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere così",
+  "p": "Preneste non è Tivoli, la «monaca» era Pietro Monaca: bugia credibile",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-torre-angela-2",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Tolto 1 punto per difetto grave: terzo inferiore dello schermo vuoto per oltre il 60% del video.",
+   "Struttura del format rispettata con ottimi tempi, carte chiare e presenza puntuale del 'Ci sei cascato?' finale.",
+   "Ritmo fluido, aggancio immediato nei primi 2 secondi e audio ben calibrato."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionare gli elementi verticalmente per riempire meglio la parte bassa dello schermo durante tutto il video.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5546,
+   "token_out": 206,
+   "usd": 0.00493,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

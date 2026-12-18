@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sull'apertura della Metro C nel 2014 è troppo ovvia per chiunque viva nel quartiere e non offre alcuna curiosità inedita.",
+   "Il tema e le opzioni non creano vera sfida (il trenino c'era già prima, il tram non ha senso).",
+   "Anche il raddoppio ('dove arriva oggi all'altro capolinea') è una nozione banale di viabilità quotidiana nota a tutta Roma."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda banale con un dettaglio curioso legato ai lavori o alla storia della stazione (es. un ritrovamento archeologico, il vecchio tracciato delle Ferrovie Vicinali o un aneddoto specifico di Torre Angela).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare il raddoppio: invece dell'attuale capolinea (San Giovanni, notissimo a tutti), chiedere quale fermata storica ha sostituito o una particolarità della tratta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1160,
+   "token_out": 314,
+   "usd": 0.00205,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 14 s la prima domanda arriva in ritardo (dopo i 12 s previsti): tolto 1 punto.",
+   "La struttura è chiara e rispetta il format del Quizzone, ma la fase iniziale con ruota e sigla è troppo dilatata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-14 s accorciare i tempi della sigla e del giro della ruota per far comparire la domanda entro i 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5398,
+   "token_out": 200,
+   "usd": 0.0048,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Tenere; mettere una foto della stazione in apertura e in risposta",
+  "p": "Facilissima (la metro C), ma tutti hanno qualcosa da dire",
+  "r": 6.0,
+  "n": "Apre senza foto; risposta senza immagine"
+ },
+ "id": "quiz-quizzone-torre-angela-1",
+ "avvisi_codice": []
+}

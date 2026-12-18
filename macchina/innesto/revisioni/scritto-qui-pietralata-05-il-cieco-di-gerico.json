@@ -1,0 +1,66 @@
+{
+ "id": "scritto-qui-pietralata-05-il-cieco-di-gerico",
+ "rubrica": "scritto-qui",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A4/a/scritto-qui-pietralata-05-il-cieco-di-gerico-1080p.mp4",
+ "titolo": "scritto qui pietralata 05 il cieco di gerico",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La Stazione di Portonaccio e il paesaggio rurale/cantiere dell'epoca collegano perfettamente la storia alla memoria storica della zona.",
+   "L'aggancio a Grazia Deledda (Premio Nobel) stupisce chi associa l'autrice solo alla Sardegna.",
+   "La descrizione dell'arrivo è suggestiva, anche se il punto preciso dove sorgeva la casetta rossa resta un po' vago."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio dove si dirigeva rispetto alle vie o ai punti di riferimento odierni di Portonaccio/Tiburtina, per rendere il posto più riconoscibile a chi ci abita oggi.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1008,
+   "token_out": 238,
+   "usd": 0.00165,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: a 00:39 nel cartello finale e nella voce si dice 'al Tiburtino' invece del quartiere corretto che è Pietralata.",
+   "Togli mezzo punto: l'immagine dei campi di papaveri e poi del casale vengono ripetute identiche (casale a 00:03 e 00:23; campo a 00:16 e 00:28)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:39 correggere il testo e l'audio della call to action sostituendo 'al Tiburtino' con 'a Pietralata'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:23 e 00:28 sostituire le immagini ripetute del casale e dei papaveri con scorci d'epoca o dettagli diversi per variare il montaggio",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 00:39 si fa riferimento a 'al Tiburtino' mentre il quartiere di riferimento del video è Pietralata / Portonaccio."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4783,
+   "token_out": 357,
+   "usd": 0.00493,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:13"
+}

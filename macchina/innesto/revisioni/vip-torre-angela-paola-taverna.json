@@ -1,0 +1,77 @@
+{
+ "id": "vip-torre-angela-paola-taverna",
+ "rubrica": "vip-del-quartiere",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/torre-angela/vip-torre-angela-paola-taverna.mp4",
+ "titolo": "vip torre angela paola taverna",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Regola infranta: Paola Taverna è una figura politica di primissimo piano ancora attiva (vicepresidente M5S), categoria vietata dalle linee guida.",
+   "Il legame con il quartiere è ridotto a una sola frase iniziale generica ('vive a Torre Maura'), senza un luogo preciso, aneddoti o storie locali.",
+   "Il testo è un riassunto biografico-politico standard, privo di dettagli sorprendenti legati al territorio e senza una domanda finale che inviti all'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente il soggetto: le figure politiche attive non vanno trattate, come da regole editoriali.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Se si sceglie un altro VIP di zona, indicare vie o luoghi precisi della sua infanzia/vita nel quartiere e aggiungere una domanda finale aperta.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1102,
+   "token_out": 300,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto grave perché nei primi 2 secondi a voce e a testo principale si parla solo di Torre Maura, senza dire a voce che siamo nel quartiere di Torre Angela (la pagina).",
+   "Togli 1 punto grave per abuso di cartelli di solo testo (0:05-0:12 e 0:16-0:21) e grafiche astratte invece di mostrare luoghi reali o foto della protagonista.",
+   "Togli 1 punto grave perché manca completamente la chiusura con la domanda finale prevista dalla rubrica (a 53 s il video finisce bruscamente senza ingaggio)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s chiarire nell'audio e nel titolo principale il legame esatto con Torre Angela fin dall'inizio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 5 e 21 s sostituire le schermate nere con scritte testuali con foto e immagini dei luoghi reali di Roma/del quartiere legati al racconto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50-53 s inserire una domanda finale detta e scritta per coinvolgere il pubblico prima della sigla di chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5931,
+   "token_out": 398,
+   "usd": 0.00594,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:56"
+}

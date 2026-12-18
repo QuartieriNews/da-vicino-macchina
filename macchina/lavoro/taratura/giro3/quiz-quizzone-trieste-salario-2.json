@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale: è pura cultura generale legata soltanto al nome della via.",
+   "Nessun fatto riguarda la storia o l'esperienza concreta del quartiere Trieste-Salario.",
+   "La domanda di raddoppio sulla pizza Margherita è banale a livello scolastico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente il tema del quiz: abbandonare la vita della regina Margherita (Capanna Margherita e pizza) e fare una domanda su un aneddoto storico, urbanistico o curioso realmente avvenuto su Viale Regina Margherita o nel quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1241,
+   "token_out": 205,
+   "usd": 0.0017,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Sostituire",
+  "p": "Il rifugio sul Monte Rosa non c'entra con il quartiere: resta solo il nome del viale",
+  "r": 6.0,
+  "n": "63,5 s, il più lungo; coda di 5,1 s"
+ },
+ "id": "quiz-quizzone-trieste-salario-2",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché la prima domanda arriva solo a 17 secondi (dopo il limite di 12).",
+   "Tolto 1 punto perché oltre metà dello schermo resta vuota per il 56% del video.",
+   "Formato quiz e stile vintage ben realizzati con ruota e cartelli chiari, ma tempi d'apertura troppo dilatati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 07-16 s accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi dall'inizio.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riorganizzare il layout grafico riposizionando testi e riquadri per riempire meglio la metà inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6541,
+   "token_out": 276,
+   "usd": 0.00594,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "durata_s": 43.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Trullo, le 6 di una mattina da brile. Alla fermata si aspetta il primo autobus. Poi qualcuno guarda in alto. Sopre i detti, c'è un enorme discoscuro fermo nel cielo. L'imarziani e il discolante arrivano pompieri, polizia, esercito, tutti in casa. Ma Paolo e sua sorella Rita non obbidiscono. Passano i controlli in mezzo a un grigie di pecola. Che cosa troveranno la sua? Questa storia è in un libro, la torta in cielo, di Gianni Rodari. E tu, al trullo, cosa vorresti vedere scendere dal cielo?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 4.2,
+    "t": "Trullo, le 6 di una mattina da brile."
+   },
+   {
+    "da": 4.2,
+    "a": 7.2,
+    "t": "Alla fermata si aspetta il primo autobus."
+   },
+   {
+    "da": 7.2,
+    "a": 10.2,
+    "t": "Poi qualcuno guarda in alto."
+   },
+   {
+    "da": 10.2,
+    "a": 15.2,
+    "t": "Sopre i detti, c'è un enorme discoscuro fermo nel cielo."
+   },
+   {
+    "da": 15.2,
+    "a": 22.2,
+    "t": "L'imarziani e il discolante arrivano pompieri, polizia, esercito, tutti in casa."
+   },
+   {
+    "da": 22.2,
+    "a": 26.2,
+    "t": "Ma Paolo e sua sorella Rita non obbidiscono."
+   },
+   {
+    "da": 26.2,
+    "a": 30.2,
+    "t": "Passano i controlli in mezzo a un grigie di pecola."
+   },
+   {
+    "da": 30.2,
+    "a": 32.2,
+    "t": "Che cosa troveranno la sua?"
+   },
+   {
+    "da": 32.2,
+    "a": 37.2,
+    "t": "Questa storia è in un libro, la torta in cielo, di Gianni Rodari."
+   },
+   {
+    "da": 37.2,
+    "a": 42.2,
+    "t": "E tu, al trullo, cosa vorresti vedere scendere dal cielo?"
+   }
+  ],
+  "fine_voce_s": 42.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 1.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    30.100000381469727,
+    21.399999618530273,
+    15.0
+   ],
+   [
+    24.299999237060547,
+    31.5,
+    15.0
+   ],
+   [
+    24.0,
+    35.70000076293945,
+    14.699999809265137
+   ],
+   [
+    6.099999904632568,
+    25.299999237060547,
+    10.399999618530273
+   ],
+   [
+    10.100000381469727,
+    25.100000381469727,
+    8.800000190734863
+   ],
+   [
+    9.600000381469727,
+    16.5,
+    7.400000095367432
+   ],
+   [
+    9.699999809265137,
+    17.899999618530273,
+    16.200000762939453
+   ],
+   [
+    15.300000190734863,
+    42.20000076293945,
+    22.5
+   ],
+   [
+    11.399999618530273,
+    33.599998474121094,
+    24.0
+   ],
+   [
+    5.900000095367432,
+    32.29999923706055,
+    21.899999618530273
+   ],
+   [
+    5.800000190734863,
+    31.700000762939453,
+    23.0
+   ],
+   [
+    7.0,
+    17.700000762939453,
+    7.400000095367432
+   ],
+   [
+    5.099999904632568,
+    18.200000762939453,
+    8.899999618530273
+   ],
+   [
+    5.099999904632568,
+    11.800000190734863,
+    8.800000190734863
+   ],
+   [
+    17.799999237060547,
+    28.299999237060547,
+    9.600000381469727
+   ],
+   [
+    17.799999237060547,
+    28.299999237060547,
+    9.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-marconi-01-la-torta-in-cielo"
+}

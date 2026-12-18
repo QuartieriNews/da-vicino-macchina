@@ -1,0 +1,83 @@
+{
+ "id": "vip-cinecitta-roberto-morassut",
+ "rubrica": "vip-del-quartiere",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/cinecitta/vip-cinecitta-roberto-morassut.mp4",
+ "titolo": "vip cinecitta roberto morassut",
+ "contenuto": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Roberto Morassut è un parlamentare attualmente in carica, cosa vietata espressamente dalle regole editoriali.",
+   "Il legame con il quartiere Cinecittà/Tuscolano è debolissimo: ha solo studiato all'Augusto (Appio Latino) e militato all'Alberone, per il resto c'è solo un collegio elettorale.",
+   "Manca completamente la domanda finale e non c'è una storia o un aneddoto sorprendente per chi abita nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Non pubblicare il contenuto: la regola stabilisce tassativamente di non trattare politici attualmente in carica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire il personaggio con un VIP che sia effettivamente nato o cresciuto a Cinecittà/Tuscolano, non solo uno studente o eletto nel collegio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Liceo Augusto e Alberone si trovano nel quartiere Appio-Latino, non nel territorio coperto da Cinecittà da vicino (Tuscolano/Cinecittà/Don Bosco)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1101,
+   "token_out": 354,
+   "usd": 0.00215,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi non compare né a voce né per iscritto «quartiere Cinecittà», -1 grave per troppi cartelli di solo testo (a 20 s e a 45 s) invece di mostrare luoghi o libri reali, -0.5 lieve per chiusura completamente priva della domanda finale.",
+   "L'inizio è debole: non si nomina il quartiere Cinecittà all'apertura e il soggetto (Roberto Morassut) viene svelato solo al 16° secondo.",
+   "La fine si interrompe sul testo scritto senza alcuna interazione o domanda conclusiva per il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s: inserire nella prima frase e nella prima scritta la menzione esplicita a «quartiere Cinecittà» e anticipare chi sia il protagonista.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 45-53 s: aggiungere una domanda finale detta dalla voce e mostrata a schermo prima della chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 20-23 s e 45-52 s: sostituire i cartelli grafici di solo testo con immagini o copertine dei libri e luoghi reali.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6123,
+   "token_out": 414,
+   "usd": 0.00614,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Liceo Augusto e Alberone si trovano nel quartiere Appio-Latino, non nel territorio coperto da Cinecittà da vicino (Tuscolano/Cinecittà/Don Bosco)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:28"
+}

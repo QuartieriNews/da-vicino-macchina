@@ -1,0 +1,72 @@
+{
+ "id": "scritto-qui-torre-angela-01-a-tor-bella-monaca-non-piove-mai",
+ "rubrica": "scritto-qui",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-torre-angela-01-a-tor-bella-monaca-non-piove-mai-1080p.mp4",
+ "titolo": "scritto qui torre angela 01 a tor bella monaca non piove mai",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Non c'è un luogo preciso e riconoscibile: 'tra questi palazzoni' è troppo generico per la promessa della rubrica",
+   "La trama viene solo riassunta come una quarta di copertina senza far vivere una scena specifica ambientata sul posto",
+   "Il libro è notissimo (anche per via del film), quindi la sorpresa finale è molto debole per chi vive nel quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Ancorare il racconto a un punto esatto e riconoscibile del quartiere (una via specifica, un bar, o una torre precisa citata nel romanzo) invece di un generico riferimento ai palazzoni",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Raccontare un episodio o una scena precisa del libro legata a quel luogo invece di fare il riassunto dell'intera trama",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 999,
+   "token_out": 291,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Parte da 8. Togliamo 1 punto per difetto grave: il reel appartiene all'account Torre Angela, ma nei primi secondi e nella testata si parla e si titola solo 'Tor Bella Monaca' anziché il nome del quartiere dell'account.",
+   "La scheda personaggio animata a 0:02-0:12 e le grafiche arricchiscono il montaggio e mantengono alto l'interesse visivo (+0,5).",
+   "La schermata finale con testo e call to action rimane ferma oltre 5 secondi (35-40 s), togliendo dinamismo (-0,5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00-00:02 correggere l'apertura e il badge in alto per citare chiaramente Torre Angela come quartiere principale di riferimento dell'account.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:35 velocizzare la comparsa della scheda finale o animare la call to action per evitare che rimanga un cartello statico per oltre 5 secondi.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4418,
+   "token_out": 354,
+   "usd": 0.00464,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:28"
+}

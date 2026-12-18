@@ -1,0 +1,74 @@
+{
+ "id": "chi-era-prati-5",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-01-prati/Chi era - Prati 5 - Via Federico Cesi.mp4",
+ "titolo": "Prati 5 - Via Federico Cesi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto sulla nascita della parola telescopio e la fondazione dei Lincei a 18 anni è curioso e interessante.",
+   "Il legame con il quartiere è puramente toponomastico: Cesi visse nel Seicento e non ha un legame reale con Prati.",
+   "La domanda finale è forzata e poco invitante per chi vive la via ogni giorno."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Migliorare la domanda finale legandola meglio alla via o alle sue particolarità attuali, invece di una domanda astratta sul 'guardare da lontano'.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Accennare al perché la via a Prati è intitolata a lui (la toponomastica laica e scientifica scelta per Prati post-Unità).",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1051,
+   "token_out": 292,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi la scritta e la voce dicono solo «Prati» invece di «quartiere Prati», violando la regola account sui nomi.",
+   "Presente una fotografia di ritratto a 09 s, violando il criterio che vieta fotografie di persone (-0.5).",
+   "Ottimo ritmo nel racconto dell'episodio centrale con un buon ritorno al luogo e domanda finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00 s correggere la scritta iniziale in «QUARTIERE PRATI» e la prima frase della voce in «Nel quartiere Prati c'è la via...»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 09 s sostituire l'inquadratura con il ritratto di Federico Cesi con un documento o un dettaglio grafico senza volto umano",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6715,
+   "token_out": 308,
+   "usd": 0.00619,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via del ragazzo che ha fatto nascere la parola Telescopio. È via …»): va detto «quartiere Prati»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via del ragazzo che ha fatto nascere la parola Telescopio. È via …»): va detto «quartiere Prati»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:08"
+}

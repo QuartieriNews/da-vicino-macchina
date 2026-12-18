@@ -1,0 +1,64 @@
+{
+ "id": "quiz-quizzone-primavalle-3",
+ "rubrica": "il-quizzone",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-c/quiz-quizzone-primavalle-3.mp4",
+ "titolo": "Il cardinale di via Pietro Bembo pubblica un libro decisivo per la lingua che parliamo. Quale?",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale: è una domanda scolastica di letteratura che nasce solo dal nome della via, senza alcun legame reale con Primavalle",
+   "Chi vive a Primavalle non ha alcun vantaggio esperienziale o di quartiere rispetto a chiunque ricordi nozioni delle superiori",
+   "La spiegazione non aggiunge nulla sul territorio e il raddoppio insiste su pettegolezzi storici rinascimentali irrilevanti per il quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente l'argomento: scartare la storia rinascimentale di Pietro Bembo e scegliere un quiz basato su un luogo, un aneddoto o un dettaglio visibile e vissuto di Primavalle/Torrevecchia",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1216,
+   "token_out": 259,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 18 s la prima domanda viene formulata con grave ritardo rispetto al limite previsto di 12 secondi (-1 punto).",
+   "Struttura grafica e audio coerenti con lo stile della rubrica, buon ritmo generale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:07-00:17 accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6346,
+   "token_out": 203,
+   "usd": 0.00552,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:35"
+}

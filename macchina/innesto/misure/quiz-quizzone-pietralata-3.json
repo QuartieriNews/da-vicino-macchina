@@ -1,0 +1,168 @@
+{
+ "durata_s": 55.47,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Pietralata, 1478, una domanda per chi passa da casal de Pazzi. Ed ecco a voi il cui zone di Pietralata! Gira la ruota! Tema di oggi, storia! Nel 1478, i Pazzi, banchieri fiorentini che avevano un casale qui organizzano affirenze una congiura contro una famiglia potentissima. Quale? I medici, gli strozi o i Borgia. Cinque secondi, i medici, i 26 aprile attaccano l'orenzo in manifico e suo fratello Giuliano. Giuliano muore, l'orenzo si salva. Radoppi, dopo la congiura, fi rensefo le cancellari pazzi, in che modo, rispondini i commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.2,
+    "t": "Pietralata, 1478, una domanda per chi passa da casal de Pazzi."
+   },
+   {
+    "da": 6.2,
+    "a": 9.7,
+    "t": "Ed ecco a voi il cui zone di Pietralata!"
+   },
+   {
+    "da": 9.7,
+    "a": 11.8,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 11.8,
+    "a": 15.4,
+    "t": "Tema di oggi, storia!"
+   },
+   {
+    "da": 15.4,
+    "a": 22.6,
+    "t": "Nel 1478, i Pazzi, banchieri fiorentini che avevano un casale qui organizzano affirenze"
+   },
+   {
+    "da": 22.6,
+    "a": 25.6,
+    "t": "una congiura contro una famiglia potentissima."
+   },
+   {
+    "da": 25.6,
+    "a": 26.6,
+    "t": "Quale?"
+   },
+   {
+    "da": 26.6,
+    "a": 29.4,
+    "t": "I medici, gli strozi o i Borgia."
+   },
+   {
+    "da": 29.4,
+    "a": 41.6,
+    "t": "Cinque secondi, i medici, i 26 aprile attaccano l'orenzo in manifico e suo fratello Giuliano."
+   },
+   {
+    "da": 41.6,
+    "a": 44.3,
+    "t": "Giuliano muore, l'orenzo si salva."
+   },
+   {
+    "da": 44.3,
+    "a": 50.8,
+    "t": "Radoppi, dopo la congiura, fi rensefo le cancellari pazzi, in che modo, rispondini i commenti."
+   }
+  ],
+  "fine_voce_s": 50.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    2.5999999046325684,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 1.0
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-pietralata-3"
+}

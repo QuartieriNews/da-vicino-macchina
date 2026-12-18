@@ -1,0 +1,64 @@
+{
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia su Spartaco nato a Capua è una nozione di storia generale, non c'entra con la specificità del quartiere.",
+   "Il primo fatto su Appio Claudio è pura toponomastica scolastica poco sorprendente.",
+   "Buono e locale l'aneddoto su Torre del Fiscale e il tesoriere papale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia su Spartaco con un fatto inventato ma legato alla vita o ai luoghi di Cinecittà/Don Bosco, evitando quiz di storia romana generale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere il fatto su Appio Claudio più curioso e calato nel parco omonimo invece di citare nozioni da sussidiario.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 907,
+   "token_out": 264,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Cambiare la bugia",
+  "p": "Buona la Torre del Fiscale; la bugia su Spartaco è un cavillo",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-cinecitta-2",
+ "avvisi_codice": [
+  "picco audio 0.7 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Struttura e ritmo perfettamente rispettati nei tempi della rubrica.",
+   "Presenti tutti gli elementi chiave: carte leggibili, countdown e chiusura corretta con 'Ci sei cascato?'.",
+   "La schermata iniziale e le carte lasciano la metà inferiore dello schermo un po' troppo vuota."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:00 a 0:24 ingrandire o centrare meglio le carte per non lasciare la metà inferiore dello schermo completamente vuota.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 5483,
+   "token_out": 181,
+   "usd": 0.00479,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

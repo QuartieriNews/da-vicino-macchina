@@ -1,0 +1,181 @@
+{
+ "durata_s": 62.41,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Ostia c'è la via di una madre che il figlio lascio a terra con un trucco. È via Santa Monica, ma chi era? Monica nasce nel 331 attagaste in Africa. Il suo primo figlio è Agostino, che da Giova ne fa una vita disordinata. Quando Agostino decide di partire per Roma, lei vuole seguirlo. Ma lui, con uno strata gemma, la lascia a terra a cartagine, il simbarc asenza di lei. Monica passa la notte a piangere sulla tumba di San Cipriano. Lo racconta allo stesso Agostino nelle confesioni. Ma non si arrende. Si embarca anche lei e lo raggiungi a Milano. L'IA Agostino si converte e nel 387 viene battezato. Madre e figlio decidono un tornare in Africa, ma Ostia, in attisa della nave, che ti è venuto a cercare.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "A Ostia c'è la via di una madre che il figlio lascio a terra con un trucco."
+   },
+   {
+    "da": 5.5,
+    "a": 8.2,
+    "t": "È via Santa Monica, ma chi era?"
+   },
+   {
+    "da": 8.2,
+    "a": 12.8,
+    "t": "Monica nasce nel 331 attagaste in Africa."
+   },
+   {
+    "da": 12.8,
+    "a": 17.9,
+    "t": "Il suo primo figlio è Agostino, che da Giova ne fa una vita disordinata."
+   },
+   {
+    "da": 17.9,
+    "a": 22.3,
+    "t": "Quando Agostino decide di partire per Roma, lei vuole seguirlo."
+   },
+   {
+    "da": 22.3,
+    "a": 27.5,
+    "t": "Ma lui, con uno strata gemma, la lascia a terra a cartagine,"
+   },
+   {
+    "da": 27.5,
+    "a": 29.3,
+    "t": "il simbarc asenza di lei."
+   },
+   {
+    "da": 29.3,
+    "a": 33.6,
+    "t": "Monica passa la notte a piangere sulla tumba di San Cipriano."
+   },
+   {
+    "da": 33.6,
+    "a": 37.2,
+    "t": "Lo racconta allo stesso Agostino nelle confesioni."
+   },
+   {
+    "da": 37.2,
+    "a": 38.5,
+    "t": "Ma non si arrende."
+   },
+   {
+    "da": 38.5,
+    "a": 42.2,
+    "t": "Si embarca anche lei e lo raggiungi a Milano."
+   },
+   {
+    "da": 42.2,
+    "a": 47.8,
+    "t": "L'IA Agostino si converte e nel 387 viene battezato."
+   },
+   {
+    "da": 47.8,
+    "a": 56.9,
+    "t": "Madre e figlio decidono un tornare in Africa, ma Ostia, in attisa della nave,"
+   },
+   {
+    "da": 56.9,
+    "a": 60.4,
+    "t": "che ti è venuto a cercare."
+   }
+  ],
+  "fine_voce_s": 60.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.800000190734863,
+    17.399999618530273,
+    3.700000047683716
+   ],
+   [
+    18.600000381469727,
+    22.899999618530273,
+    5.5
+   ],
+   [
+    18.799999237060547,
+    21.0,
+    19.700000762939453
+   ],
+   [
+    21.5,
+    23.0,
+    21.100000381469727
+   ],
+   [
+    21.799999237060547,
+    28.5,
+    23.799999237060547
+   ],
+   [
+    2.700000047683716,
+    12.199999809265137,
+    16.100000381469727
+   ],
+   [
+    29.299999237060547,
+    33.20000076293945,
+    14.699999809265137
+   ],
+   [
+    33.0,
+    36.400001525878906,
+    21.600000381469727
+   ],
+   [
+    23.100000381469727,
+    29.799999237060547,
+    22.700000762939453
+   ],
+   [
+    5.0,
+    17.600000381469727,
+    14.100000381469727
+   ],
+   [
+    4.400000095367432,
+    17.100000381469727,
+    17.899999618530273
+   ],
+   [
+    21.5,
+    25.799999237060547,
+    20.899999618530273
+   ],
+   [
+    18.700000762939453,
+    22.899999618530273,
+    20.200000762939453
+   ],
+   [
+    18.600000381469727,
+    22.700000762939453,
+    18.399999618530273
+   ],
+   [
+    16.5,
+    30.0,
+    2.299999952316284
+   ],
+   [
+    16.100000381469727,
+    25.799999237060547,
+    18.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-ostia-4"
+}

@@ -1,0 +1,153 @@
+{
+ "durata_s": 53.49,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -2.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Colle del Gersomino, all'ombra della cupola di San Pietro. Sul campo della Petriana, una delle società più antiche di Roma, un bambino in paraggio caccalcio. F. Dereico Peluso, classe 1984. Passa le Giovanni L. L. Azzio, ma 17 anni non lascia non dare. Di parte della serie C2 con la Provercelli, poi Ternana, al Bino L.F. e A. Tavanta. L'8 marzo 2009 esordisce in seria, datitolare, assansiro. Nel 2012 prenderli lo chiamano nazionale, contro Malta segna di destra. Nel 2013 lo prende l'Aiumentos, e buuten Champions a Glasgow con un assista. Maggio vince lo scudetto, allo dopo il secondo. Poi 8 stagioni al sassuolo, smessi gli scarpini diventa alle nature. Nel 2025 torna alla Talanta, nello staf di Raffaile",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.0,
+    "t": "Colle del Gersomino, all'ombra della cupola di San Pietro."
+   },
+   {
+    "da": 4.0,
+    "a": 8.7,
+    "t": "Sul campo della Petriana, una delle società più antiche di Roma, un bambino in paraggio"
+   },
+   {
+    "da": 8.7,
+    "a": 16.0,
+    "t": "caccalcio. F. Dereico Peluso, classe 1984. Passa le Giovanni L. L. Azzio, ma 17 anni non lascia"
+   },
+   {
+    "da": 16.0,
+    "a": 22.4,
+    "t": "non dare. Di parte della serie C2 con la Provercelli, poi Ternana, al Bino L.F. e A. Tavanta."
+   },
+   {
+    "da": 22.4,
+    "a": 29.6,
+    "t": "L'8 marzo 2009 esordisce in seria, datitolare, assansiro. Nel 2012 prenderli lo chiamano nazionale,"
+   },
+   {
+    "da": 29.6,
+    "a": 36.0,
+    "t": "contro Malta segna di destra. Nel 2013 lo prende l'Aiumentos, e buuten Champions a Glasgow con un"
+   },
+   {
+    "da": 36.0,
+    "a": 42.9,
+    "t": "assista. Maggio vince lo scudetto, allo dopo il secondo. Poi 8 stagioni al sassuolo, smessi"
+   },
+   {
+    "da": 42.9,
+    "a": 48.1,
+    "t": "gli scarpini diventa alle nature. Nel 2025 torna alla Talanta, nello staf di Raffaile"
+   }
+  ],
+  "fine_voce_s": 48.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 5.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    31.299999237060547,
+    42.400001525878906,
+    22.899999618530273
+   ],
+   [
+    4.800000190734863,
+    11.300000190734863,
+    8.399999618530273
+   ],
+   [
+    5.0,
+    16.899999618530273,
+    10.399999618530273
+   ],
+   [
+    34.20000076293945,
+    19.700000762939453,
+    18.799999237060547
+   ],
+   [
+    4.800000190734863,
+    14.199999809265137,
+    10.0
+   ],
+   [
+    4.199999809265137,
+    6.0,
+    14.699999809265137
+   ],
+   [
+    9.899999618530273,
+    8.699999809265137,
+    12.0
+   ],
+   [
+    8.699999809265137,
+    31.0,
+    30.5
+   ],
+   [
+    4.800000190734863,
+    9.100000381469727,
+    8.5
+   ],
+   [
+    9.600000381469727,
+    28.299999237060547,
+    12.899999618530273
+   ],
+   [
+    7.0,
+    21.399999618530273,
+    12.300000190734863
+   ],
+   [
+    4.800000190734863,
+    15.899999618530273,
+    11.399999618530273
+   ],
+   [
+    34.79999923706055,
+    15.899999618530273,
+    39.0
+   ],
+   [
+    4.900000095367432,
+    11.899999618530273,
+    10.699999809265137
+   ],
+   [
+    6.900000095367432,
+    28.799999237060547,
+    10.800000190734863
+   ],
+   [
+    15.800000190734863,
+    23.899999618530273,
+    9.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 5.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-aurelio-federico-peluso"
+}

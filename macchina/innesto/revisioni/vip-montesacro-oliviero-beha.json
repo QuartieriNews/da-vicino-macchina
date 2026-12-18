@@ -1,0 +1,76 @@
+{
+ "id": "vip-montesacro-oliviero-beha",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/montesacro/vip-montesacro-oliviero-beha.mp4",
+ "titolo": "vip montesacro oliviero beha",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale: aver studiato al Liceo Orazio non basta per la rubrica VIP.",
+   "Non viene indicata nessuna via, casa o aneddoto di vita vissuta a Montesacro.",
+   "È solo un riassunto enciclopedico della carriera di Beha, senza una vera ricompensa locale né domanda finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dove abitava o ha vissuto esattamente a Montesacro (via, piazza) e un episodio che lo leghi al quartiere, altrimenti il soggetto non rispetta le regole della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale per stimolare i commenti e il coinvolgimento del quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Aver frequentato il Liceo Orazio è l'unico appiglio locale citato, ma da solo non dimostra che Beha sia cresciuto o abbia vissuto a Montesacro."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1109,
+   "token_out": 318,
+   "usd": 0.00202,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Tanti cartelli di solo testo (da 15s a 41s e da 44s a 50s) che superano i 3 secondi invece di mostrare immagini (-0.5).",
+   "Chiusura senza domanda finale scritta o detta, manca l'invito a interagire (-0.5).",
+   "Pochissimi luoghi reali del quartiere mostrati durante la storia, ritmo penalizzato dalle slide testuali (-0.5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Tra 15s e 41s sostituire i cartelli a sfondo marrone e nero con immagini d'archivio, foto dei programmi o luoghi reali legati a Oliviero Beha",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51s aggiungere una domanda di chiusura detta e scritta (es. 'Vi ricordavate di lui e delle sue battaglie?') per invitare a commentare",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6028,
+   "token_out": 321,
+   "usd": 0.00572,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Aver frequentato il Liceo Orazio è l'unico appiglio locale citato, ma da solo non dimostra che Beha sia cresciuto o abbia vissuto a Montesacro."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:37"
+}

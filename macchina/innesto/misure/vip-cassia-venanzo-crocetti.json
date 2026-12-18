@@ -1,0 +1,158 @@
+{
+ "durata_s": 57.36,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Sulla Cassia, al civico 492, c'è un museo che in pochi conoscono, più di 170 bronzi in 3.000 metri quadrati, è la casa di Venanzo Crocetti. Una scena bruzzo nel 1913, figlio di umuratore, si racconta che a 5 anni disegnasse con il carbone sui muri di casa. A 12 anni è orfano. A 15 arriva a Roma, a prendi stare stauratore invaticano, e a 25 vince il gran pregno della scultura alla Biennale di Venezia. Nel 1947 vince il concurso per una porta della basilica di San Pietro, la porta dei sacramenti. Passano 18 anni prima che Paolo VI la inauguri nel 1965, poi vive il lavoro qui sulla Cassia fino alla morte nel 2003, il riposa nel suo museo in una cappella che ha disegnato i miei. Ci siete mai entrati.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 9.1,
+    "t": "Sulla Cassia, al civico 492, c'è un museo che in pochi conoscono, più di 170 bronzi in 3.000 metri quadrati,"
+   },
+   {
+    "da": 9.1,
+    "a": 12.1,
+    "t": "è la casa di Venanzo Crocetti."
+   },
+   {
+    "da": 12.1,
+    "a": 20.1,
+    "t": "Una scena bruzzo nel 1913, figlio di umuratore, si racconta che a 5 anni disegnasse con il carbone sui muri di casa."
+   },
+   {
+    "da": 20.1,
+    "a": 26.1,
+    "t": "A 12 anni è orfano. A 15 arriva a Roma, a prendi stare stauratore invaticano,"
+   },
+   {
+    "da": 26.1,
+    "a": 31.1,
+    "t": "e a 25 vince il gran pregno della scultura alla Biennale di Venezia."
+   },
+   {
+    "da": 31.1,
+    "a": 38.1,
+    "t": "Nel 1947 vince il concurso per una porta della basilica di San Pietro, la porta dei sacramenti."
+   },
+   {
+    "da": 38.1,
+    "a": 48.1,
+    "t": "Passano 18 anni prima che Paolo VI la inauguri nel 1965, poi vive il lavoro qui sulla Cassia fino alla morte nel 2003,"
+   },
+   {
+    "da": 48.1,
+    "a": 52.1,
+    "t": "il riposa nel suo museo in una cappella che ha disegnato i miei."
+   },
+   {
+    "da": 52.1,
+    "a": 54.1,
+    "t": "Ci siete mai entrati."
+   }
+  ],
+  "fine_voce_s": 54.1,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 3.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    27.5,
+    12.300000190734863,
+    9.800000190734863
+   ],
+   [
+    4.199999809265137,
+    16.600000381469727,
+    9.600000381469727
+   ],
+   [
+    8.800000190734863,
+    15.100000381469727,
+    7.099999904632568
+   ],
+   [
+    27.799999237060547,
+    17.600000381469727,
+    21.100000381469727
+   ],
+   [
+    13.100000381469727,
+    15.399999618530273,
+    18.5
+   ],
+   [
+    4.300000190734863,
+    15.699999809265137,
+    14.199999809265137
+   ],
+   [
+    5.5,
+    6.800000190734863,
+    12.0
+   ],
+   [
+    6.199999809265137,
+    9.5,
+    10.600000381469727
+   ],
+   [
+    6.0,
+    20.399999618530273,
+    7.5
+   ],
+   [
+    10.199999809265137,
+    21.0,
+    12.699999809265137
+   ],
+   [
+    10.699999809265137,
+    21.100000381469727,
+    14.699999809265137
+   ],
+   [
+    5.400000095367432,
+    15.800000190734863,
+    7.900000095367432
+   ],
+   [
+    8.699999809265137,
+    12.0,
+    7.099999904632568
+   ],
+   [
+    4.699999809265137,
+    4.699999809265137,
+    9.600000381469727
+   ],
+   [
+    5.5,
+    20.899999618530273,
+    7.099999904632568
+   ],
+   [
+    10.199999809265137,
+    21.5,
+    6.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Sulla Cassia, al civico 492, c'è un museo che in pochi conoscono, più di 170 bro…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "vip-cassia-venanzo-crocetti"
+}

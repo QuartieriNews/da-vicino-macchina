@@ -1,0 +1,73 @@
+{
+ "id": "scritto-qui-cassia-04-il-compagno",
+ "rubrica": "scritto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A1/a/scritto-qui-cassia-04-il-compagno-1080p.mp4",
+ "titolo": "scritto qui cassia 04 il compagno",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il collegamento con Cesare Pavese è prestigioso e inaspettato per la zona.",
+   "L'indicazione geografica è troppo generica: 'Via Cassia' non permette di riconoscere un punto o un'area precisa del quartiere.",
+   "La narrazione è un po' frammentata e manca un aggancio visivo/locale forte per chi ci abita oggi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare a quale altezza della Cassia o in quale borgata/snodo si immagina o è ambientata l'officina di biciclette nel romanzo (es. Ponte Milvio, Tomba di Nerone o verso la campagna).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Spiegare meglio perché la vedova assume proprio lui per dare senso alla domanda lasciata in sospeso.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel romanzo 'Il compagno' di Pavese, l'officina di biciclette si trova sulla via Cassia o piuttosto a Capo di Bove/Appia o altrove a Roma? Verificare l'esatta via indicata nel testo letterario."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1012,
+   "token_out": 352,
+   "usd": 0.00208,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi la voce e la scritta dicono solo «Via Cassia» invece di «quartiere Cassia».",
+   "Ottimo ritmo narrativo e puntuale corrispondenza visiva (scarpe bucate, biciclette, dipinto d'epoca).",
+   "Rivelazione del libro e domanda finale chiare e ben impaginate."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:01 nella prima scritta e nella prima frase della voce correggere «Via Cassia» con «quartiere Cassia» come da regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4873,
+   "token_out": 225,
+   "usd": 0.0045,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Via Cassia, prima della guerra, Pablo viene da Turino e è arrivato a Roma sopra …»): va detto «quartiere Cassia»",
+  "fatto da verificare: Nel romanzo 'Il compagno' di Pavese, l'officina di biciclette si trova sulla via Cassia o piuttosto a Capo di Bove/Appia o altrove a Roma? Verificare l'esatta via indicata nel testo letterario."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Via Cassia, prima della guerra, Pablo viene da Turino e è arrivato a Roma sopra …»): va detto «quartiere Cassia»",
+  "fatto da verificare: Nel romanzo 'Il compagno' di Pavese, l'officina di biciclette si trova sulla via Cassia o piuttosto a Capo di Bove/Appia o altrove a Roma? Verificare l'esatta via indicata nel testo letterario."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:03"
+}

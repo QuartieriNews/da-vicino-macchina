@@ -1,0 +1,77 @@
+{
+ "id": "vip-aurelio-aurora-giovinazzo",
+ "rubrica": "vip-del-quartiere",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/aurelio/vip-aurelio-aurora-giovinazzo.mp4",
+ "titolo": "vip aurelio aurora giovinazzo",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Casalotti è menzionata solo come sfondo generico all'inizio e alla fine, senza un luogo preciso come una via, piazza o scuola",
+   "Il testo diventa un semplice elenco di tappe di carriera (film e ballo) senza aneddoti legati alla vita nel quartiere",
+   "Manca completamente la domanda finale per ingaggiare il pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un riferimento locale specifico (la via dove è cresciuta, la scuola frequentata o la scuola di danza a Casalotti/Boccea)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi abita a Casalotti (es. 'L'avevate mai incrociata a Casalotti o vista nei suoi film?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1081,
+   "token_out": 282,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per mancata menzione di «quartiere Aurelio» nei primi 2 secondi (apre solo con «Casalotti»).",
+   "Tolto 0,5 per sequenza di cartelli di solo testo/grafica su sfondo generico oltre i 3 secondi (10-17 s e 26-31 s).",
+   "Mancano immagini reali dei film e della protagonista, ma il ritmo complessivo è scorrevole."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire «quartiere Aurelio» a voce e a schermo all'inizio invece di dire solo «Casalotti».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 10-17 s sostituire il cartello di solo testo su tenda rossa con immagini o locandine reali dei lavori citati.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 48-51 s la domanda di chiusura compare solo come testo ma non viene letta dalla voce.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5845,
+   "token_out": 361,
+   "usd": 0.00574,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:17"
+}

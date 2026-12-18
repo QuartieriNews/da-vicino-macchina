@@ -1,0 +1,166 @@
+{
+ "durata_s": 63.72,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Altrieste c'è la via di una donna che ha dato il nome a un parco e a una pagina di storia. È via di Billada, ma chi è Radda? Era la moglie del Conte Giuseppe Telfner. Nel 1878 il Conte compra questa villa dalla Famigliareale, ha un prezzo di favore, e la intitolalei nel 1904 il rebittorio manuele terzo se la ricumpla e le cambia nome, Billa Savoia. Il recce habita per decenni e il 25 luglio 1943, dopo il voto del gran consiglio, convoca quei Mussolini, Mussolini entra nella villa da capo del governo, né esce in arresto. Portato via in un ambulanza. Nel 1957, la parte verso la salaria diventa pubblica e il nome che usiamo oggi è di nuovo quello di Ada, è il quarto parco pubblico di Roma. E tu da qual ingresso intriabillada?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.8,
+    "t": "Altrieste c'è la via di una donna che ha dato il nome a un parco e a una pagina di storia."
+   },
+   {
+    "da": 6.8,
+    "a": 10.7,
+    "t": "È via di Billada, ma chi è Radda?"
+   },
+   {
+    "da": 10.7,
+    "a": 13.5,
+    "t": "Era la moglie del Conte Giuseppe Telfner."
+   },
+   {
+    "da": 13.5,
+    "a": 20.5,
+    "t": "Nel 1878 il Conte compra questa villa dalla Famigliareale, ha un prezzo di favore, e la"
+   },
+   {
+    "da": 20.5,
+    "a": 29.5,
+    "t": "intitolalei nel 1904 il rebittorio manuele terzo se la ricumpla e le cambia nome, Billa Savoia."
+   },
+   {
+    "da": 30.0,
+    "a": 37.9,
+    "t": "Il recce habita per decenni e il 25 luglio 1943, dopo il voto del gran consiglio, convoca"
+   },
+   {
+    "da": 37.9,
+    "a": 43.7,
+    "t": "quei Mussolini, Mussolini entra nella villa da capo del governo, né esce in arresto."
+   },
+   {
+    "da": 43.7,
+    "a": 46.2,
+    "t": "Portato via in un ambulanza."
+   },
+   {
+    "da": 46.2,
+    "a": 53.9,
+    "t": "Nel 1957, la parte verso la salaria diventa pubblica e il nome che usiamo oggi è di nuovo"
+   },
+   {
+    "da": 53.9,
+    "a": 57.4,
+    "t": "quello di Ada, è il quarto parco pubblico di Roma."
+   },
+   {
+    "da": 57.4,
+    "a": 60.9,
+    "t": "E tu da qual ingresso intriabillada?"
+   }
+  ],
+  "fine_voce_s": 60.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.299999237060547,
+    13.100000381469727,
+    5.900000095367432
+   ],
+   [
+    22.399999618530273,
+    13.100000381469727,
+    5.599999904632568
+   ],
+   [
+    15.699999809265137,
+    24.399999618530273,
+    15.600000381469727
+   ],
+   [
+    33.5,
+    34.70000076293945,
+    12.5
+   ],
+   [
+    17.100000381469727,
+    19.200000762939453,
+    20.700000762939453
+   ],
+   [
+    31.799999237060547,
+    28.700000762939453,
+    21.299999237060547
+   ],
+   [
+    31.399999618530273,
+    28.399999618530273,
+    23.399999618530273
+   ],
+   [
+    10.899999618530273,
+    17.899999618530273,
+    11.5
+   ],
+   [
+    7.400000095367432,
+    30.0,
+    16.799999237060547
+   ],
+   [
+    20.899999618530273,
+    22.0,
+    15.899999618530273
+   ],
+   [
+    19.899999618530273,
+    41.79999923706055,
+    20.100000381469727
+   ],
+   [
+    20.200000762939453,
+    41.0,
+    22.5
+   ],
+   [
+    22.5,
+    19.700000762939453,
+    15.300000190734863
+   ],
+   [
+    3.4000000953674316,
+    2.200000047683716,
+    10.899999618530273
+   ],
+   [
+    11.600000381469727,
+    13.899999618530273,
+    6.0
+   ],
+   [
+    15.600000381469727,
+    31.899999618530273,
+    15.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-trieste-salario-6"
+}

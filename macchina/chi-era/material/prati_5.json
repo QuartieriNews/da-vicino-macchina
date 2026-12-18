@@ -1,0 +1,298 @@
+{
+ "slug": "prati_5",
+ "account": "Prati",
+ "color": "#8E3B46",
+ "mun": "I",
+ "street": {
+  "kind": "Via",
+  "name": "Federico Cesi"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "Nel quartiere Prati c'è la via del ragazzo che ha fatto nascere la parola telescopio. È via Federico Cesi. Ma chi era? Federico Cesi nasce a Roma nel 1585, in una famiglia nobile. Nel 1603, a diciotto anni, fonda con tre amici un'accademia di scienze. La chiama Accademia dei Lincei: come la lince, che secondo la leggenda ha la vista più acuta di tutti. Nel 1611 fa entrare nell'accademia Galileo Galilei, e il 14 aprile offre un banchetto in suo onore. Quella sera un matematico greco, Giovanni Demisiani, propone un nome nuovo per il cannocchiale di Galileo: telescopio, dal greco, guardare lontano. Il nome resta. Cesi muore nel 1630, a quarantacinque anni. L'accademia che ha fondato da ragazzo, invece, esiste ancora. E tu, lo sapevi che via Federico Cesi ricorda la nascita della parola telescopio?",
+ "voice": "/home/claude/davicino/work/prati_5/voice.wav",
+ "words": "/home/claude/davicino/work/prati_5/words.json",
+ "music": "/home/claude/davicino/music/rinasc_1.mp3",
+ "image_credits": "Immagini: Zde (CC BY-SA 4.0); mappa © OpenStreetMap; Ritratto, XVII secolo; Lalupa (CC BY-SA 3.0); Federico Cesi e Francesco Stelluti; Wellcome Collection (CC BY 4.0); Livioandronico2013 (CC BY-SA 4.0); Carlo Dani (CC BY-SA 4.0).",
+ "sfx": [
+  {
+   "file": "/home/claude/davicino/data/sfx/quill.wav",
+   "cue": [
+    "propone",
+    1
+   ],
+   "gain_db": -20,
+   "offset": 0.0,
+   "dur": 3.0,
+   "fade_out": 1.0
+  }
+ ],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "credit": "Foto Zde · CC BY-SA 4.0",
+  "zoom": [
+   1.0,
+   1.08
+  ],
+  "dark": 0.3,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Il ragazzo che fece nascere",
+   "la parola telescopio"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-galilei-telescopes-museo-galileo-florence-inv-242-2428-224088.jpg"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Nascita a Roma nel 1585, Accademia dei Lincei fondata nel 1603 con van Heeck, Stelluti e De Filiis, Galileo associato nel 1611, morte nel 1630: voce Federico Cesi (scienziato) (data/wiki/cesi.json). Lince dalla vista acuta (leggenda): voce Accademia Nazionale dei Lincei (data/wiki/lincei.json). Parola telescopio coniata da Giovanni Demisiani il 14 aprile 1611 al banchetto di Cesi per Galileo: voce Telescopio (data/wiki/telescopio.json). Via Federico Cesi a Prati: OpenStreetMap.",
+ "opening": {
+  "credit": "Foto Zde · CC BY-SA 4.0",
+  "zoom": [
+   1.0,
+   1.08
+  ],
+  "dark": 0.3,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Il ragazzo che fece nascere",
+   "la parola telescopio"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-galilei-telescopes-museo-galileo-florence-inv-242-2428-224088.jpg"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/prati_5.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Federico",
+    2
+   ],
+   "credit": "Ritratto, XVII secolo · pubblico dominio",
+   "namecard": {
+    "title": "Federico Cesi",
+    "sub": "1585-1630",
+    "cue": [
+     "nascere",
+     1
+    ]
+   },
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-federico-cesi.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "Nel",
+    3
+   ],
+   "big": "1603",
+   "small": [
+    "a diciotto anni"
+   ],
+   "lead": -3.6
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "fonda",
+    1
+   ],
+   "chip": {
+    "text": "La lapide sul palazzo dei Cesi, dove nacque l'accademia",
+    "cue": [
+     "fonda",
+     1
+    ]
+   },
+   "credit": "Foto Lalupa · CC BY-SA 3.0",
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-ponte-palazzo-cesi-gaddi-memoria-di-federico-cesi-1150661.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "La",
+    3
+   ],
+   "chip": {
+    "text": "La lince, nel libro delle regole dei Lincei",
+    "cue": [
+     "lince,",
+     1
+    ]
+   },
+   "credit": "Federico Cesi e Francesco Stelluti · pubblico dominio",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "from": [
+    0.5,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.62
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-lynceographum-title-page.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Nel",
+    4
+   ],
+   "chip": {
+    "text": "Galileo mostra il cannocchiale, a Venezia (incisione)",
+    "cue": [
+     "Galileo",
+     1
+    ]
+   },
+   "credit": "Wellcome Collection · CC BY 4.0",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-astronomy-galileo-with-his-telescope-in-the-piazza-san-marc-wellcome-v0024831.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "offre",
+    1
+   ],
+   "big": "14 APRILE 1611",
+   "small": [
+    "un banchetto",
+    "per Galileo"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Quella",
+    1
+   ],
+   "chip": {
+    "text": "I telescopi di Galileo, al Museo Galileo di Firenze",
+    "cue": [
+     "Demisiani,",
+     1
+    ]
+   },
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "from": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.45,
+    0.3
+   ],
+   "credit": "Foto Zde · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-galilei-telescopes-museo-galileo-florence-inv-242-2428-224088.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "telescopio,",
+    2
+   ],
+   "big": "TELESCOPIO",
+   "small": [
+    "dal greco:",
+    "guardare lontano"
+   ],
+   "lead": -0.9
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Il",
+    3
+   ],
+   "chip": {
+    "text": "La sede dei Lincei, alla Lungara",
+    "cue": [
+     "Cesi",
+     3
+    ]
+   },
+   "credit": "Foto Livioandronico2013 · CC BY-SA 4.0",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-decorations-on-lincean-academy-villa-farnesiana.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "L'accademia",
+    1
+   ],
+   "chip": {
+    "text": "L'ingresso dell'Accademia dei Lincei, dal lungotevere",
+    "cue": [
+     "esiste",
+     1
+    ]
+   },
+   "credit": "Foto Carlo Dani · CC BY-SA 4.0",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-accademia-lincei-lungotevere.jpg"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   3
+  ],
+  "question": [
+   "Sapevi che la via ricorda",
+   "la parola telescopio?"
+  ],
+  "q_cue": [
+   "E",
+   3
+  ],
+  "file": "/home/claude/davicino/data/maps/prati_5.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

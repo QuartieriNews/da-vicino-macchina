@@ -1,0 +1,67 @@
+{
+ "id": "dipinto-qui-cinecitta-parco-degli-acquedotti",
+ "rubrica": "dipinto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-cinecitta-parco-degli-acquedotti.mp4",
+ "titolo": "dipinto qui cinecitta parco degli acquedotti",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Parco degli Acquedotti è un simbolo perfetto e molto identitario per la zona",
+   "Mancano il testo del reel, la voce e la didascalia: l'esperienza per chi guarda resta minima senza contesto o indovinello strutturato",
+   "Non viene specificato quale pittore sia stato scelto per reinterpretare il parco"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere il cartellino a video con nome del luogo, anno e autore dello stile pittorico",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una voce o una didascalia con una curiosità specifica sul punto esatto del parco per premiare chi indovina",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 858,
+   "token_out": 258,
+   "usd": 0.00161,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): la prima scritta in alto a 0s indica solo «CINECITTÀ» anziché «quartiere Cinecittà», violando la regola dei nomi.",
+   "L'animazione puntinista e il confronto finale con la foto reale del Parco degli Acquedotti funzionano molto bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la testata in alto: scrivere «DIPINTO QUI · QUARTIERE CINECITTÀ» invece di «CINECITTÀ», come prescritto dalla regola dei nomi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 228,
+   "usd": 0.0032,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:22"
+}

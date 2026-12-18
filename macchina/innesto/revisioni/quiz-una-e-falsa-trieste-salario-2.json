@@ -1,0 +1,71 @@
+{
+ "id": "quiz-una-e-falsa-trieste-salario-2",
+ "rubrica": "una-e-falsa",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-una-e-falsa-trieste-salario-2.mp4",
+ "titolo": "Guardie e ladri, da viale Somalia · Vescovio, da un vescovo · Nemorense, dal lago di Nemi",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Fatti radicatissimi nelle strade del quartiere (viale Somalia, piazza Vescovio, via Nemorense).",
+   "La bugia su Vescovio è verosimile e la spiegazione (la località in Sabina e la pronuncia corretta Vescovìo) è una chicca perfetta per chi ci vive.",
+   "Il fatto su via Nemorense e i laghi è un po' scontato per i residenti del quartiere Africano/Trieste."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la curiosità sui nomi dei laghi (troppo nota ai residenti) con un aneddoto più curioso legato al Parco Nemorense o a un altro angolo della zona.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1149,
+   "token_out": 252,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché all'inizio dice e scrive solo «Trieste-Salario» anziché «quartieri Trieste e Salario».",
+   "-0,5 lieve per la schermata finale con le tre opzioni che lascia la metà inferiore vuota e piatta.",
+   "La struttura complessiva, il ritmo della sfida e la spiegazione della bugia funzionano molto bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la scritta e la traccia vocale iniziale in «Conosci davvero i quartieri Trieste e Salario?» anziché solo «Trieste-Salario».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:42 riempire meglio l'inquadratura finale evitando di lasciare vuoto l'intero terzo inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5542,
+   "token_out": 289,
+   "usd": 0.00524,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Conosci davvero Trieste Salario? Una di queste tre è falsa. Uno, l'inseguimento …»): va detto «quartieri Trieste e Salario»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Conosci davvero Trieste Salario? Una di queste tre è falsa. Uno, l'inseguimento …»): va detto «quartieri Trieste e Salario»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:48"
+}

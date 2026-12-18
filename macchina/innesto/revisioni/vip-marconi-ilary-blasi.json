@@ -1,0 +1,79 @@
+{
+ "id": "vip-marconi-ilary-blasi",
+ "rubrica": "vip-del-quartiere",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/marconi/vip-marconi-ilary-blasi.mp4",
+ "titolo": "vip marconi ilary blasi",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca completamente un luogo preciso del quartiere: non c'è una via, una scuola o un aneddoto legato a Portuense",
+   "È un semplice elenco della carriera televisiva di Ilary Blasi, senza alcuna ricompensa per chi abita in zona",
+   "Contiene affermazioni sul futuro (2026) e programmi tv inventati o errati"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli precisi sulla vita di Ilary Blasi a Portuense (es. via o zona esatta, scuola frequentata, aneddoti di gioventù)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare la lista della carriera televisiva e correggere le informazioni false/future sui programmi condotti",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il ritorno al Grande Fratello VIP nel 2026 e la conduzione di Ok il prezzo è giusto non risultano veri",
+   "Non viene specificato alcun legame concreto con Portuense oltre all'affermazione generica che sia nata lì"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1099,
+   "token_out": 336,
+   "usd": 0.00208,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8. Tolto 1 punto (grave): nei primi 2 secondi non compare né a voce né per iscritto «quartiere Marconi» (si cita solo «Portuense»).",
+   "Tolto 0,5 punti (lieve): sequenza di soli cartelli di testo su sfondo tenda rossa da 8s a 20s senza immagini reali della persona o dei luoghi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a video e a voce «quartiere Marconi» anziché limitarsi a «Portuense», nel rispetto della regola account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 8 s a 20 s sostituire i cartelli di testo generici su tenda rossa con immagini d'archivio o foto reali dei luoghi/degli esordi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 46 s si parla del '2026 torna al Grande Fratello Vip': verificare se si tratti di un refuso per una data passata o di una previsione futura espressa come dato certo."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6117,
+   "token_out": 342,
+   "usd": 0.00587,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il ritorno al Grande Fratello VIP nel 2026 e la conduzione di Ok il prezzo è giusto non risultano veri",
+  "fatto da verificare: Non viene specificato alcun legame concreto con Portuense oltre all'affermazione generica che sia nata lì"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:34"
+}

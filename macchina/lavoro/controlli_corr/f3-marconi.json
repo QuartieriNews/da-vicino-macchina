@@ -1,0 +1,151 @@
+{
+ "durata_s": 55.8,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tre cose su marconi. Una me la sono inventata. Uno, il Portuenze è uno dei primi 15 quartieri di Roma. È nato nel 1911. Due, Villa della Magliana era una risidenza dei papi. Leone decimo ci fece lavorare Bramante e Michelangelo. Tre, la Chiesa di Santa Passera, sul Tevere, è dedicata a una martire romana di nome Passera. Quale è falsa? 4 secondi. Due, vero. Tre, falso. Nessuna Santa si è mai chiamata Passera. Nel Medioevo la Chiesa era detta di Abaciro Sanciro. L'altricento cominciarono a chiamarla Santa Passera e non si sa bene perché. L'avevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.1,
+    "t": "Tre cose su marconi. Una me la sono inventata."
+   },
+   {
+    "da": 4.1,
+    "a": 11.0,
+    "t": "Uno, il Portuenze è uno dei primi 15 quartieri di Roma. È nato nel 1911."
+   },
+   {
+    "da": 11.0,
+    "a": 18.2,
+    "t": "Due, Villa della Magliana era una risidenza dei papi. Leone decimo ci fece lavorare Bramante"
+   },
+   {
+    "da": 18.2,
+    "a": 19.2,
+    "t": "e Michelangelo."
+   },
+   {
+    "da": 19.2,
+    "a": 25.2,
+    "t": "Tre, la Chiesa di Santa Passera, sul Tevere, è dedicata a una martire romana di nome"
+   },
+   {
+    "da": 25.2,
+    "a": 39.8,
+    "t": "Passera. Quale è falsa? 4 secondi. Due, vero. Tre, falso. Nessuna Santa si è mai chiamata"
+   },
+   {
+    "da": 39.8,
+    "a": 45.7,
+    "t": "Passera. Nel Medioevo la Chiesa era detta di Abaciro Sanciro. L'altricento cominciarono"
+   },
+   {
+    "da": 45.7,
+    "a": 48.7,
+    "t": "a chiamarla Santa Passera e non si sa bene perché."
+   },
+   {
+    "da": 48.7,
+    "a": 53.3,
+    "t": "L'avevi capito? Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 53.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.0 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.57 LUFS, picco 2.00)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   15.100000381469727,
+   13.899999618530273,
+   1.0
+  ],
+  [
+   15.699999809265137,
+   30.700000762939453,
+   6.300000190734863
+  ],
+  [
+   16.5,
+   31.700000762939453,
+   6.300000190734863
+  ],
+  [
+   13.399999618530273,
+   30.100000381469727,
+   8.600000381469727
+  ],
+  [
+   13.399999618530273,
+   30.700000762939453,
+   8.699999809265137
+  ],
+  [
+   13.300000190734863,
+   30.600000381469727,
+   8.600000381469727
+  ],
+  [
+   11.899999618530273,
+   27.0,
+   6.699999809265137
+  ],
+  [
+   12.0,
+   26.799999237060547,
+   6.5
+  ],
+  [
+   14.300000190734863,
+   28.600000381469727,
+   3.299999952316284
+  ],
+  [
+   14.300000190734863,
+   28.600000381469727,
+   2.0999999046325684
+  ],
+  [
+   13.800000190734863,
+   33.0,
+   1.0
+  ],
+  [
+   19.200000762939453,
+   38.099998474121094,
+   1.0
+  ],
+  [
+   19.5,
+   38.29999923706055,
+   1.0
+  ],
+  [
+   19.5,
+   38.20000076293945,
+   1.0
+  ],
+  [
+   8.699999809265137,
+   0.5,
+   1.0
+  ],
+  [
+   9.0,
+   11.699999809265137,
+   0.8999999761581421
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.56
+}

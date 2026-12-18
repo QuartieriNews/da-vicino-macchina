@@ -1,0 +1,72 @@
+{
+ "id": "vip-centocelle-daniele-corvia",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-daniele-corvia.mp4",
+ "titolo": "vip centocelle daniele corvia",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Non rispetta la regola base del format VIP: Corvia ci ha solo giocato da ragazzo al Savio, non viene detto se sia nato o cresciuto nel quartiere.",
+   "La seconda metà del reel diventa un banale elenco della sua carriera calcistica (Brescia, Lecce), perdendo totalmente il legame locale.",
+   "Manca un aneddoto memorabile o sorprendente legato al territorio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Chiarire subito dove viveva o è cresciuto Daniele Corvia in zona, altrimenti il criterio di inclusione (non basta averci solo giocato/studiato) non è rispettato.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare la cronistoria delle squadre di provincia (Lecce, Brescia) e dedicare più spazio al legame con il Savio e con il quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Regola del format violata: aver giocato nelle giovanili del Savio non dimostra che Corvia sia nato, cresciuto o abbia vissuto nel quartiere."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1073,
+   "token_out": 342,
+   "usd": 0.00209,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): nei primi 2 secondi non si capisce che si parla di Centocelle (la voce e i testi a schermo nominano solo Savio, Prenestino e Villa Gordiani).",
+   "Ottimo ritmo visivo, transizioni puntuali sui luoghi della carriera e domanda finale ben formulata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a voce e a schermo il nome 'Centocelle' nell'aggancio iniziale per contestualizzare subito il quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5392,
+   "token_out": 211,
+   "usd": 0.00484,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Regola del format violata: aver giocato nelle giovanili del Savio non dimostra che Corvia sia nato, cresciuto o abbia vissuto nel quartiere."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Regola del format violata: aver giocato nelle giovanili del Savio non dimostra che Corvia sia nato, cresciuto o abbia vissuto nel quartiere."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:22"
+}

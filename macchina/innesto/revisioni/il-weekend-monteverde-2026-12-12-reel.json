@@ -1,0 +1,61 @@
+{
+ "id": "il-weekend-monteverde-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/monteverde/reel.mp4",
+ "titolo": "Il weekend a Monteverde e dintorni: 12-13 dicembre",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Due sole proposte, di cui una (Trastevere/Orto Botanico) è un grande evento cittadino a pagamento e non prettamente di quartiere.",
+   "Mancano gli orari precisi sia nella voce che nella didascalia (si rimanda genericamente al sito o a 'sera').",
+   "Il Vascello è pienamente in zona e ben centrato su Monteverde Vecchio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere gli orari esatti degli spettacoli al Vascello e delle aperture dell'Orto Botanico nella didascalia invece di rimandare genericamente al sito.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Segnalare che il Christmas Garden all'Orto Botanico richiede un biglietto d'ingresso a pagamento e spesso con prenotazione.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [
+   "Trama dello spettacolo Hospitality Suite ('tre venditori chiusi in una stanza d'albergo')"
+  ],
+  "_uso": {
+   "token_in": 1141,
+   "token_out": 316,
+   "usd": 0.00204,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave né lieve rilevato.",
+   "Nei primi 2 secondi quartiere e date sono subito chiari e ben visibili.",
+   "Formattazione grafica coerente, schermo ben occupato e ritmo sincronizzato alla perfezione con la voce."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3561,
+   "token_out": 131,
+   "usd": 0.00316,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 18:39"
+}

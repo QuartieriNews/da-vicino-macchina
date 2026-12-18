@@ -1,0 +1,151 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ostia, anni 70. Un bambino esce a largo con il papà su una barchetta, finché la mamma non li chiamave il pranzo. Il padre gli insegna una regola. Il mare è sempre il più forte. È Matteo Micheli, classe 1970. Nel 2005, con Andrea Gancia, attraversa la trantico sull'accata di Piano da spiaggia di 6 metri, costruito da lui, record del mondo. Nel 2014 parte per il giro del mondo insolitaria su ecco 40. Energia da sole, vento e acqua, un 8 e 2 galline, la bionda e la mora. Doppia il capo di buona speranza, capo gli Wim e caporne. Al 145 il giorno, già sulla via di casa, perde la chiña e si rovesce. Ma quel bambino di Ostia, il mondo l'agirato tutto.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.3,
+    "t": "Ostia, anni 70. Un bambino esce a largo con il papà su una barchetta, finché la mamma non li"
+   },
+   {
+    "da": 7.3,
+    "a": 14.3,
+    "t": "chiamave il pranzo. Il padre gli insegna una regola. Il mare è sempre il più forte."
+   },
+   {
+    "da": 14.3,
+    "a": 23.3,
+    "t": "È Matteo Micheli, classe 1970. Nel 2005, con Andrea Gancia, attraversa la trantico sull'accata"
+   },
+   {
+    "da": 23.3,
+    "a": 30.3,
+    "t": "di Piano da spiaggia di 6 metri, costruito da lui, record del mondo. Nel 2014 parte per il giro"
+   },
+   {
+    "da": 30.3,
+    "a": 38.3,
+    "t": "del mondo insolitaria su ecco 40. Energia da sole, vento e acqua, un 8 e 2 galline, la"
+   },
+   {
+    "da": 38.3,
+    "a": 46.3,
+    "t": "bionda e la mora. Doppia il capo di buona speranza, capo gli Wim e caporne. Al 145"
+   },
+   {
+    "da": 46.3,
+    "a": 53.3,
+    "t": "il giorno, già sulla via di casa, perde la chiña e si rovesce. Ma quel bambino di Ostia, il"
+   },
+   {
+    "da": 53.3,
+    "a": 54.3,
+    "t": "mondo l'agirato tutto."
+   }
+  ],
+  "fine_voce_s": 54.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.300000190734863,
+    26.5,
+    21.600000381469727
+   ],
+   [
+    3.799999952316284,
+    11.0,
+    10.399999618530273
+   ],
+   [
+    3.9000000953674316,
+    26.100000381469727,
+    7.199999809265137
+   ],
+   [
+    3.200000047683716,
+    10.600000381469727,
+    4.400000095367432
+   ],
+   [
+    23.100000381469727,
+    5.599999904632568,
+    14.0
+   ],
+   [
+    7.300000190734863,
+    5.300000190734863,
+    10.600000381469727
+   ],
+   [
+    29.5,
+    19.5,
+    27.299999237060547
+   ],
+   [
+    3.700000047683716,
+    12.0,
+    5.900000095367432
+   ],
+   [
+    10.0,
+    34.0,
+    21.100000381469727
+   ],
+   [
+    9.699999809265137,
+    2.799999952316284,
+    8.5
+   ],
+   [
+    3.799999952316284,
+    17.700000762939453,
+    9.899999618530273
+   ],
+   [
+    12.5,
+    14.5,
+    12.800000190734863
+   ],
+   [
+    3.4000000953674316,
+    6.900000095367432,
+    20.100000381469727
+   ],
+   [
+    3.9000000953674316,
+    12.399999618530273,
+    6.0
+   ],
+   [
+    19.299999237060547,
+    19.5,
+    26.399999618530273
+   ],
+   [
+    8.5,
+    21.0,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-ostia-matteo-miceli"
+}

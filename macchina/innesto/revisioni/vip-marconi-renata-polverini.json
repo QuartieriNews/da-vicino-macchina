@@ -1,0 +1,78 @@
+{
+ "id": "vip-marconi-renata-polverini",
+ "rubrica": "vip-del-quartiere",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/marconi/vip-marconi-renata-polverini.mp4",
+ "titolo": "vip marconi renata polverini",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con la Magliana è generico (fango, autobus), senza un luogo esatto come una via o una scuola.",
+   "Gran parte del testo è un semplice riassunto da curriculum politico e sindacale.",
+   "Manca del tutto la domanda finale che invita chi guarda a commentare o rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi un luogo preciso dell'infanzia alla Magliana (la via in cui è cresciuta o la scuola frequentata) invece di citare solo il quartiere in generale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riduci l'elenco delle cariche politiche per dare spazio a un aneddoto locale più vivido e inserisci una domanda finale per la community.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il mandato alla guida della Regione Lazio è terminato a fine 2012 con le dimissioni anticipate, non nel 2013 (anno in cui si sono tenute le elezioni successive)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1065,
+   "token_out": 322,
+   "usd": 0.00201,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi la scritta dice 'Magliana' invece di 'quartiere Marconi', violando la regola di denominazione iniziale dell'account.",
+   "Togli 1 punto: sequenza centrale di cartelli grafici/testo astratto di oltre 20 secondi (da 0:13 a 0:37) senza mostrare luoghi reali del quartiere.",
+   "Il ritmo generale è buono e i crediti sono ben inseriti, ma mancano le immagini dei luoghi nella parte biografica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta: inserire «quartiere Marconi» invece del solo riferimento a Magliana, come da regola dell'account.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:13 a 00:37 sostituire la sequenza di grafiche di solo testo con immagini o video di repertorio e luoghi reali pertinenti al racconto.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5654,
+   "token_out": 331,
+   "usd": 0.00548,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il mandato alla guida della Regione Lazio è terminato a fine 2012 con le dimissioni anticipate, non nel 2013 (anno in cui si sono tenute le elezioni successive)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "fatto da verificare: Il mandato alla guida della Regione Lazio è terminato a fine 2012 con le dimissioni anticipate, non nel 2013 (anno in cui si sono tenute le elezioni successive)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:35"
+}

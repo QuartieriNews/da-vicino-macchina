@@ -1,0 +1,85 @@
+{
+ "id": "vip-torrino-franco-archibugi",
+ "rubrica": "vip-del-quartiere",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/torrino/vip-torrino-franco-archibugi.mp4",
+ "titolo": "vip torrino franco archibugi",
+ "contenuto": {
+  "voto": 4.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il Divino Amore / Castel di Leva è fuori dalle zone coperte dalla pagina Torrino da vicino",
+   "Franco Archibugi è un personaggio di grande spessore ma poco percepibile come 'VIP' popolare per il pubblico social",
+   "Manca completamente la domanda finale per stimolare l'interazione"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spostare il contenuto su una pagina competente o verificare se Archibugi ha avuto una residenza specifica a Torrino, Decima o Spinaceto",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi guarda a commentare (es. 'Lo sapevate che Piazzolla veniva a suonare qui?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "La zona del Divino Amore (Castel di Leva/Ardeatina) non fa parte del territorio coperto da Torrino da vicino"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1034,
+   "token_out": 303,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliere 1 punto per difetto grave: nei primi 2 secondi non si dice né scrive «quartiere Torrino» (si parla solo del Divino Amore e in alto c'è solo «Torrino»).",
+   "Togliere 1 punto per difetto grave: le immagini del reel non mostrano Torrino, ma il Divino Amore (zona del tutto diversa e lontana dal Torrino).",
+   "Togliere mezzo punto per difetto lieve: lunga sequenza di cartelli di solo testo/grafica tra 17 s e 38 s (oltre 20 secondi senza immagini reali dei luoghi)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s correggere l'apertura: specificare chiaramente «quartiere Torrino» a voce e a schermo, oppure verificare se il tema appartiene a un altro account visto che il Divino Amore non è a Torrino",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 17 s sostituire i cartelli grafici di solo testo (17-38 s) con fotografie storiche, documenti o immagini di luoghi reali",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "a 44 s la domanda finale compare solo come scritta e non viene pronunciata dalla voce",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Divino Amore si trova sulla via Ardeatina (Castel di Leva), a molti chilometri di distanza dal quartiere Torrino, perciò il legame con il quartiere Torrino appare del tutto errato."
+  ],
+  "fatti_senza_fonte": [
+   "Piazzolla che suonava a casa di Franco Archibugi al Divino Amore."
+  ],
+  "_uso": {
+   "token_in": 5482,
+   "token_out": 460,
+   "usd": 0.00584,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La zona del Divino Amore (Castel di Leva/Ardeatina) non fa parte del territorio coperto da Torrino da vicino"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:57"
+}

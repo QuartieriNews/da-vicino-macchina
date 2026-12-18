@@ -1,0 +1,173 @@
+{
+ "durata_s": 62.27,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Trieste salario 1926, una domanda per chiabita qui da sempre. Ed ecqua voi il cuizone di Trieste salario. Gira la ruota, tema di oggi, come era? Nel 1926 il quartiere Trieste nasce ufficialmente, ma con un altro nome, quale, quartiere Savoia, quartiere Victoria o quartiere Regina Margherita. Cinque secondi. Quartiere Savoia, il nome veniva dalla residenza del re, via canto, oggi è pilada, lo ricorda una tarda inviatopilo, vicino a Piazza Verbalo. Radovi? Sulla momentana c'è il mausolano di Santa Costanza, per la figlia di quale imperatore fu costumito? Respondini e commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.2,
+    "t": "Trieste salario 1926, una domanda per chiabita qui da sempre."
+   },
+   {
+    "da": 6.2,
+    "a": 10.7,
+    "t": "Ed ecqua voi il cuizone di Trieste salario."
+   },
+   {
+    "da": 10.7,
+    "a": 16.7,
+    "t": "Gira la ruota, tema di oggi, come era?"
+   },
+   {
+    "da": 16.7,
+    "a": 27.0,
+    "t": "Nel 1926 il quartiere Trieste nasce ufficialmente, ma con un altro nome, quale, quartiere Savoia,"
+   },
+   {
+    "da": 27.0,
+    "a": 30.9,
+    "t": "quartiere Victoria o quartiere Regina Margherita."
+   },
+   {
+    "da": 30.9,
+    "a": 37.2,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 37.2,
+    "a": 44.1,
+    "t": "Quartiere Savoia, il nome veniva dalla residenza del re, via canto, oggi è pilada,"
+   },
+   {
+    "da": 44.1,
+    "a": 48.3,
+    "t": "lo ricorda una tarda inviatopilo, vicino a Piazza Verbalo."
+   },
+   {
+    "da": 48.3,
+    "a": 49.3,
+    "t": "Radovi?"
+   },
+   {
+    "da": 49.3,
+    "a": 55.1,
+    "t": "Sulla momentana c'è il mausolano di Santa Costanza, per la figlia di quale imperatore fu"
+   },
+   {
+    "da": 55.1,
+    "a": 56.1,
+    "t": "costumito?"
+   },
+   {
+    "da": 56.1,
+    "a": 57.7,
+    "t": "Respondini e commenti."
+   }
+  ],
+  "fine_voce_s": 57.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 4.8,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.700000762939453,
+    19.0,
+    4.800000190734863
+   ],
+   [
+    26.700000762939453,
+    27.700000762939453,
+    6.099999904632568
+   ],
+   [
+    10.399999618530273,
+    29.899999618530273,
+    3.4000000953674316
+   ],
+   [
+    11.300000190734863,
+    18.399999618530273,
+    1.399999976158142
+   ],
+   [
+    26.899999618530273,
+    2.200000047683716,
+    1.0
+   ],
+   [
+    27.200000762939453,
+    2.0999999046325684,
+    1.0
+   ],
+   [
+    26.600000381469727,
+    8.100000381469727,
+    0.699999988079071
+   ],
+   [
+    27.100000381469727,
+    21.899999618530273,
+    1.0
+   ],
+   [
+    27.399999618530273,
+    22.200000762939453,
+    6.300000190734863
+   ],
+   [
+    1.7000000476837158,
+    0.5,
+    2.0
+   ],
+   [
+    15.800000190734863,
+    37.5,
+    2.4000000953674316
+   ],
+   [
+    15.699999809265137,
+    37.099998474121094,
+    7.699999809265137
+   ],
+   [
+    25.700000762939453,
+    8.899999618530273,
+    8.199999809265137
+   ],
+   [
+    25.100000381469727,
+    34.400001525878906,
+    8.600000381469727
+   ],
+   [
+    24.799999237060547,
+    36.0,
+    8.300000190734863
+   ],
+   [
+    15.100000381469727,
+    17.100000381469727,
+    9.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1926, una domanda per chiabita qui da sempre. Ed ecqua voi il cu…»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-trieste-salario-3"
+}

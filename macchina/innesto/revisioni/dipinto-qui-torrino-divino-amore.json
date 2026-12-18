@@ -1,0 +1,70 @@
+{
+ "id": "dipinto-qui-torrino-divino-amore",
+ "rubrica": "dipinto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte2/09-Torrino/dipinto-qui-torrino-divino-amore.mp4",
+ "titolo": "dipinto qui torrino divino amore",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il Santuario del Divino Amore si trova fuori dall'area coperta dalla pagina Torrino da vicino",
+   "Mancano del tutto testi, voce e informazioni sul pittore e sul cartellino",
+   "Non c'è ricompensa informativa né legame reale con il quartiere di riferimento"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il Divino Amore con un luogo riconoscibile interno alle zone coperte (Torrino, Mostacciano, Spinaceto, Decima, EUR, ecc.)",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere a schermo o nel testo il cartellino con luogo, anno di riferimento e pittore a cui è ispirato lo stile",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Santuario del Divino Amore (Castel di Leva) non rientra nell'area di competenza di 'Torrino da vicino' specificata nelle linee guida"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 845,
+   "token_out": 312,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): a 00:00 la prima scritta in alto riporta solo «Torrino» anziché «quartiere Torrino», violando la regola dei nomi per questo account."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 modificare la targhetta iniziale da «Torrino» a «quartiere Torrino» per rispettare la regola dei nomi dell'account.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 193,
+   "usd": 0.00306,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il Santuario del Divino Amore (Castel di Leva) non rientra nell'area di competenza di 'Torrino da vicino' specificata nelle linee guida"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:32"
+}

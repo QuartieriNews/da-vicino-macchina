@@ -1,0 +1,76 @@
+{
+ "id": "vip-garbatella-francesco-zizola",
+ "rubrica": "vip-del-quartiere",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-francesco-zizola.mp4",
+ "titolo": "vip garbatella francesco zizola",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con la Garbatella è forte, reale e attivo (vive lì, studio, progetto Garbatella Images).",
+   "Manca completamente la domanda finale per ingaggiare il pubblico, criterio esplicito della rubrica.",
+   "Il finale con il corto a Venezia disperde l'attenzione e allontana il discorso dal quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per la community (es. 'Conoscevi il progetto Garbatella Images o hai mai portato una vecchia foto di famiglia allo studio?') per chiudere il video.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituisci la parentesi finale sulla tonnara/Venezia insistendo di più sull'archivio della memoria dei lotti, che ha un impatto emotivo molto più forte per il quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il nome della galleria/spazio espositivo fondato da Zizola alla Garbatella è 10b Photography, non DCB."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1048,
+   "token_out": 332,
+   "usd": 0.00203,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (grave): la chiusura con la domanda finale non è recitata dalla voce ma compare solo scritta in alto a 44 s mentre la voce parla d'altro (manca la chiusura con domanda detta).",
+   "Meno 0,5 punti (lieve): troppi cartelli grafici di solo testo e icone generiche (13-27 s e 44-48 s) invece di mostrare i luoghi della storia o immagini del fotografo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 44-50 s la voce parla del premio a Venezia mentre la domanda compare solo come testo: far pronunciare la domanda finale dalla voce per invitare chiaramente il pubblico a commentare.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 13 s e 27 s sostituire le schermate grafiche con icone generiche con immagini reali dei luoghi della Garbatella legati alla galleria o alla storia raccontata.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5562,
+   "token_out": 336,
+   "usd": 0.00543,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il nome della galleria/spazio espositivo fondato da Zizola alla Garbatella è 10b Photography, non DCB."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Il nome della galleria/spazio espositivo fondato da Zizola alla Garbatella è 10b Photography, non DCB."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:30"
+}

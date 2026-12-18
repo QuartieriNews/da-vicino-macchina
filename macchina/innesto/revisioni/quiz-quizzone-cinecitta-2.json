@@ -1,0 +1,78 @@
+{
+ "id": "quiz-quizzone-cinecitta-2",
+ "rubrica": "il-quizzone",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-quizzone-cinecitta-2.mp4",
+ "titolo": "Arrivano i kolossal americani, come «Quo vadis». Come ribattezzano Cinecittà?",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La risposta «Hollywood sul Tevere» è famosissima e nota a livello nazionale, zero sfida per chi abita a Cinecittà",
+   "La spiegazione post-risposta è frettolosa e non regala aneddoti davvero sorprendenti o inediti sul quartiere",
+   "Il tema è ultra-riciclato quando si parla degli studi cinematografici"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda principale con una curiosità locale meno ovvia (ad esempio il soprannome dato dai residenti a un set specifico o un fatto bizzarro legato alle comparse reclutate nel quartiere)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Dare la soluzione del 'raddoppio' direttamente nel video o dare una spiegazione locale più gustosa sui cosiddetti 'peplum' invece di troncare",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1236,
+   "token_out": 295,
+   "usd": 0.00203,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 difetto grave: a 0-2 s sia la scritta che la voce dicono solo «Cinecittà» anziché «quartiere Cinecittà».",
+   "-1 difetto grave: a 16 s la prima domanda arriva in ritardo (dopo i 12 secondi previsti)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire «quartiere Cinecittà» sia nel testo a schermo che nella voce registrata, come prescritto dalla regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 6 s e 16 s accorciare la sigla e l'animazione della ruota per far comparire la domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6075,
+   "token_out": 278,
+   "usd": 0.0056,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città, 1951, una parola che i nonni ricordano. Ed ecco a voi il cuizone di …»): va detto «quartiere Cinecittà»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città, 1951, una parola che i nonni ricordano. Ed ecco a voi il cuizone di …»): va detto «quartiere Cinecittà»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:27"
+}

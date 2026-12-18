@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda principale è troppo facile per chiunque viva nel quartiere: si chiama esplicitamente Fontana delle Rane, quindi la risposta è ovvia.",
+   "L'aneddoto del bagno dei Beatles dopo la serata al Piper è carino, ma è il fatto più arcinoto e ripetuto su Coppedè.",
+   "Il raddoppio sul locale da cui arrivavano (il Piper Club) è fin troppo scontato per chi conosce la zona e la storia della musica a Roma."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda iniziale: invece di chiedere quali animali decorano la fontana (chiamata appunto 'delle Rane'), chiedi un dettaglio architettonico meno scontato o quanti sono gli anfibi/chi la commissionò.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendi il raddoppio più sfidante: chiedere del Piper è banale; chiedi piuttosto quale film famoso l'ha usata come set o un dettaglio sull'omaggio che Coppedè fece alla Fontana delle Tartarughe del Ghetto.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1180,
+   "token_out": 331,
+   "usd": 0.00213,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; spostare i Beatles nella domanda: «Chi, si racconta, fece il bagno nella Fontana delle Rane nel 1965?»",
+  "p": "Domanda facile, ma la risposta regala la leggenda dei Beatles nella Fontana delle Rane",
+  "r": 6.5,
+  "n": "Coda di 4,7 s"
+ },
+ "id": "quiz-quizzone-trieste-salario-1",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (grave): la domanda arriva solo a 15 s, superando la soglia massima prevista di 12 s a causa di una sigla/ruota troppo prolungata.",
+   "Nessun cartello oltre 3 s, ottima pertinenza visiva e bell'effetto d'epoca coerente con il 1924."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare lo stacco della sigla e l'animazione della ruota tra 0:06 e 0:14 per far comparire la domanda entro i primi 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5790,
+   "token_out": 227,
+   "usd": 0.00519,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "durata_s": 47.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "prima valle una domanda per chi prende la metro ed ecco a voi il cuizone di prima valle gira la ruota tema di oggi strade la metro ha arriva prima valle al capolini a battistini in che anno? 1.990? 2.000 o 2.07? 5 secondi? 2.000 in primo gennaglio la metro ha arriva a battistini con un prolungamento di 4 km e mezzo radobi chi era mattia battistini rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.5,
+    "t": "prima valle una domanda per chi prende la metro ed ecco a voi il cuizone di prima valle"
+   },
+   {
+    "da": 7.5,
+    "a": 16.5,
+    "t": "gira la ruota tema di oggi strade la metro ha arriva prima valle al capolini"
+   },
+   {
+    "da": 16.5,
+    "a": 32.4,
+    "t": "a battistini in che anno? 1.990? 2.000 o 2.07? 5 secondi? 2.000 in primo gennaglio la metro ha"
+   },
+   {
+    "da": 32.4,
+    "a": 41.0,
+    "t": "arriva a battistini con un prolungamento di 4 km e mezzo radobi chi era mattia battistini"
+   },
+   {
+    "da": 41.0,
+    "a": 42.6,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 42.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 6.3,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.899999618530273,
+    20.0,
+    2.5999999046325684
+   ],
+   [
+    5.400000095367432,
+    11.399999618530273,
+    2.0
+   ],
+   [
+    8.5,
+    27.399999618530273,
+    1.5
+   ],
+   [
+    10.800000190734863,
+    17.600000381469727,
+    1.0
+   ],
+   [
+    11.0,
+    17.700000762939453,
+    8.399999618530273
+   ],
+   [
+    23.200000762939453,
+    0.5,
+    0.5
+   ],
+   [
+    23.299999237060547,
+    3.299999952316284,
+    0.5
+   ],
+   [
+    23.299999237060547,
+    9.699999809265137,
+    0.5
+   ],
+   [
+    23.299999237060547,
+    9.899999618530273,
+    4.300000190734863
+   ],
+   [
+    23.299999237060547,
+    9.899999618530273,
+    2.5999999046325684
+   ],
+   [
+    13.199999809265137,
+    26.799999237060547,
+    3.5
+   ],
+   [
+    13.199999809265137,
+    26.799999237060547,
+    4.599999904632568
+   ],
+   [
+    13.199999809265137,
+    26.899999618530273,
+    5.300000190734863
+   ],
+   [
+    23.200000762939453,
+    15.699999809265137,
+    2.799999952316284
+   ],
+   [
+    23.399999618530273,
+    22.100000381469727,
+    13.100000381469727
+   ],
+   [
+    12.600000381469727,
+    17.299999237060547,
+    9.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-primavalle-1"
+}

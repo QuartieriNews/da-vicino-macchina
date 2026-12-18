@@ -1,0 +1,77 @@
+{
+ "id": "vip-garbatella-valerio-mastandrea",
+ "rubrica": "vip-del-quartiere",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-valerio-mastandrea.mp4",
+ "titolo": "vip garbatella valerio mastandrea",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca completamente un luogo preciso del quartiere: Garbatella è solo citata di sfuggita.",
+   "È una sintesi della carriera di Mastandrea e del suo esordio da Costanzo, senza nessun aneddoto legato alle strade o alla vita di quartiere.",
+   "Non c'è una domanda finale né una chiusura che inviti il pubblico a interagire."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inserire il luogo esatto di Garbatella in cui Mastandrea è cresciuto (lotto, via o piazza) e raccontare un episodio ambientato lì.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale di ingaggio rivolta agli abitanti (es. 'Lo avete mai incrociato per le vie del quartiere?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare l'elenco dei premi cinematografici per lasciare spazio al racconto del suo legame vivo con Garbatella.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1080,
+   "token_out": 340,
+   "usd": 0.00209,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto perché il reel è composto quasi interamente da cartelli grafici di solo testo e icone generiche invece di mostrare i luoghi della storia e immagini pertinenti.",
+   "Togliamo 1 punto per la domanda finale (a 48 s) che non viene pronunciata a voce ma appare solo come testo sovrimpresso.",
+   "Togliamo 0,5 punti perché da 27 s a 44 s (ben oltre i 3 secondi di limite) si susseguono schermate di solo testo sui premi e la carriera su sfondo tenda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A partire da 01 s e poi da 27 s, sostituire i cartelloni di solo testo su sfondo rosso con immagini reali di Mastandrea, spezzoni o foto dei luoghi storici della Garbatella legati a lui.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48 s, far pronunciare la domanda finale anche alla voce dello speaker («Chi se lo ricorda ragazzo alla Garbatella?»), non lasciarla solo scritta.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5746,
+   "token_out": 351,
+   "usd": 0.00563,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:32"
+}

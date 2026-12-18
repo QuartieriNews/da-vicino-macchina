@@ -1,0 +1,163 @@
+{
+ "durata_s": 63.47,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Trieste salario 1893, una domanda per chi passa da viare Regina Margherita. Che ecco poi il cui zone di Trieste salario! Gira la ruota, tema di oggi primati! Nel 1893 la Regina che dai il nome al viale in augura un rifugio di montagna che ha ancora oggi un primato, quale il più antico d'Italia, il più alto dell'Europa o il più grande delle albi. Cinque secondi il più alto dell'Europa è la capanna Regina Margherita sul Monte Rosa a più di 4.500 metri. La Regina era presente all'inaugurazione il 18 costo. Radoppi nel 1889, Annapoli il ridicolico ero un piatto, quale rispondini con menti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.6,
+    "t": "Trieste salario 1893, una domanda per chi passa da viare Regina Margherita."
+   },
+   {
+    "da": 6.6,
+    "a": 10.8,
+    "t": "Che ecco poi il cui zone di Trieste salario!"
+   },
+   {
+    "da": 10.8,
+    "a": 16.5,
+    "t": "Gira la ruota, tema di oggi primati!"
+   },
+   {
+    "da": 16.5,
+    "a": 24.2,
+    "t": "Nel 1893 la Regina che dai il nome al viale in augura un rifugio di montagna che ha ancora"
+   },
+   {
+    "da": 24.2,
+    "a": 31.0,
+    "t": "oggi un primato, quale il più antico d'Italia, il più alto dell'Europa o il più grande"
+   },
+   {
+    "da": 31.0,
+    "a": 32.0,
+    "t": "delle albi."
+   },
+   {
+    "da": 32.0,
+    "a": 43.8,
+    "t": "Cinque secondi il più alto dell'Europa è la capanna Regina Margherita sul Monte Rosa"
+   },
+   {
+    "da": 43.8,
+    "a": 46.8,
+    "t": "a più di 4.500 metri."
+   },
+   {
+    "da": 46.8,
+    "a": 50.4,
+    "t": "La Regina era presente all'inaugurazione il 18 costo."
+   },
+   {
+    "da": 50.4,
+    "a": 58.8,
+    "t": "Radoppi nel 1889, Annapoli il ridicolico ero un piatto, quale rispondini con menti."
+   }
+  ],
+  "fine_voce_s": 58.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 5.7,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.399999618530273,
+    20.899999618530273,
+    3.5
+   ],
+   [
+    30.100000381469727,
+    34.099998474121094,
+    4.5
+   ],
+   [
+    7.199999809265137,
+    32.70000076293945,
+    3.5
+   ],
+   [
+    10.800000190734863,
+    19.200000762939453,
+    1.399999976158142
+   ],
+   [
+    30.899999618530273,
+    6.699999809265137,
+    0.800000011920929
+   ],
+   [
+    31.399999618530273,
+    6.699999809265137,
+    1.0
+   ],
+   [
+    31.200000762939453,
+    6.900000095367432,
+    1.100000023841858
+   ],
+   [
+    30.299999237060547,
+    20.200000762939453,
+    1.0
+   ],
+   [
+    30.799999237060547,
+    28.100000381469727,
+    6.800000190734863
+   ],
+   [
+    31.200000762939453,
+    28.700000762939453,
+    4.0
+   ],
+   [
+    15.899999618530273,
+    29.0,
+    2.200000047683716
+   ],
+   [
+    16.200000762939453,
+    29.299999237060547,
+    2.299999952316284
+   ],
+   [
+    16.0,
+    29.299999237060547,
+    7.900000095367432
+   ],
+   [
+    25.5,
+    29.5,
+    4.699999809265137
+   ],
+   [
+    26.0,
+    29.799999237060547,
+    14.399999618530273
+   ],
+   [
+    15.0,
+    16.899999618530273,
+    9.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Trieste salario 1893, una domanda per chi passa da viare Regina Margherita. Che …»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-trieste-salario-2"
+}

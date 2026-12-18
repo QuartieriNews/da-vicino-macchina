@@ -1,0 +1,148 @@
+{
+ "durata_s": 59.89,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Battestini. Per molti è solo il capolini adella metroa, ma chi era? Mattia Battestini nasce a Roma nel 1856. Si scrive a Medicina, ma lascia gli studi per il canto e a 22 anni debutta al Teatro Argentina. Cantane i grandi teatri da Bueno-Sair Salundra dal 1892 per 23 stagioni di fila è la stella dell'opera in Russia, il cantante preferito dell'Ozzar lo chiamano il Red dei Baritoni e il Barito Nodere. Ma se ne adatta per lui la parte di Werter, nata per tenore. Asculta la sua bucce, è il 1906. Ora non sai, la metroa finisce sulla mia del Red dei Baritoni.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 7.0,
+    "t": "Battestini. Per molti è solo il capolini adella metroa, ma chi era?"
+   },
+   {
+    "da": 7.0,
+    "a": 14.7,
+    "t": "Mattia Battestini nasce a Roma nel 1856. Si scrive a Medicina, ma lascia gli studi per il"
+   },
+   {
+    "da": 14.7,
+    "a": 22.4,
+    "t": "canto e a 22 anni debutta al Teatro Argentina. Cantane i grandi teatri da Bueno-Sair"
+   },
+   {
+    "da": 22.4,
+    "a": 31.1,
+    "t": "Salundra dal 1892 per 23 stagioni di fila è la stella dell'opera in Russia, il cantante"
+   },
+   {
+    "da": 31.1,
+    "a": 38.8,
+    "t": "preferito dell'Ozzar lo chiamano il Red dei Baritoni e il Barito Nodere. Ma se ne adatta"
+   },
+   {
+    "da": 38.8,
+    "a": 44.9,
+    "t": "per lui la parte di Werter, nata per tenore. Asculta la sua bucce, è il 1906."
+   },
+   {
+    "da": 44.9,
+    "a": 55.5,
+    "t": "Ora non sai, la metroa finisce sulla mia del Red dei Baritoni."
+   }
+  ],
+  "fine_voce_s": 55.5,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.5,
+    27.5,
+    6.300000190734863
+   ],
+   [
+    22.100000381469727,
+    27.399999618530273,
+    4.599999904632568
+   ],
+   [
+    20.100000381469727,
+    36.29999923706055,
+    17.299999237060547
+   ],
+   [
+    13.699999809265137,
+    18.200000762939453,
+    15.100000381469727
+   ],
+   [
+    14.600000381469727,
+    18.200000762939453,
+    12.300000190734863
+   ],
+   [
+    17.299999237060547,
+    19.0,
+    16.399999618530273
+   ],
+   [
+    20.799999237060547,
+    30.299999237060547,
+    22.299999237060547
+   ],
+   [
+    21.299999237060547,
+    29.899999618530273,
+    24.399999618530273
+   ],
+   [
+    22.700000762939453,
+    33.29999923706055,
+    22.299999237060547
+   ],
+   [
+    16.0,
+    28.399999618530273,
+    14.300000190734863
+   ],
+   [
+    18.200000762939453,
+    22.5,
+    18.0
+   ],
+   [
+    20.200000762939453,
+    29.200000762939453,
+    15.5
+   ],
+   [
+    20.200000762939453,
+    32.400001525878906,
+    15.399999618530273
+   ],
+   [
+    20.299999237060547,
+    31.600000381469727,
+    14.399999618530273
+   ],
+   [
+    17.799999237060547,
+    14.300000190734863,
+    10.600000381469727
+   ],
+   [
+    13.5,
+    27.200000762939453,
+    14.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-primavalle-1"
+}

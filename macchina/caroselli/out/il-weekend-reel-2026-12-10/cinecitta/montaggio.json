@@ -1,0 +1,41 @@
+{
+ "scene": [
+  {
+   "start": 0.0,
+   "dur": 6.81,
+   "voce": 0.25
+  },
+  {
+   "start": 6.81,
+   "dur": 9.09,
+   "voce": 7.16
+  },
+  {
+   "start": 15.9,
+   "dur": 6.67,
+   "voce": 16.25
+  },
+  {
+   "start": 22.57,
+   "dur": 6.51,
+   "voce": 22.92
+  },
+  {
+   "start": 29.08,
+   "dur": 8.75,
+   "voce": 29.43
+  }
+ ],
+ "totale": 37.83,
+ "brano": "vip-pop-cool-01",
+ "effetti": [
+  "vip-whoosh-02",
+  "vip-pop-03",
+  "vip-whoosh-01",
+  "vip-pop-02",
+  "vip-whoosh-02",
+  "vip-pop-03",
+  "vip-whoosh-01",
+  "vip-ding-01"
+ ]
+}

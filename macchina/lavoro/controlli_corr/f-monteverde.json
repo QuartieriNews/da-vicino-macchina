@@ -1,0 +1,156 @@
+{
+ "durata_s": 49.0,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "Tre cose su Monteverde. Una ne la sono inventata. Uno, nel 1849 qui al bascello Garibaldi difese Roma dai francesi. Due, il Gianicolo, sopra Monteverde, è uno dei 7 colli di Roma. Trei, Pier Paolo Pasolini ha abitato qui in Via Fontellana. Quale è falsa? Quattro secondi. Vero, due, falso. Il Gianicolo non è tra i 7 colli. Tre, vero, ah ci sei cascato. Scrivi uno, due o tre. Quale ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 4.4,
+    "t": "Tre cose su Monteverde. Una ne la sono inventata."
+   },
+   {
+    "da": 4.4,
+    "a": 12.0,
+    "t": "Uno, nel 1849 qui al bascello Garibaldi difese Roma dai francesi."
+   },
+   {
+    "da": 12.0,
+    "a": 18.2,
+    "t": "Due, il Gianicolo, sopra Monteverde, è uno dei 7 colli di Roma."
+   },
+   {
+    "da": 18.2,
+    "a": 24.8,
+    "t": "Trei, Pier Paolo Pasolini ha abitato qui in Via Fontellana."
+   },
+   {
+    "da": 25.6,
+    "a": 27.6,
+    "t": "Quale è falsa? Quattro secondi."
+   },
+   {
+    "da": 27.6,
+    "a": 35.2,
+    "t": "Vero, due, falso."
+   },
+   {
+    "da": 35.2,
+    "a": 37.9,
+    "t": "Il Gianicolo non è tra i 7 colli."
+   },
+   {
+    "da": 37.9,
+    "a": 42.7,
+    "t": "Tre, vero, ah ci sei cascato."
+   },
+   {
+    "da": 42.7,
+    "a": 45.0,
+    "t": "Scrivi uno, due o tre."
+   },
+   {
+    "da": 45.0,
+    "a": 46.5,
+    "t": "Quale ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 46.5,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.0 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.34 LUFS, picco 1.46)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   16.0,
+   15.600000381469727,
+   0.800000011920929
+  ],
+  [
+   16.0,
+   19.200000762939453,
+   0.800000011920929
+  ],
+  [
+   10.600000381469727,
+   25.0,
+   6.300000190734863
+  ],
+  [
+   7.599999904632568,
+   23.600000381469727,
+   6.400000095367432
+  ],
+  [
+   12.0,
+   30.399999618530273,
+   6.099999904632568
+  ],
+  [
+   12.300000190734863,
+   31.100000381469727,
+   6.199999809265137
+  ],
+  [
+   14.800000190734863,
+   29.600000381469727,
+   6.300000190734863
+  ],
+  [
+   15.0,
+   29.899999618530273,
+   6.300000190734863
+  ],
+  [
+   15.899999618530273,
+   29.100000381469727,
+   0.800000011920929
+  ],
+  [
+   16.0,
+   28.799999237060547,
+   3.299999952316284
+  ],
+  [
+   12.800000190734863,
+   29.0,
+   0.800000011920929
+  ],
+  [
+   20.600000381469727,
+   32.599998474121094,
+   0.800000011920929
+  ],
+  [
+   20.700000762939453,
+   33.400001525878906,
+   0.800000011920929
+  ],
+  [
+   9.5,
+   0.4000000059604645,
+   0.800000011920929
+  ],
+  [
+   10.199999809265137,
+   12.199999809265137,
+   0.800000011920929
+  ],
+  [
+   10.199999809265137,
+   12.199999809265137,
+   0.800000011920929
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.62
+}

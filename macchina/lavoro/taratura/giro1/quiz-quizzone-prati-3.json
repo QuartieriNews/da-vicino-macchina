@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale: è pura cultura generale che usa il nome della via solo come pretesto.",
+   "Non c'è alcun legame reale con la storia o l'esperienza del quartiere Prati (nel 1539 Prati erano solo campi).",
+   "Il raddoppio sul titolo nobiliare abruzzese allontana ancora di più dal territorio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare totalmente soggetto: evitare quiz biografici sui personaggi che danno il nome alle vie e scegliere un elemento visibile o una storia vera di Prati.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1064,
+   "token_out": 207,
+   "usd": 0.00157,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Sostituire con una domanda su un luogo di Prati",
+  "p": "Vittoria Colonna e Michelangelo: cultura da scuola, della via c'è solo il nome",
+  "r": 6.5,
+  "n": "62 s, lungo"
+ },
+ "id": "quiz-quizzone-prati-3",
+ "avvisi_codice": [
+  "picco audio -0.4 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.9 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda arriva troppo tardi, dopo circa 16 secondi di introduzione.",
+   "La schermata della domanda (16-35 s) resta un cartello di solo testo per circa 19 secondi senza immagini pertinenti.",
+   "La coda finale dopo la voce supera i 3 secondi di limite (3,9 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-15 s: accorciare la sigla e la ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16-35 s: inserire immagini di sfondo o quadri di Vittoria Colonna e Michelangelo invece di un cartello con sfondo quasi vuoto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 57-61 s: tagliare la schermata finale per ridurre la coda sotto i 3 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6472,
+   "token_out": 318,
+   "usd": 0.00605,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

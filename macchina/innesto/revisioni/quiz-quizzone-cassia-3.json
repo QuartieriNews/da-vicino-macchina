@@ -1,0 +1,103 @@
+{
+ "id": "quiz-quizzone-cassia-3",
+ "rubrica": "il-quizzone",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-a/quiz-quizzone-cassia-3.mp4",
+ "titolo": "Dopo dieci anni di assedio, Roma conquista una città etrusca. Oggi i suoi resti sono nel nostro municipio. Quale?",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il municipio (Veio a Isola Farnese) è reale e rilevante per la Cassia.",
+   "La domanda principale è molto facile, quasi da sussidiario delle medie, per chi conosce minimamente la storia romana.",
+   "Il raddoppio (il cunicolo scavato da Camillo) è un ottimo gancio ma la spiegazione dell'Apollo di Veio aggiunge poco di inatteso."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere le opzioni meno scontate o focalizzare la prima domanda su un dettaglio più specifico del territorio (es. il santuario di Portonaccio o la cascata della Mola) per alzare il livello di sfida.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1341,
+   "token_out": 242,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: a 00:00 la voce dice solo 'Cassia' anziché 'quartiere Cassia' come richiesto dalla regola dei nomi.",
+   "Togli 1 punto per difetto grave: la domanda arriva troppo tardi (il testo della domanda compare a 15 s e le opzioni a 28 s, ben oltre i 12 secondi massimi).",
+   "Struttura del quiz, grafica vintage e audio ben integrati, ma i tempi di apertura e lettura domanda vanno sfoltiti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la prima frase e la prima scritta devono dire «quartiere Cassia» e non solo «Cassia».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:05-00:28 accorciare sigla, animazione della ruota e lettura del testo per far comparire la domanda e le opzioni entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6521,
+   "token_out": 336,
+   "usd": 0.00615,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cassia 396, una domanda da Veri Romani. Ed ecco a voi il cui sono di Cassia! Gir…»): va detto «quartiere Cassia»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Cassia 396, una domanda da Veri Romani. Ed ecco a voi il cui sono di Cassia! Gir…»): va detto «quartiere Cassia»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:26",
+ "contenuto_v1": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con la zona (Isola Farnese / parco di Veio) è fortissimo e identitario per chi abita sulla Cassia.",
+   "La domanda a risposte multiple è un po' troppo facile per chiunque conosca minimamente la storia di Roma.",
+   "Il raddoppio sul cunicolo di Camillo/Tito Livio è perfetto e stimola i commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la pronuncia della voce: 'Veio' e non 'Veglio', 'Portonaccio' e non 'portolaccio', 'Apollo di Veio' e non 'la porlo di veglio'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere le opzioni della domanda principale meno ovvie inserendo toponimi o siti più vicini invece di città lontane come Tarquinia.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il santuario si chiama di Portonaccio, non Portolaccio."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1244,
+   "token_out": 318,
+   "usd": 0.00213,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

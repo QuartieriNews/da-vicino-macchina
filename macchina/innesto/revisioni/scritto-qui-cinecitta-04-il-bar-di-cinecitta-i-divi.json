@@ -1,0 +1,73 @@
+{
+ "id": "scritto-qui-cinecitta-04-il-bar-di-cinecitta-i-divi",
+ "rubrica": "scritto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-cinecitta-04-il-bar-di-cinecitta-i-divi-1080p.mp4",
+ "titolo": "scritto qui cinecitta 04 il bar di cinecitta i divi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il bar degli studi di Cinecittà è un luogo iconico del quartiere, ma inaccessibile nella quotidianità per la maggior parte dei residenti",
+   "Gli aneddoti sui divi (Fellini, Mastroianni, Gregory Peck) sono molto noti e sanno di mito generale del cinema più che di scoperta locale",
+   "La struttura della rubrica è rispettata: svela il libro solo alla fine e racconta una bella atmosfera"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio più concreto o insolito su Giovanni o sulla vita reale delle comparse del quartiere al bar, per non fare solo un elenco da cartolina di divi famosi",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Modificare la domanda finale: chiedere quale divo abbiano incontrato i residenti a Cinecittà rischia di cadere nel vuoto; meglio chiedere se conoscevano la figura dello storico barista Giovanni o se hanno ricordi degli studi",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1026,
+   "token_out": 321,
+   "usd": 0.00197,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Meno 1 punto (difetto grave): nei primi 2 secondi la voce e il cartello dicono solo «Cinecittà» anziché «quartiere Cinecittà», violando la regola specifica dell'account.",
+   "Meno 0.5 punti (difetto lieve): uso di illustrazioni generiche (macchina da scrivere a 13s, vespa a 23s) invece di sole foto reali del luogo previste dallo stile della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-1 s modificare la prima battuta della voce e il testo su schermo in «Quartiere Cinecittà.» invece di solo «Cinecittà.»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 13-18 s e 23-28 s sostituire le grafiche vettoriali della macchina da scrivere e della vespa con fotografie reali di Cinecittà o d'archivio pertinenti",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4511,
+   "token_out": 328,
+   "usd": 0.00461,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città! Dietro il bancone del bar degli studi c'è sempre Giovanni. Un giorno…»): va detto «quartiere Cinecittà»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città! Dietro il bancone del bar degli studi c'è sempre Giovanni. Un giorno…»): va detto «quartiere Cinecittà»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:21"
+}

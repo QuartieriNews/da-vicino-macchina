@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale: la domanda parte dal nome della via ma chiede pura cultura generale senza alcun legame con il quartiere",
+   "Sia la domanda principale (Capanna Margherita sul Monte Rosa) sia il raddoppio (la pizza Margherita) non c'entrano nulla con Trieste-Salario",
+   "Il raddoppio sulla pizza Margherita a Napoli è banale e scolastico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare totalmente il soggetto del quiz: trovare un evento, un edificio o un dettaglio storico realmente avvenuto o situato a Trieste-Salario, non una curiosità sulla regina Margherita",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1080,
+   "token_out": 215,
+   "usd": 0.00162,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Sostituire",
+  "p": "Il rifugio sul Monte Rosa non c'entra con il quartiere: resta solo il nome del viale",
+  "r": 6.0,
+  "n": "63,5 s, il più lungo; coda di 5,1 s"
+ },
+ "id": "quiz-quizzone-trieste-salario-2",
+ "avvisi_codice": [
+  "picco audio 0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 5.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La prima domanda arriva troppo tardi (a 17 secondi invece di 12)",
+   "Coda finale di 5 secondi, ben oltre il limite massimo di 3",
+   "Durante la domanda a 17-37 s c'è una schermata nera di solo testo per ben 20 secondi"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare sigla e ruota tra 0:07 e 0:16 per far partire la domanda entro i primi 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:17 inserire immagini di repertorio o di viale Regina Margherita sotto al cartellone della domanda invece del fondo nero vuoto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare la coda finale da 58.5 a 61.5 s per rimanere sotto i 3 secondi di chiusura.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6573,
+   "token_out": 321,
+   "usd": 0.00613,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

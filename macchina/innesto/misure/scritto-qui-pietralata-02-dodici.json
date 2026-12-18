@@ -1,0 +1,151 @@
+{
+ "durata_s": 40.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 1,
+ "voce": {
+  "testo": "Rebibbia. Il quartiere è invaso dagli zumbi e i sopravvissuti sono pochi. Zero calcare i suoi amici sono barricati in casa da mesi, ma un giorno lo trovano a terra, ferito alla testa. E in coma. Che cos'è successo? Intanto sta per partire il pulmanda e la salvezza. Sico, gadi e cignale devono trovare il modo di scappare e di salvere l'amico. Questa storia è in un fumetto 12 di Zero calcare. Bibbia, dovete i barriccheristi.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 6.0,
+    "t": "Rebibbia. Il quartiere è invaso dagli zumbi e i sopravvissuti sono pochi."
+   },
+   {
+    "da": 7.1,
+    "a": 14.6,
+    "t": "Zero calcare i suoi amici sono barricati in casa da mesi, ma un giorno lo trovano a terra, ferito alla testa."
+   },
+   {
+    "da": 15.4,
+    "a": 17.4,
+    "t": "E in coma."
+   },
+   {
+    "da": 17.6,
+    "a": 19.1,
+    "t": "Che cos'è successo?"
+   },
+   {
+    "da": 19.1,
+    "a": 21.8,
+    "t": "Intanto sta per partire il pulmanda e la salvezza."
+   },
+   {
+    "da": 22.4,
+    "a": 27.2,
+    "t": "Sico, gadi e cignale devono trovare il modo di scappare e di salvere l'amico."
+   },
+   {
+    "da": 30.3,
+    "a": 34.4,
+    "t": "Questa storia è in un fumetto 12 di Zero calcare."
+   },
+   {
+    "da": 34.4,
+    "a": 38.7,
+    "t": "Bibbia, dovete i barriccheristi."
+   }
+  ],
+  "fine_voce_s": 38.7,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 1.6,
+ "tagli_al_minuto": 1.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.399999618530273,
+    24.700000762939453,
+    7.300000190734863
+   ],
+   [
+    20.100000381469727,
+    37.0,
+    7.699999809265137
+   ],
+   [
+    21.0,
+    34.79999923706055,
+    8.0
+   ],
+   [
+    4.300000190734863,
+    19.0,
+    6.5
+   ],
+   [
+    4.400000095367432,
+    25.700000762939453,
+    6.5
+   ],
+   [
+    3.299999952316284,
+    17.200000762939453,
+    4.599999904632568
+   ],
+   [
+    5.900000095367432,
+    28.299999237060547,
+    8.199999809265137
+   ],
+   [
+    6.400000095367432,
+    38.5,
+    8.300000190734863
+   ],
+   [
+    12.399999618530273,
+    21.799999237060547,
+    4.300000190734863
+   ],
+   [
+    10.699999809265137,
+    38.099998474121094,
+    5.5
+   ],
+   [
+    10.699999809265137,
+    34.599998474121094,
+    6.0
+   ],
+   [
+    9.0,
+    27.899999618530273,
+    3.5
+   ],
+   [
+    8.300000190734863,
+    33.0,
+    5.400000095367432
+   ],
+   [
+    7.800000190734863,
+    28.100000381469727,
+    7.099999904632568
+   ],
+   [
+    14.699999809265137,
+    28.600000381469727,
+    9.899999618530273
+   ],
+   [
+    14.699999809265137,
+    28.600000381469727,
+    9.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-pietralata-02-dodici"
+}

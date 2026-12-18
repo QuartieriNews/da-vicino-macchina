@@ -1,0 +1,151 @@
+{
+ "durata_s": 40.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il vio, steppe torna a Roma dopo due anni a New York. Una ragazza lo frega, il porta via la benzina, si chiama Gina ed è bellissima. Lui per vendetta la sequestra e la portacina con i vecchi amici. Poi qui, legano un lukito o un lampione e puttano la chiave nel temere. Così, nice la leggenda, non si lasceranno mai. D'allora, il punto si è riempito di luketti. Questa storia in un libro, ho voglia di te, di Federico Mocia. E tu, la hai me messo un lukito.",
+  "segmenti": [
+   {
+    "da": 1.2,
+    "a": 5.2,
+    "t": "Il vio, steppe torna a Roma dopo due anni a New York."
+   },
+   {
+    "da": 6.2,
+    "a": 12.2,
+    "t": "Una ragazza lo frega, il porta via la benzina, si chiama Gina ed è bellissima."
+   },
+   {
+    "da": 13.2,
+    "a": 17.2,
+    "t": "Lui per vendetta la sequestra e la portacina con i vecchi amici."
+   },
+   {
+    "da": 18.2,
+    "a": 23.2,
+    "t": "Poi qui, legano un lukito o un lampione e puttano la chiave nel temere."
+   },
+   {
+    "da": 24.2,
+    "a": 27.2,
+    "t": "Così, nice la leggenda, non si lasceranno mai."
+   },
+   {
+    "da": 27.2,
+    "a": 30.2,
+    "t": "D'allora, il punto si è riempito di luketti."
+   },
+   {
+    "da": 31.2,
+    "a": 35.2,
+    "t": "Questa storia in un libro, ho voglia di te, di Federico Mocia."
+   },
+   {
+    "da": 36.2,
+    "a": 38.2,
+    "t": "E tu, la hai me messo un lukito."
+   }
+  ],
+  "fine_voce_s": 38.2,
+  "inizio_voce_s": 1.2
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.200000762939453,
+    24.100000381469727,
+    22.399999618530273
+   ],
+   [
+    6.699999809265137,
+    29.0,
+    23.200000762939453
+   ],
+   [
+    18.299999237060547,
+    23.899999618530273,
+    16.100000381469727
+   ],
+   [
+    16.799999237060547,
+    29.399999618530273,
+    16.200000762939453
+   ],
+   [
+    17.5,
+    24.0,
+    16.399999618530273
+   ],
+   [
+    8.100000381469727,
+    23.0,
+    9.800000190734863
+   ],
+   [
+    10.100000381469727,
+    25.200000762939453,
+    9.600000381469727
+   ],
+   [
+    8.399999618530273,
+    16.799999237060547,
+    13.899999618530273
+   ],
+   [
+    8.899999618530273,
+    28.399999618530273,
+    13.800000190734863
+   ],
+   [
+    8.300000190734863,
+    27.299999237060547,
+    13.800000190734863
+   ],
+   [
+    26.399999618530273,
+    43.79999923706055,
+    21.899999618530273
+   ],
+   [
+    28.100000381469727,
+    43.0,
+    14.100000381469727
+   ],
+   [
+    25.299999237060547,
+    44.400001525878906,
+    14.0
+   ],
+   [
+    22.700000762939453,
+    42.400001525878906,
+    14.199999809265137
+   ],
+   [
+    19.0,
+    30.899999618530273,
+    8.300000190734863
+   ],
+   [
+    19.0,
+    30.899999618530273,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cassia-01-ho-voglia-di-te"
+}

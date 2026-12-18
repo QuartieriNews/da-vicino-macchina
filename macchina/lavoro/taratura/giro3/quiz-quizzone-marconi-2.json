@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La lunghezza del Serpentone (un chilometro) è un dato celeberrimo a Roma, c'è poca sorpresa",
+   "Il raddoppio sul piano dei servizi (il famoso quarto piano libero poi occupato) è molto più interessante e locale",
+   "Perfetta pertinenza territoriale per il Municipio XI coperto dalla pagina"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invertire la domanda principale con il raddoppio: chiedere quale piano fosse destinato a negozi e servizi (il quarto) crea più curiosità della sola lunghezza",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Correggere il refuso evidente della voce («quanto è il mingo» invece di «lungo»)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1193,
+   "token_out": 252,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere, dichiarando «nel nostro municipio»",
+  "p": "Corviale lungo quasi un chilometro: noto, ma fa discutere",
+  "r": 7.5,
+  "n": "Veste VHS anni Ottanta"
+ },
+ "id": "quiz-quizzone-marconi-2",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): la domanda arriva a 16-17 secondi (dopo il limite di 12 s a causa di sigla e ruota troppo lunghe).",
+   "Struttura del quiz rispettata, immagini pertinenti con foto d'epoca e grafica coerente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0:06-0:14 la sigla e l'animazione della ruota durano troppo e fanno iniziare la domanda solo a 0:16: accorciare la sequenza della ruota per far arrivare il quesito entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6069,
+   "token_out": 228,
+   "usd": 0.00541,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

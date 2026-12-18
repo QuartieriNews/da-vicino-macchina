@@ -1,0 +1,171 @@
+{
+ "durata_s": 59.1,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Tra Garbatella è tormarancia, c'è una via che era la strada dei pelligrini. È via delle sette chiese, ma quali sono le sette chiese? Sono le 4 basili che maggiori di Roma, più sallorenzo, santa croce e sanzi e bastiano. Il giro si faceva già in medioevo. Nel 500 l'ora rilancia San Filippo Niri, in dal 1552 diventa sempre più popolare. È un anello di circa 20 km. All'inizio ci voleva un giorno intero. Foi lo si vivisi in due giornate. Questa via che un tempo si chiamava via paradisi era un pezzo del percorso. Collega a San Paolo, sullo stienze, assanza il bastiano, sull'appia. Passando tra le gata combini comodilla, di domitilla e di San Calesto. Ancora oggi due volte l'anno il giro si rifa di notte, quante delle sette chiese hai visto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Tra Garbatella è tormarancia, c'è una via che era la strada dei pelligrini."
+   },
+   {
+    "da": 5.2,
+    "a": 9.2,
+    "t": "È via delle sette chiese, ma quali sono le sette chiese?"
+   },
+   {
+    "da": 9.2,
+    "a": 16.0,
+    "t": "Sono le 4 basili che maggiori di Roma, più sallorenzo, santa croce e sanzi e bastiano."
+   },
+   {
+    "da": 16.0,
+    "a": 18.8,
+    "t": "Il giro si faceva già in medioevo."
+   },
+   {
+    "da": 18.8,
+    "a": 26.0,
+    "t": "Nel 500 l'ora rilancia San Filippo Niri, in dal 1552 diventa sempre più popolare."
+   },
+   {
+    "da": 26.0,
+    "a": 29.0,
+    "t": "È un anello di circa 20 km."
+   },
+   {
+    "da": 29.0,
+    "a": 31.0,
+    "t": "All'inizio ci voleva un giorno intero."
+   },
+   {
+    "da": 31.0,
+    "a": 33.0,
+    "t": "Foi lo si vivisi in due giornate."
+   },
+   {
+    "da": 33.0,
+    "a": 39.0,
+    "t": "Questa via che un tempo si chiamava via paradisi era un pezzo del percorso."
+   },
+   {
+    "da": 39.0,
+    "a": 44.0,
+    "t": "Collega a San Paolo, sullo stienze, assanza il bastiano, sull'appia."
+   },
+   {
+    "da": 44.0,
+    "a": 49.0,
+    "t": "Passando tra le gata combini comodilla, di domitilla e di San Calesto."
+   },
+   {
+    "da": 49.0,
+    "a": 56.5,
+    "t": "Ancora oggi due volte l'anno il giro si rifa di notte, quante delle sette chiese hai visto."
+   }
+  ],
+  "fine_voce_s": 56.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    38.79999923706055,
+    44.0,
+    18.5
+   ],
+   [
+    23.299999237060547,
+    26.600000381469727,
+    11.899999618530273
+   ],
+   [
+    18.700000762939453,
+    24.100000381469727,
+    12.5
+   ],
+   [
+    31.700000762939453,
+    33.79999923706055,
+    21.5
+   ],
+   [
+    22.799999237060547,
+    22.100000381469727,
+    14.399999618530273
+   ],
+   [
+    16.100000381469727,
+    14.199999809265137,
+    20.5
+   ],
+   [
+    15.699999809265137,
+    20.600000381469727,
+    17.299999237060547
+   ],
+   [
+    17.299999237060547,
+    19.200000762939453,
+    18.200000762939453
+   ],
+   [
+    15.600000381469727,
+    27.399999618530273,
+    16.200000762939453
+   ],
+   [
+    12.699999809265137,
+    18.600000381469727,
+    12.600000381469727
+   ],
+   [
+    11.899999618530273,
+    23.799999237060547,
+    12.300000190734863
+   ],
+   [
+    16.399999618530273,
+    16.299999237060547,
+    14.100000381469727
+   ],
+   [
+    12.800000190734863,
+    14.199999809265137,
+    13.300000190734863
+   ],
+   [
+    18.5,
+    16.0,
+    10.800000190734863
+   ],
+   [
+    14.0,
+    13.699999809265137,
+    4.300000190734863
+   ],
+   [
+    15.300000190734863,
+    27.600000381469727,
+    15.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-garbatella-5"
+}

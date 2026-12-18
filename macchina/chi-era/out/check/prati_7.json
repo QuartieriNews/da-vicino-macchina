@@ -1,0 +1,92 @@
+{
+ "slug": "prati_7",
+ "durata": 55.34,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 6.68,
+   "durata": 6.68,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 6.68,
+   "a": 10.66,
+   "durata": 3.98,
+   "immagine": "prati_7.png"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 10.66,
+   "a": 16.36,
+   "durata": 5.7,
+   "immagine": "f9f82e0840.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 16.36,
+   "a": 22.1,
+   "durata": 5.74,
+   "immagine": "4d55547df0.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 22.1,
+   "a": 24.96,
+   "durata": 2.86,
+   "immagine": "c3dc86ca63.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 24.96,
+   "a": 27.74,
+   "durata": 2.78,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 27.74,
+   "a": 30.44,
+   "durata": 2.7,
+   "immagine": "e8d57e5274.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 30.44,
+   "a": 34.54,
+   "durata": 4.1,
+   "immagine": "6ee73251a6.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 34.54,
+   "a": 37.0,
+   "durata": 2.46,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 37.0,
+   "a": 44.12,
+   "durata": 7.12,
+   "immagine": "d434489dc3.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 44.12,
+   "a": 47.76,
+   "durata": 3.64,
+   "immagine": "0c74670cf7.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 47.76,
+   "a": 53.14,
+   "durata": 5.38,
+   "immagine": ""
+  }
+ ],
+ "problemi": []
+}

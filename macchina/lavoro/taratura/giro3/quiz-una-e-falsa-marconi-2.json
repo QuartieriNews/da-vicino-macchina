@@ -1,0 +1,70 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "I tre fatti si riducono a una semplice lezione sull'origine dei nomi delle vie (odonomastica), senza vero racconto di quartiere o aneddoto locale vivo.",
+   "La bugia («via Quirino Majorana ricorda Ettore») è debole ed è una pignoleria anagrafica che basta leggere la targa stradale per scoprire.",
+   "Il legame con il quartiere è solo nominale: Cristofori, Dante ed Ettore Majorana non hanno nulla a che fare con la storia vissuta della zona Marconi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la semplice spiegazione dei nomi delle strade con aneddoti su luoghi, edifici o storie realmente accadute nel quartiere (es. gli stabilimenti industriali, il ponte, il borghetto).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Se si usa l'odonomastica, creare una bugia più ingannevole e curiosa, non una banale confusione sul nome di battesimo scritto chiaro sui cartelli («Quirino»).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1067,
+   "token_out": 324,
+   "usd": 0.00202,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Viale Majorana non è Ettore: trappola riuscita, vie di tutti i giorni",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-marconi-2",
+ "avvisi_codice": [
+  "immagine ferma 10.8 s da 37.2 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto per difetto grave: il terzo inferiore dello schermo resta vuoto per il 62% del video.",
+   "Meno 0.5 punti per difetto lieve: la schermata finale della tabella resta ferma per quasi 11 secondi (da 37.2 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riposizionare e ingrandire gli elementi grafici (carte, testi e riquadri) lungo tutto il reel per riempire meglio la parte bassa dello schermo ed evitare ampi spazi vuoti.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 37 s, durante la spiegazione della risposta falsa su Quirino Majorana, inserire immagini di supporto o animare la tabella per non lasciarla statica per quasi 11 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6102,
+   "token_out": 282,
+   "usd": 0.00563,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

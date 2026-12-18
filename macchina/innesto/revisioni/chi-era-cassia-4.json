@@ -1,0 +1,76 @@
+{
+ "id": "chi-era-cassia-4",
+ "rubrica": "chi-era",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-15-cassia/Chi era - Cassia 4 - Via Fausta.mp4",
+ "titolo": "Cassia 4 - Via Fausta",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con la zona (battaglia di Ponte Milvio/Saxa Rubra e toponimo Labaro) è presente e sensato.",
+   "La narrazione si disperde: parte dalla figura di Fausta ma si sposta sull'etimologia del quartiere Labaro, indebolendo la rubrica 'Chi era?'.",
+   "Manca il tragico e clamoroso finale di Fausta (la damnatio memoriae e l'esecuzione ordinata da Costantino), che sarebbe stata la vera sorpresa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Centrare il reel su Fausta: raccontare la sua fine drammatica (fatta uccidere da Costantino nel bagno caldo) invece di deviare sull'etimologia del labaro.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda finale chiedendo agli abitanti se conoscevano la tragica storia familiare legata alle origini del nome della loro via.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La fine di Fausta viene liquidata con 'Muore nel 326': in realtà venne giustiziata/fatta morire per ordine dello stesso marito Costantino, episodio centrale della sua vita."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1073,
+   "token_out": 366,
+   "usd": 0.00218,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (grave): la regola dei nomi richiede che all'inizio si dica e scriva «quartiere Cassia», mentre a 00:00 compare e si dice solo «A Labaro» senza menzionare il quartiere Cassia.",
+   "Meno 0.5 punti (lieve): presenza di schermate con solo testo e sfondo grafico vuoto (es. date 310 e 312 a 00:23 e 00:33) che spezzano il ritmo visivo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 inserire «quartiere Cassia» nella prima scritta e nella prima frase pronunciata dalla voce anziché solo «Labaro», rispettando la regola del canale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:23 e 00:33 sostituire i cartelli con i soli numeri dell'anno su sfondo blu con immagini pertinenti o dettagli storici a tutto schermo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6625,
+   "token_out": 341,
+   "usd": 0.00625,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La fine di Fausta viene liquidata con 'Muore nel 326': in realtà venne giustiziata/fatta morire per ordine dello stesso marito Costantino, episodio centrale della sua vita."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: La fine di Fausta viene liquidata con 'Muore nel 326': in realtà venne giustiziata/fatta morire per ordine dello stesso marito Costantino, episodio centrale della sua vita."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:52"
+}

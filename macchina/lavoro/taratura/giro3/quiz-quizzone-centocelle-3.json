@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il parco di Villa Gordiani è reale e noto a chi vive in zona, ma la domanda sulla durata del regno imperiale è nozionismo storico puro.",
+   "Manca un aneddoto davvero sorprendente legato alla vita o alle tracce attuali del parco.",
+   "Il raddoppio sul numero di colonne del portico è un'altra nozione mnemonica poco coinvolgente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spostare la domanda o la spiegazione su un elemento visibile e concreto del parco dei Gordiani (ad esempio la forma peculiare del Tor de' Schiavi o cosa ci facevano nel Medioevo), invece che sulla cronologia imperiale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere il refuso 'finisce specia subito' nel testo parlato per rendere la spiegazione più chiara e fluida.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1236,
+   "token_out": 287,
+   "usd": 0.002,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.5,
+  "g": "Medio",
+  "m": "Chiedere di Villa Gordiani oggi; cambiare la foto d'apertura",
+  "p": "Venti giorni di regno: storia antica più che quartiere",
+  "r": 6.0,
+  "n": "Apre di nuovo sulla chiesa di San Felice come la puntata 2"
+ },
+ "id": "quiz-quizzone-centocelle-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per la domanda che compare troppo tardi (a 16 s invece che entro 12 s).",
+   "Togli 1 punto per il terzo basso dello schermo vuoto per il 62% del video (difetto grave).",
+   "Aggiungi 0,5 punti per l'ottima grafica a tema show televisivo d'epoca con la ruota delle categorie ben animata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare la sigla e lo stacco della ruota tra 0:06 e 0:15 in modo da far partire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riorganizzare il layout dei testi e delle risposte per riempire meglio la parte inferiore dello schermo ed evitare che resti vuota.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5994,
+   "token_out": 290,
+   "usd": 0.00558,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

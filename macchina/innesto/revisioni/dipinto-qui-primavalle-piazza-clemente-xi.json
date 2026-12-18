@@ -1,0 +1,56 @@
+{
+ "id": "dipinto-qui-primavalle-piazza-clemente-xi",
+ "rubrica": "dipinto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-primavalle-piazza-clemente-xi.mp4",
+ "titolo": "dipinto qui primavalle piazza clemente xi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Piazza Clemente XI è il cuore pulsante e immediatamente riconoscibile di Primavalle",
+   "Manca del tutto l'indicazione del pittore e dei dati del quadro, non permettendo di valutare l'abbinamento artistico",
+   "Senza testo né voce la ricompensa per chi guarda rischia di essere minima oltre al gioco visivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a video il cartellino finale chiaro con luogo, pittore a cui è ispirato lo stile e un dettaglio curioso sulla piazza",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 850,
+   "token_out": 211,
+   "usd": 0.00143,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Punto di partenza 8: rispetta perfettamente la struttura della rubrica, i tempi e i criteri visivi.",
+   "Composizione progressiva del quadro ben visibile ed efficace, con transizione finale alla foto reale coerente.",
+   "Nessun difetto grave o lieve riscontrato: cartellini leggibili, musica adeguata e invito finale presente."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 147,
+   "usd": 0.00282,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:31"
+}

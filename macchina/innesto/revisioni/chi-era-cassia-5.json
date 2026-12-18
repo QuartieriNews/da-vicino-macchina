@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-cassia-5",
+ "rubrica": "chi-era",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-15-cassia/Chi era - Cassia 5 - Via Veientana.mp4",
+ "titolo": "Cassia 5 - Via Veientana",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La caduta di Veio tramite la galleria sotterranea di Camillo è un episodio celebre della storia romana, ma poco sorprendente.",
+   "Il legame con la via locale (Via Veientana a Grottarossa) c'è, ma il racconto si sposta subito sulla storia generale di Veio e dell'Aventino.",
+   "La domanda finale sulle scorciatoie è un po' slegata dal racconto storico della presa della città."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare meglio che la Via Veientana ricalca proprio l'antico tracciato che collegava Roma alla città etrusca di Veio passando per il territorio di Grottarossa.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Riformulare la domanda finale per connettere la 'scorciatoia/tunnel sotterraneo' di Furio Camillo con la vita quotidiana sulla via.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1038,
+   "token_out": 308,
+   "usd": 0.00193,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto per difetto grave: nei primi 2 secondi la scritta dice solo 'Grottarossa' e la voce dice 'A Grottarossa', violando la regola specifica che impone di iniziare con 'quartiere Cassia'.",
+   "Ottimo ritmo narrativo, buone immagini storiche pertinenti e chiusura corretta con domanda sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta da 'GROTTAROSSA' a 'QUARTIERE CASSIA' (o aggiungere la dicitura corretta) e far dire alla voce 'Nel quartiere Cassia, a Grottarossa...'",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6625,
+   "token_out": 249,
+   "usd": 0.0059,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:52"
+}

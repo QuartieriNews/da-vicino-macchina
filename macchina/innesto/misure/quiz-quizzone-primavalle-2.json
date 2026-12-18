@@ -1,0 +1,151 @@
+{
+ "durata_s": 58.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "prima valle 1838 una domanda per chi passa davvia mezzo fanti ed ecqua voi il quizone di prima valle gira la ruota tema di oggi parole nel 1838 Giuseppe mezzo fanti diventa cardinale non è mai uscito dall'Italia ma parla decine di lingue Lord Byron lo chiamava in un modo quale un mostro delle lingue il rede i poli blotti o una babile vivente cinque secondi il mostro delle lingue era figlio di infale nama di bologna in parolo svedese il teresco parlando con dei Gisuiti Nesilio raddoppi quante lingue parlava quasi alla perfezione rispondini i commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.0,
+    "t": "prima valle 1838 una domanda per chi passa davvia mezzo fanti ed ecqua voi il"
+   },
+   {
+    "da": 8.0,
+    "a": 18.7,
+    "t": "quizone di prima valle gira la ruota tema di oggi parole nel 1838 Giuseppe"
+   },
+   {
+    "da": 18.7,
+    "a": 24.3,
+    "t": "mezzo fanti diventa cardinale non è mai uscito dall'Italia ma parla decine di"
+   },
+   {
+    "da": 24.3,
+    "a": 29.7,
+    "t": "lingue Lord Byron lo chiamava in un modo quale un mostro delle lingue il"
+   },
+   {
+    "da": 29.7,
+    "a": 41.0,
+    "t": "rede i poli blotti o una babile vivente cinque secondi il mostro delle lingue"
+   },
+   {
+    "da": 41.0,
+    "a": 46.1,
+    "t": "era figlio di infale nama di bologna in parolo svedese il teresco parlando"
+   },
+   {
+    "da": 46.1,
+    "a": 51.4,
+    "t": "con dei Gisuiti Nesilio raddoppi quante lingue parlava quasi alla"
+   },
+   {
+    "da": 51.4,
+    "a": 55.3,
+    "t": "perfezione rispondini i commenti"
+   }
+  ],
+  "fine_voce_s": 55.3,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 6.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    37.0,
+    31.100000381469727,
+    4.5
+   ],
+   [
+    43.70000076293945,
+    43.20000076293945,
+    6.400000095367432
+   ],
+   [
+    6.800000190734863,
+    31.0,
+    3.0999999046325684
+   ],
+   [
+    11.100000381469727,
+    19.100000381469727,
+    1.2000000476837158
+   ],
+   [
+    32.20000076293945,
+    10.600000381469727,
+    1.0
+   ],
+   [
+    32.900001525878906,
+    10.699999809265137,
+    1.2999999523162842
+   ],
+   [
+    32.70000076293945,
+    10.5,
+    1.100000023841858
+   ],
+   [
+    32.70000076293945,
+    10.600000381469727,
+    1.100000023841858
+   ],
+   [
+    32.599998474121094,
+    24.299999237060547,
+    1.0
+   ],
+   [
+    32.400001525878906,
+    31.299999237060547,
+    7.0
+   ],
+   [
+    32.099998474121094,
+    31.399999618530273,
+    4.800000190734863
+   ],
+   [
+    15.600000381469727,
+    30.200000762939453,
+    9.199999809265137
+   ],
+   [
+    16.100000381469727,
+    30.600000381469727,
+    7.300000190734863
+   ],
+   [
+    27.200000762939453,
+    12.800000190734863,
+    9.899999618530273
+   ],
+   [
+    28.5,
+    30.100000381469727,
+    18.899999618530273
+   ],
+   [
+    12.800000190734863,
+    18.0,
+    10.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-primavalle-2"
+}

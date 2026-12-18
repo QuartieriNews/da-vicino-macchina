@@ -1,0 +1,158 @@
+{
+ "durata_s": 57.63,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.5,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Pietra Lata, dalle parti di Largo Bel Tra melli, qui i genitori hanno una pelleteria e qui cresciamo portiere, Fernando Orsi. Si formano le giovani di Roma, poi gioca nel parma. Nel 1982 lo compra la Lazio, in serie B, per sostituire felice pulici, diventa subito titolare e affine stagione la Lazio torna in serie A. Nel 1984 entra al posto dell'infortunato cacciatori e si riprende la maglia, mentre la squadra risale dalla zona retrocessione. Dopo quattro stagioni a Darezzo torna all'A Lazio, fino al ritiro, nel 1998. Poi la panchina, vice di Roberto Mancini all'A Lazio e all'inter, e nel 2007 salva il liveorno in serie A. Dal 2020, commenta le partite su Skyle. Dall'arco Bel Tra melli, alla porta di Lazio.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.2,
+    "t": "Pietra Lata, dalle parti di Largo Bel Tra melli, qui i genitori hanno una pelleteria e qui cresciamo"
+   },
+   {
+    "da": 7.2,
+    "a": 12.8,
+    "t": "portiere, Fernando Orsi. Si formano le giovani di Roma, poi gioca nel parma."
+   },
+   {
+    "da": 12.8,
+    "a": 21.0,
+    "t": "Nel 1982 lo compra la Lazio, in serie B, per sostituire felice pulici, diventa subito titolare"
+   },
+   {
+    "da": 21.0,
+    "a": 27.8,
+    "t": "e affine stagione la Lazio torna in serie A. Nel 1984 entra al posto dell'infortunato"
+   },
+   {
+    "da": 27.8,
+    "a": 32.5,
+    "t": "cacciatori e si riprende la maglia, mentre la squadra risale dalla zona retrocessione."
+   },
+   {
+    "da": 32.5,
+    "a": 38.9,
+    "t": "Dopo quattro stagioni a Darezzo torna all'A Lazio, fino al ritiro, nel 1998."
+   },
+   {
+    "da": 38.9,
+    "a": 45.4,
+    "t": "Poi la panchina, vice di Roberto Mancini all'A Lazio e all'inter, e nel 2007 salva il"
+   },
+   {
+    "da": 45.4,
+    "a": 52.5,
+    "t": "liveorno in serie A. Dal 2020, commenta le partite su Skyle. Dall'arco Bel Tra melli, alla porta"
+   },
+   {
+    "da": 52.5,
+    "a": 53.1,
+    "t": "di Lazio."
+   }
+  ],
+  "fine_voce_s": 53.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    11.399999618530273,
+    25.0,
+    9.699999809265137
+   ],
+   [
+    13.199999809265137,
+    24.399999618530273,
+    12.600000381469727
+   ],
+   [
+    33.0,
+    25.799999237060547,
+    25.5
+   ],
+   [
+    5.0,
+    27.600000381469727,
+    11.899999618530273
+   ],
+   [
+    10.800000190734863,
+    19.100000381469727,
+    24.299999237060547
+   ],
+   [
+    12.699999809265137,
+    19.200000762939453,
+    21.600000381469727
+   ],
+   [
+    4.900000095367432,
+    18.399999618530273,
+    9.0
+   ],
+   [
+    5.0,
+    8.699999809265137,
+    11.100000381469727
+   ],
+   [
+    5.099999904632568,
+    18.5,
+    11.399999618530273
+   ],
+   [
+    4.800000190734863,
+    15.100000381469727,
+    8.899999618530273
+   ],
+   [
+    5.300000190734863,
+    30.0,
+    6.699999809265137
+   ],
+   [
+    6.099999904632568,
+    31.5,
+    34.099998474121094
+   ],
+   [
+    4.699999809265137,
+    19.5,
+    8.699999809265137
+   ],
+   [
+    5.0,
+    20.799999237060547,
+    6.199999809265137
+   ],
+   [
+    12.800000190734863,
+    12.600000381469727,
+    18.5
+   ],
+   [
+    7.900000095367432,
+    24.600000381469727,
+    8.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-pietralata-fernando-orsi"
+}

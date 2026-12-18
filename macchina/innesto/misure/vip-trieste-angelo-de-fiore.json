@@ -1,0 +1,171 @@
+{
+ "durata_s": 51.27,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -2.1,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Qui è vissuto Angelo de Fiore, biaclitum 96 quartiere Trieste, la target del 2018. Defiore Calabrese è vice quest'ore e dirige l'officio straniari della questura di Roma. Durante l'occupazione tedesca, finge di collaborare, ma con i timbre del suo officio con Bali da documenti falsi, carte a nonarie, permesse di sogliurri. Fa uscire Brad alle prigioni come fossero ricercati comuni, poi libera. Dopo vi erasella al quest'ore gli chiede nomini di Abreia e per la rapresaglia. L'uo risponde di non averne. L'archivio dice è indisordine, per colpa sua. Prima dell'arrivo degli alleati distruggere pratiche dei perseguitati. Salva centinaia di persone. Morre nel febbraio 1969. Vocchimi si dupo. Israel lo riconosce giusto tra le nazioni.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Qui è vissuto Angelo de Fiore, biaclitum 96 quartiere Trieste, la target del 2018."
+   },
+   {
+    "da": 7.0,
+    "a": 13.0,
+    "t": "Defiore Calabrese è vice quest'ore e dirige l'officio straniari della questura di Roma."
+   },
+   {
+    "da": 13.0,
+    "a": 17.9,
+    "t": "Durante l'occupazione tedesca, finge di collaborare, ma con i timbre del suo"
+   },
+   {
+    "da": 17.9,
+    "a": 22.0,
+    "t": "officio con Bali da documenti falsi, carte a nonarie, permesse di sogliurri."
+   },
+   {
+    "da": 22.0,
+    "a": 27.0,
+    "t": "Fa uscire Brad alle prigioni come fossero ricercati comuni, poi libera."
+   },
+   {
+    "da": 28.0,
+    "a": 31.0,
+    "t": "Dopo vi erasella al quest'ore gli chiede nomini di Abreia e per la rapresaglia."
+   },
+   {
+    "da": 31.0,
+    "a": 33.0,
+    "t": "L'uo risponde di non averne."
+   },
+   {
+    "da": 33.0,
+    "a": 36.0,
+    "t": "L'archivio dice è indisordine, per colpa sua."
+   },
+   {
+    "da": 36.0,
+    "a": 40.0,
+    "t": "Prima dell'arrivo degli alleati distruggere pratiche dei perseguitati."
+   },
+   {
+    "da": 40.0,
+    "a": 42.0,
+    "t": "Salva centinaia di persone."
+   },
+   {
+    "da": 42.0,
+    "a": 45.0,
+    "t": "Morre nel febbraio 1969."
+   },
+   {
+    "da": 45.0,
+    "a": 49.0,
+    "t": "Vocchimi si dupo. Israel lo riconosce giusto tra le nazioni."
+   }
+  ],
+  "fine_voce_s": 49.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    11.300000190734863,
+    10.5,
+    7.099999904632568
+   ],
+   [
+    39.099998474121094,
+    33.20000076293945,
+    41.400001525878906
+   ],
+   [
+    25.299999237060547,
+    32.20000076293945,
+    29.299999237060547
+   ],
+   [
+    34.79999923706055,
+    30.299999237060547,
+    36.0
+   ],
+   [
+    5.300000190734863,
+    9.5,
+    11.699999809265137
+   ],
+   [
+    5.199999809265137,
+    17.899999618530273,
+    11.5
+   ],
+   [
+    5.5,
+    25.799999237060547,
+    10.899999618530273
+   ],
+   [
+    5.300000190734863,
+    13.5,
+    11.600000381469727
+   ],
+   [
+    5.199999809265137,
+    21.100000381469727,
+    3.799999952316284
+   ],
+   [
+    10.199999809265137,
+    30.299999237060547,
+    6.5
+   ],
+   [
+    5.900000095367432,
+    12.399999618530273,
+    8.300000190734863
+   ],
+   [
+    6.0,
+    4.400000095367432,
+    13.300000190734863
+   ],
+   [
+    7.699999809265137,
+    21.100000381469727,
+    9.800000190734863
+   ],
+   [
+    7.199999809265137,
+    10.899999618530273,
+    13.5
+   ],
+   [
+    7.400000095367432,
+    23.0,
+    14.5
+   ],
+   [
+    7.400000095367432,
+    28.600000381469727,
+    7.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "vip-trieste-angelo-de-fiore"
+}

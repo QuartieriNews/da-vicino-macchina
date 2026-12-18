@@ -1,0 +1,143 @@
+{
+ "durata_s": 52.65,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose sotto Ré Angela. 2 sono vere, 1 è una bugia. 1. La via prenestina prende il nome da preneste, l'anticonomidi tipoli. 2. Torbe la monaca, non prende il nome da una suora. La torre era di un certo Pietro monaca. 3. A torre maura, qui vicino, le strade portano unomidi uccelli. Quale falscia? 4 secondi. Falsso, preneste e palestrina. E all'inizio la strada si chiamava via gabbina, portava la città di gabbie. 2. Vero, 3. Vero. Ci sei cascato? Scrivi 1, 2 o 3. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.9,
+    "t": "3 cose sotto Ré Angela. 2 sono vere, 1 è una bugia. 1. La via prenestina prende il nome da"
+   },
+   {
+    "da": 8.9,
+    "a": 16.5,
+    "t": "preneste, l'anticonomidi tipoli. 2. Torbe la monaca, non prende il nome da una suora. La torre"
+   },
+   {
+    "da": 16.5,
+    "a": 23.9,
+    "t": "era di un certo Pietro monaca. 3. A torre maura, qui vicino, le strade portano unomidi uccelli."
+   },
+   {
+    "da": 23.9,
+    "a": 37.3,
+    "t": "Quale falscia? 4 secondi. Falsso, preneste e palestrina. E all'inizio la strada si chiamava via"
+   },
+   {
+    "da": 37.3,
+    "a": 47.8,
+    "t": "gabbina, portava la città di gabbie. 2. Vero, 3. Vero. Ci sei cascato? Scrivi 1, 2 o 3. Quali"
+   },
+   {
+    "da": 47.8,
+    "a": 48.6,
+    "t": "ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 48.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.4,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.399999618530273,
+    15.5,
+    1.100000023841858
+   ],
+   [
+    15.399999618530273,
+    19.100000381469727,
+    1.100000023841858
+   ],
+   [
+    23.600000381469727,
+    33.5,
+    6.300000190734863
+   ],
+   [
+    23.200000762939453,
+    33.5,
+    6.300000190734863
+   ],
+   [
+    17.100000381469727,
+    31.200000762939453,
+    6.300000190734863
+   ],
+   [
+    17.5,
+    31.5,
+    6.300000190734863
+   ],
+   [
+    12.0,
+    23.899999618530273,
+    6.599999904632568
+   ],
+   [
+    17.100000381469727,
+    9.699999809265137,
+    1.100000023841858
+   ],
+   [
+    17.399999618530273,
+    28.899999618530273,
+    3.0999999046325684
+   ],
+   [
+    12.600000381469727,
+    28.799999237060547,
+    1.100000023841858
+   ],
+   [
+    22.100000381469727,
+    28.700000762939453,
+    1.100000023841858
+   ],
+   [
+    22.100000381469727,
+    28.700000762939453,
+    1.100000023841858
+   ],
+   [
+    22.100000381469727,
+    33.70000076293945,
+    1.100000023841858
+   ],
+   [
+    9.0,
+    0.800000011920929,
+    1.100000023841858
+   ],
+   [
+    9.300000190734863,
+    11.699999809265137,
+    1.100000023841858
+   ],
+   [
+    13.399999618530273,
+    16.899999618530273,
+    9.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-torre-angela-2"
+}

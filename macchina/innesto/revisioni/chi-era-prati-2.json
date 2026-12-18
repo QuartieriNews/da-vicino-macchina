@@ -1,0 +1,62 @@
+{
+ "id": "chi-era-prati-2",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/rifatti/chi-era-prati-2/chi-era-prati-2.mp4",
+ "titolo": "Prati 2 - Via Pietro della Valle",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "L'aneddoto del viaggio di cinque anni con il corpo mummificato della moglie è potente, macabro e memorabile.",
+   "Il legame con Prati è puramente toponomastico: Pietro Della Valle visse nel Seicento e non ha un legame storico vissuto con il rione.",
+   "La domanda finale è generica e non stimola una conversazione legata al luogo o al quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda finale più agganciata alla strada o all'episodio assurdo (es. 'Ci passi mai vicino a piazza Cavour? Sapevi che dietro quella targa c'era questa storia d'amore da brividi?')",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Mostrare nei primi secondi un'inquadratura reale o la mappa della via tra piazza Cavour e il Tevere per ancorare subito visivamente il fatto a Prati.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1210,
+   "token_out": 317,
+   "usd": 0.0021,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave né lieve rilevato",
+   "Formula rispettata: apertura corretta con 'quartiere Prati', targa e mappa chiare, chiusura con domanda",
+   "Ottimo ritmo narrativo e pertinenza delle immagini d'archivio"
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6170,
+   "token_out": 132,
+   "usd": 0.00512,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-27 22:27",
+ "rifatto": "27 novembre: voce nuova (apertura «quartiere», fatti corretti, domanda finale nuova)"
+}

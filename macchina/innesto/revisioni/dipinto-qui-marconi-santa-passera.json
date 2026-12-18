@@ -1,0 +1,60 @@
+{
+ "id": "dipinto-qui-marconi-santa-passera",
+ "rubrica": "dipinto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/11-Marconi/dipinto-qui-marconi-santa-passera.mp4",
+ "titolo": "dipinto qui marconi santa passera",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Santa Passera è uno dei luoghi storici più iconici, antichi e riconoscibili della zona Marconi/Portuense",
+   "Mancano testo e voce con dettagli o aneddoti locali sul luogo per dare una vera ricompensa a chi indovina",
+   "Il pittore associato non è esplicitato nei testi forniti, rendendo difficile valutare la riuscita dell'accostamento artistico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o con voce fuori campo il nome del pittore, lo stile e una breve curiosità storica sulla chiesa di Santa Passera",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 838,
+   "token_out": 223,
+   "usd": 0.00146,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliere 1 punto (difetto grave): nei primi 2 secondi la targhetta in alto riporta solo «Marconi» invece di «quartiere Marconi» come prescritto dalla regola dei nomi.",
+   "Il disegno e l'effetto a sanguigna leonardesca si compongono in modo fluido ed elegante.",
+   "Ottimo confronto finale con la foto reale e cartellino museo chiaro e leggibile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la targhetta in alto da «Marconi» a «quartiere Marconi» per rispettare la regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3115,
+   "token_out": 231,
+   "usd": 0.0032,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:25"
+}

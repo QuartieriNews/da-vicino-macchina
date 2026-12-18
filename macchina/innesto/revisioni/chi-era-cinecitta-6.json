@@ -1,0 +1,79 @@
+{
+ "id": "chi-era-cinecitta-6",
+ "rubrica": "chi-era",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-07-cinecitta/Chi era - Cinecittà 6 - Via Quintilio Varo.mp4",
+ "titolo": "Cinecittà 6 - Via Quintilio Varo",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Cinecittà è solo il nome della targa, senza alcun nesso storico o aneddoto locale reale sul quartiere.",
+   "La storia della disfatta di Teutoburgo e della frase di Augusto è nozione storica generale notissima a tutti i romani.",
+   "La domanda finale è generica ed esistenziale, non riguarda il quartiere né la via."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare perché a Cinecittà/Don Bosco le strade sono intitolate a consoli e condottieri romani (l'odonomastica della zona degli anni '30/'50), per dare un vero legame con il territorio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la domanda finale con una che chiami in causa chi vive o passa per via Quintilio Varo o per le vie limitrofe.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "La battaglia di Teutoburgo è avvenuta nel 9 d.C., mentre nel testo si parla del 7 ('Nel 7 de nuove', probabilmente un pasticcio tra 7 e 9 d.C.)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1054,
+   "token_out": 353,
+   "usd": 0.00211,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 difetto grave: nei primi 2 secondi non è stata rispettata la regola dei nomi («quartiere Cinecittà»), comparendo e dicendo solo «Cinecittà».",
+   "Narrazione e montaggio visivo molto chiari, ma la domanda finale non è focalizzata sul luogo del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in «QUARTIERE CINECITTÀ» e la prima battuta audio in «Nel quartiere Cinecittà c'è la via di un generale...»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:55 modificare la domanda finale per collegarla esplicitamente al luogo e alla via del quartiere",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6628,
+   "token_out": 281,
+   "usd": 0.00602,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Cinecittà c'è la via di un generale che fece perdere a Roma tra i legioni e vi…»): va detto «quartiere Cinecittà»",
+  "fatto da verificare: La battaglia di Teutoburgo è avvenuta nel 9 d.C., mentre nel testo si parla del 7 ('Nel 7 de nuove', probabilmente un pasticcio tra 7 e 9 d.C.)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («A Cinecittà c'è la via di un generale che fece perdere a Roma tra i legioni e vi…»): va detto «quartiere Cinecittà»",
+  "fatto da verificare: La battaglia di Teutoburgo è avvenuta nel 9 d.C., mentre nel testo si parla del 7 ('Nel 7 de nuove', probabilmente un pasticcio tra 7 e 9 d.C.)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:55"
+}

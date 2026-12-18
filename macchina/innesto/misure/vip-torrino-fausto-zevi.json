@@ -1,0 +1,151 @@
+{
+ "durata_s": 50.07,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -2.6,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "anni 70, si radoppia la via puntina. Vicino a Castalde Decima, il lavore riportano alla luce tombe di quasi 3000 anni fa. Nel 1971, a dirigere lo scavo, c'è un giù vanercheologo, Fausto Zevi, nato nel 1938. Un pochi anni emergono circa 300 tombe, ci sono guerriari se polti con scudi di bronzo, tripo di ornamenti d'oro, e uno dei piccoli centri dell'azio di 3000 anni fa. Forse è Politorium, una delle città che secondo la tradizione il reancho marcio di struse. Zevi sarà poi soprintendente a Ostia, Napoli, Pompeii e Roma e academico dei lincei. E due di quelle tombe oggi si possono vedere nel museo della tenuta presidenziale di Castal Porziano.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 6.9,
+    "t": "anni 70, si radoppia la via puntina. Vicino a Castalde Decima, il lavore riportano alla"
+   },
+   {
+    "da": 6.9,
+    "a": 14.1,
+    "t": "luce tombe di quasi 3000 anni fa. Nel 1971, a dirigere lo scavo, c'è un giù vanercheologo,"
+   },
+   {
+    "da": 14.1,
+    "a": 21.8,
+    "t": "Fausto Zevi, nato nel 1938. Un pochi anni emergono circa 300 tombe, ci sono guerriari"
+   },
+   {
+    "da": 21.8,
+    "a": 27.6,
+    "t": "se polti con scudi di bronzo, tripo di ornamenti d'oro, e uno dei piccoli centri dell'azio"
+   },
+   {
+    "da": 27.6,
+    "a": 34.0,
+    "t": "di 3000 anni fa. Forse è Politorium, una delle città che secondo la tradizione il reancho"
+   },
+   {
+    "da": 34.0,
+    "a": 40.9,
+    "t": "marcio di struse. Zevi sarà poi soprintendente a Ostia, Napoli, Pompeii e Roma e academico dei"
+   },
+   {
+    "da": 40.9,
+    "a": 46.1,
+    "t": "lincei. E due di quelle tombe oggi si possono vedere nel museo della tenuta presidenziale"
+   },
+   {
+    "da": 46.1,
+    "a": 47.1,
+    "t": "di Castal Porziano."
+   }
+  ],
+  "fine_voce_s": 47.1,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.5,
+    22.0,
+    10.300000190734863
+   ],
+   [
+    20.700000762939453,
+    13.300000190734863,
+    10.300000190734863
+   ],
+   [
+    5.0,
+    14.0,
+    8.800000190734863
+   ],
+   [
+    21.600000381469727,
+    17.600000381469727,
+    22.399999618530273
+   ],
+   [
+    26.399999618530273,
+    16.899999618530273,
+    24.399999618530273
+   ],
+   [
+    28.5,
+    19.5,
+    17.299999237060547
+   ],
+   [
+    5.300000190734863,
+    18.399999618530273,
+    11.100000381469727
+   ],
+   [
+    9.699999809265137,
+    12.699999809265137,
+    12.800000190734863
+   ],
+   [
+    9.699999809265137,
+    21.899999618530273,
+    15.300000190734863
+   ],
+   [
+    4.599999904632568,
+    3.4000000953674316,
+    7.900000095367432
+   ],
+   [
+    5.0,
+    13.800000190734863,
+    8.0
+   ],
+   [
+    4.5,
+    18.600000381469727,
+    9.0
+   ],
+   [
+    12.600000381469727,
+    19.200000762939453,
+    13.600000381469727
+   ],
+   [
+    10.899999618530273,
+    12.199999809265137,
+    9.800000190734863
+   ],
+   [
+    9.0,
+    9.100000381469727,
+    8.399999618530273
+   ],
+   [
+    7.699999809265137,
+    22.799999237060547,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-torrino-fausto-zevi"
+}

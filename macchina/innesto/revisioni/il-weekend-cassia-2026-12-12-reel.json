@@ -1,0 +1,54 @@
+{
+ "id": "il-weekend-cassia-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "cassia",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/cassia/reel.mp4",
+ "titolo": "Il weekend nel quartiere Cassia: 12-13 dicembre",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Eventi pienamente nel territorio coperto (Prima Porta/Labaro per via Inverigo, e Cassia per il Ciak)",
+   "Ottima la proposta comunitaria con gli abitanti del quartiere a Prima Porta",
+   "La voce dimentica l'orario del sabato sera per il giallo al Teatro Ciak"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare a voce l'orario del sabato sera (ore 21) per lo spettacolo al Teatro Ciak, altrimenti manca l'ora per i grandi",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1185,
+   "token_out": 205,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve rilevato.",
+   "Regola del nome rispettata subito con «quartiere Cassia» e date ben chiare nei primi 2 secondi.",
+   "Formattazione, leggibilità, ritmo e struttura delle schede evento perfettamente aderenti alle linee guida."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3831,
+   "token_out": 136,
+   "usd": 0.00338,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 18:48"
+}

@@ -1,0 +1,156 @@
+{
+ "durata_s": 44.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Prati di Castello, un pomeriggio da Gosto, le case sono nuove, vuote, arriva un carro fonebre e si ferma davanti a un portone. Il coquiere, scala brino, assonno, si cala la tuba sul naso e si adormenta. Dalla drogueria, è cedroghiere, più in là. Scala brino va avanti, si rie adormenta. Somaro, borbotte il droguiere. Lui prima ha fatto il portinaio, il sagrestano, il vetturino e ha litigato con tutti. Arriverà almeno a destinazione. Questa storia è in un libro, novelle per un anno di Luigi Pirandello. Mai sbagliato portone.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 9.3,
+    "t": "Prati di Castello, un pomeriggio da Gosto, le case sono nuove, vuote, arriva un carro fonebre e si ferma davanti a un portone."
+   },
+   {
+    "da": 9.3,
+    "a": 16.3,
+    "t": "Il coquiere, scala brino, assonno, si cala la tuba sul naso e si adormenta."
+   },
+   {
+    "da": 16.3,
+    "a": 20.3,
+    "t": "Dalla drogueria, è cedroghiere, più in là."
+   },
+   {
+    "da": 20.3,
+    "a": 23.3,
+    "t": "Scala brino va avanti, si rie adormenta."
+   },
+   {
+    "da": 23.3,
+    "a": 26.3,
+    "t": "Somaro, borbotte il droguiere."
+   },
+   {
+    "da": 26.3,
+    "a": 32.3,
+    "t": "Lui prima ha fatto il portinaio, il sagrestano, il vetturino e ha litigato con tutti."
+   },
+   {
+    "da": 32.3,
+    "a": 35.3,
+    "t": "Arriverà almeno a destinazione."
+   },
+   {
+    "da": 35.3,
+    "a": 39.3,
+    "t": "Questa storia è in un libro, novelle per un anno di Luigi Pirandello."
+   },
+   {
+    "da": 39.3,
+    "a": 43.5,
+    "t": "Mai sbagliato portone."
+   }
+  ],
+  "fine_voce_s": 43.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.399999618530273,
+    37.099998474121094,
+    8.399999618530273
+   ],
+   [
+    13.800000190734863,
+    39.900001525878906,
+    8.699999809265137
+   ],
+   [
+    30.5,
+    39.79999923706055,
+    19.5
+   ],
+   [
+    17.5,
+    36.900001525878906,
+    19.799999237060547
+   ],
+   [
+    5.800000190734863,
+    23.0,
+    4.099999904632568
+   ],
+   [
+    5.599999904632568,
+    13.699999809265137,
+    3.9000000953674316
+   ],
+   [
+    28.5,
+    43.29999923706055,
+    21.899999618530273
+   ],
+   [
+    27.799999237060547,
+    35.900001525878906,
+    17.399999618530273
+   ],
+   [
+    6.5,
+    16.299999237060547,
+    6.800000190734863
+   ],
+   [
+    16.200000762939453,
+    40.79999923706055,
+    23.399999618530273
+   ],
+   [
+    16.200000762939453,
+    50.70000076293945,
+    24.100000381469727
+   ],
+   [
+    5.800000190734863,
+    18.100000381469727,
+    4.0
+   ],
+   [
+    16.200000762939453,
+    37.099998474121094,
+    23.200000762939453
+   ],
+   [
+    16.700000762939453,
+    39.0,
+    20.899999618530273
+   ],
+   [
+    17.899999618530273,
+    23.700000762939453,
+    9.5
+   ],
+   [
+    17.899999618530273,
+    23.700000762939453,
+    9.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Prati di Castello, un pomeriggio da Gosto, le case sono nuove, vuote, arriva un …»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-prati-04-distrazione"
+}

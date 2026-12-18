@@ -1,0 +1,74 @@
+{
+ "durata_s": 58.87,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -0.0,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 39.1,
+   "durata_s": 8.0
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su Torre Angela. Due sono vere, una è una bugia. 1. Viale Duilio Cambellotti ricorda un'artista che nel 1905 apri scuole per i contadini dell'agro romano. 2. Secondo la leggenda, Romolo e Remo furono allattati dalla lupa a Gabi sulla prenestina. 3. La Borghesiana prende il nome dai Borghese, che diedero i terreni per la stazione del trenino per Fuggi. 4. Quale è falsa? 4 secondi. 5. Vero. 2. Falso. La lupa nel mito li allattò vicino al Pevere. A Gabi, secondo la tradizione, furono mandati da ragazzi a studiare e li impararono a scrivere. 3. Vero. 6. Ci sei cascato? Scrivi 1, 2 o 3. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "3 cose su Torre Angela. Due sono vere, una è una bugia."
+   },
+   {
+    "da": 5.2,
+    "a": 12.7,
+    "t": "1. Viale Duilio Cambellotti ricorda un'artista che nel 1905 apri scuole per i contadini"
+   },
+   {
+    "da": 12.7,
+    "a": 18.4,
+    "t": "dell'agro romano. 2. Secondo la leggenda, Romolo e Remo furono"
+   },
+   {
+    "da": 18.4,
+    "a": 26.1,
+    "t": "allattati dalla lupa a Gabi sulla prenestina. 3. La Borghesiana prende il nome dai Borghese,"
+   },
+   {
+    "da": 26.1,
+    "a": 28.6,
+    "t": "che diedero i terreni per la stazione del trenino per Fuggi."
+   },
+   {
+    "da": 28.6,
+    "a": 38.8,
+    "t": "4. Quale è falsa? 4 secondi. 5. Vero. 2. Falso."
+   },
+   {
+    "da": 38.8,
+    "a": 44.7,
+    "t": "La lupa nel mito li allattò vicino al Pevere. A Gabi, secondo la tradizione, furono mandati"
+   },
+   {
+    "da": 44.7,
+    "a": 49.2,
+    "t": "da ragazzi a studiare e li impararono a scrivere. 3. Vero."
+   },
+   {
+    "da": 49.2,
+    "a": 54.9,
+    "t": "6. Ci sei cascato? Scrivi 1, 2 o 3. Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 54.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.1,
+ "avvisi": [
+  "picco audio -0.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s",
+  "immagine ferma 8.0 s da 39.1 s: aggiungere movimento o un cambio"
+ ]
+}

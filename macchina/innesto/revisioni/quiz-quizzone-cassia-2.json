@@ -1,0 +1,112 @@
+{
+ "id": "quiz-quizzone-cassia-2",
+ "rubrica": "il-quizzone",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-quizzone-cassia-2.mp4",
+ "titolo": "A Prima Porta, nel nostro Municipio XV, in una villa romana, salta fuori una statua famosissima. Chi raffigura?",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Prima Porta è autentico e fortissimo, ma la statua dell'Augusto di Prima Porta è nozione da manuale scolastico",
+   "La spiegazione finale è telegrafica e confusa (accenna alla villa di Livia senza valorizzarla)",
+   "Manca la domanda di raddoppio prevista dal format del Quizzone"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere la domanda di raddoppio più difficile sullo stesso tema (es. il nome della villa o la celebre stanza sotterranea con gli affreschi del giardino)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire la spiegazione finale citando chiaramente la Villa di Livia e il fatto che la statua fosse originariamente dipinta a colori vivaci",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1311,
+   "token_out": 283,
+   "usd": 0.00204,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La voce e il testo iniziale dicono solo 'Cassia' e non 'quartiere Cassia', violando la regola iniziale.",
+   "La domanda arriva oltre i 12 secondi (circa a 15s).",
+   "Buona impostazione grafica complessiva e ritmo coerente con il format del quiz."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere testo e voce da 'Cassia' a 'quartiere Cassia'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:08 accorciare la sigla e lo spin della ruota per anticipare la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5882,
+   "token_out": 256,
+   "usd": 0.00537,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cassia 1863 una domanda da Veri Romani. E' ecco a voi il cuizone di Cassia! Gira…»): va detto «quartiere Cassia»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cassia 1863 una domanda da Veri Romani. E' ecco a voi il cuizone di Cassia! Gira…»): va detto «quartiere Cassia»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:26",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La statua si chiama letteralmente 'Augusto di Prima Porta': chiedere chi raffigura toglie ogni sfida e sa di quiz scolastico banale.",
+   "La spiegazione finale aggiunge solo dettagli ovvi (è ai Musei Vaticani, è alta 2 metri) invece di svelare aneddoti intriganti sul ritrovamento a Villa di Livia.",
+   "Manca del tutto il raddoppio previsto dal format della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda: non chiedere chi raffigura la statua (si chiama già Augusto di Prima Porta), ma fai una domanda sul ritrovamento, sui colori originali o sul nome della villa di Livia (ad gallinas albas).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi la domanda di raddoppio come richiesto dal format del Quizzone.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi la spiegazione finale citando chiaramente la Villa di Livia e l'aneddoto della gallina bianca con il rametto di alloro.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel testo viene detto 'Il liea era la villa dove fu trovato', probabilmente errore di trascrizione o pronuncia per 'Villa di Livia'."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1214,
+   "token_out": 397,
+   "usd": 0.0024,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

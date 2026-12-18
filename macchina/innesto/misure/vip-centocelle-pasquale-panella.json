@@ -1,0 +1,176 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Le parole degli ultimi album di Battisti le ascritte un maestro di centocelle, qui vive un ragazzo diplomato alle magistrali che fa per pochissimo il maestro elementare, come sua madre. Gli amici lo chiamano lino. È pasquale panella, romano, classe 1950. Cominci a scrivere canzoni per Enzo Carella, con Barbara nel 1979, Carella arriva secondo a Sarremo. In 1983, incontra il luceo Battisti e firma con un'obsseudo. Vanera, uno dei tanti, alcuni anche femminili. Poi, dal 1986, scrive i testi degli ultimi cinque album di Battisti, da Don Giovanni Aegel. Giochi di parole, doppi sensi, frasi mai tentate in una canzone. Dividono il pubblico e la critica. In 2001, riscrive in italiano un notre d'andepari di Riccardo Cocciante. E lui, della musica leggera in generale, si dice disinteressato.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.1,
+    "t": "Le parole degli ultimi album di Battisti le ascritte un maestro di centocelle,"
+   },
+   {
+    "da": 5.1,
+    "a": 9.7,
+    "t": "qui vive un ragazzo diplomato alle magistrali che fa per pochissimo il maestro elementare,"
+   },
+   {
+    "da": 9.7,
+    "a": 10.7,
+    "t": "come sua madre."
+   },
+   {
+    "da": 10.7,
+    "a": 12.7,
+    "t": "Gli amici lo chiamano lino."
+   },
+   {
+    "da": 12.7,
+    "a": 16.7,
+    "t": "È pasquale panella, romano, classe 1950."
+   },
+   {
+    "da": 16.7,
+    "a": 23.7,
+    "t": "Cominci a scrivere canzoni per Enzo Carella, con Barbara nel 1979, Carella arriva secondo a Sarremo."
+   },
+   {
+    "da": 23.7,
+    "a": 28.7,
+    "t": "In 1983, incontra il luceo Battisti e firma con un'obsseudo."
+   },
+   {
+    "da": 28.7,
+    "a": 32.7,
+    "t": "Vanera, uno dei tanti, alcuni anche femminili."
+   },
+   {
+    "da": 32.7,
+    "a": 39.7,
+    "t": "Poi, dal 1986, scrive i testi degli ultimi cinque album di Battisti, da Don Giovanni Aegel."
+   },
+   {
+    "da": 39.7,
+    "a": 43.7,
+    "t": "Giochi di parole, doppi sensi, frasi mai tentate in una canzone."
+   },
+   {
+    "da": 43.7,
+    "a": 45.7,
+    "t": "Dividono il pubblico e la critica."
+   },
+   {
+    "da": 45.7,
+    "a": 50.7,
+    "t": "In 2001, riscrive in italiano un notre d'andepari di Riccardo Cocciante."
+   },
+   {
+    "da": 50.7,
+    "a": 54.7,
+    "t": "E lui, della musica leggera in generale, si dice disinteressato."
+   }
+  ],
+  "fine_voce_s": 54.7,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    38.70000076293945,
+    20.5
+   ],
+   [
+    8.699999809265137,
+    20.200000762939453,
+    24.399999618530273
+   ],
+   [
+    10.5,
+    29.700000762939453,
+    25.799999237060547
+   ],
+   [
+    4.400000095367432,
+    15.5,
+    8.100000381469727
+   ],
+   [
+    30.700000762939453,
+    41.099998474121094,
+    41.79999923706055
+   ],
+   [
+    14.399999618530273,
+    48.5,
+    23.899999618530273
+   ],
+   [
+    14.600000381469727,
+    55.599998474121094,
+    27.600000381469727
+   ],
+   [
+    8.600000381469727,
+    14.5,
+    13.600000381469727
+   ],
+   [
+    15.5,
+    22.600000381469727,
+    17.0
+   ],
+   [
+    8.899999618530273,
+    18.0,
+    20.399999618530273
+   ],
+   [
+    8.800000190734863,
+    15.699999809265137,
+    26.5
+   ],
+   [
+    10.399999618530273,
+    27.5,
+    25.200000762939453
+   ],
+   [
+    10.399999618530273,
+    34.900001525878906,
+    24.700000762939453
+   ],
+   [
+    15.800000190734863,
+    30.100000381469727,
+    28.200000762939453
+   ],
+   [
+    19.799999237060547,
+    33.599998474121094,
+    36.20000076293945
+   ],
+   [
+    6.199999809265137,
+    24.299999237060547,
+    6.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-centocelle-pasquale-panella"
+}

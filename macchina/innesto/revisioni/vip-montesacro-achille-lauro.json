@@ -1,0 +1,81 @@
+{
+ "id": "vip-montesacro-achille-lauro",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/montesacro/vip-montesacro-achille-lauro.mp4",
+ "titolo": "vip montesacro achille lauro",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Conca d'Oro è generico: manca un luogo preciso del quartiere dove ha vissuto o mosso i primi passi.",
+   "La seconda metà del testo diventa un elenco banale della carriera a Sanremo, perdendo l'angolo locale.",
+   "Manca completamente la domanda finale per stimolare i commenti di chi abita in zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli o aneddoti specifici di Conca d'Oro (una piazza, il collettivo Quarto Blocco, lo studio o la via precisa) tagliando l'elenco dei successi di Sanremo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale che inviti chi vive a Conca d'Oro o Montesacro a commentare con ricordi o avvistamenti del cantante.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Dice 'Nel 2026 conduce una serata di Sanremo': data futura palesemente errata o anacronistica."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1100,
+   "token_out": 325,
+   "usd": 0.00204,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca completamente la domanda finale a schermo e a voce per stimolare le risposte (-1 punto grave).",
+   "Sequenza continua di cartelli di solo testo/grafica su sfondo nero da 21 s a 39 s senza immagini reali (-0.5 punti lieve)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 43 s aggiungere una domanda finale rivolta al pubblico sia pronunciata dalla voce sia scritta a schermo prima della chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 21 s e 39 s sostituire i cartelloni neri di testo con foto e filmati di repertorio di Sanremo, brani o contesti legati alla carriera.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 40 s si dice «Nel 2026 conduce una serata di Sanremo», che è una data futura o un refuso per un'edizione passata/futura."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5483,
+   "token_out": 317,
+   "usd": 0.0053,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Dice 'Nel 2026 conduce una serata di Sanremo': data futura palesemente errata o anacronistica."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: Dice 'Nel 2026 conduce una serata di Sanremo': data futura palesemente errata o anacronistica."
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:35"
+}

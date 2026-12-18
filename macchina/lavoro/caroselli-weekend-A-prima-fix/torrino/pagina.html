@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset='utf-8'><style>:root{--bg:#F3ECE0;--ink:#1E1A17;--acc:#D9482B;--line:#E2D6C3;--card:#FFFDF8;--muted:#6E6258}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;font-family:Inter,sans-serif}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--bg);color:var(--ink)}
+.top{position:absolute;left:64px;right:64px;top:52px;display:flex;justify-content:space-between;align-items:center;
+  font:700 26px/1 Inter;letter-spacing:.14em;text-transform:uppercase;z-index:5}
+.top .rub{display:flex;align-items:center;gap:14px}
+.top .dot{width:18px;height:18px;border-radius:50%;background:var(--acc)}
+.top .acc{opacity:.8}
+.bot{position:absolute;left:64px;right:64px;bottom:52px;display:flex;align-items:center;gap:22px;z-index:5}
+.bar{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:4px}
+.n{font:700 24px Inter;letter-spacing:.08em;opacity:.75;min-width:70px;text-align:right}
+.arr{width:64px;height:64px;border-radius:50%;background:var(--acc);display:flex;align-items:center;justify-content:center}
+.arr svg{width:30px;height:30px}
+.body{position:absolute;left:64px;right:64px;top:130px;bottom:140px}
+.credits{position:absolute;left:64px;right:64px;bottom:120px;font:500 19px/1.35 Inter;opacity:.7}
+
+.cov{height:100%;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.cov .kick{font:700 30px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--acc)}
+.cov .date{font:400 270px/0.86 Anton;letter-spacing:-.01em;color:var(--ink)}
+.cov .date small{display:block;font-size:120px;color:var(--acc);margin-top:14px}
+.cov h1{font:800 62px/1.08 Inter;max-width:900px}
+.cov .chips{display:flex;gap:14px;flex-wrap:wrap}
+.chip{display:inline-block;border:3px solid var(--ink);border-radius:999px;padding:10px 24px;font:700 28px Inter}
+.ticket{position:absolute;right:-40px;top:120px;width:300px;height:170px;background:var(--acc);border-radius:22px;transform:rotate(12deg);opacity:.95}
+.ticket:before,.ticket:after{content:"";position:absolute;top:58px;width:54px;height:54px;border-radius:50%;background:var(--bg)}
+.ticket:before{left:-27px}.ticket:after{right:-27px}
+.ev{height:100%;display:flex;flex-direction:column;gap:26px;padding-top:30px}
+.ev .when{display:flex;align-items:stretch;gap:0;align-self:flex-start;border:4px solid var(--ink);border-radius:22px;overflow:hidden}
+.ev .when .d{background:var(--ink);color:var(--bg);padding:18px 26px;font:400 64px/1 Anton;text-transform:uppercase;letter-spacing:.02em}
+.ev .when .h{padding:18px 26px;font:800 44px/1 Inter;display:flex;align-items:center}
+.ev .cat{font:700 26px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.ev h2{font:800 70px/1.05 Inter;letter-spacing:-.01em}
+.ev p{font:500 37px/1.38 Inter;color:#3B332D;max-width:930px}
+.ev .where{margin-top:auto;display:flex;gap:22px;align-items:flex-start;background:var(--card);border-radius:24px;padding:28px 30px;border:2px solid var(--line)}
+.ev .pin{flex:none;width:58px;height:58px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--acc);margin-top:6px}
+.ev .where b{display:block;font:800 36px/1.2 Inter}
+.ev .where span{display:block;font:500 30px/1.3 Inter;color:var(--muted);margin-top:6px}
+.ev .price{position:absolute;right:0;top:30px;background:var(--acc);color:#fff;font:800 34px Inter;padding:14px 26px;border-radius:999px;transform:rotate(4deg)}
+.deco{position:absolute;right:-30px;top:330px;width:520px;height:520px;pointer-events:none}
+.deco .num{position:absolute;right:40px;top:-40px;font:400 520px/1 Anton;color:transparent;-webkit-text-stroke:4px var(--line)}
+.deco .ico{position:absolute;right:120px;top:150px;width:250px;height:250px;color:var(--acc);opacity:.9}
+.deco .ico svg{width:100%;height:100%}
+.ev .where{position:relative;z-index:2}
+.ev p{position:relative;z-index:2;max-width:640px}
+.foto{position:relative;width:100%;height:460px;border-radius:24px;overflow:hidden;border:6px solid #fff;box-shadow:0 16px 36px rgba(30,26,23,.16);
+ transform:rotate(-1deg);background:#222;flex:none;z-index:2}
+.foto .bg{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(22px) brightness(.75)}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto.rit img{object-fit:contain}
+.foto .cr{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 10px;font:600 19px/1.2 Inter;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.ev.cf{gap:18px;padding-top:10px}
+.ev.cf .when .d{font-size:52px;padding:12px 22px}
+.ev.cf .when .h{font-size:34px;padding:12px 22px}
+.ev.cf h2{font-size:56px}
+.ev.cf p{font-size:31px;max-width:900px}
+.ev.cf .where{padding:20px 24px}
+.ev.cf .where b{font-size:31px}.ev.cf .where span{font-size:26px}
+.ev.cf ~ .deco, .deco.cf{display:none}
+.fin{height:100%;display:flex;flex-direction:column;justify-content:center;gap:40px}
+.fin h2{font:400 150px/0.9 Anton;color:var(--acc)}
+.fin p{font:700 46px/1.25 Inter;max-width:900px}
+.fin .src{font:500 27px/1.45 Inter;color:var(--muted);border-top:3px solid var(--line);padding-top:28px}
+</style></head><body><section class="s " id="s0"><div class="top"><div class="rub"><span class="dot"></span>Il weekend</div><div class="acc">Torrino da vicino</div></div><div class="body"><div class="ticket"></div><div class="cov"><div class="kick">Il weekend nel quartiere</div><div class="date">5-6<small>dicembre</small></div><h1>3 cose da fare tra il quartiere Torrino e l&#x27;EUR questo fine settimana</h1><div class="chips"><span class="chip">Sabato e domenica</span><span class="chip">Scorri →</span></div></div></div><div class="bot"><div class="bar"><i style="width:20%"></i></div><div class="n">1/5</div><div class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></section><section class="s " id="s1"><div class="top"><div class="rub"><span class="dot"></span>Il weekend</div><div class="acc">Torrino da vicino</div></div><div class="body"><div class="ev cf"><div class="when"><div class="d">Sab 5 · Dom 6</div><div class="h">orari sul sito</div></div><div class="foto"><div class="bg" style="background-image:url('file:///home/claude/macchina/weekend/img/la-nuvola-eur.jpg')"></div><img src="file:///home/claude/macchina/weekend/img/la-nuvola-eur.jpg"><div class="cr">Foto: Raptchatre, pubblico dominio, Wikimedia Commons</div></div><div class="cat">Libri</div><h2>Più libri più liberi alla Nuvola</h2><p>La fiera degli editori indipendenti compie 25 anni: autori, incontri e una sezione per ragazzi.</p><div class="where"><div class="pin"></div><div><b>La Nuvola</b><span>Viale Asia, EUR</span></div></div></div></div><div class="bot"><div class="bar"><i style="width:40%"></i></div><div class="n">2/5</div><div class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></section><section class="s " id="s2"><div class="top"><div class="rub"><span class="dot"></span>Il weekend</div><div class="acc">Torrino da vicino</div></div><div class="body"><div class="deco"><div class="num">2</div><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div></div><div class="ev"><div class="when"><div class="d">Sab 5</div><div class="h">sera</div></div><div class="cat">Concerto</div><h2>Lucio Corsi al Palazzo dello Sport</h2><p>Il primo tour nei palazzetti per il cantautore di «Volevo essere un duro».</p><div class="where"><div class="pin"></div><div><b>Palazzo dello Sport</b><span>Piazzale dello Sport 1</span></div></div></div></div><div class="bot"><div class="bar"><i style="width:60%"></i></div><div class="n">3/5</div><div class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></section><section class="s " id="s3"><div class="top"><div class="rub"><span class="dot"></span>Il weekend</div><div class="acc">Torrino da vicino</div></div><div class="body"><div class="ev cf"><div class="when"><div class="d">Sab 5 · Dom 6</div><div class="h">tutto il giorno</div></div><div class="foto"><div class="bg" style="background-image:url('file:///home/claude/macchina/weekend/img/natale-eur-municipio-ix.jpg')"></div><img src="file:///home/claude/macchina/weekend/img/natale-eur-municipio-ix.jpg"><div class="cr">Immagine: Municipio IX</div></div><div class="cat">Natale</div><h2>Il villaggio sul lago dell&#x27;EUR</h2><p>Ruota panoramica, Casa di Babbo Natale, presepe monumentale e le luminarie di viale Europa.</p><div class="where"><div class="pin"></div><div><b>Laghetto dell&#x27;EUR</b><span>Tra viale Oceania e viale America</span></div></div></div></div><div class="bot"><div class="bar"><i style="width:80%"></i></div><div class="n">4/5</div><div class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></section><section class="s " id="s4"><div class="top"><div class="rub"><span class="dot"></span>Il weekend</div><div class="acc">Torrino da vicino</div></div><div class="body"><div class="ticket" style="top:auto;bottom:260px;right:-60px;transform:rotate(-10deg)"></div><div class="fin"><h2>Ci vai?</h2><p>Quale scegli? Scrivilo nei commenti.</p><p style="font-weight:500;color:var(--muted)">Salva il post per non perderti niente.</p><div class="src">Fonti: 060608 Turismo Roma, RomaToday. Orari e programmi possono cambiare: controlla prima di andare.</div></div></div><div class="bot"><div class="bar"><i style="width:100%"></i></div><div class="n">5/5</div></div></section></body></html>

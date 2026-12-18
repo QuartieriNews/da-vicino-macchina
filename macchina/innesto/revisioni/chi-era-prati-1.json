@@ -1,0 +1,74 @@
+{
+ "id": "chi-era-prati-1",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-01-prati/Chi era - Prati 1 - Via Cola di Rienzo.mp4",
+ "titolo": "Prati 1 - Via Cola di Rienzo",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Prati e con la via è puramente toponomastico: Cola di Rienzo non ha alcun rapporto storico con il quartiere se non l'intitolazione del 1911.",
+   "L'episodio dei braccialetti d'oro e della fuga è curioso, ma è una sintesi biografica generica di un personaggio medievale famosissimo senza una vera ricompensa locale.",
+   "La domanda finale («che ricordo hai di via Cola di Rienzo») è molto generica e debole."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare il motivo per cui a Prati le vie sono intitolate a personaggi laici e anticlericali come Cola di Rienzo (per contrasto simbolico con il Vaticano), creando un vero legame identitario con il quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la domanda finale più mirata sul contrasto tra la via dello shopping e la fine tragica del personaggio o sulla toponomastica laica di Prati.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La delibera di intitolazione di via Cola di Rienzo risale a fine Ottocento (piano regolatore e prime delibere toponomastiche del rione Prati sono degli anni 1880-1890, non del 1911 che fu invece l'anno dell'istituzione formale del rione)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1041,
+   "token_out": 418,
+   "usd": 0.00235,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): a 00:00 la prima scritta e la prima frase della voce dicono solo «Prati» invece di «quartiere Prati», violando la regola d'apertura dell'account.",
+   "La narrazione e il ritmo visivo funzionano bene con chiusura puntuale e mappa chiara."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta in «QUARTIERE PRATI» e la prima frase della voce in «Nel quartiere Prati...» (o «Al quartiere Prati...»)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6161,
+   "token_out": 229,
+   "usd": 0.00548,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la strada di un uomo tradito dai suoi braccia letti d'oro. È via col…»): va detto «quartiere Prati»",
+  "fatto da verificare: La delibera di intitolazione di via Cola di Rienzo risale a fine Ottocento (piano regolatore e prime delibere toponomastiche del rione Prati sono degli anni 1880-1890, non del 1911 che fu invece l'anno dell'istituzione formale del rione)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la strada di un uomo tradito dai suoi braccia letti d'oro. È via col…»): va detto «quartiere Prati»",
+  "fatto da verificare: La delibera di intitolazione di via Cola di Rienzo risale a fine Ottocento (piano regolatore e prime delibere toponomastiche del rione Prati sono degli anni 1880-1890, non del 1911 che fu invece l'anno dell'istituzione formale del rione)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:07"
+}

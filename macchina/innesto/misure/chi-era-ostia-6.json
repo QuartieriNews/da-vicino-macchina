@@ -1,0 +1,166 @@
+{
+ "durata_s": 56.48,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Ostia c'è il lungomare del primo romano che vince una battaglia in mare. È il lungomare duillo, ma chi era? Gaio duillo è console nel 266 avanti Cristo durante la prima guerra punica, cartagine domine il mare e i romani sanno combattere solo sulla terra ferma. Allora, duillo fa montare su ogni nave un ponte mobile con degli uncini, lo chiamano Corvo. Ammi Lazio, quando le flotte si abbicinano, i corbi si calano sulle navine miiche e le agganciano. I romani passano sui ponti e la battaglia diventa un corpo a corpo come a terra. Cartagine per te. Duillo ottiene il prionfo e nel foro gli dedicano una colonna costruita con i rostri delle navine miiche. La colonna è per tutta, nel 500 ne ritrovano solo la base con l'escrizione. E tu, dal lungomare duillo, quanto è navide di passare?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 5.0,
+    "t": "A Ostia c'è il lungomare del primo romano che vince una battaglia in mare."
+   },
+   {
+    "da": 5.0,
+    "a": 7.8,
+    "t": "È il lungomare duillo, ma chi era?"
+   },
+   {
+    "da": 7.8,
+    "a": 13.6,
+    "t": "Gaio duillo è console nel 266 avanti Cristo durante la prima guerra punica,"
+   },
+   {
+    "da": 13.6,
+    "a": 18.5,
+    "t": "cartagine domine il mare e i romani sanno combattere solo sulla terra ferma."
+   },
+   {
+    "da": 18.5,
+    "a": 25.0,
+    "t": "Allora, duillo fa montare su ogni nave un ponte mobile con degli uncini, lo chiamano Corvo."
+   },
+   {
+    "da": 25.0,
+    "a": 31.1,
+    "t": "Ammi Lazio, quando le flotte si abbicinano, i corbi si calano sulle navine miiche e le agganciano."
+   },
+   {
+    "da": 31.1,
+    "a": 36.1,
+    "t": "I romani passano sui ponti e la battaglia diventa un corpo a corpo come a terra."
+   },
+   {
+    "da": 36.1,
+    "a": 37.8,
+    "t": "Cartagine per te."
+   },
+   {
+    "da": 37.8,
+    "a": 43.9,
+    "t": "Duillo ottiene il prionfo e nel foro gli dedicano una colonna costruita con i rostri delle navine miiche."
+   },
+   {
+    "da": 43.9,
+    "a": 49.4,
+    "t": "La colonna è per tutta, nel 500 ne ritrovano solo la base con l'escrizione."
+   },
+   {
+    "da": 49.4,
+    "a": 53.7,
+    "t": "E tu, dal lungomare duillo, quanto è navide di passare?"
+   }
+  ],
+  "fine_voce_s": 53.7,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.5,
+    16.600000381469727,
+    3.0999999046325684
+   ],
+   [
+    14.0,
+    16.5,
+    1.5
+   ],
+   [
+    18.600000381469727,
+    23.0,
+    5.800000190734863
+   ],
+   [
+    19.200000762939453,
+    23.399999618530273,
+    18.200000762939453
+   ],
+   [
+    19.700000762939453,
+    21.899999618530273,
+    19.0
+   ],
+   [
+    21.399999618530273,
+    24.799999237060547,
+    20.799999237060547
+   ],
+   [
+    21.799999237060547,
+    25.799999237060547,
+    23.600000381469727
+   ],
+   [
+    19.700000762939453,
+    24.100000381469727,
+    20.5
+   ],
+   [
+    22.299999237060547,
+    27.799999237060547,
+    19.0
+   ],
+   [
+    19.700000762939453,
+    23.399999618530273,
+    19.399999618530273
+   ],
+   [
+    20.100000381469727,
+    24.200000762939453,
+    16.899999618530273
+   ],
+   [
+    10.899999618530273,
+    12.600000381469727,
+    13.5
+   ],
+   [
+    8.899999618530273,
+    16.0,
+    10.0
+   ],
+   [
+    9.899999618530273,
+    23.5,
+    15.5
+   ],
+   [
+    10.399999618530273,
+    15.800000190734863,
+    3.299999952316284
+   ],
+   [
+    16.0,
+    25.799999237060547,
+    17.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.19
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-ostia-6"
+}

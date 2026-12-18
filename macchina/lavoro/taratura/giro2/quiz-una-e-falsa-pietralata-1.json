@@ -1,0 +1,51 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti sono tutti strettamente legati alla storia e all'identità di Pietralata.",
+   "La citazione de La Storia di Elsa Morante e l'etimologia sono nozioni piuttosto scolastiche e note a chi abita in zona.",
+   "La spiegazione finale è troppo secca e non aggiunge dettagli curiosi sulle casette da sette lire o sulla Morante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchisci la spiegazione finale: spiega che le casette da sette lire erano baracche di sfollati edificate dal regime o cita il rifugio di Useppe e Ida per rendere la ricompensa più ricca.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1044,
+   "token_out": 225,
+   "usd": 0.00163,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: struttura perfetta e ritmo impeccabile.",
+   "Formato carte chiaro, ben leggibile anche senza audio e con ottima grafica animata.",
+   "Nessun difetto rilevato: tempi giusti, chiusura efficace e quartiere chiaro fin da subito."
+  ],
+  "modifiche": [],
+  "_uso": {
+   "token_in": 5128,
+   "token_out": 108,
+   "usd": 0.00425,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Le casette «da sette lire» e l'origine del nome",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-pietralata-1",
+ "avvisi_codice": []
+}

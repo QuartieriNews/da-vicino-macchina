@@ -1,0 +1,66 @@
+{
+ "id": "quiz-una-e-falsa-cassia-2",
+ "rubrica": "una-e-falsa",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-una-e-falsa-cassia-2.mp4",
+ "titolo": "Il pallone di Napoleone sulla Cassia · Flaminia, da un imperatore · Labaro, dallo stendardo di Costantino",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "La storia del pallone di Napoleone sulla Tomba di Nerone è incredibile, locale ed estremamente sorprendente.",
+   "La leggenda dell'origine del nome Labaro è molto radicata e pertinente alla zona.",
+   "La bugia sull'origine della Flaminia è verosimile per chi non ricorda la distinzione tra consoli repubblicani e imperatori, e la correzione insegna un dettaglio storico preciso."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1185,
+   "token_out": 160,
+   "usd": 0.00149,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (grave): a 00:01 né la prima scritta né la prima frase usano la dicitura obbligatoria «quartiere Cassia», ma solo «Cassia».",
+   "Meno 0.5 punti (lieve): la schermata finale della spiegazione resta ferma per oltre 8 secondi (da 37.4s a 45.6s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 correggere la prima scritta in «Tre cose sul quartiere Cassia» e far pronunciare alla voce «quartiere Cassia».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 37.4 s snellire la spiegazione o aggiungere un elemento visivo dinamico per non lasciare la schermata ferma per oltre 8 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6008,
+   "token_out": 302,
+   "usd": 0.00564,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Tricosi su Cassia, una me la sono inventata. Sì, uno. Nel 1804, un pallone parti…»): va detto «quartiere Cassia»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Tricosi su Cassia, una me la sono inventata. Sì, uno. Nel 1804, un pallone parti…»): va detto «quartiere Cassia»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.2 s da 37.4 s"
+ ],
+ "quando": "2026-11-23 09:39"
+}

@@ -1,0 +1,178 @@
+{
+ "durata_s": 51.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -1.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Un autobus sena vett' a fino alla stazione. È la richiesta di una pettizione nata nel comitato di quartiere di Ottavia. E a guidarla c'è Virginera Gì. Cresciuta San Giovanni, a 26 anni, si era trasferita qui nella Priferia nord di Roma. La bocata specializzata in diritto da autore e nuove tecnologie, racconta di aver fatto volontariato nei canili e di aver creato gruppi di acquisto solidale. Nel 2011 entra nel movimento 5 Stelle. Nel 2013 è consigliere a comunale. Nel giugno 2016 al ballotaggio prende il 67%. È la prima donna sindaca di Roma e la più giovane, a 37 anni. Nel 2021 si ricandida e con il 19% arriva a quarta. Ma la sua prima battaglia politica è restata quella. Un autobus, a Ottavia.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 3.6,
+    "t": "Un autobus sena vett' a fino alla stazione."
+   },
+   {
+    "da": 3.6,
+    "a": 7.1,
+    "t": "È la richiesta di una pettizione nata nel comitato di quartiere di Ottavia."
+   },
+   {
+    "da": 7.1,
+    "a": 9.6,
+    "t": "E a guidarla c'è Virginera Gì."
+   },
+   {
+    "da": 9.6,
+    "a": 14.6,
+    "t": "Cresciuta San Giovanni, a 26 anni, si era trasferita qui nella Priferia nord di Roma."
+   },
+   {
+    "da": 14.6,
+    "a": 20.6,
+    "t": "La bocata specializzata in diritto da autore e nuove tecnologie, racconta di aver fatto volontariato nei canili"
+   },
+   {
+    "da": 20.6,
+    "a": 22.6,
+    "t": "e di aver creato gruppi di acquisto solidale."
+   },
+   {
+    "da": 22.6,
+    "a": 25.6,
+    "t": "Nel 2011 entra nel movimento 5 Stelle."
+   },
+   {
+    "da": 25.6,
+    "a": 28.6,
+    "t": "Nel 2013 è consigliere a comunale."
+   },
+   {
+    "da": 28.6,
+    "a": 33.1,
+    "t": "Nel giugno 2016 al ballotaggio prende il 67%."
+   },
+   {
+    "da": 33.1,
+    "a": 37.6,
+    "t": "È la prima donna sindaca di Roma e la più giovane, a 37 anni."
+   },
+   {
+    "da": 37.6,
+    "a": 42.6,
+    "t": "Nel 2021 si ricandida e con il 19% arriva a quarta."
+   },
+   {
+    "da": 42.6,
+    "a": 45.1,
+    "t": "Ma la sua prima battaglia politica è restata quella."
+   },
+   {
+    "da": 45.1,
+    "a": 47.1,
+    "t": "Un autobus, a Ottavia."
+   }
+  ],
+  "fine_voce_s": 47.1,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 4.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    4.900000095367432,
+    12.199999809265137,
+    6.599999904632568
+   ],
+   [
+    5.5,
+    9.100000381469727,
+    11.199999809265137
+   ],
+   [
+    14.5,
+    9.699999809265137,
+    24.799999237060547
+   ],
+   [
+    44.900001525878906,
+    40.0,
+    20.200000762939453
+   ],
+   [
+    37.79999923706055,
+    39.79999923706055,
+    21.700000762939453
+   ],
+   [
+    12.300000190734863,
+    11.899999618530273,
+    11.199999809265137
+   ],
+   [
+    12.399999618530273,
+    19.700000762939453,
+    11.100000381469727
+   ],
+   [
+    5.099999904632568,
+    10.600000381469727,
+    11.699999809265137
+   ],
+   [
+    5.0,
+    17.899999618530273,
+    7.699999809265137
+   ],
+   [
+    7.0,
+    23.299999237060547,
+    12.300000190734863
+   ],
+   [
+    13.0,
+    17.0,
+    21.399999618530273
+   ],
+   [
+    11.199999809265137,
+    13.199999809265137,
+    23.0
+   ],
+   [
+    5.099999904632568,
+    10.0,
+    10.399999618530273
+   ],
+   [
+    5.0,
+    12.0,
+    8.399999618530273
+   ],
+   [
+    5.0,
+    12.399999618530273,
+    6.099999904632568
+   ],
+   [
+    6.400000095367432,
+    24.700000762939453,
+    6.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-primavalle-virginia-raggi"
+}

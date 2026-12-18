@@ -1,0 +1,64 @@
+{
+ "id": "dipinto-qui-trieste-salario-santa-costanza",
+ "rubrica": "dipinto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte1/02-Trieste-Salario/dipinto-qui-trieste-salario-santa-costanza.mp4",
+ "titolo": "dipinto qui trieste salario santa costanza",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Santa Costanza è un luogo iconico e perfettamente riconoscibile del quartiere Trieste",
+   "Mancano il testo, la didascalia e l'indicazione del pittore scelto, quindi la ricompensa per lo spettatore resta minima"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare a schermo o nel cartellino finale il nome del pittore e l'anno di riferimento per chiudere il gioco",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella didascalia una curiosità specifica sul mausoleo di Santa Costanza per arricchire il contenuto oltre il semplice indovinello",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 854,
+   "token_out": 248,
+   "usd": 0.00157,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nella prima scritta in alto a 0s compare 'Trieste Salario' anziché 'quartieri Trieste e Salario' (regola dei nomi violata).",
+   "Aggiungi mezzo punto (+0.5): animazione ritagliata in stile Matisse fluida, ben realizzata e visivamente piacevole.",
+   "Composizione e ritmo perfetti, cartellino da museo chiarissimo e confronto finale dal vero azzeccato."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere l'etichetta in alto da 'TRIESTE-SALARIO' a 'QUARTIERI TRIESTE E SALARIO' per rispettare la regola dei nomi alla prima comparsa.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 259,
+   "usd": 0.00331,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:33"
+}

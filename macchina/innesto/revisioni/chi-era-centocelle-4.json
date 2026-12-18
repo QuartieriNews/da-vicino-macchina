@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-centocelle-4",
+ "rubrica": "chi-era",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-05-centocelle/Chi era - Centocelle 4 - Via di San Marcellino.mp4",
+ "titolo": "Centocelle 4 - Via di San Marcellino",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Collega perfettamente la targa della via alla storia locale del complesso di Tor Pignattara e all'origine del nome del quartiere",
+   "La trama che va dalle catacombe alle pignatte nella cupola fino al viaggio delle reliquie in Germania offre ottime curiosità",
+   "Manca un aneddoto davvero personale su Marcellino: la figura del santo resta solo un pretesto per raccontare il sito archeologico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio sorprendente su Marcellino o sul furto delle reliquie nell'827 (portate via da Eginardo con un inganno) per dare più forza alla rubrica 'Chi era?'",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più legata al passaggio quotidiano, ad esempio chiedendo se sapevano che le catacombe sotto la via custodivano questi santi",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1064,
+   "token_out": 308,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: video ben strutturato, immagini pertinenti con didascalie corrette e ottima spiegazione dell'origine del nome.",
+   "Tolto 1 punto (grave) a 0:00: l'account è 'Centocelle da vicino' ma il testo principale d'apertura dice 'TOR PIGNATTARA', confondendo il quartiere di riferimento nei primi 2 secondi.",
+   "Aggiunto 1 punto (fino a 8.5, max 9.5) per l'ottima spiegazione visiva del dettaglio architettonico delle pignatte nella cupola (38-44 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0:01 inserire chiaramente nel titolo/apertura il riferimento a Centocelle o specificare il legame territoriale iniziale senza confondere l'apertura con solo 'Tor Pignattara'.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6535,
+   "token_out": 293,
+   "usd": 0.006,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:53"
+}

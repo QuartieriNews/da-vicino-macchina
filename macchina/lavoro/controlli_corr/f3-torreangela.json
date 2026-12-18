@@ -1,0 +1,151 @@
+{
+ "durata_s": 57.4,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose su Torre Angela. Due sono vere, una è una bugia. 1. Viale Duilio Cambellotti ricorda un'artista che nel 1905 apri scuole per i contadini dell'agro romano. 2. Secondo la leggenda, Romolo e Remo furono allattati dalla lupa a Gabi sulla prenestina. 3. La Borghesiana prende il nome dai Borghese, che diedero i terreni per la stazione del trenino per Fuggi. 4. Quale è falsa? 4 secondi. 5. Vero. 2. Falso. La lupa nel mito li allattò vicino al Pevere. A Gabi, secondo la tradizione, furono mandati da ragazzi a studiare e li impararono a scrivere. 3. Vero. 6. Ci sei cascato? Scrivi 1, 2 o 3. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "3 cose su Torre Angela. Due sono vere, una è una bugia."
+   },
+   {
+    "da": 5.2,
+    "a": 12.7,
+    "t": "1. Viale Duilio Cambellotti ricorda un'artista che nel 1905 apri scuole per i contadini"
+   },
+   {
+    "da": 12.7,
+    "a": 18.4,
+    "t": "dell'agro romano. 2. Secondo la leggenda, Romolo e Remo furono"
+   },
+   {
+    "da": 18.4,
+    "a": 26.1,
+    "t": "allattati dalla lupa a Gabi sulla prenestina. 3. La Borghesiana prende il nome dai Borghese,"
+   },
+   {
+    "da": 26.1,
+    "a": 28.6,
+    "t": "che diedero i terreni per la stazione del trenino per Fuggi."
+   },
+   {
+    "da": 28.6,
+    "a": 38.8,
+    "t": "4. Quale è falsa? 4 secondi. 5. Vero. 2. Falso."
+   },
+   {
+    "da": 38.8,
+    "a": 44.7,
+    "t": "La lupa nel mito li allattò vicino al Pevere. A Gabi, secondo la tradizione, furono mandati"
+   },
+   {
+    "da": 44.7,
+    "a": 49.2,
+    "t": "da ragazzi a studiare e li impararono a scrivere. 3. Vero."
+   },
+   {
+    "da": 49.2,
+    "a": 54.9,
+    "t": "6. Ci sei cascato? Scrivi 1, 2 o 3. Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 54.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.0 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.23 LUFS, picco -0.02)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   14.600000381469727,
+   14.300000190734863,
+   1.0
+  ],
+  [
+   2.4000000953674316,
+   1.399999976158142,
+   1.5
+  ],
+  [
+   10.100000381469727,
+   27.899999618530273,
+   6.5
+  ],
+  [
+   10.300000190734863,
+   27.899999618530273,
+   6.5
+  ],
+  [
+   19.700000762939453,
+   32.79999923706055,
+   6.400000095367432
+  ],
+  [
+   19.700000762939453,
+   32.599998474121094,
+   6.400000095367432
+  ],
+  [
+   18.799999237060547,
+   32.0,
+   6.5
+  ],
+  [
+   19.5,
+   32.0,
+   6.5
+  ],
+  [
+   15.699999809265137,
+   26.799999237060547,
+   1.0
+  ],
+  [
+   15.699999809265137,
+   26.799999237060547,
+   2.799999952316284
+  ],
+  [
+   14.300000190734863,
+   27.600000381469727,
+   1.0
+  ],
+  [
+   19.5,
+   32.29999923706055,
+   1.0
+  ],
+  [
+   19.5,
+   32.29999923706055,
+   1.0
+  ],
+  [
+   19.799999237060547,
+   37.0,
+   1.0
+  ],
+  [
+   8.300000190734863,
+   8.600000381469727,
+   1.0
+  ],
+  [
+   8.899999618530273,
+   11.300000190734863,
+   1.0
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.62
+}

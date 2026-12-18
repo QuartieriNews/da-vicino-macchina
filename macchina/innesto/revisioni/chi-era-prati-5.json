@@ -1,0 +1,62 @@
+{
+ "id": "chi-era-prati-5",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/rifatti/chi-era-prati-5/chi-era-prati-5.mp4",
+ "titolo": "Prati 5 - Via Federico Cesi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto della nascita del termine 'telescopio' al banchetto per Galileo è molto curioso e sorprendente.",
+   "Il legame con il quartiere Prati è puramente toponomastico: Cesi visse secoli prima e non ha alcun vero legame locale.",
+   "La domanda finale è un banale 'lo sapevi che' e non stimola una reale interazione sul quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Collocare meglio la via nel quartiere (es. citando che incrocia via Vittoria Colonna o porta verso piazza Cavour) per radicarla a Prati.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Riformulare la domanda finale stimolando chi abita o passa lì (es. chiedendo se notano mai quella targa tra piazza Cavour e il Tevere).",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1339,
+   "token_out": 297,
+   "usd": 0.00212,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8 punti: nessun difetto grave o lieve riscontrato nel ritmo, nelle scritte e nell'uso dello schermo",
+   "La regola di apertura «quartiere Prati» è rispettata perfettamente sia a voce che nel testo iniziale",
+   "Ottima alternanza delle fonti visive d'epoca con cartellini chiari e pertinenti"
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6892,
+   "token_out": 146,
+   "usd": 0.00572,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-27 22:36",
+ "rifatto": "27 novembre: voce nuova (apertura «quartiere», fatti corretti, domanda finale nuova)"
+}

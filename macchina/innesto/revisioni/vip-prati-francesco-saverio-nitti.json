@@ -1,0 +1,89 @@
+{
+ "id": "vip-prati-francesco-saverio-nitti",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-francesco-saverio-nitti.mp4",
+ "titolo": "vip prati francesco saverio nitti",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'episodio storico dell'assalto fascista è forte e drammatico, ma manca l'indirizzo esatto della casa a Prati (via Caroncini/lungotevere)",
+   "Gran parte del testo si disperde sulla biografia generale (Melfi, Parigi, Gestapo) allontanandosi troppo dal quartiere",
+   "Manca del tutto la domanda finale per stimolare l'interazione del pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare l'indirizzo esatto dell'abitazione assaltata a Prati per dare un riferimento visivo concreto a chi ci passa",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti a commentare (es. 'Sapevate che questo drammatico assalto è avvenuto proprio qui a Prati?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere a schermo la via precisa della casa di Nitti durante il racconto dell'assalto",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La devastazione della villa di Nitti da parte dei fascisti avvenne in realtà tra il 29 e il 30 novembre 1923 nella sua casa in via Farnese/via Caroncini, ma nel testo non viene mai specificata la via."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1081,
+   "token_out": 407,
+   "usd": 0.00234,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Parto da 8.",
+   "Tolgo 1 punto per la regola dei nomi infranta all'inizio (si dice solo 'Prati' e non 'quartiere Prati', difetto grave), 1 punto per cartelli di solo testo su passaggi chiave che durano oltre 3 secondi (04-11 s e 21-29 s, difetti lievi ripetuti: -1), e 1 punto per la chiusura senza alcuna domanda o invito a rispondere.",
+   "Nessun elemento memorabile da bonus: il racconto storico è lineare ma usa troppi cartelli grafici di solo testo invece dei luoghi reali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 all'apertura cambiare testo e voce da «Prati» a «quartiere Prati» come da regola dei nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51-54 s manca la domanda finale prevista dalla rubrica: inserire una domanda rivolta al pubblico.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 04 e 11 s e tra 21 e 29 s sostituire i cartelli di solo testo con immagini o documenti d'epoca pertinenti per mostrare i fatti e i luoghi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6118,
+   "token_out": 405,
+   "usd": 0.00611,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati 30 novembre 1923, un gruppo di squadristi mandato da Mussolini devasta la …»): va detto «quartiere Prati»",
+  "fatto da verificare: La devastazione della villa di Nitti da parte dei fascisti avvenne in realtà tra il 29 e il 30 novembre 1923 nella sua casa in via Farnese/via Caroncini, ma nel testo non viene mai specificata la via."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Prati 30 novembre 1923, un gruppo di squadristi mandato da Mussolini devasta la …»): va detto «quartiere Prati»",
+  "fatto da verificare: La devastazione della villa di Nitti da parte dei fascisti avvenne in realtà tra il 29 e il 30 novembre 1923 nella sua casa in via Farnese/via Caroncini, ma nel testo non viene mai specificata la via."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:49"
+}

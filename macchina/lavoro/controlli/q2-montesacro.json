@@ -1,0 +1,53 @@
+{
+ "durata_s": 55.34,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -0.2,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Montesacro 1948 una domanda per chi ama il cinema ed ecco a voi il quizzone di Montesacro gira la ruota tema di oggi cinema nel 1948 vicino a Ponte Dazio un grande regista gira alcune scene di un capolavoro quale? Shusha, ladri di biciclette o unberto di 5 secondi? ladri di biciclette! Vittorio di Sica gira qui vicino al Ponte alcune scene del film il ponte era nato nel 1922 per la città giardino raddoppi ponte Dazio porta il nome di un re chi era? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.1,
+    "t": "Montesacro 1948 una domanda per chi ama il cinema ed ecco a voi il quizzone di"
+   },
+   {
+    "da": 9.1,
+    "a": 20.1,
+    "t": "Montesacro gira la ruota tema di oggi cinema nel 1948 vicino a Ponte Dazio un"
+   },
+   {
+    "da": 20.1,
+    "a": 25.9,
+    "t": "grande regista gira alcune scene di un capolavoro quale? Shusha, ladri di"
+   },
+   {
+    "da": 25.9,
+    "a": 38.4,
+    "t": "biciclette o unberto di 5 secondi? ladri di biciclette! Vittorio di Sica gira qui vicino"
+   },
+   {
+    "da": 38.4,
+    "a": 44.2,
+    "t": "al Ponte alcune scene del film il ponte era nato nel 1922 per la città giardino"
+   },
+   {
+    "da": 44.2,
+    "a": 50.6,
+    "t": "raddoppi ponte Dazio porta il nome di un re chi era? rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 50.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 6.5,
+ "avvisi": [
+  "picco audio -0.2 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.7 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

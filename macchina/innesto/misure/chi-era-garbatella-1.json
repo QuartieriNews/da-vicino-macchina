@@ -1,0 +1,188 @@
+{
+ "durata_s": 56.34,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Garbatella Il quartiere nato il 18 febbraio 1920 con una prima pietra La posoi il re in questa piazza piazza bene detto brin ma chiera Torinese classe 1833 era un'ingegnere navale Progettole gurazzate 2 ilio ed andolo armati con cannoli da cento tonnellate Così potenti dall'armare la Marina Britannica Poi fu il primo al mondo ad dare alle corazzate un oscafo d'acciaio e Volle le acciieri a termi Lontano dal mare dove le navini che non potevano colpire Funministro della Marina e anche degli esteri La garbatella nacque per i lavoratori di un porto sul tevere per questo tante suesstra De ricordano il mare E tu qual è il tuo lotto preferito della garbatella",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 2.0,
+    "t": "Garbatella"
+   },
+   {
+    "da": 2.0,
+    "a": 7.6,
+    "t": "Il quartiere nato il 18 febbraio 1920 con una prima pietra"
+   },
+   {
+    "da": 8.2,
+    "a": 12.5,
+    "t": "La posoi il re in questa piazza piazza bene detto brin"
+   },
+   {
+    "da": 13.2,
+    "a": 14.4,
+    "t": "ma chiera"
+   },
+   {
+    "da": 14.4,
+    "a": 15.4,
+    "t": "Torinese"
+   },
+   {
+    "da": 15.4,
+    "a": 19.1,
+    "t": "classe 1833 era un'ingegnere navale"
+   },
+   {
+    "da": 20.0,
+    "a": 25.0,
+    "t": "Progettole gurazzate 2 ilio ed andolo armati con cannoli da cento tonnellate"
+   },
+   {
+    "da": 25.6,
+    "a": 28.1,
+    "t": "Così potenti dall'armare la Marina Britannica"
+   },
+   {
+    "da": 28.8,
+    "a": 32.9,
+    "t": "Poi fu il primo al mondo ad dare alle corazzate un oscafo d'acciaio e"
+   },
+   {
+    "da": 33.3,
+    "a": 35.1,
+    "t": "Volle le acciieri a termi"
+   },
+   {
+    "da": 35.7,
+    "a": 38.8,
+    "t": "Lontano dal mare dove le navini che non potevano colpire"
+   },
+   {
+    "da": 39.7,
+    "a": 42.5,
+    "t": "Funministro della Marina e anche degli esteri"
+   },
+   {
+    "da": 43.3,
+    "a": 48.3,
+    "t": "La garbatella nacque per i lavoratori di un porto sul tevere per questo tante suesstra"
+   },
+   {
+    "da": 48.3,
+    "a": 50.3,
+    "t": "De ricordano il mare"
+   },
+   {
+    "da": 50.3,
+    "a": 53.2,
+    "t": "E tu qual è il tuo lotto preferito della garbatella"
+   }
+  ],
+  "fine_voce_s": 53.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.700000762939453,
+    24.799999237060547,
+    9.0
+   ],
+   [
+    29.100000381469727,
+    24.100000381469727,
+    8.899999618530273
+   ],
+   [
+    20.299999237060547,
+    25.899999618530273,
+    11.0
+   ],
+   [
+    20.399999618530273,
+    25.899999618530273,
+    12.199999809265137
+   ],
+   [
+    17.299999237060547,
+    23.799999237060547,
+    18.299999237060547
+   ],
+   [
+    17.200000762939453,
+    31.899999618530273,
+    20.100000381469727
+   ],
+   [
+    21.799999237060547,
+    25.299999237060547,
+    20.700000762939453
+   ],
+   [
+    22.200000762939453,
+    27.600000381469727,
+    20.600000381469727
+   ],
+   [
+    6.800000190734863,
+    20.700000762939453,
+    16.5
+   ],
+   [
+    24.299999237060547,
+    29.899999618530273,
+    16.399999618530273
+   ],
+   [
+    23.899999618530273,
+    33.70000076293945,
+    18.5
+   ],
+   [
+    13.199999809265137,
+    25.200000762939453,
+    17.200000762939453
+   ],
+   [
+    10.699999809265137,
+    17.0,
+    18.200000762939453
+   ],
+   [
+    10.399999618530273,
+    19.899999618530273,
+    17.299999237060547
+   ],
+   [
+    13.800000190734863,
+    27.899999618530273,
+    11.0
+   ],
+   [
+    15.5,
+    27.799999237060547,
+    16.799999237060547
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-garbatella-1"
+}

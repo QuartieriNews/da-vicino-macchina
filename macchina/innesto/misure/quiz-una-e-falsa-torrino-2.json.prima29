@@ -1,0 +1,219 @@
+{
+ "durata_s": 57.25,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 36.9,
+   "durata_s": 8.1
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "Tricose su Torrino, una me la sono inventata. Sss, uno. Mezzo cammino si chiama così perché era metastrada tra Roma e la foce del tenere. Sss, due. Al Torrino c'è un angolo di giappone, tante vie hanno nuviicità i luoghi giapponesi. Sss, tre. La riserva di Decima Malafede, qui accanto, è grandissima, più di 6.000 hectari. Quale falsa? Quattro secondi. Uno. Vero. Due. Pazzo. L'angolo è di Cina. Viacina, via della cita, via dei bambu e poi pechino, un anchino, la grande muraglia. Tric. Vero. Ci sei cascato? Scrivi uno, due o tre. Qual è di sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.0,
+    "t": "Tricose su Torrino, una me la sono inventata."
+   },
+   {
+    "da": 5.0,
+    "a": 6.5,
+    "t": "Sss, uno."
+   },
+   {
+    "da": 6.5,
+    "a": 12.2,
+    "t": "Mezzo cammino si chiama così perché era metastrada tra Roma e la foce del tenere."
+   },
+   {
+    "da": 12.2,
+    "a": 13.7,
+    "t": "Sss, due."
+   },
+   {
+    "da": 13.7,
+    "a": 19.9,
+    "t": "Al Torrino c'è un angolo di giappone, tante vie hanno nuviicità i luoghi giapponesi."
+   },
+   {
+    "da": 19.9,
+    "a": 20.9,
+    "t": "Sss, tre."
+   },
+   {
+    "da": 20.9,
+    "a": 27.4,
+    "t": "La riserva di Decima Malafede, qui accanto, è grandissima, più di 6.000 hectari."
+   },
+   {
+    "da": 27.4,
+    "a": 29.1,
+    "t": "Quale falsa?"
+   },
+   {
+    "da": 29.1,
+    "a": 30.1,
+    "t": "Quattro secondi."
+   },
+   {
+    "da": 30.1,
+    "a": 34.8,
+    "t": "Uno."
+   },
+   {
+    "da": 34.8,
+    "a": 35.8,
+    "t": "Vero."
+   },
+   {
+    "da": 35.8,
+    "a": 36.8,
+    "t": "Due."
+   },
+   {
+    "da": 36.8,
+    "a": 37.8,
+    "t": "Pazzo."
+   },
+   {
+    "da": 37.8,
+    "a": 39.8,
+    "t": "L'angolo è di Cina."
+   },
+   {
+    "da": 39.8,
+    "a": 44.8,
+    "t": "Viacina, via della cita, via dei bambu e poi pechino, un anchino, la grande muraglia."
+   },
+   {
+    "da": 44.8,
+    "a": 45.8,
+    "t": "Tric."
+   },
+   {
+    "da": 45.8,
+    "a": 48.9,
+    "t": "Vero."
+   },
+   {
+    "da": 48.9,
+    "a": 49.9,
+    "t": "Ci sei cascato?"
+   },
+   {
+    "da": 49.9,
+    "a": 51.9,
+    "t": "Scrivi uno, due o tre."
+   },
+   {
+    "da": 51.9,
+    "a": 52.9,
+    "t": "Qual è di sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 52.9,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 3.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.5,
+    14.300000190734863,
+    1.100000023841858
+   ],
+   [
+    8.899999618530273,
+    22.600000381469727,
+    5.599999904632568
+   ],
+   [
+    10.600000381469727,
+    27.600000381469727,
+    6.599999904632568
+   ],
+   [
+    6.5,
+    13.600000381469727,
+    3.5999999046325684
+   ],
+   [
+    12.600000381469727,
+    32.29999923706055,
+    6.300000190734863
+   ],
+   [
+    13.100000381469727,
+    33.0,
+    6.300000190734863
+   ],
+   [
+    16.899999618530273,
+    22.399999618530273,
+    6.400000095367432
+   ],
+   [
+    17.0,
+    22.299999237060547,
+    6.400000095367432
+   ],
+   [
+    15.199999809265137,
+    26.700000762939453,
+    3.299999952316284
+   ],
+   [
+    15.399999618530273,
+    26.799999237060547,
+    2.200000047683716
+   ],
+   [
+    20.100000381469727,
+    30.200000762939453,
+    1.100000023841858
+   ],
+   [
+    20.100000381469727,
+    31.0,
+    1.100000023841858
+   ],
+   [
+    20.200000762939453,
+    31.0,
+    1.100000023841858
+   ],
+   [
+    9.100000381469727,
+    0.800000011920929,
+    1.100000023841858
+   ],
+   [
+    9.199999809265137,
+    11.699999809265137,
+    1.100000023841858
+   ],
+   [
+    11.399999618530273,
+    16.399999618530273,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.1 s da 36.9 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Tricose su Torrino, una me la sono inventata. Sss, uno. Mezzo cammino si chiama …»): va detto «quartiere Torrino»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-torrino-2"
+}

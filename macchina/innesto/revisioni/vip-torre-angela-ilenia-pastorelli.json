@@ -1,0 +1,83 @@
+{
+ "id": "vip-torre-angela-ilenia-pastorelli",
+ "rubrica": "vip-del-quartiere",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/torre-angela/vip-torre-angela-ilenia-pastorelli.mp4",
+ "titolo": "vip torre angela ilenia pastorelli",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca completamente un luogo preciso a Torre Angela (via, scuola, piazza): si dice solo che ci è cresciuta fino a 10 anni.",
+   "L'aneddoto della rotatoria non è legato al quartiere ma a un generico ritardo nel traffico.",
+   "Non c'è una domanda finale per coinvolgere il pubblico della zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere il luogo esatto di Torre Angela dove viveva o andava a scuola la Pastorelli da bambina",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi abita nel quartiere (ad esempio se qualcuno se la ricorda da bambina)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "La serie si intitola 'Ingorgo' (non 'In Gorgo') ed è prevista/annunciata, ma verificare la datazione precisa"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1085,
+   "token_out": 300,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: per quasi tutto il video ci sono cartelli grafici astratti senza mostrare le foto reali della protagonista e dei luoghi precisi.",
+   "Togli 1 punto: manca completamente la domanda/sfida finale di chiusura prevista dalla rubrica (il video si interrompe sulla parola «Ingorgo»).",
+   "Togli 1 punto: l'aggancio nei primi 2 secondi parla di 'una rotatoria' invece di presentare una frase o immagine forte legata al personaggio e al quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a 47 s una domanda finale detta e scritta rivolta al pubblico (es. 'Qual è il suo film che preferisci?') per chiudere il video.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la maggior parte dei cartelli astratti e animati con foto reali di Ilenia Pastorelli e dei luoghi citati di Torre Angela.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere più incisivo l'aggancio iniziale nei primi 2 secondi chiarendo subito chi è la persona e il suo legame con Torre Angela.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5557,
+   "token_out": 383,
+   "usd": 0.0056,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La serie si intitola 'Ingorgo' (non 'In Gorgo') ed è prevista/annunciata, ma verificare la datazione precisa"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 5 sotto 6,5",
+  "fatto da verificare: La serie si intitola 'Ingorgo' (non 'In Gorgo') ed è prevista/annunciata, ma verificare la datazione precisa"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:55"
+}

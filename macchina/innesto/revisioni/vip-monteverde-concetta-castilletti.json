@@ -1,0 +1,79 @@
+{
+ "id": "vip-monteverde-concetta-castilletti",
+ "rubrica": "vip-del-quartiere",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/monteverde/vip-monteverde-concetta-castilletti.mp4",
+ "titolo": "vip monteverde concetta castilletti",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale della rubrica: la persona ci ha solo lavorato (allo Spallanzani), non è nata, cresciuta né ha vissuto nel quartiere.",
+   "Non c'è alcun aneddoto o legame con la vita del quartiere oltre alle mura dell'ospedale.",
+   "Manca completamente la domanda finale per stimolare l'interazione del pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare soggetto: la rubrica richiede persone nate, cresciute o che abbiano vissuto nel quartiere, mentre averci solo lavorato non è ammesso dalle regole.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale aperta rivolta a chi abita a Monteverde.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1076,
+   "token_out": 271,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca del tutto il nome del quartiere a voce nei primi due secondi (-1 punto grave).",
+   "Assenza della domanda o invito a rispondere finale (-0.5 lieve) e diversi cartelli di solo testo prolungati come a 0:28-0:36 e 0:46-0:54 (-0.5 lieve)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 dire e scrivere chiaramente che siamo a Monteverde prima o insieme a Via Portuense.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:50 inserire la domanda finale richiesta dalla rubrica (detta e scritta) per stimolare i commenti invece della sola citazione.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 00:28 e 00:40 e tra 00:46 e 00:54 sostituire le schermate di solo testo con immagini di laboratorio o documenti visivi pertinenti.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6028,
+   "token_out": 356,
+   "usd": 0.00586,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:40"
+}

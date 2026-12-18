@@ -1,0 +1,80 @@
+{
+ "id": "vip-cinecitta-mario-schifano",
+ "rubrica": "vip-del-quartiere",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/cinecitta/vip-cinecitta-mario-schifano.mp4",
+ "titolo": "vip cinecitta mario schifano",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è precisissimo e forte: il rifugio a Cinecittà e la casa d'infanzia in via Spartaco al Quadraro.",
+   "La figura di Mario Schifano è di grande richiamo e la sua gioventù al Quadraro è poco nota a molti residenti.",
+   "Manca del tutto una domanda finale che stimoli i commenti e l'interazione del pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale per la community (es. 'Sapevi che uno dei più grandi artisti italiani è cresciuto proprio qui in via Spartaco?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Approfondire con un aneddoto legato agli anni passati al Quadraro prima di passare rapidamente alla sua carriera internazionale.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1115,
+   "token_out": 287,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi non si dice né scrive «quartiere Cinecittà», violando la regola specifica dell'account.",
+   "-1 grave perché l'intero video manca completamente della chiusura prevista con domanda sia detta che a schermo (sfuma direttamente sulla sigla a 54 s).",
+   "-0.5 lieve per il cartello di solo testo su fondo beige a 48-54 s (Monocromi, paesaggi...) che dura circa 6 secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce dicendo e scrivendo «quartiere Cinecittà» invece di soli «studi di Cinecittà».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48-54 s aggiungere una domanda finale pronunciata dalla voce e scritta a schermo per chiudere il reel e invitare all'interazione.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48-54 s sostituire il cartello di solo testo durato 6 secondi con immagini pertinenti o accorciarlo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6122,
+   "token_out": 385,
+   "usd": 0.00604,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Nel 1941, in Piena Guerra, una famiglia torna dalla Libia e viene ospitata per u…»): va detto «quartiere Cinecittà»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Nel 1941, in Piena Guerra, una famiglia torna dalla Libia e viene ospitata per u…»): va detto «quartiere Cinecittà»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:26"
+}

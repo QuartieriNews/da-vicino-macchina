@@ -1,0 +1,87 @@
+{
+ "id": "chi-era-garbatella-2",
+ "rubrica": "chi-era",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-08-garbatella/Chi era - Garbatella 2 - Via Francesco Antonio Pigafetta.mp4",
+ "titolo": "Garbatella 2 - Via Francesco Antonio Pigafetta",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere e' puramente toponomastico (solo il nome della via) e non c'e' alcuna storia locale.",
+   "L'aneddoto del giorno perso e' carino ma e' storia generale nota, senza risvolti legati a Garbatella o Ostiense.",
+   "La domanda finale e' slegata dal contenuto del video e sembra tronca o confusa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere il nome del personaggio: si chiamava Antonio Pigafetta, non 'Francesco Antonio'. La via a Roma (zona Ostiense/Garbatella) si chiama 'Via Antonio Pigafetta'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un aggancio locale reale, spiegando ad esempio perche' a Ostiense le vie sono dedicate ai navigatori ed esploratori.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Riscrivere la domanda finale collegandola al tema della via o dell'esploratore, invece di una domanda generica e confusa su dove si vorrebbe abitare.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il navigatore si chiamava Antonio Pigafetta e la targa toponomastica a Roma e' 'Via Antonio Pigafetta', non 'Francesco Antonio'."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1018,
+   "token_out": 404,
+   "usd": 0.00228,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Da 11 a 12 s c'è una sovrapposizione visiva confusa tra la mappa precedente e la statua.",
+   "A 37-43 s e 51-56 s viene riutilizzata identica l'immagine della mappa del giro del mondo (-0.5 punto per immagine ripetuta).",
+   "A 16-25 s, 26-28 s e 37-45 s le immagini e le scritte lasciano ampie porzioni di schermo vuote sullo sfondo a mosaico arancione (-0.5 punto)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 11-12 s sistemare la transizione tra la mappa OSM e il monumento di Pigafetta per evitare l'effetto doppia esposizione disordinato.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 51-56 s sostituire la mappa del giro del mondo con un'illustrazione o un diagramma diverso sul fuso orario/linea del cambiamento di data per evitare la ripetizione della stessa immagine usata a 37 s.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 16-25 s e 37-43 s ingrandire le illustrazioni o usare un layout a tutto schermo per riempire meglio l'area verticale ed evitare l'eccesso di sfondo arancione vuoto.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6804,
+   "token_out": 440,
+   "usd": 0.00675,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il navigatore si chiamava Antonio Pigafetta e la targa toponomastica a Roma e' 'Via Antonio Pigafetta', non 'Francesco Antonio'."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: Il navigatore si chiamava Antonio Pigafetta e la targa toponomastica a Roma e' 'Via Antonio Pigafetta', non 'Francesco Antonio'."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:56"
+}

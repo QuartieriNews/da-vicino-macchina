@@ -1,0 +1,62 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale: è pura cultura generale (letteratura rinascimentale/Shakespeare) mascherata solo dal nome della via.",
+   "Nessun legame reale con il Torrino: Battista Spagnoli non ha nulla a che fare con la storia o l'identità del quartiere.",
+   "Zero interesse locale: a chi abita al Torrino non viene data alcuna curiosità sul proprio territorio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Bocciare e riscrivere da zero il quiz su un elemento visibile, storico o identitario del Torrino (es. i casali storici, la chiesa a forma di pagoda, la fontana dello zodiaco o la nascita del quartiere).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1221,
+   "token_out": 234,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 3.5,
+  "g": "Banale",
+  "m": "Sostituire",
+  "p": "Shakespeare cita un poeta mantovano: erudizione senza quartiere",
+  "r": 6.0,
+  "n": "Apre su un'incisione, non sul quartiere"
+ },
+ "id": "quiz-quizzone-torrino-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché il terzo inferiore dello schermo resta vuoto per oltre il 60% del video (difetto grave).",
+   "Tolto 1 punto perché la prima domanda viene letta dopo 15 secondi, superando la soglia dei 12 secondi (difetto grave)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:15 la sequenza di sigla e ruota dura troppo e fa arrivare la domanda a 15 s: accorciare la sigla per porre la domanda entro 12 s.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A partire da 00:15 fino a 00:35 e nella schermata di risposta, ridistribuire testi, riquadri e immagini per occupare meglio il terzo inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5985,
+   "token_out": 292,
+   "usd": 0.00558,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

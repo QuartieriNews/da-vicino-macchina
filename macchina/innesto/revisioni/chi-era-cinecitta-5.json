@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-cinecitta-5",
+ "rubrica": "chi-era",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-07-cinecitta/Chi era - Cinecittà 5 - Via Marco Valerio Corvo.mp4",
+ "titolo": "Cinecittà 5 - Via Marco Valerio Corvo",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Cinecittà è solo il nome della targa stradale, senza alcuna connessione reale della persona o della via con la storia del quartiere.",
+   "L'episodio del corvo che acceca il gigante gallo è curioso, ma viene liquidato in mezza frase per fare un elenco di cariche e battaglie.",
+   "La domanda finale («li hai mai visti i corvi?») è debole e non stimola una vera conversazione sulla zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Racconta più nel dettaglio la leggenda del duello contro il gigante gallo e il corvo che gli si posa sull'elmo accecandogli gli occhi, tagliando l'elenco dei consolati.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Migliora la domanda finale legandola alla via o ai punti di riferimento noti di quella strada di Cinecittà (es. tra viale dei Consoli e Lucio Sestio), invece di chiedere se si sono mai visti corvi.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La statua non fu posta 'nel proprio atrio' da Augusto, ma nel Foro di Augusto tra i summi viri (gli eroi illustri della Repubblica)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1061,
+   "token_out": 378,
+   "usd": 0.00221,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base da 8: tolto 1 punto per mancata dicitura 'quartiere Cinecittà' all'inizio sia nel testo che nell'audio (difetto grave).",
+   "Struttura del racconto e ritmo visivo complessivamente coerenti con le linee guida.",
+   "Ritorno alla mappa e chiusura con domanda finale ben impostati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce usando 'quartiere Cinecittà' invece del solo nome 'Cinecittà'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6447,
+   "token_out": 218,
+   "usd": 0.00565,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La statua non fu posta 'nel proprio atrio' da Augusto, ma nel Foro di Augusto tra i summi viri (gli eroi illustri della Repubblica)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: La statua non fu posta 'nel proprio atrio' da Augusto, ma nel Foro di Augusto tra i summi viri (gli eroi illustri della Repubblica)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:55"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "scritto-qui-ostia-03-arrivederci-roma",
+ "rubrica": "scritto-qui",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B3/b/scritto-qui-ostia-03-arrivederci-roma-1080p.mp4",
+ "titolo": "scritto qui ostia 03 arrivederci roma",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La zona (Infernetto) è corretta per il canale, ma manca un riferimento visivo o toponomastico preciso che chi ci abita possa riconoscere davvero.",
+   "La trama incuriosisce come giallo, ma la domanda finale ('con chi berresti un aperitivo') è debole e stona col tono drammatico del tentato omicidio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una via precisa o un dettaglio riconoscibile dell'Infernetto per ancorare meglio la promessa della rubrica ('riconosci il posto').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda finale con una coerente col genere thriller/giallo invece di banalizzarla con l'aperitivo.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1011,
+   "token_out": 270,
+   "usd": 0.00177,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Da 8 tolgo 1 punto per immagini grafiche generiche/illustrate (tra 04s e 09s, 13s-21s, 22s-31s) invece di foto reali del quartiere e dei luoghi pertinenti alla storia.",
+   "Nessun altro difetto: aggancio chiaro nei primi 2 secondi con cartello e voce, ritmo coerente e buona leggibilità della rivelazione finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A partire da 04s fino a 31s sostituire le illustrazioni stilizzate (tergicristalli, bottiglia) con fotografie reali dell'Infernetto (strade, case, scorci del quartiere).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4689,
+   "token_out": 252,
+   "usd": 0.00446,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:25"
+}

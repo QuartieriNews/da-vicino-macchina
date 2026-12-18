@@ -1,0 +1,69 @@
+{
+ "id": "dipinto-qui-prati-ponte-cavour",
+ "rubrica": "dipinto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-prati-ponte-cavour.mp4",
+ "titolo": "dipinto qui prati ponte cavour",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Ponte Cavour è un elemento riconoscibile che collega Prati al centro storico",
+   "Manca completamente il testo del cartellino finale con autore, anno e luogo, rendendo difficile valutare l'abbinamento artistico",
+   "Senza dettagli o aneddoti a supporto, la ricompensa per chi guarda resta minima"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Inserire a schermo o nella didascalia il cartellino finale completo con luogo esatto, pittore ispiratore e anno fittizio dell'opera",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una breve didascalia con una curiosità storica su Ponte Cavour legata a Prati (es. la costruzione successiva a quella del Palazzaccio per collegare il rione)",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 844,
+   "token_out": 283,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Regola dei nomi violata: a 00:00 la prima scritta in alto riporta solo «PRATI» invece di «quartiere Prati» (-1 punto grave).",
+   "Struttura, ritmo dell'animazione e leggibilità del cartellino museo perfettamente rispettati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere l'etichetta in alto da «DIPINTO QUI · PRATI» a «DIPINTO QUI · QUARTIERE PRATI».",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 218,
+   "usd": 0.00316,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:29"
+}

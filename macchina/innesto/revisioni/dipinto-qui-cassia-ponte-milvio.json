@@ -1,0 +1,69 @@
+{
+ "id": "dipinto-qui-cassia-ponte-milvio",
+ "rubrica": "dipinto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-cassia-ponte-milvio.mp4",
+ "titolo": "dipinto qui cassia ponte milvio",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Ponte Milvio è pienamente nel territorio di Cassia da vicino ed è un luogo iconico",
+   "Mancano dettagli sul pittore scelto e sul cartellino, rendendo difficile valutare la riuscita dell'abbinamento artistico",
+   "Ponte Milvio è il soggetto più classico e scontato della zona, con poco effetto sorpresa"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Esplicitare a schermo cartellino con luogo, anno di riferimento dello stile e pittore per completare il gioco della rubrica",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella didascalia un aneddoto storico o visivo poco noto su Ponte Milvio per dare una vera ricompensa a chi indovina",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 859,
+   "token_out": 272,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): nei primi 2 secondi in alto c'è scritto solo «CASSIA» invece di «quartiere Cassia», violando la regola dei nomi per questo account.",
+   "Più 0.5 punti per l'ottima resa grafica dell'animazione a strati in stile Matisse e il confronto finale con la foto reale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella targhetta in alto correggere «DIPINTO QUI · CASSIA» in «DIPINTO QUI · QUARTIERE CASSIA» per rispettare la regola dei nomi dell'account.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 245,
+   "usd": 0.00326,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:21"
+}

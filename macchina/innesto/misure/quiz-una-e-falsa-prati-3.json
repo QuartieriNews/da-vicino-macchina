@@ -1,0 +1,163 @@
+{
+ "durata_s": 57.39,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": -1.0,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero prati? Una di queste tre è falsa. Uno. Via crescensio ricorda un nobile che si fece padrone di Roma e finia assediato a Castel Sant'Angelo nel 1998. Sì, due. Nella sagrestia di una chiesa sul lungo TV prati c'è un museo delle anime del purgatorio. Sì, tre. Cavur, che da il nome alla piazza, vi ve Roma diventare capitali d'Italia. Qual è falsa? Quattro secondi? Uno. Vero. Due. Vero. Tre. Palsso. Cavur mori nel 1861 a Torino. Roma diventa italiana sullo 9 anni dopo. La sua statua qui fu finita nel 1890 a cinque. L'avevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.0,
+    "t": "Conosci davvero prati? Una di queste tre è falsa."
+   },
+   {
+    "da": 5.0,
+    "a": 11.5,
+    "t": "Uno. Via crescensio ricorda un nobile che si fece padrone di Roma e finia assediato"
+   },
+   {
+    "da": 11.5,
+    "a": 14.5,
+    "t": "a Castel Sant'Angelo nel 1998."
+   },
+   {
+    "da": 14.5,
+    "a": 21.1,
+    "t": "Sì, due. Nella sagrestia di una chiesa sul lungo TV prati c'è un museo delle anime del purgatorio."
+   },
+   {
+    "da": 21.1,
+    "a": 24.4,
+    "t": "Sì, tre. Cavur, che da il nome alla piazza,"
+   },
+   {
+    "da": 24.4,
+    "a": 34.0,
+    "t": "vi ve Roma diventare capitali d'Italia. Qual è falsa? Quattro secondi?"
+   },
+   {
+    "da": 34.0,
+    "a": 38.8,
+    "t": "Uno. Vero. Due. Vero. Tre. Palsso."
+   },
+   {
+    "da": 38.8,
+    "a": 45.2,
+    "t": "Cavur mori nel 1861 a Torino. Roma diventa italiana sullo 9 anni dopo."
+   },
+   {
+    "da": 45.2,
+    "a": 50.2,
+    "t": "La sua statua qui fu finita nel 1890 a cinque."
+   },
+   {
+    "da": 50.2,
+    "a": 53.8,
+    "t": "L'avevi capito? Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 53.8,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 3.6,
+ "tagli_al_minuto": 3.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.700000762939453,
+    16.299999237060547,
+    1.0
+   ],
+   [
+    17.399999618530273,
+    28.899999618530273,
+    8.600000381469727
+   ],
+   [
+    19.299999237060547,
+    31.299999237060547,
+    9.399999618530273
+   ],
+   [
+    20.200000762939453,
+    31.5,
+    9.399999618530273
+   ],
+   [
+    22.799999237060547,
+    40.70000076293945,
+    6.599999904632568
+   ],
+   [
+    23.200000762939453,
+    41.099998474121094,
+    6.599999904632568
+   ],
+   [
+    11.899999618530273,
+    34.400001525878906,
+    6.599999904632568
+   ],
+   [
+    12.100000381469727,
+    33.79999923706055,
+    6.599999904632568
+   ],
+   [
+    17.399999618530273,
+    29.899999618530273,
+    3.5999999046325684
+   ],
+   [
+    11.800000190734863,
+    29.100000381469727,
+    0.8999999761581421
+   ],
+   [
+    16.100000381469727,
+    33.79999923706055,
+    0.8999999761581421
+   ],
+   [
+    22.200000762939453,
+    37.900001525878906,
+    0.8999999761581421
+   ],
+   [
+    22.200000762939453,
+    37.900001525878906,
+    0.8999999761581421
+   ],
+   [
+    22.299999237060547,
+    37.900001525878906,
+    0.8999999761581421
+   ],
+   [
+    10.100000381469727,
+    13.0,
+    0.8999999761581421
+   ],
+   [
+    9.899999618530273,
+    16.700000762939453,
+    8.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 3.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Conosci davvero prati? Una di queste tre è falsa. Uno. Via crescensio ricorda un…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-prati-3"
+}

@@ -1,0 +1,103 @@
+{
+ "id": "quiz-quizzone-aurelio-1",
+ "rubrica": "il-quizzone",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-quizzone-aurelio-1.mp4",
+ "titolo": "Chiude l'ultima fornace di Valle Aurelia. Ma da sempre la valle ha un altro nome. Quale?",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il soprannome 'Valle dell'Inferno' è un elemento identitario fortissimo e perfetto per la zona di Valle Aurelia.",
+   "La domanda principale è forse troppo nota per chiunque frequenti il quartiere, riducendo l'effetto sorpresa.",
+   "La domanda di raddoppio ('cosa si fabbricava nelle fornaci?') è banale: quasi tutti sanno che nelle fornaci si facevano mattoni e laterizi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere il raddoppio più sfidante e locale: invece di chiedere genericamente cosa si fabbricava nelle fornaci (mattoni), chiedere per esempio per quale grande opera romana (es. la Cupola di San Pietro o le mura) furono usati i mattoni di Valle Aurelia, oppure quale monumento/fornace superstite è visibile oggi (la ciminiera del centro commerciale).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1295,
+   "token_out": 284,
+   "usd": 0.00204,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8. Tolto 1 punto (grave): all'inizio (0-2 s) scritta e voce dicono solo «Aurelio» anziché «quartiere Aurelio».",
+   "Tolto 1 punto (grave): la prima domanda arriva solo a 14 s (dopo i 12 s previsti).",
+   "La grafica del quiz e la ruota funzionano bene nello stile d'epoca."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la voce e la scritta dicono solo «Aurelio»: correggere in «quartiere Aurelio».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:05-00:14 accorciare la sigla del tabellone e la rotazione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5435,
+   "token_out": 297,
+   "usd": 0.00519,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Aurelio, 1960. Chi è nato qui lo sa? E d'acqua voi il cui zone di Aurelio! Gira …»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Aurelio, 1960. Chi è nato qui lo sa? E d'acqua voi il cui zone di Aurelio! Gira …»): va detto «quartiere Aurelio»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:25",
+ "contenuto_v1": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il toponimo Valle dell'Inferno legato alle fornaci è radicato nell'identità locale di Valle Aurelia.",
+   "La domanda principale è molto facile e nota a chiunque frequenti la zona.",
+   "La domanda di raddoppio ('cosa si fabbricava nelle fornaci?') è banale, la risposta (mattoni/laterizi) è insita nel concetto di fornace."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere il raddoppio una vera sfida locale (es. chiedere dove finirono quei mattoni, come la cupola di San Pietro, o quante fornaci c'erano attive nella valle).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella spiegazione un dettaglio più vivido sulla vita dei 'fornaciari' o sulla ciminiera rimasta al centro commerciale per premiare chi ascolta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La data del 1960 come chiusura dell'ultima fornace: alcune fonti storiche e testimonianze locali indicano che le ultime attività e fornaci (come la Veschi) hanno cessato la produzione tra la fine degli anni '50 e i primi anni '70."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1198,
+   "token_out": 367,
+   "usd": 0.00227,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

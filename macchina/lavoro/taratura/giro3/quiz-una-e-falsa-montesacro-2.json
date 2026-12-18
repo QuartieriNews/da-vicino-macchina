@@ -1,0 +1,62 @@
+{
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il fatto su Sannazaro riguarda la tomba del poeta a Napoli e non ha alcun vero legame locale con Montesacro, se non l'omonimia della via.",
+   "La bugia sulla data di apertura della metro Conca d'Oro (2005 anziché 2012) è un banale errore di cronologia recente, poco stimolante come mistero di quartiere.",
+   "Il fatto su Ennio Flaiano e il primo Strega è vero e interessante, ma da solo non salva una terzina sbilanciata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci il fatto su Sannazaro con un aneddoto radicato davvero nel territorio e nella storia di Montesacro (es. le origini di Città Giardino, la sedia del Papa a Piazza Sempione o storie del Tufello).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendi la bugia più narrativa o sorprendente anziché basarla solo su una data di cantiere/apertura della metro.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1109,
+   "token_out": 328,
+   "usd": 0.00206,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Sostituire l'affermazione su Sannazaro",
+  "p": "Flaiano a Montesacro è buono; Sannazaro è estraneo",
+  "r": 6.0,
+  "n": "La prima foto è una pagina manoscritta, poco leggibile"
+ },
+ "id": "quiz-una-e-falsa-montesacro-2",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): il terzo inferiore dello schermo resta vuoto per il 56% del video, lasciando troppo spazio verde inutilizzato.",
+   "Ottimo ritmo, struttura della rubrica rispettata, call to action finale e audio ben calibrato."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Dal secondo 0:01 al 0:48 riorganizzare il layout verticale ingrandendo o centrando meglio schede e testi per riempire il terzo basso dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "_uso": {
+   "token_in": 5454,
+   "token_out": 181,
+   "usd": 0.00477,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

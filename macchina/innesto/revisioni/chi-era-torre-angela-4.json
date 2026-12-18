@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-torre-angela-4",
+ "rubrica": "chi-era",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-06-torreangela/Chi era - Torre Angela 4 - Viale Duilio Cambellotti.mp4",
+ "titolo": "Torre Angela 4 - Viale Duilio Cambellotti",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La figura di Cambellotti e il suo impegno sociale nell'Agro Romano sono molto interessanti e pertinenti con la memoria storica del territorio.",
+   "Manca un aneddoto specifico e sorprendente: sembra più un riassunto biografico scolastico.",
+   "La chiusura e la domanda finale sono deboli, generiche e poco legate al luogo o alla figura raccontata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda finale con una che inviti a riconoscere il viale o l'opera di Cambellotti, per esempio chiedendo se sapevano dell'impegno per le scuole dei contadini o se conoscono altri luoghi legati a lui in zona.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Raccontare un episodio più vivace della vita di Cambellotti tra le capanne dell'Agro invece di una lista di date.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Viale Cambellotti è una delle arterie principali che definiscono Tor Bella Monaca / Torre Angela: citare genericamente 'c'è una chiesa' è vago e poco significativo per agganciare il viale alla vita del quartiere."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1048,
+   "token_out": 356,
+   "usd": 0.00212,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata, ottimo aggancio visivo e narrativo con le opere dell'artista.",
+   "Nessun difetto grave riscontrato: immagini pertinenti, targa e mappa chiare, ottima leggibilità.",
+   "Ritmo coerente con la rubrica e chiusura che torna correttamente al territorio."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6250,
+   "token_out": 143,
+   "usd": 0.00522,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Viale Cambellotti è una delle arterie principali che definiscono Tor Bella Monaca / Torre Angela: citare genericamente 'c'è una chiesa' è vago e poco significativo per agganciare il viale alla vita del quartiere."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Viale Cambellotti è una delle arterie principali che definiscono Tor Bella Monaca / Torre Angela: citare genericamente 'c'è una chiesa' è vago e poco significativo per agganciare il viale alla vita del quartiere."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:12"
+}

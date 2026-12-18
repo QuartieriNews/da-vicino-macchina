@@ -1,0 +1,67 @@
+{
+ "id": "quiz-quizzone-centocelle-3",
+ "rubrica": "il-quizzone",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-a/quiz-quizzone-centocelle-3.mp4",
+ "titolo": "Il primo dei Gordiani, che avevano una villa sulla Prenestina, diventa imperatore a quasi ottant'anni. Quanto dura il suo regno?",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con la zona (Villa Gordiani sulla Prenestina) c'è ed è un luogo vissuto quotidianamente.",
+   "La domanda sulla durata del regno imperiale vira un po' troppo sulla storia romana generale anziché sull'esperienza del parco o del quartiere.",
+   "Il raddoppio sul portico dalle 200 colonne è una buona curiosità archeologica locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Ancorare meglio la domanda al parco di Villa Gordiani che i residenti vedono tutti i giorni, chiarendo subito di quale parco/resti si parla prima del quesito storico.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1240,
+   "token_out": 226,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La prima domanda viene posta troppo tardi: la lettura inizia solo intorno ai 16 secondi (difetto grave, -1).",
+   "Durante la prima domanda (16-36 s) c'è una schermata nera con solo testo che dura circa 20 secondi senza immagini (difetto grave, -1; difetto lieve cartello testo lungo, -0.5).",
+   "Calcolo voto: 8 di partenza - 1 (domanda oltre 12s) - 1 (schermata solo testo/senza immagine oltre 15s) + 0.5 (ottima grafica vintage coerente) = 6.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-15 s velocizzare o tagliare la sigla e la ruota: la domanda deve arrivare entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 16-36 s inserire un'immagine storica o illustrativa di Gordiano I o della zona invece di lasciare il riquadro nero di solo testo per venti secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6255,
+   "token_out": 350,
+   "usd": 0.006,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:27"
+}

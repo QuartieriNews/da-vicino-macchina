@@ -1,0 +1,71 @@
+{
+ "id": "vip-garbatella-maurizio-arena",
+ "rubrica": "vip-del-quartiere",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-maurizio-arena.mp4",
+ "titolo": "vip garbatella maurizio arena",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Maurizio Arena è un simbolo autentico della Garbatella e i riferimenti ai luoghi (chiesa, targa in via della Garbatella, parco) sono precisi.",
+   "La carriera è ben riassunta con dettagli curiosi (il debutto anonimo, i genitori nel cast del suo film).",
+   "Manca completamente una domanda finale per ingaggiare il pubblico nei commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi guarda a commentare (es. 'Qual è il vostro film preferito con Maurizio Arena?' o 'Vi ricordate di lui al quartiere?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il film 'Il principe fusto' è uscito nel 1960 e non nel 1969."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1048,
+   "token_out": 261,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): tra 00:09 e 00:24 c'è una lunga sequenza con sfondo generico a tendina rossa e solo scritte dei titoli dei film, senza le locandine o immagini di Maurizio Arena.",
+   "Meno 0.5 punti (difetto lieve): cartello di solo testo su sfondo rosso presente anche a 00:33-00:35, sottraendo spazio ai luoghi e al volto del protagonista."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 00:09 a 00:24 sostituire la tendina rossa con locandine d'epoca dei film o foto di scena di Maurizio Arena",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:33 mostrare una foto o locandina de 'Il principe fusto' invece del cartello testuale su tenda rossa",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5570,
+   "token_out": 323,
+   "usd": 0.00539,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il film 'Il principe fusto' è uscito nel 1960 e non nel 1969."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Il film 'Il principe fusto' è uscito nel 1960 e non nel 1969."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:31"
+}

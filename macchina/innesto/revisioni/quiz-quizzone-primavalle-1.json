@@ -1,0 +1,105 @@
+{
+ "id": "quiz-quizzone-primavalle-1",
+ "rubrica": "il-quizzone",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-quizzone-primavalle-1.mp4",
+ "titolo": "La metro A arriva a Primavalle, al capolinea Battistini. In che anno?",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La data di apertura della metro è un dato nozionistico freddo, poco coinvolgente come quiz",
+   "La spiegazione non aggiunge aneddoti o curiosità locali interessanti, si limita a dire i chilometri",
+   "Il raddoppio chiede chi era Mattia Battistini: è una domanda enciclopedica sul personaggio storico della via, vietata dalle regole"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare la domanda del raddoppio: invece di chiedere chi fosse Mattia Battistini (cultura generale su una via), fare una domanda su un aneddoto legato ai cantieri della metro o alla stazione",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire la spiegazione con un dettaglio curioso su come il capolinea ha cambiato la vita del quartiere o su cosa c'era prima al posto della stazione",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La tratta Valle Aurelia-Battistini è stata inaugurata il 1° gennaio 2000 per le autorità ma aperta al pubblico il 29 maggio 1999 (fino a Valle Aurelia) e il 1° gennaio 2000 per Battistini: il prolungamento totale da Ottaviano a Battistini è di circa 4,5 km, ma quello del 2000 da Valle Aurelia a Battistini è di circa 2 km."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1262,
+   "token_out": 411,
+   "usd": 0.00249,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: struttura chiara e conforme al format del quiz.",
+   "La domanda arriva oltre il limite previsto (secondo 13), rallentando l'avvio (-1).",
+   "Punteggio compresso verso la fascia mediana."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare la sigla e l'animazione della ruota tra 0:04 e 0:12 per anticipare la domanda.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5253,
+   "token_out": 192,
+   "usd": 0.00466,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La tratta Valle Aurelia-Battistini è stata inaugurata il 1° gennaio 2000 per le autorità ma aperta al pubblico il 29 maggio 1999 (fino a Valle Aurelia) e il 1° gennaio 2000 per Battistini: il prolungamento totale da Ottaviano a Battistini è di circa 4,5 km, ma quello del 2000 da Valle Aurelia a Battistini è di circa 2 km."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: La tratta Valle Aurelia-Battistini è stata inaugurata il 1° gennaio 2000 per le autorità ma aperta al pubblico il 29 maggio 1999 (fino a Valle Aurelia) e il 1° gennaio 2000 per Battistini: il prolungamento totale da Ottaviano a Battistini è di circa 4,5 km, ma quello del 2000 da Valle Aurelia a Battistini è di circa 2 km."
+ ],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:34",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sull'anno di apertura della metro è arida e nozionistica, poco coinvolgente per chi vive il quartiere.",
+   "La spiegazione non aggiunge alcun aneddoto o curiosità locale, limitandosi a date e chilometri.",
+   "La domanda di raddoppio su Mattia Battistini viola la regola: è cultura generale (un cantante lirico) basata solo sul nome della via/fermata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda di raddoppio con una vera curiosità locale legata alla stazione o ai lavori della metro a Primavalle, evitando la biografia del personaggio a cui è intitolata la via.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire la spiegazione con un dettaglio curioso sull'impatto dell'apertura del capolinea per il quartiere o sulle difficoltà dello scavo.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il prolungamento Valle Aurelia-Battistini è stato aperto al pubblico il 1° gennaio 2000, ma la tratta specifica da Valle Aurelia a Battistini è di circa 2 km (i circa 4,5 km si riferiscono all'intera tratta da Ottaviano a Battistini aperta tra il 1999 e il 2000)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1165,
+   "token_out": 395,
+   "usd": 0.00235,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

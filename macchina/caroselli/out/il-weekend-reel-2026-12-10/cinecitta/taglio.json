@@ -1,0 +1,57 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 6.16,
+   "durata": 6.16
+  },
+  {
+   "da": 6.68,
+   "a": 15.02,
+   "durata": 8.34
+  },
+  {
+   "da": 15.52,
+   "a": 21.44,
+   "durata": 5.92
+  },
+  {
+   "da": 21.92,
+   "a": 27.68,
+   "durata": 5.76
+  },
+  {
+   "da": 27.98,
+   "a": 34.88,
+   "durata": 6.9
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 14,
+   "riconosciute": 12
+  },
+  {
+   "riga": 1,
+   "parole": 21,
+   "riconosciute": 16
+  },
+  {
+   "riga": 2,
+   "parole": 15,
+   "riconosciute": 14
+  },
+  {
+   "riga": 3,
+   "parole": 17,
+   "riconosciute": 15
+  },
+  {
+   "riga": 4,
+   "parole": 19,
+   "riconosciute": 18
+  }
+ ],
+ "sentito": "Questo weekend, nel quartiere CineCittà, tre idee per sabato 12 e domenica 13 dicembre. Sabato mattina, a CineCittà East, Retake pulisceonna il Parco dei Fauni, appuntamento alle 9 ,5 in via Marco Dino Rossi. Sabato sera, al Ciattanuga Saloon di via Appia Nuova, i maniac suonano rock da ballare. E domenica alle 9, dalle cappanelle, parte il Corteo che porta i regali ai bambini in ospedale. Ci vai, salva i reel e segui CineCittà da vicino. Orari e programmi possono cambiare, controlla prima di andare."
+}

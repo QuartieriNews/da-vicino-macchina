@@ -1,0 +1,161 @@
+{
+ "durata_s": 44.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Eur, Vialle Paster, Flamina esce dall'ufficio di Corsa, lavora dall'oziono taio, ma assognava di fare la trice. La sua macchina è parcheggiatallì e la sorveglia millina, 4 euro al giorno. Millina e siciliana, a Roma per amore. Quell giorno li regala un anello con uno smeraldo, in tinta con i tuoi occhi, le dice. D'intro c'è inciz' un nome, Alma. Flamina sale in macchina e vada al su ex. Qui era Alma. Questa storia è in un libro, a rivedirci Roma di Monica Mazzarella. E tu all'Eur, in qualestra da lavori?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.7,
+    "t": "Eur, Vialle Paster, Flamina esce dall'ufficio di Corsa,"
+   },
+   {
+    "da": 5.7,
+    "a": 9.7,
+    "t": "lavora dall'oziono taio, ma assognava di fare la trice."
+   },
+   {
+    "da": 9.7,
+    "a": 15.7,
+    "t": "La sua macchina è parcheggiatallì e la sorveglia millina, 4 euro al giorno."
+   },
+   {
+    "da": 15.7,
+    "a": 18.7,
+    "t": "Millina e siciliana, a Roma per amore."
+   },
+   {
+    "da": 18.7,
+    "a": 25.2,
+    "t": "Quell giorno li regala un anello con uno smeraldo, in tinta con i tuoi occhi, le dice."
+   },
+   {
+    "da": 25.2,
+    "a": 28.7,
+    "t": "D'intro c'è inciz' un nome, Alma."
+   },
+   {
+    "da": 28.7,
+    "a": 32.2,
+    "t": "Flamina sale in macchina e vada al su ex."
+   },
+   {
+    "da": 32.2,
+    "a": 33.7,
+    "t": "Qui era Alma."
+   },
+   {
+    "da": 33.7,
+    "a": 39.2,
+    "t": "Questa storia è in un libro, a rivedirci Roma di Monica Mazzarella."
+   },
+   {
+    "da": 39.2,
+    "a": 42.2,
+    "t": "E tu all'Eur, in qualestra da lavori?"
+   }
+  ],
+  "fine_voce_s": 42.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    32.79999923706055,
+    39.599998474121094,
+    33.400001525878906
+   ],
+   [
+    27.700000762939453,
+    50.70000076293945,
+    20.700000762939453
+   ],
+   [
+    27.799999237060547,
+    49.20000076293945,
+    20.5
+   ],
+   [
+    21.200000762939453,
+    44.29999923706055,
+    15.300000190734863
+   ],
+   [
+    14.699999809265137,
+    48.400001525878906,
+    12.699999809265137
+   ],
+   [
+    16.100000381469727,
+    52.5,
+    13.699999809265137
+   ],
+   [
+    32.099998474121094,
+    53.5,
+    18.600000381469727
+   ],
+   [
+    3.0,
+    22.399999618530273,
+    1.600000023841858
+   ],
+   [
+    3.0,
+    19.899999618530273,
+    1.600000023841858
+   ],
+   [
+    4.599999904632568,
+    23.100000381469727,
+    2.0
+   ],
+   [
+    17.100000381469727,
+    34.70000076293945,
+    29.899999618530273
+   ],
+   [
+    17.100000381469727,
+    40.70000076293945,
+    30.899999618530273
+   ],
+   [
+    17.399999618530273,
+    53.599998474121094,
+    21.399999618530273
+   ],
+   [
+    16.600000381469727,
+    50.900001525878906,
+    20.200000762939453
+   ],
+   [
+    16.100000381469727,
+    25.600000381469727,
+    8.800000190734863
+   ],
+   [
+    16.100000381469727,
+    25.600000381469727,
+    8.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.19
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-torrino-02-arrivederci-roma"
+}

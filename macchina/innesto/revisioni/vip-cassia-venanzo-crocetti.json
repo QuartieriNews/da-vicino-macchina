@@ -1,0 +1,71 @@
+{
+ "id": "vip-cassia-venanzo-crocetti",
+ "rubrica": "vip-del-quartiere",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/cassia/vip-cassia-venanzo-crocetti.mp4",
+ "titolo": "vip cassia venanzo crocetti",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Luogo precisissimo con tanto di civico sulla Cassia (casa-museo e tomba dell'artista).",
+   "Storia biografica affascinante che riscatta un tesoro locale spesso ignorato da chi ci passa davanti ogni giorno.",
+   "La chiusura con la domanda finale invita direttamente la community a condividere se lo ha mai visitato."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Esplicitare fin dall'inizio che Crocetti è l'autore della celebre Porta dei Sacramenti di San Pietro per dare subito il peso della statura del personaggio a chi abita in zona.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1113,
+   "token_out": 222,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto (difetto grave): nei primi 2 secondi la scritta e la voce dicono solo «Cassia» invece della dicitura obbligatoria «quartiere Cassia».",
+   "Togli mezzo punto (difetto lieve): cartello di solo testo a 16-22 s che supera i 3 secondi.",
+   "Racconto ben strutturato e immagini d'archivio e museali molto pertinenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la prima scritta e la prima frase della voce in «Nel quartiere Cassia, al civico 492...» invece di «Sulla Cassia...».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16-22 s sostituire il cartello di testo che dura quasi 6 secondi con immagini d'archivio, bozzetti o foto d'epoca.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6118,
+   "token_out": 315,
+   "usd": 0.00577,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Sulla Cassia, al civico 492, c'è un museo che in pochi conoscono, più di 170 bro…»): va detto «quartiere Cassia»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Sulla Cassia, al civico 492, c'è un museo che in pochi conoscono, più di 170 bro…»): va detto «quartiere Cassia»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:21"
+}

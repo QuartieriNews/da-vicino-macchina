@@ -1,0 +1,67 @@
+{
+ "id": "chi-era-centocelle-6",
+ "rubrica": "chi-era",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-05-centocelle/Chi era - Centocelle 6 - Via Prenestina.mp4",
+ "titolo": "Centocelle 6 - Via Prenestina",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'aneddoto sulle sorti estratte dal bambino nel santuario della Fortuna Primigenia è curioso e affascinante.",
+   "La rubrica è 'Chi era?': trattare una consolare invece di una persona svia dal format, anche se il tema è toponomastico.",
+   "Il racconto si sposta quasi del tutto a Palestrina (Preneste), lasciando Centocelle e il quadrante solo come punto di transito."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Ancorare meglio l'inizio al tratto di Centocelle/Gordiani, spiegando subito che chi prende la Prenestina ripercorre la via dei pellegrini dell'oracolo.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Completare la domanda finale rendendola più incisiva sul quartiere (la frase si interrompe a metà).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il nome originario era 'Via Gabina' (da Gabii), non 'via gallina' (anche se potrebbe essere un mero errore dell'audio o di trascrizione)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1042,
+   "token_out": 339,
+   "usd": 0.00205,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Nessun difetto grave riscontrato: aggancio immediato, ottima leggibilità delle scritte, mappa chiara e pertinente, ritmo ben calibrato e chiusura coinvolgente.",
+   "Nessun difetto lieve o bonus visivo da applicare: voto finale 8."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6170,
+   "token_out": 139,
+   "usd": 0.00515,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il nome originario era 'Via Gabina' (da Gabii), non 'via gallina' (anche se potrebbe essere un mero errore dell'audio o di trascrizione)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Il nome originario era 'Via Gabina' (da Gabii), non 'via gallina' (anche se potrebbe essere un mero errore dell'audio o di trascrizione)."
+ ],
+ "avvisi_codice": [
+  "coda di 4.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:54"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-monteverde-05-roma-zola",
+ "rubrica": "scritto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A3/a/scritto-qui-monteverde-05-roma-zola-1080p.mp4",
+ "titolo": "scritto qui monteverde 05 roma zola",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Villa Pamphilj e la vista di San Pietro è autentico e suggestivo per chi frequenta il parco.",
+   "Manca una vera azione o un colpo di scena narrativo: è solo una descrizione paesaggistica e contemplativa.",
+   "La domanda 'Che cosa vede Pierre in quella cupola?' resta senza risposta, togliendo mordente alla ricompensa finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiega brevemente cosa prova o comprende Pierre guardando la cupola (il simbolo del potere papale e la crisi della sua fede), invece di lasciare la domanda a vuoto prima di svelare il titolo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specifica meglio il punto del parco (ad esempio la terrazza o il belvedere verso San Pietro) per aiutare chi ci cammina a visualizzare esattamente il muretto.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1000,
+   "token_out": 296,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, immagini pertinenti del parco e rispetto dei tempi previsti dalla rubrica.",
+   "L'aggancio nei primi due secondi cita Villa Pamphili e la scheda iniziale specifica Monteverde.",
+   "Rivelazione del libro e invito finale ben impostati, nessun difetto grave o lieve riscontrato."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4691,
+   "token_out": 143,
+   "usd": 0.00405,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:10"
+}

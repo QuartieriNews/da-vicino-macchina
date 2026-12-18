@@ -1,0 +1,74 @@
+{
+ "id": "chi-era-monteverde-6",
+ "rubrica": "chi-era",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-12-monteverde/Chi era - Monteverde 6 - Piazza Rosolino Pilo.mp4",
+ "titolo": "Monteverde 6 - Piazza Rosolino Pilo",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con Monteverde si limita alla presenza della targa della piazza, senza alcuna connessione reale tra il quartiere e il personaggio.",
+   "Il racconto è una classica scheda biografica scolastica in ordine cronologico, priva di una vera sorpresa.",
+   "La chiusura e la domanda finale sono deboli e non stimolano una conversazione sulla vita del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiega perché proprio a Monteverde (quartiere legato alla Repubblica Romana del 1849 e al Gianicolo garibaldino) è intitolata una piazza a Pilo, creando un vero ponte locale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituisci l'elenco cronologico di date con un aneddoto specifico e sorprendente sulla sua audace traversata clandestina verso la Sicilia o sui suoi trascorsi a Roma nel 1849.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Formula una domanda finale che inviti a commentare sulla piazza reale (es. mercatino, vita di quartiere, angoli noti di piazza Rosolino Pilo).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Pilo e Corrao sbarcarono clandestinamente nei pressi di Messina (a Giardini/Sant'Alessio), ma l'insurrezione di Palermo era già iniziata il 4 aprile (rivolta della Gancia), quindi non arrivò prima dei moti.",
+   "Viene detto 'Palermo non insorge': probabilmente errore di trascrizione per 'Palermo insorge', ma la frase finale risulta confusa rispetto alla presa garibaldina."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1048,
+   "token_out": 473,
+   "usd": 0.00256,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata con ottimo aggancio territoriale, targa e mappa chiari.",
+   "Nessun difetto grave riscontrato: ritmo scorrevole, ottima leggibilità delle scritte e cartellini precisi.",
+   "Chiusura efficace con ritorno alla mappa e domanda aperta sul luogo."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 7260,
+   "token_out": 139,
+   "usd": 0.00597,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Pilo e Corrao sbarcarono clandestinamente nei pressi di Messina (a Giardini/Sant'Alessio), ma l'insurrezione di Palermo era già iniziata il 4 aprile (rivolta della Gancia), quindi non arrivò prima dei moti.",
+  "fatto da verificare: Viene detto 'Palermo non insorge': probabilmente errore di trascrizione per 'Palermo insorge', ma la frase finale risulta confusa rispetto alla presa garibaldina."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Pilo e Corrao sbarcarono clandestinamente nei pressi di Messina (a Giardini/Sant'Alessio), ma l'insurrezione di Palermo era già iniziata il 4 aprile (rivolta della Gancia), quindi non arrivò prima dei moti.",
+  "fatto da verificare: Viene detto 'Palermo non insorge': probabilmente errore di trascrizione per 'Palermo insorge', ma la frase finale risulta confusa rispetto alla presa garibaldina."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:03"
+}

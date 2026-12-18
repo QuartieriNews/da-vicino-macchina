@@ -1,0 +1,62 @@
+{
+ "id": "dipinto-qui-garbatella-mausoleo-di-cecilia-metella",
+ "rubrica": "dipinto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-garbatella-mausoleo-di-cecilia-metella.mp4",
+ "titolo": "dipinto qui garbatella mausoleo di cecilia metella",
+ "contenuto": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il Mausoleo di Cecilia Metella si trova sull'Appia Antica e non appartiene alle zone coperte dalla pagina Garbatella da vicino.",
+   "Manca completamente la specificità del quartiere.",
+   "Non c'è alcuna ricompensa locale o aggancio per chi abita a Garbatella o nelle zone limitrofe previste."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il soggetto con un monumento o scorcio realmente situato nell'area di Garbatella, Ostiense, San Paolo, Montagnola, Tor Marancia o Navigatori (es. Piramide Cestia, Gasometro, Basilica di San Paolo).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Mausoleo di Cecilia Metella non è a Garbatella né nelle zone coperte dall'account (Ostiense, San Paolo, Montagnola, Tor Marancia, Navigatori), ma nel Parco Regionale dell'Appia Antica."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 838,
+   "token_out": 297,
+   "usd": 0.00174,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Aggiunto mezzo punto (+0,5) per l'ottima resa visiva del disegno in stile leonardesco con scrittura speculare che arricchisce il quadro.",
+   "Struttura, ritmo, transizioni e leggibilità perfettamente conformi al format."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 135,
+   "usd": 0.00278,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il Mausoleo di Cecilia Metella non è a Garbatella né nelle zone coperte dall'account (Ostiense, San Paolo, Montagnola, Tor Marancia, Navigatori), ma nel Parco Regionale dell'Appia Antica."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:23"
+}

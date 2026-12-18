@@ -1,0 +1,163 @@
+{
+ "durata_s": 50.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": 0.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "più di 900 pacchi aperti in cinque anni di affari tuoi, ma prima Max giusti a un ragazzo di casetta Mattei sulla portuensse, classe 1968. A poco più di vent'anni quando sale sul palco di Stasire a Mi butto, il campionato degli imitatori di RAI II. Poi i ricominciò da due, corraffe la garra e straculte. Nele imitazioni, cristiano malgoglio, per fino con l'originale seduto accanto. Nel 2008 prende affari tuoi da Flavio Insigno. Da 2010, dalla voce a gru, il cattivo di cattilissime. A teatro diventa il marchese del grillo e nel 2025 passa al media set, al posto di Gerriscotti a caduta libera. Figlio di una commesse di umetà al meccanico, al palco lo dice così. Non dimentico tutti i sacrifici che hanno fatto per me i miei gentori.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 6.1,
+    "t": "più di 900 pacchi aperti in cinque anni di affari tuoi, ma prima Max giusti"
+   },
+   {
+    "da": 6.1,
+    "a": 10.6,
+    "t": "a un ragazzo di casetta Mattei sulla portuensse, classe 1968."
+   },
+   {
+    "da": 10.6,
+    "a": 14.9,
+    "t": "A poco più di vent'anni quando sale sul palco di Stasire a Mi butto, il"
+   },
+   {
+    "da": 14.9,
+    "a": 18.7,
+    "t": "campionato degli imitatori di RAI II. Poi i ricominciò da due, corraffe la"
+   },
+   {
+    "da": 18.7,
+    "a": 23.8,
+    "t": "garra e straculte. Nele imitazioni, cristiano malgoglio, per fino con l'originale"
+   },
+   {
+    "da": 23.8,
+    "a": 29.6,
+    "t": "seduto accanto. Nel 2008 prende affari tuoi da Flavio Insigno. Da 2010, dalla"
+   },
+   {
+    "da": 29.6,
+    "a": 34.6,
+    "t": "voce a gru, il cattivo di cattilissime. A teatro diventa il marchese del grillo e"
+   },
+   {
+    "da": 34.6,
+    "a": 39.6,
+    "t": "nel 2025 passa al media set, al posto di Gerriscotti a caduta libera."
+   },
+   {
+    "da": 39.6,
+    "a": 44.4,
+    "t": "Figlio di una commesse di umetà al meccanico, al palco lo dice così. Non"
+   },
+   {
+    "da": 44.4,
+    "a": 48.6,
+    "t": "dimentico tutti i sacrifici che hanno fatto per me i miei gentori."
+   }
+  ],
+  "fine_voce_s": 48.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 1.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.299999237060547,
+    13.199999809265137,
+    7.0
+   ],
+   [
+    5.599999904632568,
+    18.399999618530273,
+    2.9000000953674316
+   ],
+   [
+    27.700000762939453,
+    24.600000381469727,
+    30.700000762939453
+   ],
+   [
+    20.799999237060547,
+    21.200000762939453,
+    27.299999237060547
+   ],
+   [
+    4.5,
+    14.300000190734863,
+    5.400000095367432
+   ],
+   [
+    8.699999809265137,
+    13.399999618530273,
+    7.400000095367432
+   ],
+   [
+    8.899999618530273,
+    35.599998474121094,
+    11.300000190734863
+   ],
+   [
+    9.100000381469727,
+    23.5,
+    13.899999618530273
+   ],
+   [
+    9.300000190734863,
+    26.5,
+    9.800000190734863
+   ],
+   [
+    5.300000190734863,
+    9.300000190734863,
+    8.100000381469727
+   ],
+   [
+    19.700000762939453,
+    20.299999237060547,
+    16.5
+   ],
+   [
+    22.399999618530273,
+    21.100000381469727,
+    15.199999809265137
+   ],
+   [
+    5.599999904632568,
+    8.899999618530273,
+    18.200000762939453
+   ],
+   [
+    12.399999618530273,
+    23.100000381469727,
+    33.599998474121094
+   ],
+   [
+    10.899999618530273,
+    14.699999809265137,
+    9.600000381469727
+   ],
+   [
+    14.600000381469727,
+    23.700000762939453,
+    8.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "picco audio 0.8 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-marconi-max-giusti"
+}

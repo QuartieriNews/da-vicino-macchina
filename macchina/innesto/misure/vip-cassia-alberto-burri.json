@@ -1,0 +1,161 @@
+{
+ "durata_s": 59.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il più grande artista di via di Grotto Rossa, prima era un medico, Alberto Burri, laureato a Perugia nel 1940, parte per la guerra com'è tenente medico. L'ottomaggio 1943 viene catturato in Nordafrica e spedito in Texas, nel campo di prigionia di Herroford, ci resta 18 mesi, elli che decide di dipingere. Arroma, lavora con materiali poveri, sacchi di Giuta, Catrame, Mufe, poi il fuoco, brucia legno, carta, plastica, sono le combustioni. Nel 1960 ha una sala sua alla biannale di Venezia, vince il premio della critica e si trasferisce in via di Grotto Rossa, allora fuori Roma. Più tardi, a Gibellina, distrutta dal terremoto del 1968, ricopre le macerie con un sudario di cemento bianco, quasi 90 mila metri quadrati, e il grande Cretton.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.3,
+    "t": "Il più grande artista di via di Grotto Rossa, prima era un medico, Alberto Burri,"
+   },
+   {
+    "da": 6.3,
+    "a": 11.3,
+    "t": "laureato a Perugia nel 1940, parte per la guerra com'è tenente medico."
+   },
+   {
+    "da": 11.3,
+    "a": 17.9,
+    "t": "L'ottomaggio 1943 viene catturato in Nordafrica e spedito in Texas, nel campo di"
+   },
+   {
+    "da": 17.9,
+    "a": 23.3,
+    "t": "prigionia di Herroford, ci resta 18 mesi, elli che decide di dipingere."
+   },
+   {
+    "da": 24.3,
+    "a": 31.3,
+    "t": "Arroma, lavora con materiali poveri, sacchi di Giuta, Catrame, Mufe, poi il fuoco,"
+   },
+   {
+    "da": 31.3,
+    "a": 36.3,
+    "t": "brucia legno, carta, plastica, sono le combustioni."
+   },
+   {
+    "da": 36.3,
+    "a": 42.8,
+    "t": "Nel 1960 ha una sala sua alla biannale di Venezia, vince il premio della critica e si trasferisce"
+   },
+   {
+    "da": 42.8,
+    "a": 48.8,
+    "t": "in via di Grotto Rossa, allora fuori Roma. Più tardi, a Gibellina, distrutta dal terremoto"
+   },
+   {
+    "da": 48.8,
+    "a": 55.8,
+    "t": "del 1968, ricopre le macerie con un sudario di cemento bianco, quasi 90 mila metri quadrati,"
+   },
+   {
+    "da": 55.8,
+    "a": 57.8,
+    "t": "e il grande Cretton."
+   }
+  ],
+  "fine_voce_s": 57.8,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    14.5,
+    40.0,
+    47.20000076293945
+   ],
+   [
+    25.700000762939453,
+    15.699999809265137,
+    24.0
+   ],
+   [
+    16.700000762939453,
+    16.399999618530273,
+    19.0
+   ],
+   [
+    4.199999809265137,
+    16.899999618530273,
+    10.600000381469727
+   ],
+   [
+    18.0,
+    14.0,
+    12.800000190734863
+   ],
+   [
+    10.399999618530273,
+    23.100000381469727,
+    6.699999809265137
+   ],
+   [
+    3.9000000953674316,
+    16.399999618530273,
+    11.199999809265137
+   ],
+   [
+    4.300000190734863,
+    18.100000381469727,
+    13.199999809265137
+   ],
+   [
+    10.399999618530273,
+    16.899999618530273,
+    8.5
+   ],
+   [
+    4.300000190734863,
+    9.100000381469727,
+    7.300000190734863
+   ],
+   [
+    6.099999904632568,
+    21.700000762939453,
+    10.800000190734863
+   ],
+   [
+    12.300000190734863,
+    33.20000076293945,
+    46.79999923706055
+   ],
+   [
+    12.800000190734863,
+    25.799999237060547,
+    38.400001525878906
+   ],
+   [
+    11.699999809265137,
+    16.700000762939453,
+    22.299999237060547
+   ],
+   [
+    4.300000190734863,
+    20.0,
+    8.800000190734863
+   ],
+   [
+    5.599999904632568,
+    19.899999618530273,
+    5.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cassia-alberto-burri"
+}

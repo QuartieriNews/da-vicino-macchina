@@ -1,0 +1,78 @@
+{
+ "id": "vip-trieste-margherita-buy",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-margherita-buy.mp4",
+ "titolo": "vip trieste margherita buy",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con il quartiere è ridotto a una sola frase generica su piazza Mincio, poi diventa una sfilza di film e premi",
+   "Manca completamente un aneddoto o un episodio di vita vissuta radicato nel quartiere",
+   "Manca la domanda finale per stimolare i commenti di chi abita in zona"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli ed episodi reali della sua infanzia o vita al Coppedè (es. quale scuola ha fatto, ricordi specifici delle strade) togliendo l'elenco enciclopedico dei David di Donatello",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta al quartiere, ad esempio chiedendo qual è il suo film più amato o se qualcuno l'ha mai incrociata in zona",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1099,
+   "token_out": 293,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto perché nei primi 2 secondi a voce non viene citato il nome corretto d'apertura («quartieri Trieste e Salario»).",
+   "Togliamo 1 punto perché Margherita Buy e i suoi film non vengono mai mostrati, lasciando cartelli grafici generici su sfondo a tenda per oltre 20 secondi.",
+   "Togliamo 0,5 punti per la domanda finale scollegata dall'argomento del video (chiede solo se passate dalla fontana anziché legarsi all'attrice)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 pronunciare e scrivere chiaramente «quartieri Trieste e Salario» all'inizio, anziché partire subito con «Al liceo prende ripetizioni...».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:03 a 00:11 e da 00:19 a 00:41 sostituire la sequenza di cartelli di testo generici con foto d'archivio o spezzoni dei luoghi ed elementi citati.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:46 formulare una domanda finale coerente con la storia di Margherita Buy (es. chiedendo qual è il suo film preferito girato o legato al quartiere).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5569,
+   "token_out": 425,
+   "usd": 0.00577,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:00"
+}

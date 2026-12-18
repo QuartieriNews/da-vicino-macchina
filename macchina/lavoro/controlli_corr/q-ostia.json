@@ -1,0 +1,166 @@
+{
+ "durata_s": 47.6,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Ostia 1940 vediamo chi se lo ricorta ed ecco a voi il quizzone di Ostia Gira la ruona tema di oggi com'era 27 ottobre 1940 sul lungomare di Ostia si inaugura un simbolo della città quale? il faro, il porto o il pontile? 5 secondi il pontile distrutto in guerra è ricostruito più volte l'ultima nel 1982 tra doppi quale è lo stabilimento banneare più antico di Ostia? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Ostia 1940 vediamo chi se lo ricorta"
+   },
+   {
+    "da": 5.2,
+    "a": 8.4,
+    "t": "ed ecco a voi il quizzone di Ostia"
+   },
+   {
+    "da": 8.4,
+    "a": 11.9,
+    "t": "Gira la ruona"
+   },
+   {
+    "da": 11.9,
+    "a": 14.2,
+    "t": "tema di oggi com'era"
+   },
+   {
+    "da": 14.2,
+    "a": 17.3,
+    "t": "27 ottobre 1940"
+   },
+   {
+    "da": 17.3,
+    "a": 21.1,
+    "t": "sul lungomare di Ostia si inaugura un simbolo della città"
+   },
+   {
+    "da": 21.1,
+    "a": 25.7,
+    "t": "quale? il faro, il porto o il pontile?"
+   },
+   {
+    "da": 25.7,
+    "a": 27.0,
+    "t": "5 secondi"
+   },
+   {
+    "da": 31.9,
+    "a": 36.2,
+    "t": "il pontile distrutto in guerra è ricostruito più volte"
+   },
+   {
+    "da": 36.3,
+    "a": 38.3,
+    "t": "l'ultima nel 1982"
+   },
+   {
+    "da": 38.3,
+    "a": 43.1,
+    "t": "tra doppi quale è lo stabilimento banneare più antico di Ostia?"
+   },
+   {
+    "da": 43.1,
+    "a": 45.1,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 45.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.0 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.24 LUFS, picco -0.42)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   10.100000381469727,
+   22.200000762939453,
+   7.900000095367432
+  ],
+  [
+   10.699999809265137,
+   29.899999618530273,
+   9.0
+  ],
+  [
+   10.5,
+   26.899999618530273,
+   3.200000047683716
+  ],
+  [
+   11.399999618530273,
+   18.899999618530273,
+   0.800000011920929
+  ],
+  [
+   11.899999618530273,
+   19.399999618530273,
+   9.199999809265137
+  ],
+  [
+   26.600000381469727,
+   1.7000000476837158,
+   0.800000011920929
+  ],
+  [
+   26.600000381469727,
+   1.7999999523162842,
+   0.8999999761581421
+  ],
+  [
+   26.5,
+   4.699999809265137,
+   0.699999988079071
+  ],
+  [
+   26.200000762939453,
+   12.800000190734863,
+   0.5
+  ],
+  [
+   26.299999237060547,
+   13.0,
+   6.300000190734863
+  ],
+  [
+   26.5,
+   12.800000190734863,
+   3.200000047683716
+  ],
+  [
+   14.199999809265137,
+   24.700000762939453,
+   6.699999809265137
+  ],
+  [
+   14.300000190734863,
+   24.700000762939453,
+   5.0
+  ],
+  [
+   19.700000762939453,
+   6.400000095367432,
+   3.5
+  ],
+  [
+   19.799999237060547,
+   28.600000381469727,
+   3.5
+  ],
+  [
+   19.799999237060547,
+   31.200000762939453,
+   13.0
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.56
+}

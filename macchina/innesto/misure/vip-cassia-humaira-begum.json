@@ -1,0 +1,151 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 1,
+ "voce": {
+  "testo": "Olgiata via Cassia. Qui in una villa modesta vive per 29 anni in esilio una regina, umaira Begum, l'ultima regina dell'Afghanistan. Nel 1931 sposa il Cugino, il principi per editario Mohamed Zaira. Due anni dopo il marito sale al trono, lei diventa regina. Nel 1946 nasce sotto la sua protezione la società delle donne. Nell'agosto 1959, all'apparata per la festa nazionale, compare senza velo nel palco reale. Sostiene così l'invito del governo alle donne a toglierlo. Nel 1973, mentre il re è in Italia per curarsi, un colpo di stato abolisce la monarchia, inizialesiglio romano. Nel 2002 il re re re entra a Cabulla. Lei si prepara a raggiungerlo, ma muore poche settimani prima. Riposa nel mausoleo reale di Cabulla.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.7,
+    "t": "Olgiata via Cassia. Qui in una villa modesta vive per 29 anni in esilio una regina,"
+   },
+   {
+    "da": 7.7,
+    "a": 15.1,
+    "t": "umaira Begum, l'ultima regina dell'Afghanistan. Nel 1931 sposa il Cugino, il"
+   },
+   {
+    "da": 15.1,
+    "a": 20.9,
+    "t": "principi per editario Mohamed Zaira. Due anni dopo il marito sale al trono, lei diventa"
+   },
+   {
+    "da": 20.9,
+    "a": 28.0,
+    "t": "regina. Nel 1946 nasce sotto la sua protezione la società delle donne. Nell'agosto"
+   },
+   {
+    "da": 28.0,
+    "a": 34.7,
+    "t": "1959, all'apparata per la festa nazionale, compare senza velo nel palco reale. Sostiene così"
+   },
+   {
+    "da": 34.7,
+    "a": 40.9,
+    "t": "l'invito del governo alle donne a toglierlo. Nel 1973, mentre il re è in Italia per curarsi,"
+   },
+   {
+    "da": 40.9,
+    "a": 48.3,
+    "t": "un colpo di stato abolisce la monarchia, inizialesiglio romano. Nel 2002 il re re re entra a Cabulla."
+   },
+   {
+    "da": 48.3,
+    "a": 54.8,
+    "t": "Lei si prepara a raggiungerlo, ma muore poche settimani prima. Riposa nel mausoleo reale di Cabulla."
+   }
+  ],
+  "fine_voce_s": 54.8,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 1.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    30.299999237060547,
+    36.400001525878906,
+    20.299999237060547
+   ],
+   [
+    4.900000095367432,
+    15.0,
+    11.199999809265137
+   ],
+   [
+    26.899999618530273,
+    19.299999237060547,
+    19.700000762939453
+   ],
+   [
+    34.099998474121094,
+    29.700000762939453,
+    21.799999237060547
+   ],
+   [
+    26.0,
+    34.0,
+    27.5
+   ],
+   [
+    5.0,
+    7.099999904632568,
+    12.100000381469727
+   ],
+   [
+    31.0,
+    24.600000381469727,
+    23.200000762939453
+   ],
+   [
+    31.700000762939453,
+    31.399999618530273,
+    21.299999237060547
+   ],
+   [
+    8.199999809265137,
+    23.200000762939453,
+    18.5
+   ],
+   [
+    10.399999618530273,
+    32.099998474121094,
+    19.299999237060547
+   ],
+   [
+    13.0,
+    10.0,
+    12.800000190734863
+   ],
+   [
+    12.899999618530273,
+    13.699999809265137,
+    14.399999618530273
+   ],
+   [
+    6.900000095367432,
+    14.100000381469727,
+    7.400000095367432
+   ],
+   [
+    16.600000381469727,
+    20.600000381469727,
+    15.600000381469727
+   ],
+   [
+    4.900000095367432,
+    19.299999237060547,
+    7.900000095367432
+   ],
+   [
+    12.300000190734863,
+    21.200000762939453,
+    6.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Olgiata via Cassia. Qui in una villa modesta vive per 29 anni in esilio una regi…»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "vip-cassia-humaira-begum"
+}

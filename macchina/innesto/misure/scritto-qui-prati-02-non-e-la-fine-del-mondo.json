@@ -1,0 +1,156 @@
+{
+ "durata_s": 40.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Prati, è matre intanni e fa la stagista nel cinema. Il contatto però noglielorinovano. Un giorno qui fa un colloquio, va male. De l'usa cammina tra questi palazzi eleganti e si ritrova davanti alla bottega di una sarta vestiti per bambini. Entra e lì dentro ritrova la calma e anche un lavoro. Ma presto intorno a quella bottega, comincia a girare un produttore. A fascinante, questa storia è in un libro, non è la fine del mondo, di Alessia Gazzola. E tu apprati, dove ritrovi la calma?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.1,
+    "t": "Prati, è matre intanni e fa la stagista nel cinema."
+   },
+   {
+    "da": 5.1,
+    "a": 7.8,
+    "t": "Il contatto però noglielorinovano."
+   },
+   {
+    "da": 7.8,
+    "a": 11.4,
+    "t": "Un giorno qui fa un colloquio, va male."
+   },
+   {
+    "da": 11.4,
+    "a": 16.0,
+    "t": "De l'usa cammina tra questi palazzi eleganti e si ritrova davanti alla bottega di una"
+   },
+   {
+    "da": 16.0,
+    "a": 18.7,
+    "t": "sarta vestiti per bambini."
+   },
+   {
+    "da": 18.7,
+    "a": 23.8,
+    "t": "Entra e lì dentro ritrova la calma e anche un lavoro."
+   },
+   {
+    "da": 23.8,
+    "a": 28.2,
+    "t": "Ma presto intorno a quella bottega, comincia a girare un produttore."
+   },
+   {
+    "da": 28.2,
+    "a": 34.9,
+    "t": "A fascinante, questa storia è in un libro, non è la fine del mondo, di Alessia Gazzola."
+   },
+   {
+    "da": 34.9,
+    "a": 38.2,
+    "t": "E tu apprati, dove ritrovi la calma?"
+   }
+  ],
+  "fine_voce_s": 38.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.299999237060547,
+    30.700000762939453,
+    17.100000381469727
+   ],
+   [
+    11.899999618530273,
+    34.400001525878906,
+    17.600000381469727
+   ],
+   [
+    12.0,
+    49.400001525878906,
+    30.799999237060547
+   ],
+   [
+    14.300000190734863,
+    50.599998474121094,
+    31.0
+   ],
+   [
+    22.5,
+    35.20000076293945,
+    18.600000381469727
+   ],
+   [
+    25.899999618530273,
+    41.099998474121094,
+    19.5
+   ],
+   [
+    23.299999237060547,
+    44.29999923706055,
+    16.600000381469727
+   ],
+   [
+    22.899999618530273,
+    29.200000762939453,
+    16.0
+   ],
+   [
+    21.200000762939453,
+    53.5,
+    33.599998474121094
+   ],
+   [
+    11.399999618530273,
+    36.5,
+    17.100000381469727
+   ],
+   [
+    11.199999809265137,
+    39.0,
+    16.5
+   ],
+   [
+    11.199999809265137,
+    38.099998474121094,
+    16.100000381469727
+   ],
+   [
+    20.799999237060547,
+    44.70000076293945,
+    31.100000381469727
+   ],
+   [
+    21.899999618530273,
+    42.099998474121094,
+    31.0
+   ],
+   [
+    19.399999618530273,
+    26.0,
+    12.300000190734863
+   ],
+   [
+    19.399999618530273,
+    26.0,
+    12.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Prati, è matre intanni e fa la stagista nel cinema. Il contatto però noglielorin…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-prati-02-non-e-la-fine-del-mondo"
+}

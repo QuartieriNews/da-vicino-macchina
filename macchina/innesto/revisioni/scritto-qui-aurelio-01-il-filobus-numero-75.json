@@ -1,0 +1,66 @@
+{
+ "id": "scritto-qui-aurelio-01-il-filobus-numero-75",
+ "rubrica": "scritto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A1/a/scritto-qui-aurelio-01-il-filobus-numero-75-1080p.mp4",
+ "titolo": "scritto qui aurelio 01 il filobus numero 75",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La favola del filobus 75 di Rodari è iconica, poetica e calata perfettamente lungo via Aurelia Antica.",
+   "Il format 'Scritto qui' è rispettato: racconta la storia e svela libro e autore solo alla fine.",
+   "L'Aurelia Antica fa da sfondo al confine della zona, ma si poteva valorizzare un punto più riconoscibile per chi ci abita oggi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio dove si ferma il filobus lungo l'Aurelia Antica (es. altezza Villa Pamphili o bivio con via di Bravetta) per dare un riferimento più vivido a chi vive in zona.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nella favola originale di Rodari, il capolinea previsto era 'Piazza Fiume' (non Fionne) e il mezzo era il 'filobus numero 75', ma corre per via Aurelia Antica fino a fuori porta verso i prati: l'Aurelia Antica costeggia Villa Pamphili, zona di confine per il quartiere Aurelio."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1014,
+   "token_out": 325,
+   "usd": 0.00198,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): a 0-2 s l'apertura dice 'Aurelia Antica' invece di specificare 'quartiere Aurelio', contravvenendo alla regola dei nomi dell'account.",
+   "Nessun altro difetto grave o lieve riscontrato, grafica e narrazione scorrono bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s nella prima scritta e nella prima frase pronunciata dalla voce sostituire 'Aurelia Antica' con 'quartiere Aurelio' (o integrarlo chiaramente, es. 'Nel quartiere Aurelio, sull'Aurelia Antica')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4957,
+   "token_out": 233,
+   "usd": 0.00459,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nella favola originale di Rodari, il capolinea previsto era 'Piazza Fiume' (non Fionne) e il mezzo era il 'filobus numero 75', ma corre per via Aurelia Antica fino a fuori porta verso i prati: l'Aurelia Antica costeggia Villa Pamphili, zona di confine per il quartiere Aurelio."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Nella favola originale di Rodari, il capolinea previsto era 'Piazza Fiume' (non Fionne) e il mezzo era il 'filobus numero 75', ma corre per via Aurelia Antica fino a fuori porta verso i prati: l'Aurelia Antica costeggia Villa Pamphili, zona di confine per il quartiere Aurelio."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:01"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "quiz-quizzone-torre-angela-1",
+ "rubrica": "il-quizzone",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-b/quiz-quizzone-torre-angela-1.mp4",
+ "titolo": "Il 9 novembre 2014 a Torre Angela arriva una novità attesa da anni. Quale?",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sulla data di apertura della Metro C è fin troppo facile e ovvia per chiunque viva nel quadrante est.",
+   "La spiegazione non offre nessuna curiosità o aneddoto locale sorprendente, si limita a dire ciò che già si sa.",
+   "La domanda di raddoppio ('dove arriva oggi') è banale cultura generale sulla mobilità di Roma, non c'è sfida per il quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella spiegazione un dettaglio poco noto sui cantieri della stazione Torre Angela o sul vecchio trenino delle vicinali per dare vero valore locale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda di raddoppio rendendola più specifica sul quartiere anziché chiedere il capolinea attuale noto a tutta Roma.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1186,
+   "token_out": 281,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: la prima domanda arriva attorno ai 14 secondi (-1 grave).",
+   "Struttura del quiz chiara e grafiche ben leggibili.",
+   "Presenza puntuale delle immagini per risposta e raddoppio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 14 s la domanda arriva in ritardo: velocizzare la fase di sigla e ruota.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5428,
+   "token_out": 181,
+   "usd": 0.00475,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:35"
+}

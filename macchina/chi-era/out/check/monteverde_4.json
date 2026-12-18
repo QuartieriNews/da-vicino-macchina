@@ -1,0 +1,109 @@
+{
+ "slug": "monteverde_4",
+ "durata": 62.72,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 4.06,
+   "durata": 4.06,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 4.06,
+   "a": 7.98,
+   "durata": 3.92,
+   "immagine": "chi-era-monteverde-p-za-s-pietro-in-montorio-targa-in-memoria-della-difesa-di-roma-del-1849-1877-p1.jpg"
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 7.98,
+   "a": 11.24,
+   "durata": 3.26,
+   "immagine": "monteverde_4.png"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 11.24,
+   "a": 18.14,
+   "durata": 6.9,
+   "immagine": "chi-era-monteverde-sacro-monte-di-varese-panorama.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 18.14,
+   "a": 20.42,
+   "durata": 2.28,
+   "immagine": ""
+  },
+  {
+   "scena": "DateScene",
+   "da": 20.42,
+   "a": 23.32,
+   "durata": 2.9,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 23.32,
+   "a": 29.04,
+   "durata": 5.72,
+   "immagine": "chi-era-monteverde-gabinio-dintorni-di-varese-dalla-stazione-superiore-del-tram-del-s-o-monte-vares.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 29.04,
+   "a": 34.32,
+   "durata": 5.28,
+   "immagine": "chi-era-monteverde-giacomo-medici-difende-dal-vascello-la-repubblica-romana.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 34.32,
+   "a": 42.92,
+   "durata": 8.6,
+   "immagine": "chi-era-monteverde-22-francesco-daverio.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 42.92,
+   "a": 46.56,
+   "durata": 3.64,
+   "immagine": "chi-era-monteverde-villa-corsini-a-roma-nel-1849.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 46.56,
+   "a": 48.34,
+   "durata": 1.78,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 48.34,
+   "a": 51.4,
+   "durata": 3.06,
+   "immagine": "chi-era-monteverde-porta-san-pancrazio-77563956.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 51.4,
+   "a": 54.98,
+   "durata": 3.58,
+   "immagine": ""
+  },
+  {
+   "scena": "Closing3",
+   "da": 54.98,
+   "a": 60.52,
+   "durata": 5.54,
+   "immagine": ""
+  }
+ ],
+ "problemi": [
+  "PhotoScene ferma 8.6 s (massimo 8)",
+  "cartello di solo testo di 3.58 s (massimo 3)"
+ ]
+}

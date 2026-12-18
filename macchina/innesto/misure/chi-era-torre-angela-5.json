@@ -1,0 +1,181 @@
+{
+ "durata_s": 63.04,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Torre Angela c'è la via di un castello comprato all'asta, dopo un processo famoso, è via di Torre Nova. Ma attattiveviene il nome dalla tenuta di Torre Nova sulla Casilina. Nel 1562 la compra la famiglia Cenci e Francesco Cincila in grandi chefino a oltre 1700 wetteri, poi Francesco viene assassinato e del delitto sono accusati suoi familiari. Dopo le esecuzione di Beatrice Cincila, nel 1599, i loro beni vengono confiscati e in mistia all'asta. Torre Nova la compra Gian Francesco al Do' Brandini, parente proprio di papa Clemente Oittavo, che aveva voluto la condanna. A torno alla vecchia torre, fa costruire un castello merrato e una ghesa. Ma se lo go de poco? Parti per combattere contro i torchi in New Delhi e il limore nel 1601. E tu passando da via di Torre Nova? Hai mai mandato le mirlatore del castello.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 6.0,
+    "t": "A Torre Angela c'è la via di un castello comprato all'asta, dopo un processo famoso,"
+   },
+   {
+    "da": 6.0,
+    "a": 8.1,
+    "t": "è via di Torre Nova."
+   },
+   {
+    "da": 8.1,
+    "a": 12.9,
+    "t": "Ma attattiveviene il nome dalla tenuta di Torre Nova sulla Casilina."
+   },
+   {
+    "da": 12.9,
+    "a": 20.2,
+    "t": "Nel 1562 la compra la famiglia Cenci e Francesco Cincila in grandi chefino a oltre"
+   },
+   {
+    "da": 20.2,
+    "a": 27.3,
+    "t": "1700 wetteri, poi Francesco viene assassinato e del delitto sono accusati suoi familiari."
+   },
+   {
+    "da": 27.3,
+    "a": 33.6,
+    "t": "Dopo le esecuzione di Beatrice Cincila, nel 1599, i loro beni vengono confiscati e"
+   },
+   {
+    "da": 33.6,
+    "a": 35.4,
+    "t": "in mistia all'asta."
+   },
+   {
+    "da": 35.4,
+    "a": 41.2,
+    "t": "Torre Nova la compra Gian Francesco al Do' Brandini, parente proprio di papa Clemente Oittavo,"
+   },
+   {
+    "da": 41.2,
+    "a": 43.2,
+    "t": "che aveva voluto la condanna."
+   },
+   {
+    "da": 43.2,
+    "a": 48.5,
+    "t": "A torno alla vecchia torre, fa costruire un castello merrato e una ghesa."
+   },
+   {
+    "da": 48.5,
+    "a": 50.1,
+    "t": "Ma se lo go de poco?"
+   },
+   {
+    "da": 50.1,
+    "a": 55.0,
+    "t": "Parti per combattere contro i torchi in New Delhi e il limore nel 1601."
+   },
+   {
+    "da": 55.7,
+    "a": 58.0,
+    "t": "E tu passando da via di Torre Nova?"
+   },
+   {
+    "da": 58.0,
+    "a": 60.0,
+    "t": "Hai mai mandato le mirlatore del castello."
+   }
+  ],
+  "fine_voce_s": 60.0,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.799999237060547,
+    16.600000381469727,
+    4.099999904632568
+   ],
+   [
+    14.600000381469727,
+    16.799999237060547,
+    7.900000095367432
+   ],
+   [
+    6.800000190734863,
+    11.899999618530273,
+    11.0
+   ],
+   [
+    8.199999809265137,
+    20.0,
+    11.899999618530273
+   ],
+   [
+    15.699999809265137,
+    22.100000381469727,
+    15.699999809265137
+   ],
+   [
+    14.600000381469727,
+    26.5,
+    19.899999618530273
+   ],
+   [
+    9.800000190734863,
+    17.0,
+    12.899999618530273
+   ],
+   [
+    22.700000762939453,
+    25.700000762939453,
+    22.0
+   ],
+   [
+    22.899999618530273,
+    26.100000381469727,
+    22.899999618530273
+   ],
+   [
+    26.899999618530273,
+    35.400001525878906,
+    29.600000381469727
+   ],
+   [
+    24.700000762939453,
+    30.899999618530273,
+    23.700000762939453
+   ],
+   [
+    5.400000095367432,
+    12.199999809265137,
+    14.800000190734863
+   ],
+   [
+    24.899999618530273,
+    35.29999923706055,
+    27.200000762939453
+   ],
+   [
+    19.5,
+    20.0,
+    24.700000762939453
+   ],
+   [
+    15.5,
+    27.100000381469727,
+    6.199999809265137
+   ],
+   [
+    18.799999237060547,
+    31.200000762939453,
+    18.700000762939453
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torre-angela-5"
+}

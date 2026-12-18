@@ -1,0 +1,77 @@
+{
+ "id": "vip-trieste-marco-pannella",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-marco-pannella.mp4",
+ "titolo": "vip trieste marco pannella",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale della rubrica: aver solo studiato nel quartiere (al Giulio Cesare) non basta.",
+   "Manca del tutto il racconto di dove vivesse o di una vera vita di quartiere.",
+   "Diventa un riassunto enciclopedico e generico delle battaglie politiche nazionali di Pannella."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dove abitava a Trieste-Salario con la famiglia (via/piazza specifica) e un aneddoto legato a quegli anni nel quartiere, altrimenti il soggetto non rispetta le regole.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare la lista di battaglie politiche generiche per fare spazio al legame reale con il quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Pannella è morto nel 2016, non nel 2011 (il testo dice 'a Roma nel 2011' forse riferito alla morte o a una carica, creando confusione cronologica)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1107,
+   "token_out": 328,
+   "usd": 0.00206,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Tolgo 1 punto (grave): la prima scritta e la prima frase dicono solo «Corso Trieste» invece di nominare i «quartieri Trieste e Salario».",
+   "Tolgo 1 punto (grave): quasi tutto il video (da 0:08 a 0:49, oltre 40 secondi) è costituito da cartelli grafici di solo testo/icone senza foto o luoghi reali di Pannella.",
+   "Il ritmo è scorrevole e la domanda finale è corretta, ma la parte visiva è priva dei luoghi e delle immagini storiche del protagonista."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 all'apertura la prima scritta e la voce devono dire «quartieri Trieste e Salario» e non solo «Corso Trieste»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "da 00:08 a 00:49 sostituire le schermate di testo generico/icone con foto d'archivio di Marco Pannella e dei luoghi della sua vita",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6305,
+   "token_out": 344,
+   "usd": 0.00602,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Corso Trieste, l'iceo classico Giulio Cesare. Qui finisce gli studi un ragazzo a…»): va detto «quartieri Trieste e Salario»",
+  "fatto da verificare: Pannella è morto nel 2016, non nel 2011 (il testo dice 'a Roma nel 2011' forse riferito alla morte o a una carica, creando confusione cronologica)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:00"
+}

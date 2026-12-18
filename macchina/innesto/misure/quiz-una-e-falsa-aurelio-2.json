@@ -1,0 +1,188 @@
+{
+ "durata_s": 55.6,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conoscita vero aurelio, una di queste tre è falsa. Uno, piazza più un dicesimo ricorda un papa al pianista, fu il primo a salire il Monte Rosa dalla paretesta. Due, via Maria Malibran ricorda una cantante con più di 3 ottavi di voce, morta avvento 8 anni. Tri, più quinto, a cui è dedicato un largo, è stato il primo papa vestito di bianco. Qual è falsa? Quattro secondi. Vero, tre, falso. È una leggenda, i papi portavamo già la vesti bianca, noi ci aggiunse sotto il saio bianco dei domenicani. Ci sei cascato? Scrivi uno, due o tre. Poi vi sembrava falsa.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.3,
+    "t": "Conoscita vero aurelio, una di queste tre è falsa."
+   },
+   {
+    "da": 5.3,
+    "a": 11.5,
+    "t": "Uno, piazza più un dicesimo ricorda un papa al pianista, fu il primo a salire il"
+   },
+   {
+    "da": 11.5,
+    "a": 13.7,
+    "t": "Monte Rosa dalla paretesta."
+   },
+   {
+    "da": 13.7,
+    "a": 20.2,
+    "t": "Due, via Maria Malibran ricorda una cantante con più di 3 ottavi di voce, morta avvento"
+   },
+   {
+    "da": 20.2,
+    "a": 21.2,
+    "t": "8 anni."
+   },
+   {
+    "da": 21.2,
+    "a": 26.6,
+    "t": "Tri, più quinto, a cui è dedicato un largo, è stato il primo papa vestito di"
+   },
+   {
+    "da": 26.6,
+    "a": 27.6,
+    "t": "bianco."
+   },
+   {
+    "da": 27.6,
+    "a": 28.6,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 28.6,
+    "a": 36.9,
+    "t": "Quattro secondi."
+   },
+   {
+    "da": 36.9,
+    "a": 38.9,
+    "t": "Vero, tre, falso."
+   },
+   {
+    "da": 38.9,
+    "a": 44.5,
+    "t": "È una leggenda, i papi portavamo già la vesti bianca, noi ci aggiunse sotto il saio bianco"
+   },
+   {
+    "da": 44.5,
+    "a": 45.5,
+    "t": "dei domenicani."
+   },
+   {
+    "da": 45.5,
+    "a": 47.7,
+    "t": "Ci sei cascato?"
+   },
+   {
+    "da": 47.7,
+    "a": 50.7,
+    "t": "Scrivi uno, due o tre."
+   },
+   {
+    "da": 50.7,
+    "a": 51.7,
+    "t": "Poi vi sembrava falsa."
+   }
+  ],
+  "fine_voce_s": 51.7,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.800000190734863,
+    16.200000762939453,
+    1.100000023841858
+   ],
+   [
+    15.800000190734863,
+    19.200000762939453,
+    1.100000023841858
+   ],
+   [
+    16.0,
+    30.399999618530273,
+    6.5
+   ],
+   [
+    16.0,
+    30.399999618530273,
+    6.5
+   ],
+   [
+    12.100000381469727,
+    26.100000381469727,
+    6.400000095367432
+   ],
+   [
+    12.199999809265137,
+    26.0,
+    6.400000095367432
+   ],
+   [
+    18.700000762939453,
+    31.600000381469727,
+    6.900000095367432
+   ],
+   [
+    19.100000381469727,
+    32.099998474121094,
+    6.900000095367432
+   ],
+   [
+    15.600000381469727,
+    26.200000762939453,
+    1.100000023841858
+   ],
+   [
+    15.600000381469727,
+    26.200000762939453,
+    2.9000000953674316
+   ],
+   [
+    14.899999618530273,
+    30.200000762939453,
+    1.100000023841858
+   ],
+   [
+    20.399999618530273,
+    35.099998474121094,
+    1.100000023841858
+   ],
+   [
+    20.5,
+    35.20000076293945,
+    1.100000023841858
+   ],
+   [
+    8.699999809265137,
+    0.800000011920929,
+    1.100000023841858
+   ],
+   [
+    9.5,
+    12.100000381469727,
+    1.100000023841858
+   ],
+   [
+    10.899999618530273,
+    17.399999618530273,
+    8.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Conoscita vero aurelio, una di queste tre è falsa. Uno, piazza più un dicesimo r…»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-aurelio-2"
+}

@@ -1,0 +1,69 @@
+{
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La 'Fontana delle Rane' a piazza Mincio è famosissima: chiedere quali animali la decorano è un quiz elementare e senza sfida per chi vive nel quartiere.",
+   "L'aneddoto del bagno dei Beatles dopo la serata al Piper è trito e noto a qualunque romano, non aggiunge alcuna scoperta locale.",
+   "La domanda di raddoppio sul locale di provenienza dei Beatles (il Piper) è scontata per chiunque conosca la storia musicale di Roma."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare la domanda principale: invece di chiedere quali animali decorano la Fontana delle Rane (troppo ovvio), chiedere a quale celebre fontana romana Coppedè si sia ispirato (la Fontana delle Tartarughe a piazza Mattei) o quanti anfibi ci sono scolpiti in totale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la domanda di raddoppio sul Piper con un dettaglio meno scontato del quartiere Coppedè o della fontana stessa.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1019,
+   "token_out": 324,
+   "usd": 0.00198,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; spostare i Beatles nella domanda: «Chi, si racconta, fece il bagno nella Fontana delle Rane nel 1965?»",
+  "p": "Domanda facile, ma la risposta regala la leggenda dei Beatles nella Fontana delle Rane",
+  "r": 6.5,
+  "n": "Coda di 4,7 s"
+ },
+ "id": "quiz-quizzone-trieste-salario-1",
+ "avvisi_codice": [
+  "picco audio 0.5 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La struttura del quiz è rispettata molto bene, con ottima grafica coerente e ritmo fluido",
+   "La domanda arriva un po' tardi a circa 15 secondi, con l'apertura e la ruota leggermente lunghe",
+   "Coda finale ben calibrata sotto i 3 secondi e ottima gestione dell'immagine nella risposta"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 06-14 s snellire l'animazione della sigla e della ruota per far comparire la domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 34-41 s ingrandire l'immagine della fontana per riempire meglio la parte centrale dello schermo",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "_uso": {
+   "token_in": 5652,
+   "token_out": 250,
+   "usd": 0.00518,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

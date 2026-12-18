@@ -1,0 +1,84 @@
+{
+ "id": "vip-prati-altiero-spinelli",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-altiero-spinelli.mp4",
+ "titolo": "vip prati altiero spinelli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere poggia quasi solo sugli studi al Mamiani (regola: chi ci ha solo studiato non basta), anche se la cellula comunista al Trionfale aggiunge un tocco locale",
+   "La seconda metà del testo si allontana completamente da Prati diventando una sintesi biografica standard",
+   "Manca del tutto la domanda finale che inviti all'interazione"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dove viveva Spinelli a Prati (es. la casa di famiglia) per rispettare la regola che averci solo studiato non basta",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una call to action / domanda finale aperta per spingere i residenti a commentare",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Dedicare meno secondi al percorso europeo (Bruxelles/Ventotene) e più dettagli alla vita giovanile a Prati/Trionfale",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1071,
+   "token_out": 339,
+   "usd": 0.00207,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché nei primi 2 secondi non si nomina a voce né a schermo «quartiere Prati» (la testata riporta solo «Prati»).",
+   "Tolto 1 punto perché manca completamente la chiusura con domanda finale, sia a voce che a schermo.",
+   "Tolta mezza penalità (0.5 punti) per l'uso eccessivo di cartelli con solo testo invece di mostrare immagini storiche o luoghi pertinenti (es. 03-10 s, 24-27 s, 40-45 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la scritta in alto e l'apertura vocale inserendo espressamente «quartiere Prati» anziché solo «Prati».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48:00 inserire una domanda finale detta dalla voce e scritta a schermo prima della sigla di chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 03:00, 24:00 e 40:00 sostituire i cartelli di solo testo con documenti d'epoca, foto storiche o immagini di luoghi reali.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5754,
+   "token_out": 402,
+   "usd": 0.00582,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:49"
+}

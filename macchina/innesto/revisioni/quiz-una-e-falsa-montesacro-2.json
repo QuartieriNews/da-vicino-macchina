@@ -1,0 +1,98 @@
+{
+ "id": "quiz-una-e-falsa-montesacro-2",
+ "rubrica": "una-e-falsa",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-una-e-falsa-montesacro-2.mp4",
+ "titolo": "Flaiano e il primo Strega · Sannazaro: Apollo diventa Davide · Conca d'Oro, aperta nel 2005",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia sull'anno di apertura della metro B1 (2005 anziché 2012) è un banale errore di data recente, poco stimolante per chi vive nel quartiere.",
+   "L'aneddoto sulla tomba di Sannazaro riguarda Napoli e solo marginalmente Montesacro tramite l'omonima via: è un legame toponomastico debole.",
+   "La curiosità su Flaiano e il primo Premio Strega è ottima e fortemente identitaria per Montesacro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia sulla data della metro con un dettaglio locale più ingannevole e curioso (ad esempio legato alla conformazione della piazza o a progetti storici del quartiere).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la curiosità sulla tomba di Sannazaro con un fatto realmente accaduto a Montesacro, evitando aneddoti esterni legati solo all'intitolazione della strada.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'aneddoto sulle statue di Apollo e Minerva trasformate in David e Giuditta riguarda la tomba del poeta Jacopo Sannazaro a Napoli (chiesa di Santa Maria del Parto a Mergellina), non un fatto avvenuto nel quartiere Montesacro."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1262,
+   "token_out": 394,
+   "usd": 0.00242,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, ritmo serrato, aggancio rapido e tutte le carte illustrate bene.",
+   "Nessun difetto grave o lieve sui contenuti e sui tempi visivi; call to action finale e svelamento ben sincronizzati."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5623,
+   "token_out": 125,
+   "usd": 0.00469,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: L'aneddoto sulle statue di Apollo e Minerva trasformate in David e Giuditta riguarda la tomba del poeta Jacopo Sannazaro a Napoli (chiesa di Santa Maria del Parto a Mergellina), non un fatto avvenuto nel quartiere Montesacro."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: L'aneddoto sulle statue di Apollo e Minerva trasformate in David e Giuditta riguarda la tomba del poeta Jacopo Sannazaro a Napoli (chiesa di Santa Maria del Parto a Mergellina), non un fatto avvenuto nel quartiere Montesacro."
+ ],
+ "avvisi_codice": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:43",
+ "contenuto_v1": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il fatto su Flaiano e la vittoria del primo Strega mentre viveva a Montesacro è un'ottima curiosità locale.",
+   "Il fatto su Jacopo Sannazaro riguarda la tomba del poeta a Napoli e solo indirettamente Montesacro tramite l'odonimia.",
+   "La bugia sull'anno di apertura di Conca d'Oro è un po' debole: è una data recente che molti residenti ricordano facilmente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la curiosità sulla tomba di Sannazaro con un fatto che sia accaduto realmente nel quartiere e non solo legato al nome di una via.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere la bugia su Conca d'Oro più stimolante, magari puntando su un dettaglio della stazione o del progetto originario anziché sul semplice anno.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La tomba del poeta Jacopo Sannazaro (con le statue di Apollo e Minerva ribattezzate David e Giuditta) si trova a Napoli nella chiesa di Santa Maria del Parto: è una curiosità sulla figura a cui è intitolata la via, non un fatto avvenuto a Montesacro."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1165,
+   "token_out": 373,
+   "usd": 0.00227,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

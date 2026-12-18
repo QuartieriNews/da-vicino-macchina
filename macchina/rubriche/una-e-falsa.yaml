@@ -1,0 +1,76 @@
+nome: "Una è falsa"
+slug: una-e-falsa
+stato: prova
+promessa: "Tre fatti sul tuo quartiere, uno è inventato: lo scopri prima della fine?"
+pubblico: "chi abita nel quartiere o ci passa ogni giorno"
+
+calendario:
+  giorno: sabato
+  riserva: true
+  carosello: true
+
+reel:
+  durata_s: [40, 60]
+  voce: Vindemiatrix
+  modello_voce: gemini-3.1-flash-tts-preview
+  musica: "vip-basso-giocoso-03"
+  struttura:
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "quartiere (con il nome di apertura di dati/account.yaml, es. «tre cose sul quartiere Cassia») e sfida: «tre fatti, uno è falso»"}
+    - {momento: carte, da_s: 2, a_s: 25, cosa: "tre carte, ognuna con un fatto, un'immagine e il numero"}
+    - {momento: domanda, da_s: 25, a_s: 30, cosa: "«Quale è falsa? Quattro secondi»"}
+    - {momento: verdetti, da_s: 30, a_s: 45, cosa: "timbri vero, vero, falso e la correzione della bugia"}
+    - {momento: uscita, da_s: 45, a_s: 50, cosa: "«Ci sei cascato?» e invito a dire il numero nei commenti"}
+  stile: "carte di carta con il numero, timbri vero e falso, colore dell'account"
+  codice: "da portare nel repository: claude/quiz-del-quartiere-codice.md e claude/quiz-del-quartiere-codice-serie.md"
+
+soggetti:
+  materia: illimitata
+  fonti:
+    - "fatti già verificati delle altre rubriche"
+    - "Wikipedia in italiano e Wikidata (API ufficiali con la firma del progetto)"
+  regole:
+    - "i due fatti veri sono locali e sorprendenti, con fonte"
+    - "la bugia è verosimile: si smaschera solo sapendo qualcosa del quartiere"
+    - "la correzione della bugia insegna un fatto vero"
+  esclusi:
+    - "persone viventi"
+    - "cronaca e salute"
+    - "bugie troppo facili (una data impossibile, un errore che sa chiunque)"
+  fatti_con_fonte: true
+  esaurito_quando: "mai: la materia è illimitata"
+
+revisore_contenuto:
+  criteri:
+    - "i tre fatti sono del quartiere, non di Roma in generale"
+    - "i fatti veri sono sorprendenti per chi ci abita"
+    - "la bugia è verosimile e non si scopre per cultura generale"
+    - "la correzione della bugia aggiunge un fatto vero e interessante"
+  esempi_buoni:
+    - "Cinecittà 3: Quadraro da una torre quadrata, la cupola di Don Bosco, gli sfollati negli studi che bruciano l'archivio per scaldarsi (voto 8)"
+    - "Cassia 2: il pallone di Napoleone sulla Tomba di Nerone, l'origine del nome Labaro (voto 8)"
+  esempi_cattivi:
+    - "Marconi 1: «Marconi era nato a Roma», bugia troppo facile (voto 5,5)"
+    - "Prati 1: la bugia è un numero di rione, pignoleria e non sorpresa (voto 5)"
+
+revisore_reel:
+  criteri:
+    - "nei primi 2 secondi si capisce il quartiere e la sfida"
+    - "le carte si leggono anche senza audio"
+    - "tutto lo schermo è usato: niente metà bassa vuota"
+    - "la tabella finale non resta ferma oltre 8 secondi"
+    - "il «Ci sei cascato?» o una chiusura equivalente c'è"
+    - "coda dopo l'ultima frase sotto i 3 secondi"
+    - "audio senza picchi né frasi più forti delle altre"
+  difetti_noti:
+    - "metà bassa dello schermo vuota"
+    - "tabella finale ferma 8-12 secondi in 13 reel"
+    - "«Ci sei cascato?» presente solo in 2 reel"
+
+didascalia:
+  modello: "Una è falsa, a {quartiere}: quale? Scrivi 1, 2 o 3 nei commenti.\n\nFonti: {fonti}\n{crediti}"
+  hashtag: []
+  crediti: true
+
+soglie:
+  contenuto: 6.5
+  reel: 6.5

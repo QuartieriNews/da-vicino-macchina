@@ -1,0 +1,151 @@
+{
+ "durata_s": 57.36,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Cinque giorni la cantata un ragazzo nato a centocell è Michele Zarrillo, classe 1957. Nel 1987 vince Sarremo nella categoria nuove proposte, ma di nuovo aveva ben poco suonavata 15 anni. Nel 1972, Giovannissimo, ecchitarriste cantante dei semi-ramis, una band del rock progressivo. Il discograficio chiama Andrea, ma nel 1979 torna al suo vero nome e vince Castrocaro. Intanto scrive per gli altri su alla musica di Cessso OS di Renato Zero. Nel 1982 porta a Sarremo una rosa, che diventerà un successo solo anni dopo. Nel 1994 arriva cinque giorni, uno dei classici della canzone Italia, quindi 4 milioni di dischivenuti e vola a centocell. Quante volte la vete cantata?",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 8.5,
+    "t": "Cinque giorni la cantata un ragazzo nato a centocell è Michele Zarrillo, classe 1957."
+   },
+   {
+    "da": 8.5,
+    "a": 16.5,
+    "t": "Nel 1987 vince Sarremo nella categoria nuove proposte, ma di nuovo aveva ben poco suonavata 15 anni."
+   },
+   {
+    "da": 16.5,
+    "a": 24.5,
+    "t": "Nel 1972, Giovannissimo, ecchitarriste cantante dei semi-ramis, una band del rock progressivo."
+   },
+   {
+    "da": 24.5,
+    "a": 31.5,
+    "t": "Il discograficio chiama Andrea, ma nel 1979 torna al suo vero nome e vince Castrocaro."
+   },
+   {
+    "da": 31.5,
+    "a": 36.5,
+    "t": "Intanto scrive per gli altri su alla musica di Cessso OS di Renato Zero."
+   },
+   {
+    "da": 36.5,
+    "a": 42.5,
+    "t": "Nel 1982 porta a Sarremo una rosa, che diventerà un successo solo anni dopo."
+   },
+   {
+    "da": 42.5,
+    "a": 48.5,
+    "t": "Nel 1994 arriva cinque giorni, uno dei classici della canzone Italia,"
+   },
+   {
+    "da": 48.5,
+    "a": 55.5,
+    "t": "quindi 4 milioni di dischivenuti e vola a centocell. Quante volte la vete cantata?"
+   }
+  ],
+  "fine_voce_s": 55.5,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 1.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.700000762939453,
+    48.400001525878906,
+    43.099998474121094
+   ],
+   [
+    43.79999923706055,
+    31.200000762939453,
+    42.900001525878906
+   ],
+   [
+    4.699999809265137,
+    17.0,
+    7.099999904632568
+   ],
+   [
+    4.699999809265137,
+    30.700000762939453,
+    10.699999809265137
+   ],
+   [
+    5.900000095367432,
+    11.300000190734863,
+    10.199999809265137
+   ],
+   [
+    4.199999809265137,
+    9.600000381469727,
+    7.300000190734863
+   ],
+   [
+    4.0,
+    29.100000381469727,
+    8.699999809265137
+   ],
+   [
+    5.300000190734863,
+    14.600000381469727,
+    10.600000381469727
+   ],
+   [
+    5.400000095367432,
+    35.29999923706055,
+    7.300000190734863
+   ],
+   [
+    5.800000190734863,
+    21.899999618530273,
+    15.0
+   ],
+   [
+    25.600000381469727,
+    40.70000076293945,
+    30.399999618530273
+   ],
+   [
+    21.600000381469727,
+    40.5,
+    36.599998474121094
+   ],
+   [
+    4.699999809265137,
+    8.899999618530273,
+    7.800000190734863
+   ],
+   [
+    4.300000190734863,
+    21.399999618530273,
+    5.400000095367432
+   ],
+   [
+    25.299999237060547,
+    39.099998474121094,
+    41.29999923706055
+   ],
+   [
+    11.899999618530273,
+    24.299999237060547,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-centocelle-michele-zarrillo"
+}

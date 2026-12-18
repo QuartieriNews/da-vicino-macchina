@@ -1,0 +1,67 @@
+{
+ "id": "chi-era-cassia-6",
+ "rubrica": "chi-era",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-15-cassia/Chi era - Cassia 6 - Piazzale di Ponte Milvio.mp4",
+ "titolo": "Cassia 6 - Piazzale di Ponte Milvio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è perfetto e visibile a tutti ogni giorno.",
+   "L'episodio storico della congiura di Catilina e delle lettere intercettate è forte e ha un'azione precisa.",
+   "La domanda iniziale 'Chi era Milvio?' viene liquidata frettolosamente e senza vera sorpresa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare meglio l'origine del nome 'Milvio' (la gens Mulvia/Molvia) prima di passare a Cicerone, altrimenti la promessa iniziale resta a metà.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più stimolante e legata alla storia raccontata (es. 'Sapevi che proprio qui fu sventata la congiura di Catilina?').",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1050,
+   "token_out": 283,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base 8. Tolto 1 punto (difetto grave) perché nei primi 2 secondi non si cita 'quartiere Cassia' nella prima scritta né nella voce.",
+   "Ottimo ritmo nel racconto dell'episodio di Cicerone con iconografia pertinente e chiusura efficace.",
+   "Mappa e targa chiare con via in evidenza."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la prima scritta e la prima frase devono indicare 'quartiere Cassia' invece di partire direttamente con 'A Ponte Milvio'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6348,
+   "token_out": 214,
+   "usd": 0.00556,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:52"
+}

@@ -1,0 +1,158 @@
+{
+ "durata_s": 57.16,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Pietra Lata, palestra Box Roma a Carlo Maggi. A Dallenari ragazzi c'è un ex puggile che a Roma riempiva i palazzetti. Da Niel e Petruci, detto Bucetto, class 1980. Il sopran nome gielo da un amico, per la fortuna che aveva da bambino quando giocava in porta. A dieci anni entra nella palestra di Carlo Maggi, uno scantinato di San Basidio. Fa il tutto fare all'Alo di Gianni per pagarsi la Box. Si allena sui monti di Farfa appendendo i sacchi agli Ulivi. I guietti dei suoi incontri live ende da solo, cento da fornaio, cento a negozio. Nuno al 2008 conquista 3 cinture. Controlea un arbundo a Roma, combate davanti a 12.000 persone. Oggi nella palestra che porta il nome del suo maestro insegna. Io posso pure confiarti in braccioli, ma quando si sconfiano devi imparare a notare",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.7,
+    "t": "Pietra Lata, palestra Box Roma a Carlo Maggi. A Dallenari ragazzi c'è un ex"
+   },
+   {
+    "da": 5.7,
+    "a": 12.1,
+    "t": "puggile che a Roma riempiva i palazzetti. Da Niel e Petruci, detto Bucetto, class"
+   },
+   {
+    "da": 12.1,
+    "a": 17.9,
+    "t": "1980. Il sopran nome gielo da un amico, per la fortuna che aveva da bambino quando"
+   },
+   {
+    "da": 17.9,
+    "a": 23.1,
+    "t": "giocava in porta. A dieci anni entra nella palestra di Carlo Maggi, uno scantinato"
+   },
+   {
+    "da": 23.1,
+    "a": 27.9,
+    "t": "di San Basidio. Fa il tutto fare all'Alo di Gianni per pagarsi la Box. Si allena sui"
+   },
+   {
+    "da": 27.9,
+    "a": 32.6,
+    "t": "monti di Farfa appendendo i sacchi agli Ulivi. I guietti dei suoi incontri live ende da solo,"
+   },
+   {
+    "da": 32.6,
+    "a": 40.1,
+    "t": "cento da fornaio, cento a negozio. Nuno al 2008 conquista 3 cinture. Controlea un arbundo"
+   },
+   {
+    "da": 40.1,
+    "a": 46.5,
+    "t": "a Roma, combate davanti a 12.000 persone. Oggi nella palestra che porta il nome del suo maestro"
+   },
+   {
+    "da": 46.5,
+    "a": 52.3,
+    "t": "insegna. Io posso pure confiarti in braccioli, ma quando si sconfiano devi imparare a notare"
+   }
+  ],
+  "fine_voce_s": 52.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.299999237060547,
+    30.799999237060547,
+    35.599998474121094
+   ],
+   [
+    9.300000190734863,
+    19.899999618530273,
+    12.800000190734863
+   ],
+   [
+    10.899999618530273,
+    24.100000381469727,
+    13.600000381469727
+   ],
+   [
+    21.299999237060547,
+    13.699999809265137,
+    11.399999618530273
+   ],
+   [
+    3.9000000953674316,
+    12.899999618530273,
+    9.300000190734863
+   ],
+   [
+    30.299999237060547,
+    20.200000762939453,
+    21.100000381469727
+   ],
+   [
+    30.399999618530273,
+    20.700000762939453,
+    26.100000381469727
+   ],
+   [
+    4.0,
+    20.0,
+    10.100000381469727
+   ],
+   [
+    6.900000095367432,
+    23.399999618530273,
+    24.100000381469727
+   ],
+   [
+    4.099999904632568,
+    18.700000762939453,
+    5.800000190734863
+   ],
+   [
+    4.699999809265137,
+    8.699999809265137,
+    7.400000095367432
+   ],
+   [
+    9.199999809265137,
+    21.0,
+    9.800000190734863
+   ],
+   [
+    13.300000190734863,
+    23.700000762939453,
+    26.5
+   ],
+   [
+    4.400000095367432,
+    4.900000095367432,
+    6.800000190734863
+   ],
+   [
+    4.5,
+    23.299999237060547,
+    9.100000381469727
+   ],
+   [
+    7.800000190734863,
+    24.799999237060547,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-pietralata-daniele-petrucci"
+}

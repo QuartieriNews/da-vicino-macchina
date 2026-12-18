@@ -1,0 +1,79 @@
+{
+ "id": "vip-prati-giovanni-battista-bachelet",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-giovanni-battista-bachelet.mp4",
+ "titolo": "vip prati giovanni battista bachelet",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con il quartiere è solo aver fatto il liceo al Mamiani, ma la regola esclude esplicitamente chi ci ha solo studiato senza averci vissuto o abitato.",
+   "Il testo si interrompe a metà frase alla fine e manca del tutto la domanda finale per il pubblico.",
+   "Manca un aneddoto di quartiere: la narrazione si concentra su fatti nazionali, carriera accademica e politica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dove ha vissuto o vive a Prati (una via precisa o la casa di famiglia), altrimenti il solo liceo Mamiani viola le regole della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Completare la frase troncata alla fine e inserire una domanda finale che inviti i residenti a commentare.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1085,
+   "token_out": 287,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Manca 'quartiere Prati' all'inizio sia nel testo che a voce (-1).",
+   "Manca completamente la domanda finale con l'invito a rispondere nei commenti (-0.5).",
+   "Presenza di troppi cartelli grafici di solo testo e sequenza di chiusura priva di interazione (-0.5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce dicendo chiaramente 'quartiere Prati' e non solo 'Prati'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51-54 s aggiungere una domanda finale detta e scritta (es. 'Conoscevi la storia di Giovanni Bachelet?') per stimolare i commenti invece di chiudere bruscamente sulla battuta del parlamento.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 41-47 s e 51-54 s sostituire i cartelli grafici di solo testo con immagini storiche o contestuali pertinenti.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6195,
+   "token_out": 365,
+   "usd": 0.00602,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:50"
+}

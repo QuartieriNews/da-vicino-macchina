@@ -1,0 +1,186 @@
+{
+ "durata_s": 56.5,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -13.9,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Monteverde 1904, lo sentite ogni giorno ma lo sapete? ed ecco a voi il quizzone di Monteverde gira la ruota tema di oggi storia dal 1904 ogni giorno a mezzo giorno dal Gianicolo spara un cannone ma chi aveva voluto la cannonata? Garivaldi? Papa Pio Nono? Vittorio Emanuele II 5 secondi Papa Pio Nono 1847 serviva a dare l'ura giusta alle campani di Roma così suonavano tutte insieme raddotti dal 1847 al 1903 da dove sparava il cannone? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Monteverde 1904, lo sentite ogni giorno ma lo sapete?"
+   },
+   {
+    "da": 7.0,
+    "a": 11.0,
+    "t": "ed ecco a voi il quizzone di Monteverde"
+   },
+   {
+    "da": 11.0,
+    "a": 13.0,
+    "t": "gira la ruota"
+   },
+   {
+    "da": 14.0,
+    "a": 16.0,
+    "t": "tema di oggi storia"
+   },
+   {
+    "da": 16.0,
+    "a": 23.0,
+    "t": "dal 1904 ogni giorno a mezzo giorno dal Gianicolo spara un cannone"
+   },
+   {
+    "da": 23.0,
+    "a": 25.0,
+    "t": "ma chi aveva voluto la cannonata?"
+   },
+   {
+    "da": 25.0,
+    "a": 26.0,
+    "t": "Garivaldi?"
+   },
+   {
+    "da": 26.0,
+    "a": 28.0,
+    "t": "Papa Pio Nono?"
+   },
+   {
+    "da": 28.0,
+    "a": 30.0,
+    "t": "Vittorio Emanuele II"
+   },
+   {
+    "da": 30.0,
+    "a": 31.0,
+    "t": "5 secondi"
+   },
+   {
+    "da": 31.0,
+    "a": 38.0,
+    "t": "Papa Pio Nono"
+   },
+   {
+    "da": 38.0,
+    "a": 40.0,
+    "t": "1847"
+   },
+   {
+    "da": 40.0,
+    "a": 44.0,
+    "t": "serviva a dare l'ura giusta alle campani di Roma"
+   },
+   {
+    "da": 44.0,
+    "a": 46.0,
+    "t": "così suonavano tutte insieme"
+   },
+   {
+    "da": 46.0,
+    "a": 52.0,
+    "t": "raddotti dal 1847 al 1903 da dove sparava il cannone?"
+   },
+   {
+    "da": 52.0,
+    "a": 54.0,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 54.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.5 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.29 LUFS, picco 0.50)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   20.700000762939453,
+   17.100000381469727,
+   5.900000095367432
+  ],
+  [
+   21.399999618530273,
+   24.200000762939453,
+   8.300000190734863
+  ],
+  [
+   10.199999809265137,
+   27.299999237060547,
+   3.4000000953674316
+  ],
+  [
+   10.399999618530273,
+   18.799999237060547,
+   0.8999999761581421
+  ],
+  [
+   10.800000190734863,
+   18.600000381469727,
+   7.800000190734863
+  ],
+  [
+   29.0,
+   5.199999809265137,
+   0.800000011920929
+  ],
+  [
+   29.299999237060547,
+   5.599999904632568,
+   1.100000023841858
+  ],
+  [
+   28.600000381469727,
+   13.199999809265137,
+   0.8999999761581421
+  ],
+  [
+   28.5,
+   21.600000381469727,
+   0.800000011920929
+  ],
+  [
+   28.100000381469727,
+   21.799999237060547,
+   5.5
+  ],
+  [
+   17.0,
+   9.399999618530273,
+   1.100000023841858
+  ],
+  [
+   14.600000381469727,
+   23.200000762939453,
+   2.5
+  ],
+  [
+   15.300000190734863,
+   23.700000762939453,
+   7.699999809265137
+  ],
+  [
+   20.600000381469727,
+   21.5,
+   4.699999809265137
+  ],
+  [
+   21.299999237060547,
+   25.200000762939453,
+   4.800000190734863
+  ],
+  [
+   21.399999618530273,
+   28.5,
+   14.399999618530273
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.5
+}

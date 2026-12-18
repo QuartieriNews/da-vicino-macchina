@@ -1,0 +1,67 @@
+{
+ "id": "dipinto-qui-torrino-fungo-dell-eur",
+ "rubrica": "dipinto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-torrino-fungo-dell-eur.mp4",
+ "titolo": "dipinto qui torrino fungo dell eur",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Fungo dell'EUR è un simbolo iconico e perfettamente riconoscibile della zona",
+   "Mancano il testo, la scelta dichiarata del pittore e il cartellino descrittivo nel testo fornito",
+   "Soggetto molto classico e noto a tutta Roma, serve una forte combinazione stilistica per stupire"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che a schermo compaia un cartellino chiaro con nome del luogo (Torre piezometrica/Il Fungo), anno e stile/autore dell'opera per completare il gioco",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella didascalia una curiosità locale sul Fungo per arricchire la ricompensa finale",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 847,
+   "token_out": 273,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Difetto grave (-1): nei primi secondi l'intestazione riporta solo 'TORRINO' anziché 'quartiere Torrino'.",
+   "La struttura visiva e l'animazione del quadro in stile Van Gogh funzionano molto bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere l'intestazione in alto da 'DIPINTO QUI · TORRINO' a 'DIPINTO QUI · QUARTIERE TORRINO' per rispettare la regola dei nomi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 214,
+   "usd": 0.00314,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:32"
+}

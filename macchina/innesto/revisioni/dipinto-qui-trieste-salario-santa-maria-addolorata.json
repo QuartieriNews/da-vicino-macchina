@@ -1,0 +1,65 @@
+{
+ "id": "dipinto-qui-trieste-salario-santa-maria-addolorata",
+ "rubrica": "dipinto-qui",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte1/02-Trieste-Salario/dipinto-qui-trieste-salario-santa-maria-addolorata.mp4",
+ "titolo": "dipinto qui trieste salario santa maria addolorata",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Santa Maria Addolorata a piazza Buenos Aires è un punto di riferimento iconico e riconoscibilissimo del quartiere Trieste.",
+   "Mancano dettagli specifici nel testo su quale pittore sia stato scelto e quale sia il cartellino finale per valutarne l'abbinamento.",
+   "Il format è visivo e funziona per stimolare l'interazione, ma senza testo di supporto rimane un quiz standard."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che a schermo compaia chiaramente il cartellino finale con nome del luogo, anno e autore scelto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella didascalia una breve curiosità locale sulla chiesa (come lo stile neobizantino o il legame con la comunità argentina) per dare una ricompensa a chi indovina.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 856,
+   "token_out": 291,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base da 8: tolto 1 punto per difetto grave (regola dei nomi violata: la prima scritta dice 'Trieste-Salario' anziché 'quartieri Trieste e Salario').",
+   "Ottima esecuzione visiva dello stile Munch con animazione pittorica progressiva e confronto dal vero ben calibrato.",
+   "Formattazione da museo e cartellino chiaramente leggibili, ritmo e musica perfettamente in linea con la rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella prima etichetta in alto correggere 'Trieste-Salario' in 'quartieri Trieste e Salario'",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3121,
+   "token_out": 236,
+   "usd": 0.00323,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:33"
+}

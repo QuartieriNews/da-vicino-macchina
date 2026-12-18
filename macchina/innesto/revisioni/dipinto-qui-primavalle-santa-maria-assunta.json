@@ -1,0 +1,56 @@
+{
+ "id": "dipinto-qui-primavalle-santa-maria-assunta",
+ "rubrica": "dipinto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/14-Primavalle/dipinto-qui-primavalle-santa-maria-assunta.mp4",
+ "titolo": "dipinto qui primavalle santa maria assunta",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Santa Maria Assunta è un punto di riferimento iconico e riconoscibilissimo per chi vive a Primavalle",
+   "Mancano il testo a schermo o dettagli sul pittore associato per valutare appieno il gioco dell'indovinello",
+   "Senza didascalia o spiegazione della scelta artistica la ricompensa per chi guarda resta minima"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo o nel cartellino finale l'autore a cui è ispirato lo stile e una breve curiosità sulla chiesa per arricchire la risposta",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 850,
+   "token_out": 217,
+   "usd": 0.00145,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Aggiunto mezzo punto (+0.5) per l'ottima resa visiva del disegno preparatorio in stile Leonardo e lo svelamento a metà con la foto reale.",
+   "Rispetta pienamente la struttura della rubrica, con ritmo fluido e cartellini chiari e leggibili."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 141,
+   "usd": 0.0028,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:31"
+}

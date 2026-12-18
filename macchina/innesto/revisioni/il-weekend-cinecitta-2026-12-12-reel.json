@@ -1,0 +1,54 @@
+{
+ "id": "il-weekend-cinecitta-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/cinecitta/reel.mp4",
+ "titolo": "Il weekend nel quartiere Cinecittà: 12-13 dicembre",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Eventi ben radicati nel quartiere (Cinecittà Est, Appio/Capannelle) e geograficamente pertinenti.",
+   "Proposte variegate: cura del verde, musica dal vivo e solidarietà per il weekend.",
+   "Tutte le informazioni pratiche di base (giorno, ora, via) sono chiare e allineate alle fonti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare brevemente per la domenica di che tipo di corteo si tratta (motociclisti/auto d'epoca/scooter) per dare contesto a chi vuole partecipare o solo assistere.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1395,
+   "token_out": 225,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve rilevato.",
+   "La regola speciale del nome è perfettamente rispettata («quartiere Cinecittà» in voce e testo nei primi 2 secondi).",
+   "Ritmo, scritte, uso dello schermo e sincronizzazione con l'audio sono ottimali."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4384,
+   "token_out": 139,
+   "usd": 0.00381,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 22:49"
+}

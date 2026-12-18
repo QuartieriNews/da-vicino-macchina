@@ -1,0 +1,82 @@
+{
+ "id": "vip-monteverde-massimo-d-alema",
+ "rubrica": "vip-del-quartiere",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/monteverde/vip-monteverde-massimo-d-alema.mp4",
+ "titolo": "vip monteverde massimo d alema",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con Monteverde è ridotto a una singola battuta di Togliatti, senza spiegare dove vivesse o sia cresciuto con un indirizzo preciso",
+   "La seconda metà del testo è solo una biografia politica standard che non ha più alcun rapporto con il quartiere",
+   "Manca del tutto la domanda finale che invita il pubblico a commentare e interagire"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dove abitava D'Alema a Monteverde (via, palazzo o scuola frequentata) per radicare davvero la storia nel quartiere",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare il riassunto della carriera politica nazionale e concentrarsi su aneddoti della sua infanzia o vita quotidiana a Monteverde",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi abita a Monteverde (es. se qualcuno lo ricorda o frequentava la stessa sezione/scuola)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il discorso del piccolo D'Alema davanti a Togliatti avvenne storicamente al congresso federale di Roma o in una sezione specifica: andrebbe chiarito se la sede esatta fosse a Monteverde Vecchio e quale fosse"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1078,
+   "token_out": 394,
+   "usd": 0.00229,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Manca del tutto la domanda finale per il pubblico (-0,5 punti).",
+   "Presenza prolungata di cartelli grafici/testo su sfondo vuoto (es. da 0:00 a 0:09, da 0:11 a 0:24 e da 0:37 a 0:42) invece di mostrare luoghi reali (-1 punto).",
+   "Punto di partenza 8: -1 per abuso di schermate grafiche prive di immagini dei luoghi, -0,5 per chiusura senza domanda o invito all'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 46 s aggiungere una domanda finale rivolta al pubblico (ad esempio: «Ricordavate le origini monteverdine di D'Alema?»), sia detta a voce che scritta a schermo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire le grafiche con icone (da 0:05 a 0:08, da 0:14 a 0:25 e da 0:37 a 0:42) con foto storiche del quartiere o dei luoghi citati.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5482,
+   "token_out": 369,
+   "usd": 0.0055,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il discorso del piccolo D'Alema davanti a Togliatti avvenne storicamente al congresso federale di Roma o in una sezione specifica: andrebbe chiarito se la sede esatta fosse a Monteverde Vecchio e quale fosse"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Il discorso del piccolo D'Alema davanti a Togliatti avvenne storicamente al congresso federale di Roma o in una sezione specifica: andrebbe chiarito se la sede esatta fosse a Monteverde Vecchio e quale fosse"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:41"
+}

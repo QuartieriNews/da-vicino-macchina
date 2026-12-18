@@ -1,0 +1,161 @@
+{
+ "durata_s": 62.36,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'Eor c'è la via di un re che conquistò Babilonia e lascia un messaggio su un cilindro d'argilla. È via Ciro il grande, ma chi era? Ciro secondo è il redi persia che nel 6 secolo avanti Cristo unisce le tribù iraniche e costruisce un impero enorme. Nel 539 avanti Cristo prende Babilonia senza combattere con un'apile propaganda. Per far si accettare dai nuovi suddidi fa scrivere un testo su un cilindro d'argilla che viene sepolto nelle fondamenta di un edificio. Il cilindro lo ritrovano tra le rovine di Babilonia nel 1879. Oggi è Alberti Smyusium all'ondra. Di lui si ricorda il rispetto per i costumi e le religioni dei popoli conquistati. Muore nel 530 avanti Cristo, combattendo contro la regina Tomiri e da sepolto in una tomba di pietra a Pazargade. E tu, che messaggio la ceristi a chi verrà dopo di te.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.3,
+    "t": "All'Eor c'è la via di un re che conquistò Babilonia e lascia un messaggio su un cilindro"
+   },
+   {
+    "da": 6.3,
+    "a": 14.7,
+    "t": "d'argilla. È via Ciro il grande, ma chi era? Ciro secondo è il redi persia che nel 6"
+   },
+   {
+    "da": 14.7,
+    "a": 20.1,
+    "t": "secolo avanti Cristo unisce le tribù iraniche e costruisce un impero enorme."
+   },
+   {
+    "da": 20.1,
+    "a": 27.1,
+    "t": "Nel 539 avanti Cristo prende Babilonia senza combattere con un'apile propaganda. Per far"
+   },
+   {
+    "da": 27.1,
+    "a": 31.9,
+    "t": "si accettare dai nuovi suddidi fa scrivere un testo su un cilindro d'argilla che viene"
+   },
+   {
+    "da": 31.9,
+    "a": 37.3,
+    "t": "sepolto nelle fondamenta di un edificio. Il cilindro lo ritrovano tra le rovine di Babilonia"
+   },
+   {
+    "da": 37.3,
+    "a": 45.4,
+    "t": "nel 1879. Oggi è Alberti Smyusium all'ondra. Di lui si ricorda il rispetto per i costumi"
+   },
+   {
+    "da": 45.4,
+    "a": 51.4,
+    "t": "e le religioni dei popoli conquistati. Muore nel 530 avanti Cristo, combattendo contro la"
+   },
+   {
+    "da": 51.4,
+    "a": 57.5,
+    "t": "regina Tomiri e da sepolto in una tomba di pietra a Pazargade. E tu, che messaggio la"
+   },
+   {
+    "da": 57.5,
+    "a": 59.4,
+    "t": "ceristi a chi verrà dopo di te."
+   }
+  ],
+  "fine_voce_s": 59.4,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.0,
+    31.700000762939453,
+    2.5
+   ],
+   [
+    21.100000381469727,
+    32.79999923706055,
+    2.5
+   ],
+   [
+    23.200000762939453,
+    23.299999237060547,
+    14.300000190734863
+   ],
+   [
+    7.199999809265137,
+    18.600000381469727,
+    18.600000381469727
+   ],
+   [
+    4.300000190734863,
+    17.899999618530273,
+    17.899999618530273
+   ],
+   [
+    18.700000762939453,
+    22.5,
+    19.799999237060547
+   ],
+   [
+    25.899999618530273,
+    37.79999923706055,
+    22.799999237060547
+   ],
+   [
+    29.100000381469727,
+    40.20000076293945,
+    12.699999809265137
+   ],
+   [
+    21.700000762939453,
+    24.899999618530273,
+    21.299999237060547
+   ],
+   [
+    18.100000381469727,
+    19.799999237060547,
+    21.299999237060547
+   ],
+   [
+    23.5,
+    41.400001525878906,
+    8.300000190734863
+   ],
+   [
+    19.200000762939453,
+    16.899999618530273,
+    22.200000762939453
+   ],
+   [
+    11.600000381469727,
+    12.399999618530273,
+    16.799999237060547
+   ],
+   [
+    12.300000190734863,
+    12.199999809265137,
+    19.700000762939453
+   ],
+   [
+    18.0,
+    26.200000762939453,
+    5.699999809265137
+   ],
+   [
+    16.600000381469727,
+    26.799999237060547,
+    18.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torrino-6"
+}

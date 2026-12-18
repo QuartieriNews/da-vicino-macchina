@@ -1,0 +1,61 @@
+{
+ "id": "chi-era-centocelle-5",
+ "rubrica": "chi-era",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-05-centocelle/Chi era - Centocelle 5 - Via di Centocelle.mp4",
+ "titolo": "Centocelle 5 - Via di Centocelle",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo e identitario: il primo volo a motore in Italia è avvenuto proprio a Centocelle.",
+   "La narrazione include dettagli curiosi come l'addestramento di Mario Calderara e le riprese del film con Wright.",
+   "È più una storia del campo di volo che il profilo biografico classico della rubrica «Chi era?», e la call to action finale è un po' generica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Focalizzare maggiormente l'apertura su Wilbur Wright (la persona della rubrica 'Chi era?') invece che solo sulla via.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più agganciata al luogo e alla memoria locale (es. chiedere se sapevano che da quel parco è nata l'aviazione italiana).",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1054,
+   "token_out": 293,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica pienamente rispettata, ottimo aggancio visivo e sonoro.",
+   "La targa con mappa OSM e la chiusura con domanda stimolante sul luogo funzionano benissimo.",
+   "Nessun difetto grave o lieve rilevato nel montaggio e nella scansione dei contenuti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6353,
+   "token_out": 141,
+   "usd": 0.00529,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:54"
+}

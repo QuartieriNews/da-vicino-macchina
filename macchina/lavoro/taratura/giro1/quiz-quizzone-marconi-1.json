@@ -1,0 +1,75 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Sapere che il 'ponte di ferro' si chiama Ponte dell'Industria è nozione comune per quasi tutti i romani, c'è poca sfida per chi è di zona.",
+   "La domanda di raddoppio ('il ponte più lungo di Roma') è cultura generale/geografia cittadina generica e perde del tutto il legame con Marconi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la prima domanda più curiosa sul passato del ponte (es. chiedere che cosa ci passava sopra prima delle auto o perché fu costruito a pezzi in Inghilterra) anziché chiedere il nome ufficiale, troppo noto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda di raddoppio legandola a Marconi o alla ferrovia locale anziché a un generico record su tutta Roma.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1022,
+   "token_out": 275,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere così",
+  "p": "Il ponte di ferro costruito in Inghilterra: «una domanda per veri romani»",
+  "r": 7.0,
+  "n": "La frase d'aggancio è anche scritta a schermo: funziona"
+ },
+ "id": "quiz-quizzone-marconi-1",
+ "avvisi_codice": [
+  "picco audio -0.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.8 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda arriva troppo tardi (dopo circa 16 secondi di preambolo)",
+   "Schermata di solo testo nero per 20 secondi durante la domanda",
+   "Coda finale di quasi 5 secondi, decisamente troppo lunga"
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-16 s velocizzare la sigla e il giro della ruota per far arrivare la domanda entro i 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 16-36 s inserire immagini o video d'epoca di sfondo invece del cartello nero vuoto sotto il testo",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 50 s tagliare la schermata finale per ridurre la coda sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5841,
+   "token_out": 290,
+   "usd": 0.00547,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

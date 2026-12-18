@@ -1,0 +1,136 @@
+{
+ "durata_s": 42.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "prima valle un casamento un pianerotto due porte di qua il narratore in bianchino di là il collega lionello sempre con la luna storta ogni sera rientra sbatte la porta se la prende con le cose furi sottini se sente tutto la moglie agnisi è la calma in persona poi c'è un forto e arriva la polizia ma chi è davvero il trip questa storia in libro nuovirà continuani di Alberto Moravia e prima valle quanto senti tuoi vicini",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.3,
+    "t": "prima valle un casamento un pianerotto due porte di qua il narratore in bianchino"
+   },
+   {
+    "da": 8.3,
+    "a": 16.3,
+    "t": "di là il collega lionello sempre con la luna storta ogni sera rientra sbatte la porta se la prende"
+   },
+   {
+    "da": 16.3,
+    "a": 25.3,
+    "t": "con le cose furi sottini se sente tutto la moglie agnisi è la calma in persona poi c'è un"
+   },
+   {
+    "da": 25.3,
+    "a": 33.6,
+    "t": "forto e arriva la polizia ma chi è davvero il trip questa storia in libro nuovirà"
+   },
+   {
+    "da": 33.6,
+    "a": 39.6,
+    "t": "continuani di Alberto Moravia e prima valle quanto senti tuoi vicini"
+   }
+  ],
+  "fine_voce_s": 39.6,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.799999237060547,
+    28.600000381469727,
+    7.300000190734863
+   ],
+   [
+    6.300000190734863,
+    14.5,
+    3.299999952316284
+   ],
+   [
+    9.100000381469727,
+    16.100000381469727,
+    4.199999809265137
+   ],
+   [
+    15.0,
+    32.099998474121094,
+    5.0
+   ],
+   [
+    15.600000381469727,
+    34.70000076293945,
+    6.099999904632568
+   ],
+   [
+    12.600000381469727,
+    20.200000762939453,
+    13.5
+   ],
+   [
+    12.699999809265137,
+    23.299999237060547,
+    18.200000762939453
+   ],
+   [
+    10.600000381469727,
+    25.899999618530273,
+    4.800000190734863
+   ],
+   [
+    10.399999618530273,
+    25.0,
+    4.199999809265137
+   ],
+   [
+    7.5,
+    10.600000381469727,
+    2.4000000953674316
+   ],
+   [
+    9.0,
+    16.5,
+    2.4000000953674316
+   ],
+   [
+    20.299999237060547,
+    40.70000076293945,
+    14.800000190734863
+   ],
+   [
+    29.899999618530273,
+    50.20000076293945,
+    23.299999237060547
+   ],
+   [
+    30.600000381469727,
+    46.70000076293945,
+    24.5
+   ],
+   [
+    19.399999618530273,
+    26.299999237060547,
+    11.5
+   ],
+   [
+    19.399999618530273,
+    26.299999237060547,
+    11.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.19
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-primavalle-02-un-dritto"
+}

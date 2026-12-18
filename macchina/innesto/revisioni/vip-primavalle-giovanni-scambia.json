@@ -1,0 +1,78 @@
+{
+ "id": "vip-primavalle-giovanni-scambia",
+ "rubrica": "vip-del-quartiere",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/primavalle/vip-primavalle-giovanni-scambia.mp4",
+ "titolo": "vip primavalle giovanni scambia",
+ "contenuto": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale: il personaggio ha solo studiato e lavorato al Gemelli, non è nato né cresciuto né ha vissuto nel quartiere.",
+   "Non c'è alcun riferimento a Primavalle o alla vita del quartiere, ma solo un riassunto del suo curriculum medico.",
+   "Manca del tutto la domanda finale per coinvolgere chi guarda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente il soggetto: le regole vietano figure che hanno soltanto lavorato o studiato in zona senza averci vissuto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il prof. Giovanni Scambia è vivo: il testo dice che 'muore nel febbraio di quell'anno (2025)' nel suo ospedale, fatto del tutto falso."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1081,
+   "token_out": 255,
+   "usd": 0.00177,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Nei primi 2 secondi non si cita il quartiere Primavalle né a voce né con testo dedicato all'aggancio (-1 punto grave).",
+   "Manca completamente la domanda finale con invito a interagire (-0.5 punti lieve).",
+   "Ci sono troppi cartelli grafici di solo testo su fondo blu anziché mostrare luoghi e immagini pertinenti (-0.5 punti lieve)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 inserire subito Primavalle a voce e a schermo nella frase di apertura anziché iniziare solo con la citazione generica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:48 inserire una domanda finale detta e scritta rivolta al quartiere per stimolare i commenti invece della sola citazione finale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire le grafiche con sole scritte a 00:17, 00:29 e 00:37 con foto d'archivio reali del Gemelli, dell'università o delle ricerche.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5937,
+   "token_out": 366,
+   "usd": 0.00583,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il prof. Giovanni Scambia è vivo: il testo dice che 'muore nel febbraio di quell'anno (2025)' nel suo ospedale, fatto del tutto falso."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:53"
+}

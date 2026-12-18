@@ -1,0 +1,77 @@
+{
+ "id": "vip-ostia-federica-angeli",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-federica-angeli.mp4",
+ "titolo": "vip ostia federica angeli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio è fortemente legato a Ostia, ma la narrazione segue la biografia nota senza luoghi specifici del quartiere (come vie, scuole o la zona in cui è cresciuta).",
+   "Manca completamente una domanda finale per stimolare i commenti e l'interazione della community.",
+   "Il focus scivola rapidamente sull'attività giornalistica e di cronaca, perdendo dettagli aneddotici intimi e sorprendenti del suo vissuto a Ostia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un luogo preciso della sua infanzia o crescita a Ostia (ad esempio la zona, la scuola o la via) per ancorare meglio il racconto al territorio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi abita a Ostia (ad esempio se ricordano i suoi primi articoli sul Giornale di Ostia o se hanno visto il film girato qui).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1091,
+   "token_out": 311,
+   "usd": 0.00198,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 punto grave perché il video è quasi interamente composto da cartelli grafici/icone invece di mostrare i luoghi reali della storia.",
+   "-1 punto grave per la chiusura: manca del tutto la domanda finale (scritta e detta) con invito a interagire.",
+   "-0,5 punti lievi per cartelli di solo testo/grafica che restano a lungo a schermo (es. 0:06-0:10 e 0:30-0:35)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere foto e video dei luoghi reali di Ostia (redazione del giornale, vie citate, pontile, tribunale) al posto della continua sequenza di cartelli e icone.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 46 s inserire una domanda finale detta dalla voce e scritta a schermo per invitare il pubblico a commentare (es. 'Conoscevi la storia di Federica Angeli?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0-2 s mostrare chiaramente subito Federica Angeli o il luogo di partenza con il nome del quartiere ben visibile.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5561,
+   "token_out": 393,
+   "usd": 0.00564,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:42"
+}

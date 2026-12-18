@@ -1,0 +1,70 @@
+{
+ "id": "scritto-qui-marconi-05-il-principe-della-marsiliana",
+ "rubrica": "scritto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A3/a/scritto-qui-marconi-05-il-principe-della-marsiliana-1080p.mp4",
+ "titolo": "scritto qui marconi 05 il principe della marsiliana",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è generico («fuori Porta Portese»): manca un punto preciso e riconoscibile oggi lungo la Portuense.",
+   "La trama dell'imbroglio edilizio ottocentesco è curiosa ma accennata in modo troppo rapido per appassionare davvero.",
+   "La domanda finale sui cantieri infiniti è un po' scontata e allontana dal piacere della storia letteraria."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare esattamente dove si trovavano i terreni del principe nel romanzo (una via, una piazza o un punto di riferimento attuale del Portuense).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la chiusura legandola al libro o al quartiere invece di fare la solita domanda generica sui cantieri che non finiscono mai.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1004,
+   "token_out": 290,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Parto da 8.",
+   "-1 grave: nei primi 2 secondi non compare né si nomina il quartiere Marconi (regola dei nomi violata: si dice 'Fuori Porta Portese, verso il Portuense').",
+   "-0.5 lieve: cartello di solo testo finale fermo per oltre 5 secondi (da 35 s a 40.6 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-2 s correggere la scritta e la voce di apertura: specificare 'quartiere Marconi' (o 'nel quartiere Marconi') invece di nominare solo Porta Portese / Portuense, rispettando la regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 35 s accorciare la permanenza della schermata finale di solo testo inserendo un dettaglio o riducendo la durata del cartello sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4588,
+   "token_out": 306,
+   "usd": 0.00459,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:08"
+}

@@ -1,0 +1,161 @@
+{
+ "durata_s": 67.85,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Nel quartiere Prati c'è la via di un romano che ha sfidato Mozart e via Muzie o Clementi, ma chi era? Muzie o Clementi nasce a Roma nel 1752, figlio di un'argentiere. Diventa pianista e compositore e gira l'Europa. La vigilia di Natale del 1781, avvienna, l'imperatore Giuseppe II organizza per i suoi ospiti un duello. Clementi contro Mozart, al piano forte. Tutti i due improvvisano e suonano le loro musiche. Sono così bravi che l'imperatore dichiara la parità. Ma Mozart non la prende bene. Al padre scrive che Clementi suona bene, soprattutto con la mano destra, ma come gusto e sentimento non vale un soldo, è solo un tecnico. Clementi vava anti per la sua strada. Scrive studi per piano forte ancora oggi suonati e costruisce piano forti. Sulla sua tomba in Inghilterra scrivono padre del piano forte. E tu, sapi che era Muzie o Clementi quando passi nella sua via?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.5,
+    "t": "Nel quartiere Prati c'è la via di un romano che ha sfidato Mozart e via Muzie o Clementi,"
+   },
+   {
+    "da": 6.5,
+    "a": 13.8,
+    "t": "ma chi era? Muzie o Clementi nasce a Roma nel 1752, figlio di un'argentiere."
+   },
+   {
+    "da": 13.8,
+    "a": 17.3,
+    "t": "Diventa pianista e compositore e gira l'Europa."
+   },
+   {
+    "da": 17.3,
+    "a": 24.7,
+    "t": "La vigilia di Natale del 1781, avvienna, l'imperatore Giuseppe II organizza per i suoi"
+   },
+   {
+    "da": 24.7,
+    "a": 33.0,
+    "t": "ospiti un duello. Clementi contro Mozart, al piano forte. Tutti i due improvvisano e suonano le loro"
+   },
+   {
+    "da": 33.0,
+    "a": 39.3,
+    "t": "musiche. Sono così bravi che l'imperatore dichiara la parità. Ma Mozart non la prende bene."
+   },
+   {
+    "da": 39.3,
+    "a": 46.3,
+    "t": "Al padre scrive che Clementi suona bene, soprattutto con la mano destra, ma come gusto e sentimento non"
+   },
+   {
+    "da": 46.3,
+    "a": 52.6,
+    "t": "vale un soldo, è solo un tecnico. Clementi vava anti per la sua strada. Scrive studi per piano forte"
+   },
+   {
+    "da": 52.6,
+    "a": 60.0,
+    "t": "ancora oggi suonati e costruisce piano forti. Sulla sua tomba in Inghilterra scrivono padre"
+   },
+   {
+    "da": 60.0,
+    "a": 64.8,
+    "t": "del piano forte. E tu, sapi che era Muzie o Clementi quando passi nella sua via?"
+   }
+  ],
+  "fine_voce_s": 64.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.5,
+    18.700000762939453,
+    5.599999904632568
+   ],
+   [
+    21.299999237060547,
+    26.700000762939453,
+    15.300000190734863
+   ],
+   [
+    18.200000762939453,
+    30.200000762939453,
+    19.200000762939453
+   ],
+   [
+    19.399999618530273,
+    17.0,
+    16.899999618530273
+   ],
+   [
+    21.200000762939453,
+    18.100000381469727,
+    15.399999618530273
+   ],
+   [
+    8.300000190734863,
+    25.600000381469727,
+    13.800000190734863
+   ],
+   [
+    17.899999618530273,
+    22.5,
+    15.899999618530273
+   ],
+   [
+    19.899999618530273,
+    22.100000381469727,
+    17.0
+   ],
+   [
+    14.899999618530273,
+    20.799999237060547,
+    17.600000381469727
+   ],
+   [
+    18.100000381469727,
+    23.5,
+    17.600000381469727
+   ],
+   [
+    19.200000762939453,
+    25.600000381469727,
+    24.399999618530273
+   ],
+   [
+    19.299999237060547,
+    18.899999618530273,
+    14.199999809265137
+   ],
+   [
+    20.0,
+    23.100000381469727,
+    17.899999618530273
+   ],
+   [
+    8.800000190734863,
+    16.100000381469727,
+    9.5
+   ],
+   [
+    16.5,
+    18.5,
+    5.900000095367432
+   ],
+   [
+    13.399999618530273,
+    23.299999237060547,
+    15.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-prati-6"
+}

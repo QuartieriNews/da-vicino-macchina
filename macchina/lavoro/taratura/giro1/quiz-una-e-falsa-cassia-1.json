@@ -1,0 +1,75 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "I fatti sono notissimi e poco specifici della vita di quartiere: Ponte Milvio con Moccia lo sanno tutti in tutta Italia, così come la Tomba di Nerone che non è di Nerone.",
+   "La bugia («la Cassia arriva a Venezia») è troppo inverosimile per chiunque conosca un minimo la geografia della consolare.",
+   "La spiegazione finale si limita a dire 'due vero, tre vero' senza spiegare davvero di chi è il sepolcro né aggiungere dettagli storici succosi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci il fatto di Ponte Milvio (troppo inflazionato) con una curiosità interna al quartiere Cassia/Tomba di Nerone o San Godenzo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendi la bugia più credibile (es. un terminale plausibile della Cassia antica) e spiega brevemente nella soluzione di chi è davvero la Tomba di Nerone (Vibio Mariano).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 895,
+   "token_out": 316,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 5.0,
+  "g": "Banale",
+  "m": "Cambiare la bugia; tenere la Tomba di Nerone",
+  "p": "«La Cassia arriva a Venezia» è una bugia da bambini; i lucchetti li sanno tutti",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-cassia-1",
+ "avvisi_codice": [
+  "picco audio 1.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Struttura del format rispettata con ottima leggibilità delle carte",
+   "Metà inferiore dello schermo vuota nella schermata iniziale e nella call to action finale",
+   "Coda finale dopo la voce troppo lunga (4 secondi con schermata crediti ferma)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 41 s tagliare la schermata finale dei titoli di coda portandola sotto i 2 secondi totali.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0-4 s e 38-41 s riempire meglio lo spazio verticale centrando gli elementi o ingrandendo testo e carte.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 27 s abbassare il volume generale o applicare un limiter per evitare il picco audio a +1.3 dBFS.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 4850,
+   "token_out": 290,
+   "usd": 0.00473,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

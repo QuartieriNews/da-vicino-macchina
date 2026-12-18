@@ -1,0 +1,56 @@
+{
+ "id": "il-weekend-centocelle-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/centocelle/reel.mp4",
+ "titolo": "Il weekend a Centocelle e dintorni: 12-13 dicembre",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Eventi perfettamente calati nel territorio di competenza (Prenestino/Largo Venue e Alessandrino/Fusolab).",
+   "Dati di servizio (orari, luoghi e prezzi) chiari e ben riassunti tra video e didascalia.",
+   "Proposte variegate: un concerto e un mercatino natalizio accessibile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi nel parlato l'orario di inizio per dare subito il servizio completo anche a chi ascolta soltanto.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [
+   "I C'mon Tigre suonano il 'nuovo album' (le fonti fornite non specificano che si tratti della presentazione di un nuovo album)."
+  ],
+  "_uso": {
+   "token_in": 1141,
+   "token_out": 242,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve riscontrato nel ritmo, nella grafica e nella voce.",
+   "Data, quartiere e dettagli degli eventi sono chiari e leggibili fin dai primi secondi.",
+   "Formattazione conforme allo stile della rubrica con ottima sincronia audio-video."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3558,
+   "token_out": 136,
+   "usd": 0.00318,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 18:37"
+}

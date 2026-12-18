@@ -1,0 +1,191 @@
+{
+ "durata_s": 63.2,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Prati c'è la via del ragazzo che ha fatto nascere la parola Telescopio. È via Federico Cesi, ma chi era? Federico Cesi nasce a Roma nel 1585, in una famiglia nobile. Nel 1603 a 18 anni fonda con 3 amici un'accademia di scienze. La chiama Accademia dei Lincei, come la Lince, che secondo la leggenda alla vista più accuta di tutti. Nel 1611 fa entrare nella Accademia Galileo Galilei e il 14 aprile offre un banchetto in suonore. Quella sera un matematico greco, Giovanni de Misiani propone un nome nuovo per il cannocchiale di Galileo. Telescopio. Dal greco guardare lontano. Il numero è sta. Cesi muore nel 1630 a 45 anni. La Accademia che ha fondato da ragazzo invece esiste ancora. E tu, da via Federico Cesi, che cosa può restiguardare dal lontano?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "A Prati c'è la via del ragazzo che ha fatto nascere la parola Telescopio."
+   },
+   {
+    "da": 5.5,
+    "a": 8.7,
+    "t": "È via Federico Cesi, ma chi era?"
+   },
+   {
+    "da": 8.7,
+    "a": 14.2,
+    "t": "Federico Cesi nasce a Roma nel 1585, in una famiglia nobile."
+   },
+   {
+    "da": 14.2,
+    "a": 20.2,
+    "t": "Nel 1603 a 18 anni fonda con 3 amici un'accademia di scienze."
+   },
+   {
+    "da": 20.2,
+    "a": 25.7,
+    "t": "La chiama Accademia dei Lincei, come la Lince, che secondo la leggenda alla vista più"
+   },
+   {
+    "da": 25.7,
+    "a": 26.9,
+    "t": "accuta di tutti."
+   },
+   {
+    "da": 26.9,
+    "a": 34.5,
+    "t": "Nel 1611 fa entrare nella Accademia Galileo Galilei e il 14 aprile offre un banchetto"
+   },
+   {
+    "da": 34.5,
+    "a": 35.5,
+    "t": "in suonore."
+   },
+   {
+    "da": 35.5,
+    "a": 41.6,
+    "t": "Quella sera un matematico greco, Giovanni de Misiani propone un nome nuovo per il cannocchiale"
+   },
+   {
+    "da": 41.6,
+    "a": 42.6,
+    "t": "di Galileo."
+   },
+   {
+    "da": 42.6,
+    "a": 43.6,
+    "t": "Telescopio."
+   },
+   {
+    "da": 43.6,
+    "a": 46.1,
+    "t": "Dal greco guardare lontano."
+   },
+   {
+    "da": 46.1,
+    "a": 48.1,
+    "t": "Il numero è sta."
+   },
+   {
+    "da": 48.1,
+    "a": 52.1,
+    "t": "Cesi muore nel 1630 a 45 anni."
+   },
+   {
+    "da": 52.1,
+    "a": 55.4,
+    "t": "La Accademia che ha fondato da ragazzo invece esiste ancora."
+   },
+   {
+    "da": 55.4,
+    "a": 60.2,
+    "t": "E tu, da via Federico Cesi, che cosa può restiguardare dal lontano?"
+   }
+  ],
+  "fine_voce_s": 60.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    17.100000381469727,
+    16.700000762939453,
+    6.599999904632568
+   ],
+   [
+    14.800000190734863,
+    22.0,
+    10.5
+   ],
+   [
+    19.100000381469727,
+    28.0,
+    18.100000381469727
+   ],
+   [
+    19.0,
+    28.399999618530273,
+    20.399999618530273
+   ],
+   [
+    8.199999809265137,
+    14.100000381469727,
+    14.399999618530273
+   ],
+   [
+    18.100000381469727,
+    18.200000762939453,
+    16.299999237060547
+   ],
+   [
+    19.200000762939453,
+    22.700000762939453,
+    18.399999618530273
+   ],
+   [
+    19.100000381469727,
+    21.399999618530273,
+    18.399999618530273
+   ],
+   [
+    14.199999809265137,
+    13.399999618530273,
+    20.399999618530273
+   ],
+   [
+    9.199999809265137,
+    11.699999809265137,
+    13.800000190734863
+   ],
+   [
+    7.099999904632568,
+    15.399999618530273,
+    16.299999237060547
+   ],
+   [
+    18.799999237060547,
+    22.700000762939453,
+    16.700000762939453
+   ],
+   [
+    17.5,
+    35.20000076293945,
+    12.100000381469727
+   ],
+   [
+    29.799999237060547,
+    31.399999618530273,
+    16.200000762939453
+   ],
+   [
+    16.399999618530273,
+    29.5,
+    6.099999904632568
+   ],
+   [
+    13.199999809265137,
+    23.100000381469727,
+    15.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («A Prati c'è la via del ragazzo che ha fatto nascere la parola Telescopio. È via …»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-prati-5"
+}

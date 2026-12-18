@@ -1,0 +1,176 @@
+{
+ "durata_s": 44.0,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Prenestina 1885. Da Niele è un giovane deputato e scrive una lettera a Elena. Sta mattina, racconta, ho fatto una gallopata fuori porta maggiore. Cercavo il tempio della quiete. C'era sereno, polvere e verde, nevesse le montagne. Ho passato il grande pino e la roccia dove ci siamo seduti tra i papaveri. Poi la cavalla si è piantata, vicino a una tomba quadrata. Dalontano fischiava il treno di Napoli. La vrat trovato quel tempio. Questa storia è in un libro. Da Niele Cortis di Antonio Fugazzaro. E tu sulla Prenestina. Dove trovi un po' di quiete?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.7,
+    "t": "Via Prenestina 1885."
+   },
+   {
+    "da": 3.7,
+    "a": 7.9,
+    "t": "Da Niele è un giovane deputato e scrive una lettera a Elena."
+   },
+   {
+    "da": 7.9,
+    "a": 12.4,
+    "t": "Sta mattina, racconta, ho fatto una gallopata fuori porta maggiore."
+   },
+   {
+    "da": 12.4,
+    "a": 14.7,
+    "t": "Cercavo il tempio della quiete."
+   },
+   {
+    "da": 14.7,
+    "a": 19.2,
+    "t": "C'era sereno, polvere e verde, nevesse le montagne."
+   },
+   {
+    "da": 19.2,
+    "a": 24.2,
+    "t": "Ho passato il grande pino e la roccia dove ci siamo seduti tra i papaveri."
+   },
+   {
+    "da": 24.2,
+    "a": 28.1,
+    "t": "Poi la cavalla si è piantata, vicino a una tomba quadrata."
+   },
+   {
+    "da": 28.1,
+    "a": 30.7,
+    "t": "Dalontano fischiava il treno di Napoli."
+   },
+   {
+    "da": 30.7,
+    "a": 33.4,
+    "t": "La vrat trovato quel tempio."
+   },
+   {
+    "da": 33.4,
+    "a": 35.3,
+    "t": "Questa storia è in un libro."
+   },
+   {
+    "da": 35.3,
+    "a": 38.4,
+    "t": "Da Niele Cortis di Antonio Fugazzaro."
+   },
+   {
+    "da": 38.4,
+    "a": 40.9,
+    "t": "E tu sulla Prenestina."
+   },
+   {
+    "da": 40.9,
+    "a": 43.1,
+    "t": "Dove trovi un po' di quiete?"
+   }
+  ],
+  "fine_voce_s": 43.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 0.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.799999237060547,
+    35.599998474121094,
+    10.899999618530273
+   ],
+   [
+    9.800000190734863,
+    37.79999923706055,
+    13.0
+   ],
+   [
+    10.300000190734863,
+    40.099998474121094,
+    13.300000190734863
+   ],
+   [
+    10.899999618530273,
+    39.70000076293945,
+    13.5
+   ],
+   [
+    12.600000381469727,
+    31.600000381469727,
+    22.600000381469727
+   ],
+   [
+    13.199999809265137,
+    33.70000076293945,
+    30.299999237060547
+   ],
+   [
+    12.899999618530273,
+    22.899999618530273,
+    14.699999809265137
+   ],
+   [
+    6.5,
+    25.200000762939453,
+    7.599999904632568
+   ],
+   [
+    6.800000190734863,
+    34.0,
+    7.900000095367432
+   ],
+   [
+    14.100000381469727,
+    27.5,
+    38.5
+   ],
+   [
+    7.699999809265137,
+    24.299999237060547,
+    9.699999809265137
+   ],
+   [
+    7.5,
+    21.799999237060547,
+    10.100000381469727
+   ],
+   [
+    12.699999809265137,
+    36.5,
+    33.70000076293945
+   ],
+   [
+    12.800000190734863,
+    32.900001525878906,
+    32.5
+   ],
+   [
+    21.700000762939453,
+    31.100000381469727,
+    12.100000381469727
+   ],
+   [
+    21.799999237060547,
+    31.100000381469727,
+    12.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-centocelle-05-daniele-cortis"
+}

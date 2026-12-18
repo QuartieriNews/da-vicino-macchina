@@ -1,0 +1,65 @@
+{
+ "id": "scritto-qui-pietralata-03-una-vita-violenta",
+ "rubrica": "scritto-qui",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A4/a/scritto-qui-pietralata-03-una-vita-violenta-1080p.mp4",
+ "titolo": "scritto qui pietralata 03 una vita violenta",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "L'episodio dell'alluvione e del salvataggio è drammatico, fortemente visivo e profondamente radicato nella storia di Pietralata.",
+   "I riferimenti a via dei Monti di Pietralata e alla Piccola Shanghai sono precisi e riconoscibili.",
+   "La domanda finale è un po' debole e anticlimatica rispetto al dramma del racconto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Migliorare la chiusura: invece di chiedere genericamente 'quale strada conosce a memoria', legare la domanda al destino di Tommaso o al ricordo della Piccola Shanghai tra i residenti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1003,
+   "token_out": 227,
+   "usd": 0.0016,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto perché per la quasi totalità del racconto (0-31 s) vengono usate solo illustrazioni grafiche stilizzate al posto di foto vere del quartiere e dei luoghi citati, violando lo stile richiesto della rubrica.",
+   "Togliamo 0,5 punti per un'immagine/grafica ferma per quasi 12 secondi tra 8 s e 20 s (la scena del bus al buio).",
+   "Buona la rivelazione finale del libro, ottimi l'audio, i tempi e l'aggancio iniziale nei primi 2 secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0 a 31 s sostituire le animazioni grafiche stilizzate con immagini reali o d'archivio di Pietralata, di via dei Monti di Pietralata e della Piccola Shanghai per rispettare lo stile visivo della rubrica.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 08-20 s alternare o movimentare l'inquadratura del bus che rimane fissa per circa 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4692,
+   "token_out": 356,
+   "usd": 0.00485,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:12"
+}

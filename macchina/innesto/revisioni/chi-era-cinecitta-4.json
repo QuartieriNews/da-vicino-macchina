@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-cinecitta-4",
+ "rubrica": "chi-era",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-07-cinecitta/Chi era - Cinecittà 4 - Via di Torre del Fiscale.mp4",
+ "titolo": "Cinecittà 4 - Via di Torre del Fiscale",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Spiega l'origine curiosa del toponimo legandolo chiaramente al territorio",
+   "Accumula troppi temi diversi (torre medievale, acquedotti, baraccopoli e Don Sardelli) perdendo il focus sul personaggio del Fiscale",
+   "La domanda finale è generica e poco coinvolgente"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Concentrare il racconto su un aneddoto legato a Filippo Foppi o accorciare il salto temporale verso il Novecento, che sembra un altro reel",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più stimolante, ad esempio chiedendo se sapevano che 'fiscale' indicava il tesoriere pontificio o se conoscevano la Scuola 725",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1076,
+   "token_out": 278,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per difetto grave (violata la regola del nome: apertura con 'Tor Fiscale' invece di 'quartiere Cinecittà')",
+   "Aggancio visivo efficace e ottima alternanza delle immagini degli acquedotti e della torre",
+   "Narrazione chiara con chiusura corretta sulla domanda legata al luogo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la prima scritta e la prima frase dicono 'Tor Fiscale': correggere in 'quartiere Cinecittà' (e voce 'Nel quartiere Cinecittà...') come da regola dell'account",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6720,
+   "token_out": 236,
+   "usd": 0.00592,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:55"
+}

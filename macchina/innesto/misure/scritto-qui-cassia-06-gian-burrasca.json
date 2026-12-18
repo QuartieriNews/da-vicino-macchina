@@ -1,0 +1,146 @@
+{
+ "durata_s": 44.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ponte Molle, 29 dicembre. Giannino è aroma da sua sorella Luisa e un giorno vanno a Ponte Molle, in tram. Luide, perché si chiama così? Luisa non rosa? Un'omodo del posto risponde perché il tevere è sempre Molle, bagnato e non si secca mai. La sera il cavaliarmetello rid e fa una lezione, Molleus, Mulleus, Mulleus, Titolivio. Ma Giannino scrive nel suo giornalino, mi convince di più il luomo del Ponte e voi, a chi credete? Questa storia è in un libro il giornalino di Giamburrasca di Vamba. E tu, a Ponte Mivio, conosce un'altra storia sul suo nome.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.3,
+    "t": "Ponte Molle, 29 dicembre. Giannino è aroma da sua sorella Luisa e un giorno vanno a Ponte Molle, in tram."
+   },
+   {
+    "da": 8.3,
+    "a": 12.3,
+    "t": "Luide, perché si chiama così? Luisa non rosa?"
+   },
+   {
+    "da": 12.3,
+    "a": 19.3,
+    "t": "Un'omodo del posto risponde perché il tevere è sempre Molle, bagnato e non si secca mai."
+   },
+   {
+    "da": 19.3,
+    "a": 27.3,
+    "t": "La sera il cavaliarmetello rid e fa una lezione, Molleus, Mulleus, Mulleus, Titolivio."
+   },
+   {
+    "da": 27.3,
+    "a": 34.3,
+    "t": "Ma Giannino scrive nel suo giornalino, mi convince di più il luomo del Ponte e voi, a chi credete?"
+   },
+   {
+    "da": 34.3,
+    "a": 39.3,
+    "t": "Questa storia è in un libro il giornalino di Giamburrasca di Vamba."
+   },
+   {
+    "da": 39.3,
+    "a": 44.3,
+    "t": "E tu, a Ponte Mivio, conosce un'altra storia sul suo nome."
+   }
+  ],
+  "fine_voce_s": 44.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 0.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.200000762939453,
+    33.79999923706055,
+    28.299999237060547
+   ],
+   [
+    7.0,
+    30.5,
+    15.5
+   ],
+   [
+    7.599999904632568,
+    32.099998474121094,
+    15.399999618530273
+   ],
+   [
+    4.800000190734863,
+    35.70000076293945,
+    3.0999999046325684
+   ],
+   [
+    4.800000190734863,
+    30.899999618530273,
+    3.200000047683716
+   ],
+   [
+    31.5,
+    47.20000076293945,
+    10.0
+   ],
+   [
+    27.399999618530273,
+    46.5,
+    8.600000381469727
+   ],
+   [
+    8.199999809265137,
+    23.200000762939453,
+    4.599999904632568
+   ],
+   [
+    26.5,
+    34.599998474121094,
+    18.600000381469727
+   ],
+   [
+    26.100000381469727,
+    41.29999923706055,
+    18.799999237060547
+   ],
+   [
+    15.399999618530273,
+    51.5,
+    30.600000381469727
+   ],
+   [
+    12.800000190734863,
+    45.29999923706055,
+    25.5
+   ],
+   [
+    10.0,
+    33.099998474121094,
+    30.600000381469727
+   ],
+   [
+    10.0,
+    36.599998474121094,
+    30.700000762939453
+   ],
+   [
+    20.899999618530273,
+    28.100000381469727,
+    12.100000381469727
+   ],
+   [
+    20.899999618530273,
+    28.100000381469727,
+    12.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cassia-06-gian-burrasca"
+}

@@ -1,0 +1,156 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Il 24 aprile 1909, sul prato di Centocelle, una cine presa montata sull'ala dell'Aerio di Wilbur Bright gira le prime riprese aerei della storia. In quei giorni, Bright d'Alezioni di Volo al suo primo agliavo italiano, Mario Calderara, un ficale di Marina nato a Berona nel 1879. È stato scelto perché è l'unico in Italia da Virgià volato, sperimentava aglianti dal 1907. Poi in Mesidodo è il primo pilota di Tanya, con il prevetto numero 1. Nel 1910, dirige la scola di Volo di Centocelle, il primo aeroporto italiano. In una primavera del 1912, il polfono della Spezia, fa decollare un ultravolante progettato da lui, con tre passeggeri a bordo, il più grande del mondo a quel tempo, dove corriva la pista. C'è il parco di Centocelle.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 8.4,
+    "t": "Il 24 aprile 1909, sul prato di Centocelle, una cine presa montata sull'ala dell'Aerio di Wilbur"
+   },
+   {
+    "da": 8.4,
+    "a": 14.9,
+    "t": "Bright gira le prime riprese aerei della storia. In quei giorni, Bright d'Alezioni di Volo al suo"
+   },
+   {
+    "da": 14.9,
+    "a": 21.6,
+    "t": "primo agliavo italiano, Mario Calderara, un ficale di Marina nato a Berona nel 1879."
+   },
+   {
+    "da": 21.6,
+    "a": 27.9,
+    "t": "È stato scelto perché è l'unico in Italia da Virgià volato, sperimentava aglianti dal 1907."
+   },
+   {
+    "da": 27.9,
+    "a": 32.9,
+    "t": "Poi in Mesidodo è il primo pilota di Tanya, con il prevetto numero 1."
+   },
+   {
+    "da": 32.9,
+    "a": 38.9,
+    "t": "Nel 1910, dirige la scola di Volo di Centocelle, il primo aeroporto italiano."
+   },
+   {
+    "da": 38.9,
+    "a": 44.9,
+    "t": "In una primavera del 1912, il polfono della Spezia, fa decollare un ultravolante progettato"
+   },
+   {
+    "da": 44.9,
+    "a": 52.6,
+    "t": "da lui, con tre passeggeri a bordo, il più grande del mondo a quel tempo, dove corriva la pista."
+   },
+   {
+    "da": 52.6,
+    "a": 54.6,
+    "t": "C'è il parco di Centocelle."
+   }
+  ],
+  "fine_voce_s": 54.6,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    13.199999809265137,
+    32.5,
+    24.0
+   ],
+   [
+    13.399999618530273,
+    13.899999618530273,
+    22.200000762939453
+   ],
+   [
+    6.400000095367432,
+    13.699999809265137,
+    11.899999618530273
+   ],
+   [
+    5.099999904632568,
+    4.900000095367432,
+    11.5
+   ],
+   [
+    7.699999809265137,
+    23.399999618530273,
+    11.699999809265137
+   ],
+   [
+    21.299999237060547,
+    20.200000762939453,
+    8.100000381469727
+   ],
+   [
+    5.0,
+    12.199999809265137,
+    10.199999809265137
+   ],
+   [
+    5.300000190734863,
+    26.399999618530273,
+    11.600000381469727
+   ],
+   [
+    8.399999618530273,
+    24.299999237060547,
+    10.399999618530273
+   ],
+   [
+    38.29999923706055,
+    40.70000076293945,
+    27.299999237060547
+   ],
+   [
+    39.400001525878906,
+    36.79999923706055,
+    28.899999618530273
+   ],
+   [
+    4.300000190734863,
+    10.600000381469727,
+    8.600000381469727
+   ],
+   [
+    4.199999809265137,
+    20.600000381469727,
+    8.600000381469727
+   ],
+   [
+    4.300000190734863,
+    30.299999237060547,
+    9.800000190734863
+   ],
+   [
+    9.899999618530273,
+    19.0,
+    29.600000381469727
+   ],
+   [
+    6.099999904632568,
+    24.100000381469727,
+    6.099999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-centocelle-mario-calderara"
+}

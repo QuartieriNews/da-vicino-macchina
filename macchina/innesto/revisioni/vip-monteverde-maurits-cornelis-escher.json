@@ -1,0 +1,72 @@
+{
+ "id": "vip-monteverde-maurits-cornelis-escher",
+ "rubrica": "vip-del-quartiere",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/monteverde/vip-monteverde-maurits-cornelis-escher.mp4",
+ "titolo": "vip monteverde maurits cornelis escher",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Indirizzo precisissimo (via Poerio 122) con piano e studio, perfetto per chi abita a Monteverde Vecchio.",
+   "Collega un'opera famosissima (la sfera riflettente) alla stanza esatta di Monteverde in cui è stata creata.",
+   "L'aneddoto del figlio vestito da Balilla che lo spinge a lasciare l'Italia è potente e poco noto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale che inviti il pubblico a commentare (es. 'Sapevate che una delle opere più famose al mondo è nata proprio qui a Monteverde? Ci siete mai passati davanti?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1106,
+   "token_out": 241,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: a 30-36 s si descrive l'opera chiave (Mano con sfera riflettente) lasciando solo un cartello di testo senza mostrare l'immagine dell'opera.",
+   "Togli 1 punto per difetto grave: la chiusura (45-52 s) è una citazione e manca completamente la domanda/invito a rispondere prevista dalla struttura.",
+   "Togli 1 punto (due difetti lievi da -0,5): troppi cartelli di solo testo lunghi (03-07 s e 26-40 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 30 s inserire l'immagine o l'incisione dell'autoritratto nello specchio sferico anziché un cartello di solo testo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48 s sostituire o far seguire alla citazione una domanda diretta al pubblico (detta e scritta), come richiesto dal format.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 04 s e a 26 s ridurre la durata delle schermate di solo testo alternando foto d'epoca o dettagli visivi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5838,
+   "token_out": 402,
+   "usd": 0.00589,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:41"
+}

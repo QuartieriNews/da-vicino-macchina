@@ -1,0 +1,163 @@
+{
+ "durata_s": 50.03,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -0.0,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Una racchetta da adulto con il manico accorciato a colpi di Sega e un muro con una riga di pinta all'altezza della rete Così comincia ad riano panatta nato nel 1950 in biacandia Il papà ascienzio fa il custodio al tenni sclab parioli e da lui arriva il soprannome ascienzietto Sognava di fare il nuotatore invece tirai primi colpi proprio contro quel muro Da ragazzino per di una partita e piange il papagli dall'unico schiafo della sua vita Non per la sconfitta, per le lacri me Poi arriva il 1976 Vince gli internazionali di Roma il Roland Garross e a dicembre in Chile la prima coppa devis dell'Italia numero 4 al mondo E resta l'unico ad aver battuto due volte Bjorn Morgan parigi",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 7.9,
+    "t": "Una racchetta da adulto con il manico accorciato a colpi di Sega e un muro con una riga di pinta all'altezza della rete"
+   },
+   {
+    "da": 8.8,
+    "a": 12.8,
+    "t": "Così comincia ad riano panatta nato nel 1950 in biacandia"
+   },
+   {
+    "da": 13.3,
+    "a": 19.5,
+    "t": "Il papà ascienzio fa il custodio al tenni sclab parioli e da lui arriva il soprannome ascienzietto"
+   },
+   {
+    "da": 20.4,
+    "a": 24.6,
+    "t": "Sognava di fare il nuotatore invece tirai primi colpi proprio contro quel muro"
+   },
+   {
+    "da": 25.2,
+    "a": 29.8,
+    "t": "Da ragazzino per di una partita e piange il papagli dall'unico schiafo della sua vita"
+   },
+   {
+    "da": 30.4,
+    "a": 32.4,
+    "t": "Non per la sconfitta, per le lacri me"
+   },
+   {
+    "da": 33.0,
+    "a": 35.3,
+    "t": "Poi arriva il 1976"
+   },
+   {
+    "da": 35.8,
+    "a": 41.9,
+    "t": "Vince gli internazionali di Roma il Roland Garross e a dicembre in Chile la prima coppa devis dell'Italia"
+   },
+   {
+    "da": 42.4,
+    "a": 44.4,
+    "t": "numero 4 al mondo"
+   },
+   {
+    "da": 44.4,
+    "a": 47.4,
+    "t": "E resta l'unico ad aver battuto due volte Bjorn Morgan parigi"
+   }
+  ],
+  "fine_voce_s": 47.4,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.600000381469727,
+    30.200000762939453,
+    23.299999237060547
+   ],
+   [
+    15.699999809265137,
+    20.899999618530273,
+    16.299999237060547
+   ],
+   [
+    36.79999923706055,
+    34.5,
+    30.799999237060547
+   ],
+   [
+    21.0,
+    18.0,
+    13.899999618530273
+   ],
+   [
+    6.400000095367432,
+    18.0,
+    11.600000381469727
+   ],
+   [
+    4.900000095367432,
+    30.299999237060547,
+    6.0
+   ],
+   [
+    3.799999952316284,
+    21.899999618530273,
+    2.200000047683716
+   ],
+   [
+    3.4000000953674316,
+    28.0,
+    4.400000095367432
+   ],
+   [
+    3.4000000953674316,
+    28.299999237060547,
+    9.199999809265137
+   ],
+   [
+    9.600000381469727,
+    22.5,
+    7.199999809265137
+   ],
+   [
+    9.800000190734863,
+    48.099998474121094,
+    10.399999618530273
+   ],
+   [
+    16.600000381469727,
+    9.0,
+    11.399999618530273
+   ],
+   [
+    19.299999237060547,
+    10.199999809265137,
+    10.600000381469727
+   ],
+   [
+    19.200000762939453,
+    10.100000381469727,
+    11.899999618530273
+   ],
+   [
+    21.899999618530273,
+    22.200000762939453,
+    19.700000762939453
+   ],
+   [
+    6.400000095367432,
+    19.700000762939453,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "picco audio -0.0 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-prati-adriano-panatta"
+}

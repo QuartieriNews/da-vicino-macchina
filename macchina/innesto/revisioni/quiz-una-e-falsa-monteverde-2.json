@@ -1,0 +1,94 @@
+{
+ "id": "quiz-una-e-falsa-monteverde-2",
+ "rubrica": "una-e-falsa",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-una-e-falsa-monteverde-2.mp4",
+ "titolo": "Donna Olimpia, sorella del papa · Jenner e il vaccino · San Camillo, ex giocatore",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti sono tutti ben legati a punti noti del quartiere (Donna Olimpia, San Camillo, via Jenner).",
+   "Il fatto su Edward Jenner è pura cultura generale scolastica senza un vero legame con la storia locale, a parte l'intitolazione della via.",
+   "La bugia su Donna Olimpia (sorella invece di cognata) è verosimile e la spiegazione sulla 'Pimpaccia' e il potere arricchisce chi ascolta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la curiosità su Jenner con un fatto che leghi di più il territorio alla sua storia (per esempio Villa Sciarra, Villa Pamphilj o i villini liberty), evitando il semplice 'chi era il personaggio della targa viaria'.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1212,
+   "token_out": 261,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 0,5: la tabella finale resta ferma per oltre 8 secondi (8,7 s da 35.2 a 43.9 s) durante la spiegazione di Olimpia Maidalchini.",
+   "Formato, animazioni, grafica delle carte, ritmo e aggancio iniziale sono impeccabili e perfettamente in linea con la rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 35 s la schermata con le tre schede rimane statica per 8,7 secondi: inserire uno zoom o mostrare a tutto schermo il dettaglio/ritratto di Olimpia Maidalchini mentre si spiega che era la cognata",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5923,
+   "token_out": 243,
+   "usd": 0.00535,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.7 s da 35.2 s"
+ ],
+ "quando": "2026-11-23 09:43",
+ "contenuto_v1": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I collegamenti sono ben radicati nei punti e nelle vie note del quartiere (Donna Olimpia, San Camillo, via Jenner).",
+   "La bugia su Donna Olimpia (sorella invece di cognata) è una sottigliezza genealogica poco sorprendente, anche se riscattata dal soprannome 'la Pimpaccia'.",
+   "Il fatto su Edward Jenner è pura cultura generale (l'inventore del vaccino) e usa il quartiere solo come toponomastica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire il fatto su via Jenner con una curiosità storica o leggenda legata direttamente a Monteverde e non solo al personaggio a cui è intitolata la via.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Correggere la spiegazione finale citando chiaramente il soprannome corretto ('la Pimpaccia', derivato dalla commedia Pimpa, non 'la tapissa').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel testo trascritto si cita 'la tapissa': il celebre soprannome satirico di Donna Olimpia Maidalchini a Roma era 'la Pimpaccia' (o 'la papessa Olimpia')."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1115,
+   "token_out": 363,
+   "usd": 0.0022,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

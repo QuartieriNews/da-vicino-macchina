@@ -1,0 +1,74 @@
+{
+ "id": "scritto-qui-prati-01-via-cola-di-rienzo",
+ "rubrica": "scritto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B3/b/scritto-qui-prati-01-via-cola-di-rienzo-1080p.mp4",
+ "titolo": "scritto qui prati 01 via cola di rienzo",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'ambientazione in un negozio di via Cola di Rienzo è riconoscibile, ma la trama suona generica e poco dettagliata.",
+   "Il libro citato («Via Cola di Rienzo» di Claudio Scarpino) sembra inesistente o inventato, rischiando di deludere chi cerca la lettura.",
+   "La domanda finale sul negozio preferito svilisce il tema letterario della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Verificare il libro: Claudio Scarpino e il titolo «Via Cola di Rienzo» sembrano un'allucinazione o un testo inesistente; usare un giallo realmente pubblicato e verificabile.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la domanda finale con una legata alla trama o ai libri ambientati nel quartiere anziché chiedere il negozio preferito.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Non risulta pubblicato alcun romanzo giallo intitolato «Via Cola di Rienzo» a firma di Claudio Scarpino con i personaggi Antonio Cusentino e Pietro Russo."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 991,
+   "token_out": 329,
+   "usd": 0.00198,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (grave): a 0-2 s sia la voce che la prima scritta dicono solo «Prati» anziché «quartiere Prati», violando la regola specifica di questo account.",
+   "Ritmo, grafiche e pertinenza visiva ben gestiti, rivelazione finale pulita ed efficace."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s correggere la prima scritta in «Quartiere Prati» e far pronunciare alla voce «Nel quartiere Prati, via Cola di Rienzo» anziché solo «Prati»",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4598,
+   "token_out": 229,
+   "usd": 0.00431,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati via cola di rienzo, è domenica e i negozi sono pieni. In un grande negozio…»): va detto «quartiere Prati»",
+  "fatto da verificare: Non risulta pubblicato alcun romanzo giallo intitolato «Via Cola di Rienzo» a firma di Claudio Scarpino con i personaggi Antonio Cusentino e Pietro Russo."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Prati via cola di rienzo, è domenica e i negozi sono pieni. In un grande negozio…»): va detto «quartiere Prati»",
+  "fatto da verificare: Non risulta pubblicato alcun romanzo giallo intitolato «Via Cola di Rienzo» a firma di Claudio Scarpino con i personaggi Antonio Cusentino e Pietro Russo."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:27"
+}

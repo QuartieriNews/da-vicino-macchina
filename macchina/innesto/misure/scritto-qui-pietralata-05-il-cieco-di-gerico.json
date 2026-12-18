@@ -1,0 +1,161 @@
+{
+ "durata_s": 44.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Stazione di Portonaccio. Don Felice viene dalla Sardegna e ha paura di diventare seco. A casa non la detto nessuno. Scinded al treno e cammina. Palazzi in costruzione, casupolenere, papàveri, campi di fave. Arriva una casetta rossa, con una dettoia. Qui la sua vecchia serva, a L'essandra, fa da mangiare a carrettieri amuratori. Lei lo riconosce, mi ride, che cosa vengono a cercare qui? Questa storia è in un libro, la casa del poeda, di grazie a dell'Edda. Ortito, vederanno i campi.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.0,
+    "t": "Stazione di Portonaccio."
+   },
+   {
+    "da": 3.0,
+    "a": 7.3,
+    "t": "Don Felice viene dalla Sardegna e ha paura di diventare seco."
+   },
+   {
+    "da": 7.3,
+    "a": 9.6,
+    "t": "A casa non la detto nessuno."
+   },
+   {
+    "da": 9.6,
+    "a": 13.2,
+    "t": "Scinded al treno e cammina."
+   },
+   {
+    "da": 13.2,
+    "a": 19.0,
+    "t": "Palazzi in costruzione, casupolenere, papàveri, campi di fave."
+   },
+   {
+    "da": 19.0,
+    "a": 22.7,
+    "t": "Arriva una casetta rossa, con una dettoia."
+   },
+   {
+    "da": 22.7,
+    "a": 28.3,
+    "t": "Qui la sua vecchia serva, a L'essandra, fa da mangiare a carrettieri amuratori."
+   },
+   {
+    "da": 28.3,
+    "a": 33.3,
+    "t": "Lei lo riconosce, mi ride, che cosa vengono a cercare qui?"
+   },
+   {
+    "da": 33.3,
+    "a": 38.4,
+    "t": "Questa storia è in un libro, la casa del poeda, di grazie a dell'Edda."
+   },
+   {
+    "da": 38.4,
+    "a": 43.4,
+    "t": "Ortito, vederanno i campi."
+   }
+  ],
+  "fine_voce_s": 43.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 0.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.600000381469727,
+    34.5,
+    23.0
+   ],
+   [
+    11.600000381469727,
+    32.0,
+    11.699999809265137
+   ],
+   [
+    12.399999618530273,
+    32.0,
+    12.199999809265137
+   ],
+   [
+    9.800000190734863,
+    19.200000762939453,
+    19.200000762939453
+   ],
+   [
+    10.100000381469727,
+    24.200000762939453,
+    18.799999237060547
+   ],
+   [
+    10.399999618530273,
+    27.100000381469727,
+    18.200000762939453
+   ],
+   [
+    19.0,
+    31.899999618530273,
+    26.5
+   ],
+   [
+    14.899999618530273,
+    32.70000076293945,
+    12.0
+   ],
+   [
+    14.100000381469727,
+    31.0,
+    14.100000381469727
+   ],
+   [
+    14.0,
+    27.0,
+    14.399999618530273
+   ],
+   [
+    18.600000381469727,
+    44.0,
+    35.5
+   ],
+   [
+    18.799999237060547,
+    50.5,
+    37.099998474121094
+   ],
+   [
+    9.5,
+    36.400001525878906,
+    24.799999237060547
+   ],
+   [
+    9.300000190734863,
+    30.100000381469727,
+    23.899999618530273
+   ],
+   [
+    15.600000381469727,
+    26.100000381469727,
+    12.5
+   ],
+   [
+    15.600000381469727,
+    26.0,
+    12.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-pietralata-05-il-cieco-di-gerico"
+}

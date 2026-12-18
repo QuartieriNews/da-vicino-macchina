@@ -1,0 +1,79 @@
+{
+ "id": "vip-trieste-giorgio-parisi",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-giorgio-parisi.mp4",
+ "titolo": "vip trieste giorgio parisi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio è di altissimo profilo e vive davvero nel quartiere (frequenta Villa Ada).",
+   "Manca l'indicazione di un luogo preciso di residenza oltre al generico quartiere Trieste.",
+   "Manca completamente la domanda finale che inviti all'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale che inviti il pubblico a rispondere (es. 'Vi è mai capitato di incrociarlo a Villa Ada o per le vie del quartiere?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specificare, se nota, la via o l'area precisa del quartiere Trieste in cui risiede per ancorare meglio il legame locale.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1079,
+   "token_out": 262,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Manca nei primi 2 secondi l'apertura con «quartieri Trieste e Salario» sia detta che scritta (-1 grave).",
+   "Da 19s a 45s si susseguono grafiche e cartelli di testo astratti senza immagini dei luoghi o della persona (-1 grave).",
+   "La domanda finale («L'hai mai incontrato a Villa Ada?») compare a schermo a 48s ma non viene pronunciata a voce (-0,5 lieve)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0s inserire a voce e a testo la dicitura «quartieri Trieste e Salario» invece di partire direttamente con Villa Ada",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "da 19s a 45s sostituire le schermate grafiche astratte con immagini reali della Sapienza, di Roma e di Giorgio Parisi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 48s pronunciare a voce la domanda finale di chiusura («L'hai mai incontrato a Villa Ada?»)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 48s c'è scritto «Giorgio Parisi, 2026», una data futura probabilmente errata per la citazione."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5664,
+   "token_out": 403,
+   "usd": 0.00576,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:59"
+}

@@ -1,0 +1,173 @@
+{
+ "durata_s": 52.07,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -2.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Da Taranto, arriva Roma per la Academia d'Arte Drammatica. Il primo a Prodo è a Casal Bertone, una casa per nove persone. Michele Riondino, classe 1979, ha 17 anni scopre il teatro nel laboratori del crest a Taranto. Nel 2008 si diploma alla Academia Silvio D'Amico. Nel 2008, con il passato e una terra straniera, vince il premio come miglioratore al Festival di Roma. Dal 2012, al 2015, è il giovane Montalbano sul Raimbo. Nel 2023, debuta la rigia con Palazina Luff, la storia degli operai confinati in un reparto degli Vadi Taranto. Nel 2024, vince il David di Donatello come miglioratore e sul palco dice il cinema è una prospettima. Nel 2025, Antonio Vivaldi nel film primavera.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 4.5,
+    "t": "Da Taranto, arriva Roma per la Academia d'Arte Drammatica."
+   },
+   {
+    "da": 4.5,
+    "a": 8.7,
+    "t": "Il primo a Prodo è a Casal Bertone, una casa per nove persone."
+   },
+   {
+    "da": 8.7,
+    "a": 16.1,
+    "t": "Michele Riondino, classe 1979, ha 17 anni scopre il teatro nel laboratori del crest a Taranto."
+   },
+   {
+    "da": 16.1,
+    "a": 19.1,
+    "t": "Nel 2008 si diploma alla Academia Silvio D'Amico."
+   },
+   {
+    "da": 19.1,
+    "a": 21.9,
+    "t": "Nel 2008, con il passato e una terra straniera,"
+   },
+   {
+    "da": 21.9,
+    "a": 25.1,
+    "t": "vince il premio come miglioratore al Festival di Roma."
+   },
+   {
+    "da": 25.1,
+    "a": 29.5,
+    "t": "Dal 2012, al 2015, è il giovane Montalbano sul Raimbo."
+   },
+   {
+    "da": 29.9,
+    "a": 33.1,
+    "t": "Nel 2023, debuta la rigia con Palazina Luff,"
+   },
+   {
+    "da": 33.1,
+    "a": 36.9,
+    "t": "la storia degli operai confinati in un reparto degli Vadi Taranto."
+   },
+   {
+    "da": 36.9,
+    "a": 40.5,
+    "t": "Nel 2024, vince il David di Donatello come miglioratore"
+   },
+   {
+    "da": 40.5,
+    "a": 44.3,
+    "t": "e sul palco dice il cinema è una prospettima."
+   },
+   {
+    "da": 44.3,
+    "a": 47.9,
+    "t": "Nel 2025, Antonio Vivaldi nel film primavera."
+   }
+  ],
+  "fine_voce_s": 47.9,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 4.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    7.699999809265137,
+    8.300000190734863,
+    12.199999809265137
+   ],
+   [
+    8.199999809265137,
+    9.0,
+    9.600000381469727
+   ],
+   [
+    6.0,
+    23.899999618530273,
+    6.800000190734863
+   ],
+   [
+    38.70000076293945,
+    11.5,
+    26.600000381469727
+   ],
+   [
+    9.0,
+    17.299999237060547,
+    15.600000381469727
+   ],
+   [
+    5.900000095367432,
+    22.5,
+    9.300000190734863
+   ],
+   [
+    8.100000381469727,
+    25.299999237060547,
+    19.0
+   ],
+   [
+    8.0,
+    25.100000381469727,
+    20.600000381469727
+   ],
+   [
+    6.900000095367432,
+    15.600000381469727,
+    9.800000190734863
+   ],
+   [
+    5.900000095367432,
+    15.5,
+    8.699999809265137
+   ],
+   [
+    5.900000095367432,
+    14.800000190734863,
+    8.600000381469727
+   ],
+   [
+    12.600000381469727,
+    20.5,
+    9.0
+   ],
+   [
+    14.600000381469727,
+    23.600000381469727,
+    6.900000095367432
+   ],
+   [
+    4.800000190734863,
+    23.700000762939453,
+    9.0
+   ],
+   [
+    6.400000095367432,
+    8.0,
+    10.100000381469727
+   ],
+   [
+    7.800000190734863,
+    24.600000381469727,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-pietralata-michele-riondino"
+}

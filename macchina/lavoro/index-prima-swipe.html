@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coda da confermare</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: testata fissa con conteggi e filtri, poi una colonna di schede-reel (una per contenuto) con voti, motivi e tre pulsanti */
+:root {
+  --bg: #ECEFF3; --surface: #FFFFFF; --ink: #1D2530; --muted: #5B6372; --line: #D3D9E1;
+  --gold: #B8830F; --ok: #2E7D4F; --mod: #A9690F; --ko: #B3261E; --chip: #F3F5F8;
+  --f-display: "Bebas Neue", "Oswald", Impact, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #10141A; --surface: #19202A; --ink: #ECE8E1; --muted: #A3AAB6; --line: #2B3441;
+  --gold: #F2C14E; --ok: #5FC48A; --mod: #E9A84A; --ko: #F2766B; --chip: #212A36; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #10141A; --surface: #19202A; --ink: #ECE8E1; --muted: #A3AAB6; --line: #2B3441;
+  --gold: #F2C14E; --ok: #5FC48A; --mod: #E9A84A; --ko: #F2766B; --chip: #212A36; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.45; }
+button, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.top { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: 12px max(16px, env(safe-area-inset-left, 0px)) 10px; }
+.top-in { max-width: 640px; margin: 0 auto; display: grid; gap: 8px; }
+h1 { font-family: var(--f-display); font-weight: 400; font-size: 30px; letter-spacing: .02em; margin: 0; line-height: 1; text-wrap: balance; }
+.sub { color: var(--muted); font-size: 13px; }
+.tabs { display: flex; gap: 6px; }
+.tab { flex: 1; border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 8px 10px; cursor: pointer; font-weight: 600; font-size: 14px; }
+.tab[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.tab .n { font-variant-numeric: tabular-nums; opacity: .75; font-weight: 500; }
+.filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.chip { border: 1px solid var(--line); background: var(--chip); border-radius: 999px; padding: 4px 11px; font-size: 13px; cursor: pointer; }
+.chip[aria-pressed="true"] { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); font-weight: 600; }
+select { border: 1px solid var(--line); background: var(--chip); border-radius: 999px; padding: 4px 10px; font-size: 13px; }
+main { max-width: 640px; margin: 0 auto; padding: 14px max(16px, env(safe-area-inset-left, 0px)) 60px; display: grid; gap: 16px; }
+.note { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; color: var(--muted); font-size: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--acc, var(--gold)); border-radius: 14px; overflow: hidden; display: grid; }
+.card-h { padding: 12px 14px 10px; display: grid; gap: 4px; }
+.meta { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.meta b { color: var(--acc, var(--gold)); }
+.title { font-weight: 650; font-size: 16px; text-wrap: balance; }
+.small { font-size: 12.5px; color: var(--muted); }
+.vid { background: #000; display: flex; justify-content: center; }
+.gal { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; background: #111; scrollbar-width: none; }
+.gal::-webkit-scrollbar { display: none; }
+.gal .sl { flex: none; width: 100%; aspect-ratio: 4 / 5; background-repeat: no-repeat; scroll-snap-align: center; }
+.galwrap { position: relative; background: #111; display: flex; justify-content: center; }
+.galwrap .cnt { position: absolute; right: 10px; top: 10px; background: rgba(0,0,0,.6); color: #fff; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 3px 10px; }
+.vid video { width: 100%; max-width: 360px; aspect-ratio: 9 / 16; max-height: 68vh; display: block; background: #000; }
+.votes { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 14px 0; }
+.pill { display: inline-flex; gap: 6px; align-items: baseline; border-radius: 999px; padding: 4px 11px; border: 1px solid var(--line); font-size: 13px; }
+.pill strong { font-variant-numeric: tabular-nums; font-size: 15px; }
+.pill.hi { border-color: var(--ok); color: var(--ok); }
+.pill.mid { border-color: var(--mod); color: var(--mod); }
+details { border-top: 1px solid var(--line); margin-top: 12px; }
+details > summary { cursor: pointer; padding: 10px 14px; font-weight: 600; font-size: 14px; list-style: none; display: flex; justify-content: space-between; gap: 10px; }
+details > summary::-webkit-details-marker { display: none; }
+details > summary::after { content: "+"; color: var(--muted); font-weight: 500; }
+details[open] > summary::after { content: "–"; }
+.det { padding: 0 14px 12px; display: grid; gap: 10px; font-size: 14px; }
+.det h3 { margin: 0; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.det ul { margin: 4px 0 0; padding-left: 18px; display: grid; gap: 4px; }
+.tag { display: inline-block; font-size: 11px; font-weight: 600; border-radius: 6px; padding: 0 6px; margin-right: 4px; border: 1px solid var(--line); color: var(--muted); }
+.cap { white-space: pre-wrap; background: var(--chip); border-radius: 10px; padding: 10px 12px; }
+.actions { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; padding: 12px 14px 14px; border-top: 1px solid var(--line); }
+.btn { border-radius: 10px; padding: 11px 6px; font-weight: 700; font-size: 14px; cursor: pointer; border: 1.5px solid transparent; }
+.btn.ok { background: var(--ok); color: #fff; }
+.btn.mod { background: transparent; border-color: var(--mod); color: var(--mod); }
+.btn.ko { background: transparent; border-color: var(--ko); color: var(--ko); }
+.btn.ko.arm { background: var(--ko); color: #fff; }
+.btn:disabled { opacity: .55; cursor: default; }
+.modbox { padding: 0 14px 14px; display: grid; gap: 8px; }
+textarea { width: 100%; min-height: 92px; border: 1px solid var(--line); border-radius: 10px; padding: 10px; background: var(--chip); resize: vertical; }
+.row { display: flex; gap: 8px; }
+.row .btn { flex: 1; }
+.btn.ghost { background: transparent; border-color: var(--line); color: var(--ink); }
+.done { padding: 12px 14px 14px; border-top: 1px solid var(--line); display: grid; gap: 6px; }
+.esito { font-weight: 700; }
+.esito.approva { color: var(--ok); } .esito.modifica { color: var(--mod); } .esito.boccia { color: var(--ko); }
+.err { color: var(--ko); font-size: 13px; }
+.badge { justify-self: start; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; border-radius: 6px; padding: 2px 8px;
+  background: var(--gold); color: #fff; }
+.avviso { margin: 10px 14px 0; font-size: 13px; border: 1px solid var(--mod); color: var(--mod); border-radius: 10px; padding: 8px 10px; }
+.lan-sum { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; }
+.lan-sum .big { font-family: var(--f-display); font-size: 28px; line-height: 1; }
+.lan-acc { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; display: grid; gap: 6px; }
+.lan-acc summary::-webkit-details-marker{display:none} .lan-acc summary::after{content:none}
+.lan-acc h2 { margin: 0; font-size: 15px; font-weight: 700; display: flex; justify-content: space-between; gap: 8px; }
+.lan-acc h2 .small { font-weight: 500; }
+.slot { display: grid; grid-template-columns: 64px 1fr; gap: 8px; align-items: start; padding: 6px 0; border-top: 1px solid var(--line); }
+.slot .g { white-space: pre-line; font-size: 12px; font-weight: 700; color: var(--muted); line-height: 1.3; }
+.slot .t { font-size: 13.5px; }
+.slot .t b { font-weight: 650; }
+.st { display: inline-block; font-size: 11.5px; font-weight: 700; border-radius: 6px; padding: 0 6px; margin-top: 2px; border: 1px solid currentColor; }
+.st.ok { color: var(--ok); } .st.wait { color: var(--mod); } .st.ko { color: var(--ko); } .st.me { color: var(--muted); }
+.slot button.link { background: none; border: 0; padding: 0; color: var(--gold); font-weight: 600; font-size: 12.5px; cursor: pointer; text-decoration: underline; }
+@media (prefers-reduced-motion: no-preference) { .card { transition: opacity .2s; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <h1>Coda da confermare</h1>
+    <div class="sub" id="sub">Reel e caroselli che hanno passato i controlli. In cima quelli che escono prima.</div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-attesa" aria-selected="true">Da confermare <span class="n" id="n-attesa">·</span></button>
+      <button class="tab" role="tab" id="tab-decisi" aria-selected="false">Decisi <span class="n" id="n-decisi">·</span></button>
+      <button class="tab" role="tab" id="tab-lancio" aria-selected="false">Piano <span class="n" id="n-lancio">·</span></button>
+    </div>
+    <div class="filters" id="filters" aria-label="Filtri"></div>
+  </div>
+</header>
+<main id="main">
+  <div class="note" id="stato">Carico la coda…</div>
+</main>
+<script>
+(function () {
+  "use strict";
+  const ESITI = { approva: "Approvato", modifica: "Da modificare", boccia: "Bocciato" };
+  const S = { items: new Map(), dec: new Map(), tab: "attesa", rubrica: "", quartiere: "",
+              open: new Set(), modOpen: new Set(), armed: new Set(), errori: new Map(), db: null, ro: false,
+              caricati: { coda: false, dec: false } };
+  const $ = (s) => document.querySelector(s);
+  const el = (tag, attrs, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (k === "class") n.className = v; else if (k === "text") n.textContent = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else if (v !== null && v !== undefined) n.setAttribute(k, v);
+    }
+    for (const k of kids) if (k) n.append(k);
+    return n;
+  };
+  const num = (v) => (typeof v === "number" ? v.toLocaleString("it-IT", { minimumFractionDigits: v % 1 ? 1 : 0 }) : "–");
+  const fascia = (v) => (v >= 7.5 ? "hi" : "mid");
+
+  function visibili() {
+    const out = [];
+    for (const it of S.items.values()) {
+      if (it.stato !== "da_confermare") continue;
+      const d = S.dec.get(it.id);
+      const deciso = d && d.versione === it.versione;
+      if ((S.tab === "attesa") === !!deciso) continue;
+      if (S.rubrica === "__car") { if (it.formato !== "carosello") continue; }
+      else if (S.rubrica && it.rubrica !== S.rubrica) continue;
+      if (S.quartiere && it.quartiere !== S.quartiere) continue;
+      out.push(it);
+    }
+    // prima i reel del piano di lancio (in ordine di giorno), poi gli altri per voto
+    out.sort((a, b) => (!!b.lancio - !!a.lancio) || (a.lancio_ord || 0) - (b.lancio_ord || 0)
+      || (b.voto_contenuto + b.voto_reel) - (a.voto_contenuto + a.voto_reel) || a.id.localeCompare(b.id));
+    return out;
+  }
+
+  function conteggi() {
+    let a = 0, d = 0;
+    for (const it of S.items.values()) {
+      if (it.stato !== "da_confermare") continue;
+      const x = S.dec.get(it.id);
+      if (x && x.versione === it.versione) d++; else a++;
+    }
+    $("#n-attesa").textContent = a; $("#n-decisi").textContent = d;
+  }
+
+  function filtri() {
+    const box = $("#filters"); box.replaceChildren();
+    const rub = [...new Set([...S.items.values()].map((i) => i.rubrica))].sort();
+    const qua = [...new Set([...S.items.values()].map((i) => i.quartiere))].sort((a, b) => a.localeCompare(b, "it"));
+    box.append(el("button", { class: "chip", "aria-pressed": String(!S.rubrica), onclick: () => { S.rubrica = ""; render(); } }, "Tutte"));
+    box.append(el("button", { class: "chip", "aria-pressed": String(S.rubrica === "__car"), onclick: () => { S.rubrica = "__car"; render(); } }, "Solo caroselli"));
+    for (const r of rub) box.append(el("button", { class: "chip", "aria-pressed": String(S.rubrica === r), onclick: () => { S.rubrica = r; render(); } }, r));
+    const sel = el("select", { id: "sel-quartiere", "aria-label": "Quartiere", onchange: (e) => { S.quartiere = e.target.value; render(); } },
+      el("option", { value: "" }, "Tutti i quartieri"), ...qua.map((q) => el("option", { value: q }, q)));
+    sel.value = S.quartiere; box.append(sel);
+  }
+
+  function lista(titolo, voci, sugg) {
+    const ul = el("ul");
+    for (const v of voci || []) ul.append(el("li", { text: v }));
+    const box = el("div", null, el("h3", { text: titolo }), ul);
+    if (sugg && sugg.length) {
+      const us = el("ul");
+      for (const s of sugg) us.append(el("li", null, el("span", { class: "tag", text: s.tipo === "voce" ? "voce" : "gratis" }), s.cosa));
+      box.append(el("h3", { text: "Suggerimenti", style: "margin-top:8px" }), us);
+    }
+    return box;
+  }
+
+  async function decidi(it, esito, nota) {
+    if (!S.db) return;
+    S.errori.delete(it.id);
+    try {
+      await S.db.doc("decisioni/" + it.id).set({ esito, nota: nota || "", quando: new Date().toISOString(), versione: it.versione, letto: false });
+      S.modOpen.delete(it.id); S.armed.delete(it.id);
+    } catch (e) {
+      S.errori.set(it.id, e && e.code === "invalid_argument"
+        ? "Questa pagina è in sola lettura per il tuo account: la decisione non è stata salvata."
+        : "La decisione non è stata salvata. Riprova tra poco.");
+      if (e && e.code === "invalid_argument") S.ro = true;
+    }
+    render();
+  }
+
+  async function annulla(it) {
+    try { await S.db.doc("decisioni/" + it.id).delete(); } catch (e) { S.errori.set(it.id, "Non sono riuscito ad annullare. Riprova."); }
+    render();
+  }
+
+  function scheda(it) {
+    const d = S.dec.get(it.id);
+    const deciso = d && d.versione === it.versione;
+    const card = el("article", { class: "card", style: "--acc:" + (it.colore || "var(--gold)"), id: "c-" + it.id });
+    card.append(el("div", { class: "card-h" },
+      it.lancio ? el("span", { class: "badge", text: it.lancio }) : null,
+      el("div", { class: "meta" }, el("b", { text: it.rubrica }), " · " + it.quartiere + " da vicino"),
+      el("div", { class: "title", text: it.titolo }),
+      el("div", { class: "small", text: (it.sottotitolo || "") + (it.durata_s ? " · " + Math.round(it.durata_s) + " s" : "") })));
+    if (it.avviso) card.append(el("div", { class: "avviso", text: it.avviso }));
+    if (it.formato === "carosello") {
+      const n = it.schede || 1;
+      const imgs = Array.from({ length: n }, (_, i) => el("div", { class: "sl", style: `background-image:url('${it.striscia}');background-size:${n * 100}% 100%;background-position:${n > 1 ? (i / (n - 1)) * 100 : 0}% 0` }));
+      const cnt = el("span", { class: "cnt", text: "1/" + imgs.length });
+      const gal = el("div", { class: "gal" }, ...imgs);
+      gal.addEventListener("scroll", () => { const i = Math.round(gal.scrollLeft / Math.max(1, gal.clientWidth)); cnt.textContent = (i + 1) + "/" + imgs.length; }, { passive: true });
+      card.append(el("div", { class: "galwrap" }, el("div", { style: "width:100%;max-width:480px;position:relative" }, gal, cnt)));
+    } else {
+      const v = el("video", { controls: "", playsinline: "", preload: "none", poster: it.copertina, src: it.video });
+      card.append(el("div", { class: "vid" }, v));
+    }
+    const pills = [];
+    if (typeof it.voto_contenuto === "number") pills.push(el("span", { class: "pill " + fascia(it.voto_contenuto) }, "Contenuto", el("strong", { text: num(it.voto_contenuto) })));
+    if (typeof it.voto_reel === "number") pills.push(el("span", { class: "pill " + fascia(it.voto_reel) }, "Reel", el("strong", { text: num(it.voto_reel) })));
+    if (!pills.length) pills.push(el("span", { class: "pill mid" }, "Eventi da controllare"));
+    card.append(el("div", { class: "votes" }, ...pills));
+    const perche = el("details", { ontoggle: (e) => { e.target.open ? S.open.add(it.id) : S.open.delete(it.id); } },
+      el("summary", null, "Perché questi voti"),
+      el("div", { class: "det" },
+        it.formato === "carosello" ? lista("Da sapere", it.motivi_contenuto) : lista("Revisore del contenuto", it.motivi_contenuto, it.suggerimenti_contenuto),
+        it.formato === "carosello" ? null : lista("Revisore del reel", it.motivi_reel, it.suggerimenti_reel),
+        it.correzioni_codice && it.correzioni_codice.length ? lista("Già corretto dal codice", it.correzioni_codice) : null));
+    if (S.open.has(it.id)) perche.open = true;
+    card.append(perche);
+    card.append(el("details", null, el("summary", null, it.formato === "carosello" ? "Didascalia" : "Didascalia e carosello"),
+      el("div", { class: "det" },
+        el("div", { class: "cap", text: it.didascalia || "Didascalia non ancora pronta." }),
+        it.didascalia_nota ? el("div", { class: "small", text: it.didascalia_nota }) : null,
+        it.formato === "carosello" ? null : el("div", { class: "small", text: it.carosello ? "Carosello: " + it.carosello : "Carosello: non ancora pronto per questo reel." }))));
+
+    const err = S.errori.get(it.id);
+    if (deciso) {
+      const box = el("div", { class: "done" },
+        el("div", { class: "esito " + d.esito, text: ESITI[d.esito] || d.esito }),
+        d.nota ? el("div", { class: "small", text: "Nota: " + d.nota }) : null);
+      if (d.letto) box.append(el("div", { class: "small", text: "Già presa in carico dalla macchina: non si cambia più da qui." }));
+      else if (!S.ro) box.append(el("div", { class: "row" }, el("button", { class: "btn ghost", onclick: () => annulla(it) }, "Cambia decisione")));
+      if (err) box.append(el("div", { class: "err", text: err }));
+      card.append(box);
+      return card;
+    }
+    if (S.ro || !S.db) {
+      card.append(el("div", { class: "done" }, el("div", { class: "small", text: "Solo lettura: da qui non puoi decidere." })));
+      return card;
+    }
+    const armed = S.armed.has(it.id);
+    card.append(el("div", { class: "actions" },
+      el("button", { class: "btn ok", onclick: () => decidi(it, "approva") }, "Approva"),
+      el("button", { class: "btn mod", "aria-expanded": String(S.modOpen.has(it.id)), onclick: () => {
+        S.modOpen.has(it.id) ? S.modOpen.delete(it.id) : S.modOpen.add(it.id); render();
+        if (S.modOpen.has(it.id)) { const t = document.getElementById("t-" + it.id); if (t) t.focus(); } } }, "Modifica"),
+      el("button", { class: "btn ko" + (armed ? " arm" : ""), onclick: () => {
+        if (armed) { decidi(it, "boccia"); return; }
+        S.armed.add(it.id); render(); setTimeout(() => { if (S.armed.delete(it.id)) render(); }, 4000); } },
+        armed ? "Conferma" : "Boccia")));
+    if (S.modOpen.has(it.id)) {
+      const t = el("textarea", { id: "t-" + it.id, placeholder: "Che cosa va cambiato? Puoi dettarlo con il microfono della tastiera." });
+      t.value = (S.bozze && S.bozze[it.id]) || "";
+      t.addEventListener("input", () => { S.bozze = S.bozze || {}; S.bozze[it.id] = t.value; });
+      card.append(el("div", { class: "modbox" },
+        el("label", { for: "t-" + it.id, class: "small", text: "Istruzioni di modifica" }), t,
+        el("div", { class: "row" },
+          el("button", { class: "btn ghost", onclick: () => { S.modOpen.delete(it.id); render(); } }, "Annulla"),
+          el("button", { class: "btn mod", onclick: () => { const n = t.value.trim(); if (!n) { t.focus(); return; } decidi(it, "modifica", n); } }, "Manda in modifica"))));
+    }
+    if (err) card.append(el("div", { class: "done" }, el("div", { class: "err", text: err })));
+    return card;
+  }
+
+  // Piano di lancio: per ogni account i primi 4 giorni del calendario (lancio.json, pubblicato con la pagina).
+  // Lo stato di ogni casella si aggiorna con le decisioni prese qui.
+  function statoSlot(s) {
+    if (!s) return { cls: "ko", txt: "manca", pronto: false };
+    const it = S.items.get(s.id), d = S.dec.get(s.id);
+    const deciso = it && d && d.versione === it.versione;
+    if (deciso && d.esito === "approva") return { cls: "ok", txt: "pronto", pronto: true };
+    if (deciso) return { cls: "ko", txt: d.esito === "modifica" ? "in modifica" : "bocciato: serve un altro", pronto: false };
+    const L = s.livello || "";
+    if (s.stato_reel === "confermato" && s.formato === "reel") return { cls: "ok", txt: "pronto", pronto: true };
+    if (L === "zip del 16/11") return { cls: "wait", txt: "carosello del 16/11: aspetta gli zip", pronto: false };
+    if (L.startsWith("da produrre")) return { cls: "me", txt: "lo preparo io", pronto: false };
+    if (L === "correzione d'ufficio") return { cls: "me", txt: "correggo io l'apertura (già approvato da te)", pronto: false };
+    if (L === "da correggere (apertura)") return { cls: "me", txt: "da correggere: «quartiere» nell'apertura", pronto: false };
+    if (s.stato_reel === "confermato") return { cls: "ok", txt: "pronto", pronto: true };
+    return { cls: "wait", txt: "da approvare", pronto: false };
+  }
+  function vaiA(s) {
+    const it = S.items.get(s.id); if (!it) return;
+    S.tab = "attesa"; S.rubrica = ""; S.quartiere = it.quartiere; render();
+    const c = document.getElementById("c-" + s.id); if (c) c.scrollIntoView({ block: "start" });
+  }
+  function vistaLancio() {
+    const L = S.lancio || {}; const nodes = []; let pronti = 0, tot = 0, daMe = 0, mie = 0;
+    const acc = Object.keys(L);
+    for (const a of acc) for (const g of L[a].giorni) {
+      tot++; const st = statoSlot(g.slot); if (st.pronto) pronti++;
+      if (st.txt === "da approvare") daMe++; if (st.cls === "me") mie++;
+    }
+    $("#n-lancio").textContent = pronti + "/" + tot;
+    nodes.push(el("div", { class: "lan-sum" },
+      el("div", { class: "big", text: pronti + " su " + tot + " pronti" }),
+      el("div", { class: "small", text: "Le prime due settimane, dal 30 novembre al 13 dicembre: 14 post per account. " +
+        "Da approvare nella coda: " + daMe + ". Da preparare o correggere da parte mia: " + mie + "." })));
+    acc.forEach((a, k) => {
+      const ok = L[a].giorni.filter((g) => statoSlot(g.slot).pronto).length;
+      const box = el("details", { class: "lan-acc" });
+      if (S.aperti && S.aperti.has(a)) box.open = true;
+      box.addEventListener("toggle", () => { S.aperti = S.aperti || new Set(); box.open ? S.aperti.add(a) : S.aperti.delete(a); });
+      box.append(el("summary", { style: "list-style:none;padding:0" }, el("h2", null, el("span", { text: L[a].nome + " da vicino" }), el("span", { class: "small", text: ok + "/" + L[a].giorni.length + " pronti" }))));
+      for (const g of L[a].giorni) {
+        const st = statoSlot(g.slot), s = g.slot;
+        const t = el("div", { class: "t" });
+        if (s) {
+          t.append(el("b", { text: s.rubrica_nome }), " · " + (s.titolo || s.id));
+          if (s.nota) t.append(el("div", { class: "small", text: s.nota }));
+        } else t.append(el("b", { text: g.manca || "Niente di pronto" }));
+        t.append(el("div", null, el("span", { class: "st " + st.cls, text: st.txt })));
+        if (s && S.items.has(s.id)) t.append(el("div", null, el("button", { class: "link", onclick: () => vaiA(s) }, "Apri")));
+        box.append(el("div", { class: "slot" }, el("div", { class: "g", text: g.giorno + "\n" + g.formato }), t));
+      }
+      nodes.push(box);
+    });
+    return nodes;
+  }
+
+  function render() {
+    conteggi(); filtri();
+    $("#tab-lancio").setAttribute("aria-selected", String(S.tab === "lancio"));
+    $("#filters").style.display = S.tab === "lancio" ? "none" : "";
+    if (S.lancio) vistaLancio();
+    $("#tab-attesa").setAttribute("aria-selected", String(S.tab === "attesa"));
+    $("#tab-decisi").setAttribute("aria-selected", String(S.tab === "decisi"));
+    const main = $("#main");
+    const playing = [...main.querySelectorAll("video")].find((v) => !v.paused);
+    const keep = playing ? playing.closest("article") : null;
+    if (S.tab === "lancio") { main.replaceChildren(...vistaLancio()); return; }
+    const list = visibili();
+    const nodes = [];
+    if (!S.caricati.coda) nodes.push(el("div", { class: "note", id: "stato", text: S.statoTesto || "Carico la coda…" }));
+    else if (!list.length) nodes.push(el("div", { class: "note", text: S.tab === "attesa"
+      ? "Niente da confermare in questo momento. I reel nuovi arrivano qui quando superano i due revisori."
+      : "Nessuna decisione presa finora." }));
+    for (const it of list) nodes.push(keep && keep.id === "c-" + it.id ? keep : scheda(it));
+    main.replaceChildren(...nodes);
+  }
+
+  $("#tab-attesa").addEventListener("click", () => { S.tab = "attesa"; render(); });
+  $("#tab-decisi").addEventListener("click", () => { S.tab = "decisi"; render(); });
+  $("#tab-lancio").addEventListener("click", () => { S.tab = "lancio"; render(); });
+  render();
+
+  (async () => {
+    let db = null;
+    try { db = await window.claude.use("db"); } catch (e) { db = null; }
+    if (!db) { S.statoTesto = "Apri questa pagina da claude.ai con il tuo account per vedere la coda."; render(); return; }
+    S.db = db;
+    try {
+      const user = await window.claude.use("user");
+      if (user && user.can) { const w = await user.can("data.write"); if (w === false) S.ro = true; }
+    } catch (e) { /* nessuna informazione: si decide al primo salvataggio */ }
+    const timer = setTimeout(() => { if (!S.caricati.coda) { S.statoTesto = "La coda non risponde ancora: controlla la connessione."; render(); } }, 10000);
+    // I contenuti nuovi arrivano anche come file coda.json pubblicato con la pagina (molti reel insieme);
+    // quelli nel database restano e, a parità di id, valgono quelli del database.
+    S.daFile = new Map(); S.daDb = new Map();
+    const unisci = () => { S.items = new Map([...S.daFile, ...S.daDb]); };
+    fetch("lancio.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : null).then((l) => { if (l) { S.lancio = l; render(); } }).catch(() => {});
+    fetch("coda.json", { cache: "no-store" }).then((r) => r.ok ? r.json() : []).then((lista) => {
+      (lista || []).forEach((it) => S.daFile.set(it.id, it));
+      unisci(); if (S.daFile.size) { S.caricati.coda = true; clearTimeout(timer); } render();
+    }).catch(() => {});
+    db.collection("coda").onSnapshot((snap) => {
+      S.daDb = new Map(snap.docs.map((d) => [d.id, Object.assign({ id: d.id }, d.data())]));
+      unisci();
+      if (!snap.metadata.fromCache) { S.caricati.coda = true; clearTimeout(timer); }
+      else if (snap.size) S.caricati.coda = true;
+      render();
+    }, () => { clearTimeout(timer); S.statoTesto = "Non riesco a leggere la coda in questo momento."; render(); });
+    db.collection("decisioni").onSnapshot((snap) => {
+      S.dec = new Map(snap.docs.map((d) => [d.id, d.data()]));
+      S.caricati.dec = true; render();
+    }, () => {});
+  })();
+})();
+</script>
+</body>
+</html>

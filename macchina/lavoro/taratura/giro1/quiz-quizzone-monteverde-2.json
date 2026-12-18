@@ -1,0 +1,70 @@
+{
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il cannone del Gianicolo è famosissimo in tutta Roma e la sua origine è una curiosità abbastanza nota a qualunque romano, non strettamente a chi vive a Monteverde.",
+   "La domanda di raddoppio (da dove sparava prima, ossia Castel Sant'Angelo) è migliore e più stimolante della prima domanda.",
+   "Il tema è comunque iconico e vissuto quotidianamente dal quartiere che sente il boato ogni giorno alle 12."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invertire le domande o renderla più specifica: chiedere chi lo spostò al Gianicolo nel 1904 oppure partire direttamente da un dettaglio locale meno noto invece che da Pio IX.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1035,
+   "token_out": 232,
+   "usd": 0.00165,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Il cannone del Gianicolo: «lo sentite ogni giorno, ma lo sapete?»",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-monteverde-2",
+ "avvisi_codice": [
+  "picco audio 0.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.5 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La domanda arriva troppo tardi: la sigla e la ruota prendono ben 16 secondi prima di entrare nel vivo.",
+   "Il cartello della domanda a tutto testo rimane da solo a schermo per troppi secondi prima delle opzioni.",
+   "La coda finale di 4,5 secondi è troppo lunga rispetto al limite previsto di 3 secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare i passaggi di sigla e ruota (00:06-00:15) per far comparire la domanda entro i primi 10-12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:16-00:24 inserire un'immagine di supporto o far comparire prima le opzioni A-B-C per evitare quasi 9 secondi di solo testo nero.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Tagliare la schermata finale con i titoli di coda per chiudere entro 2-3 secondi dalla fine della voce (intorno al secondo 56).",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 6194,
+   "token_out": 340,
+   "usd": 0.00592,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

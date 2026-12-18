@@ -1,0 +1,78 @@
+{
+ "id": "chi-era-aurelio-6",
+ "rubrica": "chi-era",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-13-aurelio/Chi era - Aurelio 6 - Via di Porta Cavalleggeri.mp4",
+ "titolo": "Aurelio 6 - Via di Porta Cavalleggeri",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'episodio storico del Sacco di Roma e l'aneddoto su Benvenuto Cellini sono affascinanti, ma molto noti.",
+   "La spiegazione sull'origine del nome della via e della caserma dei cavalleggeri è puntuale e locale.",
+   "La domanda finale è generica e debole, non stimola una vera conversazione tra chi abita in zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda finale più specifica e coinvolgente, legandola ai dettagli visibili oggi (es. 'Sapevi che da qui è iniziato il Sacco di Roma?' oppure 'Hai mai notato i resti delle mura mentre sei bloccato nel traffico?')",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Connettere meglio l'assalto del 1527 con il punto esatto di Porta Cavalleggeri, spiegando chiaramente perché quell'episodio segna proprio quel tratto di quartiere rispetto al resto di Roma",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'assalto del 6 maggio 1527 si svolse proprio attorno a Porta Torrione/Cavalleggeri e ai bastioni di Santo Spirito; tuttavia, la caserma dei Cavalleggeri fu istituita da Pio IV (1559-1565), quindi decenni dopo il Sacco, mentre nel testo sembra cronologicamente antecedente all'assalto."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1061,
+   "token_out": 416,
+   "usd": 0.00236,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Manca 'quartiere' prima di Aurelio nella scritta e nella frase iniziale (-1 difetto grave).",
+   "Ripetizione della stessa stampa a 00:28 e a 00:47 (-0.5 difetto lieve).",
+   "Narrazione chiara, ritmo scorrevole e ottima chiusura con domanda finale sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 la scritta e la voce dicono solo 'All'Aurelio': cambiare in 'Nel quartiere Aurelio' sia a schermo che nell'audio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:47 viene riutilizzata la stessa stampa già vista a 00:28: sostituirla con un'altra incisione o dipinto dell'assalto.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6352,
+   "token_out": 295,
+   "usd": 0.00587,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di una porta e di una salto nella nibbia. È via di porta …»): va detto «quartiere Aurelio»",
+  "fatto da verificare: L'assalto del 6 maggio 1527 si svolse proprio attorno a Porta Torrione/Cavalleggeri e ai bastioni di Santo Spirito; tuttavia, la caserma dei Cavalleggeri fu istituita da Pio IV (1559-1565), quindi decenni dopo il Sacco, mentre nel testo sembra cronologicamente antecedente all'assalto."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Aurelio c'è la via di una porta e di una salto nella nibbia. È via di porta …»): va detto «quartiere Aurelio»",
+  "fatto da verificare: L'assalto del 6 maggio 1527 si svolse proprio attorno a Porta Torrione/Cavalleggeri e ai bastioni di Santo Spirito; tuttavia, la caserma dei Cavalleggeri fu istituita da Pio IV (1559-1565), quindi decenni dopo il Sacco, mentre nel testo sembra cronologicamente antecedente all'assalto."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:50"
+}

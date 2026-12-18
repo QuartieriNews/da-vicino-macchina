@@ -1,0 +1,73 @@
+{
+ "durata_s": 50.54,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": 1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "Tre cose su Monteverde. Una ne la sono inventata. Uno, nel 1849 qui al bascello Garibaldi difese Roma dai francesi. Due, il Gianicolo, sopra Monteverde, è uno dei 7 colli di Roma. Trei, Pier Paolo Pasolini ha abitato qui in Via Fontellana. Quale è falsa? Quattro secondi. Vero, due, falso. Il Gianicolo non è tra i 7 colli. Tre, vero, ah ci sei cascato. Scrivi uno, due o tre. Quale ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 4.4,
+    "t": "Tre cose su Monteverde. Una ne la sono inventata."
+   },
+   {
+    "da": 4.4,
+    "a": 12.0,
+    "t": "Uno, nel 1849 qui al bascello Garibaldi difese Roma dai francesi."
+   },
+   {
+    "da": 12.0,
+    "a": 18.2,
+    "t": "Due, il Gianicolo, sopra Monteverde, è uno dei 7 colli di Roma."
+   },
+   {
+    "da": 18.2,
+    "a": 24.8,
+    "t": "Trei, Pier Paolo Pasolini ha abitato qui in Via Fontellana."
+   },
+   {
+    "da": 25.6,
+    "a": 27.6,
+    "t": "Quale è falsa? Quattro secondi."
+   },
+   {
+    "da": 27.6,
+    "a": 35.2,
+    "t": "Vero, due, falso."
+   },
+   {
+    "da": 35.2,
+    "a": 37.9,
+    "t": "Il Gianicolo non è tra i 7 colli."
+   },
+   {
+    "da": 37.9,
+    "a": 42.7,
+    "t": "Tre, vero, ah ci sei cascato."
+   },
+   {
+    "da": 42.7,
+    "a": 45.0,
+    "t": "Scrivi uno, due o tre."
+   },
+   {
+    "da": 45.0,
+    "a": 46.5,
+    "t": "Quale ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 46.5,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 4.7,
+ "avvisi": [
+  "picco audio 1.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Montesacro c'è (Piazza Sempione e Giovannoni), ma la domanda chiede un fatto del centro storico (via del Tritone)",
+   "La spiegazione finale aggiunge un buon dettaglio locale sul ruolo dell'architetto della Città Giardino",
+   "La domanda di raddoppio sulla cifra donata dal Papa è nozionistica e poco stimolante per i residenti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia il raddoppio: invece di chiedere la cifra donata dal Papa, chiedi quale elemento/arredo della chiesa demolita al Tritone è stato portato e conservato a Piazza Sempione",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1256,
+   "token_out": 227,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La domanda con le opzioni arriva solo a 26 secondi (ben oltre il limite di 12 secondi): l'apertura e l'introduzione sono troppo lunghe (-1 punto)",
+   "Cartello di solo testo su sfondo scuro fermo per oltre 10 secondi (da 15 a 26 s) senza immagini (-0.5 punto)",
+   "L'inquadratura della risposta (37-46 s) mostra una cartolina piccola lasciando metà schermo vuoto in alto e in basso (-1 punto)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 15 s, inserire subito le opzioni A, B, C e velocizzare l'introduzione per fare iniziare il countdown prima dei 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 15-26 s, evitare il cartello di solo testo nero: mostrare immagini d'epoca o della piazza sotto al testo della domanda",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 37 s, ingrandire l'immagine della chiesa/cartolina a tutto schermo verticale invece di lasciarla piccola al centro con fasce vuote",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5951,
+   "token_out": 377,
+   "usd": 0.00588,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Perché la chiesa di piazza Sempione ha quel nome: curiosità per chi ci passa",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-montesacro-3",
+ "avvisi_codice": []
+}

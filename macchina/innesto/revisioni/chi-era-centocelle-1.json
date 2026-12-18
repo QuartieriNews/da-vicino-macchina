@@ -1,0 +1,79 @@
+{
+ "id": "chi-era-centocelle-1",
+ "rubrica": "chi-era",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-05-centocelle/Chi era - Centocelle 1 - Piazza San Felice da Cantalice.mp4",
+ "titolo": "Centocelle 1 - Piazza San Felice da Cantalice",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Centocelle si riduce solo alla dedica della piazza e della chiesa parrocchiale, senza raccontare la storia del quartiere attorno ad essa.",
+   "L'episodio della moneta degli studenti e del sacco pesante è accennato troppo in fretta, togliendo mordente e senso alla sorpresa.",
+   "Manca del tutto la domanda finale che stimoli la conversazione o l'interazione sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una battuta sul perché la chiesa di San Felice sia il cuore storico di Centocelle (la prima parrocchia del quartiere, costruita negli anni '30).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Spiegare meglio l'aneddoto: la moneta era considerata tentazione del diavolo (i cappuccini rifiutavano il denaro), per questo gridò al peso.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Aggiungere in chiusura una domanda finale che inviti chi vive a Centocelle a commentare sul proprio rapporto con la piazza.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1021,
+   "token_out": 364,
+   "usd": 0.00213,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base 8: tolto 1 punto per la mancanza della mappa con la via/piazza evidenziata nei primi secondi (difetto grave)",
+   "Tolto mezzo punto per la chiusura a 50 s priva di una vera domanda o invito all'interazione (difetto lieve)",
+   "Narrazione chiara e buon uso dei dipinti storici pertinenti con cartellini ben posizionati"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 02 s inserire la mappa OpenStreetMap con la piazza evidenziata sotto o accanto alla targa come da format",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50 s sostituire l'affermazione finale 'Ora lo sai' con una domanda detta e scritta rivolta a chi guarda (es. 'Ci sei mai passato?')",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6079,
+   "token_out": 287,
+   "usd": 0.00564,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:52"
+}

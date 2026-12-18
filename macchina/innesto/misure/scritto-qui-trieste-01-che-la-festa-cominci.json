@@ -1,0 +1,141 @@
+{
+ "durata_s": 41.7,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Villada, un ricco palazzinaro si ha comprato il parco e ci organizza la festa del secolo con safari. Tra gli invitati c'è uno scrittore famoso, accaccia di inspirazione e una setta satanica di provincia che vuole sacrificare una cantante, ma sotto il parco, nelle cataconde, vivono da decenni degli atleti sovietici, fugiti dalle olympia di del 60 e temo un'unione sovietica sia vinto apprenderli. Questa storia è in un libro che la festa comincia di Nicolo Amaniti e tu avvillada che feste organizzaristi.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.5,
+    "t": "Villada, un ricco palazzinaro si ha comprato il parco e ci organizza la festa del secolo con"
+   },
+   {
+    "da": 7.5,
+    "a": 14.8,
+    "t": "safari. Tra gli invitati c'è uno scrittore famoso, accaccia di inspirazione e una setta satanica"
+   },
+   {
+    "da": 14.8,
+    "a": 21.5,
+    "t": "di provincia che vuole sacrificare una cantante, ma sotto il parco, nelle cataconde, vivono"
+   },
+   {
+    "da": 21.5,
+    "a": 27.5,
+    "t": "da decenni degli atleti sovietici, fugiti dalle olympia di del 60 e temo un'unione"
+   },
+   {
+    "da": 27.5,
+    "a": 35.0,
+    "t": "sovietica sia vinto apprenderli. Questa storia è in un libro che la festa comincia di Nicolo"
+   },
+   {
+    "da": 35.0,
+    "a": 39.4,
+    "t": "Amaniti e tu avvillada che feste organizzaristi."
+   }
+  ],
+  "fine_voce_s": 39.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    30.299999237060547,
+    29.299999237060547,
+    15.600000381469727
+   ],
+   [
+    21.5,
+    41.20000076293945,
+    15.699999809265137
+   ],
+   [
+    22.5,
+    33.5,
+    15.399999618530273
+   ],
+   [
+    5.300000190734863,
+    10.399999618530273,
+    6.900000095367432
+   ],
+   [
+    7.900000095367432,
+    14.0,
+    14.800000190734863
+   ],
+   [
+    9.600000381469727,
+    19.100000381469727,
+    15.5
+   ],
+   [
+    5.599999904632568,
+    27.5,
+    9.0
+   ],
+   [
+    4.699999809265137,
+    16.200000762939453,
+    2.799999952316284
+   ],
+   [
+    7.300000190734863,
+    24.899999618530273,
+    4.0
+   ],
+   [
+    6.900000095367432,
+    24.899999618530273,
+    4.300000190734863
+   ],
+   [
+    4.599999904632568,
+    20.600000381469727,
+    10.100000381469727
+   ],
+   [
+    5.800000190734863,
+    30.799999237060547,
+    9.699999809265137
+   ],
+   [
+    28.700000762939453,
+    32.099998474121094,
+    22.399999618530273
+   ],
+   [
+    28.600000381469727,
+    36.29999923706055,
+    22.600000381469727
+   ],
+   [
+    18.100000381469727,
+    26.299999237060547,
+    13.399999618530273
+   ],
+   [
+    18.0,
+    26.299999237060547,
+    13.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-trieste-01-che-la-festa-cominci"
+}

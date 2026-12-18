@@ -1,0 +1,270 @@
+{
+ "slug": "prati_2",
+ "account": "Prati",
+ "color": "#8E3B46",
+ "mun": "I",
+ "street": {
+  "kind": "Via",
+  "name": "Pietro della Valle"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "Nel quartiere Prati c'è la via di un uomo che per cinque anni viaggiò con il corpo della moglie. È via Pietro della Valle. Ma chi era? Un nobile romano, nato nel 1586. Nel 1614, dopo una delusione d'amore, parte per l'Oriente: Costantinopoli, il Cairo, Gerusalemme. A Baghdad sposa una donna cristiana, Sitti Maani, e con lei arriva in Persia. A Persepoli copia cinque segni di una scrittura misteriosa: è il primo europeo a descrivere il cuneiforme. Poi Maani muore. Lui la fa mummificare, e la porta con sé per cinque anni, fino a Roma, dove la seppellisce all'Aracoeli. Dall'Oriente porta in Europa anche i primi gatti d'Angora. E tu, la conoscevi la storia di via Pietro della Valle?",
+ "voice": "/home/claude/davicino/work/prati_2/voice.wav",
+ "words": "/home/claude/davicino/work/prati_2/words.json",
+ "music": "/home/claude/davicino/music/rinasc_1.mp3",
+ "image_credits": "Immagini: Da Jan van Hasselt, 1627; mappa © OpenStreetMap; Thomas Hirschmann, XVII secolo; Frontespizio dei Viaggi, edizione tedesca del 1674; André Daulier Deslandes; Persepoli in un'incisione del 1724; Pietro e Maani nei Voyages de Pietro della Valle; MatthiasKabel (CC BY-SA 3.0); SlowPhoton (CC BY-SA 4.0).",
+ "sfx": [
+  {
+   "file": "/home/claude/davicino/data/sfx/caravan.wav",
+   "cue": [
+    "parte",
+    1
+   ],
+   "gain_db": -15,
+   "offset": -0.2,
+   "dur": 4.0,
+   "fade_out": 1.2
+  },
+  {
+   "file": "/home/claude/davicino/data/sfx/quill.wav",
+   "cue": [
+    "copia",
+    1
+   ],
+   "gain_db": -13,
+   "offset": 0.0
+  },
+  {
+   "file": "/home/claude/davicino/data/sfx/bells_n.wav",
+   "cue": [
+    "all'Aracoeli.",
+    1
+   ],
+   "gain_db": -16,
+   "offset": 0.0,
+   "dur": 4.0,
+   "fade_out": 1.5
+  }
+ ],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "format": 3,
+ "hook3": {
+  "zoom": [
+   1.0,
+   1.06
+  ],
+  "from": [
+   0.5,
+   0.35
+  ],
+  "to": [
+   0.5,
+   0.32
+  ],
+  "dark": 0.32,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Per cinque anni viaggiò",
+   "con il corpo della moglie"
+  ],
+  "credit": "Da Jan van Hasselt, 1627 · pubblico dominio",
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-sitti-maani-gioerida-della-valle.jpg"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Moglie mummificata e portata con sé per cinque anni fino a Roma, gatti d'Angora: voce Pietro Della Valle (data/wiki/dellavalle.json).",
+ "opening": {
+  "zoom": [
+   1.0,
+   1.06
+  ],
+  "from": [
+   0.5,
+   0.35
+  ],
+  "to": [
+   0.5,
+   0.32
+  ],
+  "dark": 0.32,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Per cinque anni viaggiò",
+   "con il corpo della moglie"
+  ],
+  "credit": "Da Jan van Hasselt, 1627 · pubblico dominio",
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-sitti-maani-gioerida-della-valle.jpg"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/prati_2.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Un",
+    2
+   ],
+   "namecard": {
+    "title": "Pietro Della Valle",
+    "sub": "viaggiatore · 1586–1652",
+    "cue": [
+     "nobile",
+     1
+    ]
+   },
+   "credit": "Thomas Hirschmann, XVII secolo · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-pietro-della-valle.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Nel",
+    3
+   ],
+   "chip": {
+    "text": "1614 · parte per l'Oriente",
+    "cue": [
+     "parte",
+     1
+    ]
+   },
+   "credit": "Frontespizio dei Viaggi, edizione tedesca del 1674 · pubblico dominio",
+   "file": "/home/claude/davicino/data/img/d1380816d7.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Costantinopoli,",
+    1
+   ],
+   "credit": "André Daulier Deslandes · pubblico dominio",
+   "chip": {
+    "text": "La strada per l'Oriente, in una carta del Seicento",
+    "cue": [
+     "Costantinopoli,",
+     1
+    ]
+   },
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-carte-du-voyage-du-sieur-daulier-deslandes-en-perse-1661.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "A",
+    1
+   ],
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "namecard": {
+    "title": "Sitti Maani",
+    "sub": "sposata a Baghdad",
+    "cue": [
+     "Sitti",
+     1
+    ]
+   },
+   "credit": "Da Jan van Hasselt, 1627 · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-sitti-maani-gioerida-della-valle.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "A",
+    2
+   ],
+   "chip": {
+    "text": "Il primo europeo a descrivere il cuneiforme",
+    "cue": [
+     "primo",
+     1
+    ]
+   },
+   "credit": "Persepoli in un'incisione del 1724 · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-copper-engraving-of-persepolis.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Poi",
+    1
+   ],
+   "chip": {
+    "text": "Pietro e Maani",
+    "cue": [
+     "Maani",
+     2
+    ]
+   },
+   "credit": "Pietro e Maani nei Voyages de Pietro della Valle · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-pietro-della-valle-voyages-de-pietro-della-valle.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "fino",
+    1
+   ],
+   "chip": {
+    "text": "Santa Maria in Aracoeli, Roma",
+    "cue": [
+     "all'Aracoeli.",
+     1
+    ]
+   },
+   "credit": "Foto MatthiasKabel · CC BY-SA 3.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-santa-maria-in-aracoeli-rome-interior.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Dall'Oriente",
+    1
+   ],
+   "chip": {
+    "text": "Il gatto d'Angora",
+    "cue": [
+     "gatti",
+     1
+    ]
+   },
+   "credit": "Foto SlowPhoton · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-turkish-angora-cat.jpg"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   5
+  ],
+  "question": [
+   "La conoscevi la storia",
+   "di via Pietro della Valle?"
+  ],
+  "q_cue": [
+   "E",
+   5
+  ],
+  "file": "/home/claude/davicino/data/maps/prati_2.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

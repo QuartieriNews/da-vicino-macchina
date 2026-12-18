@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-ostia-02-la-bambina-magica",
+ "rubrica": "scritto-qui",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A3/a/scritto-qui-ostia-02-la-bambina-magica-1080p.mp4",
+ "titolo": "scritto qui ostia 02 la bambina magica",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il contesto storico dello sfollamento di Ostia nel 1943 e i luoghi citati (pontile, stabilimento Roma, stazione) toccano corde vere della memoria locale.",
+   "Manca un luogo specifico e visivamente riconoscibile all'inizio: si parla solo genericamente dei gradini di un palazzo senza indicare la via o la zona precisa.",
+   "Il racconto della trama si disperde subito nella cronaca storica generale invece di far vivere una scena narrativa chiara."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Identificare all'inizio la via o la piazza esatta del palazzo in cui vive Anna per agganciare subito chi riconosce il posto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Raccontare una scena più precisa ed emotiva vissuta dalla bambina tra quelle strade deserte prima di allargare alla distruzione dei monumenti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1014,
+   "token_out": 297,
+   "usd": 0.00187,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica rispettata alla perfezione, con aggancio su Ostia e rivelazione finale puntuale.",
+   "Ottimo ritmo nel montaggio e perfetta corrispondenza tra testo, immagini storiche e musica d'atmosfera.",
+   "Nessun difetto rilevato: la scheda finale del libro e la call to action sono chiare e ben leggibili."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4779,
+   "token_out": 154,
+   "usd": 0.00416,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:11"
+}

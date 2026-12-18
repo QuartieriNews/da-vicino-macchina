@@ -1,0 +1,70 @@
+{
+ "id": "vip-ostia-laura-adriani",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-laura-adriani.mp4",
+ "titolo": "vip ostia laura adriani",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Ostia e l'aneddoto del provino con Muccino sono carini e autentici",
+   "Manca un luogo fisico e preciso del quartiere dove è cresciuta o ha vissuto (una via, una piazza, una scuola)",
+   "La domanda finale sui ristoranti è debolmente collegata alla storia dell'attrice"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il luogo esatto di Ostia o Ostia Antica in cui è cresciuta (via, scuola o il ristorante di famiglia)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare la domanda finale chiedendo se conoscevano le sue origini lidensi o i suoi primi passi a Ostia, invece di virare sui ristoranti",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1089,
+   "token_out": 274,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 per difetto grave: a 26-36 s c'è una sequenza prolungata con cartelli grafici astratti e icone generiche anziché mostrare foto storiche o luoghi reali della vicenda teatrale.",
+   "Meno 0.5 per difetto lieve: cartelli di solo testo/grafica che superano i 3 secondi (da 26 s a 36 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 26-36 s sostituire le grafiche con icone e testi su sfondo rosso con foto d'archivio reali del teatro dell'opera, locandine d'epoca o luoghi legati alla formazione canora della famiglia.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 11-16 s sostituire le schermate di testo scuro con foto o materiale visivo relativo al provino o ai film citati di Muccino.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6027,
+   "token_out": 324,
+   "usd": 0.00574,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:43"
+}

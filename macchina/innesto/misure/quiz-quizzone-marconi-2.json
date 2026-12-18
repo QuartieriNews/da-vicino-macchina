@@ -1,0 +1,198 @@
+{
+ "durata_s": 57.43,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Marconi 1982, un primato che pochi conoscono. E' ecco a voi il cuizone di Marconi! Gira la ruota! Tema di oggi, primati, ottobre 1982, accorviale si consegniano le prime case di un palazonico, quanto è il mingo? 300 metri? Quasi un chilometro? O due chilometri? 5 secondi? Quasi un chilometro? 986 metri e 9 piani in un unico edificio, per tutti, è il certentone. Raddoppi? Nel progetto, un piano intero era tutto per negozio e butteche, quale rispondime commenti?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.0,
+    "t": "Marconi 1982, un primato che pochi conoscono."
+   },
+   {
+    "da": 7.0,
+    "a": 10.0,
+    "t": "E' ecco a voi il cuizone di Marconi!"
+   },
+   {
+    "da": 10.0,
+    "a": 12.0,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 12.0,
+    "a": 15.5,
+    "t": "Tema di oggi, primati,"
+   },
+   {
+    "da": 16.5,
+    "a": 18.5,
+    "t": "ottobre 1982,"
+   },
+   {
+    "da": 18.5,
+    "a": 22.5,
+    "t": "accorviale si consegniano le prime case di un palazonico,"
+   },
+   {
+    "da": 22.5,
+    "a": 24.5,
+    "t": "quanto è il mingo?"
+   },
+   {
+    "da": 24.5,
+    "a": 25.5,
+    "t": "300 metri?"
+   },
+   {
+    "da": 25.5,
+    "a": 27.5,
+    "t": "Quasi un chilometro?"
+   },
+   {
+    "da": 27.5,
+    "a": 29.5,
+    "t": "O due chilometri?"
+   },
+   {
+    "da": 29.5,
+    "a": 30.5,
+    "t": "5 secondi?"
+   },
+   {
+    "da": 30.5,
+    "a": 37.5,
+    "t": "Quasi un chilometro?"
+   },
+   {
+    "da": 37.5,
+    "a": 41.5,
+    "t": "986 metri e 9 piani in un unico edificio,"
+   },
+   {
+    "da": 41.5,
+    "a": 44.5,
+    "t": "per tutti, è il certentone."
+   },
+   {
+    "da": 44.5,
+    "a": 46.5,
+    "t": "Raddoppi?"
+   },
+   {
+    "da": 46.5,
+    "a": 50.5,
+    "t": "Nel progetto, un piano intero era tutto per negozio e butteche,"
+   },
+   {
+    "da": 50.5,
+    "a": 53.5,
+    "t": "quale rispondime commenti?"
+   }
+  ],
+  "fine_voce_s": 53.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 5.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.899999618530273,
+    22.0,
+    3.299999952316284
+   ],
+   [
+    16.0,
+    31.0,
+    2.4000000953674316
+   ],
+   [
+    11.399999618530273,
+    28.0,
+    5.0
+   ],
+   [
+    13.0,
+    14.300000190734863,
+    6.099999904632568
+   ],
+   [
+    13.300000190734863,
+    14.100000381469727,
+    15.600000381469727
+   ],
+   [
+    27.700000762939453,
+    6.699999809265137,
+    4.800000190734863
+   ],
+   [
+    27.700000762939453,
+    6.699999809265137,
+    4.800000190734863
+   ],
+   [
+    27.700000762939453,
+    17.5,
+    5.900000095367432
+   ],
+   [
+    27.700000762939453,
+    23.0,
+    10.699999809265137
+   ],
+   [
+    27.700000762939453,
+    23.399999618530273,
+    8.199999809265137
+   ],
+   [
+    21.100000381469727,
+    22.0,
+    8.399999618530273
+   ],
+   [
+    21.299999237060547,
+    29.0,
+    6.0
+   ],
+   [
+    21.399999618530273,
+    29.0,
+    11.800000190734863
+   ],
+   [
+    28.200000762939453,
+    26.299999237060547,
+    4.099999904632568
+   ],
+   [
+    27.899999618530273,
+    32.20000076293945,
+    13.5
+   ],
+   [
+    11.5,
+    16.200000762939453,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Marconi 1982, un primato che pochi conoscono. E' ecco a voi il cuizone di Marcon…»): va detto «quartiere Marconi»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-marconi-2"
+}

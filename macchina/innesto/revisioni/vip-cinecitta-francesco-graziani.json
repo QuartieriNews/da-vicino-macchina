@@ -1,0 +1,82 @@
+{
+ "id": "vip-cinecitta-francesco-graziani",
+ "rubrica": "vip-del-quartiere",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/cinecitta/vip-cinecitta-francesco-graziani.mp4",
+ "titolo": "vip cinecitta francesco graziani",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola della rubrica: Graziani ha solo giocato a calcio nella squadra locale (Bettini Quadraro), non è nato, cresciuto né ha vissuto lì.",
+   "Gran parte del testo elenca la sua carriera generale (Torino, Coppa Campioni, Mondiali), dimenticando completamente il quartiere dopo le prime righe.",
+   "Manca del tutto la domanda finale per ingaggiare il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli reali sul periodo trascorso al Quadraro (dove si allenava, aneddoti sul campo del Bettini) anziché riassumere tutta la carriera calcistica nazionale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Verificare e raccontare se ha davvero abitato in quartiere durante quegli anni, altrimenti il soggetto non rientra nei criteri della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi ascolta per stimolare i commenti (es. se qualcuno lo ha visto giocare al Bettini o lo ricorda all'epoca).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Graziani è cresciuto calcisticamente nel Bettini Quadraro venendo da Subiaco, ma non risulta sia mai stato residente o vissuto stabilmente nel quartiere al di fuori dell'attività sportiva giovanile."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1087,
+   "token_out": 419,
+   "usd": 0.00239,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: -1 punto perché nei primi 2 secondi non si menziona il 'quartiere Cinecittà' (dice e scrive solo Quadraro, violando la regola del nome dell'account).",
+   "-0.5 punti per la chiusura tronca al secondo 52-53: manca del tutto la domanda finale sia a voce che a schermo.",
+   "Il racconto è ritmato, i luoghi sono mostrati bene e i crediti sono precisi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 sostituire la scritta e la battuta della voce con 'quartiere Cinecittà' al posto di solo 'Quadraro' per rispettare la regola di apertura dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:52 aggiungere a voce e a schermo una domanda di chiusura con invito a commentare prima della schermata finale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6032,
+   "token_out": 314,
+   "usd": 0.0057,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Graziani è cresciuto calcisticamente nel Bettini Quadraro venendo da Subiaco, ma non risulta sia mai stato residente o vissuto stabilmente nel quartiere al di fuori dell'attività sportiva giovanile."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Graziani è cresciuto calcisticamente nel Bettini Quadraro venendo da Subiaco, ma non risulta sia mai stato residente o vissuto stabilmente nel quartiere al di fuori dell'attività sportiva giovanile."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:25"
+}

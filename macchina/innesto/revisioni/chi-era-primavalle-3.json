@@ -1,0 +1,63 @@
+{
+ "id": "chi-era-primavalle-3",
+ "rubrica": "chi-era",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-14-primavalle/Chi era - Primavalle 3 - Via Pietro Bembo.mp4",
+ "titolo": "Primavalle 3 - Via Pietro Bembo",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è solo toponomastico: Pietro Bembo con Primavalle non c'entra nulla.",
+   "La narrazione è un riassunto biografico scolastico, privo di un vero aneddoto sorprendente e locale.",
+   "Il riferimento finale ai resti archeologici di via Bembo è appiccicato alla fine e la domanda finale non ha senso con il resto del racconto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Integrare meglio il dettaglio archeologico locale (i resti della villa romana in via Bembo) oppure spiegare perché il Comune abbia dedicato proprio a lui quella strada all'interno del nucleo di vie intitolate agli umanisti a Primavalle.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la domanda finale collegandola davvero alla via o alla figura di Bembo (es. chiedere se chi ci abita conosceva l'intreccio amoroso con Lucrezia Borgia o i resti romani della via).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1046,
+   "token_out": 324,
+   "usd": 0.002,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: aggancio efficace nei primi 2 secondi con quartiere e premessa forte, targa e mappa chiare.",
+   "Ritmo visivo ben scandito con ottima alternanza di ritratti d'epoca, documenti storici e scorci del quartiere.",
+   "Nessun difetto grave o lieve rilevato: uso pieno dello schermo e chiusura coerente con domanda finale."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6535,
+   "token_out": 158,
+   "usd": 0.00549,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:09"
+}

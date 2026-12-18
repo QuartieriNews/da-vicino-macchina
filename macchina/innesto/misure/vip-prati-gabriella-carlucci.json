@@ -1,0 +1,153 @@
+{
+ "durata_s": 52.76,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.0,
+ "picco_dbfs": -2.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'iceo Mamiani, in Viale delle Milizie, tra gli ex-alunni famosi ci sono due sorelle, milli e Gabriella Carruci. Gabriella debutta nel 1979 in una televisione privata romana con un programma suerbe e piante. Nel 1983 arriva in Rai, accanto Enzo Tortora, a Porto Vello, poi a Zurro, Festival Bar, il cantaggiro, Buona domenica e due festival di Sarremo, nel 1988 e nel 1990. Per un dieci anni conduce Mela Verde. Nel 1994 si scrive a Forza Italia, nel 2001 entra la camera e ci resta per tre legislature, presidiandola con missione bicamerale per l'infanzia. Nel 2010 diventa Sindaka di Margerita di Savoia in Puglia con il 70% dei molti. Nel 2006 è di nuovo il TV Sorraidue.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "All'iceo Mamiani, in Viale delle Milizie, tra gli ex-alunni famosi ci sono due sorelle,"
+   },
+   {
+    "da": 5.5,
+    "a": 11.5,
+    "t": "milli e Gabriella Carruci. Gabriella debutta nel 1979 in una televisione privata"
+   },
+   {
+    "da": 11.5,
+    "a": 17.6,
+    "t": "romana con un programma suerbe e piante. Nel 1983 arriva in Rai, accanto Enzo Tortora,"
+   },
+   {
+    "da": 17.6,
+    "a": 23.9,
+    "t": "a Porto Vello, poi a Zurro, Festival Bar, il cantaggiro, Buona domenica e due festival di Sarremo,"
+   },
+   {
+    "da": 23.9,
+    "a": 32.6,
+    "t": "nel 1988 e nel 1990. Per un dieci anni conduce Mela Verde. Nel 1994 si scrive a Forza Italia,"
+   },
+   {
+    "da": 32.6,
+    "a": 38.2,
+    "t": "nel 2001 entra la camera e ci resta per tre legislature, presidiandola con missione bicamerale"
+   },
+   {
+    "da": 38.2,
+    "a": 44.4,
+    "t": "per l'infanzia. Nel 2010 diventa Sindaka di Margerita di Savoia in Puglia con il 70%"
+   },
+   {
+    "da": 44.4,
+    "a": 48.2,
+    "t": "dei molti. Nel 2006 è di nuovo il TV Sorraidue."
+   }
+  ],
+  "fine_voce_s": 48.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    11.600000381469727,
+    24.0,
+    28.700000762939453
+   ],
+   [
+    12.600000381469727,
+    13.100000381469727,
+    10.399999618530273
+   ],
+   [
+    26.100000381469727,
+    5.699999809265137,
+    6.5
+   ],
+   [
+    21.399999618530273,
+    26.100000381469727,
+    9.5
+   ],
+   [
+    13.0,
+    29.100000381469727,
+    13.199999809265137
+   ],
+   [
+    13.699999809265137,
+    30.0,
+    16.700000762939453
+   ],
+   [
+    14.300000190734863,
+    31.100000381469727,
+    15.399999618530273
+   ],
+   [
+    11.199999809265137,
+    29.799999237060547,
+    10.699999809265137
+   ],
+   [
+    5.5,
+    22.799999237060547,
+    6.599999904632568
+   ],
+   [
+    5.400000095367432,
+    14.899999618530273,
+    8.399999618530273
+   ],
+   [
+    5.800000190734863,
+    24.600000381469727,
+    7.5
+   ],
+   [
+    5.5,
+    35.29999923706055,
+    5.300000190734863
+   ],
+   [
+    12.699999809265137,
+    26.399999618530273,
+    8.899999618530273
+   ],
+   [
+    12.699999809265137,
+    26.5,
+    9.100000381469727
+   ],
+   [
+    3.799999952316284,
+    11.5,
+    8.399999618530273
+   ],
+   [
+    6.5,
+    19.799999237060547,
+    6.599999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-prati-gabriella-carlucci"
+}

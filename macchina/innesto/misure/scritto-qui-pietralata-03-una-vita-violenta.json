@@ -1,0 +1,161 @@
+{
+ "durata_s": 43.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Pietralata, una notte di pioggia. Tomaso lascia il bar per aiutare la gente della piccola Shanghai. In via dei monti di Pietralata, un autobus fermo nell'acqua. Arrivano i pompieri, ma si devono fermare. Tomaso conosce la strada e li guida a piedi. Più avanti c'è una donna isolata, un pompiere vadritto. Non passa. Tomaso indica un giro più largo e si fa avanti legato a una corda. Questa storia è in un libro, una vita violenta di Pier Paulo Pazullini. A Pietralata, quale strada conosce a memoria?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 3.9,
+    "t": "Pietralata, una notte di pioggia."
+   },
+   {
+    "da": 3.9,
+    "a": 8.0,
+    "t": "Tomaso lascia il bar per aiutare la gente della piccola Shanghai."
+   },
+   {
+    "da": 8.0,
+    "a": 12.7,
+    "t": "In via dei monti di Pietralata, un autobus fermo nell'acqua."
+   },
+   {
+    "da": 12.7,
+    "a": 16.3,
+    "t": "Arrivano i pompieri, ma si devono fermare."
+   },
+   {
+    "da": 16.3,
+    "a": 20.1,
+    "t": "Tomaso conosce la strada e li guida a piedi."
+   },
+   {
+    "da": 20.1,
+    "a": 24.1,
+    "t": "Più avanti c'è una donna isolata, un pompiere vadritto."
+   },
+   {
+    "da": 24.1,
+    "a": 25.8,
+    "t": "Non passa."
+   },
+   {
+    "da": 25.8,
+    "a": 31.2,
+    "t": "Tomaso indica un giro più largo e si fa avanti legato a una corda."
+   },
+   {
+    "da": 31.2,
+    "a": 37.0,
+    "t": "Questa storia è in un libro, una vita violenta di Pier Paulo Pazullini."
+   },
+   {
+    "da": 37.0,
+    "a": 42.1,
+    "t": "A Pietralata, quale strada conosce a memoria?"
+   }
+  ],
+  "fine_voce_s": 42.1,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.100000381469727,
+    25.399999618530273,
+    10.300000190734863
+   ],
+   [
+    11.199999809265137,
+    28.899999618530273,
+    8.0
+   ],
+   [
+    14.699999809265137,
+    34.5,
+    10.5
+   ],
+   [
+    11.800000190734863,
+    27.700000762939453,
+    11.100000381469727
+   ],
+   [
+    12.0,
+    29.299999237060547,
+    11.300000190734863
+   ],
+   [
+    13.600000381469727,
+    21.899999618530273,
+    12.600000381469727
+   ],
+   [
+    13.100000381469727,
+    28.5,
+    11.399999618530273
+   ],
+   [
+    3.200000047683716,
+    13.699999809265137,
+    6.199999809265137
+   ],
+   [
+    3.0999999046325684,
+    13.300000190734863,
+    6.199999809265137
+   ],
+   [
+    3.0999999046325684,
+    10.300000190734863,
+    6.0
+   ],
+   [
+    3.5,
+    9.399999618530273,
+    5.099999904632568
+   ],
+   [
+    3.700000047683716,
+    15.600000381469727,
+    5.099999904632568
+   ],
+   [
+    4.0,
+    19.5,
+    10.199999809265137
+   ],
+   [
+    4.0,
+    16.200000762939453,
+    10.300000190734863
+   ],
+   [
+    14.600000381469727,
+    26.299999237060547,
+    18.100000381469727
+   ],
+   [
+    14.600000381469727,
+    26.299999237060547,
+    18.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-pietralata-03-una-vita-violenta"
+}

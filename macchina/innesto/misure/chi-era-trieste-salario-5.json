@@ -1,0 +1,141 @@
+{
+ "durata_s": 63.56,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Al salario passa la strada da cui è entrato il nemico dopo 800 anni. È via salaria, ma che cosa vuol dire? È la via del sale. L'attracciaroni i sabbini forse prima ancora che nasce s'eroma per andare a prendere il sale che serviva a conservare il cibo. Nel 410 però da questa strada arriva a qualcosa altro. Al arico, rede i visigoti, assedi a Roma. Il 24 agosto, i goti entrano in città dalla porta salaria. Da 800 anni, dai tempi di brenno, nessun nemico era riuscito a prendere Roma. Il saccheggio dura tre giorni. La nuova rilve della ventina bruciano, ma la ricordina di risparmiare le chiese. La notizia sconvolge tutto l'impero. E la porta? Non c'è più. Fodemulita nel 1921 per fare spazio a piazza film. E tu, quando passi da piazza film, ci pensi mai.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 11.0,
+    "t": "Al salario passa la strada da cui è entrato il nemico dopo 800 anni. È via salaria, ma che cosa vuol dire? È la via del sale."
+   },
+   {
+    "da": 11.0,
+    "a": 19.0,
+    "t": "L'attracciaroni i sabbini forse prima ancora che nasce s'eroma per andare a prendere il sale che serviva a conservare il cibo."
+   },
+   {
+    "da": 19.0,
+    "a": 33.0,
+    "t": "Nel 410 però da questa strada arriva a qualcosa altro. Al arico, rede i visigoti, assedi a Roma. Il 24 agosto, i goti entrano in città dalla porta salaria."
+   },
+   {
+    "da": 33.0,
+    "a": 42.0,
+    "t": "Da 800 anni, dai tempi di brenno, nessun nemico era riuscito a prendere Roma. Il saccheggio dura tre giorni."
+   },
+   {
+    "da": 42.0,
+    "a": 50.0,
+    "t": "La nuova rilve della ventina bruciano, ma la ricordina di risparmiare le chiese. La notizia sconvolge tutto l'impero."
+   },
+   {
+    "da": 50.0,
+    "a": 61.0,
+    "t": "E la porta? Non c'è più. Fodemulita nel 1921 per fare spazio a piazza film. E tu, quando passi da piazza film, ci pensi mai."
+   }
+  ],
+  "fine_voce_s": 61.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.299999237060547,
+    22.600000381469727,
+    7.5
+   ],
+   [
+    16.899999618530273,
+    22.5,
+    7.5
+   ],
+   [
+    16.200000762939453,
+    16.700000762939453,
+    15.199999809265137
+   ],
+   [
+    23.399999618530273,
+    26.700000762939453,
+    20.700000762939453
+   ],
+   [
+    16.799999237060547,
+    34.70000076293945,
+    21.799999237060547
+   ],
+   [
+    17.299999237060547,
+    20.299999237060547,
+    18.899999618530273
+   ],
+   [
+    21.100000381469727,
+    27.799999237060547,
+    17.600000381469727
+   ],
+   [
+    6.199999809265137,
+    15.800000190734863,
+    12.699999809265137
+   ],
+   [
+    6.900000095367432,
+    20.700000762939453,
+    11.0
+   ],
+   [
+    18.600000381469727,
+    24.899999618530273,
+    21.0
+   ],
+   [
+    20.399999618530273,
+    31.0,
+    17.700000762939453
+   ],
+   [
+    20.399999618530273,
+    35.099998474121094,
+    18.100000381469727
+   ],
+   [
+    11.699999809265137,
+    18.799999237060547,
+    10.5
+   ],
+   [
+    12.100000381469727,
+    23.700000762939453,
+    14.899999618530273
+   ],
+   [
+    16.600000381469727,
+    29.700000762939453,
+    8.300000190734863
+   ],
+   [
+    15.800000190734863,
+    32.20000076293945,
+    16.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Al salario passa la strada da cui è entrato il nemico dopo 800 anni. È via salar…»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-trieste-salario-5"
+}

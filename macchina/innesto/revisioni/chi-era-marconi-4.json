@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-marconi-4",
+ "rubrica": "chi-era",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-11-marconi/Chi era - Marconi 4 - Via di Santa Passera.mp4",
+ "titolo": "Marconi 4 - Via di Santa Passera",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Svela una curiosità toponomastica geniale e poco nota su una via e una chiesa famosissime della zona Portuense/Marconi.",
+   "La spiegazione della storpiatura popolare del nome da 'Abbaciro' a 'Passera' è sorprendente e perfetta per la rubrica.",
+   "Il legame con il territorio è totale e la domanda finale invita direttamente a visitare il luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Esplicitare all'inizio con una scritta o nei primi secondi il riferimento visivo alla targa della via, per legarsi subito alla promessa della rubrica.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1030,
+   "token_out": 225,
+   "usd": 0.00162,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi la scritta dice «PORTUENSE» e la voce dice «A Portuense», violando la regola tassativa sul nome «quartiere Marconi».",
+   "Togli mezzo punto per difetto lieve: troppi cartelli consecutivi con sfondo pieno di solo testo tra 28 s e 42 s che rallentano il ritmo visivo.",
+   "Narrazione chiara, ottima spiegazione dell'etimologia popolare e chiusura perfetta con domanda sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta con «quartiere Marconi» (o specificare Marconi) e far dire alla voce «Nel quartiere Marconi» o legarlo a Marconi anziché iniziare solo con «A Portuense».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 28 s e 42 s alternare le scritte etimologiche (Sancti Abbacyri, Pacera, 1317) con dettagli visivi o affreschi della chiesa invece di usare quattro cartelli di solo testo quasi consecutivi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6168,
+   "token_out": 366,
+   "usd": 0.006,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:59"
+}

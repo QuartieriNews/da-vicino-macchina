@@ -1,0 +1,176 @@
+{
+ "durata_s": 50.25,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -2.1,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "In Viamo un tecrisso a Montessagro una larga ricorda uno scrittore che qui ha abitato per 20 anni dal 1953 al 1972 Fellini veniva spesso a trovarlo E' Agnio Flailliano, nato a pescarla nel 1910 Riva Roma da ragazzo il 27 ottobre 1922 Il treno per caso insieme ai fascisti della marcia su Roma Nel 1947 vince il primo premio strega della storia con tempo di uccidere Poi scrive con Fellini suoi film più celebre La strada, la dolce vita, ottomezzo Sul settimanale il mondo nel 1957 racconta la nascita del vicino quartiere talenti La città che cresce in Giotti la campagna Inventa a furismi che ripetiamo ancora oggi E un marziano che a terra Roma More nel 1972",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 8.6,
+    "t": "In Viamo un tecrisso a Montessagro una larga ricorda uno scrittore che qui ha abitato per 20 anni dal 1953 al 1972"
+   },
+   {
+    "da": 9.3,
+    "a": 11.3,
+    "t": "Fellini veniva spesso a trovarlo"
+   },
+   {
+    "da": 11.3,
+    "a": 14.3,
+    "t": "E' Agnio Flailliano, nato a pescarla nel 1910"
+   },
+   {
+    "da": 15.0,
+    "a": 18.4,
+    "t": "Riva Roma da ragazzo il 27 ottobre 1922"
+   },
+   {
+    "da": 18.4,
+    "a": 22.1,
+    "t": "Il treno per caso insieme ai fascisti della marcia su Roma"
+   },
+   {
+    "da": 22.3,
+    "a": 27.4,
+    "t": "Nel 1947 vince il primo premio strega della storia con tempo di uccidere"
+   },
+   {
+    "da": 27.7,
+    "a": 30.2,
+    "t": "Poi scrive con Fellini suoi film più celebre"
+   },
+   {
+    "da": 30.2,
+    "a": 32.7,
+    "t": "La strada, la dolce vita, ottomezzo"
+   },
+   {
+    "da": 32.7,
+    "a": 38.2,
+    "t": "Sul settimanale il mondo nel 1957 racconta la nascita del vicino quartiere talenti"
+   },
+   {
+    "da": 38.2,
+    "a": 41.1,
+    "t": "La città che cresce in Giotti la campagna"
+   },
+   {
+    "da": 41.1,
+    "a": 43.8,
+    "t": "Inventa a furismi che ripetiamo ancora oggi"
+   },
+   {
+    "da": 43.8,
+    "a": 46.0,
+    "t": "E un marziano che a terra Roma"
+   },
+   {
+    "da": 46.0,
+    "a": 48.0,
+    "t": "More nel 1972"
+   }
+  ],
+  "fine_voce_s": 48.0,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    32.20000076293945,
+    32.29999923706055,
+    38.900001525878906
+   ],
+   [
+    11.399999618530273,
+    30.5,
+    12.100000381469727
+   ],
+   [
+    4.5,
+    11.100000381469727,
+    8.100000381469727
+   ],
+   [
+    4.400000095367432,
+    18.799999237060547,
+    10.600000381469727
+   ],
+   [
+    19.5,
+    6.199999809265137,
+    11.100000381469727
+   ],
+   [
+    5.5,
+    6.699999809265137,
+    12.399999618530273
+   ],
+   [
+    4.5,
+    7.900000095367432,
+    10.699999809265137
+   ],
+   [
+    11.800000190734863,
+    16.5,
+    18.0
+   ],
+   [
+    11.5,
+    14.699999809265137,
+    11.800000190734863
+   ],
+   [
+    29.200000762939453,
+    32.599998474121094,
+    24.100000381469727
+   ],
+   [
+    29.100000381469727,
+    33.599998474121094,
+    25.299999237060547
+   ],
+   [
+    20.200000762939453,
+    47.900001525878906,
+    42.29999923706055
+   ],
+   [
+    37.29999923706055,
+    34.79999923706055,
+    36.0
+   ],
+   [
+    5.699999809265137,
+    6.199999809265137,
+    10.699999809265137
+   ],
+   [
+    5.699999809265137,
+    17.899999618530273,
+    6.099999904632568
+   ],
+   [
+    8.100000381469727,
+    27.700000762939453,
+    8.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-montesacro-ennio-flaiano"
+}

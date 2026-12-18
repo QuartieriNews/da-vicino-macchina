@@ -1,0 +1,153 @@
+{
+ "durata_s": 64.39,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Vi agregorio settimo, ci passi ogni giorno, ma chi era? Il debbrando nasce intorno al 15 a soana e nel 1773 diventa papa con il nome di Gregorio settimo, vuole che sia il papa e non l'imperatore annominare i viscoli. Quando l'imperatore in rico quarto si ribella, Gregorio lo scumunica. Nel gennaio del 1777, sotto una bufera di neve, in rico aspetta in ginocchio per tre giorni e tre notti davanti al castello di canossa per ottenere il perduno del papa. Da qui nasce il nostro andare a canossa. Ma erico si verifica, nel 1884, entra a Roma e Gregorio si chiunca stelle Santangelo. Lo liberano i normani che però s'acchigiano la città. Costritto a fungire, nuore inesiglio a salerno nel 1885. Ora lo sai, questa via porta il nome del papa di canossa.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 11.7,
+    "t": "Vi agregorio settimo, ci passi ogni giorno, ma chi era? Il debbrando nasce intorno al 15 a soana e nel 1773 diventa"
+   },
+   {
+    "da": 11.7,
+    "a": 19.0,
+    "t": "papa con il nome di Gregorio settimo, vuole che sia il papa e non l'imperatore annominare i viscoli."
+   },
+   {
+    "da": 19.0,
+    "a": 27.1,
+    "t": "Quando l'imperatore in rico quarto si ribella, Gregorio lo scumunica. Nel gennaio del 1777, sotto una"
+   },
+   {
+    "da": 27.1,
+    "a": 33.1,
+    "t": "bufera di neve, in rico aspetta in ginocchio per tre giorni e tre notti davanti al castello di"
+   },
+   {
+    "da": 33.1,
+    "a": 40.9,
+    "t": "canossa per ottenere il perduno del papa. Da qui nasce il nostro andare a canossa. Ma erico si"
+   },
+   {
+    "da": 40.9,
+    "a": 49.4,
+    "t": "verifica, nel 1884, entra a Roma e Gregorio si chiunca stelle Santangelo. Lo liberano i normani che"
+   },
+   {
+    "da": 49.4,
+    "a": 57.4,
+    "t": "però s'acchigiano la città. Costritto a fungire, nuore inesiglio a salerno nel 1885. Ora lo sai,"
+   },
+   {
+    "da": 57.4,
+    "a": 60.1,
+    "t": "questa via porta il nome del papa di canossa."
+   }
+  ],
+  "fine_voce_s": 60.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.699999809265137,
+    28.799999237060547,
+    7.400000095367432
+   ],
+   [
+    21.700000762939453,
+    24.5,
+    18.700000762939453
+   ],
+   [
+    21.200000762939453,
+    24.100000381469727,
+    22.5
+   ],
+   [
+    22.299999237060547,
+    26.600000381469727,
+    25.200000762939453
+   ],
+   [
+    29.100000381469727,
+    44.20000076293945,
+    20.700000762939453
+   ],
+   [
+    26.200000762939453,
+    33.70000076293945,
+    25.0
+   ],
+   [
+    18.600000381469727,
+    22.700000762939453,
+    22.399999618530273
+   ],
+   [
+    28.600000381469727,
+    35.5,
+    24.0
+   ],
+   [
+    26.899999618530273,
+    41.29999923706055,
+    22.0
+   ],
+   [
+    5.199999809265137,
+    12.0,
+    13.300000190734863
+   ],
+   [
+    26.100000381469727,
+    27.600000381469727,
+    23.299999237060547
+   ],
+   [
+    21.299999237060547,
+    22.799999237060547,
+    22.100000381469727
+   ],
+   [
+    20.100000381469727,
+    30.0,
+    22.399999618530273
+   ],
+   [
+    12.199999809265137,
+    22.600000381469727,
+    24.100000381469727
+   ],
+   [
+    13.300000190734863,
+    30.899999618530273,
+    12.300000190734863
+   ],
+   [
+    19.299999237060547,
+    30.0,
+    21.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-aurelio-1"
+}

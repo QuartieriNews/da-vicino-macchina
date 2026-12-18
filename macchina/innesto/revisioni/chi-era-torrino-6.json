@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-torrino-6",
+ "rubrica": "chi-era",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-09-torrino/Chi era - Torrino 6 - Via Ciro il Grande.mp4",
+ "titolo": "Torrino 6 - Via Ciro il Grande",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con il quartiere EUR è puramente toponomastico, non c'è alcun aggancio reale al territorio.",
+   "È una sintesi biografica scolastica su Ciro il Grande senza una vera sorpresa locale per chi ci abita.",
+   "La domanda finale è generica ed esistenziale, non riguarda per nulla la via o la vita nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare perché all'EUR esiste una via dedicata a Ciro il Grande (il piano toponomastico dell'Esposizione Universale dedicato ai grandi imperi e personaggi storici).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la domanda finale collegandola al luogo, chiedendo ad esempio se chi vive all'EUR conoscesse la storia del cilindro di via Ciro il Grande.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1061,
+   "token_out": 288,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Meno 1 punto per difetto grave: nei primi 2 secondi non compare né si dice «quartiere Torrino», compare e viene detto solo «EUR».",
+   "Meno mezzo punto per difetto lieve: a 56 s la domanda finale è universale/filosofica anziché essere legata al luogo o al quartiere.",
+   "Il ritmo delle immagini e l'alternanza tra foto di reperti e trascrizioni storiche è comunque coerente e ben impaginato."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta e la prima frase: non «EUR» o «All'EUR», ma «quartiere Torrino» secondo la regola dei nomi dell'account",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 56 s legare la domanda finale al luogo (es. chiedendo se chi guarda frequenta via Ciro il Grande)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6625,
+   "token_out": 314,
+   "usd": 0.00615,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:14"
+}

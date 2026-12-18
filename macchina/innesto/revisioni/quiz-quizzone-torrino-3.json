@@ -1,0 +1,71 @@
+{
+ "id": "quiz-quizzone-torrino-3",
+ "rubrica": "il-quizzone",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-c/quiz-quizzone-torrino-3.mp4",
+ "titolo": "Esce a stampa una commedia di Shakespeare in cui un personaggio cita il poeta di viale Spagnoli. Quale?",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola in pieno la regola: è cultura generale/letteraria travestita da quiz, basata solo sul nome di una via (viale Beato Battista Spagnoli).",
+   "Non ha alcun legame storico, identitario o visivo con il Torrino: a chi vive lì non interessa la filologia shakespeariana legata all'odonimo.",
+   "Il raddoppio continua sullo stesso errore parlando di Erasmo da Rotterdam e non del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Bocciare e riscrivere completamente il quiz partendo da un luogo, edificio o aneddoto storico vissuto del Torrino (o delle zone coperte come EUR o Decima), anziché dal personaggio storico di una targa stradale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1229,
+   "token_out": 256,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 difetto grave: nei primi 2 secondi la prima scritta e la voce dicono solo «Torrino» anziché «quartiere Torrino».",
+   "-1 difetto grave: la prima domanda inizia dopo 15 secondi (oltre la soglia massima di 12 secondi)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s sia nella scritta che nella voce va detto «quartiere Torrino» anziché solo «Torrino» come da regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 6 e 15 s accorciare la sigla del Quizzone e lo stacco della ruota per far arrivare la domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6253,
+   "token_out": 269,
+   "usd": 0.0057,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Torrino 1598, una domanda per chi passa da finale spagnoli. Ed ecco a voi il cui…»): va detto «quartiere Torrino»"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:37"
+}

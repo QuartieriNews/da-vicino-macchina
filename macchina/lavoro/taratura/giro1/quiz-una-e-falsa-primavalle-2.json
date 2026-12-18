@@ -1,0 +1,66 @@
+{
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Fatti molto radicati e specifici del quartiere, con ottimi agganci storici e toponomastici.",
+   "La bugia su Rossellini è verosimile e la correzione insegna un fatto cinematografico reale molto bello (Europa 51 con comparse del posto).",
+   "Il terzo fatto sul parco del Pineto come secondo parco più grande di Roma è un po' generico e sa più di classifica cittadina che di aneddoto su Primavalle."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Nel terzo fatto, invece di citare solo il primato delle dimensioni cittadine, aggiungi un dettaglio più identitario del Pineto legato a Primavalle (es. i casali storici, la Valle dell'Inferno o le cave).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 908,
+   "token_out": 252,
+   "usd": 0.00163,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "«Via del Pidocchio»: il nome che fa ridere e commentare",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-primavalle-2",
+ "avvisi_codice": [
+  "picco audio 0.2 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.1 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Grafica pulita, leggibile e ottima applicazione del format con timbri e carte animate.",
+   "Coda finale dopo l'ultima frase di oltre 4 secondi, troppo lunga per gli standard dei reel.",
+   "La schermata finale di riepilogo lascia la parte bassa leggermente spoglia rispetto all'inizio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 51 s tagliare la schermata finale dei crediti: la coda muta dura oltre 4 secondi, ridurla a massimo 1-2 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 26-47 s centrare meglio o ingrandire leggermente le schede di riepilogo per riempire lo spazio vuoto in basso sullo schermo",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5761,
+   "token_out": 271,
+   "usd": 0.00534,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

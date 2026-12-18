@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-torre-angela-6",
+ "rubrica": "chi-era",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-06-torreangela/Chi era - Torre Angela 6 - Via Icaro.mp4",
+ "titolo": "Torre Angela 6 - Via Icaro",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il mito di Icaro e Dedalo è notissimo a tutti, senza alcun aneddoto inedito o sorpresa.",
+   "Il legame con il quartiere è puramente toponomastico (la vicinanza di via Dedalo a via Icaro) senza radici storiche locali.",
+   "La domanda finale è generica e forzata rispetto all'esperienza del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere il motivo per cui a Torre Angela c'è un gruppo di vie dedicate alla mitologia greca (quando e perché sono state nominate così).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la domanda finale legandola davvero al vissuto delle vie (es. 'Conoscevi via Dedalo a due passi da via Icaro?').",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel mito le ali sono fatte di penne/piume d'uccello intrecciate e tenute insieme con la cera e il lino, non 'ali di pelle'."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1060,
+   "token_out": 329,
+   "usd": 0.00203,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura chiara, ottimo ritmo narrativo e pertinenza tra voce e opere d'arte.",
+   "Aggiunto 0,5 per il bel collegamento finale tra le vie limitrofe del quartiere (via Icaro e via Dedalo vicine).",
+   "Tolto 0,5 per l'immagine di Pieter Thijs ripetuta due volte (a 22-28 s e poi riproposta identica a 52 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 52 s sostituire la replica del dipinto di Pieter Thijs con un'altra opera che ritrae Dedalo e Icaro insieme, oppure con un dettaglio della mappa con entrambe le vie illuminate.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6443,
+   "token_out": 253,
+   "usd": 0.00578,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel mito le ali sono fatte di penne/piume d'uccello intrecciate e tenute insieme con la cera e il lino, non 'ali di pelle'."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Nel mito le ali sono fatte di penne/piume d'uccello intrecciate e tenute insieme con la cera e il lino, non 'ali di pelle'."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:12"
+}

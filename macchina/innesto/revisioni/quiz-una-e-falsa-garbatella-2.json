@@ -1,0 +1,94 @@
+{
+ "id": "quiz-una-e-falsa-garbatella-2",
+ "rubrica": "una-e-falsa",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-una-e-falsa-garbatella-2.mp4",
+ "titolo": "Dalla «garbata ostella» · Alberghi Rosso, Bianco, Giallo, Beige · Le Sgarbatelle, ragazze dispettose",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La storia della garbata ostella è la più nota e basilare in assoluto su Garbatella, zero sorpresa per chi ci vive.",
+   "L'aneddoto delle Sgarbatelle è molto bello e la correzione riscatta il reel valorizzando la storia del quartiere.",
+   "La menzione degli alberghi suburbani è buona e locale, anche se ben conosciuta dai residenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la prima opzione sulla 'garbata ostella' con un aneddoto meno inflazionato e più sorprendente per il quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1184,
+   "token_out": 221,
+   "usd": 0.00172,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Tolta penalità per la metà inferiore dello schermo spesso poco sfruttata nelle schede.",
+   "Formato corretto e ben scandito, ma visivamente standard."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riempire meglio lo spazio inferiore tra 05s e 24s",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5448,
+   "token_out": 171,
+   "usd": 0.00473,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:41",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il primo fatto sull'origine del nome da 'garbata ostella' è risaputo da chiunque a Roma e non offre alcuna sorpresa.",
+   "L'esistenza storica di una vera associazione chiamata 'Le Sgarbatelle' non trova riscontro storico solido ed è poco credibile.",
+   "I colori dei quattro Alberghi suburbani storici sono Rosso, Bianco, Giallo e Grigio (non 'beige')."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggi il nome dell'Albergo Grigio (nel testo detto erroneamente beige o 'bezza') e sostituisci il mito stranoto dell'ostessa con una curiosità architettonica o storica meno ovvia sui lotti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Verifica l'esistenza reale delle 'Sgarbatelle' come società di mutuo soccorso: se è un'invenzione o una forzatura, cambia la bugia con un aneddoto documentato del quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Gli Alberghi Suburbani sono Albergo Rosso, Bianco, Giallo e Grigio (non beige).",
+   "Non risultano fonti storiche attendibili su un gruppo di mutuo soccorso femminile del dopoguerra ufficialmente chiamato 'Le Sgarbatelle'."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1087,
+   "token_out": 389,
+   "usd": 0.00227,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

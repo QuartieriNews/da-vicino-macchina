@@ -1,0 +1,159 @@
+{
+ "durata_s": 54.06,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.4,
+ "picco_dbfs": -0.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Una laurea in giurisprudenza alla sapienza nel 1971, poi per più di 40 anni l'economia. Giovanni Tria, classe 1948, è professore ordinario di economia politica all'università più torvergata, dove dal 2002 al 2009 dirige il CES, il centro di studi economici internazionali. Dal 2010, al 2016 preside la scuola nazionale dell'amministrazione. Un 2017 viene letto preside della facoltà di economia di torvergata. Con anno dopo il primo giugno 2018 giura come ministro dell'economia e delle finanze del primo governo Conte. Affine 2018 tratta con la commissione europea sul deficit della manovra. L'accordo arriva al 2,04% del PIL. Nel settembre 2019 lascia il ministero a Roberto Gualtieri e torna a insegnare a torvergata.",
+  "segmenti": [
+   {
+    "da": 0.7,
+    "a": 7.7,
+    "t": "Una laurea in giurisprudenza alla sapienza nel 1971, poi per più di 40 anni l'economia."
+   },
+   {
+    "da": 7.7,
+    "a": 13.9,
+    "t": "Giovanni Tria, classe 1948, è professore ordinario di economia politica all'università"
+   },
+   {
+    "da": 13.9,
+    "a": 20.7,
+    "t": "più torvergata, dove dal 2002 al 2009 dirige il CES, il centro di studi economici internazionali."
+   },
+   {
+    "da": 20.7,
+    "a": 25.7,
+    "t": "Dal 2010, al 2016 preside la scuola nazionale dell'amministrazione."
+   },
+   {
+    "da": 25.7,
+    "a": 29.7,
+    "t": "Un 2017 viene letto preside della facoltà di economia di torvergata."
+   },
+   {
+    "da": 29.7,
+    "a": 36.7,
+    "t": "Con anno dopo il primo giugno 2018 giura come ministro dell'economia e delle finanze del primo governo Conte."
+   },
+   {
+    "da": 36.7,
+    "a": 40.7,
+    "t": "Affine 2018 tratta con la commissione europea sul deficit della manovra."
+   },
+   {
+    "da": 40.7,
+    "a": 44.7,
+    "t": "L'accordo arriva al 2,04% del PIL."
+   },
+   {
+    "da": 44.7,
+    "a": 49.7,
+    "t": "Nel settembre 2019 lascia il ministero a Roberto Gualtieri e torna a insegnare a torvergata."
+   }
+  ],
+  "fine_voce_s": 49.7,
+  "inizio_voce_s": 0.7
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    4.099999904632568,
+    15.300000190734863,
+    7.099999904632568
+   ],
+   [
+    4.099999904632568,
+    24.0,
+    10.100000381469727
+   ],
+   [
+    16.5,
+    17.899999618530273,
+    18.100000381469727
+   ],
+   [
+    24.399999618530273,
+    21.0,
+    22.0
+   ],
+   [
+    28.299999237060547,
+    25.399999618530273,
+    30.600000381469727
+   ],
+   [
+    4.0,
+    18.799999237060547,
+    10.199999809265137
+   ],
+   [
+    4.199999809265137,
+    18.899999618530273,
+    6.800000190734863
+   ],
+   [
+    7.199999809265137,
+    21.899999618530273,
+    5.300000190734863
+   ],
+   [
+    10.100000381469727,
+    21.200000762939453,
+    6.599999904632568
+   ],
+   [
+    10.199999809265137,
+    13.199999809265137,
+    11.399999618530273
+   ],
+   [
+    11.800000190734863,
+    23.700000762939453,
+    11.0
+   ],
+   [
+    11.100000381469727,
+    23.299999237060547,
+    10.300000190734863
+   ],
+   [
+    4.099999904632568,
+    29.899999618530273,
+    6.300000190734863
+   ],
+   [
+    6.900000095367432,
+    15.600000381469727,
+    21.700000762939453
+   ],
+   [
+    6.699999809265137,
+    16.299999237060547,
+    22.600000381469727
+   ],
+   [
+    9.300000190734863,
+    27.799999237060547,
+    9.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio -0.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-torre-angela-giovanni-tria"
+}

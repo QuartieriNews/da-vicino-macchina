@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-marconi-5",
+ "rubrica": "chi-era",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-11-marconi/Chi era - Marconi 5 - Via Giuseppe Ravizza.mp4",
+ "titolo": "Marconi 5 - Via Giuseppe Ravizza",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere Marconi si riduce alla presenza della targa stradale, senza alcun aneddoto o connessione locale vera.",
+   "La narrazione è un riassunto biografico cronologico classico, con poca sorpresa narrativa.",
+   "La domanda finale è debole e banale rispetto alla storia dell'invenzione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare perché a Marconi le vie sono dedicate a inventori e scienziati, per dare un vero senso al legame con il quartiere oltre il semplice nome.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la domanda finale legandola meglio all'abitudine del quartiere o alla via (es. chiedere se chi ci abita sapeva del 'Cembalo scrivano').",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1031,
+   "token_out": 280,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: violata la regola del quartiere (dice e scrive solo 'Marconi' e non 'quartiere Marconi').",
+   "Togli mezzo punto: l'immagine della mappa OSM viene ripetuta a 22-26 s senza vera necessità visiva.",
+   "Il ritmo del racconto è chiaro e ben cadenzato, ottima la chiusura con domanda sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce in «quartiere Marconi» invece di «Marconi», come da regola account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:22 sostituire il ritorno sulla mappa con un'immagine o disegno storico legato ai primi tentativi di scrittura meccanica.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6347,
+   "token_out": 290,
+   "usd": 0.00585,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:59"
+}

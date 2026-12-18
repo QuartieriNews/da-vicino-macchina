@@ -1,0 +1,168 @@
+{
+ "durata_s": 51.93,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -2.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Sono nata a Roma, alla magliana, origine che rivendico ed i cui sono orgogliosa. All'essandra maiorino, classe 1974, alla magliana ci vive fino a 19 anni. Studi a lettre classica, Roma 3, il prima della laurea lavoro all'arrioporto di Fiumicino e lo Staf di Terra. Nel 2011 entra nel Programme Europeo Comenius, 2600 domande dall'Italia, 120 posti. In un licioto edesco in segna italiano, latino e filosofia. In segna ranca in catar. Nel 2018 è letta senatrice con il movimento 5 Stelle e nel 2022 è rieletta. Firma il disegno di legge per estendere la legge mancino all'omofobia, poi confluito nel DDL-Z. Ed del suo quartiere dice, un'area di Roma difficile, ma qui rimango e rimarrò per sempre legata.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 5.4,
+    "t": "Sono nata a Roma, alla magliana, origine che rivendico ed i cui sono orgogliosa."
+   },
+   {
+    "da": 5.4,
+    "a": 11.5,
+    "t": "All'essandra maiorino, classe 1974, alla magliana ci vive fino a 19 anni."
+   },
+   {
+    "da": 11.5,
+    "a": 16.7,
+    "t": "Studi a lettre classica, Roma 3, il prima della laurea lavoro all'arrioporto di Fiumicino"
+   },
+   {
+    "da": 16.7,
+    "a": 17.7,
+    "t": "e lo Staf di Terra."
+   },
+   {
+    "da": 17.7,
+    "a": 24.8,
+    "t": "Nel 2011 entra nel Programme Europeo Comenius, 2600 domande dall'Italia, 120 posti."
+   },
+   {
+    "da": 24.8,
+    "a": 28.1,
+    "t": "In un licioto edesco in segna italiano, latino e filosofia."
+   },
+   {
+    "da": 28.5,
+    "a": 30.5,
+    "t": "In segna ranca in catar."
+   },
+   {
+    "da": 30.5,
+    "a": 36.0,
+    "t": "Nel 2018 è letta senatrice con il movimento 5 Stelle e nel 2022 è rieletta."
+   },
+   {
+    "da": 36.0,
+    "a": 39.4,
+    "t": "Firma il disegno di legge per estendere la legge mancino all'omofobia,"
+   },
+   {
+    "da": 39.4,
+    "a": 41.7,
+    "t": "poi confluito nel DDL-Z."
+   },
+   {
+    "da": 41.7,
+    "a": 47.7,
+    "t": "Ed del suo quartiere dice, un'area di Roma difficile, ma qui rimango e rimarrò per sempre legata."
+   }
+  ],
+  "fine_voce_s": 47.7,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 4.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.5,
+    10.300000190734863,
+    9.100000381469727
+   ],
+   [
+    5.300000190734863,
+    33.29999923706055,
+    6.699999809265137
+   ],
+   [
+    24.600000381469727,
+    17.5,
+    15.699999809265137
+   ],
+   [
+    42.20000076293945,
+    30.0,
+    29.200000762939453
+   ],
+   [
+    4.0,
+    14.300000190734863,
+    16.399999618530273
+   ],
+   [
+    5.599999904632568,
+    17.0,
+    16.399999618530273
+   ],
+   [
+    9.800000190734863,
+    27.399999618530273,
+    11.800000190734863
+   ],
+   [
+    9.699999809265137,
+    27.5,
+    12.899999618530273
+   ],
+   [
+    10.899999618530273,
+    13.600000381469727,
+    15.0
+   ],
+   [
+    22.100000381469727,
+    29.100000381469727,
+    51.900001525878906
+   ],
+   [
+    25.100000381469727,
+    25.200000762939453,
+    55.29999923706055
+   ],
+   [
+    5.099999904632568,
+    13.600000381469727,
+    11.0
+   ],
+   [
+    5.0,
+    20.600000381469727,
+    11.199999809265137
+   ],
+   [
+    5.099999904632568,
+    7.599999904632568,
+    9.800000190734863
+   ],
+   [
+    5.0,
+    32.099998474121094,
+    9.699999809265137
+   ],
+   [
+    8.699999809265137,
+    24.399999618530273,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-marconi-alessandra-maiorino"
+}

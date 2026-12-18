@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Cultura generale pura: il legame con Prati e con via Vittoria Colonna è solo il nome della strada, violando la regola base.",
+   "Nel 1539 il quartiere Prati non esisteva nemmeno: la vicenda di Michelangelo e Vittoria Colonna non riguarda i luoghi o la vita del quartiere.",
+   "Il raddoppio sul titolo nobiliare abruzzese allontana ancora di più dal territorio e dall'esperienza di chi ci vive."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente tema del quiz: scegliere un fatto o un dettaglio visibile o accaduto realmente a Prati (es. la storia della via, i villini o un edificio specifico), invece di un quiz biografico sul personaggio storico a cui è intitolata la via.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1219,
+   "token_out": 252,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Sostituire con una domanda su un luogo di Prati",
+  "p": "Vittoria Colonna e Michelangelo: cultura da scuola, della via c'è solo il nome",
+  "r": 6.5,
+  "n": "62 s, lungo"
+ },
+ "id": "quiz-quizzone-prati-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per la domanda che inizia tardi (a 16 s invece di 12 s).",
+   "Tolto 1 punto per difetto grave: terzo inferiore dello schermo vuoto per il 56% del video.",
+   "Tolto mezzo punto per la schermata con solo testo della domanda (da 16 a 26 s, oltre 3 secondi)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Accorciare la sigla e la sequenza della ruota tra 0:06 e 0:15 per far partire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riorganizzare il layout grafico (cartello domanda e opzioni) per occupare meglio la parte inferiore dello schermo ed evitare ampie zone vuote.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un'immagine di supporto o mostrare subito le opzioni A-B-C durante la lettura della domanda tra 0:16 e 0:26 per evitare 10 secondi di solo testo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6448,
+   "token_out": 362,
+   "usd": 0.00619,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

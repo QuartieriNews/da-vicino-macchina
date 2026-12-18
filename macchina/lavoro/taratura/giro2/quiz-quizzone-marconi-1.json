@@ -1,0 +1,60 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Ponte di Ferro è un simbolo identitario per chi frequenta la zona di Marconi e Portuense.",
+   "La domanda sul vero nome (Ponte dell'Industria) è abbastanza facile per chi vive lì, ma la chicca dei pezzi arrivati dall'Inghilterra è un buon aneddoto.",
+   "La domanda di raddoppio sul 'ponte più lungo di Roma' si allontana dal quartiere e diventa cultura generale cittadina."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda di raddoppio con una legata all'infrastruttura locale (es. quale linea ferroviaria ci passava sopra originariamente, oppure l'anno dell'incendio recente).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1171,
+   "token_out": 238,
+   "usd": 0.00177,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto grave: la domanda con le opzioni arriva solo a 26 secondi (il tabellone a 17 s è troppo lento prima di mostrare il quesito effettivo).",
+   "Ottimo stile d'epoca coerente con il 1863, buona grafica della ruota e chiusura nei tempi corretti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16-26 s la fase introduttiva della prima domanda è troppo lunga: far comparire subito la domanda e le opzioni A B C entro 12 secondi dall'inizio del video.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5761,
+   "token_out": 217,
+   "usd": 0.00513,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere così",
+  "p": "Il ponte di ferro costruito in Inghilterra: «una domanda per veri romani»",
+  "r": 7.0,
+  "n": "La frase d'aggancio è anche scritta a schermo: funziona"
+ },
+ "id": "quiz-quizzone-marconi-1",
+ "avvisi_codice": [
+  "picco audio -0.1 dBFS"
+ ]
+}

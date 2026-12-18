@@ -1,0 +1,156 @@
+{
+ "durata_s": 50.45,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.5,
+ "picco_dbfs": -2.8,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Negli anni 2000 il più grande col center di Italia era qui, a Cinecittà, la Tessia. Il 2007 un'attore raccunta la lotta dei suoi precari in un documentario che sentito la Parolesante. E a Scagno Celle Stini Romano, classe 1972. Suo padre restaurava mobili nel quadraro. Sua madre veniva da Torpignattara, lui cresce a Casalmorena. Studi a lettere con indirizzo antropologico. Il suo teatro nasce così, raccogliando le storie della gente. Radio Clandestina racconta le cidio delle Fossi Ardeatine. Nel 2002 arriva il Premio Ubu speciale. Il scemo di guerra racconta a suo padre il 4 giugno 1944, giorno in cui gli americani entra in Roma. Dal suo spettacolo sul Manicomio nasce il film La Pecoranera. Nel 2010 è in concurso alla mostra di Venezia. E per anni sul rei 3 è uno dei volte di parla con me.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 5.6,
+    "t": "Negli anni 2000 il più grande col center di Italia era qui, a Cinecittà, la Tessia."
+   },
+   {
+    "da": 5.6,
+    "a": 11.6,
+    "t": "Il 2007 un'attore raccunta la lotta dei suoi precari in un documentario che sentito la Parolesante."
+   },
+   {
+    "da": 11.6,
+    "a": 17.6,
+    "t": "E a Scagno Celle Stini Romano, classe 1972. Suo padre restaurava mobili nel quadraro."
+   },
+   {
+    "da": 17.6,
+    "a": 21.6,
+    "t": "Sua madre veniva da Torpignattara, lui cresce a Casalmorena."
+   },
+   {
+    "da": 21.6,
+    "a": 27.6,
+    "t": "Studi a lettere con indirizzo antropologico. Il suo teatro nasce così, raccogliando le storie della gente."
+   },
+   {
+    "da": 27.6,
+    "a": 32.6,
+    "t": "Radio Clandestina racconta le cidio delle Fossi Ardeatine. Nel 2002 arriva il Premio Ubu speciale."
+   },
+   {
+    "da": 32.6,
+    "a": 38.6,
+    "t": "Il scemo di guerra racconta a suo padre il 4 giugno 1944, giorno in cui gli americani entra in Roma."
+   },
+   {
+    "da": 38.6,
+    "a": 44.6,
+    "t": "Dal suo spettacolo sul Manicomio nasce il film La Pecoranera. Nel 2010 è in concurso alla mostra di Venezia."
+   },
+   {
+    "da": 44.6,
+    "a": 47.6,
+    "t": "E per anni sul rei 3 è uno dei volte di parla con me."
+   }
+  ],
+  "fine_voce_s": 47.6,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    52.70000076293945,
+    61.20000076293945,
+    22.700000762939453
+   ],
+   [
+    52.70000076293945,
+    61.70000076293945,
+    20.299999237060547
+   ],
+   [
+    8.699999809265137,
+    25.0,
+    15.699999809265137
+   ],
+   [
+    8.699999809265137,
+    25.0,
+    16.100000381469727
+   ],
+   [
+    25.600000381469727,
+    24.0,
+    12.199999809265137
+   ],
+   [
+    10.399999618530273,
+    29.700000762939453,
+    33.0
+   ],
+   [
+    13.199999809265137,
+    37.099998474121094,
+    41.599998474121094
+   ],
+   [
+    5.599999904632568,
+    20.100000381469727,
+    10.399999618530273
+   ],
+   [
+    7.800000190734863,
+    27.600000381469727,
+    12.0
+   ],
+   [
+    31.0,
+    32.400001525878906,
+    27.899999618530273
+   ],
+   [
+    6.400000095367432,
+    5.400000095367432,
+    7.599999904632568
+   ],
+   [
+    9.0,
+    27.600000381469727,
+    15.100000381469727
+   ],
+   [
+    7.5,
+    4.5,
+    7.400000095367432
+   ],
+   [
+    4.5,
+    12.699999809265137,
+    18.100000381469727
+   ],
+   [
+    8.5,
+    21.399999618530273,
+    7.5
+   ],
+   [
+    7.599999904632568,
+    27.0,
+    7.599999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Negli anni 2000 il più grande col center di Italia era qui, a Cinecittà, la Tess…»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "vip-cinecitta-ascanio-celestini"
+}

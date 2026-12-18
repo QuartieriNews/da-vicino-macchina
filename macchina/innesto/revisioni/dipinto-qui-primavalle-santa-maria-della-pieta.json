@@ -1,0 +1,53 @@
+{
+ "id": "dipinto-qui-primavalle-santa-maria-della-pieta",
+ "rubrica": "dipinto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/14-Primavalle/dipinto-qui-primavalle-santa-maria-della-pieta.mp4",
+ "titolo": "dipinto qui primavalle santa maria della pieta",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il complesso del Santa Maria della Pietà è un simbolo riconoscibile e identitario per la zona Monte Mario/Primavalle.",
+   "Mancano il testo, la voce o la didascalia con il cartellino completo (pittore abbinato, anno, motivazione visiva), lasciando il reel incompleto nei contenuti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a schermo il cartellino chiaro (nome del luogo, pittore a cui è ispirato e anno) e una breve spiegazione o aneddoto locale sulla scelta.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 851,
+   "token_out": 213,
+   "usd": 0.00144,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Punto di partenza 8.",
+   "Composizione puntinista alla Seurat molto riuscita, progressiva ed esteticamente gradevole (+0,5).",
+   "Struttura, ritmo, scritte e transizione dal vero perfettamente rispettati secondo i criteri della rubrica."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 131,
+   "usd": 0.00276,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:31"
+}

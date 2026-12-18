@@ -1,0 +1,163 @@
+{
+ "durata_s": 60.96,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Vialle Regina Margherita, ci passi ogni giorno, ma chi era? Margherita di Savoglia nasce attorino nel 1851 e nel 1878 diventa la prima Regina d'Italia, accanto al marito un verto primo. Elegante, colta, incantanche i poeti, Gesù Eckerducci l'edica unode. Annapoli, secondo la tradizione, un pizzagliolo le offre una pizza con i colori della bandiera, pomodoro, mozzarella e basilico e la Margherita. Era anche un alpinista esperta, nel 1893 sale su Monte Rosa per inaugurare la Capanna Margherita, ancora oggi il fuggio più alto dei gropa. E grazie a una sua borsa di studio, il giovani giacomo pucini può studiare al conservatorio di Milano. Ora lo sai, questo Vialle porta in nome della prima Regina d'Italia.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Vialle Regina Margherita, ci passi ogni giorno, ma chi era?"
+   },
+   {
+    "da": 5.2,
+    "a": 14.0,
+    "t": "Margherita di Savoglia nasce attorino nel 1851 e nel 1878 diventa la prima Regina d'Italia,"
+   },
+   {
+    "da": 14.0,
+    "a": 16.4,
+    "t": "accanto al marito un verto primo."
+   },
+   {
+    "da": 16.4,
+    "a": 23.2,
+    "t": "Elegante, colta, incantanche i poeti, Gesù Eckerducci l'edica unode."
+   },
+   {
+    "da": 23.2,
+    "a": 29.4,
+    "t": "Annapoli, secondo la tradizione, un pizzagliolo le offre una pizza con i colori della bandiera,"
+   },
+   {
+    "da": 29.4,
+    "a": 33.8,
+    "t": "pomodoro, mozzarella e basilico e la Margherita."
+   },
+   {
+    "da": 33.8,
+    "a": 42.2,
+    "t": "Era anche un alpinista esperta, nel 1893 sale su Monte Rosa per inaugurare la Capanna Margherita,"
+   },
+   {
+    "da": 42.2,
+    "a": 45.6,
+    "t": "ancora oggi il fuggio più alto dei gropa."
+   },
+   {
+    "da": 45.6,
+    "a": 52.2,
+    "t": "E grazie a una sua borsa di studio, il giovani giacomo pucini può studiare al conservatorio di Milano."
+   },
+   {
+    "da": 52.2,
+    "a": 56.7,
+    "t": "Ora lo sai, questo Vialle porta in nome della prima Regina d'Italia."
+   }
+  ],
+  "fine_voce_s": 56.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    34.099998474121094,
+    28.5,
+    8.399999618530273
+   ],
+   [
+    18.899999618530273,
+    21.899999618530273,
+    17.700000762939453
+   ],
+   [
+    18.5,
+    32.70000076293945,
+    20.700000762939453
+   ],
+   [
+    18.799999237060547,
+    32.79999923706055,
+    19.200000762939453
+   ],
+   [
+    19.700000762939453,
+    22.0,
+    13.800000190734863
+   ],
+   [
+    19.600000381469727,
+    24.0,
+    17.600000381469727
+   ],
+   [
+    23.600000381469727,
+    26.899999618530273,
+    12.899999618530273
+   ],
+   [
+    24.100000381469727,
+    26.200000762939453,
+    16.200000762939453
+   ],
+   [
+    24.0,
+    28.299999237060547,
+    12.0
+   ],
+   [
+    18.600000381469727,
+    20.899999618530273,
+    20.0
+   ],
+   [
+    18.799999237060547,
+    21.0,
+    22.5
+   ],
+   [
+    19.0,
+    22.899999618530273,
+    21.299999237060547
+   ],
+   [
+    17.100000381469727,
+    23.200000762939453,
+    19.0
+   ],
+   [
+    17.299999237060547,
+    23.399999618530273,
+    22.899999618530273
+   ],
+   [
+    18.700000762939453,
+    18.0,
+    12.800000190734863
+   ],
+   [
+    15.899999618530273,
+    32.400001525878906,
+    16.200000762939453
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-trieste-salario-1"
+}

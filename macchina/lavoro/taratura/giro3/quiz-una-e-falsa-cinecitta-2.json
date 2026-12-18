@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia su Spartaco nato a Capua è nozionismo di storia antica, non riguarda davvero il quartiere né si scopre conoscendo la zona.",
+   "Il primo fatto su Appio Claudio è pura toponomastica/storia romana generale senza una vera sorpresa locale.",
+   "Il fatto sulla Torre del Fiscale è l'unico con un buon legame con il territorio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci la bugia su Spartaco con un fatto inventato legato alla storia del quartiere (es. Cinecittà o Don Bosco), anziché sulla biografia di un personaggio storico.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchisci il punto su Appio Claudio con una curiosità locale sul quartiere omonimo, evitando la semplice nozione scolastica sulla via Appia.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1070,
+   "token_out": 281,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Cambiare la bugia",
+  "p": "Buona la Torre del Fiscale; la bugia su Spartaco è un cavillo",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-cinecitta-2",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Base 8: tolto 1 punto per il terzo inferiore dello schermo rimasto vuoto per il 50% del video.",
+   "Struttura perfetta: hook immediato, ritmo incalzante, ottima leggibilità delle schede e presenza puntuale del 'Ci sei cascato?'.",
+   "Nessuna immagine ferma oltre il limite e coda audio nei tempi corretti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 05 s a 24 s e da 25 s a 42 s ingrandire o riposizionare le schede e la schermata di riepilogo per riempire meglio la metà inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5620,
+   "token_out": 230,
+   "usd": 0.00508,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

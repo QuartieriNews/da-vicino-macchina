@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La domanda sull'apertura della Metro C nel 2014 è troppo ovvia per chiunque viva nel quartiere e non offre alcuna curiosità inedita.",
+   "Il tema e le opzioni non creano vera sfida (il trenino c'era già prima, il tram non ha senso).",
+   "Anche il raddoppio ('dove arriva oggi all'altro capolinea') è una nozione banale di viabilità quotidiana nota a tutta Roma."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda banale con un dettaglio curioso legato ai lavori o alla storia della stazione (es. un ritrovamento archeologico, il vecchio tracciato delle Ferrovie Vicinali o un aneddoto specifico di Torre Angela).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Cambiare il raddoppio: invece dell'attuale capolinea (San Giovanni, notissimo a tutti), chiedere quale fermata storica ha sostituito o una particolarità della tratta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1160,
+   "token_out": 314,
+   "usd": 0.00205,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Tenere; mettere una foto della stazione in apertura e in risposta",
+  "p": "Facilissima (la metro C), ma tutti hanno qualcosa da dire",
+  "r": 6.0,
+  "n": "Apre senza foto; risposta senza immagine"
+ },
+ "id": "quiz-quizzone-torre-angela-1",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: la prima domanda arriva a circa 15 secondi, superando il limite di 12 secondi.",
+   "Togli 1 punto: il terzo basso dello schermo rimane completamente vuoto per ben il 69% della durata del video.",
+   "Struttura del quiz, grafica e montaggio sono ben realizzati e l'invito a commentare finale funziona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:05-00:14 accorciare la presentazione della sigla e la rotazione della ruota per far comparire la domanda entro i primi 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riorganizzare il layout grafico (cartelli, domande e riquadro immagini) per occupare meglio lo spazio verticale ed evitare che il terzo inferiore resti vuoto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5440,
+   "token_out": 294,
+   "usd": 0.00518,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

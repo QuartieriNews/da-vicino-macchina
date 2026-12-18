@@ -1,0 +1,143 @@
+{
+ "durata_s": 58.5,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Monte verde 1904. Lo sentite ogni giorno, ma lo sapete. Ed ecco a voi il cuizone di Monte verde. Gira la ruota. Temo di oggi, storia. Dal 1904 ogni giorno a mezzo giorno dal Gianicolo spara un canone. Ma chi aveva voluto la cannonata? Garivaldi, papa pionono, un vittorio e manuele secondo. Cinque secuni, papa pionono, 1.847. Serviva ad dare l'ura giusta all'icampane di Roma. Così sono avano tutti insieme. Raddotti dal 1847 al 1903, da dove sparava il canone. Respondi le i commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 10.0,
+    "t": "Monte verde 1904. Lo sentite ogni giorno, ma lo sapete. Ed ecco a voi il cuizone di Monte verde."
+   },
+   {
+    "da": 10.0,
+    "a": 20.4,
+    "t": "Gira la ruota. Temo di oggi, storia. Dal 1904 ogni giorno a mezzo giorno dal"
+   },
+   {
+    "da": 20.4,
+    "a": 27.4,
+    "t": "Gianicolo spara un canone. Ma chi aveva voluto la cannonata? Garivaldi, papa pionono,"
+   },
+   {
+    "da": 27.4,
+    "a": 39.9,
+    "t": "un vittorio e manuele secondo. Cinque secuni, papa pionono, 1.847."
+   },
+   {
+    "da": 39.9,
+    "a": 45.3,
+    "t": "Serviva ad dare l'ura giusta all'icampane di Roma. Così sono avano tutti insieme."
+   },
+   {
+    "da": 45.3,
+    "a": 53.8,
+    "t": "Raddotti dal 1847 al 1903, da dove sparava il canone. Respondi le i commenti."
+   }
+  ],
+  "fine_voce_s": 53.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 5.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    21.200000762939453,
+    18.399999618530273,
+    7.0
+   ],
+   [
+    21.799999237060547,
+    25.399999618530273,
+    9.199999809265137
+   ],
+   [
+    7.300000190734863,
+    31.799999237060547,
+    3.5999999046325684
+   ],
+   [
+    10.5,
+    19.100000381469727,
+    1.2999999523162842
+   ],
+   [
+    29.700000762939453,
+    5.599999904632568,
+    1.100000023841858
+   ],
+   [
+    29.0,
+    5.400000095367432,
+    1.100000023841858
+   ],
+   [
+    29.5,
+    5.300000190734863,
+    0.800000011920929
+   ],
+   [
+    29.5,
+    15.0,
+    1.100000023841858
+   ],
+   [
+    29.200000762939453,
+    22.100000381469727,
+    6.900000095367432
+   ],
+   [
+    29.399999618530273,
+    22.299999237060547,
+    5.0
+   ],
+   [
+    15.0,
+    23.399999618530273,
+    10.0
+   ],
+   [
+    15.199999809265137,
+    24.0,
+    2.5999999046325684
+   ],
+   [
+    15.5,
+    24.0,
+    7.599999904632568
+   ],
+   [
+    21.200000762939453,
+    24.0,
+    6.099999904632568
+   ],
+   [
+    21.700000762939453,
+    27.200000762939453,
+    15.800000190734863
+   ],
+   [
+    13.699999809265137,
+    18.200000762939453,
+    9.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-monteverde-2"
+}

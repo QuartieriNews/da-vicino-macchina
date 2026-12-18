@@ -1,0 +1,58 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'etimologia di Tor Pignattara dalle pignatte del mausoleo è arcinota a chiunque viva in zona, toglie mordente al gioco.",
+   "Il legame con via Panaroli è un semplice spunto toponomastico, anche se la storia delle piante del Colosseo è curiosa.",
+   "La bugia sulle reliquie di Marcellino traslate in Germania è ben costruita e la spiegazione finale aggiunge un dettaglio storico interessante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la curiosità su Tor Pignattara con un aneddoto meno celebre ed elementare per chi vive nel quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1094,
+   "token_out": 227,
+   "usd": 0.00167,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere",
+  "p": "Le piante del Colosseo, le pignatte: gradevole, in parte fuori quartiere",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-centocelle-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): il terzo inferiore dello schermo resta vuoto per oltre il 50% del video, lasciando troppo spazio viola inutilizzato.",
+   "Struttura, ritmo, chiarezza della voce, immagini per ogni carta e gancio iniziale sono ottimi e conformi al format."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A partire da 0:00 per tutto il reel, ingrandire o riposizionare le schede e i testi per riempire meglio l'altezza verticale dello schermo, evitando di lasciare vuoto il terzo inferiore.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5637,
+   "token_out": 215,
+   "usd": 0.00503,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

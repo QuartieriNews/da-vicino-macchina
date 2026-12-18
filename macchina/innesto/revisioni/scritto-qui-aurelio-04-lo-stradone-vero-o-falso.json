@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-aurelio-04-lo-stradone-vero-o-falso",
+ "rubrica": "scritto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A1/a/scritto-qui-aurelio-04-lo-stradone-vero-o-falso-1080p.mp4",
+ "titolo": "scritto qui aurelio 04 lo stradone vero o falso",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il libro 'Lo stradone' di Francesco Pecoraro è ambientato proprio a Valle Aurelia ed è una scelta azzeccatissima e riconoscibile per la zona.",
+   "Il formato 'vero o falso' crea confusione rispetto al format 'Scritto qui', trasformando la trama in un elenco di dettagli naturalistici/urbanistici senza una vera storia.",
+   "Manca il racconto di un episodio o di una scena precisa del romanzo che faccia davvero venire voglia di leggerlo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Togliere il meccanismo del 'vero o falso' e concentrarsi su una scena o una riflessione precisa del protagonista affacciato sullo stradone di Valle Aurelia, raccontando la storia con parole nostre.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Chiarire meglio la domanda finale agganciandola al libro e all'atmosfera del quartiere invece di chiedere genericamente degli uccelli.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1004,
+   "token_out": 307,
+   "usd": 0.0019,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: ritmo incalzante, immagini perfettamente abbinate al racconto e formati rispettati senza penalità.",
+   "L'aggancio e l'episodio sono ben costruiti con le foto reali dei luoghi e della fauna urbana.",
+   "La scheda finale del libro e la call to action sono chiare, leggibili e nei tempi previsti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4861,
+   "token_out": 149,
+   "usd": 0.0042,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:02"
+}

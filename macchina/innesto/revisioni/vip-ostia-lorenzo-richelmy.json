@@ -1,0 +1,85 @@
+{
+ "id": "vip-ostia-lorenzo-richelmy",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-lorenzo-richelmy.mp4",
+ "titolo": "vip ostia lorenzo richelmy",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La regola della rubrica vieta di basare il reel solo su chi ci ha studiato: qui l'unico legame citato è il liceo.",
+   "È un elenco noioso di tappe del suo curriculum senza aneddoti legati alla vita a Ostia.",
+   "Manca completamente una domanda finale per coinvolgere chi guarda."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli su dove viveva o trascorreva il tempo a Ostia, non limitandosi a citare la scuola.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta al pubblico (es. 'Te lo ricordavi tra i banchi del Giovanni Paolo II o nei suoi primi film?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la semplice lista di ruoli cinematografici con un aneddoto curioso o una sorpresa sul suo periodo a Ostia.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Non è chiarito se abbia mai vissuto a Ostia o se ci facesse solo il pendolare per andare a scuola (la regola esclude chi ci ha solo studiato)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1069,
+   "token_out": 367,
+   "usd": 0.00218,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: per oltre 20 secondi (da 13 a 36 s) c'è uno sfondo fisso a tenda con solo testo, quasi metà video senza immagini reali del percorso.",
+   "Togli mezzo punto: cartelli di solo testo su sfondo rosso tenuti a lungo (tra 14 e 36 s e tra 44 e 47 s).",
+   "Togli mezzo punto: manca del tutto la domanda finale aperta sia detta che scritta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 14 a 36 s e a 44 s sostituire lo sfondo a tenda con foto di scena dei film citati (I liceali, Marco Polo) o luoghi reali frequentati dall'attore invece di cartelli di solo testo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48 s aggiungere a voce e a schermo una domanda di chiusura per coinvolgere il pubblico (es. «Quale suo ruolo avete preferito?»).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5755,
+   "token_out": 334,
+   "usd": 0.00557,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Non è chiarito se abbia mai vissuto a Ostia o se ci facesse solo il pendolare per andare a scuola (la regola esclude chi ci ha solo studiato)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 6 sotto 6,5",
+  "fatto da verificare: Non è chiarito se abbia mai vissuto a Ostia o se ci facesse solo il pendolare per andare a scuola (la regola esclude chi ci ha solo studiato)."
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:43"
+}

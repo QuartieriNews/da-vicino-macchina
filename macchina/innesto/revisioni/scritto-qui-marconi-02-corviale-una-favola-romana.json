@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-marconi-02-corviale-una-favola-romana",
+ "rubrica": "scritto-qui",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-marconi-02-corviale-una-favola-romana-1080p.mp4",
+ "titolo": "scritto qui marconi 02 corviale una favola romana",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Idea originale e spiazzante: un drago che vive in un interno preciso di Corviale crea subito forte curiosità.",
+   "Il luogo è iconico del territorio e la scala/interno rende l'ambientazione vivida per chi conosce il serpentone.",
+   "Rispetta alla perfezione la promessa della rubrica, rivelando autore e raccolta alla fine."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Citare nel video il titolo esatto del singolo racconto di Antonio Manzini e non solo l'antologia ('Storie dalla città eterna'), per rendere immediato il ritrovamento.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 975,
+   "token_out": 219,
+   "usd": 0.00155,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Aggiunto mezzo punto (+0.5) per l'ottima trovata grafica della scheda dell'inquilino compilata a mano e l'animazione della coda del drago.",
+   "Nessun difetto grave o lieve rilevato: il contesto territoriale con il Municipio di Marconi è chiarito subito e la struttura narrativa funziona bene."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4598,
+   "token_out": 151,
+   "usd": 0.00401,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:22"
+}

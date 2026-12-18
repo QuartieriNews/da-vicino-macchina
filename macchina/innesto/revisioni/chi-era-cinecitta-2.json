@@ -1,0 +1,77 @@
+{
+ "id": "chi-era-cinecitta-2",
+ "rubrica": "chi-era",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-07-cinecitta/Chi era - Cinecittà 2 - Viale Spartaco.mp4",
+ "titolo": "Cinecittà 2 - Viale Spartaco",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La storia di Spartaco è notissima e viene raccontata come una classica sintesi da sussidiario, senza un aneddoto inedito o sorprendente.",
+   "Il legame con il quartiere è forzatissimo e non c'è una vera ragione locale oltre al nome della strada e alla vicinanza generica all'Appia Antica.",
+   "Manca una domanda finale efficace che stimoli una conversazione autentica sulla zona o sulla via."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare perché all'Appio Claudio/Don Bosco le strade sono intitolate a personaggi dell'antica Roma e ai consoli, per dare un vero senso urbanistico al quartiere invece del solo riassunto scolastico.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Trovare un episodio meno noto della vita di Spartaco o del toponimo di Viale Spartaco, invece di ripercorrere l'intera rivolta già celebre.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi vive su Viale Spartaco o nel quartiere a raccontare il proprio rapporto con la strada.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1049,
+   "token_out": 373,
+   "usd": 0.00219,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto (grave): nei primi 2 secondi non compare la dicitura prescritta «quartiere Cinecittà», ma viene scritto e detto «Appio Claudio».",
+   "Togli 1 punto (grave): la domanda finale a 54 s è scritta in corsivo chiaro su sfondo scuro con mappa semitrasparente e non si legge chiaramente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0-2 s correggere la prima scritta e la prima frase della voce: usare la formula obbligatoria «quartiere Cinecittà» invece di «Appio Claudio»",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 54 s rendere leggibile la domanda finale: togliere il corsivo sottile semitrasparente e usare un font pieno o un cartello a contrasto",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6447,
+   "token_out": 299,
+   "usd": 0.00596,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:54"
+}

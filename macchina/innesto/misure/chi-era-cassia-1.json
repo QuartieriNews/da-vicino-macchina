@@ -1,0 +1,178 @@
+{
+ "durata_s": 55.87,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Vibbio Mariano, ci passi ogni giorno, ma chiera. La sua tombala conosci benissimo è quella che tutti chiamano tomba di nerole, ma nerole non centra. In quel sarcophago nel terzo secolo fosse porto pubbio Vibbio Mariano, proconsole e governatore della sardigna, con la moglie Regina Maxima. La legenda di nerole nasce nel medioevo. E nel dicembre del 1804, la tomba entra nella storia un'altra volta. Per l'incoronazione di Napuleone, da Notre Dame parte un pallone con tre mila lampi uncini e una corona imperiale. Dopo 1600 km ci si schianta contro. Per della corona e finisce nell'ago di bracciano. Un cattivo presaggio si dice. Ora lo sai, la tomba di l'erone è la sua.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.0,
+    "t": "Via Vibbio Mariano, ci passi ogni giorno, ma chiera."
+   },
+   {
+    "da": 5.0,
+    "a": 10.8,
+    "t": "La sua tombala conosci benissimo è quella che tutti chiamano tomba di nerole, ma nerole"
+   },
+   {
+    "da": 10.8,
+    "a": 11.8,
+    "t": "non centra."
+   },
+   {
+    "da": 11.8,
+    "a": 18.4,
+    "t": "In quel sarcophago nel terzo secolo fosse porto pubbio Vibbio Mariano, proconsole e governatore"
+   },
+   {
+    "da": 18.4,
+    "a": 21.4,
+    "t": "della sardigna, con la moglie Regina Maxima."
+   },
+   {
+    "da": 21.4,
+    "a": 24.1,
+    "t": "La legenda di nerole nasce nel medioevo."
+   },
+   {
+    "da": 24.5,
+    "a": 29.5,
+    "t": "E nel dicembre del 1804, la tomba entra nella storia un'altra volta."
+   },
+   {
+    "da": 29.5,
+    "a": 35.2,
+    "t": "Per l'incoronazione di Napuleone, da Notre Dame parte un pallone con tre mila lampi"
+   },
+   {
+    "da": 35.2,
+    "a": 37.5,
+    "t": "uncini e una corona imperiale."
+   },
+   {
+    "da": 37.5,
+    "a": 42.1,
+    "t": "Dopo 1600 km ci si schianta contro."
+   },
+   {
+    "da": 42.1,
+    "a": 45.0,
+    "t": "Per della corona e finisce nell'ago di bracciano."
+   },
+   {
+    "da": 45.0,
+    "a": 47.8,
+    "t": "Un cattivo presaggio si dice."
+   },
+   {
+    "da": 47.8,
+    "a": 51.7,
+    "t": "Ora lo sai, la tomba di l'erone è la sua."
+   }
+  ],
+  "fine_voce_s": 51.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.399999618530273,
+    28.299999237060547,
+    8.600000381469727
+   ],
+   [
+    7.0,
+    11.5,
+    6.599999904632568
+   ],
+   [
+    7.0,
+    12.100000381469727,
+    11.600000381469727
+   ],
+   [
+    15.300000190734863,
+    16.299999237060547,
+    17.600000381469727
+   ],
+   [
+    15.5,
+    27.799999237060547,
+    20.600000381469727
+   ],
+   [
+    15.199999809265137,
+    28.0,
+    17.799999237060547
+   ],
+   [
+    17.299999237060547,
+    19.700000762939453,
+    16.600000381469727
+   ],
+   [
+    11.100000381469727,
+    12.399999618530273,
+    23.799999237060547
+   ],
+   [
+    13.899999618530273,
+    17.200000762939453,
+    27.5
+   ],
+   [
+    47.29999923706055,
+    41.0,
+    31.299999237060547
+   ],
+   [
+    49.599998474121094,
+    52.400001525878906,
+    29.299999237060547
+   ],
+   [
+    17.399999618530273,
+    22.799999237060547,
+    19.0
+   ],
+   [
+    5.0,
+    9.0,
+    7.900000095367432
+   ],
+   [
+    13.0,
+    20.700000762939453,
+    9.199999809265137
+   ],
+   [
+    26.5,
+    17.600000381469727,
+    15.300000190734863
+   ],
+   [
+    13.199999809265137,
+    25.0,
+    14.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cassia-1"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "scritto-qui-monteverde-04-il-forlanini",
+ "rubrica": "scritto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B3/b/scritto-qui-monteverde-04-il-forlanini-1080p.mp4",
+ "titolo": "scritto qui monteverde 04 il forlanini",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo: il Forlanini e il tram 13 sono punti di riferimento storici ed emotivi per chi vive a Monteverde.",
+   "La scena scelta da 'Una vita violenta' è intensa, visiva e tocca corde emotive autentiche senza fare citazioni verbose.",
+   "La struttura della rubrica è rispettata perfettamente: mistero sul libro fino alla fine e racconto con parole proprie."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Migliora la call to action finale: chiedere 'chi ti è stato vicino nei giorni difficili' risulta un po' troppo pesante e fuori contesto; meglio chiedere se conoscevano la storia del ricovero di Tommaso al Forlanini o il loro legame con l'ex sanatorio.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1008,
+   "token_out": 257,
+   "usd": 0.00172,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto grave a 00:13 e 00:27: grafica astratta/vettoriale del cancello invece di foto reali del Forlanini richieste dalla rubrica.",
+   "-0.5 punti lieve a 00:32: viene riutilizzata la stessa identica foto della fermata del tram già vista a 00:03."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:13 e 00:27 sostituire l'illustrazione grafica del cancello con fotografie storiche o reali del cancello e del padiglione monumentale del Forlanini.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:32 sostituire l'immagine della pensilina con un altro scorcio di Monteverde o dell'ospedale per evitare di ripetere la foto già usata a 00:03.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4690,
+   "token_out": 315,
+   "usd": 0.0047,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:25"
+}

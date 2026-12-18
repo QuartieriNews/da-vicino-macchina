@@ -1,0 +1,111 @@
+{
+ "id": "quiz-una-e-falsa-prati-4",
+ "rubrica": "una-e-falsa",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-una-e-falsa-prati-4.mp4",
+ "titolo": "quiz una e falsa prati 4",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il tema della nascita della Lazio a piazza della Libertà è famosissimo per qualsiasi romano, non regala nulla di inedito a chi vive a Prati.",
+   "La bugia sul corpo militare di Bigiarelli (marina invece di bersaglieri) è nozionistica, pedante e priva di reale sorpresa per il quartiere.",
+   "Il reel è interamente incentrato sulla storia della SS Lazio piuttosto che su curiosità varie legate alla vita e all'identità di Prati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Diversificare i tre fatti toccando aspetti diversi del rione (es. architettura, aneddoti storici, cinema) invece di fare un quiz monotematico sulla Lazio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la bugia nozionistica sul corpo militare di Bigiarelli con una curiosità urbana verosimile che riguardi direttamente piazza della Libertà o le vie adiacenti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "La sezione calcio della Lazio fu istituita ufficialmente nel 1901 (o secondo altre fonti 1902 grazie a Bruto Seghettini), mentre nel 1910 si iscrisse ai campionati ufficiali FIGC; dire che la squadra di calcio arriva solo nel 1910 è impreciso."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1197,
+   "token_out": 395,
+   "usd": 0.00238,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché all'apertura si dice e scrive solo 'Prati' anziché 'quartiere Prati', obbligatorio per questo account.",
+   "-0,5 lieve per immagine ferma oltre 8 secondi (la schermata della soluzione resta bloccata da 35.2 s a 46.6 s, ben 11,4 secondi).",
+   "Grafica pulita e leggibile, con corretta interazione finale, ma penalizzata dal mancato rispetto della regola del nome."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:01 modificare la scritta e la voce in 'Tre cose sul quartiere Prati': per questo account va specificato 'quartiere Prati' per non creare ambiguità",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:35 inserire una foto o un'animazione mentre si racconta di Bigiarelli e della nascita del calcio, per evitare che la tabella finale resti immobile per oltre 11 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5924,
+   "token_out": 316,
+   "usd": 0.00563,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La sezione calcio della Lazio fu istituita ufficialmente nel 1901 (o secondo altre fonti 1902 grazie a Bruto Seghettini), mentre nel 1910 si iscrisse ai campionati ufficiali FIGC; dire che la squadra di calcio arriva solo nel 1910 è impreciso."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: La sezione calcio della Lazio fu istituita ufficialmente nel 1901 (o secondo altre fonti 1902 grazie a Bruto Seghettini), mentre nel 1910 si iscrisse ai campionati ufficiali FIGC; dire che la squadra di calcio arriva solo nel 1910 è impreciso."
+ ],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 11.4 s da 35.2 s"
+ ],
+ "quando": "2026-11-23 09:46",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il quiz è interamente monotematico sulla nascita della Lazio, non racconta davvero tre aspetti diversi del quartiere Prati.",
+   "I primi due fatti sono nozioni calcistiche ultra-note a qualsiasi romano, senza novità o sorpresa locale.",
+   "La bugia sul corpo militare del fondatore (marina anziché bersaglieri) è un dettaglio nozionistico privo di fascino territoriale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riformulare il format toccando tre storie diverse di Prati, evitando di fare un quiz tutto incentrato sulla fondazione della Lazio.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Se si tiene Piazza della Libertà/Lazio come unico fatto, affiancarlo ad altri due aneddoti sorprendenti su luoghi o architetture di Prati.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'attività calcistica della Lazio è iniziata nei primissimi anni del '900 (già nel 1901-1902 giocava a calcio, con la sezione istituita intorno al 1910): dire che 'la squadra di calcio arriva ufficialmente solo nel 1910' può risultare impreciso o fuorviante per gli appassionati."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1100,
+   "token_out": 371,
+   "usd": 0.00222,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

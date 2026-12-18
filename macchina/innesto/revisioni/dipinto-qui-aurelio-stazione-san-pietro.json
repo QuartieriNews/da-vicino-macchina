@@ -1,0 +1,65 @@
+{
+ "id": "dipinto-qui-aurelio-stazione-san-pietro",
+ "rubrica": "dipinto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/13-Aurelio/dipinto-qui-aurelio-stazione-san-pietro.mp4",
+ "titolo": "dipinto qui aurelio stazione san pietro",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La stazione di Roma San Pietro si trova nel quartiere Gianicolense/Aurelio storico ma fuori dal perimetro coperto da Aurelio da vicino",
+   "Mancano del tutto le informazioni essenziali del format come il pittore associato e il cartellino descrittivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la stazione San Pietro con un luogo interno al perimetro editoriale (es. Stazione Valle Aurelia, Cupolone da Gregorio VII o Villa Carpegna) ed esplicitare pittore e cartellino",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "La stazione San Pietro non rientra nelle zone coperte dalla pagina Aurelio da vicino (Aurelio/Boccea/Valle Aurelia/Gregorio VII/ecc.)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 847,
+   "token_out": 256,
+   "usd": 0.0016,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 difetto grave: a 00:00 la prima scritta riporta solo «Aurelio» anziché «quartiere Aurelio».",
+   "Ottima esecuzione visiva dello stile Munch, transizioni fluide e chiusura con confronto dal vero chiara."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere il cartellino in alto da «Aurelio» a «quartiere Aurelio» per rispettare la regola dei nomi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 205,
+   "usd": 0.00311,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: La stazione San Pietro non rientra nelle zone coperte dalla pagina Aurelio da vicino (Aurelio/Boccea/Valle Aurelia/Gregorio VII/ecc.)"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:20"
+}

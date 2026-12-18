@@ -1,0 +1,188 @@
+{
+ "durata_s": 60.62,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": 0.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Ostia c'è la piazza di un papa che, da cardinale, costruì questo castello. È piazza Giuliano della Rovere all'Ido, ma c'è il liguria nel 1443. Mi pote di papa assisto quarto e diventa cardinale. Nel 1483 fa costruire il castello di Ostia per proteggere la costa di Roma e i suoi riformi menti di Cibo. A mi dopo, quando teme per la sua vita, è proprio a Ostia che cerca il fungio. Nel 1503 diventa papa, è Giulio II. Chiamami che Langello era faillo, avvia la nuova basilica di San Pietro, fonda in Musei Vaticani. Il suo castello invece ha un destino strano. Nel 1557, una piena sposta il corso del tedere. Entorno restano solo palluti. E tu sei mai entrato nel castello di Ostia Antica.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.1,
+    "t": "A Ostia c'è la piazza di un papa che, da cardinale, costruì questo castello."
+   },
+   {
+    "da": 6.1,
+    "a": 11.1,
+    "t": "È piazza Giuliano della Rovere all'Ido,"
+   },
+   {
+    "da": 11.1,
+    "a": 14.2,
+    "t": "ma c'è il liguria nel 1443."
+   },
+   {
+    "da": 14.2,
+    "a": 17.8,
+    "t": "Mi pote di papa assisto quarto e diventa cardinale."
+   },
+   {
+    "da": 17.8,
+    "a": 22.0,
+    "t": "Nel 1483 fa costruire il castello di Ostia"
+   },
+   {
+    "da": 22.0,
+    "a": 25.8,
+    "t": "per proteggere la costa di Roma e i suoi riformi menti di Cibo."
+   },
+   {
+    "da": 25.8,
+    "a": 28.8,
+    "t": "A mi dopo, quando teme per la sua vita,"
+   },
+   {
+    "da": 28.8,
+    "a": 31.8,
+    "t": "è proprio a Ostia che cerca il fungio."
+   },
+   {
+    "da": 31.8,
+    "a": 36.8,
+    "t": "Nel 1503 diventa papa, è Giulio II."
+   },
+   {
+    "da": 36.8,
+    "a": 38.8,
+    "t": "Chiamami che Langello era faillo,"
+   },
+   {
+    "da": 38.8,
+    "a": 42.8,
+    "t": "avvia la nuova basilica di San Pietro, fonda in Musei Vaticani."
+   },
+   {
+    "da": 42.8,
+    "a": 46.8,
+    "t": "Il suo castello invece ha un destino strano."
+   },
+   {
+    "da": 46.8,
+    "a": 51.8,
+    "t": "Nel 1557, una piena sposta il corso del tedere."
+   },
+   {
+    "da": 51.8,
+    "a": 54.8,
+    "t": "Entorno restano solo palluti."
+   },
+   {
+    "da": 54.8,
+    "a": 57.8,
+    "t": "E tu sei mai entrato nel castello di Ostia Antica."
+   }
+  ],
+  "fine_voce_s": 57.8,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.300000190734863,
+    25.700000762939453,
+    5.599999904632568
+   ],
+   [
+    15.899999618530273,
+    25.899999618530273,
+    5.699999809265137
+   ],
+   [
+    20.0,
+    31.100000381469727,
+    8.100000381469727
+   ],
+   [
+    25.0,
+    33.5,
+    21.399999618530273
+   ],
+   [
+    25.0,
+    33.79999923706055,
+    23.799999237060547
+   ],
+   [
+    12.800000190734863,
+    27.299999237060547,
+    16.899999618530273
+   ],
+   [
+    11.800000190734863,
+    27.100000381469727,
+    14.699999809265137
+   ],
+   [
+    25.600000381469727,
+    25.600000381469727,
+    16.200000762939453
+   ],
+   [
+    19.600000381469727,
+    22.0,
+    17.600000381469727
+   ],
+   [
+    18.399999618530273,
+    24.600000381469727,
+    15.800000190734863
+   ],
+   [
+    21.899999618530273,
+    28.5,
+    21.600000381469727
+   ],
+   [
+    9.699999809265137,
+    10.5,
+    8.600000381469727
+   ],
+   [
+    10.600000381469727,
+    14.5,
+    8.699999809265137
+   ],
+   [
+    6.199999809265137,
+    11.399999618530273,
+    11.100000381469727
+   ],
+   [
+    15.100000381469727,
+    19.0,
+    4.599999904632568
+   ],
+   [
+    16.200000762939453,
+    26.0,
+    17.700000762939453
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "picco audio 0.7 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-ostia-2"
+}

@@ -1,0 +1,166 @@
+{
+ "durata_s": 55.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A casa al bruciato, c'è la via di una principessa rapita dai goti, che diventò la loro regina. E via galla placidia. Ma chiera. Figlia dell'imperatore teodosio nasce a costantinopoli alla fine del quarto secolo. Nel 410, i visigoti di Alarico sacceggia a Noroma e la portano via come ostaggio. Poi, in realtà, un'fola sposa. Si veste alla romana e come dono di nozze le restituisce parte del bottino di Roma. Rimasta Vidova, i goti la riconsigiano ai Romano in cambio di grano. Sposa il generale costanso, futuro imperatore, e diventa Augusta. E quando il figlio sale al trono da bambino, è lei a governare l'impero occidente. Secondo T, la sua via è all'alpezza di un'imperatrice.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.7,
+    "t": "A casa al bruciato, c'è la via di una principessa rapita dai goti, che diventò la loro regina."
+   },
+   {
+    "da": 5.7,
+    "a": 8.3,
+    "t": "E via galla placidia."
+   },
+   {
+    "da": 8.3,
+    "a": 10.3,
+    "t": "Ma chiera."
+   },
+   {
+    "da": 10.3,
+    "a": 15.5,
+    "t": "Figlia dell'imperatore teodosio nasce a costantinopoli alla fine del quarto secolo."
+   },
+   {
+    "da": 15.5,
+    "a": 22.1,
+    "t": "Nel 410, i visigoti di Alarico sacceggia a Noroma e la portano via come ostaggio."
+   },
+   {
+    "da": 22.1,
+    "a": 25.3,
+    "t": "Poi, in realtà, un'fola sposa."
+   },
+   {
+    "da": 25.9,
+    "a": 30.8,
+    "t": "Si veste alla romana e come dono di nozze le restituisce parte del bottino di Roma."
+   },
+   {
+    "da": 30.8,
+    "a": 36.2,
+    "t": "Rimasta Vidova, i goti la riconsigiano ai Romano in cambio di grano."
+   },
+   {
+    "da": 36.2,
+    "a": 41.3,
+    "t": "Sposa il generale costanso, futuro imperatore, e diventa Augusta."
+   },
+   {
+    "da": 41.3,
+    "a": 46.6,
+    "t": "E quando il figlio sale al trono da bambino, è lei a governare l'impero occidente."
+   },
+   {
+    "da": 46.6,
+    "a": 52.1,
+    "t": "Secondo T, la sua via è all'alpezza di un'imperatrice."
+   }
+  ],
+  "fine_voce_s": 52.1,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    33.900001525878906,
+    40.5,
+    13.399999618530273
+   ],
+   [
+    35.5,
+    41.400001525878906,
+    13.199999809265137
+   ],
+   [
+    20.600000381469727,
+    23.399999618530273,
+    12.800000190734863
+   ],
+   [
+    24.799999237060547,
+    27.700000762939453,
+    18.799999237060547
+   ],
+   [
+    25.600000381469727,
+    35.099998474121094,
+    21.0
+   ],
+   [
+    16.200000762939453,
+    26.600000381469727,
+    23.100000381469727
+   ],
+   [
+    17.299999237060547,
+    30.0,
+    21.899999618530273
+   ],
+   [
+    22.0,
+    27.299999237060547,
+    18.200000762939453
+   ],
+   [
+    25.5,
+    31.100000381469727,
+    20.799999237060547
+   ],
+   [
+    21.0,
+    24.100000381469727,
+    16.600000381469727
+   ],
+   [
+    21.200000762939453,
+    26.5,
+    21.0
+   ],
+   [
+    25.0,
+    28.200000762939453,
+    21.799999237060547
+   ],
+   [
+    21.899999618530273,
+    29.399999618530273,
+    20.0
+   ],
+   [
+    22.5,
+    31.600000381469727,
+    17.299999237060547
+   ],
+   [
+    16.100000381469727,
+    26.799999237060547,
+    4.900000095367432
+   ],
+   [
+    15.699999809265137,
+    28.0,
+    17.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-pietralata-1"
+}

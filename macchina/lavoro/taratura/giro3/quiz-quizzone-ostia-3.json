@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con la nascita di Ostia moderna e con viale Paolo Orlando è forte e centrale per il territorio.",
+   "La domanda sulle tre opzioni del nome del comitato è un po' debole e sa di nozionismo mnemonico più che di vera intuizione locale.",
+   "Il raddoppio finale ('dove aveva cominciato a lavorare?') sposta il quiz fuori dal territorio su pura biografia dell'ingegnere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere il raddoppio più legato a Ostia (ad esempio chiedendo quale infrastruttura fondamentale promosse oltre al piano regolatore, come la ferrovia Roma-Lido)",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Arricchire la spiegazione post-risposta spiegando in una frase cosa prevedeva la sua visione per Ostia Lido rispetto a oggi",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1224,
+   "token_out": 286,
+   "usd": 0.00199,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Rendere le opzioni meno ovvie",
+  "p": "Paolo Orlando e «Pro Roma Marittima»: la risposta si indovina dalle opzioni",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-ostia-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La prima domanda viene letta solo a partire da 16s (ritardo grave rispetto ai 12s previsti).",
+   "Metà dello schermo resta vuota per gran parte del reel (terzo basso vuoto nel 50% del tempo).",
+   "Conto del voto: partenza 8, -1 per domanda oltre i 12s, -1 per terzo basso vuoto a lungo, +0.5 per l'ottima grafica a tema TV d'epoca."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:15 tagliare o velocizzare la sigla e il giro della ruota per far comparire e leggere la domanda entro i 12 secondi iniziali.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:16-00:35 e nella risposta a 00:38 ingrandire o riposizionare i cartelli e le immagini d'epoca per non lasciare vuoto il terzo inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6253,
+   "token_out": 327,
+   "usd": 0.00592,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

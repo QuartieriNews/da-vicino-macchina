@@ -1,0 +1,101 @@
+{
+ "slug": "prati_5",
+ "durata": 64.72,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 6.42,
+   "durata": 6.42,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 6.42,
+   "a": 9.44,
+   "durata": 3.02,
+   "immagine": "prati_5.png"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 9.44,
+   "a": 14.62,
+   "durata": 5.18,
+   "immagine": "chi-era-prati-federico-cesi.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 14.62,
+   "a": 17.64,
+   "durata": 3.02,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 17.64,
+   "a": 21.04,
+   "durata": 3.4,
+   "immagine": "chi-era-prati-ponte-palazzo-cesi-gaddi-memoria-di-federico-cesi-1150661.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 21.04,
+   "a": 27.6,
+   "durata": 6.56,
+   "immagine": "chi-era-prati-lynceographum-title-page.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 27.6,
+   "a": 34.44,
+   "durata": 6.84,
+   "immagine": "chi-era-prati-astronomy-galileo-with-his-telescope-in-the-piazza-san-marc-wellcome-v0024831.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 34.44,
+   "a": 36.32,
+   "durata": 1.88,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 36.32,
+   "a": 43.88,
+   "durata": 7.56,
+   "immagine": "chi-era-prati-galilei-telescopes-museo-galileo-florence-inv-242-2428-224088.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 43.88,
+   "a": 47.56,
+   "durata": 3.68,
+   "immagine": ""
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 47.56,
+   "a": 52.36,
+   "durata": 4.8,
+   "immagine": "chi-era-prati-decorations-on-lincean-academy-villa-farnesiana.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 52.36,
+   "a": 56.98,
+   "durata": 4.62,
+   "immagine": "chi-era-prati-accademia-lincei-lungotevere.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 56.98,
+   "a": 62.52,
+   "durata": 5.54,
+   "immagine": ""
+  }
+ ],
+ "problemi": [
+  "cartello di solo testo di 3.68 s (massimo 3)"
+ ]
+}

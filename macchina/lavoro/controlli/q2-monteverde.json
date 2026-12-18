@@ -1,0 +1,103 @@
+{
+ "durata_s": 58.5,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": 0.5,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Monteverde 1904, lo sentite ogni giorno ma lo sapete? ed ecco a voi il quizzone di Monteverde gira la ruota tema di oggi storia dal 1904 ogni giorno a mezzo giorno dal Gianicolo spara un cannone ma chi aveva voluto la cannonata? Garivaldi? Papa Pio Nono? Vittorio Emanuele II 5 secondi Papa Pio Nono 1847 serviva a dare l'ura giusta alle campani di Roma così suonavano tutte insieme raddotti dal 1847 al 1903 da dove sparava il cannone? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Monteverde 1904, lo sentite ogni giorno ma lo sapete?"
+   },
+   {
+    "da": 7.0,
+    "a": 11.0,
+    "t": "ed ecco a voi il quizzone di Monteverde"
+   },
+   {
+    "da": 11.0,
+    "a": 13.0,
+    "t": "gira la ruota"
+   },
+   {
+    "da": 14.0,
+    "a": 16.0,
+    "t": "tema di oggi storia"
+   },
+   {
+    "da": 16.0,
+    "a": 23.0,
+    "t": "dal 1904 ogni giorno a mezzo giorno dal Gianicolo spara un cannone"
+   },
+   {
+    "da": 23.0,
+    "a": 25.0,
+    "t": "ma chi aveva voluto la cannonata?"
+   },
+   {
+    "da": 25.0,
+    "a": 26.0,
+    "t": "Garivaldi?"
+   },
+   {
+    "da": 26.0,
+    "a": 28.0,
+    "t": "Papa Pio Nono?"
+   },
+   {
+    "da": 28.0,
+    "a": 30.0,
+    "t": "Vittorio Emanuele II"
+   },
+   {
+    "da": 30.0,
+    "a": 31.0,
+    "t": "5 secondi"
+   },
+   {
+    "da": 31.0,
+    "a": 38.0,
+    "t": "Papa Pio Nono"
+   },
+   {
+    "da": 38.0,
+    "a": 40.0,
+    "t": "1847"
+   },
+   {
+    "da": 40.0,
+    "a": 44.0,
+    "t": "serviva a dare l'ura giusta alle campani di Roma"
+   },
+   {
+    "da": 44.0,
+    "a": 46.0,
+    "t": "così suonavano tutte insieme"
+   },
+   {
+    "da": 46.0,
+    "a": 52.0,
+    "t": "raddotti dal 1847 al 1903 da dove sparava il cannone?"
+   },
+   {
+    "da": 52.0,
+    "a": 54.0,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 54.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 5.1,
+ "avvisi": [
+  "picco audio 0.5 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.5 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

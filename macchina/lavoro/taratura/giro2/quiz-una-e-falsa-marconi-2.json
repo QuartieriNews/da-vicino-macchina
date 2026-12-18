@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "I tre fatti si riducono a una semplice lezione sull'origine dei nomi delle vie (odonomastica), senza vero racconto di quartiere o aneddoto locale vivo.",
+   "La bugia («via Quirino Majorana ricorda Ettore») è debole ed è una pignoleria anagrafica che basta leggere la targa stradale per scoprire.",
+   "Il legame con il quartiere è solo nominale: Cristofori, Dante ed Ettore Majorana non hanno nulla a che fare con la storia vissuta della zona Marconi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la semplice spiegazione dei nomi delle strade con aneddoti su luoghi, edifici o storie realmente accadute nel quartiere (es. gli stabilimenti industriali, il ponte, il borghetto).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Se si usa l'odonomastica, creare una bugia più ingannevole e curiosa, non una banale confusione sul nome di battesimo scritto chiaro sui cartelli («Quirino»).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1067,
+   "token_out": 324,
+   "usd": 0.00202,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno mezzo punto per la schermata finale con la tabella rimasta ferma per quasi 11 secondi (da 37.2 a 48 s) durante la spiegazione.",
+   "Formato chiaro, scritte leggibili, aggancio immediato nei primi 2 secondi e ottima chiamata all'azione finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 37 s la schermata con le tre risposte resta ferma per quasi 11 secondi: mostrare a tutto schermo una foto o un ritratto di Quirino Majorana mentre la voce ne racconta le scoperte.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6060,
+   "token_out": 220,
+   "usd": 0.00537,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Viale Majorana non è Ettore: trappola riuscita, vie di tutti i giorni",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-marconi-2",
+ "avvisi_codice": [
+  "immagine ferma 10.8 s da 37.2 s"
+ ]
+}

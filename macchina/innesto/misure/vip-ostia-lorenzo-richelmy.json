@@ -1,0 +1,153 @@
+{
+ "durata_s": 54.46,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.9,
+ "picco_dbfs": -3.0,
+ "fermi_oltre_8s": [],
+ "tagli": 1,
+ "voce": {
+  "testo": "Oste alido, l'iceoclassico Giovanni Paolo II. Qui si diploma un ragazzo nato alla spezia nel 1990, figlio di attori di teatro, Lorenzo Rikelmi, sale sul palco 8 anni. Nel 2002 è il figlio di Rocco Papaleo ed è l'Ena Sofia Rici nel tranzo della dominica di Vanzina. Nel 2007 diventa Cesare Schifani nella serie i liceali ed è subito popolare, ma nel 2009 si ferma, su consiglio di Giorgio Tirabassi e Claudia Pandolfi ed entra al centro sperimentale di cinematografia. È l'attore più giovane e mai ammesso. Nel 2014 è il figlio di Carlo Verdone in sottona buona stella e il protagonista di Marco Polo su Netflix. Poi i fratelli italiani servillo muchino da Ostia alla via della città.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.3,
+    "t": "Oste alido, l'iceoclassico Giovanni Paolo II. Qui si diploma un ragazzo nato alla"
+   },
+   {
+    "da": 6.3,
+    "a": 13.7,
+    "t": "spezia nel 1990, figlio di attori di teatro, Lorenzo Rikelmi, sale sul palco 8 anni."
+   },
+   {
+    "da": 13.7,
+    "a": 19.0,
+    "t": "Nel 2002 è il figlio di Rocco Papaleo ed è l'Ena Sofia Rici nel tranzo della dominica di"
+   },
+   {
+    "da": 19.0,
+    "a": 25.6,
+    "t": "Vanzina. Nel 2007 diventa Cesare Schifani nella serie i liceali ed è subito popolare,"
+   },
+   {
+    "da": 25.6,
+    "a": 31.9,
+    "t": "ma nel 2009 si ferma, su consiglio di Giorgio Tirabassi e Claudia Pandolfi ed entra al centro"
+   },
+   {
+    "da": 31.9,
+    "a": 38.6,
+    "t": "sperimentale di cinematografia. È l'attore più giovane e mai ammesso. Nel 2014 è il figlio di"
+   },
+   {
+    "da": 38.6,
+    "a": 45.1,
+    "t": "Carlo Verdone in sottona buona stella e il protagonista di Marco Polo su Netflix. Poi i fratelli"
+   },
+   {
+    "da": 45.1,
+    "a": 49.9,
+    "t": "italiani servillo muchino da Ostia alla via della città."
+   }
+  ],
+  "fine_voce_s": 49.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 1.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    4.5,
+    8.899999618530273,
+    22.899999618530273
+   ],
+   [
+    5.400000095367432,
+    13.800000190734863,
+    7.800000190734863
+   ],
+   [
+    5.400000095367432,
+    13.800000190734863,
+    11.100000381469727
+   ],
+   [
+    23.399999618530273,
+    22.700000762939453,
+    9.399999618530273
+   ],
+   [
+    5.400000095367432,
+    8.399999618530273,
+    8.199999809265137
+   ],
+   [
+    5.599999904632568,
+    19.0,
+    5.800000190734863
+   ],
+   [
+    5.5,
+    20.200000762939453,
+    8.600000381469727
+   ],
+   [
+    5.5,
+    27.100000381469727,
+    6.0
+   ],
+   [
+    5.599999904632568,
+    14.199999809265137,
+    10.600000381469727
+   ],
+   [
+    5.400000095367432,
+    24.200000762939453,
+    10.300000190734863
+   ],
+   [
+    5.5,
+    34.0,
+    10.600000381469727
+   ],
+   [
+    51.20000076293945,
+    63.599998474121094,
+    53.29999923706055
+   ],
+   [
+    51.900001525878906,
+    62.0,
+    53.900001525878906
+   ],
+   [
+    5.5,
+    15.300000190734863,
+    7.300000190734863
+   ],
+   [
+    4.699999809265137,
+    5.5,
+    7.900000095367432
+   ],
+   [
+    8.800000190734863,
+    21.299999237060547,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-ostia-lorenzo-richelmy"
+}

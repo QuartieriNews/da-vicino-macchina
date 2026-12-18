@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "È il classico quiz scolastico mascherato: il legame con Primavalle è solo il nome della targa stradale.",
+   "Viola la regola fondamentale: non chiede nulla sul quartiere o su un'esperienza locale, ma pura cultura generale/storia della letteratura.",
+   "Non c'è alcuna ricompensa per chi vive a Primavalle: il fatto storico accade secoli prima dell'esistenza del quartiere e lontano da Roma."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Bocciare l'argomento e rifare completamente il quiz puntando su un luogo, una storia o una particolarità reale di Primavalle (es. le case popolari del '39, il Forte Braschi, il Parco del Pineto o Santa Maria della Pietà).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1214,
+   "token_out": 252,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 3.5,
+  "g": "Banale",
+  "m": "Sostituire (per esempio con le terme romane di via Bembo)",
+  "p": "Le «Prose della volgar lingua»: interrogazione di italiano",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-primavalle-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: la domanda arriva troppo tardi, al secondo 17 (oltre il limite di 12 secondi).",
+   "Togli 1 punto: il terzo basso dello schermo risulta vuoto per il 50% del video, lasciando troppo spazio nero o spoglio.",
+   "Formato coerente con la rubrica, ritmo scandito bene e presenza corretta dell'immagine della risposta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 07-16 s accorciare la sigla del Quizzone e l'animazione della ruota per far comparire la domanda entro 12 secondi dall'inizio",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 17-36 s e 37-46 s riposizionare o ingrandire i box di domanda, risposte e ritratto per occupare meglio la parte inferiore dello schermo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6243,
+   "token_out": 305,
+   "usd": 0.00583,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

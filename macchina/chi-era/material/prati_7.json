@@ -1,0 +1,259 @@
+{
+ "slug": "prati_7",
+ "account": "Prati",
+ "color": "#8E3B46",
+ "mun": "I",
+ "street": {
+  "kind": "Viale",
+  "name": "delle Milizie"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "Nel quartiere Prati c'è un viale dove i butteri romani sfidarono i cowboy di Buffalo Bill. È viale delle Milizie. Ma che cosa ricorda questo nome? Prima delle case, qui c'era la Piazza d'Armi, il campo dove si esercitavano i soldati. Il nuovo Stato italiano ci costruì una lunga fila di caserme, e il viale corre sul bordo di quel campo, dove oggi c'è piazza Mazzini. Proprio lì, l'8 marzo 1890, i butteri del duca di Sermoneta si misurarono con i cowboy del Far West. Pioveva a dirotto, e a guardare c'erano almeno ventimila persone. Augusto Imperiali, detto Augustarello, montò uno stallone difficile e lo guidò con una mano sola. Chi abbia vinto davvero, ancora oggi, si racconta in modi diversi. E tu, lo sapevi che a piazza Mazzini i butteri sfidarono Buffalo Bill?",
+ "voice": "/home/claude/davicino/work/prati_7/voice.wav",
+ "words": "/home/claude/davicino/work/prati_7/words.json",
+ "music": "/home/claude/davicino/music/otto_2.mp3",
+ "image_credits": "Immagini: autore ignoto (CC0); Carlomorino (Public domain); lienyuan lee (CC BY 3.0); Chabe01 (CC BY-SA 4.0); Albarubescens (CC BY-SA 4.0); autore ignoto (Public domain); Giovanni Fattori (Public domain); Moffett, Chicago (Public domain); mappa © OpenStreetMap.",
+ "sfx": [],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Chi",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "file": "/home/claude/davicino/data/img/e2137ac769.jpg",
+  "zoom": [
+   1.0,
+   1.08
+  ],
+  "dark": 0.35,
+  "zone": "Quartiere Prati",
+  "text": [
+   "I butteri contro",
+   "i cowboy di Buffalo Bill"
+  ],
+  "credit": "autore ignoto · pubblico dominio"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Piazza d'Armi e caserme, significato del nome: A. Pasqualini, Personaggi di Roma antica nelle strade di Roma moderna (Università di Tor Vergata). Piazza d'Armi e Buffalo Bill nel 1890: Turismo Roma, Giardini di piazza Mazzini. Sfida dell'8 marzo 1890, pioggia, ventimila persone, Augusto Imperiali detto Augustarello: AGI, «Quella volta che Augustarello domò Buffalo Bill» (6 marzo 2024). Scheda «Soggetti da vicino» prati--chi-era--viale-delle-milizie (verifica: confermato, 29/11).",
+ "opening": {
+  "file": "/home/claude/davicino/data/img/e2137ac769.jpg",
+  "zoom": [
+   1.0,
+   1.08
+  ],
+  "dark": 0.35,
+  "zone": "Quartiere Prati",
+  "text": [
+   "I butteri contro",
+   "i cowboy di Buffalo Bill"
+  ],
+  "credit": "autore ignoto · pubblico dominio"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/prati_7.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Prima",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/f9f82e0840.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Piazza Mazzini: qui c'era la Piazza d'Armi",
+    "cue": [
+     "campo",
+     1
+    ]
+   },
+   "credit": "Carlomorino · pubblico dominio"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "nuovo",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/4d55547df0.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "Viale delle Milizie, oggi",
+    "cue": [
+     "lunga",
+     1
+    ]
+   },
+   "credit": "Foto lienyuan lee · CC BY 3.0"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "dove",
+    3
+   ],
+   "file": "/home/claude/davicino/data/img/c3dc86ca63.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "La fontana di piazza Mazzini",
+    "cue": [
+     "piazza",
+     2
+    ]
+   },
+   "credit": "Foto Chabe01 · CC BY-SA 4.0"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "l'8",
+    1
+   ],
+   "big": "8 MARZO 1890",
+   "small": [
+    "la sfida",
+    "con il Far West"
+   ],
+   "lead": -0.1
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "i",
+    4
+   ],
+   "file": "/home/claude/davicino/data/img/e8d57e5274.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Butteri in sfilata, oggi",
+    "cue": [
+     "duca",
+     1
+    ]
+   },
+   "credit": "Foto Albarubescens · CC BY-SA 4.0"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "con",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/6ee73251a6.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "I cowboy del Wild West Show, verso il 1887",
+    "cue": [
+     "cowboy",
+     2
+    ]
+   },
+   "credit": "pubblico dominio"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "almeno",
+    1
+   ],
+   "big": "20.000",
+   "small": [
+    "persone",
+    "sotto la pioggia"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Augusto",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/d434489dc3.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Butteri al lavoro, dipinto di Giovanni Fattori (1893)",
+    "cue": [
+     "montò",
+     1
+    ]
+   },
+   "credit": "Giovanni Fattori · pubblico dominio"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Chi",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/0c74670cf7.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Buffalo Bill",
+    "sub": "William F. Cody, 1846-1917",
+    "cue": [
+     "vinto",
+     1
+    ]
+   },
+   "credit": "Moffett, Chicago · pubblico dominio"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   5
+  ],
+  "question": [
+   "Sapevi che a piazza Mazzini",
+   "i butteri sfidarono Buffalo Bill?"
+  ],
+  "q_cue": [
+   "E",
+   5
+  ],
+  "file": "/home/claude/davicino/data/maps/prati_7.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

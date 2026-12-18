@@ -1,0 +1,146 @@
+{
+ "durata_s": 41.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Laurentino Trento, Laura a 6 anni e a Abba da Romanord, dalle parti di Corso Francia. Un giorno i suoi genitori decidono, si cambia casa. I figli di Gono devono stare a contatto con la vita vera e vanno a vivere all'Aurentino. Laura leggetanto e usa i congiuntivi. Tre bambini nuovi provo a mimitizzarsi, bolle sullo essere accettata, ma una maschera, quanto poturare. Questa storia è in un libro. Un giorno ti dirò tutto, di Laura a Bufoni e tu, all'Aurentino, ti ricordi il giorno in cui sei arrivato.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.3,
+    "t": "Laurentino Trento, Laura a 6 anni e a Abba da Romanord, dalle parti di Corso Francia."
+   },
+   {
+    "da": 7.3,
+    "a": 14.1,
+    "t": "Un giorno i suoi genitori decidono, si cambia casa. I figli di Gono devono stare a contatto"
+   },
+   {
+    "da": 14.1,
+    "a": 18.1,
+    "t": "con la vita vera e vanno a vivere all'Aurentino."
+   },
+   {
+    "da": 18.1,
+    "a": 24.5,
+    "t": "Laura leggetanto e usa i congiuntivi. Tre bambini nuovi provo a mimitizzarsi,"
+   },
+   {
+    "da": 24.5,
+    "a": 29.5,
+    "t": "bolle sullo essere accettata, ma una maschera, quanto poturare."
+   },
+   {
+    "da": 29.5,
+    "a": 37.5,
+    "t": "Questa storia è in un libro. Un giorno ti dirò tutto, di Laura a Bufoni e tu, all'Aurentino,"
+   },
+   {
+    "da": 37.5,
+    "a": 40.5,
+    "t": "ti ricordi il giorno in cui sei arrivato."
+   }
+  ],
+  "fine_voce_s": 40.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 0.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.700000762939453,
+    24.0,
+    10.300000190734863
+   ],
+   [
+    21.700000762939453,
+    26.100000381469727,
+    11.0
+   ],
+   [
+    14.800000190734863,
+    37.29999923706055,
+    6.199999809265137
+   ],
+   [
+    7.199999809265137,
+    23.100000381469727,
+    5.300000190734863
+   ],
+   [
+    7.5,
+    15.899999618530273,
+    5.5
+   ],
+   [
+    6.099999904632568,
+    24.399999618530273,
+    4.5
+   ],
+   [
+    26.399999618530273,
+    57.5,
+    26.100000381469727
+   ],
+   [
+    21.899999618530273,
+    31.100000381469727,
+    12.600000381469727
+   ],
+   [
+    26.799999237060547,
+    51.20000076293945,
+    38.29999923706055
+   ],
+   [
+    27.200000762939453,
+    49.5,
+    38.400001525878906
+   ],
+   [
+    28.0,
+    49.400001525878906,
+    38.79999923706055
+   ],
+   [
+    21.899999618530273,
+    23.5,
+    9.600000381469727
+   ],
+   [
+    22.600000381469727,
+    24.299999237060547,
+    9.5
+   ],
+   [
+    22.200000762939453,
+    25.200000762939453,
+    9.0
+   ],
+   [
+    19.0,
+    28.399999618530273,
+    12.399999618530273
+   ],
+   [
+    19.0,
+    28.5,
+    12.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-torrino-03-un-giorno-ti-diro-tutto"
+}

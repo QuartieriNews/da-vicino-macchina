@@ -1,0 +1,76 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La bugia della lupa a Gabii è un po' troppo facile da smascherare per chiunque conosca anche vagamente la leggenda di Roma (il Tevere e il Lupercale sono noti a tutti)",
+   "Il legame con Torre Angela è debole: Gabii e Borghesiana sono zone confinanti ma distinte, e Cambellotti è associato soprattutto a Tor Bella Monaca",
+   "La spiegazione finale su Romolo e Remo che studiano a Gabii è ottima e riscatta il pezzo con un fatto storico-mitologico davvero curioso"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la bugia su Gabii più sottile o radicarla meglio su Torre Angela (es. dire che Romolo e Remo nacquero a Gabii invece di citare la lupa, che fa pensare subito al Tevere)",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Correggere i refusi evidenti nel testo registrato ('Pevere' in Tevere, 'Fuggi' in Fiuggi)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 971,
+   "token_out": 328,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere; animare il finale",
+  "p": "Cambellotti, la lupa a Gabii, la Borghesiana",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-torre-angela-3",
+ "avvisi_codice": [
+  "picco audio -0.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s",
+  "immagine ferma 8.0 s da 39.1 s: aggiungere movimento o un cambio"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Molto spazio vuoto nella metà inferiore dello schermo per quasi tutto il video.",
+   "La schermata dei verdetti resta ferma per ben 8 secondi durante la spiegazione.",
+   "Coda finale silenziosa di 4 secondi, troppo lunga."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionarle al centro per riempire la metà bassa vuota",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 39 s mostrare un'immagine a schermo pieno su Gabii o cambiare inquadratura invece di tenere la tabella ferma 8 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Tagliare la schermata finale dopo 56 s: la coda muta dura 4 secondi",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "_uso": {
+   "token_in": 6142,
+   "token_out": 275,
+   "usd": 0.00564,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

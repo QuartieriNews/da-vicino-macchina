@@ -1,0 +1,275 @@
+{
+ "slug": "ostia_7",
+ "account": "Ostia",
+ "color": "#1F6E9C",
+ "mun": "X",
+ "street": {
+  "kind": "Piazza",
+  "name": "Cesario Console"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "A Ostia c'è una piazza dedicata all'uomo che guidò le navi contro i Saraceni. È piazza Cesario Console. Ma chi era? Nell'estate dell'849 una flotta saracena si preparava a sbarcare a Ostia, per poi assalire Roma. In soccorso arrivarono le navi di Napoli, Amalfi, Gaeta e Sorrento, guidate dal console di Napoli, Cesario. A Ostia le benedisse papa Leone quarto, e il giorno dopo attaccarono. La battaglia restò incerta finché, racconta la cronaca dell'epoca, una tempesta improvvisa disperse le navi saracene. I prigionieri furono portati a Roma e messi a costruire le mura intorno a San Pietro. Quasi sette secoli dopo, la bottega di Raffaello dipinse la battaglia in Vaticano. E tu, lo sapevi che il mare di Ostia ha visto una battaglia decisa da una tempesta?",
+ "voice": "/home/claude/davicino/work/ostia_7/voice.wav",
+ "words": "/home/claude/davicino/work/ostia_7/words.json",
+ "music": "/home/claude/davicino/music/medievale_b.mp3",
+ "image_credits": "Immagini: Raphael (Public domain); Utente1989 (CC BY-SA 4.0); Oleografia Panigati e Meneghini Milano (CC0); autore ignoto (Public domain); mappa © OpenStreetMap.",
+ "sfx": [],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "file": "/home/claude/davicino/data/img/932d58f711.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Ostia",
+  "text": [
+   "La battaglia di Ostia",
+   "decisa da una tempesta"
+  ],
+  "credit": "Raphael · pubblico dominio"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Battaglia di Ostia dell'849, flotta di Napoli, Amalfi, Gaeta e Sorrento guidata dal console Cesario, benedizione di papa Leone IV, tempesta (cronaca del Liber Pontificalis), prigionieri alle mura leonine, affresco della bottega di Raffaello (1514-1515): Wikipedia, Battaglia di Ostia (849); Musei Vaticani, Stanza dell'Incendio di Borgo. Scheda «Soggetti da vicino» ostia--chi-era--piazza-cesario-console (verifica: confermato).",
+ "opening": {
+  "file": "/home/claude/davicino/data/img/932d58f711.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Ostia",
+  "text": [
+   "La battaglia di Ostia",
+   "decisa da una tempesta"
+  ],
+  "credit": "Raphael · pubblico dominio"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/ostia_7.png",
+   "zone": "Ostia · Municipio X",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Nell'estate",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/537c93bfdb.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il mare di Ostia",
+    "cue": [
+     "dell'849",
+     1
+    ]
+   },
+   "credit": "Foto Utente1989 · CC BY-SA 4.0"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "una",
+    2
+   ],
+   "file": "/home/claude/davicino/data/img/7f6d0586a9.jpg",
+   "zoom": [
+    1.3,
+    1.45
+   ],
+   "from": [
+    0.25,
+    0.6
+   ],
+   "to": [
+    0.3,
+    0.55
+   ],
+   "chip": {
+    "text": "Le navi saracene, nell'affresco della bottega di Raffaello",
+    "cue": [
+     "sbarcare",
+     1
+    ]
+   },
+   "credit": "Raphael · pubblico dominio"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "In",
+    1
+   ],
+   "big": "849",
+   "small": [
+    "le navi di Napoli,",
+    "Amalfi, Gaeta e Sorrento"
+   ],
+   "lead": -0.15
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Gaeta",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/7f6d0586a9.jpg",
+   "zoom": [
+    1.25,
+    1.4
+   ],
+   "from": [
+    0.7,
+    0.5
+   ],
+   "to": [
+    0.65,
+    0.55
+   ],
+   "chip": {
+    "text": "Le navi in soccorso, guidate da Cesario",
+    "cue": [
+     "console",
+     2
+    ]
+   },
+   "credit": "Raphael · pubblico dominio"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "A",
+    4
+   ],
+   "file": "/home/claude/davicino/data/img/2513ebfb0b.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Leone IV",
+    "sub": "papa dall'847 all'855",
+    "cue": [
+     "papa",
+     1
+    ]
+   },
+   "credit": "Oleografia Panigati e Meneghini Milano · pubblico dominio"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "La",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/932d58f711.jpg",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "credit": "Raphael · pubblico dominio"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "una",
+    3
+   ],
+   "file": "/home/claude/davicino/data/img/537c93bfdb.jpg",
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "chip": {
+    "text": "Una tempesta improvvisa",
+    "cue": [
+     "disperse",
+     1
+    ]
+   },
+   "credit": "Foto Utente1989 · CC BY-SA 4.0"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "I",
+    2
+   ],
+   "file": "/home/claude/davicino/data/img/828b90b1ad.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Leone IV e il cantiere delle nuove mura",
+    "cue": [
+     "intorno",
+     1
+    ]
+   },
+   "credit": "autore ignoto · pubblico dominio"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Quasi",
+    1
+   ],
+   "file": "/home/claude/davicino/data/img/7f6d0586a9.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Musei Vaticani, Stanza dell'Incendio di Borgo",
+    "cue": [
+     "dipinse",
+     1
+    ]
+   },
+   "credit": "Raphael · pubblico dominio"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   5
+  ],
+  "question": [
+   "Sapevi che a Ostia una tempesta",
+   "decise una battaglia?"
+  ],
+  "q_cue": [
+   "E",
+   5
+  ],
+  "file": "/home/claude/davicino/data/maps/ostia_7.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

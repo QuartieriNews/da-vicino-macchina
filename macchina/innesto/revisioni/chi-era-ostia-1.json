@@ -1,0 +1,74 @@
+{
+ "id": "chi-era-ostia-1",
+ "rubrica": "chi-era",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-10-ostia/Chi era - Ostia 1 - Piazza Anco Marzio.mp4",
+ "titolo": "Ostia 1 - Piazza Anco Marzio",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "È un elenco nozionistico da sussidiario, manca un aneddoto o una sorpresa vera.",
+   "Il legame con Ostia (la fondazione tradizionale) è notissimo a chiunque ci viva e non c'è una ricompensa informativa.",
+   "Manca completamente la domanda finale sul luogo per stimolare i commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la lista di opere pubbliche con un episodio sorprendente o un dettaglio curioso legato alle saline o alla leggenda della fondazione di Ostia.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere alla fine una domanda aperta su Piazza Anco Marzio che stimoli i residenti a commentare.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1006,
+   "token_out": 260,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: manca la mappa OSM con la via/piazza evidenziata in oro dopo la targa (-1 grave).",
+   "La chiusura a 44-48 s non include una domanda al pubblico e un invito a rispondere (-0.5 lieve).",
+   "Mappa schematica del Tevere molto chiara e funzionale (+0.5 idea visiva)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 02 s inserire la consueta mappa OpenStreetMap con piazza Anco Marzio evidenziata in oro al posto del passaggio diretto al ritratto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 44 s sostituire la frase di chiusura con una domanda rivolta a chi guarda (es. 'Ci vieni spesso a prendere un gelato?'), sia detta dalla voce che scritta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5713,
+   "token_out": 293,
+   "usd": 0.00538,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:03"
+}

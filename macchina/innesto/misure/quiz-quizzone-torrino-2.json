@@ -1,0 +1,148 @@
+{
+ "durata_s": 58.09,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Torrino 1931, una domanda per chi passa da Piazza Marcoli. Ed ecco a voi il cui zone di Torrino gira la ruota, tema di oggi primati. 12 ottobre 1931, dalla stazione radio di Roma guglielmo Marcoli accende le luci di un monumento dall'altra parte del mondo. Qual è? La statua della libertà? Il Cristo di Rio o la Torriffel? In queste condi? Cristo di Rio? Il segnale parti da Roma, passò da Pisa e arrivo in Brasile. E a Rio si accesero le luci della statua. Radopi, lo belisco per Marcoli, all'euro, fu cominciato nel 1939. Quando fu inaugurato? Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Torrino 1931, una domanda per chi passa da Piazza Marcoli."
+   },
+   {
+    "da": 5.2,
+    "a": 14.7,
+    "t": "Ed ecco a voi il cui zone di Torrino gira la ruota, tema di oggi primati."
+   },
+   {
+    "da": 14.7,
+    "a": 22.5,
+    "t": "12 ottobre 1931, dalla stazione radio di Roma guglielmo Marcoli accende le luci di un monumento"
+   },
+   {
+    "da": 22.5,
+    "a": 29.5,
+    "t": "dall'altra parte del mondo. Qual è? La statua della libertà? Il Cristo di Rio o la Torriffel?"
+   },
+   {
+    "da": 29.5,
+    "a": 40.9,
+    "t": "In queste condi? Cristo di Rio? Il segnale parti da Roma, passò da Pisa e arrivo in Brasile."
+   },
+   {
+    "da": 40.9,
+    "a": 47.9,
+    "t": "E a Rio si accesero le luci della statua. Radopi, lo belisco per Marcoli, all'euro,"
+   },
+   {
+    "da": 47.9,
+    "a": 52.9,
+    "t": "fu cominciato nel 1939. Quando fu inaugurato? Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 52.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 5.2,
+ "tagli_al_minuto": 7.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.100000381469727,
+    19.200000762939453,
+    6.599999904632568
+   ],
+   [
+    19.600000381469727,
+    28.0,
+    7.0
+   ],
+   [
+    10.300000190734863,
+    27.899999618530273,
+    3.0999999046325684
+   ],
+   [
+    10.699999809265137,
+    20.200000762939453,
+    9.0
+   ],
+   [
+    32.20000076293945,
+    8.0,
+    0.800000011920929
+   ],
+   [
+    33.0,
+    8.300000190734863,
+    1.0
+   ],
+   [
+    32.5,
+    8.0,
+    0.6000000238418579
+   ],
+   [
+    32.29999923706055,
+    21.700000762939453,
+    0.5
+   ],
+   [
+    32.29999923706055,
+    27.899999618530273,
+    7.099999904632568
+   ],
+   [
+    32.29999923706055,
+    27.600000381469727,
+    3.700000047683716
+   ],
+   [
+    16.5,
+    31.5,
+    3.9000000953674316
+   ],
+   [
+    16.600000381469727,
+    31.5,
+    6.800000190734863
+   ],
+   [
+    20.0,
+    6.699999809265137,
+    3.200000047683716
+   ],
+   [
+    19.700000762939453,
+    37.5,
+    3.0999999046325684
+   ],
+   [
+    19.600000381469727,
+    40.5,
+    14.199999809265137
+   ],
+   [
+    11.5,
+    16.399999618530273,
+    9.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "coda di 5.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Torrino 1931, una domanda per chi passa da Piazza Marcoli. Ed ecco a voi il cui …»): va detto «quartiere Torrino»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-torrino-2"
+}

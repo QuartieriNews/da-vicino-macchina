@@ -1,0 +1,62 @@
+{
+ "id": "dipinto-qui-torrino-palazzo-dello-sport-munch",
+ "rubrica": "dipinto-qui",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-torrino-palazzo-dello-sport-munch.mp4",
+ "titolo": "dipinto qui torrino palazzo dello sport munch",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Palazzo dello Sport (EUR) rientra nell'area coperta ed è immediatamente riconoscibile",
+   "L'accostamento tra le linee razionaliste/cupola di Nervi e lo stile tormentato di Munch è ardito ma interessante",
+   "Manca qualsiasi tipo di testo, voce o spiegazione che arricchisca l'esperienza di chi guarda oltre al semplice gioco visivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un breve testo a schermo o voce con il cartellino finale corretto (soggetto, anno e stile dell'autore) e una curiosità sull'architettura del Palasport per premiare chi indovina",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 847,
+   "token_out": 236,
+   "usd": 0.00152,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Regola dei nomi violata: nella prima scritta in alto a 00:00 c'è scritto solo «Torrino» anziché «quartiere Torrino» (-1 punto grave).",
+   "Struttura, animazione del dipinto, rivelazione da museo e confronto finale ben eseguiti e coerenti con la rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella prima etichetta in alto correggere «TORRINO» in «QUARTIERE TORRINO» per rispettare la regola dei nomi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 224,
+   "usd": 0.00318,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:32"
+}

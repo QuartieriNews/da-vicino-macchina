@@ -1,0 +1,67 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sui sette colli di Roma è nozionismo scolastico generale, non un fatto che richiede di conoscere Monteverde.",
+   "Il Vascello fu difeso da Giacomo Medici e i suoi uomini, non direttamente da Garibaldi che era al comando generale.",
+   "La correzione si limita a dire che il Gianicolo non è tra i sette colli, senza regalare alcun aneddoto o curiosità sul quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci la bugia sui sette colli con una falsa credenza strettamente legata a Monteverde (ad esempio legata a Villa Pamphilj, Donna Olimpia o alla ferrovia).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi la citazione sul Vascello specificando che fu l'eroica resistenza di Giacomo Medici, o formula il fatto in modo storicamente accurato.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Arricchisci la spiegazione finale: racconta perché si chiama Gianicolo o aggiungi un dettaglio su Pasolini in via Fonteiana (es. la scrittura di Ragazzi di vita).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1054,
+   "token_out": 359,
+   "usd": 0.00214,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere così; portare «Ci sei cascato?» in tutta la serie",
+  "p": "«Il Gianicolo è uno dei sette colli»: ci cascano in tanti",
+  "r": 7.0,
+  "n": "C'è la schermata «Ci sei cascato?»: funziona"
+ },
+ "id": "quiz-una-e-falsa-monteverde-1",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: il terzo inferiore dello schermo resta vuoto per il 62% del video (carte e schermate finali troppo concentrate in alto).",
+   "Ottimo ritmo generale, aggancio chiaro nei primi 2 secondi con quartiere e sfida ben identificabili.",
+   "Formato rispettato perfettamente: animazioni delle carte pulite, conto alla rovescia dinamico e chiusura con call-to-action presente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 00:05 a 00:46 ingrandire o centrare le schede e gli elementi grafici per riempire meglio il terzo inferiore dello schermo ed evitare ampi spazi vuoti.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "_uso": {
+   "token_in": 5363,
+   "token_out": 226,
+   "usd": 0.00487,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

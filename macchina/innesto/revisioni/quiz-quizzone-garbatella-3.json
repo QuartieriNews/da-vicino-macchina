@@ -1,0 +1,64 @@
+{
+ "id": "quiz-quizzone-garbatella-3",
+ "rubrica": "il-quizzone",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-a/quiz-quizzone-garbatella-3.mp4",
+ "titolo": "La Garbatella nasce in piazza Benedetto Brin. Brin era un ingegnere navale, e volle le acciaierie lontano dal mare. Dove?",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Cade nella regola 'mai': parte dal nome della piazza per fare una domanda di pura cultura generale e storia nazionale.",
+   "La risposta verte sulle acciaierie di Terni e sulle corazzate, fatti che non hanno alcun legame con la Garbatella né premiano chi ci vive.",
+   "Il raddoppio insiste sulla storia militare generale (peso dei cannoni delle navi) ignorando del tutto il quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riscrivere completamente il quiz incentrandolo sulla posa della prima pietra a piazza Brin del 18 febbraio 1920 (es. il ruolo di re Vittorio Emanuele III, i primi lotti popolari per i lavoratori del porto fluviale) invece di interrogare su Terni e le navi da guerra.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1227,
+   "token_out": 264,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: la domanda e le opzioni arrivano tardi (opzioni visibili solo a 27-28 secondi).",
+   "Struttura del format rispettata con pelle d'epoca, ruota e grafica curata, ma la premessa storica prima delle risposte rallenta l'aggancio interattivo.",
+   "Immagini e fonti ben integrate sia per la risposta che per il raddoppio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16-27 s la domanda con le opzioni A-B-C arriva troppo tardi rispetto ai 12 secondi previsti: accorciare il testo introduttivo su Brin o far comparire le risposte appena si formula la domanda",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6338,
+   "token_out": 266,
+   "usd": 0.00575,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:28"
+}

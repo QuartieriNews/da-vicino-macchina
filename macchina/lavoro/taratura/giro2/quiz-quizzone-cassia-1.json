@@ -1,0 +1,70 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La vicenda della stazione fantasma di Vigna Clara è un classico locale perfetto per il quiz: vera, sentita e con il giusto grado di assurdità.",
+   "La spiegazione post-risposta è un po' stringata e si limita a dire che ha riaperto nel 2022 senza aggiungere dettagli gustosi.",
+   "Il raddoppio sulla battaglia di Ponte Milvio vira troppo sulla storia romana generale e scolastica, allontanandosi dal tema dei trasporti/Mondiali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare la domanda di raddoppio legandola sempre ai Mondiali del '90 o alla ferrovia di Vigna Clara/anello ferroviario, invece di andare sulla classica battaglia di Costantino nel 312.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Arricchire la spiegazione finale spiegando brevemente perché rimase chiusa 32 anni (es. contenziosi dei residenti per le vibrazioni).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1211,
+   "token_out": 317,
+   "usd": 0.0021,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto grave: la domanda arriva solo a 15 s (oltre la soglia dei 12 s dovuta a sigla e ruota troppo lunghe).",
+   "-0.5 punto lieve: cartello di solo testo/grafica della domanda prolungato da 15 s a 32 s (17 secondi senza immagini di supporto reali)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 05-14 s la sigla e l'animazione della ruota sono troppo lunghe e fanno arrivare la domanda a 15 s: accorciare la ruota per porre la domanda entro 11-12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 15-26 s inserire un'immagine di repertorio o di contesto (es. stazione o Mondiali '90) dietro al tabellone per evitare un cartello grafico statico di solo testo per 17 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5314,
+   "token_out": 318,
+   "usd": 0.00518,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.5,
+  "g": "Molto interessante",
+  "m": "Tenere così; aggiungere la foto della stazione",
+  "p": "La stazione di Vigna Clara aperta per sei partite: storia locale perfetta",
+  "r": 6.5,
+  "n": "Veste VHS; risposta senza immagine"
+ },
+ "id": "quiz-quizzone-cassia-1",
+ "avvisi_codice": [
+  "picco audio -0.3 dBFS"
+ ]
+}

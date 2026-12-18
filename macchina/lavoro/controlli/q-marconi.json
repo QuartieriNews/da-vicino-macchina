@@ -1,0 +1,53 @@
+{
+ "durata_s": 55.0,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -0.0,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Marconi 1863 una domanda per veri romani ed ecco a voi il quizzone di Marconi gira la ruota! tema di oggi strade 24 settembre 1863 sul Teveri si inaugora il ponte di ferro alla presenza di Papa Pionono ma il suo vero nome quale? ponte testaccio ponte dell'industria o ponte sublicio? 5 secondi ponte dell'industria costruito in un'iliterra arrivò a Roma a pezzi serviva a far passare il treno raddoppi qual è il ponte più lungo di Roma? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 10.6,
+    "t": "Marconi 1863 una domanda per veri romani ed ecco a voi il quizzone di Marconi"
+   },
+   {
+    "da": 10.6,
+    "a": 21.5,
+    "t": "gira la ruota! tema di oggi strade 24 settembre 1863 sul Teveri si inaugora il"
+   },
+   {
+    "da": 21.5,
+    "a": 27.2,
+    "t": "ponte di ferro alla presenza di Papa Pionono ma il suo vero nome quale? ponte"
+   },
+   {
+    "da": 27.2,
+    "a": 39.0,
+    "t": "testaccio ponte dell'industria o ponte sublicio? 5 secondi ponte dell'industria"
+   },
+   {
+    "da": 39.0,
+    "a": 44.6,
+    "t": "costruito in un'iliterra arrivò a Roma a pezzi serviva a far passare il treno"
+   },
+   {
+    "da": 44.6,
+    "a": 50.2,
+    "t": "raddoppi qual è il ponte più lungo di Roma? rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 50.2,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.8,
+ "tagli_al_minuto": 6.5,
+ "avvisi": [
+  "picco audio -0.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.8 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

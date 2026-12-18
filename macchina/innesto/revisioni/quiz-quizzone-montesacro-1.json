@@ -1,0 +1,72 @@
+{
+ "id": "quiz-quizzone-montesacro-1",
+ "rubrica": "il-quizzone",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-quizzone-montesacro-1.mp4",
+ "titolo": "In una cava sull'Aniene, a Saccopastore, salta fuori un cranio antichissimo. Di chi è?",
+ "contenuto": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Fatto storico eccezionale e totalmente radicato nel territorio di Montesacro (Saccopastore).",
+   "Domanda stimolante con opzioni credibili ma non scontate per chiunque.",
+   "Il raddoppio è coerente e stimola perfettamente i commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere le storpiature di pronuncia o trascrizione ('cava sull'Aniene' invece di 'cava sulla miei').",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1219,
+   "token_out": 196,
+   "usd": 0.00165,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Da 0:14 a 0:33 (19 secondi) c'è una schermata nera con solo testo: metà schermo vuota e assenza totale di immagini per tutta la domanda.",
+   "A 0:34 la risposta mostra solo un parco moderno e non un'immagine del cranio dell'Uomo di Saccopastore di cui si parla.",
+   "La domanda arriva a 15 s anziché entro i 12 s previsti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:14 a 0:33 inserire sullo sfondo un'immagine storica, della cava o del contesto dell'Aniene invece del fondo nero vuoto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:36 sostituire o affiancare la foto del parco con una foto reale del reperto (il cranio neandertaliano di Saccopastore).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:06-0:14 snellire la sigla e la ruota per far partire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5614,
+   "token_out": 375,
+   "usd": 0.00562,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:29"
+}

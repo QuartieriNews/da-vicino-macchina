@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-cinecitta-3",
+ "rubrica": "chi-era",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-07-cinecitta/Chi era - Cinecittà 3 - Viale Appio Claudio.mp4",
+ "titolo": "Cinecittà 3 - Viale Appio Claudio",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è solo toponomastico: Appio Claudio dà il nome al viale e alla zona, ma non c'è una storia locale oltre alla via Appia.",
+   "L'episodio storico del discorso contro Pirro e la cecità è interessante, ma è storia romana generale da manuale scolastico.",
+   "La domanda finale («Che cosa chiederesti per l'appio Claudio?») è vaga e non stimola una risposta sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riformulare la domanda finale legandola chiaramente al viale o al quartiere (ad esempio: «Abitate all'Appio Claudio? Conoscevate il discorso che ha cambiato la storia di Roma?»).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Valorizzare di più il legame con il territorio, citando la vicinanza del Parco degli Acquedotti e il fatto che proprio lì passa l'eredità delle grandi opere idriche da lui iniziate.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1044,
+   "token_out": 327,
+   "usd": 0.00201,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto (difetto grave): nei primi 2 secondi la voce dice 'All'Appio Claudio' e la scritta dice 'Appio Claudio', violando la regola di chiamarlo 'quartiere Cinecittà' all'apertura.",
+   "Togli mezzo punto (difetto lieve): a 5 s e a 39 s l'immagine orizzontale lascia metà schermo vuota (solo sfondo blu a mosaico).",
+   "Narrazione chiara, ritmo scorrevole e ottimo aggancio storico su Appio Claudio e Pirro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in «QUARTIERE CINECITTÀ» e la prima frase della voce in «Nel quartiere Cinecittà...» per rispettare la regola dei nomi dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:05 e 00:39 adattare il dipinto a tutto schermo con ritaglio verticale o sfocatura dello sfondo, evitando di lasciare metà schermo con il solo pattern blu.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6082,
+   "token_out": 355,
+   "usd": 0.00589,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:55"
+}

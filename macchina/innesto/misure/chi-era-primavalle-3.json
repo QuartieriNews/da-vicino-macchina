@@ -1,0 +1,178 @@
+{
+ "durata_s": 62.47,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A prima valle c'è la via di un cardinale che scriveva lettere d'amore all'Ukrezia Borgia, e via Pietro Bembo. Ma chiera. Pietro Bembo nasce a Venezia nel 1470. Poeta e studioso vive tra le corti italiane. Afferrava conoscendo l'Ukrezia Borgia, allora moglie del principi al Fonzso Deste. Tra loro nasce un corteggiamento appassionato, fatto di letteri. Forse rimasse solo platonico, ricordato per un altro amore, quello per la lingua. Nel 1525 pubblica le prosse di Lavolgarlingua, un libro decisivo per l'italiano che parliamo e scriviamo oggi. Nel 1539 diventa cardinale e morire a Roma nel 1547. Il proprio un via Pietro Bembo sono immersi resti dell'etermi di una villa Roma. E tu, che cosa scriveri estimoli?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.4,
+    "t": "A prima valle c'è la via di un cardinale che scriveva lettere d'amore all'Ukrezia Borgia,"
+   },
+   {
+    "da": 6.4,
+    "a": 8.3,
+    "t": "e via Pietro Bembo."
+   },
+   {
+    "da": 8.3,
+    "a": 9.6,
+    "t": "Ma chiera."
+   },
+   {
+    "da": 9.6,
+    "a": 13.5,
+    "t": "Pietro Bembo nasce a Venezia nel 1470."
+   },
+   {
+    "da": 13.5,
+    "a": 17.3,
+    "t": "Poeta e studioso vive tra le corti italiane."
+   },
+   {
+    "da": 17.3,
+    "a": 23.0,
+    "t": "Afferrava conoscendo l'Ukrezia Borgia, allora moglie del principi al Fonzso Deste."
+   },
+   {
+    "da": 23.0,
+    "a": 27.1,
+    "t": "Tra loro nasce un corteggiamento appassionato, fatto di letteri."
+   },
+   {
+    "da": 27.3,
+    "a": 34.6,
+    "t": "Forse rimasse solo platonico, ricordato per un altro amore, quello per la lingua."
+   },
+   {
+    "da": 34.6,
+    "a": 41.8,
+    "t": "Nel 1525 pubblica le prosse di Lavolgarlingua, un libro decisivo per l'italiano che parliamo"
+   },
+   {
+    "da": 41.8,
+    "a": 43.5,
+    "t": "e scriviamo oggi."
+   },
+   {
+    "da": 43.5,
+    "a": 50.1,
+    "t": "Nel 1539 diventa cardinale e morire a Roma nel 1547."
+   },
+   {
+    "da": 50.1,
+    "a": 55.6,
+    "t": "Il proprio un via Pietro Bembo sono immersi resti dell'etermi di una villa Roma."
+   },
+   {
+    "da": 55.6,
+    "a": 57.8,
+    "t": "E tu, che cosa scriveri estimoli?"
+   }
+  ],
+  "fine_voce_s": 57.8,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.899999618530273,
+    15.399999618530273,
+    2.700000047683716
+   ],
+   [
+    18.200000762939453,
+    24.299999237060547,
+    8.699999809265137
+   ],
+   [
+    19.299999237060547,
+    22.0,
+    12.100000381469727
+   ],
+   [
+    18.799999237060547,
+    21.700000762939453,
+    15.399999618530273
+   ],
+   [
+    16.399999618530273,
+    14.600000381469727,
+    12.899999618530273
+   ],
+   [
+    17.200000762939453,
+    17.5,
+    16.899999618530273
+   ],
+   [
+    17.5,
+    19.600000381469727,
+    19.299999237060547
+   ],
+   [
+    19.0,
+    21.899999618530273,
+    16.100000381469727
+   ],
+   [
+    19.399999618530273,
+    22.700000762939453,
+    19.799999237060547
+   ],
+   [
+    18.299999237060547,
+    18.0,
+    16.799999237060547
+   ],
+   [
+    18.5,
+    18.200000762939453,
+    18.200000762939453
+   ],
+   [
+    16.899999618530273,
+    18.299999237060547,
+    16.799999237060547
+   ],
+   [
+    16.700000762939453,
+    20.0,
+    19.100000381469727
+   ],
+   [
+    18.799999237060547,
+    31.100000381469727,
+    16.899999618530273
+   ],
+   [
+    27.399999618530273,
+    33.400001525878906,
+    10.899999618530273
+   ],
+   [
+    13.5,
+    27.200000762939453,
+    14.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-primavalle-3"
+}

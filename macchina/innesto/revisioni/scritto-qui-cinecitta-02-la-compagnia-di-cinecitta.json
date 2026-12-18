@@ -1,0 +1,64 @@
+{
+ "id": "scritto-qui-cinecitta-02-la-compagnia-di-cinecitta",
+ "rubrica": "scritto-qui",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B1/b/scritto-qui-cinecitta-02-la-compagnia-di-cinecitta-1080p.mp4",
+ "titolo": "scritto qui cinecitta 02 la compagnia di cinecitta",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La vicenda storica del campo profugi dentro gli studi di Cinecittà è un pezzo di memoria potente e poco noto ai residenti più giovani.",
+   "Il libro è perfettamente centrato sul quartiere e la storia dei ragazzi incuriosisce.",
+   "La domanda finale sul palcoscenico è debole e slegata dal dramma del campo profugi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambia la domanda finale: invece di chiedere se si è mai saliti su un palco, chiedi se sapevano che Cinecittà nel dopoguerra è stata una casa per migliaia di sfollati.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1004,
+   "token_out": 225,
+   "usd": 0.0016,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Regola dei nomi violata nei primi 2 secondi: a 00:01 la voce dice 'Cinecittà, 1947' invece di 'quartiere Cinecittà' (-1 punto grave).",
+   "Ottimo ritmo visivo, transizioni grafiche coerenti col tema teatrale ed efficace rivelazione finale del libro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la prima frase vocale (e la prima scritta) in 'Quartiere Cinecittà, 1947' per rispettare la regola dei nomi dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4786,
+   "token_out": 232,
+   "usd": 0.00446,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città 1947. Negli studi del cinema c'è un campo profugi. Qui si incontrano …»): va detto «quartiere Cinecittà»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città 1947. Negli studi del cinema c'è un campo profugi. Qui si incontrano …»): va detto «quartiere Cinecittà»"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:20"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-centocelle-04-centocelle",
+ "rubrica": "scritto-qui",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B1/b/scritto-qui-centocelle-04-centocelle-1080p.mp4",
+ "titolo": "scritto qui centocelle 04 centocelle",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Mostra un'immagine suggestiva e inedita di Centocelle prima dell'urbanizzazione (la caccia alla volpe)",
+   "Il luogo è un po' generico: 'una tenuta con una vecchia torre su una collina' non è facilissimo da localizzare con precisione per chi ci abita oggi",
+   "La struttura della rubrica è rispettata (svelamento finale di autore e titolo)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare a quale torre/zona esatta di Centocelle odierna corrispondeva la tenuta descritta nel libro di Angeli (es. Torre Spaccata, Parco di Centocelle o Casilina)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1028,
+   "token_out": 238,
+   "usd": 0.00166,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: lo stile della rubrica richiede foto vere del luogo per l'episodio, mentre da 0:02 a 0:30 ci sono solo illustrazioni/animazioni grafiche e non foto del posto.",
+   "La narrazione è fluida, il ritmo ottimo e l'aggancio nei primi 2 secondi presenta chiaramente Centocelle con la torre.",
+   "La scheda finale del libro e la call to action sono perfettamente leggibili, pulite e ben integrate."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:02 a 0:30 inserire foto storiche o immagini reali della campagna di Centocelle/della torre invece delle sole grafiche piatte, come richiede lo stile della rubrica.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4504,
+   "token_out": 267,
+   "usd": 0.00438,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:20"
+}

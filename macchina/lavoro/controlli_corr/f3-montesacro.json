@@ -1,0 +1,152 @@
+{
+ "durata_s": 54.6,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [
+  {
+   "da_s": 35.0,
+   "durata_s": 10.0
+  }
+ ],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose su un monte sacro due sono vere una e una bugia uno il tufello prende il nome dal tufillo la roccia delle collinette su cui fu costruita la borgata due piazza talenti ricorda il costruttore che progettò il quartiere tre negli anni 50 dove oggi c'è talenti bascolavano ancora le pecore quale falsa 4 secondi 1 vero 2 falso la piazza ricorda pier carlo talenti ingegnere morto nel 1925 in un incidente d'auto il quartiere lo progetto suo fratello minore a chile 3 vero l'avevi capito scrivi nei commenti il numero che avevi scelto",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 7.9,
+    "t": "tre cose su un monte sacro due sono vere una e una bugia uno il tufello prende"
+   },
+   {
+    "da": 7.9,
+    "a": 11.7,
+    "t": "il nome dal tufillo la roccia delle collinette su cui fu costruita la"
+   },
+   {
+    "da": 11.7,
+    "a": 17.7,
+    "t": "borgata due piazza talenti ricorda il costruttore che progettò il quartiere"
+   },
+   {
+    "da": 17.7,
+    "a": 22.1,
+    "t": "tre negli anni 50 dove oggi c'è talenti"
+   },
+   {
+    "da": 22.1,
+    "a": 35.2,
+    "t": "bascolavano ancora le pecore quale falsa 4 secondi 1 vero 2 falso la piazza"
+   },
+   {
+    "da": 35.2,
+    "a": 41.6,
+    "t": "ricorda pier carlo talenti ingegnere morto nel 1925 in un incidente d'auto il"
+   },
+   {
+    "da": 41.6,
+    "a": 49.1,
+    "t": "quartiere lo progetto suo fratello minore a chile 3 vero l'avevi capito scrivi nei"
+   },
+   {
+    "da": 49.1,
+    "a": 52.4,
+    "t": "commenti il numero che avevi scelto"
+   }
+  ],
+  "fine_voce_s": 52.4,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.2,
+ "correzioni_codice": [
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.34 LUFS, picco -0.57)"
+ ],
+ "avvisi": [
+  "immagine ferma 10.0 s da 35.0 s"
+ ],
+ "dettaglio_fasce": [
+  [
+   15.399999618530273,
+   14.699999809265137,
+   0.8999999761581421
+  ],
+  [
+   15.399999618530273,
+   18.299999237060547,
+   0.8999999761581421
+  ],
+  [
+   22.200000762939453,
+   34.900001525878906,
+   6.199999809265137
+  ],
+  [
+   22.399999618530273,
+   35.20000076293945,
+   6.199999809265137
+  ],
+  [
+   17.0,
+   33.0,
+   6.400000095367432
+  ],
+  [
+   7.599999904632568,
+   23.899999618530273,
+   6.5
+  ],
+  [
+   7.599999904632568,
+   24.5,
+   6.599999904632568
+  ],
+  [
+   15.699999809265137,
+   28.600000381469727,
+   1.0
+  ],
+  [
+   16.200000762939453,
+   28.799999237060547,
+   3.0999999046325684
+  ],
+  [
+   15.300000190734863,
+   27.799999237060547,
+   0.8999999761581421
+  ],
+  [
+   21.100000381469727,
+   32.20000076293945,
+   0.8999999761581421
+  ],
+  [
+   21.100000381469727,
+   32.20000076293945,
+   0.8999999761581421
+  ],
+  [
+   21.100000381469727,
+   32.20000076293945,
+   0.8999999761581421
+  ],
+  [
+   21.200000762939453,
+   37.099998474121094,
+   0.8999999761581421
+  ],
+  [
+   9.100000381469727,
+   11.800000190734863,
+   0.8999999761581421
+  ],
+  [
+   12.399999618530273,
+   16.600000381469727,
+   7.199999809265137
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.62
+}

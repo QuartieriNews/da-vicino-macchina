@@ -1,0 +1,68 @@
+{
+ "id": "quiz-una-e-falsa-ostia-2",
+ "rubrica": "una-e-falsa",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-una-e-falsa-ostia-2.mp4",
+ "titolo": "Santa Monica, morta a Ostia · Il castello del futuro Giulio II · La Roma-Lido, del 1950",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I fatti sono tutti pertinenti e fortemente legati a Ostia (storia antica, rinascimentale e moderna).",
+   "La morte di Santa Monica e la committenza di Giuliano della Rovere sono nozioni storiche note, ma sempre di valore.",
+   "La bugia si basa solo su una data spostata (1950 invece di 1924), meccanismo un po' debole anche se la spiegazione su Paolo Orlando aggiunge un bel dettaglio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Invece di limitarsi a spostare l'anno della ferrovia (gioco di date), rendere la bugia concettuale: per esempio che la ferrovia nacque per trasportare merci dal porto e non per i bagnanti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1137,
+   "token_out": 257,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto per metà schermo inferiore vuota durante l'intro (0-4 s).",
+   "-0.5 punti per schermata riepilogativa ferma oltre 8 s (da 38.7 s a 47.5 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-4 s riempire o centrare meglio gli elementi per evitare lo spazio vuoto in basso.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 38-47 s movimentare o mostrare immagini della ferrovia storica durante la spiegazione.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6095,
+   "token_out": 244,
+   "usd": 0.00549,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 8.8 s da 38.7 s"
+ ],
+ "quando": "2026-11-23 09:44"
+}

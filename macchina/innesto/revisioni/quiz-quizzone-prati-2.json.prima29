@@ -1,0 +1,107 @@
+{
+ "id": "quiz-quizzone-prati-2",
+ "rubrica": "il-quizzone",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-quizzone-prati-2.mp4",
+ "titolo": "In via Col di Lana, Della Vittoria, a due passi da Prati, un vecchio teatro diventa uno studio della Rai. Con quale programma debutta?",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il Teatro delle Vittorie in via Col di Lana è un simbolo identitario chiarissimo per il quartiere Della Vittoria/Prati e per la storia della TV.",
+   "La domanda stimola bene i ricordi e la curiosità di chi vive la zona Rai.",
+   "La spiegazione finale è un po' sbrigativa e non aggiunge un dettaglio davvero inedito prima di passare al raddoppio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Nella spiegazione dopo la risposta, aggiungi un aneddoto concreto e visivo sul quartiere (es. il viavai di soubrette, cantanti e pubblico tra i bar di piazza Mazzini e via Col di Lana).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Canzonissima 1961 debuttò a ottobre ma risulta spesso indicata con data di inizio il 21 ottobre 1961 anziché il 10 ottobre: verificare l'esatta data della prima puntata andata in onda dal Teatro delle Vittorie."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1329,
+   "token_out": 306,
+   "usd": 0.00214,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "A 0s manca la dicitura corretta «quartiere Prati» sia nel parlato che nel testo.",
+   "La domanda iniziale arriva con lieve ritardo (verso i 15 secondi).",
+   "Struttura del quiz e grafica coerenti con il format."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 dire e scrivere «quartiere Prati» anziché solo «Prati».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:06-00:14 snellire la transizione della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6071,
+   "token_out": 250,
+   "usd": 0.00549,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati 1961. Una domanda per chi è cresciuto davanti alla TV. E' ecco a voi il cu…»): va detto «quartiere Prati»",
+  "fatto da verificare: Canzonissima 1961 debuttò a ottobre ma risulta spesso indicata con data di inizio il 21 ottobre 1961 anziché il 10 ottobre: verificare l'esatta data della prima puntata andata in onda dal Teatro delle Vittorie."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Prati 1961. Una domanda per chi è cresciuto davanti alla TV. E' ecco a voi il cu…»): va detto «quartiere Prati»",
+  "fatto da verificare: Canzonissima 1961 debuttò a ottobre ma risulta spesso indicata con data di inizio il 21 ottobre 1961 anziché il 10 ottobre: verificare l'esatta data della prima puntata andata in onda dal Teatro delle Vittorie."
+ ],
+ "avvisi_codice": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:34",
+ "contenuto_v1": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il Teatro delle Vittorie in via Col di Lana è un simbolo identitario fortissimo per Della Vittoria/Prati e per la storia della Rai.",
+   "La domanda è pertinente e stimolante per chi abita in zona o ama la TV d'epoca.",
+   "La spiegazione finale è troppo frettolosa e il raddoppio è abbozzato senza dare il contesto giusto del vecchio teatro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Chiarire nella spiegazione il nome del luogo ('Teatro delle Vittorie') e citare subito che prima era un cinema-teatro di quartiere degli anni '30.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la domanda di raddoppio specificando meglio l'evento o l'artista legato all'inaugurazione del teatro originario.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Canzonissima 1961 debuttò ad ottobre 1961, ma Canzonissima andava in onda la domenica sera o il sabato a seconda delle edizioni: verificare se il debutto al Delle Vittorie fu davvero il 10 ottobre o il 22 ottobre 1961.",
+   "Il Teatro delle Vittorie fu costruito nel 1937-1938; verificare se fu davvero 'durante la guerra' che ebbe la sua prima inaugurazione formale."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1232,
+   "token_out": 407,
+   "usd": 0.00245,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

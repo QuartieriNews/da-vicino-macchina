@@ -1,0 +1,62 @@
+{
+ "durata_s": 51.77,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": 0.7,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "tre cose su città una me la sono inventata uno viale appio claudio ricorda il censore che fece costruire la via appia e il primo acquedotto di roma due la torre del fiscale prende il nome dal tesoriere del papa che la compro nel 600 tre viale spartaco ricorda un gladiatore nato a capua qual è falsa 4 secondi 3 falso spartaco veniva dalla traccia l'odierna bulgaria a capua era stato venduto a una scuola di gladiaturi ci sei cascato scrivi 1 2 o 3 quali ti sembrava la falsa",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 4.4,
+    "t": "tre cose su città una me la sono inventata"
+   },
+   {
+    "da": 4.4,
+    "a": 11.1,
+    "t": "uno viale appio claudio ricorda il censore che fece costruire la via appia e"
+   },
+   {
+    "da": 11.1,
+    "a": 16.8,
+    "t": "il primo acquedotto di roma due la torre del fiscale prende il nome dal"
+   },
+   {
+    "da": 16.8,
+    "a": 19.7,
+    "t": "tesoriere del papa che la compro nel 600"
+   },
+   {
+    "da": 19.7,
+    "a": 25.1,
+    "t": "tre viale spartaco ricorda un gladiatore nato a capua"
+   },
+   {
+    "da": 25.2,
+    "a": 38.1,
+    "t": "qual è falsa 4 secondi 3 falso spartaco veniva dalla traccia"
+   },
+   {
+    "da": 38.1,
+    "a": 43.9,
+    "t": "l'odierna bulgaria a capua era stato venduto a una scuola di gladiaturi ci sei"
+   },
+   {
+    "da": 43.9,
+    "a": 49.6,
+    "t": "cascato scrivi 1 2 o 3 quali ti sembrava la falsa"
+   }
+  ],
+  "fine_voce_s": 49.6,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 4.6,
+ "avvisi": [
+  "picco audio 0.7 dBFS: abbassare il volume (limite -1 dBFS)"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "chi-era-marconi-1",
+ "rubrica": "chi-era",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-11-marconi/Chi era - Marconi 1 - Via Oderisi da Gubbio.mp4",
+ "titolo": "Marconi 1 - Via Oderisi da Gubbio",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La spiegazione su Dante e Oderisi è curiosa ma resta una pillola scolastica priva di un vero legame vissuto con la zona.",
+   "L'aggancio finale su Mario Brega al civico 18 è un fatto locale fortissimo, ma distrae dal protagonista Oderisi creando confusione.",
+   "La domanda finale si concentra sulla targa di Mario Brega invece che su Oderisi da Gubbio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Decidere se il reel parla di Oderisi o della casa di Mario Brega: unire due personaggi così diversi toglie forza a entrambi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Spiegare perché al quartiere Marconi le vie sono dedicate a inventori, scienziati e artisti, dando un senso locale all'intitolazione a Oderisi.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1027,
+   "token_out": 287,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): nei primi 2 secondi la scritta dice solo «MARCONI» e la voce dice «A Marconi», violando la regola del nome che impone «quartiere Marconi».",
+   "Ottimo ritmo, splendida alternanza iconografica tra Dante, miniature e quadri di Cimabue e Giotto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in «QUARTIERE MARCONI» e la prima frase della voce in «Nel quartiere Marconi c'è la via...» invece di «A Marconi».",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6159,
+   "token_out": 230,
+   "usd": 0.00548,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:58"
+}

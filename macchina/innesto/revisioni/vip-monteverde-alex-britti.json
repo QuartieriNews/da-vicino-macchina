@@ -1,0 +1,77 @@
+{
+ "id": "vip-monteverde-alex-britti",
+ "rubrica": "vip-del-quartiere",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/monteverde/vip-monteverde-alex-britti.mp4",
+ "titolo": "vip monteverde alex britti",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca completamente il legame specifico con il quartiere: viene solo detto che è nato a Monteverde, senza indicare una via, una casa o una piazza.",
+   "È un semplice elenco biografico della sua carriera musicale (Amsterdam, Sanremo, Ray Charles), senza aneddoti locali.",
+   "Non rispetta la promessa della rubrica: chi guarda non scopre nulla del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi il luogo esatto di Monteverde legato alla sua infanzia o giovinezza (la via dove è cresciuto, la scuola o la piazza dove suonava) e racconta un aneddoto legato a quel posto.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Taglia la cronologia dei successi nazionali (Sanremo, dischi) per lasciare spazio a come Monteverde ha influenzato la sua musica o a un ricordo concreto nel quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1076,
+   "token_out": 304,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8: tolti 3 punti per difetti gravi sui cartelli testuali e le immagini mancanti.",
+   "Troppi cartelli di solo testo su sfondo scuro vuoto per gran parte del video (da 0:11 a 0:25 e da 0:29 a 0:51).",
+   "Mancano immagini dei luoghi reali di Monteverde e dei passaggi chiave citati nel racconto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Da 0:11 a 0:25 sostituire le scritte su fondo scuro con foto o video dei locali di Roma e dei tour con i bluesman",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 0:29 a 0:51 mostrare foto d'archivio o dei luoghi (concerto a Milano, Sanremo/Ariston, via o locale a Monteverde legato a Britti) invece di schermate di solo testo",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:02 mostrare un luogo specifico di Monteverde legato alla giovinezza di Alex Britti anziché solo la mappa generica",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6025,
+   "token_out": 384,
+   "usd": 0.00596,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:39"
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "prati_3",
+ "durata": 63.88,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 7.9,
+   "durata": 7.9,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 7.9,
+   "a": 12.42,
+   "durata": 4.52,
+   "immagine": "prati_3.png"
+  },
+  {
+   "scena": "DateScene",
+   "da": 12.42,
+   "a": 14.84,
+   "durata": 2.42,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 14.84,
+   "a": 21.26,
+   "durata": 6.42,
+   "immagine": "chi-era-prati-meister-des-evangeliars-ottos-iii-001.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 21.26,
+   "a": 23.06,
+   "durata": 1.8,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 23.06,
+   "a": 25.84,
+   "durata": 2.78,
+   "immagine": "chi-era-prati-castel-sant-angelo-e-il-ponte-antistante-1549-archivio-accademia-delle-scienze-t.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 25.84,
+   "a": 32.88,
+   "durata": 7.04,
+   "immagine": "chi-era-prati-gregor-v-krnt-otto-iii.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 32.88,
+   "a": 40.52,
+   "durata": 7.64,
+   "immagine": "chi-era-prati-castel-sant-angelo-in-rome-9.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 40.52,
+   "a": 51.76,
+   "durata": 11.24,
+   "immagine": "chi-era-prati-castel-sant-angelo-giovanni-battista-piranesi.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 51.76,
+   "a": 56.36,
+   "durata": 4.6,
+   "immagine": "prati_3.png"
+  },
+  {
+   "scena": "Closing3",
+   "da": 56.36,
+   "a": 61.68,
+   "durata": 5.32,
+   "immagine": ""
+  }
+ ],
+ "problemi": [
+  "PrintScene ferma 11.24 s (massimo 8)"
+ ]
+}

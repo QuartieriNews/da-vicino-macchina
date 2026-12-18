@@ -1,0 +1,71 @@
+{
+ "id": "chi-era-trieste-salario-3",
+ "rubrica": "chi-era",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-02-trieste/Chi era - Trieste-Salario 3 - Via di Priscilla.mp4",
+ "titolo": "Trieste-Salario 3 - Via di Priscilla",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo e fisicamente sotto i piedi dei residenti.",
+   "La chicca della Madonna più antica del mondo funziona molto bene come sorpresa locale.",
+   "Sulla figura di Priscilla in sé il racconto resta generico per carenza di aneddoti biografici precisi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Precisare che l'affresco è considerato la più antica raffigurazione della Vergine col Bambino giunta fino a noi, e non genericamente una 'natività'.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Definire l'affresco come 'natività' è impreciso: iconograficamente è una Vergine col Bambino con profeta (probabilmente Balaam), non una scena della Natività classica."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1055,
+   "token_out": 260,
+   "usd": 0.00177,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per difetto grave (all'inizio sia la scritta che la voce dicono solo 'Trieste' invece della dicitura obbligatoria 'quartieri Trieste e Salario').",
+   "Ottimo ritmo narrativo e transizioni puntuali tra le immagini storiche e la cartografia.",
+   "Chiusura efficace con domanda pertinente sul luogo e cartello finale nei tempi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la scritta iniziale in 'QUARTIERI TRIESTE E SALARIO' invece del solo 'TRIESTE'",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:00 registrare l'apertura vocale dicendo 'Nei quartieri Trieste e Salario...' invece di 'Al Trieste...'",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 7078,
+   "token_out": 291,
+   "usd": 0.0064,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Definire l'affresco come 'natività' è impreciso: iconograficamente è una Vergine col Bambino con profeta (probabilmente Balaam), non una scena della Natività classica."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Definire l'affresco come 'natività' è impreciso: iconograficamente è una Vergine col Bambino con profeta (probabilmente Balaam), non una scena della Natività classica."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:16"
+}

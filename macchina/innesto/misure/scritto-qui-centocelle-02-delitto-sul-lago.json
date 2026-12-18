@@ -1,0 +1,171 @@
+{
+ "durata_s": 44.8,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.6,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A due passi da 100 celli, tra la prinestina e portonaccio, c'è un lago. Il vicequestore pier santi spina arriva per un ritrovamento. Nell'acqua c'è un uomo morto. È l'uglio e intorno tutti sudano. Lui invece non sente il caldo. Nel freddo, sembra un mantaggio, ma con 35 gradi rischia di svenire. Come fa proteggersi un investigatore che non sente il pericolo nel proprio corpo? Questa storia è in un libro, delitto sull'ago, di Dario Sardelli. E tu, quando hai scoperto il lago exesnia.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 6.2,
+    "t": "A due passi da 100 celli, tra la prinestina e portonaccio, c'è un lago."
+   },
+   {
+    "da": 6.2,
+    "a": 10.4,
+    "t": "Il vicequestore pier santi spina arriva per un ritrovamento."
+   },
+   {
+    "da": 10.4,
+    "a": 13.4,
+    "t": "Nell'acqua c'è un uomo morto."
+   },
+   {
+    "da": 13.4,
+    "a": 16.5,
+    "t": "È l'uglio e intorno tutti sudano."
+   },
+   {
+    "da": 16.5,
+    "a": 19.2,
+    "t": "Lui invece non sente il caldo."
+   },
+   {
+    "da": 19.2,
+    "a": 24.6,
+    "t": "Nel freddo, sembra un mantaggio,"
+   },
+   {
+    "da": 24.6,
+    "a": 28.4,
+    "t": "ma con 35 gradi rischia di svenire."
+   },
+   {
+    "da": 28.7,
+    "a": 30.8,
+    "t": "Come fa proteggersi un investigatore"
+   },
+   {
+    "da": 30.8,
+    "a": 34.0,
+    "t": "che non sente il pericolo nel proprio corpo?"
+   },
+   {
+    "da": 34.0,
+    "a": 36.3,
+    "t": "Questa storia è in un libro,"
+   },
+   {
+    "da": 36.3,
+    "a": 39.4,
+    "t": "delitto sull'ago, di Dario Sardelli."
+   },
+   {
+    "da": 39.4,
+    "a": 42.6,
+    "t": "E tu, quando hai scoperto il lago exesnia."
+   }
+  ],
+  "fine_voce_s": 42.6,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    34.5,
+    36.400001525878906,
+    24.399999618530273
+   ],
+   [
+    34.599998474121094,
+    40.29999923706055,
+    24.600000381469727
+   ],
+   [
+    24.899999618530273,
+    26.799999237060547,
+    13.399999618530273
+   ],
+   [
+    24.600000381469727,
+    27.299999237060547,
+    13.399999618530273
+   ],
+   [
+    24.5,
+    29.299999237060547,
+    13.300000190734863
+   ],
+   [
+    42.20000076293945,
+    43.0,
+    16.0
+   ],
+   [
+    16.700000762939453,
+    34.400001525878906,
+    22.299999237060547
+   ],
+   [
+    19.100000381469727,
+    32.900001525878906,
+    22.200000762939453
+   ],
+   [
+    28.100000381469727,
+    31.5,
+    6.199999809265137
+   ],
+   [
+    16.0,
+    17.799999237060547,
+    3.700000047683716
+   ],
+   [
+    12.5,
+    44.599998474121094,
+    4.300000190734863
+   ],
+   [
+    11.699999809265137,
+    47.5,
+    4.400000095367432
+   ],
+   [
+    25.600000381469727,
+    44.29999923706055,
+    29.600000381469727
+   ],
+   [
+    26.100000381469727,
+    39.79999923706055,
+    29.200000762939453
+   ],
+   [
+    19.5,
+    28.299999237060547,
+    9.300000190734863
+   ],
+   [
+    19.5,
+    28.299999237060547,
+    9.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-centocelle-02-delitto-sul-lago"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "quiz-quizzone-prati-4",
+ "rubrica": "il-quizzone",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/rifatti/quiz-quizzone-prati-4/quiz-quizzone-prati-4.mp4",
+ "titolo": "quiz quizzone prati 4",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il concerto dei Beatles al Teatro Adriano nel 1965 è un fatto storico vero e fortemente legato a piazza Cavour.",
+   "La domanda principale è molto facile e nota a quasi tutti i romani appassionati di musica, con poco effetto sorpresa per chi vive a Prati.",
+   "La spiegazione post-risposta non aggiunge aneddoti gustosi sul quartiere (es. l'accoglienza, il soggiorno o dettagli locali dell'evento)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella spiegazione un aneddoto locale vivido sul concerto a piazza Cavour (ad esempio il caldo torrido, i biglietti rimasti invenduti al pomeriggio o l'assedio dei fan attorno al teatro).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Fornire le opzioni per la domanda di raddoppio sull'opera inaugurale (La Gioconda di Ponchielli), altrimenti a risposta completamente aperta nei commenti è troppo ostica.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1278,
+   "token_out": 321,
+   "usd": 0.00216,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "La prima domanda arriva dopo circa 16 secondi (-1 difetto grave).",
+   "Punteggio compresso verso la fascia mediana."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 16 s la domanda arriva in ritardo: snellire la ruota e l'apertura per farla arrivare entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6436,
+   "token_out": 165,
+   "usd": 0.00545,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "picco audio -0.9 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-12-04 19:19",
+ "rifatto": "4 dicembre: rifatta solo l'apertura, con «quartiere» nella prima frase della voce e nella prima scritta"
+}

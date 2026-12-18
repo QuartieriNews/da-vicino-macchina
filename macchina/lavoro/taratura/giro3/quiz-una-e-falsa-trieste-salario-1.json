@@ -1,0 +1,62 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Fatti molto radicati nel quartiere (Villa Ada e Catacombe di Priscilla).",
+   "La bugia sul nome della regina è credibile perché Villa Ada fu effettivamente residenza reale dei Savoia.",
+   "Il finale è troncato e sbrigativo: manca una chiusa degna sul terzo fatto (la Madonna di Priscilla) e sulla spiegazione storica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una frase di chiusura che confermi anche il fatto 3 (la Madonna di Priscilla del III secolo) invece di interrompere bruscamente dopo la spiegazione del punto due.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1061,
+   "token_out": 211,
+   "usd": 0.00159,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.0,
+  "g": "Molto interessante",
+  "m": "Tenere così",
+  "p": "Mussolini arrestato a Villa Ada, il nome della villa, la Madonna di Priscilla",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-trieste-salario-1",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 per difetto grave: terzo basso dello schermo vuoto per oltre il 60% del video.",
+   "-0.5 per difetto lieve: cartello iniziale di solo testo e grafica per oltre 3 secondi (da 0s a 5s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aumentare le dimensioni delle schede e dei testi o riposizionarli per riempire meglio la parte bassa dello schermo durante tutto il video",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:01 accorciare la schermata introduttiva con le tre carte coperte per mostrare prima la carta 1",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "_uso": {
+   "token_in": 5085,
+   "token_out": 241,
+   "usd": 0.00472,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

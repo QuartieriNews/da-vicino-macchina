@@ -1,0 +1,66 @@
+{
+ "id": "quiz-una-e-falsa-aurelio-3",
+ "rubrica": "una-e-falsa",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-a/quiz-una-e-falsa-aurelio-3.mp4",
+ "titolo": "Il cavaliere di Porta Cavalleggeri · Cornelia, cinquanta metri sotto · Irnerio e l'università di Bologna",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La metro Cornelia come fermata più profonda è un dato locale curioso e molto riconoscibile per chi vive la zona.",
+   "Il fatto su Irnerio è mera toponomastica/cultura generale bolognese calata su una piazza, senza un vero legame vivo col quartiere.",
+   "La bugia sul cavaliere solitario suona un po' troppo favolistica, ma la spiegazione storica della caserma papale riscatta parzialmente il punto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la curiosità su piazza Irnerio con un fatto più radicato nell'Aurelio (es. le fornaci storiche di Valle Aurelia, le origini di Villa Carpegna o Montespaccato) anziché limitarsi alla biografia del personaggio a cui è intitolata la piazza.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1114,
+   "token_out": 271,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca la dicitura obbligatoria 'quartiere Aurelio' nell'apertura (scritta e voce dicono solo 'su Aurelio'), regola specifica dell'account violata (-1 punto grave).",
+   "Struttura del format, carte, ritmo della sfida e chiusura con call-to-action eseguite correttamente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la prima scritta e la voce in 'Tre cose sul quartiere Aurelio' invece di 'su Aurelio'",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5356,
+   "token_out": 213,
+   "usd": 0.00482,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («tre cose su Aurélio una me la sono inventata uno porta cavalle geri prende il no…»): va detto «quartiere Aurelio»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («tre cose su Aurélio una me la sono inventata uno porta cavalle geri prende il no…»): va detto «quartiere Aurelio»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:39"
+}

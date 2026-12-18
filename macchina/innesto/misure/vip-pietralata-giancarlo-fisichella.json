@@ -1,0 +1,181 @@
+{
+ "durata_s": 56.27,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.1,
+ "picco_dbfs": -1.1,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Piove a di Rotto sul circuito di interlagos in Brasile. È il 2003. La gara viene fermata con la bandiera Russa e in testa c'è una Giorda guidata da un romano di 30 anni. Ma per un errore di cronometraggio la vittoria va a Chimiraicon. Cinque giorni dopo la federazione si accorce dello spaglio. Il vincitore è lui, Giancarlo Fisiquella e la primiazione viene rifatta a Imola. Era cresciuto a Pietralata, dove il padre Roberto aveva un'ufficina di Carrotseria. A Otto Ammico reggià sui carti alla pista d'oro di Guidonia. Nel 1984 vince 14 gare. In formula 1 cambia 7 scuderie, la laminar di alla Ferrari. 231 gram premi, 3 vittori, 4 polposizioni. Il endurance. Vince due volte la sua classe alla 24 ore di Le Man. Nel 2012 e nel 2014.",
+  "segmenti": [
+   {
+    "da": 0.6,
+    "a": 4.5,
+    "t": "Piove a di Rotto sul circuito di interlagos in Brasile."
+   },
+   {
+    "da": 4.5,
+    "a": 6.0,
+    "t": "È il 2003."
+   },
+   {
+    "da": 6.0,
+    "a": 12.9,
+    "t": "La gara viene fermata con la bandiera Russa e in testa c'è una Giorda guidata da un romano di 30 anni."
+   },
+   {
+    "da": 12.9,
+    "a": 17.0,
+    "t": "Ma per un errore di cronometraggio la vittoria va a Chimiraicon."
+   },
+   {
+    "da": 17.0,
+    "a": 20.5,
+    "t": "Cinque giorni dopo la federazione si accorce dello spaglio."
+   },
+   {
+    "da": 20.5,
+    "a": 26.2,
+    "t": "Il vincitore è lui, Giancarlo Fisiquella e la primiazione viene rifatta a Imola."
+   },
+   {
+    "da": 26.6,
+    "a": 31.5,
+    "t": "Era cresciuto a Pietralata, dove il padre Roberto aveva un'ufficina di Carrotseria."
+   },
+   {
+    "da": 31.5,
+    "a": 35.4,
+    "t": "A Otto Ammico reggià sui carti alla pista d'oro di Guidonia."
+   },
+   {
+    "da": 35.4,
+    "a": 39.0,
+    "t": "Nel 1984 vince 14 gare."
+   },
+   {
+    "da": 39.0,
+    "a": 42.7,
+    "t": "In formula 1 cambia 7 scuderie, la laminar di alla Ferrari."
+   },
+   {
+    "da": 42.7,
+    "a": 47.3,
+    "t": "231 gram premi, 3 vittori, 4 polposizioni."
+   },
+   {
+    "da": 47.4,
+    "a": 48.6,
+    "t": "Il endurance."
+   },
+   {
+    "da": 48.6,
+    "a": 51.8,
+    "t": "Vince due volte la sua classe alla 24 ore di Le Man."
+   },
+   {
+    "da": 51.8,
+    "a": 54.2,
+    "t": "Nel 2012 e nel 2014."
+   }
+  ],
+  "fine_voce_s": 54.2,
+  "inizio_voce_s": 0.6
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    34.599998474121094,
+    36.5,
+    32.20000076293945
+   ],
+   [
+    36.900001525878906,
+    25.600000381469727,
+    30.600000381469727
+   ],
+   [
+    29.899999618530273,
+    35.400001525878906,
+    32.20000076293945
+   ],
+   [
+    30.299999237060547,
+    35.70000076293945,
+    34.599998474121094
+   ],
+   [
+    6.599999904632568,
+    25.5,
+    4.199999809265137
+   ],
+   [
+    4.0,
+    16.299999237060547,
+    9.100000381469727
+   ],
+   [
+    50.20000076293945,
+    30.700000762939453,
+    37.5
+   ],
+   [
+    16.799999237060547,
+    41.099998474121094,
+    35.20000076293945
+   ],
+   [
+    8.5,
+    21.399999618530273,
+    17.200000762939453
+   ],
+   [
+    7.199999809265137,
+    21.399999618530273,
+    13.399999618530273
+   ],
+   [
+    7.099999904632568,
+    21.299999237060547,
+    12.899999618530273
+   ],
+   [
+    6.0,
+    14.300000190734863,
+    8.5
+   ],
+   [
+    5.5,
+    22.100000381469727,
+    11.399999618530273
+   ],
+   [
+    7.099999904632568,
+    22.0,
+    9.5
+   ],
+   [
+    14.800000190734863,
+    44.79999923706055,
+    29.200000762939453
+   ],
+   [
+    7.099999904632568,
+    24.100000381469727,
+    7.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-pietralata-giancarlo-fisichella"
+}

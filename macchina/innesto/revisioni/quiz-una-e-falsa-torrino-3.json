@@ -1,0 +1,120 @@
+{
+ "id": "quiz-una-e-falsa-torrino-3",
+ "rubrica": "una-e-falsa",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-c/quiz-una-e-falsa-torrino-3.mp4",
+ "titolo": "Corsini, da ragazzaccio a santo · Il Divino Amore e la torre · Il simbolo dell'Agip, un leone alato",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sull'Agip e il cane a sei zampe è facilissima: la conoscono tutti a livello nazionale e non c'entra con la specificità del quartiere.",
+   "Il fatto su via Sant'Andrea Corsini riduce il legame col quartiere alla sola intitolazione di una strada per raccontare la biografia di un santo fiorentino.",
+   "Il santuario del Divino Amore si trova sull'Ardeatina/Castel di Leva, fuori dall'area di copertura dichiarata per Torrino."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia dell'Agip con un fatto locale e verosimile legato all'EUR o a Torrino, evitando domande di cultura generale su marchi famosi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire il fatto sul Divino Amore con una storia interna al perimetro di Torrino, Mezzocammino o Decima.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Evitare aneddoti basati solo sul nome di una via (Sant'Andrea Corsini) senza un legame effettivo con la storia del territorio.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Divino Amore si trova in zona Castel di Leva / Agro Romano sull'Ardeatina, ben oltre il quadrante assegnato a Torrino da vicino."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1263,
+   "token_out": 419,
+   "usd": 0.00252,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi la voce e la scritta dicono solo «Torrino» anziché «quartiere Torrino».",
+   "-0.5 lieve per la schermata finale delle fonti e crediti ferma oltre 3 secondi prima della chiusura.",
+   "Formato, animazione delle carte, ritmo e chiarezza delle risposte ben realizzati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 modificare la prima scritta e la voce: dire «Tre cose sul quartiere Torrino» anziché solo «Torrino».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51:50 accorciare la schermata finale con le fonti e crediti per evitare tempi morti e chiudere entro 2-3 secondi dalla fine del parlato.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5993,
+   "token_out": 291,
+   "usd": 0.00559,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il Divino Amore si trova in zona Castel di Leva / Agro Romano sull'Ardeatina, ben oltre il quadrante assegnato a Torrino da vicino."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Il Divino Amore si trova in zona Castel di Leva / Agro Romano sull'Ardeatina, ben oltre il quadrante assegnato a Torrino da vicino."
+ ],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:48",
+ "contenuto_v1": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia è troppo facile: chiunque in Italia conosce il cane a sei zampe dell'Agip/Eni, non serve conoscere il quartiere.",
+   "Il legame con il quartiere è debolissimo: citare solo un nome di via (via Sant'Andrea Corsini) o una sede aziendale generica non racconta la zona.",
+   "Il Divino Amore si trova fuori dal perimetro di competenza coperto dall'account Torrino da vicino."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la bugia dell'Agip con una che richieda conoscenza del quartiere (EUR/Torrino) e non una nozione di cultura generale/marchi famosi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire il fatto sul Divino Amore con una curiosità che ricada davvero nell'area del canale (Torrino, Mostacciano, Decima, Mezzocammino o EUR).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Nel fatto su Sant'Andrea Corsini, spiegare il vero legame storico con la zona del Torrino anziché limitarsi alla biografia del santo che dà nome alla via.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Santuario del Divino Amore si trova a Castel di Leva, fuori dalle zone coperte dalla pagina Torrino da vicino."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1166,
+   "token_out": 418,
+   "usd": 0.00244,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

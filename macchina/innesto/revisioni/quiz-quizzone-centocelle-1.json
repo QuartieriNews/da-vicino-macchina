@@ -1,0 +1,56 @@
+{
+ "id": "quiz-quizzone-centocelle-1",
+ "rubrica": "il-quizzone",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-quizzone-centocelle-1.mp4",
+ "titolo": "Un pioniere del volo arriva a Centocelle con il suo aereo. Chi è?",
+ "contenuto": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Episodio storico fondamentale, identitario e legato al quartiere (la nascita del primo aeroporto italiano)",
+   "Domanda stimolante per chi vive a Centocelle, con opzioni credibili di pionieri dell'aviazione",
+   "Il raddoppio sul primo pilota italiano addestrato da Wright è perfettamente coerente e incuriosisce"
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1186,
+   "token_out": 146,
+   "usd": 0.00144,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 15 s la prima domanda arriva in ritardo rispetto ai 12 secondi massimi previsti (-1 punto grave).",
+   "Ottima la pelle grafica coerente con l'epoca (1909), l'uso della ruota e l'immagine d'archivio specifica per la risposta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:15 accorciare la sigla del tabellone e la rotazione della ruota per far comparire la domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5618,
+   "token_out": 222,
+   "usd": 0.00505,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:27"
+}

@@ -1,0 +1,52 @@
+{
+ "id": "quiz-una-e-falsa-trieste-salario-3",
+ "rubrica": "una-e-falsa",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/rifatti/quiz-una-e-falsa-trieste-salario-3/quiz-una-e-falsa-trieste-salario-3.mp4",
+ "titolo": "Winckelmann, morto a Roma · Villa Albani e il Parnaso di Mengs · Annibale al Ponte Salario",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti sono perfettamente legati al territorio (Villa Albani, piazza Winckelmann, Ponte Salario/Aniene).",
+   "La bugia è ottima: fa perno sul paradosso che l'archeologo di piazza Winckelmann fu ucciso proprio nella città di Trieste, creando un gioco perfetto con il quartiere Trieste.",
+   "La correzione finale offre un aneddoto storico vero, brillante e non banale."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1268,
+   "token_out": 163,
+   "usd": 0.00156,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura e tempistiche perfette rispetto al format della rubrica.",
+   "Regola dei nomi rispettata fin dal primo secondo con «quartieri Trieste e Salario».",
+   "Presenza puntuale del «Ci sei cascato?» e dell'invito finale all'interazione."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6355,
+   "token_out": 136,
+   "usd": 0.00528,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "picco audio -0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 3.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-29 22:11",
+ "rifatto": "29 novembre: rifatta solo l'apertura, con «quartiere» nella prima frase della voce e nella prima scritta"
+}

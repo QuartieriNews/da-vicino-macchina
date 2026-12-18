@@ -1,0 +1,136 @@
+{
+ "durata_s": 53.1,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -13.9,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Montesacro 1948 una domanda per chi ama il cinema ed ecco a voi il quizzone di Montesacro gira la ruota tema di oggi cinema nel 1948 vicino a Ponte Dazio un grande regista gira alcune scene di un capolavoro quale? Shusha, ladri di biciclette o unberto di 5 secondi? ladri di biciclette! Vittorio di Sica gira qui vicino al Ponte alcune scene del film il ponte era nato nel 1922 per la città giardino raddoppi ponte Dazio porta il nome di un re chi era? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.1,
+    "t": "Montesacro 1948 una domanda per chi ama il cinema ed ecco a voi il quizzone di"
+   },
+   {
+    "da": 9.1,
+    "a": 20.1,
+    "t": "Montesacro gira la ruota tema di oggi cinema nel 1948 vicino a Ponte Dazio un"
+   },
+   {
+    "da": 20.1,
+    "a": 25.9,
+    "t": "grande regista gira alcune scene di un capolavoro quale? Shusha, ladri di"
+   },
+   {
+    "da": 25.9,
+    "a": 38.4,
+    "t": "biciclette o unberto di 5 secondi? ladri di biciclette! Vittorio di Sica gira qui vicino"
+   },
+   {
+    "da": 38.4,
+    "a": 44.2,
+    "t": "al Ponte alcune scene del film il ponte era nato nel 1922 per la città giardino"
+   },
+   {
+    "da": 44.2,
+    "a": 50.6,
+    "t": "raddoppi ponte Dazio porta il nome di un re chi era? rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 50.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.7 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.29 LUFS, picco -0.15)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   14.600000381469727,
+   13.800000190734863,
+   5.800000190734863
+  ],
+  [
+   14.899999618530273,
+   21.5,
+   4.800000190734863
+  ],
+  [
+   10.399999618530273,
+   28.5,
+   2.9000000953674316
+  ],
+  [
+   11.199999809265137,
+   19.799999237060547,
+   0.699999988079071
+  ],
+  [
+   11.399999618530273,
+   19.0,
+   9.5
+  ],
+  [
+   29.299999237060547,
+   3.5999999046325684,
+   0.800000011920929
+  ],
+  [
+   29.100000381469727,
+   3.5,
+   0.699999988079071
+  ],
+  [
+   29.0,
+   3.700000047683716,
+   0.800000011920929
+  ],
+  [
+   29.0,
+   17.299999237060547,
+   0.800000011920929
+  ],
+  [
+   29.200000762939453,
+   19.899999618530273,
+   5.800000190734863
+  ],
+  [
+   21.799999237060547,
+   8.399999618530273,
+   0.5
+  ],
+  [
+   17.299999237060547,
+   34.29999923706055,
+   1.2999999523162842
+  ],
+  [
+   17.5,
+   34.900001525878906,
+   6.599999904632568
+  ],
+  [
+   17.100000381469727,
+   34.29999923706055,
+   6.0
+  ],
+  [
+   23.5,
+   18.100000381469727,
+   3.4000000953674316
+  ],
+  [
+   23.399999618530273,
+   24.299999237060547,
+   13.600000381469727
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.56
+}

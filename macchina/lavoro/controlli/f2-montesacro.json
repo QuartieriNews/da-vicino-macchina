@@ -1,0 +1,53 @@
+{
+ "durata_s": 51.71,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": 0.8,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero Montesacro? Una di queste tre è falsa. Uno è il mio flagliano che abitò a Montesacro vince il primo premio strega nel 1947. Due sulla tomba del poeta di Via San Nanzaro, Apollo e Minerva sono diventati Davide e Giuditta. Taccunca d'oro sulla metro B1 ha aperto nel 2005. Qual è falsa? Quattro secondi. Vero, due, vero, tre. Falso! Nel 2005 sono partiti i cantieri. La fermata ha aperto il 13 giugno 2012. L'avevi capito? Scriviti nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 5.1,
+    "t": "Conosci davvero Montesacro? Una di queste tre è falsa."
+   },
+   {
+    "da": 5.1,
+    "a": 13.1,
+    "t": "Uno è il mio flagliano che abitò a Montesacro vince il primo premio strega nel 1947."
+   },
+   {
+    "da": 13.1,
+    "a": 21.0,
+    "t": "Due sulla tomba del poeta di Via San Nanzaro, Apollo e Minerva sono diventati Davide e Giuditta."
+   },
+   {
+    "da": 21.0,
+    "a": 29.4,
+    "t": "Taccunca d'oro sulla metro B1 ha aperto nel 2005. Qual è falsa? Quattro secondi."
+   },
+   {
+    "da": 29.4,
+    "a": 43.3,
+    "t": "Vero, due, vero, tre. Falso! Nel 2005 sono partiti i cantieri. La fermata ha aperto il 13 giugno 2012."
+   },
+   {
+    "da": 43.3,
+    "a": 47.7,
+    "t": "L'avevi capito? Scriviti nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 47.7,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.5,
+ "avvisi": [
+  "picco audio 0.8 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "scritto-qui-primavalle-05-la-fanciulla-straniera",
+ "rubrica": "scritto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A5/a/scritto-qui-primavalle-05-la-fanciulla-straniera-1080p.mp4",
+ "titolo": "scritto qui primavalle 05 la fanciulla straniera",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il punto panoramico di Monte Mario (probabilmente lo Zodiaco o il parco) è molto riconoscibile per chi vive in zona.",
+   "Il libro della scrittrice di fine Ottocento Giulia Turco Turcati Lazzari è una riscoperta insolita e curiosa.",
+   "La trama e la dinamica descritte sono un po' troppo generiche e non creano una vera tensione narrativa che invogli a leggere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio il punto esatto di Monte Mario (es. il viale del parco, Villa Mellini o il piazzale astronomico) invece della generica dicitura 'sulle tre ragazze' (forse garitte/terrazze).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Rendere più intrigante la domanda/svolta: chiarire cosa colpisce davvero Anna per dare una ricompensa più forte a chi ascolta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1000,
+   "token_out": 308,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 22 s e a 31 s viene mostrato il Tevere a livello del fiume, immagine incoerente con il racconto di una vista panoramica dall'alto di Monte Mario (-1 punto).",
+   "Aggiunto mezzo punto (+0,5) per l'ottimo accostamento tra foto d'epoca del 1904 e vedute attuali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 22 s e a 31 s sostituire le inquadrature dal basso del Tevere con viste panoramiche di Roma dall'alto di Monte Mario, coerenti con la narrazione.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4692,
+   "token_out": 240,
+   "usd": 0.00442,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "picco audio -0.6 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 11:15"
+}

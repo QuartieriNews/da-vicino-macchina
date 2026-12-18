@@ -1,0 +1,176 @@
+{
+ "durata_s": 55.1,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'eor c'è un viale che porta il nome di un mare e di un re che ci si ggetto dentro. È viale e geo. Ma chi era? Nel mitogreco e geo è il rediatene. Un anno la città deve mandare a crita sette ragazzi e sette ragazzi da sacrificare al minotauro. Su figlio deseo parte per uccidere il mostro. Il padre gli chiede una cosa sola. Si binci a ridorno i salevele biache. Te sei uccidere il minotauro con l'aiuto di arrianda, ma sulla via del ridorno si è mentica delle vele. E geo vede avvicinarsi una nave con le vele nire. Crede che il filo sia morto e si ggette in mare. Da allora quel mare si chiama Mar e geo. E tu subiale geo di chi colore miteristi le ville.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.8,
+    "t": "All'eor c'è un viale che porta il nome di un mare e di un re che ci si ggetto dentro."
+   },
+   {
+    "da": 6.8,
+    "a": 8.8,
+    "t": "È viale e geo."
+   },
+   {
+    "da": 8.8,
+    "a": 10.0,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 10.0,
+    "a": 13.6,
+    "t": "Nel mitogreco e geo è il rediatene."
+   },
+   {
+    "da": 13.6,
+    "a": 20.0,
+    "t": "Un anno la città deve mandare a crita sette ragazzi e sette ragazzi da sacrificare al minotauro."
+   },
+   {
+    "da": 20.0,
+    "a": 23.3,
+    "t": "Su figlio deseo parte per uccidere il mostro."
+   },
+   {
+    "da": 23.5,
+    "a": 26.3,
+    "t": "Il padre gli chiede una cosa sola."
+   },
+   {
+    "da": 26.3,
+    "a": 30.7,
+    "t": "Si binci a ridorno i salevele biache."
+   },
+   {
+    "da": 30.7,
+    "a": 37.2,
+    "t": "Te sei uccidere il minotauro con l'aiuto di arrianda, ma sulla via del ridorno si è mentica delle vele."
+   },
+   {
+    "da": 37.2,
+    "a": 40.5,
+    "t": "E geo vede avvicinarsi una nave con le vele nire."
+   },
+   {
+    "da": 40.5,
+    "a": 44.2,
+    "t": "Crede che il filo sia morto e si ggette in mare."
+   },
+   {
+    "da": 44.2,
+    "a": 48.0,
+    "t": "Da allora quel mare si chiama Mar e geo."
+   },
+   {
+    "da": 48.0,
+    "a": 52.2,
+    "t": "E tu subiale geo di chi colore miteristi le ville."
+   }
+  ],
+  "fine_voce_s": 52.2,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    14.0,
+    11.100000381469727,
+    3.700000047683716
+   ],
+   [
+    13.800000190734863,
+    11.0,
+    3.700000047683716
+   ],
+   [
+    17.5,
+    23.200000762939453,
+    10.399999618530273
+   ],
+   [
+    24.799999237060547,
+    29.100000381469727,
+    19.399999618530273
+   ],
+   [
+    25.0,
+    31.0,
+    22.0
+   ],
+   [
+    17.5,
+    19.299999237060547,
+    18.0
+   ],
+   [
+    19.600000381469727,
+    27.600000381469727,
+    20.100000381469727
+   ],
+   [
+    28.600000381469727,
+    28.700000762939453,
+    21.899999618530273
+   ],
+   [
+    21.600000381469727,
+    22.700000762939453,
+    19.600000381469727
+   ],
+   [
+    18.5,
+    18.799999237060547,
+    20.600000381469727
+   ],
+   [
+    20.100000381469727,
+    23.299999237060547,
+    20.200000762939453
+   ],
+   [
+    18.799999237060547,
+    20.100000381469727,
+    20.700000762939453
+   ],
+   [
+    13.0,
+    24.600000381469727,
+    14.600000381469727
+   ],
+   [
+    23.899999618530273,
+    26.200000762939453,
+    19.5
+   ],
+   [
+    14.199999809265137,
+    21.899999618530273,
+    4.099999904632568
+   ],
+   [
+    16.700000762939453,
+    26.899999618530273,
+    17.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torrino-5"
+}

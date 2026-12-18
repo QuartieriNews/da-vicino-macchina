@@ -1,0 +1,99 @@
+{
+ "id": "quiz-una-e-falsa-ostia-3",
+ "rubrica": "una-e-falsa",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-b/quiz-una-e-falsa-ostia-3.mp4",
+ "titolo": "I mosaici delle Corporazioni · L'idroscalo, per l'America · Il teatro di Agrippa",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I due fatti su Ostia Antica (mosaici e Agrippa) sono molto basici per chi conosce la zona e sanno un po' di nozione da guida turistica.",
+   "La bugia sull'idroscalo per l'America è ben pensata e la correzione sul Nord Africa e la riapertura offre un dettaglio storico interessante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire uno dei due fatti classici su Ostia Antica con una curiosità più sorprendente della Ostia moderna o del litorale per dare più ritmo al quiz.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'idroscalo di Ostia (intitolato a Carlo Del Prete) fu inaugurato ufficialmente nel 1928 per le linee commerciali, mentre i primi collegamenti e idrovolanti militari/sperimentali sul Tevere risalgono al primo dopoguerra: la data del 1919 come volo per il Nord Africa e chiusura nel 1922 è imprecisa."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1252,
+   "token_out": 311,
+   "usd": 0.00211,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "-0.5 per la schermata finale dei verdetti ferma per oltre 12 secondi (da 38.8 s a 51.0 s).",
+   "-1.0 per la parte inferiore dello schermo lasciata vuota nella sequenza delle carte e nel finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 38.8 s variare la schermata o mostrare immagini storiche dell'idroscalo per non lasciare la grafica ferma oltre 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 05 s riposizionare o ingrandire le schede per riempire meglio la metà inferiore dello schermo.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6644,
+   "token_out": 266,
+   "usd": 0.00598,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: L'idroscalo di Ostia (intitolato a Carlo Del Prete) fu inaugurato ufficialmente nel 1928 per le linee commerciali, mentre i primi collegamenti e idrovolanti militari/sperimentali sul Tevere risalgono al primo dopoguerra: la data del 1919 come volo per il Nord Africa e chiusura nel 1922 è imprecisa."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: L'idroscalo di Ostia (intitolato a Carlo Del Prete) fu inaugurato ufficialmente nel 1928 per le linee commerciali, mentre i primi collegamenti e idrovolanti militari/sperimentali sul Tevere risalgono al primo dopoguerra: la data del 1919 come volo per il Nord Africa e chiusura nel 1922 è imprecisa."
+ ],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s",
+  "immagine ferma 12.2 s da 38.8 s"
+ ],
+ "quando": "2026-11-23 09:45",
+ "contenuto_v1": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre elementi sono fortemente legati al territorio e coprono sia Ostia Antica che l'Idroscalo.",
+   "Due fatti su tre riguardano le nozioni più classiche del parco archeologico, risultando poco sorprendenti per i residenti.",
+   "La bugia sull'idroscalo per l'America è ben calibrata e la spiegazione finale aggiunge un dettaglio storico interessante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire uno dei due fatti su Ostia Antica (molto noti a chi abita in zona) con un aneddoto più insolito su Ostia moderna, Castel Fusano o le dune.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'Idroscalo di Ostia (intitolato a Carlo Del Prete) fu effettivamente progettato attorno al 1919 ma inaugurato per i primi voli commerciali nel 1928, non nel 1919."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1155,
+   "token_out": 290,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il fatto su Flaiano e quello sulla tomba di Sannazzaro (a Napoli, legata alla via) sono curiosi e ben radicati.",
+   "La bugia sull'anno di apertura della metro Conca d'Oro (2005 vs 2012) è debole: chiunque abita nel quartiere ricorda l'apertura recente e i lunghissimi cantieri.",
+   "La spiegazione finale della bugia si limita a correggere una data, senza svelare un aneddoto davvero sorprendente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la bugia su Conca d'Oro meno banale di un semplice errore di data (es. inventare una curiosità sul progetto o sul nome originario della stazione, invece che sull'anno di apertura)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Chiarire meglio il legame di Jacopo Sannazaro con la via del quartiere, dato che la tomba si trova a Napoli",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 938,
+   "token_out": 314,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.0,
+  "g": "Medio",
+  "m": "Sostituire l'affermazione su Sannazaro",
+  "p": "Flaiano a Montesacro è buono; Sannazaro è estraneo",
+  "r": 6.0,
+  "n": "La prima foto è una pagina manoscritta, poco leggibile"
+ },
+ "id": "quiz-una-e-falsa-montesacro-2",
+ "avvisi_codice": [
+  "picco audio 0.8 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La coda finale dopo la voce dura 4 secondi, sopra il limite previsto",
+   "La metà bassa dello schermo rimane spesso vuota durante la presentazione delle carte",
+   "Struttura, ritmo, grafica e chiusura con call to action ben eseguiti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 47 s tagliare 2 secondi di silenzio finale sulla schermata dei crediti",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 6 e 26 s ingrandire le schede o riposizionarle meglio per non lasciare la metà inferiore dello schermo completamente vuota",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5481,
+   "token_out": 234,
+   "usd": 0.00499,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

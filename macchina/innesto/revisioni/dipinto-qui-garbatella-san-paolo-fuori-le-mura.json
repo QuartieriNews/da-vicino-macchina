@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-garbatella-san-paolo-fuori-le-mura",
+ "rubrica": "dipinto-qui",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-garbatella-san-paolo-fuori-le-mura.mp4",
+ "titolo": "dipinto qui garbatella san paolo fuori le mura",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La Basilica di San Paolo fuori le Mura rientra perfettamente nella zona coperta (San Paolo) ed è un luogo iconico e immediatamente riconoscibile.",
+   "Manca completamente l'indicazione del pittore scelto e del cartellino nei dati forniti, rendendo impossibile valutare l'abbinamento artistico.",
+   "San Paolo è un monumento celeberrimo a livello cittadino e mondiale, quindi offre meno effetto sorpresa rispetto a scorci più nascosti di Garbatella o San Paolo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Assicurarsi che a video o nella didascalia compaia il cartellino completo con pittore, anno e spiegazione dell'abbinamento stilistico scelto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere nella didascalia un dettaglio o aneddoto locale meno noto legato alla basilica per dare una ricompensa a chi già conosce il posto.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 836,
+   "token_out": 309,
+   "usd": 0.00179,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8. Aggiunto 0,5 per l'ottima resa visiva dello stile Klimt dorato che si compone gradualmente.",
+   "Struttura e tempi perfetti: domanda immediata nei primi 2 secondi, transizione al museo e split finale dal vero ben riuscito.",
+   "Nessun difetto grave o lieve rilevato."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3027,
+   "token_out": 149,
+   "usd": 0.00283,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:24"
+}

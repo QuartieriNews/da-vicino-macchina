@@ -1,0 +1,256 @@
+{
+ "slug": "primavalle_4",
+ "account": "Primavalle",
+ "color": "#9C3F5E",
+ "mun": "XIV",
+ "street": {
+  "kind": "Via",
+  "name": "della Pineta Sacchetti"
+ },
+ "hook": "Il capolinea della metro A.",
+ "narration": "A Primavalle c'è la via di una famiglia che aveva una villa così bella da cambiare l'architettura d'Europa. Poi la lasciò cadere. È via della Pineta Sacchetti. Ma chi erano? I Sacchetti sono marchesi. Nel Seicento chiamano l'artista Pietro da Cortona a costruire la loro villa di campagna. Nasce il casino del Pigneto, sul crinale della collina, davanti alla valle Aurelia e ai giardini del Vaticano, accanto a una folta pineta. È un'opera che anticipa il Barocco, e influenza architetti in tutta Europa. Ma nel Settecento la villa va in rovina, e nel 1747 i Sacchetti la abbandonano. Della villa oggi non resta quasi nulla. Della pineta, invece, resta il nome: Pineta Sacchetti. E tu, qual è il tuo angolo preferito della Pineta Sacchetti?",
+ "voice": "/home/claude/davicino/work/primavalle_4/voice.wav",
+ "words": "/home/claude/davicino/work/primavalle_4/words.json",
+ "music": "/home/claude/davicino/music/rinasc_1.mp3",
+ "image_credits": "Immagini: Gaspar van Wittel; Rijksmuseum, 1668 (CC0); mappa © OpenStreetMap; Pietro da Cortona (CC BY-SA 4.0); Pietro da Cortona, foto Francesco Bini (CC BY-SA 4.0); Alessandro Specchi; Giuseppe Vasi; Notafly (CC BY-SA 3.0); Jaspar74 (CC BY-SA 4.0).",
+ "sfx": [],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "credit": "Gaspar van Wittel · pubblico dominio",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.25,
+  "zone": "Primavalle",
+  "text": [
+   "Una villa che cambiò l'architettura.",
+   "Poi la lasciarono cadere"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-villa-sacchetti.jpg"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Villa del Pigneto o villa Sacchetti progettata da Pietro da Cortona per i marchesi Sacchetti, sul crinale di fronte alla valle Aurelia e ai giardini vaticani, accanto alla pineta che diede il nome Pigneto e poi Pineto, oggi Pineta Sacchetti, opera che anticipa il Barocco e influenza architetti in tutta Europa, rovina dal Settecento e abbandono nel 1747: voce Villa del Pigneto (data/wiki/pigneto_sacchetti.json).",
+ "opening": {
+  "credit": "Gaspar van Wittel · pubblico dominio",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.25,
+  "zone": "Primavalle",
+  "text": [
+   "Una villa che cambiò l'architettura.",
+   "Poi la lasciarono cadere"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-villa-sacchetti.jpg"
+ },
+ "scenes": [
+  {
+   "type": "print",
+   "cue": [
+    "che",
+    1
+   ],
+   "credit": "Rijksmuseum, 1668 · CC0",
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-detail-van-verlorengegane-plafondschildering-in-de-villa-del-pigneto-rp-p-h-ob-2.jpg"
+  },
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/primavalle_4.png",
+   "zone": "Primavalle · Municipio XIV",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "I",
+    1
+   ],
+   "chip": {
+    "text": "Il cardinale Giulio Sacchetti, di Pietro da Cortona",
+    "cue": [
+     "marchesi.",
+     1
+    ]
+   },
+   "credit": "Pietro da Cortona · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-rome-villa-borghese-2020-p04-cardinal-giulio-sacchetti-by-pietro-da-cortona.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "l'artista",
+    1
+   ],
+   "big": "PIETRO DA CORTONA",
+   "small": [
+    "l'artista della villa"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": [
+    "a",
+    2
+   ],
+   "chip": {
+    "text": "Villa Sacchetti a Castel Fusano, dipinta da Pietro da Cortona",
+    "cue": [
+     "campagna.",
+     1
+    ]
+   },
+   "credit": "Pietro da Cortona, foto Francesco Bini · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-pietro-da-cortona-veduta-di-villa-sacchetti-a-castelfusano-0.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Nasce",
+    1
+   ],
+   "chip": {
+    "text": "Il casino del Pigneto, incisione di Alessandro Specchi",
+    "cue": [
+     "Pigneto,",
+     1
+    ]
+   },
+   "credit": "Alessandro Specchi · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-palazzo-del-pigneto-etching-by-alessandro-specchi.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "accanto",
+    1
+   ],
+   "chip": {
+    "text": "La villa e la pineta, di Gaspar van Wittel",
+    "cue": [
+     "pineta.",
+     2
+    ]
+   },
+   "credit": "Gaspar van Wittel · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-villa-sacchetti.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "È",
+    3
+   ],
+   "chip": {
+    "text": "Il casino del Pigneto, stampa di Giuseppe Vasi",
+    "cue": [
+     "Barocco,",
+     1
+    ]
+   },
+   "credit": "Giuseppe Vasi · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-casino-al-pigneto-del-marchese-sacchetti-g-v-dis-ed-inc-183-to-accompany-delle-m.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "e",
+    4
+   ],
+   "chip": {
+    "text": "Un soffitto della villa, oggi perduto",
+    "cue": [
+     "d'Europa.",
+     1
+    ]
+   },
+   "credit": "Rijksmuseum, 1668 · CC0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-detail-van-verlorengegane-plafondschildering-in-de-villa-del-pigneto-rp-p-h-ob-2-b.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "i",
+    2
+   ],
+   "big": "1747",
+   "small": [
+    "la villa è abbandonata"
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Della",
+    3
+   ],
+   "chip": {
+    "text": "Il Parco del Pineto",
+    "cue": [
+     "nulla.",
+     1
+    ]
+   },
+   "credit": "Foto Notafly · CC BY-SA 3.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-pinetoregionalpark1.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Della",
+    4
+   ],
+   "chip": {
+    "text": "La Pineta Sacchetti",
+    "cue": [
+     "nome:",
+     1
+    ]
+   },
+   "credit": "Foto Jaspar74 · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-pineta-sacchetti-panorama.jpg"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   6
+  ],
+  "question": [
+   "Qual è il tuo angolo preferito",
+   "della Pineta Sacchetti?"
+  ],
+  "q_cue": [
+   "E",
+   6
+  ],
+  "credit": "Foto Jaspar74 · CC BY-SA 4.0",
+  "zoom": [
+   1.12,
+   1.0
+  ],
+  "chip": "Un murale alla Pineta Sacchetti",
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-primavalle-murales-primavalle-pinetasacchetti.jpg"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "id": "chi-era-garbatella-3",
+ "rubrica": "chi-era",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-08-garbatella/Chi era - Garbatella 3 - Via di Sant'Adautto.mp4",
+ "titolo": "Garbatella 3 - Via di Sant'Adautto",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Spiega l'origine curiosa di un nome misterioso sotto cui passano tutti tra Garbatella e San Paolo.",
+   "Il legame con il quartiere è perfetto e visibile: le catacombe e il parco di Commodilla.",
+   "L'aneddoto dell'iscrizione in volgare regala una sorpresa di altissimo valore culturale e locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare che l'iscrizione di Commodilla è considerata una delle prime testimonianze del volgare italiano (spesso contesa con l'indovinello veronese o il placito capuano), per non sembrare troppo assoluti.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [
+   "Definirla in assoluto 'la più antica scritta che conosciamo in volgare' è impreciso: è tra le più antiche (IX secolo), ma contende il primato con l'Indovinello veronese ed è successiva per alcuni studiosi al graffito della Catacomba di San Gennaro a Napoli."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1068,
+   "token_out": 310,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro nei primi 2 secondi con quartiere e targa.",
+   "Ottimo uso visivo della mappa OSM e dei cartellini pertinenti a supporto della narrazione.",
+   "Ritmo coerente con la rubrica e chiusura corretta con domanda sul luogo."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6527,
+   "token_out": 134,
+   "usd": 0.0054,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Definirla in assoluto 'la più antica scritta che conosciamo in volgare' è impreciso: è tra le più antiche (IX secolo), ma contende il primato con l'Indovinello veronese ed è successiva per alcuni studiosi al graffito della Catacomba di San Gennaro a Napoli."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Definirla in assoluto 'la più antica scritta che conosciamo in volgare' è impreciso: è tra le più antiche (IX secolo), ma contende il primato con l'Indovinello veronese ed è successiva per alcuni studiosi al graffito della Catacomba di San Gennaro a Napoli."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:57"
+}

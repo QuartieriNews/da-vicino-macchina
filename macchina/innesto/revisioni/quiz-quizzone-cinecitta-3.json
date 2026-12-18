@@ -1,0 +1,77 @@
+{
+ "id": "quiz-quizzone-cinecitta-3",
+ "rubrica": "il-quizzone",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-a/quiz-quizzone-cinecitta-3.mp4",
+ "titolo": "Sotto gli archi degli acquedotti vivono famiglie nelle baracche. Un prete apre per i loro figli una scuola. Come la chiama?",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Storia potente, radicata esattamente nell'Acquedotto Felice/Parco degli Acquedotti e fondamentale per la memoria del quartiere",
+   "Quiz non banale per un romano qualsiasi, ma vivo nella memoria storica locale",
+   "Ottimo raddoppio che spinge alla curiosità sul significato del numero civico della baracca"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare nella spiegazione o nel testo che si trattava dell'Acquedotto Felice, per legare il fatto a un punto esatto e riconoscibile da chi vive in zona",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1252,
+   "token_out": 216,
+   "usd": 0.00175,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave (nome non dice 'quartiere Cinecittà' all'inizio), -1 grave (la domanda arriva a 16s, oltre i 12s), -0.5 lieve (schermata solo testo da 15s a 25s, ben oltre 3s). Voto finale: 5.5.",
+   "Regola dei nomi violata: a 0s la scritta e la voce dicono solo 'Cinecittà' invece di 'quartiere Cinecittà'.",
+   "Ritmo lento all'inizio: la domanda arriva a 16s e per 10 secondi c'è solo un cartello di testo su sfondo nero senza immagini storiche."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s cambiare la scritta e la traccia vocale iniziale da «Cinecittà» a «quartiere Cinecittà».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 15-25 s accorciare i tempi e inserire un'immagine di repertorio delle baracche/acquedotti sotto la domanda, evitando 10 secondi di cartello solo testo su sfondo nero.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 6-15 s velocizzare sigla e ruota per far comparire la domanda entro 12 secondi dall'inizio.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6349,
+   "token_out": 436,
+   "usd": 0.0064,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città 1969, una storia che i nommi ricordano. Ed ecco a voi il cuizone di C…»): va detto «quartiere Cinecittà»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Cine città 1969, una storia che i nommi ricordano. Ed ecco a voi il cuizone di C…»): va detto «quartiere Cinecittà»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:27"
+}

@@ -1,0 +1,58 @@
+{
+ "durata_s": 54.91,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": 0.3,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero Pietralata? Una di queste tre è falsa. 1. La principessa di Via Galla Placidia fu presa in ostaggio dai visicoti e sposò il loro re, Ataulfo. 2. Re Bibbia prende il nome da un cardinale, da cui discende quasi ogni vescovo di oggi. 3. Il forte Pietralata fu costruito durante la prima guerra mondiale. Quale è falsa? 4 secondi. 2. Vero. 3. Falso. Fu costruito tra il 1881 e il 1885. È il più grande dei 15 forti di Roma. Ci sei cascato? Scrivi uno quale ti sembrava falsa.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.1,
+    "t": "Conosci davvero Pietralata? Una di queste tre è falsa."
+   },
+   {
+    "da": 5.1,
+    "a": 12.6,
+    "t": "1. La principessa di Via Galla Placidia fu presa in ostaggio dai visicoti e sposò il loro re,"
+   },
+   {
+    "da": 12.6,
+    "a": 17.7,
+    "t": "Ataulfo. 2. Re Bibbia prende il nome da un cardinale,"
+   },
+   {
+    "da": 17.7,
+    "a": 24.2,
+    "t": "da cui discende quasi ogni vescovo di oggi. 3. Il forte Pietralata fu costruito durante"
+   },
+   {
+    "da": 24.2,
+    "a": 37.5,
+    "t": "la prima guerra mondiale. Quale è falsa? 4 secondi. 2. Vero. 3. Falso."
+   },
+   {
+    "da": 37.5,
+    "a": 44.8,
+    "t": "Fu costruito tra il 1881 e il 1885. È il più grande dei 15 forti di Roma."
+   },
+   {
+    "da": 44.8,
+    "a": 50.9,
+    "t": "Ci sei cascato? Scrivi uno quale ti sembrava falsa."
+   }
+  ],
+  "fine_voce_s": 50.9,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.3,
+ "avvisi": [
+  "picco audio 0.3 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

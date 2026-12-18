@@ -1,0 +1,64 @@
+{
+ "id": "quiz-quizzone-torre-angela-3",
+ "rubrica": "il-quizzone",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata3-c/quiz-quizzone-torre-angela-3.mp4",
+ "titolo": "Secondo Vasari, il pittore di via Amico Aspertini dipingeva in un modo incredibile. Come?",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale: è una domanda di storia dell'arte che nasce solo dal nome di una via",
+   "Non c'è alcun legame reale tra Amico Aspertini e Torre Angela o Torre Gaia",
+   "Chi vive nel quartiere non può rispondere per esperienza locale ma solo per pura cultura generale"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente soggetto: scegliere un elemento reale, visibile o storico del territorio (es. storia di Torre Gaia, tenute storiche, fontane o casali locali) invece di fare quiz sull'odonomastica",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1243,
+   "token_out": 215,
+   "usd": 0.00174,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: la prima domanda con le opzioni A-B-C arriva solo a 24 s (apertura troppo lunga oltre i 12 s stabiliti, -1 punto).",
+   "Cartello nero di solo testo della domanda (17-24 s) mostrato per ben 7 secondi prima delle opzioni (-0.5 punti).",
+   "Ottima la resa grafica d'epoca e le immagini dedicate per risposta e raddoppio, ma la fase centrale ha un tratto lento (-0.5 punti)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 11-24 s: accorciare la sigla/ruota e far comparire subito le opzioni A-B-C insieme alla domanda entro 12 secondi, riducendo il tempo del cartello di solo testo.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6430,
+   "token_out": 272,
+   "usd": 0.00584,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:36"
+}

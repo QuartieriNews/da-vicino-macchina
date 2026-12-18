@@ -1,0 +1,166 @@
+{
+ "durata_s": 53.63,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.3,
+ "picco_dbfs": -2.2,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Una sera del 1991, un ragazzo fa gli esercizi di Ciriillico, con la televisione acesa. Al Maurizio Costanzo Sciò, un ragazzo come lui racconta i fatti suoi e lui decide di andarci. Scrive una paginetta, un dialogo con il suo superio, chiama il 12, il servizio in formazione della SIP, per avere l'indirizzo e la spedisce. Lo chiamano. Quei ragazzo è Valerio Mastandrea, cresciuto alla garbatella. Debutate a Troon nel 1993, a cinema l'anno dopo. Nel 1997, con tutti giù per terra, vince la grolla d'oro e un pardo al festival di Locarno. Poi, quattro Daviti di Donatello, la prima cosa bella, gli equili bristi, viva la libertà, fiora, e passa anche di trolla macchina da presa. Ride nel 2018 e nonostante nel 2024.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 7.0,
+    "t": "Una sera del 1991, un ragazzo fa gli esercizi di Ciriillico, con la televisione acesa."
+   },
+   {
+    "da": 7.0,
+    "a": 13.0,
+    "t": "Al Maurizio Costanzo Sciò, un ragazzo come lui racconta i fatti suoi e lui decide di andarci."
+   },
+   {
+    "da": 13.0,
+    "a": 18.8,
+    "t": "Scrive una paginetta, un dialogo con il suo superio, chiama il 12, il servizio in formazione"
+   },
+   {
+    "da": 18.8,
+    "a": 22.0,
+    "t": "della SIP, per avere l'indirizzo e la spedisce."
+   },
+   {
+    "da": 22.0,
+    "a": 23.2,
+    "t": "Lo chiamano."
+   },
+   {
+    "da": 23.8,
+    "a": 27.8,
+    "t": "Quei ragazzo è Valerio Mastandrea, cresciuto alla garbatella."
+   },
+   {
+    "da": 27.8,
+    "a": 31.9,
+    "t": "Debutate a Troon nel 1993, a cinema l'anno dopo."
+   },
+   {
+    "da": 31.9,
+    "a": 38.7,
+    "t": "Nel 1997, con tutti giù per terra, vince la grolla d'oro e un pardo al festival di Locarno."
+   },
+   {
+    "da": 38.7,
+    "a": 44.9,
+    "t": "Poi, quattro Daviti di Donatello, la prima cosa bella, gli equili bristi, viva la libertà, fiora,"
+   },
+   {
+    "da": 44.9,
+    "a": 47.3,
+    "t": "e passa anche di trolla macchina da presa."
+   },
+   {
+    "da": 47.3,
+    "a": 51.5,
+    "t": "Ride nel 2018 e nonostante nel 2024."
+   }
+  ],
+  "fine_voce_s": 51.5,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.899999618530273,
+    24.5,
+    14.600000381469727
+   ],
+   [
+    8.800000190734863,
+    24.5,
+    17.399999618530273
+   ],
+   [
+    8.600000381469727,
+    21.700000762939453,
+    8.199999809265137
+   ],
+   [
+    8.800000190734863,
+    27.0,
+    8.800000190734863
+   ],
+   [
+    8.899999618530273,
+    22.899999618530273,
+    14.5
+   ],
+   [
+    9.699999809265137,
+    22.0,
+    16.799999237060547
+   ],
+   [
+    9.699999809265137,
+    22.0,
+    13.5
+   ],
+   [
+    38.599998474121094,
+    34.0,
+    25.700000762939453
+   ],
+   [
+    7.400000095367432,
+    14.399999618530273,
+    7.5
+   ],
+   [
+    5.800000190734863,
+    23.799999237060547,
+    10.5
+   ],
+   [
+    5.800000190734863,
+    16.5,
+    6.900000095367432
+   ],
+   [
+    5.800000190734863,
+    35.70000076293945,
+    11.300000190734863
+   ],
+   [
+    5.699999809265137,
+    18.899999618530273,
+    5.400000095367432
+   ],
+   [
+    4.099999904632568,
+    12.300000190734863,
+    7.400000095367432
+   ],
+   [
+    4.300000190734863,
+    19.899999618530273,
+    2.5
+   ],
+   [
+    13.800000190734863,
+    25.200000762939453,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-valerio-mastandrea"
+}

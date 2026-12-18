@@ -1,0 +1,183 @@
+{
+ "durata_s": 54.97,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.4,
+ "picco_dbfs": -2.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "6.8.1943 mentre in nazisti rastrella non il gatto di Roma uno spedale di via dei monti di Creta, un frate medico, una scondenico ridoglia alcuni Braifuga si chiama i manuoli Stablon, viene dal Trentino a 13 anni per del padre fa il farneame per aiutare la madre poi entra in una congregazione religiosa e i superiori gli chiedano di lasciare la teologia per la medicina la Roma servi un medico per il nuovo spedale della pelle, Lidi nei mesi dell'occupazione registreri fuggati come malati espalma pomate sulla loro pelle per l'enderli cremibili di salva un centinaio tra cui 152 Braini nel 1992 i sopravvissuti mettono una Targa nell'istituto numerosi e Brai trovarono al silo, confort e sostegno e nel 2001 lo gli avvascemelo riconosce giusto tra le nazioni",
+  "segmenti": [
+   {
+    "da": 0.5,
+    "a": 3.5,
+    "t": "6.8.1943"
+   },
+   {
+    "da": 3.5,
+    "a": 6.5,
+    "t": "mentre in nazisti rastrella non il gatto di Roma"
+   },
+   {
+    "da": 6.5,
+    "a": 11.5,
+    "t": "uno spedale di via dei monti di Creta, un frate medico, una scondenico ridoglia alcuni Braifuga"
+   },
+   {
+    "da": 11.5,
+    "a": 15.5,
+    "t": "si chiama i manuoli Stablon, viene dal Trentino"
+   },
+   {
+    "da": 15.5,
+    "a": 18.5,
+    "t": "a 13 anni per del padre fa il farneame per aiutare la madre"
+   },
+   {
+    "da": 18.5,
+    "a": 21.5,
+    "t": "poi entra in una congregazione religiosa"
+   },
+   {
+    "da": 21.5,
+    "a": 24.5,
+    "t": "e i superiori gli chiedano di lasciare la teologia per la medicina"
+   },
+   {
+    "da": 24.5,
+    "a": 28.5,
+    "t": "la Roma servi un medico per il nuovo spedale della pelle, Lidi"
+   },
+   {
+    "da": 28.5,
+    "a": 31.5,
+    "t": "nei mesi dell'occupazione registreri fuggati come malati"
+   },
+   {
+    "da": 31.5,
+    "a": 34.5,
+    "t": "espalma pomate sulla loro pelle per l'enderli cremibili"
+   },
+   {
+    "da": 34.5,
+    "a": 38.5,
+    "t": "di salva un centinaio tra cui 152 Braini"
+   },
+   {
+    "da": 38.5,
+    "a": 42.5,
+    "t": "nel 1992 i sopravvissuti mettono una Targa nell'istituto"
+   },
+   {
+    "da": 42.5,
+    "a": 46.5,
+    "t": "numerosi e Brai trovarono al silo, confort e sostegno"
+   },
+   {
+    "da": 46.5,
+    "a": 50.5,
+    "t": "e nel 2001 lo gli avvascemelo riconosce giusto tra le nazioni"
+   }
+  ],
+  "fine_voce_s": 50.5,
+  "inizio_voce_s": 0.5
+ },
+ "coda_s": 4.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    37.400001525878906,
+    38.400001525878906,
+    34.400001525878906
+   ],
+   [
+    36.79999923706055,
+    40.0,
+    40.5
+   ],
+   [
+    17.799999237060547,
+    17.5,
+    29.399999618530273
+   ],
+   [
+    13.899999618530273,
+    15.5,
+    16.0
+   ],
+   [
+    28.100000381469727,
+    34.0,
+    28.700000762939453
+   ],
+   [
+    9.600000381469727,
+    30.299999237060547,
+    30.100000381469727
+   ],
+   [
+    5.300000190734863,
+    13.600000381469727,
+    11.699999809265137
+   ],
+   [
+    30.700000762939453,
+    30.100000381469727,
+    25.100000381469727
+   ],
+   [
+    4.699999809265137,
+    11.199999809265137,
+    9.300000190734863
+   ],
+   [
+    4.400000095367432,
+    18.100000381469727,
+    9.300000190734863
+   ],
+   [
+    6.5,
+    13.699999809265137,
+    11.0
+   ],
+   [
+    30.5,
+    34.599998474121094,
+    23.200000762939453
+   ],
+   [
+    34.900001525878906,
+    34.5,
+    28.299999237060547
+   ],
+   [
+    4.300000190734863,
+    29.100000381469727,
+    10.199999809265137
+   ],
+   [
+    5.099999904632568,
+    11.5,
+    11.800000190734863
+   ],
+   [
+    10.100000381469727,
+    24.100000381469727,
+    10.300000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-aurelio-emanuele-stablum"
+}

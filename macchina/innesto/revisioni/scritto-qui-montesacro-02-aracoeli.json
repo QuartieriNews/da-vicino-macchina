@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-montesacro-02-aracoeli",
+ "rubrica": "scritto-qui",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-montesacro-02-aracoeli-1080p.mp4",
+ "titolo": "scritto qui montesacro 02 aracoeli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il romanzo di Elsa Morante è reale e affascinante per il quartiere.",
+   "Manca del tutto un luogo preciso e riconoscibile: si cita solo Montesacro in generale.",
+   "La promessa della rubrica (riconoscere il posto prima di scoprire il libro) viene meno senza un riferimento topografico chiaro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare il punto esatto o l'indirizzo della casa a Montesacro raccontata nel romanzo per rendere il posto riconoscibile a chi ci abita.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggere la grafia di Aracoeli e Elsa Morante nei testi a schermo.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1020,
+   "token_out": 258,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "+0,5 per l'ottima trovata grafica del cartellino con la correzione 'Monte Sacro / Totetaco' a 00:18.",
+   "Struttura e ritmo perfetti: aggancio immediato col quartiere, immagini pertinenti e rivelazione finale chiara ed elegante."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4601,
+   "token_out": 145,
+   "usd": 0.00399,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:23"
+}

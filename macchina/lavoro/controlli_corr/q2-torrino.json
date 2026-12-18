@@ -1,0 +1,145 @@
+{
+ "durata_s": 58.1,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Torrino 1931 una domanda per chi passa da piazza Marconi ed ecco a voi il qui zone di Torrino gira la ruota tema di oggi primati 12 ottobre 1931 dalla stazione radio di roma guglielmo marconi accende le luci di un monumento dall'altra parte del mondo quale la statua della libertà il Cristo di rio o la torre i fel 5 secondi Cristo di rio il segnale partì da roma passò da pisa e arrivò in brasil e a rio si accesero le luci della statua raddoppi l'obelisco per marconi all euro fu cominciato nel 1939 quando fu inaugurato rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.7,
+    "t": "Torrino 1931 una domanda per chi passa da piazza Marconi ed ecco a voi il qui"
+   },
+   {
+    "da": 7.7,
+    "a": 15.2,
+    "t": "zone di Torrino gira la ruota tema di oggi primati"
+   },
+   {
+    "da": 15.2,
+    "a": 21.9,
+    "t": "12 ottobre 1931 dalla stazione radio di roma guglielmo marconi accende le luci di"
+   },
+   {
+    "da": 21.9,
+    "a": 26.8,
+    "t": "un monumento dall'altra parte del mondo quale la statua della libertà il"
+   },
+   {
+    "da": 26.8,
+    "a": 39.0,
+    "t": "Cristo di rio o la torre i fel 5 secondi Cristo di rio il segnale partì da roma"
+   },
+   {
+    "da": 39.0,
+    "a": 45.0,
+    "t": "passò da pisa e arrivò in brasil e a rio si accesero le luci della statua"
+   },
+   {
+    "da": 45.0,
+    "a": 51.3,
+    "t": "raddoppi l'obelisco per marconi all euro fu cominciato nel 1939 quando fu"
+   },
+   {
+    "da": 51.3,
+    "a": 55.4,
+    "t": "inaugurato rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 55.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.7,
+ "correzioni_codice": [
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.17 LUFS, picco -0.19)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   17.700000762939453,
+   18.100000381469727,
+   5.699999809265137
+  ],
+  [
+   19.299999237060547,
+   26.399999618530273,
+   6.400000095367432
+  ],
+  [
+   10.199999809265137,
+   27.399999618530273,
+   3.0999999046325684
+  ],
+  [
+   10.5,
+   20.0,
+   8.899999618530273
+  ],
+  [
+   31.799999237060547,
+   8.0,
+   0.800000011920929
+  ],
+  [
+   32.29999923706055,
+   8.300000190734863,
+   1.0
+  ],
+  [
+   31.799999237060547,
+   7.699999809265137,
+   0.5
+  ],
+  [
+   32.099998474121094,
+   21.899999618530273,
+   0.8999999761581421
+  ],
+  [
+   32.0,
+   27.600000381469727,
+   7.099999904632568
+  ],
+  [
+   31.899999618530273,
+   27.100000381469727,
+   3.700000047683716
+  ],
+  [
+   16.299999237060547,
+   29.899999618530273,
+   3.9000000953674316
+  ],
+  [
+   16.200000762939453,
+   30.100000381469727,
+   6.699999809265137
+  ],
+  [
+   19.5,
+   6.099999904632568,
+   2.299999952316284
+  ],
+  [
+   19.100000381469727,
+   36.0,
+   2.0999999046325684
+  ],
+  [
+   19.200000762939453,
+   39.5,
+   13.300000190734863
+  ],
+  [
+   11.899999618530273,
+   16.100000381469727,
+   9.199999809265137
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.56
+}

@@ -1,0 +1,188 @@
+{
+ "durata_s": 59.07,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Prati, 1965, una domanda per chi passa da Piazza Cavura. E' ecco a voi il cui sono i di Prati! Gira la ruota! Tema di oggi storia! 1965, al Teatro Adriano, in Piazza Cavura, suona un gruppo nella sua unica serie di concerti in Italia. Chi è? Ibitols, Irolling Stones o Ipink Floyd. Cinque secondi. Ibitols! Funda loro unica serie di concerti in Italia e Roma era una delle tappe. Dal dopo guerra, l'Adriano era un cinema, ma ospitava ancora spettacoli dal pino. Radopi, il Teatro era stato inaugurato nel 1898 con un opera l'Irica. Quale? Prespondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.9,
+    "t": "Prati, 1965, una domanda per chi passa da Piazza Cavura."
+   },
+   {
+    "da": 5.9,
+    "a": 9.7,
+    "t": "E' ecco a voi il cui sono i di Prati!"
+   },
+   {
+    "da": 9.7,
+    "a": 13.2,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 13.2,
+    "a": 15.6,
+    "t": "Tema di oggi storia!"
+   },
+   {
+    "da": 15.6,
+    "a": 23.7,
+    "t": "1965, al Teatro Adriano, in Piazza Cavura, suona un gruppo nella sua unica serie di concerti"
+   },
+   {
+    "da": 23.7,
+    "a": 24.7,
+    "t": "in Italia."
+   },
+   {
+    "da": 24.7,
+    "a": 25.7,
+    "t": "Chi è?"
+   },
+   {
+    "da": 25.7,
+    "a": 29.0,
+    "t": "Ibitols, Irolling Stones o Ipink Floyd."
+   },
+   {
+    "da": 29.0,
+    "a": 30.0,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 30.2,
+    "a": 36.5,
+    "t": "Ibitols!"
+   },
+   {
+    "da": 36.5,
+    "a": 41.6,
+    "t": "Funda loro unica serie di concerti in Italia e Roma era una delle tappe."
+   },
+   {
+    "da": 41.6,
+    "a": 46.2,
+    "t": "Dal dopo guerra, l'Adriano era un cinema, ma ospitava ancora spettacoli dal pino."
+   },
+   {
+    "da": 46.2,
+    "a": 52.4,
+    "t": "Radopi, il Teatro era stato inaugurato nel 1898 con un opera l'Irica."
+   },
+   {
+    "da": 52.4,
+    "a": 53.4,
+    "t": "Quale?"
+   },
+   {
+    "da": 53.4,
+    "a": 54.4,
+    "t": "Prespondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 54.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.7,
+ "tagli_al_minuto": 5.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.899999618530273,
+    22.399999618530273,
+    9.199999809265137
+   ],
+   [
+    17.700000762939453,
+    32.5,
+    9.300000190734863
+   ],
+   [
+    10.199999809265137,
+    27.0,
+    2.799999952316284
+   ],
+   [
+    11.600000381469727,
+    20.0,
+    0.699999988079071
+   ],
+   [
+    27.600000381469727,
+    8.0,
+    0.800000011920929
+   ],
+   [
+    27.700000762939453,
+    8.0,
+    0.800000011920929
+   ],
+   [
+    27.700000762939453,
+    8.199999809265137,
+    1.0
+   ],
+   [
+    27.299999237060547,
+    18.299999237060547,
+    0.5
+   ],
+   [
+    27.5,
+    23.799999237060547,
+    6.099999904632568
+   ],
+   [
+    2.5,
+    0.6000000238418579,
+    1.399999976158142
+   ],
+   [
+    14.199999809265137,
+    41.099998474121094,
+    2.0
+   ],
+   [
+    14.199999809265137,
+    41.70000076293945,
+    6.0
+   ],
+   [
+    14.100000381469727,
+    41.0,
+    5.5
+   ],
+   [
+    26.899999618530273,
+    32.20000076293945,
+    8.0
+   ],
+   [
+    26.600000381469727,
+    38.0,
+    17.799999237060547
+   ],
+   [
+    10.199999809265137,
+    15.5,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Prati, 1965, una domanda per chi passa da Piazza Cavura. E' ecco a voi il cui so…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-prati-4"
+}

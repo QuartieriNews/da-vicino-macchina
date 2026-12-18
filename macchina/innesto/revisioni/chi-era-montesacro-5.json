@@ -1,0 +1,66 @@
+{
+ "id": "chi-era-montesacro-5",
+ "rubrica": "chi-era",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-03-montesacro/Chi era - Montesacro 5 - Viale Gottardo.mp4",
+ "titolo": "Montesacro 5 - Viale Gottardo",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "La via è intitolata al massiccio/passo del San Gottardo (come molte vie alpine di Città Giardino), non a Louis Favre: l'impostazione 'Chi era?' è forzata.",
+   "Il legame con il quartiere è puramente toponomastico: non c'è alcun rapporto reale tra Montesacro e la storia del traforo.",
+   "La domanda finale è generica e priva di senso per chi vive nel quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Chiarire subito che a Città Giardino le vie hanno nomi di passi e montagne alpine, spiegando perché proprio il Gottardo finì nella toponomastica del quartiere invece di fingere che la via sia dedicata a Louis Favre.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformulare la domanda finale legandola alla vita del quartiere (per esempio chiedendo se sapevano dell'origine del nome delle vie alpine a Città Giardino).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Viale Gottardo a Montesacro è intitolato al massiccio/passo montano del San Gottardo nel contesto tematico delle Alpi di Città Giardino, non a Louis Favre né specificamente alla sola galleria ferroviaria."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1087,
+   "token_out": 379,
+   "usd": 0.00224,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Punto di partenza 8: aggancio chiaro nei primi 2 secondi, ottima targa e mappa OSM ben visibile.",
+   "Narrazione visiva ben calibrata con immagini d'archivio storiche pertinenti e cartellini precisi.",
+   "Chiusura efficace che torna sul luogo con domanda sia scritta che pronunciata a voce."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6433,
+   "token_out": 143,
+   "usd": 0.00536,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Viale Gottardo a Montesacro è intitolato al massiccio/passo montano del San Gottardo nel contesto tematico delle Alpi di Città Giardino, non a Louis Favre né specificamente alla sola galleria ferroviaria."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Viale Gottardo a Montesacro è intitolato al massiccio/passo montano del San Gottardo nel contesto tematico delle Alpi di Città Giardino, non a Louis Favre né specificamente alla sola galleria ferroviaria."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:01"
+}

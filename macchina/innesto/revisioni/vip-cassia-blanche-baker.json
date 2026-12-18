@@ -1,0 +1,77 @@
+{
+ "id": "vip-cassia-blanche-baker",
+ "rubrica": "vip-del-quartiere",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/cassia/vip-cassia-blanche-baker.mp4",
+ "titolo": "vip cassia blanche baker",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale della rubrica: chi ci ha solo studiato non basta per qualificare il VIP del quartiere.",
+   "Il personaggio (Blanche Baker) è poco conosciuto dal grande pubblico locale e non ha un vero legame vissuto con la Cassia oltre alla scuola frequentata.",
+   "La domanda finale («Ci siete mai passati davanti?») parla della scuola e non del personaggio, debole e poco coinvolgente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare soggetto: la regola della rubrica esclude esplicitamente chi ha soltanto studiato nel quartiere, serve un VIP che ci sia nato, cresciuto o abbia vissuto stabilmente (con indirizzo o casa).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Se si vuole raccontare la scuola americana (AOSR), impostare il reel come curiosità/storia del quartiere e non come rubrica VIP.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "La AOSR (American Overseas School of Rome) si è trasferita nella sede attuale di via Cassia nel 1952, non nel 1946 (anno della fondazione, avvenuta altrove a Roma)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1048,
+   "token_out": 358,
+   "usd": 0.00213,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 punto perché all'inizio compare solo «Cassia» e non «quartiere Cassia» come richiesto dalla regola dei nomi.",
+   "-1 punto perché gran parte del video (da 0:11 a 0:41, ben 30 secondi) è occupata solo da cartelli di testo su sfondo a tenda rossa invece di foto reali dei personaggi o dei luoghi.",
+   "-0,5 punti per la lunga sequenza lenta di cartelli grafici priva di immagini fotografiche reali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 la prima scritta e la prima frase dicono «sulla Cassia» / «Sulla via Cassia»: cambiare in «nel quartiere Cassia» come prescritto dalla regola dei nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "da 00:11 a 00:41 sostituire la lunga sequenza di cartelli di solo testo su tendaggio rosso con foto d'epoca di Blanche Baker, Carroll Baker, Jack Garfein o fotogrammi storici della serie TV.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5937,
+   "token_out": 351,
+   "usd": 0.00577,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Sulla via Cassia c'è la america noversi schulo vrom la scuola americana tra le s…»): va detto «quartiere Cassia»",
+  "fatto da verificare: La AOSR (American Overseas School of Rome) si è trasferita nella sede attuale di via Cassia nel 1952, non nel 1946 (anno della fondazione, avvenuta altrove a Roma)."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:20"
+}

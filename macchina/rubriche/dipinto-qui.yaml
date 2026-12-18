@@ -1,0 +1,66 @@
+nome: "Dipinto qui"
+slug: dipinto-qui
+stato: prova
+promessa: "Un luogo del quartiere che diventa un quadro alla maniera di un grande pittore: indovini il posto e il pittore?"
+pubblico: "chi abita nel quartiere o ci passa ogni giorno"
+
+calendario:
+  giorno: mercoledì
+  riserva: false
+  carosello: true
+
+reel:
+  durata_s: [20, 30]
+  voce: "nessuna"
+  modello_voce: ""
+  musica: "dipinto-qui-pianoforte-lento-01"
+  struttura:
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "foglio vuoto e la domanda «Bella come un dipinto. Sì, ma di chi?»"}
+    - {momento: il quadro nasce, da_s: 2, a_s: 13, cosa: "il quadro nasce a pezzi con il gesto del pittore; a metà «Indovina il posto. E il pittore.»"}
+    - {momento: rivelazione, da_s: 14, a_s: 20, cosa: "il quadro in cornice su una parete da museo; il cartellino rivela il pittore, poi il luogo con anno e autore"}
+    - {momento: dal vero, da_s: 20, a_s: 24, cosa: "metà quadro diventa la foto vera, con la domanda «Più bella dipinta o dal vero?»"}
+  stile: "carta, gesto del pittore, cornice e cartellino da museo; niente voce, musica lenta"
+  codice: "claude/dipinto-qui-codice-pittori.md"
+
+soggetti:
+  materia: limitata
+  fonti:
+    - "luoghi riconoscibili del quartiere con una foto libera (magazzino, Commons, Openverse)"
+    - "Wikipedia in italiano per anno e autore del luogo"
+  regole:
+    - "il luogo si riconosce da chi abita nel quartiere"
+    - "il pittore si sceglie per la forma del luogo (per esempio Matisse per forme nette, Seurat per verde e luce morbida)"
+    - "lo stesso luogo con la stessa foto non torna con un altro pittore"
+  esclusi:
+    - "Mondrian e Warhol nei reel nuovi (decisione di Riccardo, 13 novembre)"
+  fatti_con_fonte: true
+  esaurito_quando: "non restano luoghi riconoscibili del quartiere con una foto libera"
+
+revisore_contenuto:
+  criteri:
+    - "il luogo è riconoscibile e caratteristico del quartiere"
+    - "il pittore scelto si adatta alla forma del luogo"
+    - "il cartellino (luogo, anno, autore) è corretto"
+    - "il luogo non ripete un reel già fatto"
+  esempi_buoni: []
+  esempi_cattivi: []
+
+revisore_reel:
+  criteri:
+    - "nei primi 2 secondi la domanda e l'inizio del quadro"
+    - "il quadro si compone in modo visibile e piacevole"
+    - "il cartellino si legge"
+    - "la foto vera finale corrisponde al quadro"
+    - "musica lenta, senza picchi; tutto lo schermo è usato"
+    - "regola dei nomi: in questa rubrica non c'è voce, vale per la prima scritta"
+  difetti_noti:
+    - "Seurat si nota poco sulle foto grigie"
+
+didascalia:
+  modello: "Dipinto qui: {luogo}, alla maniera di {pittore}.\nPiù bella dipinta o dal vero?\n\n{crediti}"
+  hashtag: []
+  crediti: true
+
+soglie:
+  contenuto: 6.5
+  reel: 6.5

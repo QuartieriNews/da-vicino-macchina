@@ -1,0 +1,166 @@
+{
+ "durata_s": 57.33,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "La prima notte bianca di Roma la inventata un ex ragazzo degli ceomami anni a Prati. È Gianni Bornia, classe 1947, che farà della canzone italiana una materia di studio. Si laurea in filosofia alla sapienza, scrive la storia della canzone italiana e con il linguista Luca Seriani la lingua cantata. Intanto fa politica nel PC. Dal 1993 al 2006 è a sessore alla cultura di Roma, nel 2003 da Bita alla prima notte bianca. Poi presì della fondazione musica per Roma che gestisce la auditorium. Muore nel 2014, proprio durante Sanremo. Oggi all'auditorium c'è il teatro studio Gianni Bornia. Diceva, una vita senza cultura, senza arte, senza poesia, è una vita senza senso. E voi, qual è il troex del mamiani conoscite?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.2,
+    "t": "La prima notte bianca di Roma la inventata un ex ragazzo degli ceomami anni a Prati."
+   },
+   {
+    "da": 6.2,
+    "a": 13.2,
+    "t": "È Gianni Bornia, classe 1947, che farà della canzone italiana una materia di studio."
+   },
+   {
+    "da": 13.2,
+    "a": 19.5,
+    "t": "Si laurea in filosofia alla sapienza, scrive la storia della canzone italiana e con il linguista"
+   },
+   {
+    "da": 19.5,
+    "a": 22.3,
+    "t": "Luca Seriani la lingua cantata."
+   },
+   {
+    "da": 22.3,
+    "a": 24.1,
+    "t": "Intanto fa politica nel PC."
+   },
+   {
+    "da": 24.6,
+    "a": 32.1,
+    "t": "Dal 1993 al 2006 è a sessore alla cultura di Roma, nel 2003 da Bita alla prima notte bianca."
+   },
+   {
+    "da": 32.1,
+    "a": 36.9,
+    "t": "Poi presì della fondazione musica per Roma che gestisce la auditorium."
+   },
+   {
+    "da": 36.9,
+    "a": 40.6,
+    "t": "Muore nel 2014, proprio durante Sanremo."
+   },
+   {
+    "da": 40.6,
+    "a": 44.7,
+    "t": "Oggi all'auditorium c'è il teatro studio Gianni Bornia."
+   },
+   {
+    "da": 44.7,
+    "a": 51.7,
+    "t": "Diceva, una vita senza cultura, senza arte, senza poesia, è una vita senza senso."
+   },
+   {
+    "da": 51.7,
+    "a": 54.8,
+    "t": "E voi, qual è il troex del mamiani conoscite?"
+   }
+  ],
+  "fine_voce_s": 54.8,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    12.600000381469727,
+    35.099998474121094,
+    24.0
+   ],
+   [
+    10.600000381469727,
+    24.0,
+    28.0
+   ],
+   [
+    29.700000762939453,
+    28.799999237060547,
+    29.100000381469727
+   ],
+   [
+    5.400000095367432,
+    23.200000762939453,
+    9.600000381469727
+   ],
+   [
+    4.699999809265137,
+    3.799999952316284,
+    5.300000190734863
+   ],
+   [
+    5.699999809265137,
+    23.399999618530273,
+    7.5
+   ],
+   [
+    5.800000190734863,
+    21.299999237060547,
+    11.600000381469727
+   ],
+   [
+    15.800000190734863,
+    19.399999618530273,
+    24.399999618530273
+   ],
+   [
+    3.799999952316284,
+    5.5,
+    6.900000095367432
+   ],
+   [
+    20.700000762939453,
+    27.600000381469727,
+    33.400001525878906
+   ],
+   [
+    3.799999952316284,
+    5.0,
+    6.400000095367432
+   ],
+   [
+    18.399999618530273,
+    8.899999618530273,
+    14.5
+   ],
+   [
+    21.5,
+    10.699999809265137,
+    13.699999809265137
+   ],
+   [
+    3.9000000953674316,
+    13.300000190734863,
+    10.899999618530273
+   ],
+   [
+    5.199999809265137,
+    23.600000381469727,
+    8.199999809265137
+   ],
+   [
+    13.0,
+    19.299999237060547,
+    6.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («La prima notte bianca di Roma la inventata un ex ragazzo degli ceomami anni a Pr…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "vip-prati-gianni-borgna"
+}

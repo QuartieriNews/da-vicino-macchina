@@ -1,0 +1,143 @@
+{
+ "durata_s": 48.28,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Aurelio, 1960. Chi è nato qui lo sa? E d'acqua voi il cui zone di Aurelio! Gira la ruota! Tema di oggi parole, 1960. A vale Aurelia chiude l'ultima fornace. Ma questa vale da sempre ha anche un altro nome. Quale? Valle del fumo, vale oscura o vale dell'inferno? Cinque secondi? Valle dell'inferno? Per tanti per il fumo delle fornaci. Ma potrebbe venire dall'atino? L'uogo basso. Radoppi? Che cosa si fabricava nelle fornaci? Rispondi nei commenti?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.0,
+    "t": "Aurelio, 1960. Chi è nato qui lo sa?"
+   },
+   {
+    "da": 5.0,
+    "a": 15.6,
+    "t": "E d'acqua voi il cui zone di Aurelio! Gira la ruota! Tema di oggi parole, 1960."
+   },
+   {
+    "da": 15.6,
+    "a": 22.6,
+    "t": "A vale Aurelia chiude l'ultima fornace. Ma questa vale da sempre ha anche un altro nome. Quale?"
+   },
+   {
+    "da": 22.6,
+    "a": 35.5,
+    "t": "Valle del fumo, vale oscura o vale dell'inferno? Cinque secondi? Valle dell'inferno? Per tanti per il fumo delle fornaci."
+   },
+   {
+    "da": 35.5,
+    "a": 42.5,
+    "t": "Ma potrebbe venire dall'atino? L'uogo basso. Radoppi? Che cosa si fabricava nelle fornaci?"
+   },
+   {
+    "da": 42.5,
+    "a": 44.5,
+    "t": "Rispondi nei commenti?"
+   }
+  ],
+  "fine_voce_s": 44.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.8,
+ "tagli_al_minuto": 7.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.899999618530273,
+    22.799999237060547,
+    5.900000095367432
+   ],
+   [
+    26.299999237060547,
+    27.700000762939453,
+    4.900000095367432
+   ],
+   [
+    10.5,
+    27.899999618530273,
+    3.0999999046325684
+   ],
+   [
+    11.5,
+    19.600000381469727,
+    0.6000000238418579
+   ],
+   [
+    11.899999618530273,
+    19.0,
+    9.300000190734863
+   ],
+   [
+    30.299999237060547,
+    1.5,
+    0.699999988079071
+   ],
+   [
+    30.700000762939453,
+    1.600000023841858,
+    0.699999988079071
+   ],
+   [
+    30.899999618530273,
+    7.599999904632568,
+    1.0
+   ],
+   [
+    30.200000762939453,
+    18.799999237060547,
+    0.699999988079071
+   ],
+   [
+    30.600000381469727,
+    19.299999237060547,
+    6.0
+   ],
+   [
+    30.100000381469727,
+    19.0,
+    3.5
+   ],
+   [
+    17.100000381469727,
+    45.70000076293945,
+    5.699999809265137
+   ],
+   [
+    17.0,
+    45.79999923706055,
+    5.5
+   ],
+   [
+    21.899999618530273,
+    18.299999237060547,
+    3.9000000953674316
+   ],
+   [
+    21.799999237060547,
+    23.899999618530273,
+    14.100000381469727
+   ],
+   [
+    11.199999809265137,
+    16.399999618530273,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Aurelio, 1960. Chi è nato qui lo sa? E d'acqua voi il cui zone di Aurelio! Gira …»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-aurelio-1"
+}

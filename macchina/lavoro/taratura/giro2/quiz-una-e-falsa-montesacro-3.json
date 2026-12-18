@@ -1,0 +1,65 @@
+{
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I tre fatti sono strettamente locali e coprono bene zone diverse del quartiere (Tufello e Talenti).",
+   "La bugia su Piazza Talenti è verosimile e la spiegazione finale aggiunge un aneddoto storico non banale (Pier Carlo Talenti).",
+   "Il terzo fatto sulle pecore a Talenti negli anni Cinquanta è un po' generico: era comune a quasi tutta la periferia romana dell'epoca."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire o specificare meglio il fatto 3: che ci fossero pecore negli anni '50 è tipico di tutta Roma; sarebbe più forte un dettaglio specifico sulla tenuta Talenti o sui primi casali.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1089,
+   "token_out": 238,
+   "usd": 0.00171,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-0.5 per immagine ferma oltre 8 secondi (da 35 a 45 s la schermata della soluzione rimane immobile per 10 secondi mentre la voce spiega).",
+   "-0.5 per la metà inferiore dello schermo spesso vuota sia nella spiegazione delle carte sia nel verdetto finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 35-45 s: inserire foto storiche di Pier Carlo o Achille Talenti o dettagli della piazza invece di lasciare la tabella con i timbri ferma per 10 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 06-23 s: ingrandire le schede o riempire la parte inferiore dello schermo per non lasciare troppo spazio vuoto.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5800,
+   "token_out": 272,
+   "usd": 0.00537,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.0,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "Tufello, Talenti, le pecore negli anni Cinquanta: molto locale",
+  "r": 6.0,
+  "n": "Tabella finale ferma 10 s"
+ },
+ "id": "quiz-una-e-falsa-montesacro-3",
+ "avvisi_codice": [
+  "immagine ferma 10.0 s da 35.0 s"
+ ]
+}

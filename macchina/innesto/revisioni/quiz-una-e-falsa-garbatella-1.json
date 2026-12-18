@@ -1,0 +1,56 @@
+{
+ "id": "quiz-una-e-falsa-garbatella-1",
+ "rubrica": "una-e-falsa",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata1-a/quiz-una-e-falsa-garbatella-1.mp4",
+ "titolo": "Case per i lavoratori del porto · La prima pietra di Mussolini · Palladium, 1927, di Sabbatini",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I fatti sono tutti strettamente legati alla storia identitaria di Garbatella",
+   "La bugia su Mussolini è verosimile per chi non ricorda che il quartiere nacque nel 1920 prima della Marcia su Roma",
+   "Il Palladium e il porto fluviale sono nozioni piuttosto note a chi abita nel quartiere, manca un vero elemento di sorpresa inedita"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio curioso e poco noto sul progetto del porto fluviale mai completato (il canale navigabile fino a Ostia) per alzare il livello di ricompensa",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1082,
+   "token_out": 222,
+   "usd": 0.00164,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura perfetta del format, con introduzione nei primi 2 secondi, ottima leggibilità delle carte e uso appropriato dello spazio.",
+   "Nessun difetto grave o lieve rilevato sulla parte visiva e sul ritmo della rubrica.",
+   "Formato dinamico e fedele allo stile, con verdetti chiari e chiamata finale ai commenti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5174,
+   "token_out": 151,
+   "usd": 0.00445,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 8.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:41"
+}

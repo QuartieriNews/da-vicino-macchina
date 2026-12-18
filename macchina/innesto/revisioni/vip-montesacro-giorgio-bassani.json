@@ -1,0 +1,72 @@
+{
+ "id": "vip-montesacro-giorgio-bassani",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/montesacro/vip-montesacro-giorgio-bassani.mp4",
+ "titolo": "vip montesacro giorgio bassani",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Indirizzo precisissimo a Città Giardino (via Gran Sasso 16) con aneddoti locali molto suggestivi come il ritrovo di grandi intellettuali.",
+   "Racconto ricco di grandi scoperte letterarie (Il Gattopardo, Cinque storie ferraresi) nate proprio in quel periodo.",
+   "Manca del tutto una chiusura con una domanda finale che inviti il pubblico a commentare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi alla fine una call to action o domanda per stimolare le risposte (es. 'Sapevate che uno dei più grandi capolavori del Novecento è nato a via Gran Sasso?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1110,
+   "token_out": 240,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non viene pronunciato il nome del quartiere Montesacro (si cita solo Città Giardino a voce).",
+   "Togli mezzo punto per difetto lieve: chiusura completamente priva di domanda e di invito a rispondere (il video termina bruscamente sui dati di vendita a 51 s).",
+   "Presenza eccessiva di schermate di solo testo a grafica vuota (a 9 s, 21 s, 29 s, 37 s, 50 s) invece di mostrare luoghi ed elementi reali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a voce 'Montesacro' nell'aggancio invece di dire solo 'Città Giardino', per rispettare le linee guida di apertura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51 s aggiungere la domanda finale detta e scritta con invito all'interazione del pubblico (es. 'Conoscevi il legame tra Bassani e Montesacro?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire i cartelli grafici di solo testo (ad esempio a 9-16 s e 21-26 s) con foto d'epoca di Bassani, dei suoi libri o dei luoghi citati.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5756,
+   "token_out": 431,
+   "usd": 0.00593,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "picco audio -0.7 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:36"
+}

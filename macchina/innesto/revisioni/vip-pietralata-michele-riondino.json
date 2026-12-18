@@ -1,0 +1,92 @@
+{
+ "id": "vip-pietralata-michele-riondino",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-michele-riondino.mp4",
+ "titolo": "vip pietralata michele riondino",
+ "contenuto": {
+  "voto": 4.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Casal Bertone non fa parte della zona coperta dalla pagina di Pietralata",
+   "È una semplice bio/curriculum senza alcun legame vivo con Pietralata né aneddoti di quartiere",
+   "Manca del tutto la domanda finale per coinvolgere chi guarda"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Scegliere un VIP realmente legato a Pietralata o alle zone coperte (Casal Bertone non rientra nell'account)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere dettagli ed episodi legati a un luogo preciso del quartiere invece di fare solo l'elenco della carriera",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi abita nel quartiere",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Casal Bertone non rientra tra le zone di competenza di 'Pietralata da vicino'",
+   "Il diploma alla Silvio D'Amico risale al 2000 circa, non al 2008 (anno in cui esce già Il passato è una terra straniera)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1093,
+   "token_out": 364,
+   "usd": 0.00218,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "Manca del tutto l'aggancio nei primi 2 secondi: il nome del quartiere non viene detto a voce né mostrato chiaramente come soggetto, e si cita Casal Bertone invece di Pietralata (-1 punto).",
+   "Manca completamente la domanda finale e l'invito a interagire (-0.5 punti)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a voce e a schermo il nome di Pietralata e spiegare chiaramente il legame di Michele Riondino con il quartiere anziché partire da Taranto e Casal Bertone.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 45-47 s inserire una domanda finale detta dalla voce e scritta a schermo per stimolare i commenti prima della chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 26-36 s i video di repertorio occupano solo una piccola porzione centrale lasciando ampie bande vuote: riadattare l'inquadratura per sfruttare meglio il formato verticale.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il video è intitolato a Pietralata, ma all'inizio si cita Casal Bertone senza chiarire il legame effettivo con Pietralata."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5574,
+   "token_out": 411,
+   "usd": 0.00572,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Casal Bertone non rientra tra le zone di competenza di 'Pietralata da vicino'",
+  "fatto da verificare: Il diploma alla Silvio D'Amico risale al 2000 circa, non al 2008 (anno in cui esce già Il passato è una terra straniera)"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:47"
+}

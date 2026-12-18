@@ -1,0 +1,57 @@
+{
+ "id": "chi-era-prati-3",
+ "rubrica": "chi-era",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/rifatti/chi-era-prati-3/chi-era-prati-3.mp4",
+ "titolo": "Prati 3 - Via Crescenzio",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Ottimo collegamento topografico: la via finisce proprio a ridosso di Castel Sant'Angelo, teatro della vicenda.",
+   "Racconto dinamico e drammatico (l'assedio, la decapitazione, il corpo a Monte Mario) che riscatta una targa molto nota.",
+   "La domanda finale è un po' generica rispetto all'impatto visivo della storia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda finale più diretta e legata allo scorcio quotidiano, per esempio chiedendo se quando guardano Castel Sant'Angelo dal fondo della via pensano a lui decapitato sugli spalti.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1255,
+   "token_out": 232,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8 punti: nessun difetto grave o lieve rilevato.",
+   "Ottimo ritmo narrativo, aggancio chiaro con regola quartiere Prati rispettata nei primi 2 secondi.",
+   "Buona alternanza di fonti storiche, mappe chiare e chiusura pertinente sul luogo."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6805,
+   "token_out": 133,
+   "usd": 0.0056,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-27 22:29",
+ "rifatto": "27 novembre: voce nuova (apertura «quartiere», fatti corretti, domanda finale nuova)"
+}

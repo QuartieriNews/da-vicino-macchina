@@ -1,0 +1,84 @@
+{
+ "id": "chi-era-cinecitta-1",
+ "rubrica": "chi-era",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-07-cinecitta/Chi era - Cinecittà 1 - Viale San Giovanni Bosco.mp4",
+ "titolo": "Cinecittà 1 - Viale San Giovanni Bosco",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "È una biografia classica e abbastanza nota, non c'è una vera sorpresa o curiosità poco conosciuta",
+   "Il legame con il quartiere è solo toponomastico ed edilizio (la basilica del 1959), non c'è una storia vissuta sul territorio",
+   "Manca completamente la domanda finale che stimola l'interazione degli abitanti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere in chiusura una domanda locale esplicita per chi abita nel quartiere (es. 'Sei mai salito sulla cupola o frequenti l'oratorio?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Spiegare perché i salesiani e la grande basilica sono arrivati proprio a Cinecittà/Don Bosco negli anni '50 per rendere il legame con il quartiere più forte della semplice data di consacrazione",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1030,
+   "token_out": 299,
+   "usd": 0.00189,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. Manca la dicitura «quartiere Cinecittà» in apertura sia nella grafica che nel parlato (grave: -1).",
+   "Manca completamente la mappa OSM con la via evidenziata e a 21s e 32s ci sono cartelli di solo testo con sfondo blu per oltre 5 secondi ciascuno (due lievi: -1).",
+   "La narrazione è una biografia cronologica lineare anziché un singolo episodio e a 50-54s manca del tutto la domanda finale sul luogo con invito a rispondere (grave: -1, lieve: -0,5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la voce e la scritta iniziale devono dire «quartiere Cinecittà» e non solo «Cinecittà da vicino».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:02 inserire la consueta mappa OpenStreetMap con viale San Giovanni Bosco evidenziato in oro anziché lasciare solo la foto con la targa.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:21 e 00:32 sostituire le schermate di solo testo ('SALTIMBANCO', 'GARZONE') con immagini storiche pertinenti, riducendo i testi a cartellini descrittivi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 00:50 chiudere con una domanda esplicita rivolta a chi guarda sul luogo (es. 'Sei mai entrato sotto questa cupola?'), sia detta dalla voce che scritta.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6263,
+   "token_out": 500,
+   "usd": 0.00657,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:54"
+}

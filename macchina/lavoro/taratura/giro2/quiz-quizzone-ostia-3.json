@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con la nascita di Ostia moderna e con viale Paolo Orlando è forte e centrale per il territorio.",
+   "La domanda sulle tre opzioni del nome del comitato è un po' debole e sa di nozionismo mnemonico più che di vera intuizione locale.",
+   "Il raddoppio finale ('dove aveva cominciato a lavorare?') sposta il quiz fuori dal territorio su pura biografia dell'ingegnere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere il raddoppio più legato a Ostia (ad esempio chiedendo quale infrastruttura fondamentale promosse oltre al piano regolatore, come la ferrovia Roma-Lido)",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Arricchire la spiegazione post-risposta spiegando in una frase cosa prevedeva la sua visione per Ostia Lido rispetto a oggi",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1224,
+   "token_out": 286,
+   "usd": 0.00199,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché la prima domanda arriva solo a 15 s (dopo il limite di 12 s)",
+   "Contesto chiaro sin dai primi secondi, buona veste d'epoca coerente con il 1904 e ruota dinamica",
+   "Le risposte e la spiegazione hanno immagini dedicate e il finale chiama bene l'interazione nei commenti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:06-00:15 tagliare qualche secondo tra la sigla e l'animazione della ruota per far arrivare il cartello della domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6224,
+   "token_out": 225,
+   "usd": 0.00551,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Rendere le opzioni meno ovvie",
+  "p": "Paolo Orlando e «Pro Roma Marittima»: la risposta si indovina dalle opzioni",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-quizzone-ostia-3",
+ "avvisi_codice": []
+}

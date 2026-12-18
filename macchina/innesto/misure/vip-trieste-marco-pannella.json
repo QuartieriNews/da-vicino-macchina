@@ -1,0 +1,156 @@
+{
+ "durata_s": 59.27,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Corso Trieste, l'iceo classico Giulio Cesare. Qui finisce gli studi un ragazzo arrivato a Roma da Téramo con la famiglia. All'anagrafe è già cinto, ma per tutti sarà Marco. Marco Pannella, classe 1930. Nel 1955 è tra i fondatori del Partito Radicale. Funda alla Lega italiana per il Divorzio. La legge arriva nel 1970 e al referendum per abbrogarla vince il no, con quasi il 60%. Il suo metodo è la nonviolenza, di sopedienza civile, scioperi della fame e della sita. Si presenta perfune un bavagliato a una tribuna referendaria della RAI. In 2011 porta avanti per tre mesi uno sciopero della fame e della sita, per la mistia, i li condizioni di detenti. Deputato e il D'euro parlamentare a Roma nel 2011, chi conosciete che è un ex dei giugni o Cesare.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.9,
+    "t": "Corso Trieste, l'iceo classico Giulio Cesare. Qui finisce gli studi un ragazzo arrivato a Roma"
+   },
+   {
+    "da": 6.9,
+    "a": 11.9,
+    "t": "da Téramo con la famiglia. All'anagrafe è già cinto, ma per tutti sarà Marco."
+   },
+   {
+    "da": 11.9,
+    "a": 20.0,
+    "t": "Marco Pannella, classe 1930. Nel 1955 è tra i fondatori del Partito Radicale."
+   },
+   {
+    "da": 20.0,
+    "a": 26.5,
+    "t": "Funda alla Lega italiana per il Divorzio. La legge arriva nel 1970 e al referendum"
+   },
+   {
+    "da": 26.5,
+    "a": 33.5,
+    "t": "per abbrogarla vince il no, con quasi il 60%. Il suo metodo è la nonviolenza,"
+   },
+   {
+    "da": 33.5,
+    "a": 39.2,
+    "t": "di sopedienza civile, scioperi della fame e della sita. Si presenta perfune un bavagliato"
+   },
+   {
+    "da": 39.2,
+    "a": 44.9,
+    "t": "a una tribuna referendaria della RAI. In 2011 porta avanti per tre mesi uno sciopero della"
+   },
+   {
+    "da": 44.9,
+    "a": 51.4,
+    "t": "fame e della sita, per la mistia, i li condizioni di detenti. Deputato e il D'euro parlamentare"
+   },
+   {
+    "da": 51.4,
+    "a": 56.7,
+    "t": "a Roma nel 2011, chi conosciete che è un ex dei giugni o Cesare."
+   }
+  ],
+  "fine_voce_s": 56.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    22.5,
+    36.20000076293945,
+    23.600000381469727
+   ],
+   [
+    21.100000381469727,
+    18.0,
+    24.899999618530273
+   ],
+   [
+    6.0,
+    13.399999618530273,
+    12.100000381469727
+   ],
+   [
+    5.199999809265137,
+    23.899999618530273,
+    12.0
+   ],
+   [
+    18.5,
+    22.399999618530273,
+    13.100000381469727
+   ],
+   [
+    5.199999809265137,
+    16.0,
+    7.400000095367432
+   ],
+   [
+    8.199999809265137,
+    21.5,
+    12.0
+   ],
+   [
+    5.300000190734863,
+    15.100000381469727,
+    10.199999809265137
+   ],
+   [
+    5.199999809265137,
+    20.600000381469727,
+    11.899999618530273
+   ],
+   [
+    5.099999904632568,
+    11.600000381469727,
+    3.4000000953674316
+   ],
+   [
+    7.199999809265137,
+    8.199999809265137,
+    10.800000190734863
+   ],
+   [
+    5.300000190734863,
+    6.5,
+    12.899999618530273
+   ],
+   [
+    5.199999809265137,
+    15.699999809265137,
+    11.600000381469727
+   ],
+   [
+    13.5,
+    33.0,
+    31.700000762939453
+   ],
+   [
+    14.399999618530273,
+    35.79999923706055,
+    32.79999923706055
+   ],
+   [
+    15.300000190734863,
+    28.100000381469727,
+    7.099999904632568
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Corso Trieste, l'iceo classico Giulio Cesare. Qui finisce gli studi un ragazzo a…»): va detto «quartieri Trieste e Salario»"
+ },
+ "modello_voce": "base",
+ "id": "vip-trieste-marco-pannella"
+}

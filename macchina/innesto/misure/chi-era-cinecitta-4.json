@@ -1,0 +1,161 @@
+{
+ "durata_s": 63.06,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Turfiscale, una torre alta 30 metri porta il nome di un mestiere, è via di torre del Fiscale, ma chi era il Fiscale? La torre è del 200, costruita da una famiglia ricca per controllare le sue terre, proprio dove si incruciano due acquidotti romani, il Claudio e il Marcio. Passa di mano in mano per segoli, finché nel 600 la compra a Filippo Foppi, tesoriere del Papa, il tesoriere allora si chiamava il Fiscale, da quel momento la torre e la tenuta diventano del Fiscale. Qui passavano 5 acquidotti romani più il felice dei Papi, e da i anni 30 ai primi anni 70 sotto quegli archi vivevano in varacchi centinaia di famiglia di Nute d'Arsub, per loro nel 1969 un prete Roberto Sardelli, apri una scuola dentro una varacca, la scuola 7-2 e tu sei mai passato sotto la torre di Fiscale.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.0,
+    "t": "A Turfiscale, una torre alta 30 metri porta il nome di un mestiere, è via di torre del Fiscale,"
+   },
+   {
+    "da": 9.0,
+    "a": 11.0,
+    "t": "ma chi era il Fiscale?"
+   },
+   {
+    "da": 11.0,
+    "a": 16.2,
+    "t": "La torre è del 200, costruita da una famiglia ricca per controllare le sue terre, proprio dove"
+   },
+   {
+    "da": 16.2,
+    "a": 20.5,
+    "t": "si incruciano due acquidotti romani, il Claudio e il Marcio."
+   },
+   {
+    "da": 20.5,
+    "a": 26.5,
+    "t": "Passa di mano in mano per segoli, finché nel 600 la compra a Filippo Foppi, tesoriere del"
+   },
+   {
+    "da": 26.5,
+    "a": 33.5,
+    "t": "Papa, il tesoriere allora si chiamava il Fiscale, da quel momento la torre e la tenuta diventano"
+   },
+   {
+    "da": 33.5,
+    "a": 41.5,
+    "t": "del Fiscale. Qui passavano 5 acquidotti romani più il felice dei Papi, e da i anni 30 ai primi"
+   },
+   {
+    "da": 41.5,
+    "a": 48.5,
+    "t": "anni 70 sotto quegli archi vivevano in varacchi centinaia di famiglia di Nute d'Arsub, per loro"
+   },
+   {
+    "da": 48.5,
+    "a": 56.5,
+    "t": "nel 1969 un prete Roberto Sardelli, apri una scuola dentro una varacca, la scuola 7-2"
+   },
+   {
+    "da": 56.5,
+    "a": 60.5,
+    "t": "e tu sei mai passato sotto la torre di Fiscale."
+   }
+  ],
+  "fine_voce_s": 60.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    19.5,
+    21.399999618530273,
+    9.399999618530273
+   ],
+   [
+    18.5,
+    20.0,
+    8.600000381469727
+   ],
+   [
+    17.299999237060547,
+    26.799999237060547,
+    6.900000095367432
+   ],
+   [
+    4.5,
+    4.0,
+    11.899999618530273
+   ],
+   [
+    14.800000190734863,
+    31.0,
+    14.300000190734863
+   ],
+   [
+    3.0,
+    20.0,
+    21.799999237060547
+   ],
+   [
+    22.899999618530273,
+    24.0,
+    21.600000381469727
+   ],
+   [
+    6.599999904632568,
+    18.0,
+    19.200000762939453
+   ],
+   [
+    4.300000190734863,
+    19.200000762939453,
+    22.299999237060547
+   ],
+   [
+    3.0999999046325684,
+    5.5,
+    16.100000381469727
+   ],
+   [
+    5.099999904632568,
+    18.600000381469727,
+    16.899999618530273
+   ],
+   [
+    21.100000381469727,
+    28.399999618530273,
+    19.700000762939453
+   ],
+   [
+    18.299999237060547,
+    23.600000381469727,
+    16.200000762939453
+   ],
+   [
+    20.899999618530273,
+    21.0,
+    15.899999618530273
+   ],
+   [
+    17.600000381469727,
+    19.799999237060547,
+    12.399999618530273
+   ],
+   [
+    14.5,
+    32.29999923706055,
+    17.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cinecitta-4"
+}

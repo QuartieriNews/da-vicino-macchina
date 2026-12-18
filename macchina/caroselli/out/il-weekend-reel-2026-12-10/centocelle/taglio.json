@@ -1,0 +1,47 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 6.26,
+   "durata": 6.26
+  },
+  {
+   "da": 6.7,
+   "a": 11.96,
+   "durata": 5.26
+  },
+  {
+   "da": 12.36,
+   "a": 19.18,
+   "durata": 6.82
+  },
+  {
+   "da": 19.52,
+   "a": 26.82,
+   "durata": 7.3
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 15,
+   "riconosciute": 11
+  },
+  {
+   "riga": 1,
+   "parole": 13,
+   "riconosciute": 11
+  },
+  {
+   "riga": 2,
+   "parole": 17,
+   "riconosciute": 16
+  },
+  {
+   "riga": 3,
+   "parole": 19,
+   "riconosciute": 17
+  }
+ ],
+ "sentito": "Questo weekend ha 100 celle e dintorni, due idee per sabato 12 e domenica 13 dicembre. Sabato sera, a largo, i Camon Tigre suonano dal vivo il nuovo album. Sabato e domenica al Fusolab torna fra, regali fatti a mano che costano al massimo 50 euro. Ci vai? Salva i reel e segui 100 celle da vicino. Orari e programmi possono cambiare, controlla prima di andare."
+}

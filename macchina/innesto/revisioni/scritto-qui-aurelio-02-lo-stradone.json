@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-aurelio-02-lo-stradone",
+ "rubrica": "scritto-qui",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B1/b/scritto-qui-aurelio-02-lo-stradone-1080p.mp4",
+ "titolo": "scritto qui aurelio 02 lo stradone",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Scelta letteraria perfetta: 'Lo stradone' di Pecoraro è ambientato proprio su via di Valle Aurelia ed è profondamente radicato nel quartiere.",
+   "Ottimo intreccio tra dettagli quotidiani riconoscibili (il bar, le scale mobili) e storia locale profonda (le fornaci, la leggenda di Lenin).",
+   "Rispetta in pieno le regole della rubrica svelando autore e titolo solo alla fine."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Esplicitare fin dall'inizio che i dettagli del pensionato e delle scale mobili sono la trama del romanzo, altrimenti sembra una semplice cronaca del quartiere prima di parlare del libro.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1010,
+   "token_out": 238,
+   "usd": 0.00165,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: la regola dei nomi richiede «quartiere Aurelio» all'inizio, mentre a 0:01 scritta e voce dicono solo «Valle Aurelia».",
+   "La narrazione del libro è ben agganciata a luoghi fisici e riconoscibili della zona.",
+   "Rivelazione del libro chiara e leggibile nei tempi previsti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:01 nella prima scritta e nella prima frase pronunciata sostituire «Valle Aurelia» con «quartiere Aurelio» come prescritto dalla regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4782,
+   "token_out": 233,
+   "usd": 0.00446,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:17"
+}

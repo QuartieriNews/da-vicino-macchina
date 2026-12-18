@@ -1,0 +1,61 @@
+{
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "La bugia sui sette colli di Roma è nozionismo scolastico generale, non un fatto che richiede di conoscere Monteverde.",
+   "Il Vascello fu difeso da Giacomo Medici e i suoi uomini, non direttamente da Garibaldi che era al comando generale.",
+   "La correzione si limita a dire che il Gianicolo non è tra i sette colli, senza regalare alcun aneddoto o curiosità sul quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituisci la bugia sui sette colli con una falsa credenza strettamente legata a Monteverde (ad esempio legata a Villa Pamphilj, Donna Olimpia o alla ferrovia).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi la citazione sul Vascello specificando che fu l'eroica resistenza di Giacomo Medici, o formula il fatto in modo storicamente accurato.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Arricchisci la spiegazione finale: racconta perché si chiama Gianicolo o aggiungi un dettaglio su Pasolini in via Fonteiana (es. la scrittura di Ragazzi di vita).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1054,
+   "token_out": 359,
+   "usd": 0.00214,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura della rubrica rispettata in modo impeccabile nei tempi e nei formati.",
+   "Aggancio immediato (0-2 s) con quartiere e sfida chiari, ottima leggibilità delle carte anche a volume spento.",
+   "Nessun difetto grave o lieve rilevato: animazione fluida, countdown efficace e chiusura completa di call to action."
+  ],
+  "modifiche": [],
+  "_uso": {
+   "token_in": 5321,
+   "token_out": 133,
+   "usd": 0.00449,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere così; portare «Ci sei cascato?» in tutta la serie",
+  "p": "«Il Gianicolo è uno dei sette colli»: ci cascano in tanti",
+  "r": 7.0,
+  "n": "C'è la schermata «Ci sei cascato?»: funziona"
+ },
+ "id": "quiz-una-e-falsa-monteverde-1",
+ "avvisi_codice": []
+}

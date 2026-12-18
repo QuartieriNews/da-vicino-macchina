@@ -1,0 +1,158 @@
+{
+ "durata_s": 64.72,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Nel quartiere Prati c'è la via del ragazzo che ha fatto nascere la parola atte e l'escopio, è via Federico Cesi, ma chi era? Federico Cesi nasce a Roma nel 1585 in una famiglia nobile. Nel 1603 a 18 anni fonda con 3 amici una academia di scienze, la chiama academia dei Linciai, come la Lince, che secondo la leggenda alla vista più acuta di tutti. Nel 1611 fa entrare nella Academia Galileo Galilei e il quattor di cebrile offre un banchetto in suonore. Quella sera un matematico greco, Giovanni di Misiani, propone un nome nuovo per il canlocchiale di Galileo, telescopio dal greco guardare lontano il numeroesta. Cesi muore nel 1630 a 45 anni, l'acca demia che ha fondato da ragazzo invece esiste ancora. E tu lo sapivi che via Federico Cesi ricorda la nascita della parola atte e l'escopio.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.0,
+    "t": "Nel quartiere Prati c'è la via del ragazzo che ha fatto nascere la parola atte e l'escopio,"
+   },
+   {
+    "da": 6.0,
+    "a": 15.0,
+    "t": "è via Federico Cesi, ma chi era? Federico Cesi nasce a Roma nel 1585 in una famiglia nobile."
+   },
+   {
+    "da": 15.0,
+    "a": 23.0,
+    "t": "Nel 1603 a 18 anni fonda con 3 amici una academia di scienze, la chiama academia dei Linciai,"
+   },
+   {
+    "da": 23.0,
+    "a": 28.0,
+    "t": "come la Lince, che secondo la leggenda alla vista più acuta di tutti."
+   },
+   {
+    "da": 28.0,
+    "a": 36.0,
+    "t": "Nel 1611 fa entrare nella Academia Galileo Galilei e il quattor di cebrile offre un banchetto in suonore."
+   },
+   {
+    "da": 36.0,
+    "a": 43.0,
+    "t": "Quella sera un matematico greco, Giovanni di Misiani, propone un nome nuovo per il canlocchiale di Galileo,"
+   },
+   {
+    "da": 43.0,
+    "a": 52.0,
+    "t": "telescopio dal greco guardare lontano il numeroesta. Cesi muore nel 1630 a 45 anni,"
+   },
+   {
+    "da": 52.0,
+    "a": 56.0,
+    "t": "l'acca demia che ha fondato da ragazzo invece esiste ancora."
+   },
+   {
+    "da": 56.0,
+    "a": 61.0,
+    "t": "E tu lo sapivi che via Federico Cesi ricorda la nascita della parola atte e l'escopio."
+   }
+  ],
+  "fine_voce_s": 61.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.100000381469727,
+    17.899999618530273,
+    6.599999904632568
+   ],
+   [
+    21.399999618530273,
+    17.100000381469727,
+    6.0
+   ],
+   [
+    19.0,
+    27.899999618530273,
+    17.799999237060547
+   ],
+   [
+    19.0,
+    28.399999618530273,
+    20.100000381469727
+   ],
+   [
+    8.300000190734863,
+    14.300000190734863,
+    14.199999809265137
+   ],
+   [
+    18.100000381469727,
+    18.299999237060547,
+    15.899999618530273
+   ],
+   [
+    19.200000762939453,
+    22.700000762939453,
+    18.100000381469727
+   ],
+   [
+    19.299999237060547,
+    21.399999618530273,
+    17.799999237060547
+   ],
+   [
+    13.0,
+    12.100000381469727,
+    20.200000762939453
+   ],
+   [
+    9.100000381469727,
+    11.399999618530273,
+    13.600000381469727
+   ],
+   [
+    7.099999904632568,
+    15.300000190734863,
+    16.299999237060547
+   ],
+   [
+    19.0,
+    22.799999237060547,
+    17.299999237060547
+   ],
+   [
+    17.899999618530273,
+    35.20000076293945,
+    12.300000190734863
+   ],
+   [
+    28.899999618530273,
+    31.600000381469727,
+    17.299999237060547
+   ],
+   [
+    16.399999618530273,
+    32.0,
+    6.099999904632568
+   ],
+   [
+    13.399999618530273,
+    23.299999237060547,
+    15.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-prati-5"
+}

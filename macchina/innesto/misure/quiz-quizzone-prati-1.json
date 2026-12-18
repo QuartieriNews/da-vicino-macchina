@@ -1,0 +1,173 @@
+{
+ "durata_s": 50.73,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "Prati 1111, solo chi è di zona lo sa. E' ecqua voi il cui sono di prati. Gira la ruota! Tema di oggi parole. Il Palazzo di giustizia è finito nel 1111, come lo chiamano i romani. Il Palazzo e il Palazzaccio o il Cupolone. Cinque secondi. Il Palazzaccio! Il sobrano ne nasce dalle polemi che dalle intieste sulla sua costruzione. 22 anni di cantiere. Rado Pì, che ha progettato il Palazzaccio. Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "Prati 1111, solo chi è di zona lo sa."
+   },
+   {
+    "da": 5.5,
+    "a": 9.3,
+    "t": "E' ecqua voi il cui sono di prati."
+   },
+   {
+    "da": 9.3,
+    "a": 10.8,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 10.8,
+    "a": 15.1,
+    "t": "Tema di oggi parole."
+   },
+   {
+    "da": 15.1,
+    "a": 20.9,
+    "t": "Il Palazzo di giustizia è finito nel 1111, come lo chiamano i romani."
+   },
+   {
+    "da": 20.9,
+    "a": 25.3,
+    "t": "Il Palazzo e il Palazzaccio o il Cupolone."
+   },
+   {
+    "da": 25.3,
+    "a": 26.8,
+    "t": "Cinque secondi."
+   },
+   {
+    "da": 26.8,
+    "a": 34.0,
+    "t": "Il Palazzaccio!"
+   },
+   {
+    "da": 34.0,
+    "a": 38.6,
+    "t": "Il sobrano ne nasce dalle polemi che dalle intieste sulla sua costruzione."
+   },
+   {
+    "da": 38.6,
+    "a": 41.0,
+    "t": "22 anni di cantiere."
+   },
+   {
+    "da": 41.0,
+    "a": 44.8,
+    "t": "Rado Pì, che ha progettato il Palazzaccio."
+   },
+   {
+    "da": 44.8,
+    "a": 46.4,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 46.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 7.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    14.699999809265137,
+    24.200000762939453,
+    3.299999952316284
+   ],
+   [
+    14.800000190734863,
+    30.399999618530273,
+    4.300000190734863
+   ],
+   [
+    7.0,
+    29.299999237060547,
+    3.4000000953674316
+   ],
+   [
+    10.399999618530273,
+    19.200000762939453,
+    1.2000000476837158
+   ],
+   [
+    10.800000190734863,
+    18.5,
+    8.899999618530273
+   ],
+   [
+    24.100000381469727,
+    2.200000047683716,
+    1.100000023841858
+   ],
+   [
+    24.700000762939453,
+    2.200000047683716,
+    1.100000023841858
+   ],
+   [
+    24.299999237060547,
+    13.100000381469727,
+    1.2000000476837158
+   ],
+   [
+    23.600000381469727,
+    17.600000381469727,
+    6.5
+   ],
+   [
+    23.5,
+    17.600000381469727,
+    4.699999809265137
+   ],
+   [
+    14.100000381469727,
+    14.199999809265137,
+    4.300000190734863
+   ],
+   [
+    14.899999618530273,
+    48.400001525878906,
+    2.200000047683716
+   ],
+   [
+    14.699999809265137,
+    48.5,
+    7.800000190734863
+   ],
+   [
+    21.5,
+    26.299999237060547,
+    15.699999809265137
+   ],
+   [
+    20.600000381469727,
+    26.600000381469727,
+    22.299999237060547
+   ],
+   [
+    10.100000381469727,
+    15.800000190734863,
+    8.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Prati 1111, solo chi è di zona lo sa. E' ecqua voi il cui sono di prati. Gira la…»): va detto «quartiere Prati»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-prati-1"
+}

@@ -1,0 +1,61 @@
+{
+ "id": "dipinto-qui-cassia-santa-chiara-vigna-clara",
+ "rubrica": "dipinto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte2/dipinto-qui-cassia-santa-chiara-vigna-clara.mp4",
+ "titolo": "dipinto qui cassia santa chiara vigna clara",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La parrocchia di Santa Chiara a Vigna Clara è un punto di riferimento iconico e riconoscibile per chi vive nel quartiere.",
+   "Mancano elementi testuali, didascalia e dettagli sul pittore scelto per valutare appieno il gioco e l'abbinamento artistico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nei testi a schermo o nella didascalia il cartellino completo (nome esatto del luogo, pittore a cui è ispirato e anno) e una curiosità sul perché è stato scelto quell'autore.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 862,
+   "token_out": 213,
+   "usd": 0.00145,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8. Tolto 1 punto (grave): la regola dei nomi richiede «quartiere Cassia» nella prima scritta all'inizio, ma c'è solo «CASSIA».",
+   "Ottima esecuzione visiva del puntinismo di Seurat, animazione fluida e cartellino da museo molto chiaro e leggibile.",
+   "Il confronto finale dipinto/dal vero funziona perfettamente ed è molto d'impatto."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0 s nella prima scritta in alto a sinistra sostituire «CASSIA» con «quartiere Cassia» (regola dei nomi per questo canale).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 233,
+   "usd": 0.00321,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:21"
+}

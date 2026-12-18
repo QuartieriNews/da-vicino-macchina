@@ -1,0 +1,143 @@
+{
+ "durata_s": 50.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Monte Sacro, 1929. Vediamo chi è davvero di zona. E' ecqua vol il cui zone di Monte Sacro gira la ruota. Tema di oggi storia. Nel 1929 in una cava sulla miei, a sacco pastore, salta fuori un cranio antichissimo. Di chi è? Un gladiatore? Un orso delle caverne? O un Neanderthal? 5 secondi. Un Neanderthal è uomo di sacco pastore. Viveva qui circa 120 nila anni fa. Radopi? Quanti crani sono stati trovati a sacco pastore? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "Monte Sacro, 1929. Vediamo chi è davvero di zona."
+   },
+   {
+    "da": 5.5,
+    "a": 14.3,
+    "t": "E' ecqua vol il cui zone di Monte Sacro gira la ruota. Tema di oggi storia."
+   },
+   {
+    "da": 14.3,
+    "a": 22.1,
+    "t": "Nel 1929 in una cava sulla miei, a sacco pastore, salta fuori un cranio antichissimo."
+   },
+   {
+    "da": 22.1,
+    "a": 29.2,
+    "t": "Di chi è? Un gladiatore? Un orso delle caverne? O un Neanderthal? 5 secondi."
+   },
+   {
+    "da": 29.2,
+    "a": 41.2,
+    "t": "Un Neanderthal è uomo di sacco pastore. Viveva qui circa 120 nila anni fa."
+   },
+   {
+    "da": 41.2,
+    "a": 46.6,
+    "t": "Radopi? Quanti crani sono stati trovati a sacco pastore? Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 46.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.3,
+ "tagli_al_minuto": 5.9,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    24.899999618530273,
+    35.5,
+    10.600000381469727
+   ],
+   [
+    27.700000762939453,
+    48.0,
+    15.600000381469727
+   ],
+   [
+    10.399999618530273,
+    28.399999618530273,
+    3.700000047683716
+   ],
+   [
+    10.399999618530273,
+    19.100000381469727,
+    1.0
+   ],
+   [
+    11.300000190734863,
+    19.0,
+    8.0
+   ],
+   [
+    31.799999237060547,
+    2.200000047683716,
+    1.0
+   ],
+   [
+    32.599998474121094,
+    2.0,
+    0.800000011920929
+   ],
+   [
+    32.099998474121094,
+    7.800000190734863,
+    1.0
+   ],
+   [
+    32.29999923706055,
+    21.5,
+    1.2000000476837158
+   ],
+   [
+    31.5,
+    20.899999618530273,
+    6.400000095367432
+   ],
+   [
+    31.399999618530273,
+    20.700000762939453,
+    3.9000000953674316
+   ],
+   [
+    15.199999809265137,
+    42.5,
+    6.599999904632568
+   ],
+   [
+    15.199999809265137,
+    41.70000076293945,
+    7.099999904632568
+   ],
+   [
+    25.600000381469727,
+    24.700000762939453,
+    1.7999999523162842
+   ],
+   [
+    25.299999237060547,
+    25.0,
+    11.199999809265137
+   ],
+   [
+    13.699999809265137,
+    18.799999237060547,
+    8.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-montesacro-1"
+}

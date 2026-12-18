@@ -1,0 +1,77 @@
+{
+ "id": "vip-torre-angela-lamberto-maggiorani",
+ "rubrica": "vip-del-quartiere",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/torre-angela/vip-torre-angela-lamberto-maggiorani.mp4",
+ "titolo": "vip torre angela lamberto maggiorani",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "La storia di Lamberto Maggiorani al Villaggio Breda è perfetta per la rubrica ed è profondamente legata all'identità operaia della zona.",
+   "Il racconto offre aneddoti storici sorprendenti e toccanti sul contrasto tra la fama mondiale e il ritorno al lavoro manuale.",
+   "Manca del tutto una chiusura efficace con la consueta domanda finale per coinvolgere il pubblico nei commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per stimolare i commenti, ad esempio chiedendo se conoscevano la storia del protagonista di Ladri di Biciclette o se qualcuno nel quartiere conserva memorie della Breda di quegli anni.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Correggi la citazione sul finale: in 'Mamma Roma' Maggiorani interpreta un malato/paziente d'ospedale, non 'un verto'. Assicurati che l'elenco dei ruoli successivi sia chiaro e concluso.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1088,
+   "token_out": 329,
+   "usd": 0.00205,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi si cita Torre Gaia invece del nome del quartiere (Torre Angela).",
+   "Togli 0,5 punti: abuso di cartelli di solo testo lunghi (da 0:03 a 0:12 e da 0:23 a 0:37 superano i 3 secondi).",
+   "Togli 0,5 punti: il video si interrompe bruscamente alla fine della storia senza alcuna domanda o invito a rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 menzionare chiaramente a schermo e a voce il quartiere Torre Angela invece che solo Torre Gaia.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 00:03-00:12 e 00:23-00:37 sostituire le schermate di testo vuote con foto d'epoca della Breda, della fabbrica o del film.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 00:52 inserire la domanda finale di chiusura prevista dal format per stimolare l'interazione.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5845,
+   "token_out": 383,
+   "usd": 0.00582,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:55"
+}

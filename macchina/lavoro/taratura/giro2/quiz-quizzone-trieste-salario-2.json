@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale: è pura cultura generale legata soltanto al nome della via.",
+   "Nessun fatto riguarda la storia o l'esperienza concreta del quartiere Trieste-Salario.",
+   "La domanda di raddoppio sulla pizza Margherita è banale a livello scolastico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente il tema del quiz: abbandonare la vita della regina Margherita (Capanna Margherita e pizza) e fare una domanda su un aneddoto storico, urbanistico o curioso realmente avvenuto su Viale Regina Margherita o nel quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1241,
+   "token_out": 205,
+   "usd": 0.0017,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto per difetto grave: la domanda arriva solo a 17-18 secondi (ben oltre i 12 secondi previsti dal format).",
+   "Togliamo 0,5 punti per difetto lieve: cartello di domanda a solo testo/grafica su sfondo nero fermo per oltre 15 secondi (da 18s a 37s, ben sopra la soglia dei 3 secondi).",
+   "Lo stile grafico d'epoca e l'effetto TV sono curati, ma la sigla e l'introduzione mangiano troppo tempo all'inizio."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 07-16 s accorciare drasticamente la sigla e la ruota dei temi per far comparire la domanda entro 12 secondi dall'inizio.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 17-37 s inserire un'immagine di repertorio o di contesto (es. della Regina o di Roma dell'epoca) sotto il testo della domanda invece di lasciarlo su fondo scuro vuoto per 20 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6499,
+   "token_out": 349,
+   "usd": 0.00618,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Sostituire",
+  "p": "Il rifugio sul Monte Rosa non c'entra con il quartiere: resta solo il nome del viale",
+  "r": 6.0,
+  "n": "63,5 s, il più lungo; coda di 5,1 s"
+ },
+ "id": "quiz-quizzone-trieste-salario-2",
+ "avvisi_codice": []
+}

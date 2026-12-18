@@ -1,0 +1,83 @@
+{
+ "id": "vip-trieste-alberigo-crocetta",
+ "rubrica": "vip-del-quartiere",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/trieste-salario/vip-trieste-alberigo-crocetta.mp4",
+ "titolo": "vip trieste alberigo crocetta",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non rispetta i criteri della rubrica VIP: Crocetta ha solo lavorato/aperto un locale qui, non è dimostrato che ci sia nato, cresciuto o vissuto.",
+   "Il racconto parla quasi interamente della storia del Piper Club piuttosto che della vita del personaggio nel quartiere.",
+   "Manca del tutto la domanda finale per coinvolgere chi ascolta."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Verificare e specificare dove Crocetta viveva nel quartiere: se ci ha solo lavorato (il Piper), il soggetto non rispetta le regole della rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere alla fine una domanda che inviti chi abita nel quartiere a commentare (es. sui ricordi delle serate al Piper).",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Non viene specificato se Alberigo Crocetta abbia mai vissuto nel quartiere Trieste: la regola della rubrica esclude chi ci ha soltanto lavorato."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1091,
+   "token_out": 321,
+   "usd": 0.00202,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8. A 0-2 s manca la dicitura obbligatoria «quartieri Trieste e Salario» sia a voce che a video (apre solo con «Via Tagliamento»), difetto grave: -1.",
+   "A 50-55 s manca del tutto la domanda finale di chiusura (chiude con la storia di Renato Zero), difetto lieve: -0.5.",
+   "Presenza massiccia di cartelli di solo testo oltre i 3 secondi (es. 04-10 s, 13-17 s, 21-25 s, 34-48 s, 48-55 s), molti passaggi chiave senza foto reali: -1.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nei primi 2 secondi inserire e pronunciare «quartieri Trieste e Salario» per agganciare subito il luogo secondo le linee guida.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:50 inserire la domanda di chiusura sia detta dalla voce che scritta a schermo (es. «Ci sei mai stato al Piper?» o «Quale cantante ami di più tra questi?»).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:04, 00:21, 00:34 e 00:48 sostituire i cartelli di solo testo con immagini d'archivio o fotografie d'epoca dei personaggi e dei luoghi citati.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6304,
+   "token_out": 467,
+   "usd": 0.00648,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Non viene specificato se Alberigo Crocetta abbia mai vissuto nel quartiere Trieste: la regola della rubrica esclude chi ci ha soltanto lavorato."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:58"
+}

@@ -1,0 +1,83 @@
+{
+ "id": "vip-primavalle-sergio-alfieri",
+ "rubrica": "vip-del-quartiere",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/primavalle/vip-primavalle-sergio-alfieri.mp4",
+ "titolo": "vip primavalle sergio alfieri",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola principale della rubrica: aver solo studiato o lavorato nel quartiere (al Gemelli) non basta per essere considerato un VIP del quartiere",
+   "Manca del tutto un legame di vita vissuta con la zona (non si cita dove è nato, cresciuto o ha abitato)",
+   "Non c'è una domanda finale che inviti all'interazione"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Verificare e raccontare dove Sergio Alfieri è nato, cresciuto o ha vissuto nel quartiere (via, piazza o zona precisa), altrimenti il soggetto non rispetta le regole della rubrica",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale aperta rivolta ai residenti per stimolare i commenti",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Si parla di un ricovero del Papa di 38 giorni nel 2025: evento futuro e inverosimile rispetto alla cronologia reale"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1098,
+   "token_out": 319,
+   "usd": 0.00202,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto perché nei primi 2 secondi non si nomina Primavalle a voce né con testo principale (compare solo nell'etichetta in alto).",
+   "Togliamo 0,5 punti per l'assenza totale della domanda finale di chiusura prevista dalla rubrica.",
+   "Togliamo 0,5 punti per la presenza prolungata di schermate di solo testo ed elenchi grafici anziché luoghi reali (es. da 14 a 29 s e da 32 a 49 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s citare Primavalle a voce e nella scritta principale per radicare subito il luogo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50-52 s inserire la domanda finale sia a voce sia scritta per stimolare i commenti prima della sigla.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 14 s e 29 s sostituire i cartelli grafici di solo testo con immagini o video dei luoghi reali della facoltà e del Policlinico Gemelli.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 46 s si parla del 2025 al passato («è lui a coordinare l'équipe medica nei 38 giorni di ricovero»), data verosimilmente errata o anacronistica rispetto agli eventi reali del Papa."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5846,
+   "token_out": 436,
+   "usd": 0.00602,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Si parla di un ricovero del Papa di 38 giorni nel 2025: evento futuro e inverosimile rispetto alla cronologia reale"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:53"
+}

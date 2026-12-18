@@ -1,0 +1,57 @@
+{
+ "contenuto": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Storia identitaria potentissima del Parco degli Acquedotti e del quartiere, nota ai residenti ma dal valore civile enorme",
+   "La domanda sulla 'Scuola 725' di don Roberto Sardelli è perfetta: non generica, fortemente locale e sfidante",
+   "L'aggancio del raddoppio sul perché di quel numero preciso stimola tantissimo i commenti di chi conosce la storia del riscatto dei baraccati"
+  ],
+  "modifiche": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1252,
+   "token_out": 158,
+   "usd": 0.00153,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto (grave): la domanda arriva troppo tardi, al secondo 15 (oltre la soglia di 12 secondi).",
+   "-0,5 punti (lieve): cartello di solo testo da 15s a 25s (10 secondi totali di schermata nera con solo testo prima delle opzioni)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 15s la domanda arriva in ritardo: accorciare la sigla del Quizzone e l'animazione della ruota per farla partire entro i 12s.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 15s a 25s c'è una schermata nera di solo testo per ben 10 secondi: inserire un'immagine di repertorio o accorciare i tempi di comparsa delle opzioni A-B-C.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6043,
+   "token_out": 302,
+   "usd": 0.00566,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 8.5,
+  "g": "Molto interessante",
+  "m": "Tenere così: è da prima settimana",
+  "p": "La Scuola 725 nelle baracche degli acquedotti: storia che i nonni ricordano",
+  "r": 7.0,
+  "n": "Foto pertinenti"
+ },
+ "id": "quiz-quizzone-cinecitta-3",
+ "avvisi_codice": []
+}

@@ -1,0 +1,71 @@
+{
+ "id": "chi-era-torrino-3",
+ "rubrica": "chi-era",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-09-torrino/Chi era - Torrino 3 - Piazza Guglielmo Marconi.mp4",
+ "titolo": "Torrino 3 - Piazza Guglielmo Marconi",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "L'episodio dell'accensione del Cristo Redentore da Roma è affascinante e poco noto a molti",
+   "Il legame con il quartiere EUR è forte grazie alla storia tormentata dell'obelisco di Dazzi",
+   "La parte biografica iniziale è un po' scolastica e la domanda finale è vaga"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere la domanda finale più specifica e coinvolgente sui dettagli dell'obelisco (es. chiedere se hanno mai notato i bassorilievi con le invenzioni di Marconi)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare le date di nascita e morte generiche per dare più spazio alla vicenda dell'obelisco incompiuto durante la guerra",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1049,
+   "token_out": 272,
+   "usd": 0.00181,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi la scritta dice 'DAL TORRINO ALL'EUR' e la voce dice 'All'EUR, a due passi dal Torrino', violando la regola tassativa di apertura che impone 'quartiere Torrino'.",
+   "Narrazione chiara, ottima selezione di immagini di archivio e monumenti, mappa e targa precise.",
+   "Chiusura efficace con domanda aperta e ritorno sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in 'DAL QUARTIERE TORRINO ALL'EUR' e a 00:01 la prima frase della voce in 'All'EUR, a due passi dal quartiere Torrino', per rispettare la regola dei nomi d'apertura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6707,
+   "token_out": 275,
+   "usd": 0.00606,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Eur, a due passi dal Torrino, c'è la piazza di un uomo che da Roma accesi il…»): va detto «quartiere Torrino»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "la voce dice il nome senza «quartiere» all'inizio («All'Eur, a due passi dal Torrino, c'è la piazza di un uomo che da Roma accesi il…»): va detto «quartiere Torrino»"
+ ],
+ "avvisi_codice": [
+  "coda di 3.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:13"
+}

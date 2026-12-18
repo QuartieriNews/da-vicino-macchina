@@ -1,0 +1,80 @@
+{
+ "id": "vip-ostia-angelo-bonelli",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-angelo-bonelli.mp4",
+ "titolo": "vip ostia angelo bonelli",
+ "contenuto": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola categorica: Angelo Bonelli è un politico in carica (deputato e portavoce di Europa Verde), quindi non si può trattare",
+   "Manca del tutto una domanda finale che inviti chi guarda a commentare",
+   "Si limita a un elenco da curriculum politico senza un aneddoto personale o sorprendente legato al quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire completamente il personaggio: le regole vietano categoricamente di fare reel su politici attualmente in carica",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Casal Bernocchi non è compreso tra le zone ufficialmente coperte da 'Ostia da vicino' indicate nelle linee guida, sebbene faccia parte del Municipio X"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1101,
+   "token_out": 243,
+   "usd": 0.00174,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8: -1 per cartelli di testo/grafica astratta troppo frequenti che sostituiscono le immagini dei luoghi reali raccontati.",
+   "-0.5 perché tra 18s e 28s c'è una sequenza continua di cartelli di solo testo (oltre 3s) senza immagini dei fatti o dei luoghi.",
+   "-0.5 per chiusura a 46-50s senza alcuna domanda finale né scritta né a voce (chiude con un'affermazione)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 18-28 s e 31-42 s sostituire le schermate di solo testo ed elenchi con foto di repertorio o immagini dei luoghi citati.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 46-50 s inserire una domanda finale rivolta al pubblico a voce e a schermo invece della frase conclusiva attuale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 44 s nel cartellino a video correggere il refuso dell'anno: c'è scritto «novembre 2026».",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 44 s il cartello video riporta «novembre 2026», una data futura sicuramente errata."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5841,
+   "token_out": 408,
+   "usd": 0.00591,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Casal Bernocchi non è compreso tra le zone ufficialmente coperte da 'Ostia da vicino' indicate nelle linee guida, sebbene faccia parte del Municipio X"
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:42"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "vip-centocelle-francesca-barreca",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-francesca-barreca.mp4",
+ "titolo": "vip centocelle francesca barreca",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non rispetta i criteri della rubrica VIP: Francesca Barreca è cresciuta a Pietralata e a Centocelle ci ha solo lavorato.",
+   "Il racconto parla quasi interamente della storia del ristorante Mazzo anziché essere un ritratto biografico del VIP.",
+   "Manca completamente una domanda finale che inviti il pubblico a commentare o interagire."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spostare il focus su Marco Baccanelli, che è effettivamente nato e cresciuto a Centocelle, oppure cambiare rubrica (da VIP a storie di locali/quartiere).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere la via precisa in cui si trovava Mazzo (via dei Ciclamini) per radicare il racconto nel quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Inserire una domanda finale per la community (es. 'Ci eravate mai riusciti a mangiare da Mazzo prima che chiudesse?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Francesca Barreca è presentata come VIP di Centocelle, ma nel testo stesso si specifica che è cresciuta a Pietralata: la regola della rubrica esclude chi nel quartiere ci ha solo lavorato."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1117,
+   "token_out": 396,
+   "usd": 0.00232,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non viene detto il nome del quartiere Centocelle a voce (arriva solo a 4 s).",
+   "Togli 1 punto per difetto grave: mancano del tutto le immagini dei protagonisti e dei loro locali reali; da 0:16 a 0:27 e da 0:32 a 0:44 ci sono lunghe sequenze di sole scritte e grafica.",
+   "Togli mezzo punto per difetto lieve: chiusura a 53 s completamente priva di una domanda o invito a rispondere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0:00 dire subito a voce 'Centocelle' nei primi 2 secondi nell'aggancio iniziale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 0:50 inserire alla fine una domanda detta e scritta (es. 'Ci siete mai stati?') invece di chiudere bruscamente con 'pollo fritto e birra'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 0:16 e 0:27 e tra 0:32 e 0:44 sostituire le schermate di solo testo con foto reali del locale Mazzo o dei cuochi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5938,
+   "token_out": 413,
+   "usd": 0.006,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Francesca Barreca è presentata come VIP di Centocelle, ma nel testo stesso si specifica che è cresciuta a Pietralata: la regola della rubrica esclude chi nel quartiere ci ha solo lavorato."
+ ],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:22"
+}

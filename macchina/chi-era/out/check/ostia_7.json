@@ -1,0 +1,94 @@
+{
+ "slug": "ostia_7",
+ "durata": 61.46,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 6.14,
+   "durata": 6.14,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 6.14,
+   "a": 9.34,
+   "durata": 3.2,
+   "immagine": "ostia_7.png"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 9.34,
+   "a": 12.62,
+   "durata": 3.28,
+   "immagine": "537c93bfdb.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 12.62,
+   "a": 18.06,
+   "durata": 5.44,
+   "immagine": "7f6d0586a9.jpg"
+  },
+  {
+   "scena": "DateScene",
+   "da": 18.06,
+   "a": 21.2,
+   "durata": 3.14,
+   "immagine": ""
+  },
+  {
+   "scena": "PrintScene",
+   "da": 21.2,
+   "a": 26.3,
+   "durata": 5.1,
+   "immagine": "7f6d0586a9.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 26.3,
+   "a": 31.88,
+   "durata": 5.58,
+   "immagine": "2513ebfb0b.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 31.88,
+   "a": 36.44,
+   "durata": 4.56,
+   "immagine": "932d58f711.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 36.44,
+   "a": 41.16,
+   "durata": 4.72,
+   "immagine": "537c93bfdb.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 41.16,
+   "a": 47.28,
+   "durata": 6.12,
+   "immagine": "828b90b1ad.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 47.28,
+   "a": 53.36,
+   "durata": 6.08,
+   "immagine": "7f6d0586a9.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 53.36,
+   "a": 59.26,
+   "durata": 5.9,
+   "immagine": ""
+  }
+ ],
+ "problemi": [
+  "cartello di solo testo di 3.14 s (massimo 3)"
+ ]
+}

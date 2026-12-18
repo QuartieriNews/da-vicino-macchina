@@ -1,0 +1,65 @@
+{
+ "id": "dipinto-qui-cassia-tomba-di-nerone",
+ "rubrica": "dipinto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte3/15-Cassia/dipinto-qui-cassia-tomba-di-nerone.mp4",
+ "titolo": "dipinto qui cassia tomba di nerone",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La Tomba di Nerone è il simbolo più iconico e riconoscibile della zona",
+   "Mancano dettagli sul pittore scelto e sul cartellino finale, rendendo difficile valutare l'abbinamento artistico",
+   "Senza testo né voce la ricompensa per lo spettatore resta minima"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a video o nella didascalia un dettaglio storico curioso sul sepolcro di Vibio Mariano per premiare chi guarda",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Verificare che il cartellino finale riporti correttamente nome del luogo, pittore di riferimento e anno coerente",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 861,
+   "token_out": 253,
+   "usd": 0.00159,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togliamo 1 punto (difetto grave) perché nei primi 2 secondi la targhetta in alto recita solo 'Cassia' anziché 'quartiere Cassia', violando la regola dei nomi dell'account.",
+   "L'animazione progressiva in stile Klimt è visivamente piacevole e rispetta fedelmente la struttura della rubrica.",
+   "La transizione finale con il confronto dal vero e la chiamata all'azione nei commenti funzionano bene."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la targhetta in alto da 'Cassia' a 'quartiere Cassia' per rispettare la regola dei nomi all'inizio del reel",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 250,
+   "usd": 0.00328,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:21"
+}

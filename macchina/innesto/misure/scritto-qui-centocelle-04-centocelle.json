@@ -1,0 +1,136 @@
+{
+ "durata_s": 40.8,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.7,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "100 celli, il 15 novembre, il quartiere ancora non c'è, c'è una tenuta con una vecchia torre su una collina. All'8 arriva un carro con una tenda, ed è il sorfilippo che prepara la colazione ai cacciatori. Il guardiano seduto sulla staccionata, sospira, brutta giornata, poi arriva un carrozzone giallo, si apre lo sportello e salta fuori la muta dei cani. Sta per cominciare la caccia alla volpe. Questa storia è in un libro, 100 celli di Diego Angeli. E tu, a 100 celli, che cosa c'era al posto di casatua?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 9.2,
+    "t": "100 celli, il 15 novembre, il quartiere ancora non c'è, c'è una tenuta con una vecchia torre su una collina."
+   },
+   {
+    "da": 9.2,
+    "a": 16.2,
+    "t": "All'8 arriva un carro con una tenda, ed è il sorfilippo che prepara la colazione ai cacciatori."
+   },
+   {
+    "da": 16.2,
+    "a": 27.2,
+    "t": "Il guardiano seduto sulla staccionata, sospira, brutta giornata, poi arriva un carrozzone giallo, si apre lo sportello e salta fuori la muta dei cani."
+   },
+   {
+    "da": 27.2,
+    "a": 35.2,
+    "t": "Sta per cominciare la caccia alla volpe. Questa storia è in un libro, 100 celli di Diego Angeli."
+   },
+   {
+    "da": 35.2,
+    "a": 40.2,
+    "t": "E tu, a 100 celli, che cosa c'era al posto di casatua?"
+   }
+  ],
+  "fine_voce_s": 40.2,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 0.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.799999237060547,
+    32.099998474121094,
+    27.899999618530273
+   ],
+   [
+    4.300000190734863,
+    14.199999809265137,
+    3.5999999046325684
+   ],
+   [
+    4.199999809265137,
+    13.899999618530273,
+    3.5999999046325684
+   ],
+   [
+    4.099999904632568,
+    23.799999237060547,
+    3.4000000953674316
+   ],
+   [
+    3.700000047683716,
+    22.600000381469727,
+    6.400000095367432
+   ],
+   [
+    3.700000047683716,
+    19.0,
+    6.599999904632568
+   ],
+   [
+    7.400000095367432,
+    16.5,
+    3.200000047683716
+   ],
+   [
+    8.100000381469727,
+    11.899999618530273,
+    3.299999952316284
+   ],
+   [
+    4.199999809265137,
+    16.700000762939453,
+    8.199999809265137
+   ],
+   [
+    4.5,
+    13.399999618530273,
+    8.399999618530273
+   ],
+   [
+    4.699999809265137,
+    19.700000762939453,
+    8.600000381469727
+   ],
+   [
+    7.400000095367432,
+    29.100000381469727,
+    6.900000095367432
+   ],
+   [
+    4.300000190734863,
+    18.100000381469727,
+    17.700000762939453
+   ],
+   [
+    4.300000190734863,
+    13.100000381469727,
+    18.899999618530273
+   ],
+   [
+    16.200000762939453,
+    29.899999618530273,
+    10.699999809265137
+   ],
+   [
+    16.200000762939453,
+    29.799999237060547,
+    10.699999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.31
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-centocelle-04-centocelle"
+}

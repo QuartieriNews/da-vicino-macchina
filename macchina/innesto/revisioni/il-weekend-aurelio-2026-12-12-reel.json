@@ -1,0 +1,57 @@
+{
+ "id": "il-weekend-aurelio-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/aurelio/reel.mp4",
+ "titolo": "Il weekend nel quartiere Aurelio: 12-13 dicembre",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Eventi ben posizionati nel territorio di competenza (Aurelio/Boccea/Stazione Aurelia)",
+   "Proposte diversificate tra mercatino diurno e concerto serale",
+   "Nel parlato mancano del tutto gli orari, presenti solo in didascalia"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Integrare l'orario anche nella voce o come scritta in sovrimpressione nel video, per rispettare appieno la promessa della rubrica",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [
+   "Dettaglio dei contenuti del mercatino: 'artigiani, vintage e idee regalo'",
+   "Compositori citati per il concerto: 'Morricone a John Williams'"
+  ],
+  "_uso": {
+   "token_in": 1142,
+   "token_out": 242,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve riscontrato, voto finale 8.",
+   "Regola del nome rispettata subito: 'quartiere Aurelio' compare chiaramente a voce e a schermo nei primi 2 secondi.",
+   "Grafica pulita, leggibile, ritmo ben sincronizzato con la voce e struttura della rubrica perfettamente rispettata."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4012,
+   "token_out": 148,
+   "usd": 0.00356,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 18:45"
+}

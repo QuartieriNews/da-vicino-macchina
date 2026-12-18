@@ -1,0 +1,60 @@
+{
+ "id": "chi-era-trieste-salario-6",
+ "rubrica": "chi-era",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-02-trieste/Chi era - Trieste-Salario 6 - Via di Villa Ada.mp4",
+ "titolo": "Trieste-Salario 6 - Via di Villa Ada",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Spiega chiaramente chi fosse Ada (Ada Telfner), un dettaglio che molti frequentatori del parco ignorano.",
+   "Collega bene la toponomastica all'episodio storico cruciale dell'arresto di Mussolini a Villa Savoia.",
+   "La narrazione si concentra molto sugli eventi storici generali dopo aver citato Ada, lasciando la figura di Ada solo come spunto iniziale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere qualche dettaglio in più su Ada Telfner (chi era, il suo legame con il marito o la villa) per non abbandonare subito il focus della rubrica 'Chi era?' a favore della nota vicenda del 25 luglio.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1049,
+   "token_out": 238,
+   "usd": 0.00168,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Meno 1 punto per difetto grave: nei primi 2 secondi la scritta dice solo 'Trieste' e la voce dice 'Al Trieste' invece della dicitura obbligatoria 'quartieri Trieste e Salario'.",
+   "Narrazione coinvolgente e ben ritmata con l'aneddoto storico dell'arresto di Mussolini a Villa Ada.",
+   "Ottima alternanza di foto del parco, mappa con targa e chiusura con domanda pertinente sul luogo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta in 'TRIESTE E SALARIO' e la voce in 'Nei quartieri Trieste e Salario c'è la via...'",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6805,
+   "token_out": 248,
+   "usd": 0.00603,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:17"
+}

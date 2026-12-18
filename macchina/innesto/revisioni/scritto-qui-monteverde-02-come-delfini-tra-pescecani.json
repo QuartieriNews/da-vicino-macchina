@@ -1,0 +1,61 @@
+{
+ "id": "scritto-qui-monteverde-02-come-delfini-tra-pescecani",
+ "rubrica": "scritto-qui",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B3/b/scritto-qui-monteverde-02-come-delfini-tra-pescecani-1080p.mp4",
+ "titolo": "scritto qui monteverde 02 come delfini tra pescecani",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non c'è un luogo specifico del quartiere: si cita solo genericamente 'Monteverde'.",
+   "Manca il gioco promesso dalla rubrica: non si fa indovinare o riconoscere il posto a chi guarda.",
+   "La trama è riassunta in modo sbrigativo senza creare un vero legame visivo o geografico con le strade del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Ancorare la storia a un luogo preciso e riconoscibile (es. la via del commissariato, la strada dove avviene il primo delitto o un bar specifico citato nel romanzo) invece di parlare di Monteverde in generale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Costruire l'attacco invitando chi guarda a riconoscere il posto esatto prima di svelare la trama e il titolo del libro alla fine.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1003,
+   "token_out": 292,
+   "usd": 0.00185,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "+0.5 per l'ottima animazione grafica della schedina dattiloscritta del commissario e la lente di ingrandimento che rendono il reel dinamico e visivamente memorabile.",
+   "Nessun difetto riscontrato: aggancio nei primi 2 secondi perfetto, ritmo incalzante, immagini pertinenti e reveal finale molto pulito."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4782,
+   "token_out": 156,
+   "usd": 0.00417,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:24"
+}

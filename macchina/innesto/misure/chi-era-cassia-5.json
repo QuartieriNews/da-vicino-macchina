@@ -1,0 +1,176 @@
+{
+ "durata_s": 61.97,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.3,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Grotta Rossa c'è la strada di una città etrusca presa passando sotto terra. È via vellentana, ma da dove viene il nome? Da bello, la grande città etrusca nord di Roma rivale per secoli. Nel 396 avanti Cristo, dopo anni di Assegio, Roma nomina dittatore Marco Furio Camillo. Camillo fa scavare in segreto un tunnel sotto l'emura. I soldati sbucano all'improvviso dentro il Tempio di Junone sulla città della Diveio e aprono le porte della città. Il bottino è enorme e la statua di Junone Regina viene portata a Roma dove le dedica non tempo sulla ventino. Roma festigia per 4 giorni. Camillo sarà bittatore cinque volte e lo chiameranno il secondo fondatore di Roma. Su la vellentana, qual è la tua scorcia tua segrita?",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 6.0,
+    "t": "A Grotta Rossa c'è la strada di una città etrusca presa passando sotto terra."
+   },
+   {
+    "da": 6.0,
+    "a": 10.1,
+    "t": "È via vellentana, ma da dove viene il nome?"
+   },
+   {
+    "da": 10.1,
+    "a": 15.1,
+    "t": "Da bello, la grande città etrusca nord di Roma rivale per secoli."
+   },
+   {
+    "da": 15.1,
+    "a": 20.1,
+    "t": "Nel 396 avanti Cristo, dopo anni di Assegio,"
+   },
+   {
+    "da": 20.1,
+    "a": 24.1,
+    "t": "Roma nomina dittatore Marco Furio Camillo."
+   },
+   {
+    "da": 24.1,
+    "a": 28.1,
+    "t": "Camillo fa scavare in segreto un tunnel sotto l'emura."
+   },
+   {
+    "da": 28.1,
+    "a": 34.0,
+    "t": "I soldati sbucano all'improvviso dentro il Tempio di Junone sulla città della Diveio"
+   },
+   {
+    "da": 34.0,
+    "a": 36.0,
+    "t": "e aprono le porte della città."
+   },
+   {
+    "da": 36.0,
+    "a": 42.0,
+    "t": "Il bottino è enorme e la statua di Junone Regina viene portata a Roma"
+   },
+   {
+    "da": 42.0,
+    "a": 45.0,
+    "t": "dove le dedica non tempo sulla ventino."
+   },
+   {
+    "da": 45.0,
+    "a": 48.0,
+    "t": "Roma festigia per 4 giorni."
+   },
+   {
+    "da": 48.0,
+    "a": 54.0,
+    "t": "Camillo sarà bittatore cinque volte e lo chiameranno il secondo fondatore di Roma."
+   },
+   {
+    "da": 54.0,
+    "a": 59.3,
+    "t": "Su la vellentana, qual è la tua scorcia tua segrita?"
+   }
+  ],
+  "fine_voce_s": 59.3,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    29.0,
+    20.100000381469727,
+    4.199999809265137
+   ],
+   [
+    28.700000762939453,
+    19.799999237060547,
+    4.0
+   ],
+   [
+    14.899999618530273,
+    16.5,
+    10.199999809265137
+   ],
+   [
+    16.600000381469727,
+    16.899999618530273,
+    19.0
+   ],
+   [
+    16.5,
+    17.299999237060547,
+    14.699999809265137
+   ],
+   [
+    21.299999237060547,
+    21.700000762939453,
+    17.799999237060547
+   ],
+   [
+    14.100000381469727,
+    8.600000381469727,
+    10.800000190734863
+   ],
+   [
+    13.199999809265137,
+    32.5,
+    24.0
+   ],
+   [
+    16.700000762939453,
+    40.599998474121094,
+    24.899999618530273
+   ],
+   [
+    31.899999618530273,
+    41.599998474121094,
+    13.699999809265137
+   ],
+   [
+    34.400001525878906,
+    43.29999923706055,
+    18.799999237060547
+   ],
+   [
+    20.899999618530273,
+    20.799999237060547,
+    15.0
+   ],
+   [
+    27.799999237060547,
+    39.70000076293945,
+    21.700000762939453
+   ],
+   [
+    21.200000762939453,
+    19.899999618530273,
+    16.799999237060547
+   ],
+   [
+    10.699999809265137,
+    15.899999618530273,
+    2.9000000953674316
+   ],
+   [
+    13.0,
+    24.700000762939453,
+    14.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cassia-5"
+}

@@ -1,0 +1,186 @@
+{
+ "durata_s": 57.35,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.8,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "faceva il bagnino a Ostia, dove è nato nel 1960. Oggi è la voce del gladiatore. A 13 anni perde il padre e la famiglia si ritrova in povertà. Lui farà faccino per una dita di traslocchi, poi il camionista e il bagnino. Luca Ward è figlio d'arte. Il padre alleardo era a tore e doppiatore. Lui da bambino recitava già negli sceneggiati dai. Oggi la sua è una delle voce più riconoscibili d'Italia. È la voce di piano Riff Sim Matrix, il rasse il crone il gladiatore. Insamo el el Jackson al Fiction. Notivo è il duccaottavio di Elisa di Rivombrosa. Nel 2019 è in muffasa nel relleone. E dal 2018 racconta il documentari Nulisse su Raiungo. E nel 2006 registra la sua voce come Marchio per proteggerla dall'intelligenza artificiale.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 4.8,
+    "t": "faceva il bagnino a Ostia, dove è nato nel 1960."
+   },
+   {
+    "da": 4.8,
+    "a": 7.8,
+    "t": "Oggi è la voce del gladiatore."
+   },
+   {
+    "da": 7.8,
+    "a": 12.2,
+    "t": "A 13 anni perde il padre e la famiglia si ritrova in povertà."
+   },
+   {
+    "da": 12.2,
+    "a": 17.2,
+    "t": "Lui farà faccino per una dita di traslocchi, poi il camionista e il bagnino."
+   },
+   {
+    "da": 17.2,
+    "a": 20.1,
+    "t": "Luca Ward è figlio d'arte."
+   },
+   {
+    "da": 20.1,
+    "a": 22.9,
+    "t": "Il padre alleardo era a tore e doppiatore."
+   },
+   {
+    "da": 22.9,
+    "a": 26.1,
+    "t": "Lui da bambino recitava già negli sceneggiati dai."
+   },
+   {
+    "da": 26.9,
+    "a": 30.9,
+    "t": "Oggi la sua è una delle voce più riconoscibili d'Italia."
+   },
+   {
+    "da": 30.9,
+    "a": 35.0,
+    "t": "È la voce di piano Riff Sim Matrix, il rasse il crone il gladiatore."
+   },
+   {
+    "da": 35.0,
+    "a": 37.8,
+    "t": "Insamo el el Jackson al Fiction."
+   },
+   {
+    "da": 37.8,
+    "a": 41.5,
+    "t": "Notivo è il duccaottavio di Elisa di Rivombrosa."
+   },
+   {
+    "da": 41.5,
+    "a": 44.7,
+    "t": "Nel 2019 è in muffasa nel relleone."
+   },
+   {
+    "da": 44.7,
+    "a": 48.8,
+    "t": "E dal 2018 racconta il documentari Nulisse su Raiungo."
+   },
+   {
+    "da": 48.8,
+    "a": 52.6,
+    "t": "E nel 2006 registra la sua voce come Marchio"
+   },
+   {
+    "da": 52.6,
+    "a": 56.1,
+    "t": "per proteggerla dall'intelligenza artificiale."
+   }
+  ],
+  "fine_voce_s": 56.1,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 1.2,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.199999809265137,
+    58.20000076293945,
+    25.700000762939453
+   ],
+   [
+    4.199999809265137,
+    33.79999923706055,
+    25.700000762939453
+   ],
+   [
+    5.400000095367432,
+    11.300000190734863,
+    8.0
+   ],
+   [
+    5.5,
+    21.399999618530273,
+    2.799999952316284
+   ],
+   [
+    5.800000190734863,
+    20.100000381469727,
+    15.600000381469727
+   ],
+   [
+    19.399999618530273,
+    21.299999237060547,
+    15.300000190734863
+   ],
+   [
+    7.900000095367432,
+    22.600000381469727,
+    14.300000190734863
+   ],
+   [
+    20.799999237060547,
+    16.700000762939453,
+    21.399999618530273
+   ],
+   [
+    25.200000762939453,
+    16.200000762939453,
+    24.0
+   ],
+   [
+    4.300000190734863,
+    23.100000381469727,
+    6.400000095367432
+   ],
+   [
+    4.300000190734863,
+    33.900001525878906,
+    4.5
+   ],
+   [
+    4.199999809265137,
+    41.900001525878906,
+    27.600000381469727
+   ],
+   [
+    5.699999809265137,
+    11.100000381469727,
+    18.600000381469727
+   ],
+   [
+    5.800000190734863,
+    18.899999618530273,
+    15.5
+   ],
+   [
+    8.899999618530273,
+    29.299999237060547,
+    11.899999618530273
+   ],
+   [
+    8.100000381469727,
+    20.600000381469727,
+    8.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-ostia-luca-ward"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "vip-ostia-guido-calza",
+ "rubrica": "vip-del-quartiere",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/ostia/vip-ostia-guido-calza.mp4",
+ "titolo": "vip ostia guido calza",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Viola la regola fondamentale della rubrica: aver lavorato sul posto non basta per essere considerato un VIP del quartiere",
+   "Racconta la carriera dell'archeologo sul lavoro negli scavi, senza aneddoti personali di vita vissuta a Ostia",
+   "Manca del tutto la domanda finale per ingaggiare il pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli su dove vivesse esattamente a Ostia o su episodi di vita quotidiana fuori dagli scavi archeologici, per non limitarsi a chi ci ha solo lavorato",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale che inviti chi guarda a commentare (per esempio chiedendo se conoscevano la sua tomba a Sant'Ercolano)",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1084,
+   "token_out": 273,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 grave: a fine video manca del tutto la domanda di chiusura (né scritta né a voce).",
+   "-0.5 lieve: a 13-18 s e 32-38 s ci sono cartelli grafici di solo testo/icone oltre 3 secondi invece di mostrare reperti o foto d'epoca."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 48 s aggiungere a voce e a schermo una domanda finale che inviti all'interazione nei commenti, come richiesto dalla rubrica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 14-17 s e 33-37 s sostituire i cartelli grafici con foto storiche degli scavi o dei ritrovamenti di Guido Calza.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5573,
+   "token_out": 285,
+   "usd": 0.00525,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "picco audio 0.4 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:43"
+}

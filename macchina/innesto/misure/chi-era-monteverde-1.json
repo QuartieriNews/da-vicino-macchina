@@ -1,0 +1,153 @@
+{
+ "durata_s": 59.83,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Bia di Donna o Limpia. Ci passi ogni giorno. Ma chi era? O Limpia mai dal Kini nasce a Biterbon nel 1592. Il padre la vuole in convento, ma lei si rifiuta. Resta presto Vetova e si risposa con un nobile romano, pamphilio pamphilio. Il fratello di lui diventa papa, in nocensso decimo, e chi vuole arrivare al papa deve passare da lei. Roma la chiama la papissa. Quando il papa muore, i pamphilio evitano perfino di pagare il funerale. Il nuovo papa la isiglia, e lei muore di peste nel 1657, lasciando due milioni di scuti. Ora lo sai. E se il 7 gennaio vedi una carrozza in fiamme, corre verso ponte su stu. La leggenda dice che è lei.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 8.7,
+    "t": "Bia di Donna o Limpia. Ci passi ogni giorno. Ma chi era? O Limpia mai dal Kini nasce a"
+   },
+   {
+    "da": 8.7,
+    "a": 15.6,
+    "t": "Biterbon nel 1592. Il padre la vuole in convento, ma lei si rifiuta."
+   },
+   {
+    "da": 15.6,
+    "a": 21.3,
+    "t": "Resta presto Vetova e si risposa con un nobile romano, pamphilio pamphilio."
+   },
+   {
+    "da": 21.3,
+    "a": 28.3,
+    "t": "Il fratello di lui diventa papa, in nocensso decimo, e chi vuole arrivare al papa deve passare"
+   },
+   {
+    "da": 28.3,
+    "a": 36.6,
+    "t": "da lei. Roma la chiama la papissa. Quando il papa muore, i pamphilio evitano"
+   },
+   {
+    "da": 36.6,
+    "a": 42.0,
+    "t": "perfino di pagare il funerale. Il nuovo papa la isiglia, e lei muore di peste"
+   },
+   {
+    "da": 42.0,
+    "a": 50.2,
+    "t": "nel 1657, lasciando due milioni di scuti. Ora lo sai. E se il 7 gennaio"
+   },
+   {
+    "da": 50.2,
+    "a": 55.4,
+    "t": "vedi una carrozza in fiamme, corre verso ponte su stu. La leggenda dice che è lei."
+   }
+  ],
+  "fine_voce_s": 55.4,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    13.699999809265137,
+    26.700000762939453,
+    9.5
+   ],
+   [
+    15.199999809265137,
+    26.700000762939453,
+    9.600000381469727
+   ],
+   [
+    20.5,
+    28.399999618530273,
+    21.0
+   ],
+   [
+    20.200000762939453,
+    28.399999618530273,
+    19.700000762939453
+   ],
+   [
+    18.899999618530273,
+    22.0,
+    20.600000381469727
+   ],
+   [
+    18.899999618530273,
+    22.0,
+    17.5
+   ],
+   [
+    12.100000381469727,
+    23.0,
+    20.5
+   ],
+   [
+    20.899999618530273,
+    20.200000762939453,
+    22.399999618530273
+   ],
+   [
+    10.899999618530273,
+    20.0,
+    10.399999618530273
+   ],
+   [
+    23.799999237060547,
+    30.5,
+    21.700000762939453
+   ],
+   [
+    15.800000190734863,
+    21.899999618530273,
+    20.100000381469727
+   ],
+   [
+    8.600000381469727,
+    15.0,
+    15.0
+   ],
+   [
+    10.600000381469727,
+    9.5,
+    11.300000190734863
+   ],
+   [
+    11.300000190734863,
+    10.199999809265137,
+    13.199999809265137
+   ],
+   [
+    11.800000190734863,
+    11.199999809265137,
+    18.100000381469727
+   ],
+   [
+    17.5,
+    31.799999237060547,
+    18.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-monteverde-1"
+}

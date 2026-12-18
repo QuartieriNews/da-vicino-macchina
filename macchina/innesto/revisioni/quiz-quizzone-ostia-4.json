@@ -1,0 +1,67 @@
+{
+ "id": "quiz-quizzone-ostia-4",
+ "rubrica": "il-quizzone",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-quizzone-ostia-4.mp4",
+ "titolo": "quiz quizzone ostia 4",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La pineta di Castel Fusano e la famiglia Chigi sono elementi identitari fortissimi per chi vive a Ostia.",
+   "La domanda ha senso per i residenti che frequentano la pineta abitualmente e la spiegazione aggiunge un bel dettaglio locale.",
+   "Il raddoppio è coerente col tema storico della tenuta ma un po' nozionistico sulla data del 1713."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Nel raddoppio dare un piccolo indizio contestualizzato (es. una famiglia papale/nobile nota) per non renderlo un mero esercizio di memoria nozionistica.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1189,
+   "token_out": 231,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "A 14-34 s la prima domanda viene mostrata su sfondo completamente nero per 20 secondi con metà schermo vuota (-1 punto).",
+   "La domanda iniziale arriva a circa 14 s, leggermente oltre i 12 s ideali della rubrica."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 14 s inserire un'immagine di repertorio o d'epoca di Castel Fusano come sfondo della domanda invece di lasciare il fondo nero vuoto",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 0 e 12 s velocizzare leggermente la sequenza tra contatore anni e giro della ruota per far comparire la domanda entro 12 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6152,
+   "token_out": 272,
+   "usd": 0.00563,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.8 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:32"
+}

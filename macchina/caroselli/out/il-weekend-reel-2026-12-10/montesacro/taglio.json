@@ -1,0 +1,47 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 6.0,
+   "durata": 6.0
+  },
+  {
+   "da": 6.46,
+   "a": 13.78,
+   "durata": 7.32
+  },
+  {
+   "da": 14.68,
+   "a": 24.64,
+   "durata": 9.96
+  },
+  {
+   "da": 25.06,
+   "a": 32.04,
+   "durata": 6.98
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 13,
+   "riconosciute": 11
+  },
+  {
+   "riga": 1,
+   "parole": 17,
+   "riconosciute": 14
+  },
+  {
+   "riga": 2,
+   "parole": 26,
+   "riconosciute": 24
+  },
+  {
+   "riga": 3,
+   "parole": 19,
+   "riconosciute": 18
+  }
+ ],
+ "sentito": "Questo weekend a Montesacro, due idee per sabato 12 e domenica 13 dicembre. Sabato sera, al Defrag di Via delle Isole Cursolane, una serata metal, con peso 666, shockproof e detroner. Domenica alle 6 e mezza, alla libreria sinestetica di Viale Tirreno, un libro su Franco -Califano raccontato in versi in musica. Si entra gratis, prenotando. Ci vai? Salva il ril e segui Montesacro da vicino. Orari e programmi possono cambiare. Controlla prima di andare."
+}

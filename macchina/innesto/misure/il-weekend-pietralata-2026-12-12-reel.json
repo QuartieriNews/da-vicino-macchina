@@ -1,0 +1,151 @@
+{
+ "durata_s": 35.16,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.7,
+ "picco_dbfs": -1.5,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Questo weekend ha pietralata ai dintorni due idee per sabato 12 dicembre. Sabato mattina, al welcom center della stazione tipurtina il baratto di natale. Porti quello che non usi più e lo scambi. E sabato sera al teatro della visitazione di Casa Albruciato, spirito al legro. Una medi un pasticciona richiamo allo spirito della prima moglie del padrone di casa. Ci vai! Salva i rill e segui pietralata da vicino. Ora rie programmi possono cambiare. Contrò la prima di andare.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.4,
+    "t": "Questo weekend ha pietralata ai dintorni due idee per sabato 12 dicembre."
+   },
+   {
+    "da": 6.2,
+    "a": 11.6,
+    "t": "Sabato mattina, al welcom center della stazione tipurtina il baratto di natale."
+   },
+   {
+    "da": 11.6,
+    "a": 14.2,
+    "t": "Porti quello che non usi più e lo scambi."
+   },
+   {
+    "da": 15.0,
+    "a": 20.4,
+    "t": "E sabato sera al teatro della visitazione di Casa Albruciato, spirito al legro."
+   },
+   {
+    "da": 20.4,
+    "a": 25.2,
+    "t": "Una medi un pasticciona richiamo allo spirito della prima moglie del padrone di casa."
+   },
+   {
+    "da": 25.8,
+    "a": 26.8,
+    "t": "Ci vai!"
+   },
+   {
+    "da": 26.8,
+    "a": 29.8,
+    "t": "Salva i rill e segui pietralata da vicino."
+   },
+   {
+    "da": 29.8,
+    "a": 33.8,
+    "t": "Ora rie programmi possono cambiare. Contrò la prima di andare."
+   }
+  ],
+  "fine_voce_s": 33.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 1.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.899999618530273,
+    33.400001525878906,
+    11.100000381469727
+   ],
+   [
+    10.300000190734863,
+    35.0,
+    14.399999618530273
+   ],
+   [
+    10.399999618530273,
+    34.20000076293945,
+    14.800000190734863
+   ],
+   [
+    14.600000381469727,
+    26.899999618530273,
+    17.700000762939453
+   ],
+   [
+    14.899999618530273,
+    28.100000381469727,
+    20.299999237060547
+   ],
+   [
+    14.699999809265137,
+    27.700000762939453,
+    20.5
+   ],
+   [
+    15.399999618530273,
+    27.899999618530273,
+    20.600000381469727
+   ],
+   [
+    15.800000190734863,
+    30.0,
+    15.399999618530273
+   ],
+   [
+    16.200000762939453,
+    30.700000762939453,
+    18.299999237060547
+   ],
+   [
+    16.100000381469727,
+    30.899999618530273,
+    18.399999618530273
+   ],
+   [
+    16.200000762939453,
+    31.0,
+    18.0
+   ],
+   [
+    16.899999618530273,
+    31.100000381469727,
+    18.399999618530273
+   ],
+   [
+    4.900000095367432,
+    26.100000381469727,
+    11.699999809265137
+   ],
+   [
+    5.099999904632568,
+    26.600000381469727,
+    11.5
+   ],
+   [
+    5.199999809265137,
+    26.600000381469727,
+    11.100000381469727
+   ],
+   [
+    5.300000190734863,
+    26.799999237060547,
+    11.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "il-weekend-pietralata-2026-12-12-reel"
+}

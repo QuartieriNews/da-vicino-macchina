@@ -1,0 +1,369 @@
+{
+ "slug": "prati_6",
+ "account": "Prati",
+ "color": "#8E3B46",
+ "mun": "I",
+ "street": {
+  "kind": "Via",
+  "name": "Muzio Clementi"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "Nel quartiere Prati c'è la via di un romano che ha sfidato Mozart. È via Muzio Clementi. Ma chi era? Muzio Clementi nasce a Roma nel 1752, figlio di un argentiere. Diventa pianista e compositore, e gira l'Europa. La vigilia di Natale del 1781, a Vienna, l'imperatore Giuseppe II organizza per i suoi ospiti un duello: Clementi contro Mozart, al pianoforte. Tutti e due improvvisano e suonano le loro musiche. Sono così bravi che l'imperatore dichiara la parità. Ma Mozart non la prende bene. Al padre scrive che Clementi suona bene, soprattutto con la mano destra. Ma come gusto e sentimento non vale un soldo: è solo un tecnico. Clementi va avanti per la sua strada. Scrive studi per pianoforte ancora oggi suonati, e costruisce pianoforti. Sulla sua tomba, in Inghilterra, scrivono: padre del pianoforte. E tu, sapevi chi era Muzio Clementi, quando passi nella sua via?",
+ "voice": "/home/claude/davicino/work/prati_6/voice.wav",
+ "words": "/home/claude/davicino/work/prati_6/words.json",
+ "music": "/home/claude/davicino/music/rinasc_2.mp3",
+ "image_credits": "Immagini: Thomas Hardy; mappa © OpenStreetMap; Muzio Clementi; Txllxt TxllxT (CC BY-SA 4.0); Hiroki Ogawa (CC BY 3.0); Muzio Clementi e W. A. Mozart; Tangerineduel (CC BY-SA 4.0); Menelik (CC BY-SA 4.0).",
+ "sfx": [
+  {
+   "file": "/home/claude/davicino/data/sfx/applause.wav",
+   "cue": [
+    "parità.",
+    1
+   ],
+   "gain_db": -22,
+   "offset": 0.0,
+   "dur": 3.0,
+   "fade_out": 1.5
+  }
+ ],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "credit": "Thomas Hardy · pubblico dominio",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.28,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Il romano che sfidò Mozart",
+   "al pianoforte"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-muzio-clementi.jpg"
+ },
+ "subs_from": [
+  "È",
+  1
+ ],
+ "fonti": "Nascita a Roma nel 1752 da un argentiere, duello con Mozart davanti a Giuseppe II il 24 dicembre 1781 finito in parità, lettera di Mozart al padre del 12 gennaio 1782 («semplicemente un tecnico»), Gradus ad Parnassum, costruttore di pianoforti, morte a Evesham e iscrizione «Padre del Pianoforte»: voce Muzio Clementi (data/wiki/clementi.json). Via Muzio Clementi a Prati: OpenStreetMap.",
+ "opening": {
+  "credit": "Thomas Hardy · pubblico dominio",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.28,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Il romano che sfidò Mozart",
+   "al pianoforte"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-muzio-clementi.jpg"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    1
+   ],
+   "file": "/home/claude/davicino/data/maps/prati_6.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Muzio",
+    2
+   ],
+   "namecard": {
+    "title": "Muzio Clementi",
+    "sub": "1752-1832, ritratto di Thomas Hardy",
+    "cue": [
+     "nasce",
+     1
+    ]
+   },
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "credit": "Thomas Hardy · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-muzio-clementi.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Diventa",
+    1
+   ],
+   "chip": {
+    "text": "Tre sonate di Clementi, edizione dell'epoca",
+    "cue": [
+     "compositore,",
+     1
+    ]
+   },
+   "credit": "Muzio Clementi · pubblico dominio",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-trois-sonates-pour-clavecin-ou-pianoforte-composes-par-muzio-clementi-oeuvre-14e.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "La",
+    2
+   ],
+   "big": "24 DICEMBRE 1781",
+   "small": [
+    "Vienna"
+   ],
+   "lead": -0.64
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "l'imperatore",
+    1
+   ],
+   "chip": {
+    "text": "Vienna, la statua di Giuseppe II davanti alla Hofburg",
+    "cue": [
+     "l'imperatore",
+     1
+    ]
+   },
+   "credit": "Foto Txllxt TxllxT · CC BY-SA 4.0",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-wien-josefplatz-view-nw-on-hofburg-redoutensaaltrakt-by-nicolo-pacassi-franz-hil.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "Clementi",
+    3
+   ],
+   "big": "CLEMENTI",
+   "small": [
+    "contro",
+    "MOZART"
+   ],
+   "lead": -1.5
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Tutti",
+    1
+   ],
+   "chip": {
+    "text": "Musica di Clementi per pianoforte, stampata a Parigi",
+    "cue": [
+     "improvvisano",
+     1
+    ]
+   },
+   "credit": "Muzio Clementi · pubblico dominio",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-vii-sonates-i-toccata-et-ii-caprices-pour-le-pianoforte-par-muzio-clementi-bpt6k.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "musiche",
+    1
+   ],
+   "chip": {
+    "text": "La Hofburg, il palazzo imperiale di Vienna",
+    "cue": [
+     "bravi",
+     1
+    ]
+   },
+   "credit": "Foto Hiroki Ogawa · CC BY 3.0",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-hofburg-josefsplatz-wien-austria-panoramio-1.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "l'imperatore",
+    2
+   ],
+   "big": "PARITÀ",
+   "small": [
+    "nessun vincitore"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Ma",
+    2
+   ],
+   "chip": {
+    "text": "Clementi e Mozart, sulla stessa copertina",
+    "cue": [
+     "Ma",
+     2
+    ]
+   },
+   "credit": "Muzio Clementi e W. A. Mozart · pubblico dominio",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-airs-varis-pour-piano-muzio-clementi-wolfgang-amadeus-mozart-btv1b10872838k-1-of.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Al",
+    2
+   ],
+   "chip": {
+    "text": "Clementi, nel ritratto di Thomas Hardy",
+    "cue": [
+     "Clementi",
+     4
+    ]
+   },
+   "zoom": [
+    1.25,
+    1.35
+   ],
+   "from": [
+    0.5,
+    0.35
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "credit": "Thomas Hardy · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-muzio-clementi.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "non",
+    2
+   ],
+   "big": "«SOLO UN TECNICO»",
+   "small": [
+    "Mozart su Clementi,",
+    "in una lettera del 1782"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Clementi",
+    5
+   ],
+   "chip": {
+    "text": "Le sue sonate, per clavicembalo o pianoforte",
+    "cue": [
+     "studi",
+     1
+    ]
+   },
+   "credit": "Muzio Clementi · pubblico dominio",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-six-sonates-pour-le-clavecin-ou-piano-forte-par-muzio-clementi-opera-39-btv1b108.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "e",
+    8
+   ],
+   "chip": {
+    "text": "Un pianoforte costruito dalla sua ditta, Clementi & Co",
+    "cue": [
+     "costruisce",
+     1
+    ]
+   },
+   "credit": "Foto Tangerineduel · CC BY-SA 4.0",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-clementi-company-london-square-piano-1.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Sulla",
+    1
+   ],
+   "chip": {
+    "text": "La sua tomba nell'abbazia di Westminster: «padre del pianoforte»",
+    "cue": [
+     "padre",
+     2
+    ]
+   },
+   "credit": "Foto Menelik · CC BY-SA 4.0",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "from": [
+    0.5,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.35
+   ],
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-tomba-muzio-clementi.jpg"
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   9
+  ],
+  "question": [
+   "Sapevi chi era",
+   "Muzio Clementi?"
+  ],
+  "q_cue": [
+   "E",
+   9
+  ],
+  "file": "/home/claude/davicino/data/maps/prati_6.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

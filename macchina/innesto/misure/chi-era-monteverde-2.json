@@ -1,0 +1,153 @@
+{
+ "durata_s": 55.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A Monte Verde c'è la via di un medico che trovo nelle mukhe, l'arma contro il vaiolo. È via Eduardo Genner, ma chi era? Edouard Genner è un medico di campagna inglese, nato nel 1749. Il suo nemico è il vaiolo. Genner nota che i munditori che prendono il vaiolo bovino, una forma leggera, poi non si ammalano di quello o mano. Nel 1796 fa la prova, prende il pusse dalla mano di una donna contagiata da una mukha e lui mi è Tajense Fips, il figlio di nove anni del suo giardiniere. Poi espone il bambino al vaiolo vero e il bambino non si ammala. È la vaccinazione. In pochi anni napoleone la rende obligatoria per il suo esercito per andare in due passi da via Genner.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.0,
+    "t": "A Monte Verde c'è la via di un medico che trovo nelle mukhe, l'arma contro il"
+   },
+   {
+    "da": 6.0,
+    "a": 13.5,
+    "t": "vaiolo. È via Eduardo Genner, ma chi era? Edouard Genner è un medico di campagna inglese,"
+   },
+   {
+    "da": 13.5,
+    "a": 21.3,
+    "t": "nato nel 1749. Il suo nemico è il vaiolo. Genner nota che i munditori che prendono il"
+   },
+   {
+    "da": 21.3,
+    "a": 29.1,
+    "t": "vaiolo bovino, una forma leggera, poi non si ammalano di quello o mano. Nel 1796 fa la prova,"
+   },
+   {
+    "da": 29.1,
+    "a": 35.9,
+    "t": "prende il pusse dalla mano di una donna contagiata da una mukha e lui mi è Tajense Fips, il figlio di"
+   },
+   {
+    "da": 35.9,
+    "a": 42.7,
+    "t": "nove anni del suo giardiniere. Poi espone il bambino al vaiolo vero e il bambino non si ammala."
+   },
+   {
+    "da": 42.7,
+    "a": 50.8,
+    "t": "È la vaccinazione. In pochi anni napoleone la rende obligatoria per il suo esercito per andare"
+   },
+   {
+    "da": 50.8,
+    "a": 52.0,
+    "t": "in due passi da via Genner."
+   }
+  ],
+  "fine_voce_s": 52.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.1,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    37.29999923706055,
+    43.70000076293945,
+    13.100000381469727
+   ],
+   [
+    38.29999923706055,
+    44.099998474121094,
+    13.199999809265137
+   ],
+   [
+    21.700000762939453,
+    26.700000762939453,
+    13.800000190734863
+   ],
+   [
+    19.100000381469727,
+    26.5,
+    20.899999618530273
+   ],
+   [
+    19.0,
+    26.200000762939453,
+    23.299999237060547
+   ],
+   [
+    19.299999237060547,
+    22.899999618530273,
+    18.299999237060547
+   ],
+   [
+    20.299999237060547,
+    26.0,
+    20.200000762939453
+   ],
+   [
+    20.899999618530273,
+    26.299999237060547,
+    20.399999618530273
+   ],
+   [
+    7.400000095367432,
+    12.699999809265137,
+    8.600000381469727
+   ],
+   [
+    7.800000190734863,
+    17.299999237060547,
+    14.699999809265137
+   ],
+   [
+    12.199999809265137,
+    14.100000381469727,
+    12.800000190734863
+   ],
+   [
+    23.899999618530273,
+    24.399999618530273,
+    19.700000762939453
+   ],
+   [
+    24.0,
+    25.700000762939453,
+    19.399999618530273
+   ],
+   [
+    20.5,
+    19.299999237060547,
+    21.100000381469727
+   ],
+   [
+    17.100000381469727,
+    27.399999618530273,
+    5.699999809265137
+   ],
+   [
+    17.299999237060547,
+    31.700000762939453,
+    18.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-monteverde-2"
+}

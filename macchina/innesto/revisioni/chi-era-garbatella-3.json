@@ -1,0 +1,55 @@
+{
+ "id": "chi-era-garbatella-3",
+ "rubrica": "chi-era",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/rifatti/chi-era-garbatella-3/chi-era-garbatella-3.mp4",
+ "titolo": "Garbatella 3 - Via di Sant'Adautto",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "L'origine del nome del santo ('l'aggiunto') e il mistero della sua identità creano una sorpresa perfetta per la rubrica.",
+   "Il legame con il quartiere è strettissimo e fisico grazie alle catacombe di Commodilla e al parco omonimo.",
+   "L'aneddoto della scritta sul muro ('non dicere ille secrita a bboce') arricchisce enormemente la ricompensa per lo spettatore."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1248,
+   "token_out": 171,
+   "usd": 0.00158,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro nei primi 2 secondi con quartiere e targa corretti.",
+   "Tolto mezzo punto (-0,5) a 55 s per cartello di solo testo che sosta più di 3 secondi.",
+   "Aggiunto mezzo punto (+0,5) per il perfetto collegamento visivo e narrativo tra l'iscrizione delle catacombe e l'origine del volgare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 55 s accorciare la permanenza della schermata di solo testo «IN VOLGARE» sotto i 3 secondi inserendo prima la mappa o un dettaglio visivo.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 7260,
+   "token_out": 239,
+   "usd": 0.00634,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-27 22:19",
+ "rifatto": "27 novembre: voce nuova (apertura «quartiere», fatti corretti, domanda finale nuova)"
+}

@@ -1,0 +1,84 @@
+{
+ "id": "chi-era-trieste-salario-2",
+ "rubrica": "chi-era",
+ "account": "trieste-salario",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-02-trieste/Chi era - Trieste-Salario 2 - Piazza Giovanni Winckelmann.mp4",
+ "titolo": "Trieste-Salario 2 - Piazza Giovanni Winckelmann",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La fine tragica con le medaglie e l'omicidio a Trieste è un aneddoto forte e curioso per chi passa nella piazza",
+   "Il legame con il quartiere è troppo debole: si cita il cardinale Albani ma non si valorizza che Villa Albani e la sua collezione si trovano proprio nel quartiere Trieste-Salario",
+   "Manca completamente la domanda finale d'interazione rivolta a chi abita la zona"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Esplicita chiaramente che la collezione e la biblioteca del cardinale Albani curate da Winckelmann si trovano proprio a Villa Albani, nel quartiere Trieste-Salario",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungi una domanda finale che coinvolga i residenti (es. 'Sapevi che la storia dell'archeologia moderna è nata proprio qui a due passi da Villa Albani?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1066,
+   "token_out": 306,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi secondi manca la dicitura 'quartieri Trieste e Salario' e non c'è la mappa OSM con via in oro.",
+   "-1 grave per la struttura biografica a date su sfondo vuoto anziché un singolo episodio vivo e dinamico.",
+   "-0.5 lieve per chiusura senza domanda o invito a rispondere nei commenti (totale 5.5)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 indicare esplicitamente 'quartieri Trieste e Salario' nella prima schermata/voce come da regola dell'account",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:02 inserire la mappa reale OpenStreetMap con la via/piazza evidenziata in oro insieme alla targa",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 00:13 e 00:46 sostituire le schermate di testo vuoto con date (1755, 1764, 1768) con immagini pertinenti e contestualizzate dell'episodio",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:57 inserire nel finale una domanda sia detta che scritta rivolta a chi guarda per stimolare i commenti",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6902,
+   "token_out": 434,
+   "usd": 0.0068,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:15"
+}

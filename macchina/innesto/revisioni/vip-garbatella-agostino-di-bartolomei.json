@@ -1,0 +1,83 @@
+{
+ "id": "vip-garbatella-agostino-di-bartolomei",
+ "rubrica": "vip-del-quartiere",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-agostino-di-bartolomei.mp4",
+ "titolo": "vip garbatella agostino di bartolomei",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il territorio c'è (cresciuto a Tor Marancia, liceo Borromini a Garbatella), ma manca una via o un luogo preciso dove abitava.",
+   "La seconda metà del testo diventa un riassunto della carriera sportiva noto a tutti i romani, perdendo il focus sul quartiere.",
+   "Manca completamente la domanda finale che inviti chi guarda a interagire nei commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale di interazione per chi guarda (es. 'Te lo ricordavi ai campetti di Tor Marancia o a scuola al Borromini?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specificare il luogo esatto delle origini (es. il campetto dell'OMIT/San Filippo Neri o la via esatta a Tor Marancia) invece di restare generici sui 'campetti'.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Tagliare parte del palmarès romanista già notissimo per dare più spazio a un aneddoto di vita quotidiana vissuta nel quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Lo scudetto della Roma con Di Bartolomei capitano è arrivato nella stagione 1982-1983 (maggio 1983), non nel 1980 come detto prima della finale del 1984."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1064,
+   "token_out": 430,
+   "usd": 0.00241,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non si cita Garbatella a voce o a schermo principale (si nomina Tor Marancia).",
+   "Togli 0.5 punti per difetto lieve: chiusura senza domanda o invito a rispondere a fine video.",
+   "Totale: 8 - 1 - 0.5 = 6.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire Garbatella chiaramente nel testo pronunciato o a grande schermo nell'aggancio, anziché aprire solo su Tor Marancia.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 48-50 s aggiungere una domanda finale detta e scritta rivolta agli spettatori per chiudere il video.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5755,
+   "token_out": 283,
+   "usd": 0.00538,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Lo scudetto della Roma con Di Bartolomei capitano è arrivato nella stagione 1982-1983 (maggio 1983), non nel 1980 come detto prima della finale del 1984."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Lo scudetto della Roma con Di Bartolomei capitano è arrivato nella stagione 1982-1983 (maggio 1983), non nel 1980 come detto prima della finale del 1984."
+ ],
+ "avvisi_codice": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:28"
+}

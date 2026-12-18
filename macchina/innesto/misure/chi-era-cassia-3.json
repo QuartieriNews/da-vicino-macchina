@@ -1,0 +1,181 @@
+{
+ "durata_s": 58.14,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A prima porta c'è la via di una villa nata da una gallina bianca caduta dal cielo. È via della villa di Libia. Ma chi era? Libia drusilla è la mulia di Augusto, il primo imperatore. Qui, al nonomiglio della Flamina, ha la sua villa di campagna. La leggenda racconta che una acquila le fece cadere in grimbo una gallina bianca, con un rametto dal loro nel becco. L'indovini le disserò di allevare i pulsini e di piantare il rametto. Nacque un bosco di alloro, da cui l'imperatore coglivano i rami per i loro trionfi. Per questo la villa si chiamava Agallina Salbas, alle galline bianche. Nel 1863, è stata ritrovata alla famosa statua di Aguomusto di prima porta. E le galline sono ancora qui. All'abaro c'è viale delle galline bianche. E tu ti sei mai passato.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.5,
+    "t": "A prima porta c'è la via di una villa nata da una gallina bianca caduta dal cielo."
+   },
+   {
+    "da": 6.5,
+    "a": 9.3,
+    "t": "È via della villa di Libia."
+   },
+   {
+    "da": 9.3,
+    "a": 10.5,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 10.5,
+    "a": 14.1,
+    "t": "Libia drusilla è la mulia di Augusto, il primo imperatore."
+   },
+   {
+    "da": 14.1,
+    "a": 18.5,
+    "t": "Qui, al nonomiglio della Flamina, ha la sua villa di campagna."
+   },
+   {
+    "da": 18.5,
+    "a": 24.0,
+    "t": "La leggenda racconta che una acquila le fece cadere in grimbo una gallina bianca, con un"
+   },
+   {
+    "da": 24.0,
+    "a": 26.0,
+    "t": "rametto dal loro nel becco."
+   },
+   {
+    "da": 26.0,
+    "a": 30.6,
+    "t": "L'indovini le disserò di allevare i pulsini e di piantare il rametto."
+   },
+   {
+    "da": 30.6,
+    "a": 36.1,
+    "t": "Nacque un bosco di alloro, da cui l'imperatore coglivano i rami per i loro trionfi."
+   },
+   {
+    "da": 36.1,
+    "a": 41.5,
+    "t": "Per questo la villa si chiamava Agallina Salbas, alle galline bianche."
+   },
+   {
+    "da": 41.5,
+    "a": 47.7,
+    "t": "Nel 1863, è stata ritrovata alla famosa statua di Aguomusto di prima porta."
+   },
+   {
+    "da": 47.7,
+    "a": 50.1,
+    "t": "E le galline sono ancora qui."
+   },
+   {
+    "da": 50.1,
+    "a": 53.4,
+    "t": "All'abaro c'è viale delle galline bianche."
+   },
+   {
+    "da": 53.4,
+    "a": 55.2,
+    "t": "E tu ti sei mai passato."
+   }
+  ],
+  "fine_voce_s": 55.2,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    28.5,
+    17.700000762939453,
+    9.0
+   ],
+   [
+    19.700000762939453,
+    18.200000762939453,
+    12.199999809265137
+   ],
+   [
+    13.100000381469727,
+    22.899999618530273,
+    15.300000190734863
+   ],
+   [
+    14.800000190734863,
+    13.199999809265137,
+    12.0
+   ],
+   [
+    11.899999618530273,
+    23.899999618530273,
+    13.100000381469727
+   ],
+   [
+    21.100000381469727,
+    18.200000762939453,
+    19.200000762939453
+   ],
+   [
+    21.399999618530273,
+    17.200000762939453,
+    19.600000381469727
+   ],
+   [
+    11.199999809265137,
+    18.600000381469727,
+    13.100000381469727
+   ],
+   [
+    11.800000190734863,
+    18.600000381469727,
+    10.0
+   ],
+   [
+    19.600000381469727,
+    19.299999237060547,
+    18.399999618530273
+   ],
+   [
+    19.899999618530273,
+    21.600000381469727,
+    17.5
+   ],
+   [
+    15.600000381469727,
+    24.5,
+    13.699999809265137
+   ],
+   [
+    7.599999904632568,
+    18.399999618530273,
+    13.300000190734863
+   ],
+   [
+    7.400000095367432,
+    22.899999618530273,
+    10.800000190734863
+   ],
+   [
+    23.799999237060547,
+    13.800000190734863,
+    17.0
+   ],
+   [
+    13.199999809265137,
+    25.0,
+    15.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cassia-3"
+}

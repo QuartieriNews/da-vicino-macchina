@@ -1,0 +1,77 @@
+{
+ "id": "vip-pietralata-renzo-vespignani",
+ "rubrica": "vip-del-quartiere",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/pietralata/vip-pietralata-renzo-vespignani.mp4",
+ "titolo": "vip pietralata renzo vespignani",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Portonaccio è forte e fondativo per l'arte di Vespignani (il Gruppo di Portonaccio)",
+   "Manca un indirizzo o un luogo preciso della zona dove viveva o si rifugiava",
+   "Manca del tutto la domanda o il gancio finale per invitare a commentare"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere una domanda finale di chiusura (es. 'Conoscevi i quadri di Vespignani dedicati alla nostra periferia?') per spingere l'interazione",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Specificare, se documentato, il punto preciso o la via di Portonaccio in cui abitava con la madre",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1103,
+   "token_out": 270,
+   "usd": 0.00184,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Partenza da 8: -1 grave per assenza totale della domanda finale a voce e a schermo, -1 grave per sequenza continua di cartelli di solo testo (oltre 17 secondi complessivi tra 0:29 e 0:46), -1 grave perché nei primi 2 secondi si dice 'Portonaccio' invece del nome del quartiere 'Pietralata'.",
+   "Troppi cartelli di solo testo e grafica astratta invece di mostrare i luoghi e le opere d'arte di cui si parla.",
+   "Il finale manca completamente della chiusura con interazione prima della schermata di chiusura."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 0:01 inserire ed esplicitare a voce e a schermo 'Pietralata' come quartiere d'apertura invece di 'Portonaccio 1944'",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 0:29 e 0:46 sostituire la serie di cartelli di solo testo con immagini delle opere, delle incisioni e delle foto d'archivio",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 0:51 inserire una domanda finale detta dalla voce e scritta a schermo prima della sigla di chiusura",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6028,
+   "token_out": 405,
+   "usd": 0.00604,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:48"
+}

@@ -1,0 +1,158 @@
+{
+ "durata_s": 48.07,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose su Aurélio una me la sono inventata uno porta cavalle geri prende il nome da un cavalliere che la difese da solo due la fermata cornellia della metro A è la più profonda di Roma 50 metri sotto terra tre piazza irnerio ricorda un maestro considerato tra i fondatori dell'università di bologna qual è falsa? 4 secondi palzo prende il nome della caserma dei cavalle geri la guardia a cavallo del papa che più quarto fece costruire proprio gli accanto 2, vero, 3, vero la vi capito? scrivine i commenti il numero che avevi scelto",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 3.8,
+    "t": "tre cose su Aurélio una me la sono inventata"
+   },
+   {
+    "da": 3.8,
+    "a": 9.1,
+    "t": "uno porta cavalle geri prende il nome da un cavalliere che la difese da solo"
+   },
+   {
+    "da": 9.1,
+    "a": 15.5,
+    "t": "due la fermata cornellia della metro A è la più profonda di Roma 50 metri sotto terra"
+   },
+   {
+    "da": 15.5,
+    "a": 21.0,
+    "t": "tre piazza irnerio ricorda un maestro considerato tra i fondatori dell'università di"
+   },
+   {
+    "da": 21.0,
+    "a": 21.7,
+    "t": "bologna"
+   },
+   {
+    "da": 21.7,
+    "a": 24.7,
+    "t": "qual è falsa? 4 secondi"
+   },
+   {
+    "da": 29.6,
+    "a": 34.8,
+    "t": "palzo prende il nome della caserma dei cavalle geri la guardia a cavallo del papa che più"
+   },
+   {
+    "da": 34.8,
+    "a": 39.7,
+    "t": "quarto fece costruire proprio gli accanto 2, vero, 3, vero"
+   },
+   {
+    "da": 39.7,
+    "a": 44.1,
+    "t": "la vi capito? scrivine i commenti il numero che avevi scelto"
+   }
+  ],
+  "fine_voce_s": 44.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 3.7,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.800000190734863,
+    14.300000190734863,
+    1.100000023841858
+   ],
+   [
+    15.800000190734863,
+    17.5,
+    1.100000023841858
+   ],
+   [
+    12.300000190734863,
+    32.099998474121094,
+    6.400000095367432
+   ],
+   [
+    23.100000381469727,
+    33.20000076293945,
+    6.5
+   ],
+   [
+    23.5,
+    33.400001525878906,
+    6.5
+   ],
+   [
+    20.899999618530273,
+    31.299999237060547,
+    6.300000190734863
+   ],
+   [
+    22.0,
+    32.20000076293945,
+    6.300000190734863
+   ],
+   [
+    16.799999237060547,
+    31.200000762939453,
+    1.100000023841858
+   ],
+   [
+    16.899999618530273,
+    30.100000381469727,
+    3.200000047683716
+   ],
+   [
+    16.899999618530273,
+    30.100000381469727,
+    2.200000047683716
+   ],
+   [
+    21.399999618530273,
+    30.299999237060547,
+    1.100000023841858
+   ],
+   [
+    21.5,
+    30.299999237060547,
+    1.100000023841858
+   ],
+   [
+    21.5,
+    33.900001525878906,
+    1.100000023841858
+   ],
+   [
+    21.5,
+    39.0,
+    1.100000023841858
+   ],
+   [
+    9.399999618530273,
+    12.300000190734863,
+    1.100000023841858
+   ],
+   [
+    10.899999618530273,
+    16.5,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («tre cose su Aurélio una me la sono inventata uno porta cavalle geri prende il no…»): va detto «quartiere Aurelio»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-aurelio-3"
+}

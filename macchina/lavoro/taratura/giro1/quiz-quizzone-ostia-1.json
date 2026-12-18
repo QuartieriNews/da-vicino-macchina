@@ -1,0 +1,75 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Pontile è il simbolo per eccellenza di Ostia, ma la domanda a risposta multipla tra faro, porto e pontile è fin troppo facile per chiunque conosca il litorale.",
+   "La spiegazione post-risposta è molto stringata e non aggiunge grandi aneddoti inediti oltre alla distruzione bellica.",
+   "Il raddoppio sullo stabilimento balneare più antico è un'ottima domanda di riserva, molto radicata nella storia locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchire la spiegazione del pontile citando che fu fatto saltare dai tedeschi in ritirata nel 1943 e il suo legame con Piazzale dei Ravennati.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere i distrattori più insidiosi, ad esempio inserendo la Rotonda o lo stabilimento Roma invece del porto (troppo moderno per il 1940).",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1016,
+   "token_out": 312,
+   "usd": 0.00193,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere",
+  "p": "Il pontile: facile ma è il simbolo; buono il raddoppio sullo stabilimento più antico",
+  "r": 7.0,
+  "n": "Foto d'epoca"
+ },
+ "id": "quiz-quizzone-ostia-1",
+ "avvisi_codice": [
+  "picco audio -0.4 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La prima domanda compare a 14s (un po' in ritardo rispetto ai 12s ideali).",
+   "Durante la lettura della domanda a 14-25s c'è solo un cartello nero con testo per ben 11 secondi.",
+   "La coda finale dopo la voce dura 4 secondi, sopra il limite di 3 secondi."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 14-25s inserire un'immagine di sfondo pertinente e dinamica invece del cartello nero vuoto sotto la domanda.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 45-49s tagliare la schermata finale di almeno 1,5 secondi per non superare i 3 secondi di coda.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 0-14s accorciare di 2 secondi l'animazione della ruota per far comparire la domanda entro i 12s.",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "_uso": {
+   "token_in": 5297,
+   "token_out": 322,
+   "usd": 0.00518,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

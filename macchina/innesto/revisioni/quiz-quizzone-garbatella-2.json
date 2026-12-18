@@ -1,0 +1,64 @@
+{
+ "id": "quiz-quizzone-garbatella-2",
+ "rubrica": "il-quizzone",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-quizzone-garbatella-2.mp4",
+ "titolo": "Un vicentino parte per il primo giro del mondo, e lo racconta giorno per giorno. Con quale navigatore?",
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "È esattamente l'esempio negativo citato nelle linee guida: pura cultura generale scolastica travestita da quiz di quartiere.",
+   "Il legame con Garbatella è unicamente il nome di via Antonio Pigafetta, senza alcun aneddoto o legame reale con il territorio.",
+   "Non c'è nessuna ricompensa locale né per chi abita nel quartiere né per chi ci passa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente il soggetto: abbandonare la domanda scolastica su Pigafetta e Magellano e scegliere una storia, un dettaglio urbano o un aneddoto legato fisicamente a Garbatella o a Navigatori.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1197,
+   "token_out": 234,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: la domanda arriva solo a 16s (ritardo grave, oltre il limite di 12s dovuto alla sigla e alla ruota troppo lunghe).",
+   "Ottimo ritmo visivo complessivo, grafica a tema retro coerente con il format del Quizzone ed eccellente pertinenza storica.",
+   "La risposta ha la sua mappa dedicata e il raddoppio stimola bene l'interazione nei commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:07-00:15 tagliare o velocizzare la sequenza di sigla e ruota: la prima domanda deve comparire entro 12 secondi dall'inizio del video.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6345,
+   "token_out": 256,
+   "usd": 0.00572,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:28"
+}

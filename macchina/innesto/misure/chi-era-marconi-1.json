@@ -1,0 +1,151 @@
+{
+ "durata_s": 56.62,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ammarconi c'è la via di un'artista che Dante incontro a impurgatorio e via Oderisida Gubrio, ma chi era? Un miniatore del 200, decorava a mano con oro e colori le pagine dei libri, nasce a Gubrio intorno al 1240 e more a Roma nel 1299, Dante lo incontra tra i superbi piegati sotto massi pesanti e lo saluta come l'onuri di Gubrio, ma Oderisio ormai umile risponde che le pagine di Franco Bolognese sono più belle delle sue e che la gloria passa in fretta. Credittici ma buone nella pittura tenerlo campo e ora ha ciotto il grito, al numero 18 ha bisuoto per oltre 30 in Mario Brega, da 2023 c'è una targa, vittua, ti sei mai fermato a leggerla.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Ammarconi c'è la via di un'artista che Dante incontro a impurgatorio e via Oderisida"
+   },
+   {
+    "da": 7.0,
+    "a": 14.8,
+    "t": "Gubrio, ma chi era? Un miniatore del 200, decorava a mano con oro e colori le pagine dei"
+   },
+   {
+    "da": 14.8,
+    "a": 22.9,
+    "t": "libri, nasce a Gubrio intorno al 1240 e more a Roma nel 1299, Dante lo incontra tra i"
+   },
+   {
+    "da": 22.9,
+    "a": 29.9,
+    "t": "superbi piegati sotto massi pesanti e lo saluta come l'onuri di Gubrio, ma Oderisio ormai"
+   },
+   {
+    "da": 29.9,
+    "a": 36.1,
+    "t": "umile risponde che le pagine di Franco Bolognese sono più belle delle sue e che la gloria passa"
+   },
+   {
+    "da": 36.1,
+    "a": 44.8,
+    "t": "in fretta. Credittici ma buone nella pittura tenerlo campo e ora ha ciotto il grito, al numero"
+   },
+   {
+    "da": 44.8,
+    "a": 52.9,
+    "t": "18 ha bisuoto per oltre 30 in Mario Brega, da 2023 c'è una targa, vittua, ti sei mai fermato"
+   },
+   {
+    "da": 52.9,
+    "a": 53.6,
+    "t": "a leggerla."
+   }
+  ],
+  "fine_voce_s": 53.6,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    34.5,
+    40.0,
+    16.899999618530273
+   ],
+   [
+    34.400001525878906,
+    39.79999923706055,
+    17.0
+   ],
+   [
+    21.0,
+    24.399999618530273,
+    12.199999809265137
+   ],
+   [
+    16.799999237060547,
+    38.900001525878906,
+    26.899999618530273
+   ],
+   [
+    17.0,
+    25.399999618530273,
+    21.399999618530273
+   ],
+   [
+    19.799999237060547,
+    28.200000762939453,
+    23.100000381469727
+   ],
+   [
+    30.399999618530273,
+    41.0,
+    21.899999618530273
+   ],
+   [
+    28.899999618530273,
+    40.5,
+    19.700000762939453
+   ],
+   [
+    23.5,
+    20.600000381469727,
+    21.700000762939453
+   ],
+   [
+    23.799999237060547,
+    22.600000381469727,
+    22.200000762939453
+   ],
+   [
+    19.399999618530273,
+    29.399999618530273,
+    12.800000190734863
+   ],
+   [
+    17.700000762939453,
+    25.100000381469727,
+    18.899999618530273
+   ],
+   [
+    15.600000381469727,
+    19.200000762939453,
+    12.199999809265137
+   ],
+   [
+    16.399999618530273,
+    23.899999618530273,
+    15.699999809265137
+   ],
+   [
+    23.700000762939453,
+    20.100000381469727,
+    9.0
+   ],
+   [
+    17.399999618530273,
+    29.100000381469727,
+    19.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-marconi-1"
+}

@@ -1,0 +1,88 @@
+{
+ "durata_s": 57.43,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": 0.7,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Marconi, 1982, un primato che pochi conoscono. Ed ecco a voi il quizzone di Marconi! Gira la ruota! Tema di oggi, primati. Ottobre 1982, a Corviale, si consegnano le prime case di un palazzo unico. Quanto è il mingo? 300 metri, quasi un chilometro o 2 chilometri. 5 secondi, quasi un chilometro. 986 metri e 9 piani in un unico edificio. Per tutti è il serpentone. Raddoppi, nel progetto, un piano intero era tutto per negozi e botteghe. Quale? Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Marconi, 1982, un primato che pochi conoscono."
+   },
+   {
+    "da": 7.0,
+    "a": 10.0,
+    "t": "Ed ecco a voi il quizzone di Marconi!"
+   },
+   {
+    "da": 10.0,
+    "a": 12.0,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 12.0,
+    "a": 16.5,
+    "t": "Tema di oggi, primati."
+   },
+   {
+    "da": 16.5,
+    "a": 22.5,
+    "t": "Ottobre 1982, a Corviale, si consegnano le prime case di un palazzo unico."
+   },
+   {
+    "da": 22.5,
+    "a": 24.5,
+    "t": "Quanto è il mingo?"
+   },
+   {
+    "da": 24.5,
+    "a": 29.5,
+    "t": "300 metri, quasi un chilometro o 2 chilometri."
+   },
+   {
+    "da": 29.5,
+    "a": 37.5,
+    "t": "5 secondi, quasi un chilometro."
+   },
+   {
+    "da": 37.5,
+    "a": 42.5,
+    "t": "986 metri e 9 piani in un unico edificio."
+   },
+   {
+    "da": 42.5,
+    "a": 45.5,
+    "t": "Per tutti è il serpentone."
+   },
+   {
+    "da": 45.5,
+    "a": 50.5,
+    "t": "Raddoppi, nel progetto, un piano intero era tutto per negozi e botteghe."
+   },
+   {
+    "da": 50.5,
+    "a": 51.5,
+    "t": "Quale?"
+   },
+   {
+    "da": 51.5,
+    "a": 53.5,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 53.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 5.2,
+ "avvisi": [
+  "picco audio 0.7 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 3.9 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

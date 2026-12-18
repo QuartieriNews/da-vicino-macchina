@@ -1,0 +1,72 @@
+{
+ "id": "chi-era-marconi-6",
+ "rubrica": "chi-era",
+ "account": "marconi",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-11-marconi/Chi era - Marconi 6 - Via della Magliana.mp4",
+ "titolo": "Marconi 6 - Via della Magliana",
+ "contenuto": {
+  "voto": 6.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Castello della Magliana è una perla storica locale molto interessante e perfetta per il quartiere.",
+   "Non rispetta il format 'Chi era?': racconta la storia di un luogo e non di un personaggio legato a una targa stradale.",
+   "Manca un aneddoto forte o una sorpresa narrativa: è una sequenza di papi e artisti senza una vera storia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un episodio specifico e curioso legato a Leone X al Castello (come le battute di caccia o la febbre che lo portò alla morte proprio lì) invece di un semplice elenco di papi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Formulare una vera domanda finale che coinvolga chi abita in zona (es. 'Sapevi che a due passi da casa tua c'è un affresco finito al Louvre?')",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "L'intervento diretto di Michelangelo e Bramante al Castello della Magliana non è storicamente attestato con certezza; la Cappella fu decorata dalla scuola di Raffaello, ma la presenza diretta dei due maestri è dubbia."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1038,
+   "token_out": 350,
+   "usd": 0.00209,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Difetto grave (-1): nei primi 2 secondi la scritta dice solo 'MAGLIANA' e la voce dice 'Alla Magliana', violando la regola tassativa per cui la prima menzione dell'account deve essere 'quartiere Marconi'.",
+   "Ottimo ritmo, iconografia storica ben documentata dai cartellini e bella chiusura con ritorno alla mappa e domanda coerente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta del titolo in 'QUARTIERE MARCONI' (o indicare chiaramente 'Quartiere Marconi') e modificare la prima frase pronunciata dalla voce per dire 'Nel quartiere Marconi, alla Magliana...' o simile, come da regola dell'account.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6251,
+   "token_out": 260,
+   "usd": 0.00566,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: L'intervento diretto di Michelangelo e Bramante al Castello della Magliana non è storicamente attestato con certezza; la Cappella fu decorata dalla scuola di Raffaello, ma la presenza diretta dei due maestri è dubbia."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 6.0 sotto 6,5",
+  "fatto da verificare: L'intervento diretto di Michelangelo e Bramante al Castello della Magliana non è storicamente attestato con certezza; la Cappella fu decorata dalla scuola di Raffaello, ma la presenza diretta dei due maestri è dubbia."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:59"
+}

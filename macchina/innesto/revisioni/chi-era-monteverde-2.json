@@ -1,0 +1,79 @@
+{
+ "id": "chi-era-monteverde-2",
+ "rubrica": "chi-era",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-12-monteverde/Chi era - Monteverde 2 - Via Edoardo Jenner.mp4",
+ "titolo": "Monteverde 2 - Via Edoardo Jenner",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con Monteverde è ridotto al solo nome della via, senza alcun aneddoto o legame reale con il quartiere.",
+   "La storia della scoperta del vaccino da parte di Jenner è nozione enciclopedica notissima, priva di vera sorpresa.",
+   "Il finale è tronco o incomprensibile e manca del tutto la domanda conclusiva rivolta a chi abita la zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un legame reale tra la via e il quartiere (es. perché gli fu dedicata proprio lì, una particolarità della strada o un aneddoto locale).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una chiusura corretta con una domanda sul quartiere o sulla via per stimolare i commenti.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il finale («per andare in due passi da via Genner») sembra una frase spezzata o priva di senso compiuto."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1018,
+   "token_out": 313,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Parto da 8. L'aggancio, la mappa e la progressione narrativa sono ottimi e conformi al format.",
+   "A 16s compare una schermata con sola scritta 'VAIOLO' su sfondo verde che dura meno di 3s, quindi nessun malus grave.",
+   "A 38s e 43s l'inquadratura verticale lascia ampi margini vuoti con pattern verde: tollerabile ma migliorabile."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 16s evitare la slide di solo testo 'VAIOLO' su sfondo pieno e mostrare un'incisione o illustrazione dell'epoca a tutto schermo",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   },
+   {
+    "cosa": "A 38s e 43s ingrandire o adattare le illustrazioni per riempire meglio l'inquadratura verticale 9:16",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5896,
+   "token_out": 309,
+   "usd": 0.00558,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il finale («per andare in due passi da via Genner») sembra una frase spezzata o priva di senso compiuto."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "fatto da verificare: Il finale («per andare in due passi da via Genner») sembra una frase spezzata o priva di senso compiuto."
+ ],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:02"
+}

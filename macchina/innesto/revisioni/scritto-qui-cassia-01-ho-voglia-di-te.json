@@ -1,0 +1,67 @@
+{
+ "id": "scritto-qui-cassia-01-ho-voglia-di-te",
+ "rubrica": "scritto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B1/b/scritto-qui-cassia-01-ho-voglia-di-te-1080p.mp4",
+ "titolo": "scritto qui cassia 01 ho voglia di te",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "La storia dei lucchetti a Ponte Milvio legata al libro di Moccia è arcinota a chiunque a Roma e in Italia, zero effetto sorpresa",
+   "Non c'è mistero né ricompensa: indovinare il libro è immediato per chiunque fin dalla prima frase",
+   "Il racconto della trama è superficiale e non aggiunge dettagli inediti o curiosità specifiche sul quartiere"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Scegliere un libro meno ovvio ambientato a Ponte Milvio o nella zona Cassia, oppure raccontare un retroscena poco noto legato all'effetto reale del romanzo sulla vita del quartiere (come i lampioni crollati per il peso)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Evitare di svelare subito il gesto del lucchetto a inizio reel per mantenere un minimo di curiosità su quale sia il libro",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1011,
+   "token_out": 304,
+   "usd": 0.0019,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto (difetto grave): nei primi 2 secondi la voce dice solo 'Ponte Milvio' e la copertina scrive 'dove comincia la Cassia' anziché 'quartiere Cassia' come prescritto dalla regola dei nomi.",
+   "Ritmo visivo serrato, grafiche coerenti e chiara scheda finale del libro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s la prima frase della voce e la copertina devono citare esplicitamente 'quartiere Cassia' anziché solo 'Ponte Milvio' o 'la Cassia'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4508,
+   "token_out": 230,
+   "usd": 0.00424,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:18"
+}

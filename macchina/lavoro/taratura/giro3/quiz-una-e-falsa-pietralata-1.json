@@ -1,0 +1,58 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I tre fatti sono tutti strettamente legati alla storia e all'identità di Pietralata.",
+   "La citazione de La Storia di Elsa Morante e l'etimologia sono nozioni piuttosto scolastiche e note a chi abita in zona.",
+   "La spiegazione finale è troppo secca e non aggiunge dettagli curiosi sulle casette da sette lire o sulla Morante."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchisci la spiegazione finale: spiega che le casette da sette lire erano baracche di sfollati edificate dal regime o cita il rifugio di Useppe e Ida per rendere la ricompensa più ricca.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1044,
+   "token_out": 225,
+   "usd": 0.00163,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere",
+  "p": "Le casette «da sette lire» e l'origine del nome",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-pietralata-1",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Meno 1 punto per difetto grave: il terzo basso dello schermo rimane completamente vuoto per il 62% del video (carte e schermate troppo concentrate in alto).",
+   "Ritmo di gioco e audio eccellenti, aggancio chiaro fin da subito con quartiere e sfida ben comprensibili."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Dall'inizio alla fine del video (00:00-00:44): riposizionare o ingrandire le carte, la tabella del quiz e la schermata finale per occupare meglio l'intero schermo verticale ed evitare che il terzo inferiore rimanga vuoto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5170,
+   "token_out": 229,
+   "usd": 0.00474,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

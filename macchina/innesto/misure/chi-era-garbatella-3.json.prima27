@@ -1,0 +1,176 @@
+{
+ "durata_s": 61.67,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Tra la garbatella, il San Paolo c'è la via di un santo di cui nessuno conosce il nome, è via di Santa da Uttu, ma chiera. Una leggenda del settimo secolo racconta che, mentre i prete felice viene ucciso, uno sconosciuto esce dalla folle chiede di morire con lui. Di quello omo nessuno sai il nome, lo chiamano a da Uttu, dall'adino a da Uttus, l'aggiunto. Ma un carme più antico di Papa Damaso dice che erano fratelli e pre di tutte due. I seppeli sconinzieme qui vicino nelle catea conbe di Comodilla, che prendono il nome da una donna che fosse dono il terreno. Nella crypta dei due santi, qualcuno graffia sul mondo un'armi soppi ripreti. Non dice re i le secrita abbose, non tire le precie resegriati ad alta bose. È la più antica scritta che conosciamo involgare, l'antenato dell'Italia. L'ingresso delle catea conbe è nel parco di Comodilla. Ci sei mai stato.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "Tra la garbatella, il San Paolo c'è la via di un santo di cui nessuno conosce il nome,"
+   },
+   {
+    "da": 5.5,
+    "a": 8.7,
+    "t": "è via di Santa da Uttu, ma chiera."
+   },
+   {
+    "da": 8.7,
+    "a": 13.8,
+    "t": "Una leggenda del settimo secolo racconta che, mentre i prete felice viene ucciso, uno"
+   },
+   {
+    "da": 13.8,
+    "a": 16.8,
+    "t": "sconosciuto esce dalla folle chiede di morire con lui."
+   },
+   {
+    "da": 16.8,
+    "a": 23.2,
+    "t": "Di quello omo nessuno sai il nome, lo chiamano a da Uttu, dall'adino a da Uttus, l'aggiunto."
+   },
+   {
+    "da": 23.2,
+    "a": 29.5,
+    "t": "Ma un carme più antico di Papa Damaso dice che erano fratelli e pre di tutte due."
+   },
+   {
+    "da": 29.8,
+    "a": 34.0,
+    "t": "I seppeli sconinzieme qui vicino nelle catea conbe di Comodilla, che prendono il"
+   },
+   {
+    "da": 34.0,
+    "a": 36.7,
+    "t": "nome da una donna che fosse dono il terreno."
+   },
+   {
+    "da": 36.7,
+    "a": 41.5,
+    "t": "Nella crypta dei due santi, qualcuno graffia sul mondo un'armi soppi ripreti."
+   },
+   {
+    "da": 41.5,
+    "a": 47.5,
+    "t": "Non dice re i le secrita abbose, non tire le precie resegriati ad alta bose."
+   },
+   {
+    "da": 47.5,
+    "a": 52.5,
+    "t": "È la più antica scritta che conosciamo involgare, l'antenato dell'Italia."
+   },
+   {
+    "da": 52.5,
+    "a": 57.8,
+    "t": "L'ingresso delle catea conbe è nel parco di Comodilla."
+   },
+   {
+    "da": 57.8,
+    "a": 58.8,
+    "t": "Ci sei mai stato."
+   }
+  ],
+  "fine_voce_s": 58.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.5,
+    24.200000762939453,
+    7.099999904632568
+   ],
+   [
+    14.199999809265137,
+    18.799999237060547,
+    9.100000381469727
+   ],
+   [
+    22.600000381469727,
+    23.200000762939453,
+    20.0
+   ],
+   [
+    11.0,
+    13.0,
+    12.699999809265137
+   ],
+   [
+    11.199999809265137,
+    11.0,
+    16.0
+   ],
+   [
+    15.600000381469727,
+    15.600000381469727,
+    19.700000762939453
+   ],
+   [
+    20.899999618530273,
+    22.899999618530273,
+    17.200000762939453
+   ],
+   [
+    11.300000190734863,
+    17.5,
+    16.100000381469727
+   ],
+   [
+    12.100000381469727,
+    19.799999237060547,
+    18.299999237060547
+   ],
+   [
+    11.899999618530273,
+    23.600000381469727,
+    17.700000762939453
+   ],
+   [
+    13.699999809265137,
+    21.200000762939453,
+    21.200000762939453
+   ],
+   [
+    15.699999809265137,
+    19.100000381469727,
+    14.5
+   ],
+   [
+    17.799999237060547,
+    25.100000381469727,
+    19.600000381469727
+   ],
+   [
+    19.399999618530273,
+    24.200000762939453,
+    23.100000381469727
+   ],
+   [
+    13.600000381469727,
+    19.5,
+    16.299999237060547
+   ],
+   [
+    15.5,
+    27.799999237060547,
+    16.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-garbatella-3"
+}

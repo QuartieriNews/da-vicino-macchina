@@ -1,0 +1,83 @@
+{
+ "durata_s": 49.13,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -0.4,
+ "fermi_oltre_8s": [],
+ "tagli": 5,
+ "voce": {
+  "testo": "Ostia 1940 vediamo chi se lo ricorta ed ecco a voi il quizzone di Ostia Gira la ruona tema di oggi com'era 27 ottobre 1940 sul lungomare di Ostia si inaugura un simbolo della città quale? il faro, il porto o il pontile? 5 secondi il pontile distrutto in guerra è ricostruito più volte l'ultima nel 1982 tra doppi quale è lo stabilimento banneare più antico di Ostia? rispondi nei commenti",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.2,
+    "t": "Ostia 1940 vediamo chi se lo ricorta"
+   },
+   {
+    "da": 5.2,
+    "a": 8.4,
+    "t": "ed ecco a voi il quizzone di Ostia"
+   },
+   {
+    "da": 8.4,
+    "a": 11.9,
+    "t": "Gira la ruona"
+   },
+   {
+    "da": 11.9,
+    "a": 14.2,
+    "t": "tema di oggi com'era"
+   },
+   {
+    "da": 14.2,
+    "a": 17.3,
+    "t": "27 ottobre 1940"
+   },
+   {
+    "da": 17.3,
+    "a": 21.1,
+    "t": "sul lungomare di Ostia si inaugura un simbolo della città"
+   },
+   {
+    "da": 21.1,
+    "a": 25.7,
+    "t": "quale? il faro, il porto o il pontile?"
+   },
+   {
+    "da": 25.7,
+    "a": 27.0,
+    "t": "5 secondi"
+   },
+   {
+    "da": 31.9,
+    "a": 36.2,
+    "t": "il pontile distrutto in guerra è ricostruito più volte"
+   },
+   {
+    "da": 36.3,
+    "a": 38.3,
+    "t": "l'ultima nel 1982"
+   },
+   {
+    "da": 38.3,
+    "a": 43.1,
+    "t": "tra doppi quale è lo stabilimento banneare più antico di Ostia?"
+   },
+   {
+    "da": 43.1,
+    "a": 45.1,
+    "t": "rispondi nei commenti"
+   }
+  ],
+  "fine_voce_s": 45.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 6.1,
+ "avvisi": [
+  "picco audio -0.4 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "I fatti toccano più Tor Pignattara che Centocelle vera e propria (il Mausoleo di Elena e le Catacombe dei Santi Marcellino e Pietro sono a Tor Pignattara).",
+   "La curiosità su Domenico Panaroli è ottima e locale per la toponomastica, ma legata alla storia del Colosseo.",
+   "La bugia sulle reliquie è verosimile e la risoluzione spiega bene il furto/traslazione in Germania (opera di Eginardo)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Chiarire nel testo o nei riferimenti il legame con Centocelle, dato che Tor Pignattara e le catacombe ricadono storicamente fuori dai confini percepiti del quartiere moderno.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Correggere la spiegazione finale citando Eginardo e specificando che le catacombe sono quelle dei Santi Marcellino e Pietro per dare più valore storico alla soluzione.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 934,
+   "token_out": 315,
+   "usd": 0.00188,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere",
+  "p": "Le piante del Colosseo, le pignatte: gradevole, in parte fuori quartiere",
+  "r": 6.5,
+  "n": "In ordine"
+ },
+ "id": "quiz-una-e-falsa-centocelle-3",
+ "avvisi_codice": [
+  "picco audio 0.6 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda finale di 4.0 s dopo la voce: accorciare sotto i 3 s"
+ ],
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Format chiaro, ritmo serrato e grafica delle carte ben leggibile",
+   "Metà inferiore dello schermo spesso troppo vuota nelle prime schermate",
+   "Coda finale di 4 secondi leggermente troppo lunga dopo l'ultima frase"
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 50 s accorciare la schermata finale dei titoli di coda portando la coda sotto i 3 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "da 0 a 26 s riposizionare o ingrandire le carte per occupare meglio la parte bassa dello schermo",
+    "tipo": "gratuita",
+    "priorita": "bassa"
+   }
+  ],
+  "_uso": {
+   "token_in": 5661,
+   "token_out": 219,
+   "usd": 0.00507,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

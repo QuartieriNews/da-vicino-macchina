@@ -1,0 +1,63 @@
+{
+ "id": "chi-era-torre-angela-2",
+ "rubrica": "chi-era",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-06-torreangela/Chi era - Torre Angela 2 - Via Jacopo Torriti.mp4",
+ "titolo": "Torre Angela 2 - Via Jacopo Torriti",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere si riduce alla sola presenza della targa toponomastica a Torre Gaia.",
+   "La narrazione è un riassunto biografico scolastico senza una vera sorpresa o aneddoto avvincente.",
+   "La domanda finale è generica e poco stimolante per gli abitanti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiega perché a Torre Gaia c'è questo gruppo di vie dedicate ad artisti e mosaicisti del Duecento/Trecento, creando un contesto locale.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riformula la domanda finale ancorandola a Torre Gaia o alla via specifica anziché su un ipotetico mosaico generico.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1048,
+   "token_out": 261,
+   "usd": 0.00176,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura rispettata con ottima aderenza visiva e narrativa alla rubrica.",
+   "Aggancio visivo efficace, mappa e targa precise, chiusura con domanda coerente.",
+   "Nessun difetto grave o lieve rilevato nel montaggio e nel testo."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6352,
+   "token_out": 133,
+   "usd": 0.00526,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:11"
+}

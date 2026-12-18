@@ -1,0 +1,59 @@
+{
+ "id": "dipinto-qui-prati-palazzo-di-giustizia",
+ "rubrica": "dipinto-qui",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-reel-chat-parte1/01-Prati/dipinto-qui-prati-palazzo-di-giustizia.mp4",
+ "titolo": "dipinto qui prati palazzo di giustizia",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Palazzo di Giustizia (Palazzaccio) è un simbolo perfetto e riconoscibilissimo di Prati/piazza Cavour",
+   "Senza didascalia né testo del cartellino non si conosce il pittore scelto né la contestualizzazione",
+   "Il soggetto è molto classico per il quartiere ma efficace per il gioco visivo"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella didascalia o a video un dettaglio storico curioso sul Palazzaccio (come i problemi di stabilità o le ironie dei romani sull'architetto Calderini) per arricchire la soluzione del quiz",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 845,
+   "token_out": 229,
+   "usd": 0.00149,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché all'inizio compare solo «Prati» anziché «quartiere Prati» (regola dei nomi).",
+   "Struttura e ritmo perfettamente coerenti con la rubrica, con reveal e confronto finale ben riusciti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 sostituire nella prima targhetta in alto la scritta «Prati» con «quartiere Prati».",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3117,
+   "token_out": 193,
+   "usd": 0.00306,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:29"
+}

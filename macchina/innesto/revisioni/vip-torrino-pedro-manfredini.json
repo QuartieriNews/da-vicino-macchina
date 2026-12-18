@@ -1,0 +1,87 @@
+{
+ "id": "vip-torrino-pedro-manfredini",
+ "rubrica": "vip-del-quartiere",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/torrino/vip-torrino-pedro-manfredini.mp4",
+ "titolo": "vip torrino pedro manfredini",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Spinaceto c'è (ci ha vissuto e allenato), ma manca la via o il luogo preciso della scuola calcio.",
+   "La narrazione si concentra troppo sulla carriera calcistica generale anziché sul suo vissuto nel quartiere.",
+   "Manca completamente la domanda finale che stimola l'interazione dei residenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere il nome del centro sportivo o campo dove allenava la scuola calcio a Spinaceto e, se nota, la via in cui abitava.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale per il pubblico, ad esempio chiedendo chi se lo ricorda in quartiere o chi si è allenato con lui.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare qualche dettaglio statistico sui gol per raccontare un aneddoto del suo periodo a Spinaceto.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel derby del 4-0 Manfredini non ha segnato una tripletta (il derby del 1960 terminò 0-4 con una sua tripletta, ma contro la Lazio si trattava di vittoria in trasferta/campionato, verificare la precisione dei tabellini storici)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1114,
+   "token_out": 393,
+   "usd": 0.00231,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non si menziona né si scrive 'quartiere Torrino' (regola violata, si parla solo di Spinaceto).",
+   "Togli 1 punto per difetto grave: presenza massiccia di cartelli grafici di solo testo e numeri (campo da calcio verde a 18-25 s e 29-40 s) privi di immagini reali o foto del calciatore in azione.",
+   "Il racconto è comunque fluido e ben ritmato, ma mancano i luoghi effettivi della storia e del quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s: la voce e la scritta dicono solo 'Spinaceto', violando la regola del nome account 'quartiere Torrino'; correggere inserendo 'quartiere Torrino'.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 18-25 s e 29-40 s: sostituire le schermate grafiche di solo testo (campo da calcio stilizzato) con foto reali di Pedro Manfredini, partite o luoghi storici.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 51 s: mostrare foto reali di Spinaceto o della scuola calcio invece della mappa statica per raccontare il legame finale con il quartiere.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6119,
+   "token_out": 427,
+   "usd": 0.00619,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel derby del 4-0 Manfredini non ha segnato una tripletta (il derby del 1960 terminò 0-4 con una sua tripletta, ma contro la Lazio si trattava di vittoria in trasferta/campionato, verificare la precisione dei tabellini storici)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "fatto da verificare: Nel derby del 4-0 Manfredini non ha segnato una tripletta (il derby del 1960 terminò 0-4 con una sua tripletta, ma contro la Lazio si trattava di vittoria in trasferta/campionato, verificare la precisione dei tabellini storici)."
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:58"
+}

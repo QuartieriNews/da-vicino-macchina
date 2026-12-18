@@ -1,0 +1,55 @@
+{
+ "id": "dipinto-qui-torre-angela-vela-di-calatrava",
+ "rubrica": "dipinto-qui",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/dipinto-qui-7-pittori-tutti-i-reel-parte1/dipinto-qui-torre-angela-vela-di-calatrava.mp4",
+ "titolo": "dipinto qui torre angela vela di calatrava",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La Vela di Calatrava a Tor Vergata è un punto di riferimento visivo iconico e perfetto per la rubrica",
+   "Mancano il testo a schermo o il cartellino finale con il nome del pittore per completare il gioco"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere a fine video il cartellino con nome del luogo (Vela di Calatrava a Tor Vergata) e pittore scelto per dare la soluzione a chi guarda",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 851,
+   "token_out": 195,
+   "usd": 0.00137,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Punteggio base 8: struttura e tempistiche perfette della rubrica",
+   "+0.5 per l'eccellente resa grafica dello schizzo in stile Leonardo con scrittura speculare",
+   "Nessun difetto rilevato: cartellini leggibili, confronto finale preciso e invito all'azione presente"
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3026,
+   "token_out": 137,
+   "usd": 0.00278,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "volume medio -16.1 LUFS: portarlo a -14"
+ ],
+ "quando": "2026-11-23 11:32"
+}

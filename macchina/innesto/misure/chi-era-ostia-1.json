@@ -1,0 +1,158 @@
+{
+ "durata_s": 52.89,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Piazza Ancomarzio, ci passi ogni giorno, ma chi era? Secondo la tradizione Ancomarzio fu il quarto reddiroma, dal 641 al 616 avanti Cristo. Era nipote di numa pompillo, il reamante della pace, ma lui fece la guerra e i latini fino a conquistare Ficana, vicino allo di Arnacilia. Arroma fortifico il Gianicolo, costrui il primo ponte di legno sul tevere, il ponte subblicio, e la prima prigione. Apri la viaustiense, con le saline, e alla fuse del tevere fondo Ostia, la prima colonia romana. Come se già sapesse che lì sarebbero arrivati le riccheze di tutto il mondo. Ora lo sai, questa piazza porta il nome del rechè fondo Ostia.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.1,
+    "t": "Piazza Ancomarzio, ci passi ogni giorno, ma chi era?"
+   },
+   {
+    "da": 5.1,
+    "a": 13.3,
+    "t": "Secondo la tradizione Ancomarzio fu il quarto reddiroma, dal 641 al 616 avanti Cristo."
+   },
+   {
+    "da": 13.3,
+    "a": 19.9,
+    "t": "Era nipote di numa pompillo, il reamante della pace, ma lui fece la guerra e i latini fino"
+   },
+   {
+    "da": 19.9,
+    "a": 23.0,
+    "t": "a conquistare Ficana, vicino allo di Arnacilia."
+   },
+   {
+    "da": 23.6,
+    "a": 29.6,
+    "t": "Arroma fortifico il Gianicolo, costrui il primo ponte di legno sul tevere, il ponte subblicio,"
+   },
+   {
+    "da": 29.6,
+    "a": 31.4,
+    "t": "e la prima prigione."
+   },
+   {
+    "da": 31.4,
+    "a": 39.0,
+    "t": "Apri la viaustiense, con le saline, e alla fuse del tevere fondo Ostia, la prima colonia romana."
+   },
+   {
+    "da": 39.0,
+    "a": 43.8,
+    "t": "Come se già sapesse che lì sarebbero arrivati le riccheze di tutto il mondo."
+   },
+   {
+    "da": 43.8,
+    "a": 48.9,
+    "t": "Ora lo sai, questa piazza porta il nome del rechè fondo Ostia."
+   }
+  ],
+  "fine_voce_s": 48.9,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    13.699999809265137,
+    32.29999923706055,
+    2.5
+   ],
+   [
+    17.700000762939453,
+    32.5,
+    2.4000000953674316
+   ],
+   [
+    17.600000381469727,
+    29.5,
+    21.700000762939453
+   ],
+   [
+    17.899999618530273,
+    30.100000381469727,
+    18.5
+   ],
+   [
+    26.0,
+    35.20000076293945,
+    20.299999237060547
+   ],
+   [
+    17.399999618530273,
+    16.899999618530273,
+    17.200000762939453
+   ],
+   [
+    17.399999618530273,
+    19.100000381469727,
+    14.100000381469727
+   ],
+   [
+    17.899999618530273,
+    19.100000381469727,
+    19.200000762939453
+   ],
+   [
+    18.200000762939453,
+    19.200000762939453,
+    22.899999618530273
+   ],
+   [
+    33.70000076293945,
+    30.600000381469727,
+    17.5
+   ],
+   [
+    19.399999618530273,
+    19.799999237060547,
+    17.299999237060547
+   ],
+   [
+    19.399999618530273,
+    20.700000762939453,
+    20.200000762939453
+   ],
+   [
+    3.0,
+    12.5,
+    15.699999809265137
+   ],
+   [
+    15.600000381469727,
+    34.599998474121094,
+    4.199999809265137
+   ],
+   [
+    13.300000190734863,
+    36.70000076293945,
+    10.899999618530273
+   ],
+   [
+    16.299999237060547,
+    26.200000762939453,
+    17.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.12
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-ostia-1"
+}

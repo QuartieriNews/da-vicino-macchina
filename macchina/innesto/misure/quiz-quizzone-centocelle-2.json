@@ -1,0 +1,208 @@
+{
+ "durata_s": 59.29,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 6,
+ "voce": {
+  "testo": "100 celle, 1587, una domanda per chi passa da piazza San Felice. E ecco a voi il cui zone di 100 celle! Cira la ruota! Dema di oggi, parole! Fino al 1587, il frate di piazza San Felice, Cira Roma a chiedere l'emosina, ripetendo sempre due parole. Quali? Pace i bene? Deo Grazias o Orapronobis? 5 secondi. Deo Grazias! Voltire grazie a Dio! Lo diceva a tutti quelli che incontrava. Così i Romani lo chiamavano frate Deo Grazias. Fra Doppi? Oggi felice riposa in una cripta famosa in Via Veneto. Quale? Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.8,
+    "t": "100 celle, 1587, una domanda per chi passa da piazza San Felice."
+   },
+   {
+    "da": 6.8,
+    "a": 10.7,
+    "t": "E ecco a voi il cui zone di 100 celle!"
+   },
+   {
+    "da": 10.7,
+    "a": 12.4,
+    "t": "Cira la ruota!"
+   },
+   {
+    "da": 12.4,
+    "a": 16.3,
+    "t": "Dema di oggi, parole!"
+   },
+   {
+    "da": 16.3,
+    "a": 20.5,
+    "t": "Fino al 1587, il frate di piazza San Felice,"
+   },
+   {
+    "da": 20.5,
+    "a": 22.5,
+    "t": "Cira Roma a chiedere l'emosina,"
+   },
+   {
+    "da": 22.5,
+    "a": 24.7,
+    "t": "ripetendo sempre due parole."
+   },
+   {
+    "da": 24.7,
+    "a": 25.7,
+    "t": "Quali?"
+   },
+   {
+    "da": 25.7,
+    "a": 26.9,
+    "t": "Pace i bene?"
+   },
+   {
+    "da": 26.9,
+    "a": 30.1,
+    "t": "Deo Grazias o Orapronobis?"
+   },
+   {
+    "da": 30.1,
+    "a": 36.7,
+    "t": "5 secondi."
+   },
+   {
+    "da": 36.7,
+    "a": 38.7,
+    "t": "Deo Grazias!"
+   },
+   {
+    "da": 38.7,
+    "a": 40.7,
+    "t": "Voltire grazie a Dio!"
+   },
+   {
+    "da": 40.7,
+    "a": 43.3,
+    "t": "Lo diceva a tutti quelli che incontrava."
+   },
+   {
+    "da": 43.3,
+    "a": 47.4,
+    "t": "Così i Romani lo chiamavano frate Deo Grazias."
+   },
+   {
+    "da": 47.4,
+    "a": 48.7,
+    "t": "Fra Doppi?"
+   },
+   {
+    "da": 48.7,
+    "a": 52.4,
+    "t": "Oggi felice riposa in una cripta famosa in Via Veneto."
+   },
+   {
+    "da": 52.4,
+    "a": 53.4,
+    "t": "Quale?"
+   },
+   {
+    "da": 53.4,
+    "a": 54.7,
+    "t": "Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 54.7,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 6.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    23.700000762939453,
+    16.799999237060547,
+    3.299999952316284
+   ],
+   [
+    25.399999618530273,
+    28.200000762939453,
+    4.400000095367432
+   ],
+   [
+    10.5,
+    28.0,
+    3.9000000953674316
+   ],
+   [
+    10.899999618530273,
+    18.700000762939453,
+    0.8999999761581421
+   ],
+   [
+    31.899999618530273,
+    4.199999809265137,
+    1.100000023841858
+   ],
+   [
+    32.29999923706055,
+    3.9000000953674316,
+    0.699999988079071
+   ],
+   [
+    32.400001525878906,
+    4.099999904632568,
+    0.800000011920929
+   ],
+   [
+    32.599998474121094,
+    14.300000190734863,
+    1.0
+   ],
+   [
+    32.599998474121094,
+    20.200000762939453,
+    7.199999809265137
+   ],
+   [
+    31.899999618530273,
+    19.600000381469727,
+    4.900000095367432
+   ],
+   [
+    15.100000381469727,
+    29.100000381469727,
+    7.5
+   ],
+   [
+    14.899999618530273,
+    29.100000381469727,
+    2.4000000953674316
+   ],
+   [
+    14.800000190734863,
+    29.100000381469727,
+    5.900000095367432
+   ],
+   [
+    24.100000381469727,
+    31.299999237060547,
+    7.199999809265137
+   ],
+   [
+    24.299999237060547,
+    34.099998474121094,
+    16.5
+   ],
+   [
+    12.699999809265137,
+    17.600000381469727,
+    8.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-centocelle-2"
+}

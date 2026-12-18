@@ -1,0 +1,48 @@
+{
+ "id": "scritto-qui-primavalle-03-mutevoli-nascondigli",
+ "rubrica": "scritto-qui",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A4/a/scritto-qui-primavalle-03-mutevoli-nascondigli-1080p.mp4",
+ "titolo": "scritto qui primavalle 03 mutevoli nascondigli",
+ "contenuto": {
+  "voto": 8,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Scena d'azione noir perfettamente calata in un luogo iconico e riconoscibilissimo di Monte Mario (la Panoramica)",
+   "Struttura del racconto ottima: crea suspense, non fa citazioni dirette e svela libro e autore solo alla fine",
+   "La domanda finale aggancia bene le abitudini di guida di chi frequenta la zona"
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1010,
+   "token_out": 145,
+   "usd": 0.0013,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: narrazione tesa, ritmo incalzante e rispetto perfetto dei tempi della rubrica.",
+   "Ottimo uso delle immagini pertinenti (Panoramica, Lambretta, grafica dello specchietto) e scheda finale molto chiara.",
+   "Nessun difetto riscontrato: il conto resta 8.0."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4509,
+   "token_out": 146,
+   "usd": 0.00393,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:15"
+}

@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-cassia-03-il-fu-mattia-pascal",
+ "rubrica": "scritto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A1/a/scritto-qui-cassia-03-il-fu-mattia-pascal-1080p.mp4",
+ "titolo": "scritto qui cassia 03 il fu mattia pascal",
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "La scena della passeggiata e del dialogo con la propria ombra a Ponte Milvio/via Flaminia è uno dei passaggi più famosi e potenti del romanzo.",
+   "Il legame con il territorio di Ponte Milvio è perfetto, storicamente accurato e molto evocativo per chi frequenta la zona.",
+   "La struttura della rubrica è rispettata: narrazione efficace che svela il titolo solo sul finale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la domanda finale generica sulle passeggiate con una call to action più legata alla scena, per esempio chiedendo se a chi passa a Ponte Milvio è mai capitato di pensare a questa scena di Pirandello.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1031,
+   "token_out": 244,
+   "usd": 0.00169,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Manca la dicitura 'quartiere Cassia' all'inizio nella voce e nella grafica: dice solo 'la Cassia' e 'Ponte Milvio' (-1 grave).",
+   "Narrazione ottima ed elegante animazione per la sequenza dell'ombra.",
+   "Formattazione, tempi e chiusura ben strutturati."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 nella prima schermata e nella prima frase audio dire esplicitamente 'quartiere Cassia' invece di solo 'la Cassia' o 'Via Flaminia'",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4962,
+   "token_out": 222,
+   "usd": 0.00455,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:03"
+}

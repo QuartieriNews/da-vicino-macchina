@@ -1,0 +1,168 @@
+{
+ "durata_s": 55.32,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Quartiere Prati, 1961. Una domanda per chi è cresciuto davanti alla TV. E' ecco a voi il cui sono i di Prati! Gira la ruota! Ema di oggi, TV! Nel 1961, in via col di Lanna, un vecchio teatro diventa uno studio dell'arai, con quale programma di butta. Carosello, cansonissima, orrischia tutto. Cinque secondi, cansonissima! Era il 10 ottobre 1961, da quella sera, il del territorio è stato uno studio dell'arai. Quei sono una di tanti varietà del salato sera. Rattobbi, in durante la guerra, che aveva inaugurato il teatro. Rispondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.0,
+    "t": "Quartiere Prati, 1961. Una domanda per chi è cresciuto davanti alla TV."
+   },
+   {
+    "da": 7.0,
+    "a": 10.0,
+    "t": "E' ecco a voi il cui sono i di Prati!"
+   },
+   {
+    "da": 10.0,
+    "a": 12.0,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 13.0,
+    "a": 15.0,
+    "t": "Ema di oggi, TV!"
+   },
+   {
+    "da": 15.0,
+    "a": 23.0,
+    "t": "Nel 1961, in via col di Lanna, un vecchio teatro diventa uno studio dell'arai, con quale programma di butta."
+   },
+   {
+    "da": 23.0,
+    "a": 27.0,
+    "t": "Carosello, cansonissima, orrischia tutto."
+   },
+   {
+    "da": 27.0,
+    "a": 35.1,
+    "t": "Cinque secondi, cansonissima!"
+   },
+   {
+    "da": 35.1,
+    "a": 42.1,
+    "t": "Era il 10 ottobre 1961, da quella sera, il del territorio è stato uno studio dell'arai."
+   },
+   {
+    "da": 42.1,
+    "a": 45.1,
+    "t": "Quei sono una di tanti varietà del salato sera."
+   },
+   {
+    "da": 45.1,
+    "a": 49.1,
+    "t": "Rattobbi, in durante la guerra, che aveva inaugurato il teatro."
+   },
+   {
+    "da": 49.1,
+    "a": 51.1,
+    "t": "Rispondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 51.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.2,
+ "tagli_al_minuto": 7.6,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    34.20000076293945,
+    35.0,
+    5.099999904632568
+   ],
+   [
+    34.70000076293945,
+    43.599998474121094,
+    5.800000190734863
+   ],
+   [
+    6.599999904632568,
+    31.0,
+    3.0
+   ],
+   [
+    11.399999618530273,
+    19.200000762939453,
+    1.600000023841858
+   ],
+   [
+    27.600000381469727,
+    6.199999809265137,
+    0.5
+   ],
+   [
+    27.700000762939453,
+    6.099999904632568,
+    0.5
+   ],
+   [
+    27.799999237060547,
+    6.199999809265137,
+    0.5
+   ],
+   [
+    27.799999237060547,
+    16.0,
+    0.5
+   ],
+   [
+    28.200000762939453,
+    22.200000762939453,
+    6.300000190734863
+   ],
+   [
+    27.299999237060547,
+    21.799999237060547,
+    3.200000047683716
+   ],
+   [
+    16.399999618530273,
+    47.099998474121094,
+    3.0999999046325684
+   ],
+   [
+    16.5,
+    46.70000076293945,
+    2.4000000953674316
+   ],
+   [
+    16.700000762939453,
+    47.400001525878906,
+    7.5
+   ],
+   [
+    23.100000381469727,
+    20.399999618530273,
+    2.700000047683716
+   ],
+   [
+    22.799999237060547,
+    25.299999237060547,
+    13.5
+   ],
+   [
+    10.300000190734863,
+    15.800000190734863,
+    7.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.62
+ },
+ "avvisi": [
+  "coda di 4.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-prati-2"
+}

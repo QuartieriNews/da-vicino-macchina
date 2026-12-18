@@ -1,0 +1,146 @@
+{
+ "durata_s": 46.6,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "Conosci davvero Aurelio? Una di queste tre è falsa. Uno, Villa Carpegna prende il nome da un cardinale che compro il terreno nel 1684. Due, la via Aurelia, che dà il nome al quartiere, arrivava fino a Napoli. Tre, via Gregorio VII è dedicata al Papa dell'umiliazione di Canossa. Quale è falsa? Quattro secondi. Uno, vero. Due, falso. Andava verso Nord, Pisa, Luni e poi fino in Gallia. Tre, vero. L'avevi capito? Scrivi nei commenti il numero che avevi scelto.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 4.9,
+    "t": "Conosci davvero Aurelio? Una di queste tre è falsa."
+   },
+   {
+    "da": 4.9,
+    "a": 12.2,
+    "t": "Uno, Villa Carpegna prende il nome da un cardinale che compro il terreno nel 1684."
+   },
+   {
+    "da": 12.2,
+    "a": 17.8,
+    "t": "Due, la via Aurelia, che dà il nome al quartiere, arrivava fino a Napoli."
+   },
+   {
+    "da": 17.8,
+    "a": 23.3,
+    "t": "Tre, via Gregorio VII è dedicata al Papa dell'umiliazione di Canossa."
+   },
+   {
+    "da": 23.3,
+    "a": 26.4,
+    "t": "Quale è falsa? Quattro secondi."
+   },
+   {
+    "da": 30.5,
+    "a": 37.9,
+    "t": "Uno, vero. Due, falso. Andava verso Nord, Pisa, Luni e poi fino in Gallia."
+   },
+   {
+    "da": 37.9,
+    "a": 39.3,
+    "t": "Tre, vero."
+   },
+   {
+    "da": 40.3,
+    "a": 44.1,
+    "t": "L'avevi capito? Scrivi nei commenti il numero che avevi scelto."
+   }
+  ],
+  "fine_voce_s": 44.1,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 3.6 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.22 LUFS, picco -0.60)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   15.0,
+   15.0,
+   1.0
+  ],
+  [
+   15.0,
+   17.600000381469727,
+   1.0
+  ],
+  [
+   22.100000381469727,
+   33.29999923706055,
+   6.099999904632568
+  ],
+  [
+   22.299999237060547,
+   33.0,
+   6.099999904632568
+  ],
+  [
+   24.600000381469727,
+   31.100000381469727,
+   6.400000095367432
+  ],
+  [
+   24.899999618530273,
+   31.5,
+   6.400000095367432
+  ],
+  [
+   17.200000762939453,
+   30.5,
+   6.400000095367432
+  ],
+  [
+   17.799999237060547,
+   30.799999237060547,
+   6.400000095367432
+  ],
+  [
+   16.600000381469727,
+   28.899999618530273,
+   1.0
+  ],
+  [
+   17.200000762939453,
+   29.299999237060547,
+   3.200000047683716
+  ],
+  [
+   15.5,
+   29.799999237060547,
+   1.0
+  ],
+  [
+   21.899999618530273,
+   33.29999923706055,
+   1.0
+  ],
+  [
+   22.299999237060547,
+   34.599998474121094,
+   1.0
+  ],
+  [
+   22.299999237060547,
+   39.20000076293945,
+   1.0
+  ],
+  [
+   8.699999809265137,
+   11.300000190734863,
+   1.0
+  ],
+  [
+   10.199999809265137,
+   11.800000190734863,
+   6.900000095367432
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.56
+}

@@ -1,0 +1,67 @@
+nome: "Il weekend"
+slug: il-weekend
+stato: prova
+promessa: "Due o tre cose da fare nel quartiere sabato e domenica, con giorno, ora e indirizzo."
+pubblico: "chi abita nel quartiere o ci passa ogni giorno"
+
+calendario:
+  giorno: giovedì
+  riserva: false
+  carosello: true
+
+reel:
+  durata_s: [25, 40]
+  voce: Vindemiatrix
+  modello_voce: gemini-3.1-flash-tts-preview
+  musica: "vip-pop-cool-01, vip-swing-giocoso-01, vip-pop-giocoso-01 (a rotazione)"
+  struttura:
+    - {momento: aggancio, da_s: 0, a_s: 6, cosa: "date del weekend e quartiere (con il nome di apertura di dati/account.yaml): «Questo weekend nel quartiere Prati…: due idee per…»"}
+    - {momento: eventi, da_s: 6, a_s: 28, cosa: "una scena per evento: giorno e ora, categoria, titolo, una frase, luogo e indirizzo"}
+    - {momento: uscita, da_s: 28, a_s: 35, cosa: "«Ci vai?», invito a salvare il reel e a seguire l'account, avviso che orari e programmi possono cambiare"}
+  stile: "carta color crema, rosso #D9482B, Anton e Inter; biglietti, spillo sulla mappa, numeri grandi a contorno, striscia rossa che scorre in basso"
+  codice: "caroselli/weekend_reel.py (reel) e caroselli/weekend.py (carosello); eventi in weekend/<sigla>.yaml"
+
+soggetti:
+  materia: illimitata
+  fonti:
+    - "060608 Turismo Roma (turismoroma.it, pagine degli eventi con le coordinate)"
+    - "RomaToday, sezione eventi (con Crawl4AI)"
+    - "pagine Facebook degli eventi, pubblicate dagli organizzatori (raccolte con Apify)"
+  regole:
+    - "l'evento è nel quartiere o a pochi minuti (assegnato per vicinanza alle zone dell'account)"
+    - "si svolge sabato o domenica del weekend del reel"
+    - "giorno, ora, luogo e indirizzo vengono dalla pagina della fonte"
+  esclusi:
+    - "eventi a pagamento molto cari o su invito"
+    - "eventi politici o religiosi di parte"
+  fatti_con_fonte: true
+  esaurito_quando: "mai: ogni settimana ci sono eventi nuovi"
+
+revisore_contenuto:
+  criteri:
+    - "gli eventi sono davvero nel quartiere o a pochi minuti, non in centro"
+    - "giorno, ora e indirizzo sono chiari e coerenti tra voce, schermo e didascalia"
+    - "le proposte sono varie (non tre spettacoli uguali) e adatte a chi abita lì"
+    - "la frase su ogni evento dice perché andarci, senza tono da pubblicità"
+  esempi_buoni: []
+  esempi_cattivi: []
+
+revisore_reel:
+  criteri:
+    - "nei primi 2 secondi si capiscono le date e il quartiere"
+    - "giorno, ora, titolo e indirizzo si leggono anche senza audio"
+    - "tutto lo schermo è usato: niente metà bassa vuota"
+    - "nessuna scena ferma oltre 8 secondi"
+    - "la voce e le scritte vanno insieme (la scena cambia quando cambia l'evento)"
+    - "coda dopo l'ultima frase sotto i 3 secondi"
+    - "audio senza picchi; musica sotto la voce"
+  difetti_noti: []
+
+didascalia:
+  modello: "Il weekend {quartiere}: {n} cose da fare.\n\n📍 un evento per riga (titolo — giorno, ora, luogo, indirizzo)\n\nTu dove vai? Scrivilo nei commenti.\n\nFonti: {fonti}. Orari e programmi possono cambiare: controlla prima di andare."
+  hashtag: ["#<quartiere>davicino", "#ilweekend", "#roma", "#eventiroma"]
+  crediti: false
+
+soglie:
+  contenuto: 6.5
+  reel: 6.5

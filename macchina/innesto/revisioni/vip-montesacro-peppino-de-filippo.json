@@ -1,0 +1,79 @@
+{
+ "id": "vip-montesacro-peppino-de-filippo",
+ "rubrica": "vip-del-quartiere",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/montesacro/vip-montesacro-peppino-de-filippo.mp4",
+ "titolo": "vip montesacro peppino de filippo",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere c'è ed è preciso (via Nomentana 761, con targa).",
+   "Manca completamente un aneddoto legato alla sua vita nel quartiere: il testo si riduce a un riassunto della sua carriera generale.",
+   "Manca la domanda finale che invita a interagire nei commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un aneddoto o un dettaglio su cosa faceva Peppino nel quartiere (es. abitudini, vicini, aneddoti locali legati alla casa).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi abita in zona (es. 'Sapevate che Pappagone abitava qui?' o 'Qual è il vostro film preferito con Totò?').",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1104,
+   "token_out": 291,
+   "usd": 0.00192,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Medio",
+  "motivi": [
+   "Base 8: -1 grave perché nei primi 2 secondi non si cita il quartiere Montesacro a voce (arriva solo visivamente la mappa a 8s)",
+   "-0,5 lieve perché a 39-44s c'è un cartello grafico/testo su Pappagone oltre 3 secondi invece di mostrare Peppino nei panni del personaggio",
+   "-0,5 lieve per chiusura netta a 48s senza domanda finale né invito all'interazione"
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2s inserire vocalmente il nome del quartiere («A Montesacro...») nell'aggancio iniziale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 39s sostituire la grafica generica della tv con una foto o spezzone reale di Peppino De Filippo nei panni di Pappagone",
+    "tipo": "gratuita",
+    "priorita": "media"
+   },
+   {
+    "cosa": "A 48s aggiungere una domanda finale scritta e parlata (es. «Qual è la vostra battuta preferita di Peppino?») per chiudere con invito a rispondere",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5661,
+   "token_out": 373,
+   "usd": 0.00564,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:38"
+}

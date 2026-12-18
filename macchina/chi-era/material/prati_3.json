@@ -1,0 +1,228 @@
+{
+ "slug": "prati_3",
+ "account": "Prati",
+ "color": "#8E3B46",
+ "mun": "I",
+ "street": {
+  "kind": "Via",
+  "name": "Crescenzio"
+ },
+ "hook": "Ci passi ogni giorno.",
+ "narration": "Nel quartiere Prati c'è la via di un uomo che si fece padrone di Roma, e finì assediato a Castel Sant'Angelo. È via Crescenzio. Ma chi era? Crescenzio è il capo dei nobili romani alla fine del decimo secolo. L'imperatore, Ottone Terzo, è ancora un bambino, e lui ne approfitta: si proclama patrizio dei Romani e governa la città come un sovrano. Quando l'imperatore, cresciuto, scende in Italia, Crescenzio si ribella e fa eleggere un antipapa. Nel 998 Ottone torna a Roma. L'antipapa scappa, Crescenzio si chiude dentro Castel Sant'Angelo. Resiste per settimane, ma ad aprile il castello cade: Crescenzio viene catturato e decapitato sugli spalti: il suo corpo viene appeso a Monte Mario. La via che porta il suo nome finisce proprio lì, a due passi dal castello. E tu, passando in via Crescenzio, avevi mai pensato a quell'assedio?",
+ "voice": "/home/claude/davicino/work/prati_3/voice.wav",
+ "words": "/home/claude/davicino/work/prati_3/words.json",
+ "music": "/home/claude/davicino/music/medievale_b.mp3",
+ "image_credits": "Immagini: Jebulon (CC0); mappa © OpenStreetMap; Vangelo di Ottone III, intorno al 1000; Incisione di Enea Vico (?), 1549; Cronaca di Martino di Troppau, 1460 circa; Krzysztof Golik (CC BY-SA 4.0); G. B. Piranesi; Livioandronico2013 (CC BY-SA 4.0).",
+ "sfx": [
+  {
+   "file": "/home/claude/davicino/data/sfx/battle.wav",
+   "cue": [
+    "Resiste",
+    1
+   ],
+   "gain_db": -18,
+   "offset": 0.0,
+   "dur": 4.0,
+   "fade_out": 1.5
+  }
+ ],
+ "music_auto": {
+  "under_db": -14.0,
+  "end_db": -7.0,
+  "keep": 0.4
+ },
+ "question_cue": [
+  "Ma",
+  1
+ ],
+ "format": 3,
+ "hook3": {
+  "credit": "Foto Jebulon · CC0",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.28,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Si fece padrone di Roma.",
+   "Finì assediato in quel castello"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-castel-sant-angelo-at-dusk-rome-italy.jpg"
+ },
+ "subs_from": [
+  "È",
+  2
+ ],
+ "fonti": "Patricius Romanorum durante la minore età di Ottone III, rivolta e antipapa Giovanni XVI, ritorno di Ottone nel febbraio 998, assedio di Castel Sant'Angelo, espugnato a fine aprile, cattura e decapitazione: voce Crescenzio Nomentano (data/wiki/crescenzio.json). Via Crescenzio a Prati: OpenStreetMap.",
+ "opening": {
+  "credit": "Foto Jebulon · CC0",
+  "zoom": [
+   1.0,
+   1.07
+  ],
+  "dark": 0.28,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Si fece padrone di Roma.",
+   "Finì assediato in quel castello"
+  ],
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-castel-sant-angelo-at-dusk-rome-italy.jpg"
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": [
+    "È",
+    2
+   ],
+   "file": "/home/claude/davicino/data/maps/prati_3.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "dei",
+    1
+   ],
+   "big": "X SECOLO",
+   "small": [
+    "il capo dei nobili romani"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": [
+    "L'imperatore,",
+    1
+   ],
+   "credit": "Vangelo di Ottone III, intorno al 1000 · pubblico dominio",
+   "namecard": {
+    "title": "Ottone III",
+    "sub": "l'imperatore bambino",
+    "cue": [
+     "Ottone",
+     1
+    ]
+   },
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-meister-des-evangeliars-ottos-iii-001.jpg"
+  },
+  {
+   "type": "date",
+   "cue": [
+    "patrizio",
+    1
+   ],
+   "big": "PATRIZIO",
+   "small": [
+    "dei Romani"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": [
+    "governa",
+    1
+   ],
+   "chip": {
+    "text": "Roma e Castel Sant'Angelo, in un'incisione del 1549",
+    "cue": [
+     "città",
+     1
+    ]
+   },
+   "credit": "Incisione di Enea Vico (?), 1549 · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-castel-sant-angelo-e-il-ponte-antistante-1549-archivio-accademia-delle-scienze-t.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Quando",
+    1
+   ],
+   "chip": {
+    "text": "Ottone III incoronato dal papa, in una cronaca del Quattrocento",
+    "cue": [
+     "scende",
+     1
+    ]
+   },
+   "credit": "Cronaca di Martino di Troppau, 1460 circa · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-gregor-v-krnt-otto-iii.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "Nel",
+    2
+   ],
+   "chip": {
+    "text": "998 · Crescenzio si chiude nel castello",
+    "cue": [
+     "chiude",
+     1
+    ]
+   },
+   "credit": "Foto Krzysztof Golik · CC BY-SA 4.0",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-castel-sant-angelo-in-rome-9.jpg"
+  },
+  {
+   "type": "print",
+   "cue": [
+    "Resiste",
+    1
+   ],
+   "chip": {
+    "text": "Ad aprile il castello cade",
+    "cue": [
+     "cade:",
+     1
+    ]
+   },
+   "credit": "G. B. Piranesi · pubblico dominio",
+   "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-castel-sant-angelo-giovanni-battista-piranesi.jpg"
+  },
+  {
+   "type": "photo",
+   "cue": [
+    "La",
+    3
+   ],
+   "chip": {
+    "text": "Via Crescenzio arriva fino al castello",
+    "cue": [
+     "castello.",
+     2
+    ]
+   },
+   "file": "/home/claude/davicino/data/maps/prati_3.png",
+   "credit": "© OpenStreetMap",
+   "zoom": [
+    1.18,
+    1.1
+   ]
+  }
+ ],
+ "closing": {
+  "cue": [
+   "E",
+   9
+  ],
+  "question": [
+   "Avevi mai pensato",
+   "all'assedio del castello?"
+  ],
+  "q_cue": [
+   "E",
+   9
+  ],
+  "credit": "Foto Livioandronico2013 · CC BY-SA 4.0",
+  "zoom": [
+   1.1,
+   1.0
+  ],
+  "chip": "In cima a Castel Sant'Angelo",
+  "file": "/home/claude/da-vicino-materiali/immagini/chi-era-prati-top-of-castel-sant-angelo.jpg"
+ }
+}

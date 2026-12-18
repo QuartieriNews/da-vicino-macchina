@@ -1,0 +1,57 @@
+{
+ "id": "il-weekend-torrino-2026-12-12-reel",
+ "rubrica": "il-weekend",
+ "account": "torrino",
+ "file": "/home/claude/macchina/caroselli/out/il-weekend-reel-2026-12-10/torrino/reel.mp4",
+ "titolo": "Il weekend tra il quartiere Torrino e l'EUR: 12-13 dicembre",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Eventi vari e perfettamente centrati nel quadrante EUR/Torrino",
+   "Dati pratici chiari e coerenti tra voce, didascalia e fonti",
+   "Manca un motivo più personale o locale sul perché andarci, oltre al semplice elenco"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere nella didascalia o a schermo l'orario e il punto esatto di partenza della Roma Urbs Mundi invece di un generico 'mattina'",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [
+   "Dettaglio dei 'dieci chilometri' della Roma Urbs Mundi non specificato nella fonte allegata",
+   "Presenza della 'ruota panoramica' al villaggio sul lago non specificata nella fonte allegata"
+  ],
+  "_uso": {
+   "token_in": 1220,
+   "token_out": 253,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: nessun difetto grave o lieve rilevato.",
+   "Regola del nome rispettata subito («quartiere Torrino» presente a inizio video e nella voce).",
+   "Ritmo e sincronia tra voce e scritte ottimali, struttura e durata nei parametri previsti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 3930,
+   "token_out": 134,
+   "usd": 0.00345,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 18:39"
+}

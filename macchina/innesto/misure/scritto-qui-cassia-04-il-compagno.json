@@ -1,0 +1,156 @@
+{
+ "durata_s": 44.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Via Cassia, prima della guerra, Pablo viene da Turino e è arrivato a Roma sopra un camion, cerca lavoro e nessuno lo prende. Poi trova una bottiga di biciclette. Il ragazzo gli dice, devi parlare con la bionda, ma la bionda non è bionda, è una vedova. Il biondo era suo marito. Leggi guarda la gravatta, buona e le scarpe, bucate, conosci qualcuno. Non ancora, e lo assume, perché proprio lui. Questa storia è in un libro, il compagno, di cesare pavese. Porti la miscia da giustare.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 6.2,
+    "t": "Via Cassia, prima della guerra, Pablo viene da Turino e è arrivato a Roma"
+   },
+   {
+    "da": 6.2,
+    "a": 10.4,
+    "t": "sopra un camion, cerca lavoro e nessuno lo prende."
+   },
+   {
+    "da": 10.4,
+    "a": 13.6,
+    "t": "Poi trova una bottiga di biciclette."
+   },
+   {
+    "da": 13.6,
+    "a": 20.4,
+    "t": "Il ragazzo gli dice, devi parlare con la bionda, ma la bionda non è bionda, è una vedova."
+   },
+   {
+    "da": 20.4,
+    "a": 22.6,
+    "t": "Il biondo era suo marito."
+   },
+   {
+    "da": 22.6,
+    "a": 29.2,
+    "t": "Leggi guarda la gravatta, buona e le scarpe, bucate, conosci qualcuno."
+   },
+   {
+    "da": 29.8,
+    "a": 33.8,
+    "t": "Non ancora, e lo assume, perché proprio lui."
+   },
+   {
+    "da": 33.8,
+    "a": 39.0,
+    "t": "Questa storia è in un libro, il compagno, di cesare pavese."
+   },
+   {
+    "da": 39.0,
+    "a": 42.7,
+    "t": "Porti la miscia da giustare."
+   }
+  ],
+  "fine_voce_s": 42.7,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.700000762939453,
+    21.299999237060547,
+    16.600000381469727
+   ],
+   [
+    6.699999809265137,
+    17.0,
+    16.799999237060547
+   ],
+   [
+    6.699999809265137,
+    24.799999237060547,
+    17.100000381469727
+   ],
+   [
+    7.699999809265137,
+    31.0,
+    18.5
+   ],
+   [
+    28.299999237060547,
+    53.0,
+    16.600000381469727
+   ],
+   [
+    28.899999618530273,
+    50.0,
+    16.399999618530273
+   ],
+   [
+    23.5,
+    43.20000076293945,
+    25.700000762939453
+   ],
+   [
+    24.399999618530273,
+    39.900001525878906,
+    25.700000762939453
+   ],
+   [
+    24.0,
+    34.79999923706055,
+    13.0
+   ],
+   [
+    20.799999237060547,
+    24.5,
+    13.100000381469727
+   ],
+   [
+    27.200000762939453,
+    45.29999923706055,
+    26.799999237060547
+   ],
+   [
+    26.799999237060547,
+    42.0,
+    26.600000381469727
+   ],
+   [
+    7.0,
+    18.100000381469727,
+    13.699999809265137
+   ],
+   [
+    6.900000095367432,
+    13.399999618530273,
+    13.5
+   ],
+   [
+    18.200000762939453,
+    30.299999237060547,
+    9.899999618530273
+   ],
+   [
+    18.200000762939453,
+    30.399999618530273,
+    10.0
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Via Cassia, prima della guerra, Pablo viene da Turino e è arrivato a Roma sopra …»): va detto «quartiere Cassia»"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-cassia-04-il-compagno"
+}

@@ -1,0 +1,161 @@
+{
+ "durata_s": 56.3,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -2.4,
+ "fermi_oltre_8s": [],
+ "tagli": 1,
+ "voce": {
+  "testo": "mio padre purtroppo ha fallito con entrambi i figli nel voler farci diventare avvocati e tiposi del Napoli. Parola di Claudio Colica, classe 1988, cresciuto a Ponte Milvio. Corpa del Papa racconta, e lui ha da averli cresciuti con una videocamera in mano. Alliceo Claudio gira video agli amici e poi gli rimonta, nasce montatore. Con il fratello Fabrizio scrive anche per il blog del quartiere, Vigna Clara Blog. Poi, nell'ullio 2016, esce il primo video di un nuovo progetto, le coliche, sketch su Roma e sui Romani, e oggi centinaia di migliaia di follower su ogni social. Nel 2022, ericita in Natale a tutti i costi su Netflix, terzo film più visto al mondo sulla vieta forma, tradotto in 28 l'inue. E la sua città? E' la città meno vivibile del mondo, ma l'unica in cui vivrai.",
+  "segmenti": [
+   {
+    "da": 1.2,
+    "a": 6.1,
+    "t": "mio padre purtroppo ha fallito con entrambi i figli nel voler farci diventare avvocati e"
+   },
+   {
+    "da": 6.1,
+    "a": 12.5,
+    "t": "tiposi del Napoli. Parola di Claudio Colica, classe 1988, cresciuto a Ponte Milvio."
+   },
+   {
+    "da": 12.5,
+    "a": 17.5,
+    "t": "Corpa del Papa racconta, e lui ha da averli cresciuti con una videocamera in mano."
+   },
+   {
+    "da": 17.5,
+    "a": 22.2,
+    "t": "Alliceo Claudio gira video agli amici e poi gli rimonta, nasce montatore."
+   },
+   {
+    "da": 22.2,
+    "a": 26.9,
+    "t": "Con il fratello Fabrizio scrive anche per il blog del quartiere, Vigna Clara Blog."
+   },
+   {
+    "da": 27.6,
+    "a": 31.7,
+    "t": "Poi, nell'ullio 2016, esce il primo video di un nuovo progetto,"
+   },
+   {
+    "da": 31.7,
+    "a": 38.9,
+    "t": "le coliche, sketch su Roma e sui Romani, e oggi centinaia di migliaia di follower su ogni social."
+   },
+   {
+    "da": 38.9,
+    "a": 45.8,
+    "t": "Nel 2022, ericita in Natale a tutti i costi su Netflix, terzo film più visto al mondo sulla"
+   },
+   {
+    "da": 45.8,
+    "a": 51.9,
+    "t": "vieta forma, tradotto in 28 l'inue. E la sua città? E' la città meno vivibile del mondo,"
+   },
+   {
+    "da": 51.9,
+    "a": 53.6,
+    "t": "ma l'unica in cui vivrai."
+   }
+  ],
+  "fine_voce_s": 53.6,
+  "inizio_voce_s": 1.2
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 1.1,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.099999904632568,
+    27.899999618530273,
+    23.5
+   ],
+   [
+    3.9000000953674316,
+    9.800000190734863,
+    25.600000381469727
+   ],
+   [
+    20.100000381469727,
+    16.600000381469727,
+    22.100000381469727
+   ],
+   [
+    6.0,
+    17.299999237060547,
+    22.100000381469727
+   ],
+   [
+    11.399999618530273,
+    16.799999237060547,
+    24.899999618530273
+   ],
+   [
+    5.599999904632568,
+    19.600000381469727,
+    9.899999618530273
+   ],
+   [
+    40.099998474121094,
+    43.400001525878906,
+    36.29999923706055
+   ],
+   [
+    42.400001525878906,
+    40.70000076293945,
+    35.70000076293945
+   ],
+   [
+    4.099999904632568,
+    11.600000381469727,
+    9.100000381469727
+   ],
+   [
+    12.0,
+    3.799999952316284,
+    7.300000190734863
+   ],
+   [
+    12.0,
+    15.699999809265137,
+    11.0
+   ],
+   [
+    5.400000095367432,
+    12.800000190734863,
+    7.300000190734863
+   ],
+   [
+    5.599999904632568,
+    17.5,
+    4.800000190734863
+   ],
+   [
+    5.599999904632568,
+    28.200000762939453,
+    6.099999904632568
+   ],
+   [
+    4.0,
+    12.100000381469727,
+    6.699999809265137
+   ],
+   [
+    12.0,
+    21.200000762939453,
+    6.400000095367432
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "vip-cassia-claudio-colica"
+}

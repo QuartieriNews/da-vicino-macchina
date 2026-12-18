@@ -1,0 +1,69 @@
+nome: "Chi era?"
+slug: chi-era
+stato: prova
+promessa: "Passi ogni giorno sotto quella targa: ecco chi era, con un episodio che non ti aspetti e il suo legame con il quartiere."
+pubblico: "chi abita nel quartiere o ci passa ogni giorno"
+
+calendario:
+  giorno: martedì
+  riserva: false
+  carosello: true
+
+reel:
+  durata_s: [55, 70]
+  voce: "Gemini TTS (voce della rubrica)"
+  modello_voce: gemini-3.1-flash-tts-preview
+  musica: "dal catalogo chi-era del magazzino"
+  struttura:
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "l'immagine più forte, il nome della zona in grande (con il nome di apertura di dati/account.yaml) e la frase-aggancio in due righe"}
+    - {momento: targa e mappa, da_s: 2, a_s: 8, cosa: "la targa della via sopra la mappa vera (OpenStreetMap), via in oro, zona e municipio"}
+    - {momento: episodio, da_s: 8, a_s: 50, cosa: "un solo episodio con una sorpresa, non la biografia in ordine di date; da 9 a 14 scene"}
+    - {momento: chiusura, da_s: 50, a_s: 62, cosa: "torna al luogo, con una domanda sul luogo detta e scritta"}
+    - {momento: uscita, da_s: 62, a_s: 65, cosa: "cartello finale, coda di 3 secondi"}
+  stile: "Bebas Neue per i titoli, targa stradale, mappa OSM con la via in oro, cartellini che dicono che cosa si vede davvero"
+  codice: "claude/chi-era-codice.md e claude/chi-era-codice-puntate-5-6.md"
+
+soggetti:
+  materia: limitata
+  fonti:
+    - "vie e piazze del quartiere intitolate a persone (OpenStreetMap, toponomastica di Roma Capitale)"
+    - "Wikipedia in italiano e Wikidata (API ufficiali con la firma del progetto)"
+    - "immagini con licenza libera su Wikimedia Commons e Openverse"
+  regole:
+    - "il legame della persona o della via con il quartiere sta in una fonte annotata"
+    - "un episodio con una sorpresa, raccontabile in un minuto"
+  esclusi:
+    - "fotografie di persone"
+    - "marchi"
+    - "persone viventi e politici in carica"
+  fatti_con_fonte: true
+  esaurito_quando: "non restano vie del quartiere intitolate a persone con un episodio forte e una fonte"
+
+revisore_contenuto:
+  criteri:
+    - "c'è un episodio con una sorpresa vera, non una biografia in ordine di date"
+    - "il legame con il quartiere (la via, il luogo, la vita della persona) è chiaro e ha una fonte"
+    - "chi abita lì impara qualcosa sulla via che vede ogni giorno"
+    - "la domanda finale riguarda il luogo e invita a rispondere"
+  esempi_buoni: []
+  esempi_cattivi: []
+
+revisore_reel:
+  criteri:
+    - "nei primi 2 secondi l'immagine più forte, il nome della zona e la frase-aggancio"
+    - "la targa e la mappa fanno capire subito di quale via si parla"
+    - "da 9 a 14 scene, nessuna immagine ferma oltre 8 secondi, nessun cartello di solo testo oltre 3"
+    - "nessuna fotografia di persone, nessun marchio"
+    - "i cartellini dicono che cosa si vede davvero"
+    - "chiusura sul luogo con la domanda detta e scritta, coda di circa 3 secondi"
+    - "tutto lo schermo è usato; audio senza picchi"
+  difetti_noti: []
+
+didascalia:
+  modello: "Chi era? {persona}, {via}.\n{episodio in una riga}\n\n{domanda}\n\nFonti: {fonti}\n{crediti}"
+  hashtag: []
+  crediti: true
+
+soglie:
+  contenuto: 6.5
+  reel: 6.5

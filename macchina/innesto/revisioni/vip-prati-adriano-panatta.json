@@ -1,0 +1,84 @@
+{
+ "id": "vip-prati-adriano-panatta",
+ "rubrica": "vip-del-quartiere",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-adriano-panatta.mp4",
+ "titolo": "vip prati adriano panatta",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con il quartiere è citato solo con la nascita in via Candia, poi il racconto si sposta subito altrove (Parioli, Parigi, Cile)",
+   "L'aneddoto del muro e dello schiaffo del padre è bello ma è legato al circolo ai Parioli, non a Prati",
+   "Manca completamente la domanda finale per ingaggiare il pubblico"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere dettagli sulla sua infanzia o vita vissuta a Prati/Trionfale (es. dove andava a scuola, se si allenava anche in zona), altrimenti il legame locale si esaurisce in una sola frase iniziale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale che inviti chi ascolta a commentare (es. 'Lo sapevate che Panatta è nato qui a due passi da via Candia?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il muro contro cui tirava i primi colpi con la racchetta segata si trovava con ogni probabilità al Tennis Club Parioli (dove il padre lavorava e la famiglia viveva), non in via Candia, rischiando di confondere lo spettatore sul luogo dell'aneddoto"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1059,
+   "token_out": 377,
+   "usd": 0.00221,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi non si cita il quartiere Prati (dice e scrive Trionfale, violando la regola del nome dell'account).",
+   "-1 grave: chiusura assente senza alcuna domanda finale a voce e a schermo (il video finisce bruscamente dopo il Roland Garros).",
+   "-0.5 lieve: cartelli di solo testo/grafica astratta prolungati e ripetuti tra 14 e 33 s senza mostrare luoghi o foto storiche reali."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:00 correggere la prima scritta e l'apertura vocale inserendo espressamente «quartiere Prati» anziché indicare solo Trionfale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 45 s aggiungere la domanda di chiusura finale sia a schermo che a voce prima della schermata finale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "tra 14 s e 32 s sostituire le schermate di solo testo/sfondi sfocati con immagini d'archivio o fotografie reali del Tennis Club Parioli o dei luoghi citati",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5481,
+   "token_out": 389,
+   "usd": 0.00557,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il muro contro cui tirava i primi colpi con la racchetta segata si trovava con ogni probabilità al Tennis Club Parioli (dove il padre lavorava e la famiglia viveva), non in via Candia, rischiando di confondere lo spettatore sul luogo dell'aneddoto"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5",
+  "fatto da verificare: Il muro contro cui tirava i primi colpi con la racchetta segata si trovava con ogni probabilità al Tennis Club Parioli (dove il padre lavorava e la famiglia viveva), non in via Candia, rischiando di confondere lo spettatore sul luogo dell'aneddoto"
+ ],
+ "avvisi_codice": [
+  "picco audio -0.0 dBFS: abbassare il volume (limite -1 dBFS)"
+ ],
+ "quando": "2026-11-23 10:48"
+}

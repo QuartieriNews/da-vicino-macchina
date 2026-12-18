@@ -1,0 +1,68 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "È il classico errore vietato dalle regole: si usa il nome della piazza per fare una domanda di storia e geografia generale sulle acciaierie di Terni.",
+   "Nessun legame reale con la vita, i luoghi o l'esperienza quotidiana di chi vive a Garbatella.",
+   "Anche il raddoppio insiste sulla biografia militare di Brin anziché raccontare il quartiere (e storppia i nomi delle navi Duilio e Dandolo)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riscrivere completamente la domanda concentrandosi sulla nascita di Garbatella a Piazza Brin (ad esempio sulla prima pietra, sui lotti originari o sull'architettura della piazza) invece che sulla biografia di Brin a Terni.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1216,
+   "token_out": 245,
+   "usd": 0.00183,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Chiedere chi posò la prima pietra, o che cosa si legge sulla lapide della piazza",
+  "p": "Parte da piazza Brin ma chiede delle acciaierie di Terni",
+  "r": 6.0,
+  "n": "Coda di 5,2 s"
+ },
+ "id": "quiz-quizzone-garbatella-3",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: la domanda arriva a 16s (dopo i 12s previsti).",
+   "Togli 1 punto: oltre metà dello schermo vuota per gran parte del reel (56% nel terzo basso).",
+   "Togli 1 punto: cartello di solo testo senza immagine durante la domanda principale da 16s a 36s (20 secondi senza immagine pertinente per la domanda). Voto: 5.0."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-16s accorciare la sigla e l'introduzione per far comparire la domanda e le opzioni entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16-36s inserire un'immagine di sfondo o a pieno schermo su Benedetto Brin o le navi anziché un cartello nero vuoto che spreca il terzo inferiore.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Riorganizzare il layout grafico per occupare meglio l'intero schermo verticale evitando ampie fasce vuote sotto le opzioni.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6085,
+   "token_out": 370,
+   "usd": 0.00595,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

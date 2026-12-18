@@ -1,0 +1,131 @@
+{
+ "durata_s": 43.9,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Ostia 1943, Anna a 5 anni, sua madre fa la Portinaia e l'esce in dedicorza i 3 gradini del Palazzo. Poi arriva l'armistizio e da un giorno all'altro Ostia si svuota, se ne vanno tutti, restano solo il capostazione, Giovanni e la sua famiglia. In città entrano i tedeschi, poi gli alleati sbarcano ad Anzio, che cosa resterà del puntile, della stazione, dell'ostabilimento Roma? Questa storia è in un libro, la Bambina Magica di Aldo Marinelli e tu, a Ostia, che cosa ti raccontavano in ogni della guerra?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 10.3,
+    "t": "Ostia 1943, Anna a 5 anni, sua madre fa la Portinaia e l'esce in dedicorza i 3 gradini del Palazzo."
+   },
+   {
+    "da": 11.3,
+    "a": 21.3,
+    "t": "Poi arriva l'armistizio e da un giorno all'altro Ostia si svuota, se ne vanno tutti, restano solo il capostazione, Giovanni e la sua famiglia."
+   },
+   {
+    "da": 22.3,
+    "a": 32.3,
+    "t": "In città entrano i tedeschi, poi gli alleati sbarcano ad Anzio, che cosa resterà del puntile, della stazione, dell'ostabilimento Roma?"
+   },
+   {
+    "da": 33.3,
+    "a": 42.3,
+    "t": "Questa storia è in un libro, la Bambina Magica di Aldo Marinelli e tu, a Ostia, che cosa ti raccontavano in ogni della guerra?"
+   }
+  ],
+  "fine_voce_s": 42.3,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 1.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    26.600000381469727,
+    23.700000762939453,
+    15.0
+   ],
+   [
+    5.199999809265137,
+    14.399999618530273,
+    3.0999999046325684
+   ],
+   [
+    5.199999809265137,
+    17.899999618530273,
+    3.0999999046325684
+   ],
+   [
+    5.199999809265137,
+    26.0,
+    2.9000000953674316
+   ],
+   [
+    9.199999809265137,
+    28.700000762939453,
+    11.5
+   ],
+   [
+    9.199999809265137,
+    34.5,
+    11.5
+   ],
+   [
+    6.599999904632568,
+    33.0,
+    8.300000190734863
+   ],
+   [
+    6.599999904632568,
+    29.299999237060547,
+    9.0
+   ],
+   [
+    6.900000095367432,
+    36.099998474121094,
+    9.399999618530273
+   ],
+   [
+    13.699999809265137,
+    37.20000076293945,
+    20.299999237060547
+   ],
+   [
+    4.5,
+    25.899999618530273,
+    8.699999809265137
+   ],
+   [
+    4.5,
+    25.200000762939453,
+    8.699999809265137
+   ],
+   [
+    5.099999904632568,
+    21.799999237060547,
+    6.599999904632568
+   ],
+   [
+    5.099999904632568,
+    14.899999618530273,
+    6.5
+   ],
+   [
+    18.399999618530273,
+    28.0,
+    12.800000190734863
+   ],
+   [
+    18.399999618530273,
+    27.899999618530273,
+    12.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.19
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-ostia-02-la-bambina-magica"
+}

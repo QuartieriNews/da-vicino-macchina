@@ -1,0 +1,60 @@
+{
+ "id": "scritto-qui-cassia-06-gian-burrasca",
+ "rubrica": "scritto-qui",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-cassia-06-gian-burrasca-1080p.mp4",
+ "titolo": "scritto qui cassia 06 gian burrasca",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La scena a Ponte Milvio dal Giornalino di Gian Burrasca è una chicca letteraria simpatica e poco scontata per il quartiere",
+   "La spiegazione popolare del nome 'Ponte Molle' regala un aneddoto curioso e divertente a chi ci passa ogni giorno",
+   "La promessa della rubrica è rispettata: il titolo del libro e l'autore arrivano solo alla fine"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare brevemente nel testo la vera etimologia a cui allude il cognato (Pons Mulvius / Milvio) invece di lasciare solo la citazione confusa di Tito Livio, per dare una chiusura più chiara alla contesa sul nome",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1045,
+   "token_out": 249,
+   "usd": 0.00172,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.0,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi non compare la dicitura obbligatoria «quartiere Cassia» né a voce né per iscritto (regola dei nomi).",
+   "La struttura e il ritmo narrativo funzionano bene, con ottima pertinenza visiva dei luoghi e delle illustrazioni d'epoca.",
+   "Rivelazione del libro chiara ed efficace nei tempi previsti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire «quartiere Cassia» nella copertina/prima scritta e menzionarlo nella prima frase della voce anziché nominare solo il luogo.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4873,
+   "token_out": 238,
+   "usd": 0.00455,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:04"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "quiz-una-e-falsa-prati-2",
+ "rubrica": "una-e-falsa",
+ "account": "prati",
+ "file": "/home/claude/macchina/innesto/rifatti/quiz-una-e-falsa-prati-2/quiz-una-e-falsa-prati-2.mp4",
+ "titolo": "Della Valle e i gatti d'Angora · Prati, dagli orti dei frati · Il Mamiani, del 1885",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La curiosità sui gatti d'angora legata a Pietro Della Valle è eccellente e insolita.",
+   "La bugia sull'origine del nome Prati è verosimile e la spiegazione storica (Prati di Castello/Nerone) arricchisce.",
+   "Il terzo fatto sulla data del Mamiani è una nozione nozionistica e debole, poco appassionante rispetto alle altre."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Sostituire la semplice data di fondazione del Mamiani con un aneddoto più curioso e visivo legato alla scuola o a un altro luogo simbolo del quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Il Liceo Mamiani è stato fondato nel 1885 ma nella sede di viale delle Milizie si è trasferito solo nel 1923 (prima era a corso Vittorio Emanuele II, nel rione Pigna)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1258,
+   "token_out": 283,
+   "usd": 0.002,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: la struttura della rubrica è rispettata perfettamente, con ottima leggibilità delle carte e uso corretto del nome del quartiere.",
+   "Nessun difetto grave o lieve riscontrato: i tempi sono ben calibrati, la chiusura con 'Ci sei cascato?' e la chiamata all'azione sono presenti.",
+   "Ritmo e grafica coerenti con lo standard del canale."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5629,
+   "token_out": 158,
+   "usd": 0.00481,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Il Liceo Mamiani è stato fondato nel 1885 ma nella sede di viale delle Milizie si è trasferito solo nel 1923 (prima era a corso Vittorio Emanuele II, nel rione Pigna)."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "fatto da verificare: Il Liceo Mamiani è stato fondato nel 1885 ma nella sede di viale delle Milizie si è trasferito solo nel 1923 (prima era a corso Vittorio Emanuele II, nel rione Pigna)."
+ ],
+ "avvisi_codice": [
+  "picco audio 0.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-12-04 19:19",
+ "rifatto": "4 dicembre: rifatta solo l'apertura, con «quartiere» nella prima frase della voce e nella prima scritta"
+}

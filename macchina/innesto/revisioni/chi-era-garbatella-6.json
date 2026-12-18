@@ -1,0 +1,66 @@
+{
+ "id": "chi-era-garbatella-6",
+ "rubrica": "chi-era",
+ "account": "garbatella",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-08-garbatella/Chi era - Garbatella 6 - Via Caffaro.mp4",
+ "titolo": "Garbatella 6 - Via Caffaro",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con Garbatella è solo toponomastico: Caffaro è un personaggio genovese che non ha alcuna relazione storica o vissuta con il quartiere",
+   "La data indicata (1552) è clamorosamente anacronistica rispetto a una persona nata nel 1080",
+   "La domanda finale cerca un aggancio locale simpatico ma non compensa l'assenza di aneddoti sul territorio"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere l'anno di consegna degli Annali ai consoli genovesi, che avvenne nel 1152 e non nel 1552",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Spiegare brevemente perché alla Garbatella molte vie sono intitolate a navigatori e cronisti medievali/rinascimentali (il criterio toponomastico del quartiere)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Nel testo viene detto che Caffaro porta il manoscritto nel 1552 a più di 70 anni: l'anno corretto è il 1152 (nel 1552 sarebbero passati quasi 500 anni dalla nascita)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1046,
+   "token_out": 366,
+   "usd": 0.00216,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura perfetta della rubrica, con aggancio chiaro, targa, mappa e transizioni pulite.",
+   "Ottima la narrazione incentrata su un solo aneddoto chiave (gli Annali scritti per 50 anni) e domanda finale ben integrata.",
+   "Nessun difetto rilevato nel calcolo del punteggio: testo, cartellini, formati e audio rispettano le linee guida."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6892,
+   "token_out": 164,
+   "usd": 0.00578,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Nel testo viene detto che Caffaro porta il manoscritto nel 1552 a più di 70 anni: l'anno corretto è il 1152 (nel 1552 sarebbero passati quasi 500 anni dalla nascita)"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: Nel testo viene detto che Caffaro porta il manoscritto nel 1552 a più di 70 anni: l'anno corretto è il 1152 (nel 1552 sarebbero passati quasi 500 anni dalla nascita)"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 09:57"
+}

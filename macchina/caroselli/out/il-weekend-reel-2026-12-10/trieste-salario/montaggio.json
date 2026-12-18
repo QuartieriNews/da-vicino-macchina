@@ -1,0 +1,41 @@
+{
+ "scene": [
+  {
+   "start": 0.0,
+   "dur": 8.07,
+   "voce": 0.25
+  },
+  {
+   "start": 8.07,
+   "dur": 6.73,
+   "voce": 8.42
+  },
+  {
+   "start": 14.8,
+   "dur": 5.81,
+   "voce": 15.15
+  },
+  {
+   "start": 20.61,
+   "dur": 8.01,
+   "voce": 20.96
+  },
+  {
+   "start": 28.62,
+   "dur": 9.05,
+   "voce": 28.97
+  }
+ ],
+ "totale": 37.67,
+ "brano": "vip-swing-giocoso-01",
+ "effetti": [
+  "vip-whoosh-02",
+  "vip-pop-03",
+  "vip-whoosh-01",
+  "vip-pop-02",
+  "vip-whoosh-02",
+  "vip-pop-03",
+  "vip-whoosh-01",
+  "vip-ding-01"
+ ]
+}

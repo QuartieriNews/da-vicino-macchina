@@ -1,0 +1,89 @@
+{
+ "id": "chi-era-monteverde-1",
+ "rubrica": "chi-era",
+ "account": "monteverde",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-12-monteverde/Chi era - Monteverde 1 - Via di Donna Olimpia.mp4",
+ "titolo": "Monteverde 1 - Via di Donna Olimpia",
+ "contenuto": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "È un riassunto biografico scolastico e arcinoto a Roma, manca un episodio sorprendente specifico per la rubrica",
+   "Non spiega perché la via si chiama così o quale fosse il legame diretto e concreto di Donna Olimpia con Monteverde (le sue terre e tenute)",
+   "Manca completamente la domanda finale legata al luogo per stimolare i commenti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Spiegare il legame locale reale (i terreni/vigne dei Pamphili a Monteverde e il Casale di Donna Olimpia da cui prende nome la strada).",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi abita nel quartiere a interagire (es. 'Conoscevi la leggenda della carrozza o ci abiti solo vicino?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Focalizzarsi su un singolo aneddoto sorprendente invece di fare l'elenco cronologico della vita.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Si dice genericamente che i Pamphilj rifiutano di pagare il funerale, ma la storia attribuisce specificamente a lei il rifiuto di spenderci soldi dicendo di essere una povera vedova."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1014,
+   "token_out": 393,
+   "usd": 0.00223,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Manca completamente la mappa OpenStreetMap con la via evidenziata tra 2 e 8 secondi, prevista dal formato.",
+   "Il racconto procede per tappe biografiche cronologiche (1592, 1612, morte 1657) anziché concentrarsi su un singolo episodio forte.",
+   "La chiusura non contiene alcuna domanda rivolta al pubblico sul luogo, perdendo l'occasione di stimolare i commenti."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 02 s inserire la mappa vera con la via colorata in oro anziché passare subito al ritratto d'epoca",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 50 s aggiungere una domanda finale legata al quartiere, scritta e pronunciata (es. 'Conoscevi la storia della Pimpaccia?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 16 s evitare la schermata con solo l'anno 1612 e mostrare una scena o documento visivo",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6348,
+   "token_out": 322,
+   "usd": 0.00597,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "fatto da verificare: Si dice genericamente che i Pamphilj rifiutano di pagare il funerale, ma la storia attribuisce specificamente a lei il rifiuto di spenderci soldi dicendo di essere una povera vedova."
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.5 sotto 6,5",
+  "fatto da verificare: Si dice genericamente che i Pamphilj rifiutano di pagare il funerale, ma la storia attribuisce specificamente a lei il rifiuto di spenderci soldi dicendo di essere una povera vedova."
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:01"
+}

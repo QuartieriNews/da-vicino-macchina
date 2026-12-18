@@ -1,0 +1,153 @@
+{
+ "durata_s": 54.13,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.3,
+ "picco_dbfs": -2.7,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Primi anni 60, tormarangia, sui campetti del quartiere un ragazzino tirai primi calci, agostino di Bartolomei. A 13 anni dicendo al Milan per non andare lontano da casa. A Diceò Borromini alla garbatella vince il torneo delle scuole, il Roma Junior Club. Un compagno lo ricorda così di una serie taunica e di un'omilta sconvolgente. A 18 anni è sordicen seria con la Roma. Dal 1980 è il capitano. Nel 1980 arriva lo scudetto attisoda 41 anni. L'anno dopo la finale di coppate campioni contro il Liverpool, per sei rigori. 388 partite in giallo rosso, 146 con la fascia. All'ultima la curva gli dedicà uno strisciore. Ti hanno tolto la Roma, ma nulla tua cuffa.",
+  "segmenti": [
+   {
+    "da": 0.1,
+    "a": 7.1,
+    "t": "Primi anni 60, tormarangia, sui campetti del quartiere un ragazzino tirai primi calci,"
+   },
+   {
+    "da": 7.1,
+    "a": 13.1,
+    "t": "agostino di Bartolomei. A 13 anni dicendo al Milan per non andare lontano da casa."
+   },
+   {
+    "da": 13.1,
+    "a": 18.1,
+    "t": "A Diceò Borromini alla garbatella vince il torneo delle scuole, il Roma Junior Club."
+   },
+   {
+    "da": 18.1,
+    "a": 24.1,
+    "t": "Un compagno lo ricorda così di una serie taunica e di un'omilta sconvolgente."
+   },
+   {
+    "da": 24.1,
+    "a": 30.1,
+    "t": "A 18 anni è sordicen seria con la Roma. Dal 1980 è il capitano."
+   },
+   {
+    "da": 30.1,
+    "a": 39.1,
+    "t": "Nel 1980 arriva lo scudetto attisoda 41 anni. L'anno dopo la finale di coppate campioni contro il Liverpool, per sei rigori."
+   },
+   {
+    "da": 39.1,
+    "a": 46.1,
+    "t": "388 partite in giallo rosso, 146 con la fascia. All'ultima la curva gli dedicà uno strisciore."
+   },
+   {
+    "da": 46.1,
+    "a": 50.1,
+    "t": "Ti hanno tolto la Roma, ma nulla tua cuffa."
+   }
+  ],
+  "fine_voce_s": 50.1,
+  "inizio_voce_s": 0.1
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    5.199999809265137,
+    12.199999809265137,
+    7.0
+   ],
+   [
+    35.70000076293945,
+    35.79999923706055,
+    28.299999237060547
+   ],
+   [
+    29.799999237060547,
+    9.100000381469727,
+    11.5
+   ],
+   [
+    5.0,
+    17.899999618530273,
+    6.300000190734863
+   ],
+   [
+    5.900000095367432,
+    9.699999809265137,
+    10.899999618530273
+   ],
+   [
+    7.199999809265137,
+    22.399999618530273,
+    7.800000190734863
+   ],
+   [
+    4.099999904632568,
+    10.100000381469727,
+    5.5
+   ],
+   [
+    9.5,
+    15.699999809265137,
+    10.399999618530273
+   ],
+   [
+    24.5,
+    21.100000381469727,
+    26.100000381469727
+   ],
+   [
+    20.200000762939453,
+    29.100000381469727,
+    28.100000381469727
+   ],
+   [
+    11.100000381469727,
+    22.299999237060547,
+    25.899999618530273
+   ],
+   [
+    12.5,
+    21.399999618530273,
+    28.899999618530273
+   ],
+   [
+    6.800000190734863,
+    24.799999237060547,
+    7.099999904632568
+   ],
+   [
+    23.200000762939453,
+    28.799999237060547,
+    28.700000762939453
+   ],
+   [
+    4.5,
+    19.700000762939453,
+    9.300000190734863
+   ],
+   [
+    6.699999809265137,
+    25.600000381469727,
+    6.800000190734863
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "vip-garbatella-agostino-di-bartolomei"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "chi-era-primavalle-4",
+ "rubrica": "chi-era",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/rifatti/chi-era-primavalle-4/chi-era-primavalle-4.mp4",
+ "titolo": "Primavalle 4 - Via della Pineta Sacchetti",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Il legame con il quartiere è fortissimo e spiega l'origine del toponimo più noto della zona.",
+   "Il fatto che Pietro da Cortona vi realizzò un capolavoro barocco ormai scomparso incuriosisce molto chi ci passa ogni giorno.",
+   "Manca un vero e proprio aneddoto personale o sorprendente sui Sacchetti, concentrandosi più sulla villa che sulle persone."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un dettaglio concreto su cosa rimane oggi visibile nei sentieri del parco (i resti delle ninfee o dei muri) per dare al residente un punto esatto da cercare.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1173,
+   "token_out": 227,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: aggancio chiaro nei primi 2 secondi con quartiere ben leggibile, targa e mappa puntuali.",
+   "Narrazione lineare con buon ritmo, immagini storiche e foto contemporanee ben cartellinate.",
+   "Nessun difetto grave o lieve rilevato nel montaggio e nel rispetto delle durate previste."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5979,
+   "token_out": 144,
+   "usd": 0.00502,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-29 21:42",
+ "rifatto": "29 novembre: voce nuova dopo la nota di Riccardo"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "quiz-quizzone-centocelle-2",
+ "rubrica": "il-quizzone",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-a/quiz-quizzone-centocelle-2.mp4",
+ "titolo": "Il frate della piazza girava Roma a chiedere l'elemosina, ripetendo sempre due parole. Quali?",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il legame con Centocelle e' solo toponomastico: san Felice visse nel Cinquecento in centro a Roma, non c'e' una vera storia di quartiere.",
+   "La domanda verte su una curiosita' agiografica generica invece che su qualcosa che si vede o si vive a Centocelle.",
+   "Il raddoppio sposta del tutto l'attenzione su via Veneto, uscendo completamente dal territorio di competenza."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Legare la domanda alla chiesa di piazza San Felice da Cantalice a Centocelle (es. la sua fondazione, l'architettura o la statua) invece che alla vita cinquecentesca del santo in centro.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire la domanda di raddoppio su via Veneto con un dettaglio storico o curioso che riguardi Centocelle e la piazza.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1235,
+   "token_out": 310,
+   "usd": 0.00209,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-1 punto grave: la prima domanda arriva solo a 16 secondi (oltre il limite di 12 secondi).",
+   "-0,5 punti lievi: schermata di solo testo/grafica vuota senza immagini per circa 19 secondi tra domanda e countdown (16-35 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:07-00:15 la sigla e l'animazione della ruota sono troppo lunghe: velocizzare per far partire la domanda prima dei 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:16-00:35 inserire un'immagine di sfondo pertinente dietro al testo della domanda per non lasciare lo schermo su un cartello nero vuoto.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6346,
+   "token_out": 290,
+   "usd": 0.00585,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:27"
+}

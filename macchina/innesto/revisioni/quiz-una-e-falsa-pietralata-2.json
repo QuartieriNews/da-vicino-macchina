@@ -1,0 +1,56 @@
+{
+ "id": "quiz-una-e-falsa-pietralata-2",
+ "rubrica": "una-e-falsa",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata2-b/quiz-una-e-falsa-pietralata-2.mp4",
+ "titolo": "Sordi nella marana: è l'Aniene · Il Cinema Lux, in un film di Fellini · Vie con i nomi di pittori",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "I fatti sul cinema Lux e sulla scena di Sordi legano perfettamente cinema e luoghi fisici del quartiere.",
+   "La bugia sui nomi delle vie funziona bene: chi abita a Pietralata sa dei minerali (via delle Cave di Pietralata, via della Calcite, ecc.), ma per altri è ingannevole.",
+   "La spiegazione finale sui nomi reali (minerali e scienziati) aggiunge valore ed è precisa."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare quale film di Fellini mostra il Cinema Lux (si tratta de 'Le notti di Cabiria') per dare una chicca in più a chi ascolta.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1155,
+   "token_out": 234,
+   "usd": 0.00174,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8: struttura perfetta e rispetto rigoroso del format della rubrica.",
+   "Aggancio immediato (0-2 s), carte chiare e leggibili, schermo ben riempito.",
+   "Nessun difetto grave o lieve rilevato nel montaggio visivo e nel ritmo."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5721,
+   "token_out": 135,
+   "usd": 0.0048,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:45"
+}

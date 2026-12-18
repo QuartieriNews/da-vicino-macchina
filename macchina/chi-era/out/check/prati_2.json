@@ -1,0 +1,85 @@
+{
+ "slug": "prati_2",
+ "durata": 57.12,
+ "coda": 3.0,
+ "scene": [
+  {
+   "scena": "Hook",
+   "da": 0.0,
+   "a": 7.22,
+   "durata": 7.22,
+   "immagine": ""
+  },
+  {
+   "scena": "PlaqueScene",
+   "da": 7.22,
+   "a": 10.6,
+   "durata": 3.38,
+   "immagine": "prati_2.png"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 10.6,
+   "a": 14.72,
+   "durata": 4.12,
+   "immagine": "chi-era-prati-pietro-della-valle.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 14.72,
+   "a": 19.24,
+   "durata": 4.52,
+   "immagine": "d1380816d7.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 19.24,
+   "a": 22.18,
+   "durata": 2.94,
+   "immagine": "chi-era-prati-carte-du-voyage-du-sieur-daulier-deslandes-en-perse-1661.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 22.18,
+   "a": 29.18,
+   "durata": 7.0,
+   "immagine": "chi-era-prati-sitti-maani-gioerida-della-valle.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 29.18,
+   "a": 36.3,
+   "durata": 7.12,
+   "immagine": "chi-era-prati-copper-engraving-of-persepolis.jpg"
+  },
+  {
+   "scena": "PrintScene",
+   "da": 36.3,
+   "a": 43.38,
+   "durata": 7.08,
+   "immagine": "chi-era-prati-pietro-della-valle-voyages-de-pietro-della-valle.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 43.38,
+   "a": 46.53,
+   "durata": 3.15,
+   "immagine": "chi-era-prati-santa-maria-in-aracoeli-rome-interior.jpg"
+  },
+  {
+   "scena": "PhotoScene",
+   "da": 46.53,
+   "a": 50.64,
+   "durata": 4.11,
+   "immagine": "chi-era-prati-turkish-angora-cat.jpg"
+  },
+  {
+   "scena": "Closing3",
+   "da": 50.64,
+   "a": 54.92,
+   "durata": 4.28,
+   "immagine": ""
+  }
+ ],
+ "problemi": []
+}

@@ -1,0 +1,176 @@
+{
+ "durata_s": 56.4,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "All'appio Claudio, il quartiere porta il nome di un uomo cèco che con un solo discorso fermo la pace con un re. È via le appio Claudio, ma chi era? Appio Claudio è un politico romano del quarto secolo ad Antichristo. Da c'ensoore nel 312, apre il Senato anche ai figli degli schiavili liberati. Allui si devono il primo acquidotto di Roma, la quapia e la viapia. Da vecchio diventa cèco. La leggenda dice per l'ira degli dei. Nel 280. Antichristo il reppirro, dopo aver battuto i romani, propone la base. Appio Claudio si fa portare in Senato e con un discorso la fa rispingere. Secondo c'erone, quel discorso è il primo testo latino mai trascritto e conservato. Che cosa chiederesti per l'appio Claudio?",
+  "segmenti": [
+   {
+    "da": 0.2,
+    "a": 6.4,
+    "t": "All'appio Claudio, il quartiere porta il nome di un uomo cèco che con un solo discorso"
+   },
+   {
+    "da": 6.4,
+    "a": 8.3,
+    "t": "fermo la pace con un re."
+   },
+   {
+    "da": 8.3,
+    "a": 11.8,
+    "t": "È via le appio Claudio, ma chi era?"
+   },
+   {
+    "da": 11.8,
+    "a": 16.7,
+    "t": "Appio Claudio è un politico romano del quarto secolo ad Antichristo."
+   },
+   {
+    "da": 16.7,
+    "a": 22.8,
+    "t": "Da c'ensoore nel 312, apre il Senato anche ai figli degli schiavili liberati."
+   },
+   {
+    "da": 22.8,
+    "a": 28.2,
+    "t": "Allui si devono il primo acquidotto di Roma, la quapia e la viapia."
+   },
+   {
+    "da": 28.2,
+    "a": 30.2,
+    "t": "Da vecchio diventa cèco."
+   },
+   {
+    "da": 30.2,
+    "a": 32.5,
+    "t": "La leggenda dice per l'ira degli dei."
+   },
+   {
+    "da": 32.5,
+    "a": 34.2,
+    "t": "Nel 280."
+   },
+   {
+    "da": 34.2,
+    "a": 38.6,
+    "t": "Antichristo il reppirro, dopo aver battuto i romani, propone la base."
+   },
+   {
+    "da": 38.6,
+    "a": 44.3,
+    "t": "Appio Claudio si fa portare in Senato e con un discorso la fa rispingere."
+   },
+   {
+    "da": 44.3,
+    "a": 51.4,
+    "t": "Secondo c'erone, quel discorso è il primo testo latino mai trascritto e conservato."
+   },
+   {
+    "da": 51.4,
+    "a": 53.6,
+    "t": "Che cosa chiederesti per l'appio Claudio?"
+   }
+  ],
+  "fine_voce_s": 53.6,
+  "inizio_voce_s": 0.2
+ },
+ "coda_s": 2.8,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    25.200000762939453,
+    23.100000381469727,
+    5.800000190734863
+   ],
+   [
+    27.0,
+    18.200000762939453,
+    14.399999618530273
+   ],
+   [
+    19.700000762939453,
+    17.799999237060547,
+    9.5
+   ],
+   [
+    10.300000190734863,
+    14.899999618530273,
+    13.600000381469727
+   ],
+   [
+    10.100000381469727,
+    15.399999618530273,
+    16.399999618530273
+   ],
+   [
+    15.600000381469727,
+    30.600000381469727,
+    19.600000381469727
+   ],
+   [
+    18.399999618530273,
+    21.799999237060547,
+    19.5
+   ],
+   [
+    27.5,
+    25.0,
+    20.100000381469727
+   ],
+   [
+    12.699999809265137,
+    24.0,
+    14.0
+   ],
+   [
+    10.899999618530273,
+    10.199999809265137,
+    10.300000190734863
+   ],
+   [
+    11.399999618530273,
+    14.600000381469727,
+    5.599999904632568
+   ],
+   [
+    28.200000762939453,
+    19.0,
+    20.799999237060547
+   ],
+   [
+    27.799999237060547,
+    21.200000762939453,
+    23.600000381469727
+   ],
+   [
+    18.100000381469727,
+    20.5,
+    20.299999237060547
+   ],
+   [
+    14.300000190734863,
+    20.799999237060547,
+    3.4000000953674316
+   ],
+   [
+    14.5,
+    32.20000076293945,
+    17.399999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.06
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-cinecitta-3"
+}

@@ -1,0 +1,181 @@
+{
+ "durata_s": 65.68,
+ "larghezza": 720,
+ "altezza": 1280,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Alla garbatella c'è la via di un uomo che cominciò a scrivere la storia della sua città a vent'anni e la consegno a 70. È via Caffaro. Ma chi era? Caffaro nasce verso il 1080 vicino a Genova. Il primo agosto del 1100, appena 20ine, si embarca con i genuvesi per la terra Santa, dove i crociati hanno appena conquistato Gerusalemme. E cominci a dannotare tutto, i fatti acqui assiste e i nomi dei consoli della sua città. Lo fatti sua iniziativa, per mezzo secolo. Nel 1552, a più di 70 anni, porta il mano scritto ai consoli. Lo rollo fanno ricopiare da un notaio e lo conservano nell'archivo del cumme. Così, i suoi annali diventano la cronaca ufficiale di Genova, uno dei primi libri di storia scritti da un like. Se scrivesi gli annali della garbatella, che cosa ci metterai sti per primo?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 6.0,
+    "t": "Alla garbatella c'è la via di un uomo che cominciò a scrivere la storia della sua città"
+   },
+   {
+    "da": 6.0,
+    "a": 9.9,
+    "t": "a vent'anni e la consegno a 70."
+   },
+   {
+    "da": 9.9,
+    "a": 11.9,
+    "t": "È via Caffaro."
+   },
+   {
+    "da": 11.9,
+    "a": 13.4,
+    "t": "Ma chi era?"
+   },
+   {
+    "da": 13.4,
+    "a": 17.2,
+    "t": "Caffaro nasce verso il 1080 vicino a Genova."
+   },
+   {
+    "da": 17.2,
+    "a": 24.0,
+    "t": "Il primo agosto del 1100, appena 20ine, si embarca con i genuvesi per la terra Santa, dove"
+   },
+   {
+    "da": 24.0,
+    "a": 26.5,
+    "t": "i crociati hanno appena conquistato Gerusalemme."
+   },
+   {
+    "da": 27.2,
+    "a": 33.5,
+    "t": "E cominci a dannotare tutto, i fatti acqui assiste e i nomi dei consoli della sua città."
+   },
+   {
+    "da": 33.5,
+    "a": 37.5,
+    "t": "Lo fatti sua iniziativa, per mezzo secolo."
+   },
+   {
+    "da": 37.5,
+    "a": 43.6,
+    "t": "Nel 1552, a più di 70 anni, porta il mano scritto ai consoli."
+   },
+   {
+    "da": 43.6,
+    "a": 48.4,
+    "t": "Lo rollo fanno ricopiare da un notaio e lo conservano nell'archivo del cumme."
+   },
+   {
+    "da": 48.4,
+    "a": 54.9,
+    "t": "Così, i suoi annali diventano la cronaca ufficiale di Genova, uno dei primi libri di"
+   },
+   {
+    "da": 54.9,
+    "a": 58.2,
+    "t": "storia scritti da un like."
+   },
+   {
+    "da": 58.2,
+    "a": 62.8,
+    "t": "Se scrivesi gli annali della garbatella, che cosa ci metterai sti per primo?"
+   }
+  ],
+  "fine_voce_s": 62.8,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.9,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    34.400001525878906,
+    30.0,
+    7.300000190734863
+   ],
+   [
+    35.20000076293945,
+    30.100000381469727,
+    7.199999809265137
+   ],
+   [
+    14.300000190734863,
+    19.899999618530273,
+    10.100000381469727
+   ],
+   [
+    8.199999809265137,
+    20.700000762939453,
+    14.399999618530273
+   ],
+   [
+    8.800000190734863,
+    21.100000381469727,
+    15.100000381469727
+   ],
+   [
+    20.600000381469727,
+    20.299999237060547,
+    17.899999618530273
+   ],
+   [
+    18.200000762939453,
+    29.5,
+    20.899999618530273
+   ],
+   [
+    6.599999904632568,
+    29.600000381469727,
+    16.100000381469727
+   ],
+   [
+    37.599998474121094,
+    36.79999923706055,
+    16.899999618530273
+   ],
+   [
+    37.70000076293945,
+    38.900001525878906,
+    18.0
+   ],
+   [
+    18.200000762939453,
+    17.5,
+    19.200000762939453
+   ],
+   [
+    29.200000762939453,
+    35.79999923706055,
+    21.700000762939453
+   ],
+   [
+    7.699999809265137,
+    11.699999809265137,
+    15.100000381469727
+   ],
+   [
+    7.699999809265137,
+    11.600000381469727,
+    13.5
+   ],
+   [
+    13.399999618530273,
+    30.5,
+    5.199999809265137
+   ],
+   [
+    15.300000190734863,
+    27.5,
+    15.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-garbatella-6"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "vip-primavalle-antonio-giuliani",
+ "rubrica": "vip-del-quartiere",
+ "account": "primavalle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/primavalle/vip-primavalle-antonio-giuliani.mp4",
+ "titolo": "vip primavalle antonio giuliani",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Manca del tutto un luogo preciso nel quartiere: nessuna via, piazza, scuola o punto di riferimento legato alla sua infanzia.",
+   "È una semplice lista cronologica della carriera televisiva senza aneddoti o storie legate a Primavalle.",
+   "Manca completamente la domanda finale per ingaggiare il pubblico."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere il luogo esatto di Primavalle dove è cresciuto (la via, i lotti o la piazza) e un aneddoto legato alle sue origini nel quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale che inviti gli abitanti a commentare (es. 'Lo avete mai incrociato nel quartiere?').",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tagliare l'elenco dei programmi tv per dare più spazio al legame con il quartiere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1064,
+   "token_out": 321,
+   "usd": 0.002,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: per oltre metà reel (13-20 s e 25-33 s) ci sono solo scritte su sfondi anonimi e sfocati invece di mostrare i luoghi o le immagini pertinenti di ciò di cui si parla.",
+   "Togli 0.5 punti: la domanda di chiusura non viene pronunciata a voce, ma è solo scritta in alto a partire da 47 s.",
+   "Ottimo l'aggancio nei primi due secondi con nome del quartiere e gancio forte sia a schermo che a voce."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 13-20 s e a 25-33 s sostituire gli sfondi scuri/sfocati con solo testo inserendo immagini o contesti visivi reali (teatri, tv, luoghi del quartiere).",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 47 s far leggere alla voce la domanda finale («Chi l'ha conosciuto a Primavalle?») invece di lasciarla solo come testo a schermo.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5574,
+   "token_out": 349,
+   "usd": 0.00549,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 5.2 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:51"
+}

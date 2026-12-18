@@ -1,0 +1,193 @@
+{
+ "durata_s": 61.52,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "A tor bella monaca, la monaca non è mai esistita, è via di tor bella monaca, ma chi era? La zona prende il nome da una torre, citata per la prima volta nel 1117. Il proprietario? Un certo Pietro monaca? Un uomo? Non una suora? Un altro della famiglia la fa chiamare torre di Paolo Monaco. Nel 500 la torre passa alla basilica di Santa Maria Maggiore. Il nome comincia a cambiare. Torrepa la monaca. Poi nel 600 torre bella monica, torre belle monache. Da queste parole estorpiate, nasce una leggenda, qui si sarebbe fermata Santa Rita da Caccia. In viaggio verso Roma per il giubileo del 1450. La torre esiste ancora, subieti torre nuova. Nel 900 la ningolo battata in maville avrivata. Concivi la storia delle nome di Torbella.",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 9.2,
+    "t": "A tor bella monaca, la monaca non è mai esistita, è via di tor bella monaca, ma chi era?"
+   },
+   {
+    "da": 9.2,
+    "a": 14.7,
+    "t": "La zona prende il nome da una torre, citata per la prima volta nel 1117."
+   },
+   {
+    "da": 14.7,
+    "a": 16.1,
+    "t": "Il proprietario?"
+   },
+   {
+    "da": 16.1,
+    "a": 18.5,
+    "t": "Un certo Pietro monaca?"
+   },
+   {
+    "da": 18.5,
+    "a": 19.4,
+    "t": "Un uomo?"
+   },
+   {
+    "da": 19.4,
+    "a": 20.6,
+    "t": "Non una suora?"
+   },
+   {
+    "da": 20.6,
+    "a": 24.8,
+    "t": "Un altro della famiglia la fa chiamare torre di Paolo Monaco."
+   },
+   {
+    "da": 24.9,
+    "a": 28.6,
+    "t": "Nel 500 la torre passa alla basilica di Santa Maria Maggiore."
+   },
+   {
+    "da": 28.6,
+    "a": 30.8,
+    "t": "Il nome comincia a cambiare."
+   },
+   {
+    "da": 30.8,
+    "a": 32.9,
+    "t": "Torrepa la monaca."
+   },
+   {
+    "da": 32.9,
+    "a": 38.1,
+    "t": "Poi nel 600 torre bella monica, torre belle monache."
+   },
+   {
+    "da": 38.1,
+    "a": 43.8,
+    "t": "Da queste parole estorpiate, nasce una leggenda, qui si sarebbe fermata Santa Rita da Caccia."
+   },
+   {
+    "da": 43.8,
+    "a": 48.4,
+    "t": "In viaggio verso Roma per il giubileo del 1450."
+   },
+   {
+    "da": 48.4,
+    "a": 52.0,
+    "t": "La torre esiste ancora, subieti torre nuova."
+   },
+   {
+    "da": 52.0,
+    "a": 54.5,
+    "t": "Nel 900 la ningolo battata in maville avrivata."
+   },
+   {
+    "da": 54.5,
+    "a": 58.0,
+    "t": "Concivi la storia delle nome di Torbella."
+   }
+  ],
+  "fine_voce_s": 58.0,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 3.5,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    27.700000762939453,
+    37.0,
+    15.0
+   ],
+   [
+    16.200000762939453,
+    27.5,
+    12.399999618530273
+   ],
+   [
+    16.200000762939453,
+    27.600000381469727,
+    15.199999809265137
+   ],
+   [
+    9.0,
+    30.299999237060547,
+    19.600000381469727
+   ],
+   [
+    10.0,
+    32.400001525878906,
+    14.399999618530273
+   ],
+   [
+    10.699999809265137,
+    25.600000381469727,
+    15.100000381469727
+   ],
+   [
+    20.299999237060547,
+    21.899999618530273,
+    22.200000762939453
+   ],
+   [
+    20.5,
+    24.5,
+    19.700000762939453
+   ],
+   [
+    23.399999618530273,
+    24.600000381469727,
+    22.299999237060547
+   ],
+   [
+    27.299999237060547,
+    47.900001525878906,
+    33.400001525878906
+   ],
+   [
+    28.700000762939453,
+    53.79999923706055,
+    38.900001525878906
+   ],
+   [
+    16.700000762939453,
+    15.899999618530273,
+    19.100000381469727
+   ],
+   [
+    13.800000190734863,
+    20.799999237060547,
+    13.5
+   ],
+   [
+    11.600000381469727,
+    25.399999618530273,
+    17.600000381469727
+   ],
+   [
+    13.100000381469727,
+    27.200000762939453,
+    4.599999904632568
+   ],
+   [
+    18.700000762939453,
+    31.299999237060547,
+    19.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [
+  "coda di 3.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "chi-era-torre-angela-3"
+}

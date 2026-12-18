@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Tutti e tre i fatti sono strettamente legati a Primavalle e zone limitrofe di competenza.",
+   "La bugia sul film di Rossellini è molto verosimile e la correzione con Europa '51 e le comparse locali è ottima.",
+   "Il dato sul Parco del Pineto come secondo parco più grande di Roma è impreciso (dopo Appia Antica, Veio, Castelfusano o Villa Doria Pamphilj a seconda dei criteri)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Precisare il primato del Parco del Pineto (spesso citato come secondo parco urbano/seconda area verde per estensione dopo Villa Pamphilj nel Comune), per evitare contestazioni nei commenti.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1065,
+   "token_out": 245,
+   "usd": 0.00172,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "«Via del Pidocchio»: il nome che fa ridere e commentare",
+  "r": 6.0,
+  "n": "Tabella finale ferma 8 s"
+ },
+ "id": "quiz-una-e-falsa-primavalle-2",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Voto di partenza 8, -1 difetto grave (terzo basso dello schermo vuoto per il 62% del video), -0.5 difetto lieve (schermata finale dei verdetti ferma per circa 18 secondi).",
+   "Ottimo rispetto della struttura della rubrica: gancio immediato con nome del quartiere e chiusura con invito a commentare presenti.",
+   "Formato grafico chiaro e leggibile, ma l'impaginazione lascia troppa area vuota in basso durante quasi tutto il reel."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aumentare le dimensioni delle carte o riposizionare gli elementi grafici per riempire meglio la parte bassa dello schermo durante tutto il video",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:36 mostrare una locandina o una foto di scena di «Europa '51» a pieno schermo mentre si spiega la risposta falsa, per spezzare i 18 secondi di tabella fissa",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5817,
+   "token_out": 319,
+   "usd": 0.00556,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

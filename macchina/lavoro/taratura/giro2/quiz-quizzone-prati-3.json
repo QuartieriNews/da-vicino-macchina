@@ -1,0 +1,63 @@
+{
+ "contenuto": {
+  "voto": 3.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Cultura generale pura: il legame con Prati e con via Vittoria Colonna è solo il nome della strada, violando la regola base.",
+   "Nel 1539 il quartiere Prati non esisteva nemmeno: la vicenda di Michelangelo e Vittoria Colonna non riguarda i luoghi o la vita del quartiere.",
+   "Il raddoppio sul titolo nobiliare abruzzese allontana ancora di più dal territorio e dall'esperienza di chi ci vive."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare completamente tema del quiz: scegliere un fatto o un dettaglio visibile o accaduto realmente a Prati (es. la storia della via, i villini o un edificio specifico), invece di un quiz biografico sul personaggio storico a cui è intitolata la via.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1219,
+   "token_out": 252,
+   "usd": 0.00186,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: la prima domanda arriva solo a 16 secondi (apertura e ruota troppo lente, oltre la soglia dei 12 secondi).",
+   "Togli mezzo punto: cartello di testo e schermata del quiz statica per ben 14 secondi (da 16s a 30s) prima dello scadere del tempo.",
+   "Struttura del format rispettata, tema d'epoca azzeccato ma ritmo dell'aggancio iniziale da velocizzare."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:07-00:15 tagliare o velocizzare la presentazione e l'animazione della ruota per far comparire la domanda entro 10-12 secondi dall'inizio del video.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:16-00:30 inserire un'immagine di sfondo o un elemento visivo dinamico dietro la scheda della domanda per non lasciare un blocco di testo statico per 14 secondi.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6406,
+   "token_out": 336,
+   "usd": 0.00606,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 4.5,
+  "g": "Banale",
+  "m": "Sostituire con una domanda su un luogo di Prati",
+  "p": "Vittoria Colonna e Michelangelo: cultura da scuola, della via c'è solo il nome",
+  "r": 6.5,
+  "n": "62 s, lungo"
+ },
+ "id": "quiz-quizzone-prati-3",
+ "avvisi_codice": []
+}

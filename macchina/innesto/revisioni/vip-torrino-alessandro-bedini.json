@@ -1,0 +1,77 @@
+{
+ "id": "vip-torrino-alessandro-bedini",
+ "rubrica": "vip-del-quartiere",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/torrino/vip-torrino-alessandro-bedini.mp4",
+ "titolo": "vip torrino alessandro bedini",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Non rispetta la regola base della rubrica: l'archeologo Bedini ha lavorato e scavato qui, ma non ci è nato, cresciuto o vissuto.",
+   "Non viene specificato alcun indirizzo o luogo di vita del protagonista, solo i cantieri di scavo.",
+   "Manca del tutto la domanda finale che invita il pubblico a commentare e interagire."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cambiare rubrica: questo contenuto parla di una scoperta archeologica locale (ottima per una rubrica di storia o curiosità), non del VIP del quartiere, dato che Bedini ci ha solo lavorato.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere una domanda finale che inviti chi guarda a rispondere (es. 'Sapevi che questi tesori venivano proprio da qui?').",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1118,
+   "token_out": 291,
+   "usd": 0.00193,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: nei primi 2 secondi non viene nominato il «quartiere Torrino» né a voce né per iscritto (c'è solo 'Torrino' nel badge e si parla di Vallerano).",
+   "Togli 0.5 punti: chiusura mancante della domanda finale prevista dalla rubrica sia detta che scritta (il reel si interrompe con una frase generica a 54 s).",
+   "Ritmo e mappe visivamente ben curati, ma la struttura editoriale della rubrica non è rispettata."
+  ],
+  "modifiche": [
+   {
+    "cosa": "a 00:01 inserire la dicitura «quartiere Torrino» all'inizio sia nel testo/titolo che nel parlato, come richiesto dalla regola dei nomi",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:50 inserire la domanda di chiusura finale sia a voce sia scritta a schermo prima della schermata finale",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "a 00:07 e 00:18 ridurre la permanenza dei cartelli di solo testo/citazione sostituendoli con foto di scavo o del protagonista",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6113,
+   "token_out": 394,
+   "usd": 0.00606,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:56"
+}

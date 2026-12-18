@@ -1,0 +1,149 @@
+{
+ "durata_s": 51.41,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": 0.0,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "3 cose sul quartiere prati. 2 sono vere, 1 è una buccia. 1. Via Pietro della Valle ricorda un viaggiatore del 600, portò in Europa il primi gatti d'angora. 2. Il nome prati viene dagli orti di un convento di frati. 3. Il liceo ma meani, in giale dell'immizie, alcun fine con prati è nato nel 1885. Qual è falsa? 4 secondi. 2. Falsso. Nell'antica Roma qui c'erano i prati di nero, poi diventarono i prati di castello sotto castello Sant'Angelo. 3. Vero. Ci sei cascato? Scrivi 1, 2 o 3. Qual è ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 8.0,
+    "t": "3 cose sul quartiere prati. 2 sono vere, 1 è una buccia. 1. Via Pietro della Valle ricorda"
+   },
+   {
+    "da": 8.0,
+    "a": 15.0,
+    "t": "un viaggiatore del 600, portò in Europa il primi gatti d'angora. 2. Il nome prati viene"
+   },
+   {
+    "da": 15.0,
+    "a": 21.0,
+    "t": "dagli orti di un convento di frati. 3. Il liceo ma meani, in giale dell'immizie,"
+   },
+   {
+    "da": 21.0,
+    "a": 27.2,
+    "t": "alcun fine con prati è nato nel 1885. Qual è falsa? 4 secondi."
+   },
+   {
+    "da": 27.2,
+    "a": 36.9,
+    "t": "2. Falsso. Nell'antica Roma qui c'erano i prati di nero,"
+   },
+   {
+    "da": 36.9,
+    "a": 43.2,
+    "t": "poi diventarono i prati di castello sotto castello Sant'Angelo. 3. Vero. Ci sei"
+   },
+   {
+    "da": 43.2,
+    "a": 47.5,
+    "t": "cascato? Scrivi 1, 2 o 3. Qual è ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 47.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 3.9,
+ "tagli_al_minuto": 3.5,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    16.799999237060547,
+    17.799999237060547,
+    0.8999999761581421
+   ],
+   [
+    16.799999237060547,
+    22.299999237060547,
+    0.8999999761581421
+   ],
+   [
+    15.0,
+    31.299999237060547,
+    6.199999809265137
+   ],
+   [
+    14.800000190734863,
+    31.299999237060547,
+    6.199999809265137
+   ],
+   [
+    20.200000762939453,
+    22.5,
+    6.5
+   ],
+   [
+    12.199999809265137,
+    32.0,
+    5.699999809265137
+   ],
+   [
+    14.300000190734863,
+    37.099998474121094,
+    6.400000095367432
+   ],
+   [
+    14.300000190734863,
+    37.099998474121094,
+    6.400000095367432
+   ],
+   [
+    17.899999618530273,
+    26.600000381469727,
+    3.299999952316284
+   ],
+   [
+    17.899999618530273,
+    26.600000381469727,
+    2.5
+   ],
+   [
+    17.0,
+    31.0,
+    0.8999999761581421
+   ],
+   [
+    22.899999618530273,
+    31.700000762939453,
+    0.8999999761581421
+   ],
+   [
+    23.0,
+    31.700000762939453,
+    0.8999999761581421
+   ],
+   [
+    9.699999809265137,
+    0.800000011920929,
+    0.8999999761581421
+   ],
+   [
+    9.899999618530273,
+    12.600000381469727,
+    0.8999999761581421
+   ],
+   [
+    9.800000190734863,
+    16.299999237060547,
+    8.5
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.56
+ },
+ "avvisi": [
+  "picco audio 0.0 dBFS: abbassare il volume (limite -1 dBFS)",
+  "coda di 3.9 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-prati-2"
+}

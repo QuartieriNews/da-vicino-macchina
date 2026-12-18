@@ -1,0 +1,188 @@
+{
+ "durata_s": 58.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.4,
+ "picco_dbfs": -1.3,
+ "fermi_oltre_8s": [],
+ "tagli": 7,
+ "voce": {
+  "testo": "Ostia 1904, una domanda per chi passa da Vialle Paolo Orlando. E' d'ecqua boi il cui sole di Ostia! Gira la ruota! Tema di oggi, parole! Intorno al 1904, l'ingegnere di Vialle Paolo Orlando vuole Roma città di mare e fonda un comitato con un nome che dice tutto. Quale? Però Roma Marittima, Roma al mare o amici del lido? Cinque secondi! Roma Marittima! Roma doveva essere anche una città di porto e di industrie, sul mare? Nel 1910, fice progettare il piano della nuova Ostia. Radoppi? Prima di occuparsi di Ostia dove aveva cominciato a lavorare. Respondi nei commenti.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 5.5,
+    "t": "Ostia 1904, una domanda per chi passa da Vialle Paolo Orlando."
+   },
+   {
+    "da": 5.5,
+    "a": 9.1,
+    "t": "E' d'ecqua boi il cui sole di Ostia!"
+   },
+   {
+    "da": 9.1,
+    "a": 10.8,
+    "t": "Gira la ruota!"
+   },
+   {
+    "da": 10.8,
+    "a": 14.9,
+    "t": "Tema di oggi, parole!"
+   },
+   {
+    "da": 14.9,
+    "a": 22.1,
+    "t": "Intorno al 1904, l'ingegnere di Vialle Paolo Orlando vuole Roma città di mare e fonda"
+   },
+   {
+    "da": 22.1,
+    "a": 24.5,
+    "t": "un comitato con un nome che dice tutto."
+   },
+   {
+    "da": 24.5,
+    "a": 25.5,
+    "t": "Quale?"
+   },
+   {
+    "da": 25.5,
+    "a": 29.9,
+    "t": "Però Roma Marittima, Roma al mare o amici del lido?"
+   },
+   {
+    "da": 29.9,
+    "a": 31.0,
+    "t": "Cinque secondi!"
+   },
+   {
+    "da": 31.0,
+    "a": 37.5,
+    "t": "Roma Marittima!"
+   },
+   {
+    "da": 37.5,
+    "a": 42.6,
+    "t": "Roma doveva essere anche una città di porto e di industrie, sul mare?"
+   },
+   {
+    "da": 42.6,
+    "a": 46.6,
+    "t": "Nel 1910, fice progettare il piano della nuova Ostia."
+   },
+   {
+    "da": 46.6,
+    "a": 48.6,
+    "t": "Radoppi?"
+   },
+   {
+    "da": 48.6,
+    "a": 52.3,
+    "t": "Prima di occuparsi di Ostia dove aveva cominciato a lavorare."
+   },
+   {
+    "da": 52.3,
+    "a": 53.5,
+    "t": "Respondi nei commenti."
+   }
+  ],
+  "fine_voce_s": 53.5,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 4.6,
+ "tagli_al_minuto": 7.2,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    15.0,
+    20.0,
+    4.300000190734863
+   ],
+   [
+    16.299999237060547,
+    29.600000381469727,
+    5.900000095367432
+   ],
+   [
+    9.899999618530273,
+    25.899999618530273,
+    3.200000047683716
+   ],
+   [
+    10.800000190734863,
+    18.600000381469727,
+    1.7000000476837158
+   ],
+   [
+    30.5,
+    10.100000381469727,
+    1.0
+   ],
+   [
+    29.799999237060547,
+    10.399999618530273,
+    1.2999999523162842
+   ],
+   [
+    30.200000762939453,
+    10.199999809265137,
+    1.100000023841858
+   ],
+   [
+    30.100000381469727,
+    23.0,
+    1.100000023841858
+   ],
+   [
+    30.5,
+    28.899999618530273,
+    7.300000190734863
+   ],
+   [
+    29.600000381469727,
+    28.700000762939453,
+    5.0
+   ],
+   [
+    15.0,
+    20.5,
+    8.199999809265137
+   ],
+   [
+    15.0,
+    21.899999618530273,
+    2.0999999046325684
+   ],
+   [
+    15.0,
+    21.899999618530273,
+    5.900000095367432
+   ],
+   [
+    20.5,
+    29.5,
+    8.300000190734863
+   ],
+   [
+    20.799999237060547,
+    35.20000076293945,
+    17.600000381469727
+   ],
+   [
+    10.5,
+    16.299999237060547,
+    9.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.44
+ },
+ "avvisi": [
+  "coda di 4.6 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "regola non necessaria per questo account"
+ },
+ "modello_voce": "base",
+ "id": "quiz-quizzone-ostia-3"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "vip-cinecitta-giancarlo-de-sisti",
+ "rubrica": "vip-del-quartiere",
+ "account": "cinecitta",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/cinecitta/vip-cinecitta-giancarlo-de-sisti.mp4",
+ "titolo": "vip cinecitta giancarlo de sisti",
+ "contenuto": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "Il testo si interrompe a metà frase alla fine (\"Aprile 1975,\") e manca completamente la domanda finale",
+   "Diventa un banale elenco del curriculum sportivo (Fiorentina, Nazionale) perdendo il focus sul quartiere",
+   "Manca l'indicazione precisa del luogo in cui De Sisti è cresciuto o ha vissuto nel Quadraro (una via, una piazza, un campetto)"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Completare il finale interrotto e aggiungere una domanda che inviti all'interazione nei commenti",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere il luogo esatto del Quadraro dove De Sisti è cresciuto o tirava i primi calci al pallone, tagliando i dettagli generici sulla carriera a Firenze",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1109,
+   "token_out": 288,
+   "usd": 0.00191,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi non compare né a voce né per iscritto «quartiere Cinecittà», ma solo «Quadraro».",
+   "-1 grave perché manca del tutto la chiusura con la domanda finale prevista dalla rubrica, il video stacca bruscamente sul cartello finale.",
+   "-0.5 lieve per l'eccesso di schermate grafiche con solo testo (campo da calcio verde) usate a lungo invece di foto d'archivio reali (es. 21-27 s, 40-52 s)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase della voce nominando esplicitamente «quartiere Cinecittà» anziché solo il Quadraro.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:52 aggiungere una domanda finale detta e scritta rivolta al pubblico prima della schermata di chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:21-00:27 e 00:43-00:52 sostituire le grafiche verdi di solo testo con immagini o filmati storici di De Sisti e delle sue squadre.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5937,
+   "token_out": 409,
+   "usd": 0.00599,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:26"
+}

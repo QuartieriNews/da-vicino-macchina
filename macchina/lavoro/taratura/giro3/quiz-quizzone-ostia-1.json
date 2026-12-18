@@ -1,0 +1,67 @@
+{
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il Pontile è il simbolo per eccellenza di Ostia, quindi la domanda principale risulta fin troppo facile e intuitiva.",
+   "La spiegazione post-risposta è molto stringata e aggiunge pochi dettagli davvero sorprendenti.",
+   "Il raddoppio sullo stabilimento balneare più antico è un'ottima domanda di riserva, molto radicata nella storia locale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Arricchisci la spiegazione del Pontile raccontando perché fu fatto saltare in aria nel 1943 dai tedeschi per timore di uno sbarco alleato, rendendo il fatto più vivo.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendi le opzioni del quiz principale meno scontate, sostituendo alternative deboli con strutture o opere balneari dell'epoca (es. Kursaal o la Rotonda).",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1170,
+   "token_out": 288,
+   "usd": 0.00196,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 6.5,
+  "g": "Medio",
+  "m": "Tenere",
+  "p": "Il pontile: facile ma è il simbolo; buono il raddoppio sullo stabilimento più antico",
+  "r": 7.0,
+  "n": "Foto d'epoca"
+ },
+ "id": "quiz-quizzone-ostia-1",
+ "avvisi_codice": [],
+ "reel": {
+  "voto": 6.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto per il terzo inferiore dello schermo vuoto per oltre metà video (56%).",
+   "Tolto 1 punto perché la prima domanda viene formulata a 15-18 s (dopo la soglia di 12 s).",
+   "Aggiunto mezzo punto per l'ottima resa grafica a tema d'epoca con la ruota delle categorie e il timer sonoro."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:05-00:14 accorciare la sigla e il giro della ruota per far comparire la domanda entro 12 secondi.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:14 a 00:32 riorganizzare il layout del tabellone domanda/risposte per riempire meglio la parte inferiore dello schermo ed evitare il terzo basso vuoto.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   }
+  ],
+  "_uso": {
+   "token_in": 5345,
+   "token_out": 270,
+   "usd": 0.00502,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "id": "chi-era-montesacro-3",
+ "rubrica": "chi-era",
+ "account": "montesacro",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-03-montesacro/Chi era - Montesacro 3 - Via di Sacco Pastore.mp4",
+ "titolo": "Montesacro 3 - Via di Sacco Pastore",
+ "contenuto": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La storia dell'Uomo di Saccopastore e della fauna preistorica è un fatto locale potente e molto identitario.",
+   "Il legame con il luogo esatto (la cava di ghiaia lungo l'Aniene) è fortissimo per chi ci abita.",
+   "Non segue del tutto la promessa della rubrica 'Chi era?' (essendo un toponimo e non un personaggio storico), ma la curiosità sulla donna di Neanderthal funziona benissimo."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Adattare l'attacco spiegando meglio il gioco: non 'chi era Sacco Pastore', ma chiarire subito che la via prende il nome dal casale/ansa del fiume dove è stata trovata la prima 'romana' della storia.",
+    "tipo": "voce",
+    "priorita": "media"
+   },
+   {
+    "cosa": "Rendere la domanda finale più legata al quartiere, ad esempio chiedendo se sapevano che a Saccopastore è vissuta la donna più antica di Roma, invece che puntare solo genericamente sugli elefanti.",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1069,
+   "token_out": 335,
+   "usd": 0.00206,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Voto 8,5: base 8 + 0,5 per l'ottima idea visiva e narrativa della ricostruzione preistorica e del cranio.",
+   "Aggancio forte ed efficace nei primi 2 secondi con targa e mappa ben integrate.",
+   "Ritmo scorrevole, ottima aderenza visiva al parlato e chiusura perfettamente a tema."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6626,
+   "token_out": 150,
+   "usd": 0.00553,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:00"
+}

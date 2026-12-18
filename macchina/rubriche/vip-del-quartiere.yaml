@@ -1,0 +1,68 @@
+nome: "I VIP del quartiere"
+slug: vip-del-quartiere
+stato: prova
+promessa: "Un personaggio famoso che è nato, cresciuto o ha vissuto proprio qui: dove, e la storia che lo lega al quartiere."
+pubblico: "chi abita nel quartiere o ci passa ogni giorno"
+
+calendario:
+  giorno: venerdì
+  riserva: false
+  carosello: true
+
+reel:
+  durata_s: [40, 60]
+  voce: "Gemini TTS (voce della rubrica)"
+  modello_voce: gemini-3.1-flash-tts-preview
+  musica: "dal catalogo vip del magazzino"
+  struttura:
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "la frase o l'immagine più forte con il nome del quartiere (nome di apertura di dati/account.yaml), a schermo e a voce"}
+    - {momento: storia, da_s: 2, a_s: 45, cosa: "chi è e il legame con un luogo preciso del quartiere, raccontato attraverso i luoghi della sua storia"}
+    - {momento: chiusura, da_s: 45, a_s: 55, cosa: "una domanda detta e scritta"}
+    - {momento: uscita, da_s: 55, a_s: 58, cosa: "al massimo 3 secondi dopo l'ultima parola"}
+  stile: "luoghi veri della storia della persona, cartellini con il credito delle foto"
+  codice: "claude/vip-del-quartiere-codice.md e claude/vip-del-quartiere-codice-16-novembre.md"
+
+soggetti:
+  materia: limitata
+  fonti:
+    - "elenco della rubrica (claude/vip-del-quartiere-elenco.md)"
+    - "Wikipedia in italiano e Wikidata (API ufficiali con la firma del progetto)"
+    - "immagini con licenza PD, CC0, CC BY o CC BY-SA (niente NC o ND)"
+  regole:
+    - "il legame con il quartiere è confermato da una fonte prima di scrivere: nato, cresciuto o vissuto lì, con un luogo preciso"
+    - "chi ci ha solo lavorato o studiato non basta"
+  esclusi:
+    - "politici in carica (regola non ancora decisa: fino ad allora non se ne fanno)"
+    - "immagini fatte con l'IA"
+    - "foto o video della persona scaricati dal web (solo se li fornisce Riccardo, con autore e licenza)"
+  fatti_con_fonte: true
+  esaurito_quando: "non restano persone con un legame confermato da una fonte"
+
+revisore_contenuto:
+  criteri:
+    - "il legame con il quartiere è preciso (una via, una casa, una scuola, un luogo) e ha una fonte"
+    - "non basta che abbia lavorato o studiato lì"
+    - "c'è un dettaglio o un episodio che sorprende anche chi conosce il personaggio"
+    - "la domanda finale invita a rispondere"
+  esempi_buoni: []
+  esempi_cattivi: []
+
+revisore_reel:
+  criteri:
+    - "nei primi 2 secondi il nome del quartiere e la frase o l'immagine più forte"
+    - "i luoghi della storia si vedono, al posto di cartelli di solo testo"
+    - "nessun cartello di solo testo oltre 3 secondi, stessa immagine al massimo 8"
+    - "nessuna immagine fatta con l'IA"
+    - "chiusura con una domanda detta e scritta, coda al massimo 3 secondi"
+    - "tutto lo schermo è usato; audio senza picchi"
+  difetti_noti:
+    - "coda di circa 4,5 secondi nei reel fatti prima delle linee guida"
+
+didascalia:
+  modello: "{persona} e {quartiere}: {legame in una riga}\n\n{domanda}\n\nFonti: {fonti}\n{crediti}"
+  hashtag: []
+  crediti: true
+
+soglie:
+  contenuto: 6.5
+  reel: 6.5

@@ -1,0 +1,74 @@
+{
+ "id": "vip-centocelle-michela-di-biase",
+ "rubrica": "vip-del-quartiere",
+ "account": "centocelle",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte2-di-5/centocelle/vip-centocelle-michela-di-biase.mp4",
+ "titolo": "vip centocelle michela di biase",
+ "contenuto": {
+  "voto": 3.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Michela Di Biase è una parlamentare attualmente in carica, violando la regola assoluta 'Mai politici in carica'.",
+   "Il testo è un curriculum vitae politico senza un vero aneddoto o legame caldo e sorprendente con il quartiere.",
+   "Manca del tutto una domanda finale che inviti all'interazione."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Cancellare o sostituire completamente il soggetto: le linee guida vietano espressamente contenuti su politici attualmente in carica.",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1092,
+   "token_out": 196,
+   "usd": 0.00155,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "Nei primi 2 secondi non si nomina né si introduce Centocelle a voce o visibilmente come soggetto del video (-1 punto grave).",
+   "Manca completamente la domanda finale e l'invito a interagire, il video finisce bruscamente prima della sigla (-0,5 punti lieve).",
+   "Ci sono troppi cartelli di solo testo lunghi (06-13 s, 20-27 s, 35-43 s ben oltre 3 secondi) invece di mostrare luoghi o immagini pertinenti (-1,5 punti per tre infrazioni lievi)."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 0-2 s inserire a voce e a schermo il nome di Centocelle nell'aggancio per chiarire subito il legame con il quartiere.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 45 s aggiungere una domanda finale aperta (detta e scritta) per stimolare i commenti prima della chiusura.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Sostituire le schermate di solo testo a 07-13 s, 20-27 s e 35-43 s con foto e riprese dei luoghi (sede del Municipio, consiglio regionale, ecc.).",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 5391,
+   "token_out": 408,
+   "usd": 0.00557,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "cestino",
+ "motivi": [
+  "un voto è sotto 5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.4 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:23"
+}

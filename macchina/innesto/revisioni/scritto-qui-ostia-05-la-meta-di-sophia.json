@@ -1,0 +1,54 @@
+{
+ "id": "scritto-qui-ostia-05-la-meta-di-sophia",
+ "rubrica": "scritto-qui",
+ "account": "ostia",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A4/a/scritto-qui-ostia-05-la-meta-di-sophia-1080p.mp4",
+ "titolo": "scritto qui ostia 05 la meta di sophia",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Ambientazione suggestiva e originale sul Tevere ad Acilia, zona pienamente coperta dalla pagina",
+   "Racconto intrigante e surreale che incuriosisce e rispetta il format della rubrica svelando il titolo solo alla fine",
+   "Il riferimento geografico resta però un po' vago («lungo il tevere») senza ancorarsi a un punto davvero riconoscibile per i residenti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Specificare meglio il punto lungo il fiume o la via ad Acilia per rendere il luogo più tangibile e riconoscibile a chi ci abita",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1003,
+   "token_out": 222,
+   "usd": 0.00158,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Punto di partenza 8: aggancio chiaro nei primi 2 secondi con quartiere e luogo.",
+   "Ottimo ritmo, montaggio coerente con la narrazione ed efficace rivelazione finale del libro.",
+   "Nessun difetto grave o lieve rilevato: schermo ben occupato e audio pulito."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4870,
+   "token_out": 136,
+   "usd": 0.00416,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 11:12"
+}

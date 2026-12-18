@@ -1,0 +1,146 @@
+{
+ "durata_s": 54.2,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.5,
+ "picco_dbfs": -2.9,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Vialle Marconi, qui nasce nel 1989 Carlo Luigi Coraggio e in inglese Coraggio si dice Brave, ecco Carl Brave, trasteverino per la precisione racconta, anche se sono nato a Vialle Marconi. Da ragazzo il suo mondo è il Basket, gioca dagli 11 ai 22 anni anche nel Marconi e nel Vigna Pia, fino alla terza serie nazionale. Poi, molla tutto per la musica, studi al Sai Institute di Milano e diventa anche produttore. In 2016, con Franco 126, nasce il progetto d'uppolaroid. Il primo concerto è nel sottoscala di un locale e arrivano quattro cento ragazzi. In 2018 il suo primo album da solista notti brave diventa disco di platino. Voi, la avete visto giocare al Vigna Pia.",
+  "segmenti": [
+   {
+    "da": 0.4,
+    "a": 8.9,
+    "t": "Vialle Marconi, qui nasce nel 1989 Carlo Luigi Coraggio e in inglese Coraggio si dice Brave,"
+   },
+   {
+    "da": 8.9,
+    "a": 15.7,
+    "t": "ecco Carl Brave, trasteverino per la precisione racconta, anche se sono nato a Vialle Marconi."
+   },
+   {
+    "da": 15.7,
+    "a": 23.0,
+    "t": "Da ragazzo il suo mondo è il Basket, gioca dagli 11 ai 22 anni anche nel Marconi e nel Vigna Pia,"
+   },
+   {
+    "da": 23.0,
+    "a": 30.2,
+    "t": "fino alla terza serie nazionale. Poi, molla tutto per la musica, studi al Sai Institute di Milano e"
+   },
+   {
+    "da": 30.2,
+    "a": 38.4,
+    "t": "diventa anche produttore. In 2016, con Franco 126, nasce il progetto d'uppolaroid. Il primo concerto è"
+   },
+   {
+    "da": 38.4,
+    "a": 45.4,
+    "t": "nel sottoscala di un locale e arrivano quattro cento ragazzi. In 2018 il suo primo album da solista"
+   },
+   {
+    "da": 45.4,
+    "a": 51.5,
+    "t": "notti brave diventa disco di platino. Voi, la avete visto giocare al Vigna Pia."
+   }
+  ],
+  "fine_voce_s": 51.5,
+  "inizio_voce_s": 0.4
+ },
+ "coda_s": 2.7,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    34.5,
+    44.5,
+    22.200000762939453
+   ],
+   [
+    34.70000076293945,
+    40.79999923706055,
+    25.200000762939453
+   ],
+   [
+    4.0,
+    14.5,
+    8.699999809265137
+   ],
+   [
+    17.5,
+    6.5,
+    5.699999809265137
+   ],
+   [
+    4.0,
+    23.799999237060547,
+    7.800000190734863
+   ],
+   [
+    6.599999904632568,
+    25.799999237060547,
+    9.199999809265137
+   ],
+   [
+    6.599999904632568,
+    25.899999618530273,
+    8.399999618530273
+   ],
+   [
+    6.699999809265137,
+    26.200000762939453,
+    6.800000190734863
+   ],
+   [
+    5.5,
+    18.899999618530273,
+    14.600000381469727
+   ],
+   [
+    5.699999809265137,
+    19.100000381469727,
+    10.0
+   ],
+   [
+    3.9000000953674316,
+    13.699999809265137,
+    10.0
+   ],
+   [
+    6.5,
+    15.600000381469727,
+    9.300000190734863
+   ],
+   [
+    6.5,
+    18.700000762939453,
+    11.300000190734863
+   ],
+   [
+    6.099999904632568,
+    20.100000381469727,
+    17.200000762939453
+   ],
+   [
+    6.0,
+    20.0,
+    10.0
+   ],
+   [
+    14.300000190734863,
+    23.899999618530273,
+    8.600000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («Vialle Marconi, qui nasce nel 1989 Carlo Luigi Coraggio e in inglese Coraggio si…»): va detto «quartiere Marconi»"
+ },
+ "modello_voce": "base",
+ "id": "vip-marconi-carl-brave"
+}

@@ -1,0 +1,81 @@
+{
+ "id": "vip-torrino-davide-di-veroli",
+ "rubrica": "vip-del-quartiere",
+ "account": "torrino",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/torrino/vip-torrino-davide-di-veroli.mp4",
+ "titolo": "vip torrino davide di veroli",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il personaggio e il contrasto tra danza classica e spada sono molto interessanti",
+   "Manca un luogo preciso a Mostacciano (una via, un giardino, la palestra o la scuola)",
+   "Manca completamente la domanda finale per ingaggiare chi guarda"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un luogo preciso legato all'infanzia o agli allenamenti a Mostacciano (es. la via, la parrocchia o la sala dove ha iniziato)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale che inviti i residenti a commentare (es. 'Sapevate che un campione del mondo è cresciuto proprio qui a Mostacciano?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1070,
+   "token_out": 261,
+   "usd": 0.00178,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto per difetto grave: nei primi 2 secondi a voce e a testo non si capisce che il quartiere trattato sia il «quartiere Torrino» (si cita solo Mostacciano senza la dicitura prevista).",
+   "Togli 1 punto per difetto grave: quasi l'intero reel (da 0:04 a 0:38 e da 0:41 a 0:50) è composto da cartelli grafici di solo testo e icone senza mostrare i veri luoghi della storia o immagini del protagonista.",
+   "Togli mezzo punto per difetto lieve: chiusura a 0:55 senza alcuna domanda né invito a rispondere. Voto finale 5.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 la voce e la prima scritta citano Mostacciano invece di «quartiere Torrino»: inserire la dicitura corretta secondo le linee guida.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 00:04 a 00:38 e da 00:41 a 00:50 sostituire i cartelli di solo testo/icone con fotografie reali di Di Veroli, della palestra, delle gare o dei luoghi del quartiere.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:50 aggiungere la domanda finale detta e scritta rivolta alla community invece di chiudere bruscamente sul fatto.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "A 00:50 si dice «nel luglio 2026, a Hong Kong»: la data 2026 è nel futuro rispetto alla data attuale (probabile refuso per 2023 o 2024)."
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6209,
+   "token_out": 514,
+   "usd": 0.00658,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 8.1 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:57"
+}

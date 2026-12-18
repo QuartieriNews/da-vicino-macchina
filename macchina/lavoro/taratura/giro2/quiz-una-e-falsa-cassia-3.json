@@ -1,0 +1,60 @@
+{
+ "contenuto": {
+  "voto": 8.0,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Tutti e tre i fatti sono fortemente radicati nel quadrante (Grottarossa, Flaminia/Prima Porta, Saxa Rubra) e molto curiosi.",
+   "La mummia romana bambina con la bambola è un aneddoto potente e poco noto.",
+   "La bugia sulla tomba di Ovidio è ottima: storicamente creduta vera nel '600 per l'equivoco del cognome Nasone, e la spiegazione insegna la vera Tomba dei Nasoni."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere la pronuncia/trascrizione dei nomi latini nella spiegazione ('Nasonio Ambrogio', non 'Nazonno Ambrosio').",
+    "tipo": "voce",
+    "priorita": "bassa"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1122,
+   "token_out": 238,
+   "usd": 0.00173,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "-0,5 per immagine/tabella ferma oltre 8 secondi (da 39.2 s a 48.4 s, 9,2 secondi durante la spiegazione del verdetto).",
+   "Ottimo ritmo generale, aggancio chiaro nei primi 2 secondi e chiusura con call to action presente."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 39 s, mentre la voce spiega la tomba dei Nasoni, mostra a tutto schermo un'immagine o un dettaglio della tomba invece di lasciare la schermata riassuntiva ferma per oltre 9 secondi",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6071,
+   "token_out": 221,
+   "usd": 0.00538,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "fable": {
+  "c": 7.5,
+  "g": "Interessante",
+  "m": "Tenere; animare il finale",
+  "p": "La mummia di Grottarossa con la bambola d'avorio",
+  "r": 6.0,
+  "n": "Tabella finale ferma 10 s"
+ },
+ "id": "quiz-una-e-falsa-cassia-3",
+ "avvisi_codice": [
+  "immagine ferma 9.2 s da 39.2 s"
+ ]
+}

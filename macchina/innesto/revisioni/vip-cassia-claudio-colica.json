@@ -1,0 +1,77 @@
+{
+ "id": "vip-cassia-claudio-colica",
+ "rubrica": "vip-del-quartiere",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte5-di-5/cassia/vip-cassia-claudio-colica.mp4",
+ "titolo": "vip cassia claudio colica",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Il legame con la zona c'è (Ponte Milvio e la collaborazione con VignaClaraBlog), ma mancano luoghi fisici precisi della sua infanzia o vita quotidiana.",
+   "Manca completamente la domanda finale per ingaggiare il pubblico, richiesta dalla rubrica.",
+   "La seconda metà del testo si trasforma in una bio generica sui successi professionali, perdendo l'aderenza al quartiere."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungi una domanda finale per la community (es. 'Vi ricordate i loro primi articoli su VignaClaraBlog o li avete mai incrociati a Ponte Milvio?')",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Indica un luogo più specifico oltre al generico Ponte Milvio (ad esempio la scuola/liceo frequentata in zona o una via precisa)",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1107,
+   "token_out": 295,
+   "usd": 0.00194,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: tolto 1 punto perché nei primi 2 secondi non compare la dicitura obbligatoria «quartiere Cassia» (regola dei nomi).",
+   "Tolto 1 punto per abuso di cartelli e sfondi grafici di solo testo (da 18 a 22 s e da 33 a 48 s) al posto dei luoghi reali della storia.",
+   "Tolto mezzo punto per il cartello di testo/grafica fermo oltre 3 secondi sul tema dei follower e del film Netflix."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta e la prima frase inserendo «quartiere Cassia» anziché solo il riferimento generico a Ponte Milvio, come da regola dei nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Da 18 a 22 s e da 33 a 48 s sostituire i cartelloni a sfondo rosso/testo con fotografie reali dei luoghi del quartiere, foto d'archivio o set legati alla storia.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 49 s inserire a voce la domanda finale rivolta al pubblico («Ve lo ricordate a Ponte Milvio?») anziché lasciarla solo come cartellino scritto in sovrimpressione.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6025,
+   "token_out": 418,
+   "usd": 0.00609,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 10:20"
+}

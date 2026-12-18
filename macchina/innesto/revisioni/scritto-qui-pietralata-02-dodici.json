@@ -1,0 +1,59 @@
+{
+ "id": "scritto-qui-pietralata-02-dodici",
+ "rubrica": "scritto-qui",
+ "account": "pietralata",
+ "file": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B3/b/scritto-qui-pietralata-02-dodici-1080p.mp4",
+ "titolo": "scritto qui pietralata 02 dodici",
+ "contenuto": {
+  "voto": 6.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "La trama di 'Dodici' di Zerocalcare a Rebibbia è perfetta per la rubrica, ma è fin troppo celebre e riconoscibile subito.",
+   "Non c'è suspense: nominando subito Zerocalcare e Rebibbia si rovina subito il gioco di indovinare il libro alla fine.",
+   "Manca un luogo davvero specifico e tangibile del quartiere oltre alla citazione generica di Rebibbia."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Non svelare Zerocalcare all'inizio: mantieni il mistero descrivendo solo la via o l'angolo preciso di Rebibbia sotto attacco zombie, rivelando autore e titolo solo nell'ultima frase.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Indica un punto esatto e riconoscibile del quartiere citato nel fumetto (come via Mammagialla/via Tiburtina o il capolinea metro) invece di restare sul generico 'Rebibbia'.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 991,
+   "token_out": 321,
+   "usd": 0.00195,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 8.5,
+  "giudizio": "Molto interessante",
+  "motivi": [
+   "Partenza da 8.",
+   "Aggiunto mezzo punto (+0.5) per l'idea visiva dinamica dell'orologio/conto alla rovescia perfettamente integrata nella trama del libro.",
+   "Nessun difetto rilevato: aggancio immediato col quartiere, ritmo incalzante, rivelazione del libro e invito finale corretti."
+  ],
+  "modifiche": [],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 4418,
+   "token_out": 149,
+   "usd": 0.00387,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [],
+ "quando": "2026-11-23 12:26"
+}

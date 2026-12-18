@@ -1,0 +1,67 @@
+{
+ "id": "chi-era-torre-angela-3",
+ "rubrica": "chi-era",
+ "account": "torre-angela",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-06-torreangela/Chi era - Torre Angela 3 - Via di Tor Bella Monaca.mp4",
+ "titolo": "Torre Angela 3 - Via di Tor Bella Monaca",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Svela in modo sorprendente l'origine del nome del quartiere: non una suora ma una famiglia con quel cognome",
+   "Forte radicamento locale per tutta la zona di Tor Bella Monaca",
+   "La chiusura e la trascrizione finale sono confuse e manca una domanda di ingaggio stimolante"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Riscrivere e scandire chiaramente il finale indicando dove si trova oggi la torre (inglobata in una villa privata su via di Torrenova) e chiudere con una vera domanda",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere a video l'indicazione visiva della torre nascosta su via di Torrenova per dare una ricompensa pratica a chi ci passa davanti",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1041,
+   "token_out": 276,
+   "usd": 0.00182,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 7.5,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli mezzo punto per cartello di solo testo prolungato tra 30 s e 35 s (transizioni di testo sui fondini astratti).",
+   "Ottimo ritmo narrativo ed efficace spiegazione toponomastica della zona.",
+   "La grafica della targa e della mappa OSM è precisa e puntuale."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 31-35 s: evitare cartelli di solo testo/grafica astratta troppo lunghi inserendo una mappa storica, una pergamena o un dettaglio visivo d'epoca.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6523,
+   "token_out": 223,
+   "usd": 0.00573,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "coda",
+ "motivi": [],
+ "avvisi_codice": [
+  "coda di 3.5 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 10:11"
+}

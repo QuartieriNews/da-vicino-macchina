@@ -1,0 +1,47 @@
+{
+ "pezzi": [
+  {
+   "da": 0.0,
+   "a": 6.0,
+   "durata": 6.0
+  },
+  {
+   "da": 6.54,
+   "a": 13.7,
+   "durata": 7.16
+  },
+  {
+   "da": 14.28,
+   "a": 21.64,
+   "durata": 7.36
+  },
+  {
+   "da": 22.2,
+   "a": 29.34,
+   "durata": 7.14
+  }
+ ],
+ "controllo": [
+  {
+   "riga": 0,
+   "parole": 14,
+   "riconosciute": 12
+  },
+  {
+   "riga": 1,
+   "parole": 17,
+   "riconosciute": 15
+  },
+  {
+   "riga": 2,
+   "parole": 21,
+   "riconosciute": 19
+  },
+  {
+   "riga": 3,
+   "parole": 19,
+   "riconosciute": 17
+  }
+ ],
+ "sentito": "Questo weekend nel quartiere Cassia, due idee per sabato 12 e domenica 13 dicembre. Sabato alle 4, alla cooperativa Petroselli di Via in Verigo, gli abitanti del quartiere portano in scena Antigone. E al teatro Chuck, sulla Cassia, un giallo interattivo per i grandi e domenica alle 11 una fiaba per i bambini. Ci vai, salva i rile e segui Cassia da vicino. Orari e programmi possono cambiare, controlla prima di andare. Sottotitoli e revisione a cura di QTSS"
+}

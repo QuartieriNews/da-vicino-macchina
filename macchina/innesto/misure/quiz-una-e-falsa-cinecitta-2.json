@@ -1,0 +1,213 @@
+{
+ "durata_s": 51.77,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 4,
+ "voce": {
+  "testo": "3 cose su cine città. 1. Me la sono inventata. 1. Viale a Pio Claudio ricorda il censore che fece costruire la viapia e il primo acquidotto di Roma. 2. La torre del fiscale prende il nome daltesoriere del papa che la compro in 6.3. 3. Viale spartaco ricorda un gladiatore nato a capua. Qual è falsa? 4 secondi. 2. Vero. 3. Falso. Sparta coveniva dalla traccia, L'udierna Bulgaria. A capua era stato venduto a una scuola di gladiatori. Ci sei cascato? Scrivi 1, 2, 3. Quali ti sembrava falsa?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 2.3,
+    "t": "3 cose su cine città."
+   },
+   {
+    "da": 2.3,
+    "a": 3.3,
+    "t": "1."
+   },
+   {
+    "da": 3.3,
+    "a": 4.3,
+    "t": "Me la sono inventata."
+   },
+   {
+    "da": 4.3,
+    "a": 5.3,
+    "t": "1."
+   },
+   {
+    "da": 5.3,
+    "a": 12.3,
+    "t": "Viale a Pio Claudio ricorda il censore che fece costruire la viapia e il primo acquidotto di Roma."
+   },
+   {
+    "da": 12.3,
+    "a": 13.3,
+    "t": "2."
+   },
+   {
+    "da": 13.3,
+    "a": 19.3,
+    "t": "La torre del fiscale prende il nome daltesoriere del papa che la compro in 6.3."
+   },
+   {
+    "da": 19.3,
+    "a": 20.3,
+    "t": "3."
+   },
+   {
+    "da": 20.3,
+    "a": 24.3,
+    "t": "Viale spartaco ricorda un gladiatore nato a capua."
+   },
+   {
+    "da": 24.3,
+    "a": 26.3,
+    "t": "Qual è falsa?"
+   },
+   {
+    "da": 26.3,
+    "a": 27.3,
+    "t": "4 secondi."
+   },
+   {
+    "da": 27.3,
+    "a": 33.8,
+    "t": "2."
+   },
+   {
+    "da": 33.8,
+    "a": 34.8,
+    "t": "Vero."
+   },
+   {
+    "da": 34.8,
+    "a": 35.8,
+    "t": "3."
+   },
+   {
+    "da": 35.8,
+    "a": 36.8,
+    "t": "Falso."
+   },
+   {
+    "da": 36.8,
+    "a": 39.8,
+    "t": "Sparta coveniva dalla traccia, L'udierna Bulgaria."
+   },
+   {
+    "da": 39.8,
+    "a": 42.8,
+    "t": "A capua era stato venduto a una scuola di gladiatori."
+   },
+   {
+    "da": 42.8,
+    "a": 44.8,
+    "t": "Ci sei cascato?"
+   },
+   {
+    "da": 44.8,
+    "a": 46.8,
+    "t": "Scrivi 1, 2, 3."
+   },
+   {
+    "da": 46.8,
+    "a": 47.8,
+    "t": "Quali ti sembrava falsa?"
+   }
+  ],
+  "fine_voce_s": 47.8,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 4.0,
+ "tagli_al_minuto": 4.6,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    18.399999618530273,
+    17.0,
+    0.800000011920929
+   ],
+   [
+    18.399999618530273,
+    21.5,
+    0.800000011920929
+   ],
+   [
+    19.100000381469727,
+    32.099998474121094,
+    9.5
+   ],
+   [
+    19.299999237060547,
+    32.0,
+    9.399999618530273
+   ],
+   [
+    13.600000381469727,
+    29.700000762939453,
+    6.5
+   ],
+   [
+    13.600000381469727,
+    29.799999237060547,
+    6.5
+   ],
+   [
+    18.799999237060547,
+    28.299999237060547,
+    6.5
+   ],
+   [
+    18.799999237060547,
+    28.600000381469727,
+    6.5
+   ],
+   [
+    21.0,
+    30.100000381469727,
+    4.099999904632568
+   ],
+   [
+    21.0,
+    30.100000381469727,
+    2.5999999046325684
+   ],
+   [
+    17.799999237060547,
+    34.29999923706055,
+    0.699999988079071
+   ],
+   [
+    24.700000762939453,
+    37.70000076293945,
+    0.699999988079071
+   ],
+   [
+    24.700000762939453,
+    38.599998474121094,
+    0.699999988079071
+   ],
+   [
+    2.5999999046325684,
+    0.800000011920929,
+    0.699999988079071
+   ],
+   [
+    11.399999618530273,
+    14.0,
+    0.699999988079071
+   ],
+   [
+    12.399999618530273,
+    19.100000381469727,
+    8.899999618530273
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.5
+ },
+ "avvisi": [
+  "coda di 4.0 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "regola_nomi": {
+  "ok": false,
+  "perche": "la voce dice il nome senza «quartiere» all'inizio («3 cose su cine città. 1. Me la sono inventata. 1. Viale a Pio Claudio ricorda il…»): va detto «quartiere Cinecittà»"
+ },
+ "modello_voce": "base",
+ "id": "quiz-una-e-falsa-cinecitta-2"
+}

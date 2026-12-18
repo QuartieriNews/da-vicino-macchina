@@ -1,0 +1,146 @@
+{
+ "durata_s": 29.44,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -15.2,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Questo weekend nel quartiere Prati e di intorni, due idee per sabato 12 e dominica 13 dicembre. Dominica sera al Fonclei a Di Pia crescensio ballate rock dal vivo per una serata di solidarietà. Sabato e dominica, alteatro manzoni, le ultime reppiche dell'illusione connugale, con rosita cellentano e attiglio fontana. Salva i ril e segui Prati da vicino. Ora, i programi possono cambiare. Controlla prima di andare.",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 7.0,
+    "t": "Questo weekend nel quartiere Prati e di intorni, due idee per sabato 12 e dominica 13 dicembre."
+   },
+   {
+    "da": 7.0,
+    "a": 13.0,
+    "t": "Dominica sera al Fonclei a Di Pia crescensio ballate rock dal vivo per una serata di solidarietà."
+   },
+   {
+    "da": 13.0,
+    "a": 19.6,
+    "t": "Sabato e dominica, alteatro manzoni, le ultime reppiche dell'illusione connugale, con rosita"
+   },
+   {
+    "da": 19.6,
+    "a": 22.0,
+    "t": "cellentano e attiglio fontana."
+   },
+   {
+    "da": 22.0,
+    "a": 25.0,
+    "t": "Salva i ril e segui Prati da vicino."
+   },
+   {
+    "da": 25.0,
+    "a": 27.0,
+    "t": "Ora, i programi possono cambiare."
+   },
+   {
+    "da": 27.0,
+    "a": 28.0,
+    "t": "Controlla prima di andare."
+   }
+  ],
+  "fine_voce_s": 28.0,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 1.4,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    9.300000190734863,
+    29.399999618530273,
+    13.199999809265137
+   ],
+   [
+    9.600000381469727,
+    37.0,
+    14.899999618530273
+   ],
+   [
+    9.899999618530273,
+    37.5,
+    15.800000190734863
+   ],
+   [
+    9.899999618530273,
+    36.70000076293945,
+    16.600000381469727
+   ],
+   [
+    15.5,
+    19.299999237060547,
+    9.600000381469727
+   ],
+   [
+    15.899999618530273,
+    20.799999237060547,
+    15.399999618530273
+   ],
+   [
+    16.299999237060547,
+    21.100000381469727,
+    15.800000190734863
+   ],
+   [
+    17.399999618530273,
+    0.6000000238418579,
+    9.699999809265137
+   ],
+   [
+    22.600000381469727,
+    25.899999618530273,
+    16.200000762939453
+   ],
+   [
+    23.0,
+    26.0,
+    16.600000381469727
+   ],
+   [
+    23.299999237060547,
+    25.899999618530273,
+    17.100000381469727
+   ],
+   [
+    24.100000381469727,
+    25.899999618530273,
+    17.0
+   ],
+   [
+    4.400000095367432,
+    21.399999618530273,
+    11.5
+   ],
+   [
+    4.599999904632568,
+    23.799999237060547,
+    11.300000190734863
+   ],
+   [
+    4.699999809265137,
+    24.0,
+    11.600000381469727
+   ],
+   [
+    4.800000190734863,
+    24.100000381469727,
+    11.100000381469727
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": true,
+  "perche": "la voce dice «quartiere» davanti al nome"
+ },
+ "modello_voce": "base",
+ "id": "il-weekend-prati-2026-12-12-reel"
+}

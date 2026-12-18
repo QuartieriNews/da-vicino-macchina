@@ -1,0 +1,82 @@
+{
+ "id": "quiz-quizzone-cassia-4",
+ "rubrica": "il-quizzone",
+ "account": "cassia",
+ "file": "/home/claude/macchina/innesto/estratti/quiz-tutti-i-reel-puntata4/quiz-quizzone-cassia-4.mp4",
+ "titolo": "quiz quizzone cassia 4",
+ "contenuto": {
+  "voto": 7.0,
+  "giudizio": "Interessante",
+  "motivi": [
+   "La visione di Ignazio di Loyola a La Storta è un fatto storico identitario e visibile grazie alla cappella della Visione",
+   "Le opzioni errate (Francesco d'Assisi, Filippo Neri) sono anacronistiche o poco credibili rispetto all'anno 1537",
+   "La domanda di raddoppio finale sui Gesuiti è un po' troppo di cultura generale scolastica"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Rendere le opzioni del quiz più plausibili per chi ascolta le date (es. Carlo Borromeo o Camillo de Lellis al posto di Francesco d'Assisi)",
+    "tipo": "voce",
+    "priorita": "bassa"
+   },
+   {
+    "cosa": "Nel raddoppio, legare la domanda a un dettaglio visibile oggi nella cappella o sul territorio anziché chiedere genericamente l'ordine dei Gesuiti",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1193,
+   "token_out": 296,
+   "usd": 0.002,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 6,
+  "giudizio": "Interessante",
+  "motivi": [
+   "Partenza da 8. Togli 1 punto: all'inizio la voce e la scritta dicono solo «Cassia» invece della forma obbligatoria «quartiere Cassia».",
+   "Togli 1 punto: la prima domanda arriva solo a 15-16 s (oltre il limite di 12 s), con sigla e ruota troppo prolungate.",
+   "Formato grafico vintage coerente ed efficace, ma la schermata della domanda (15-37 s) lascia metà inferiore completamente nera e vuota."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 correggere la prima scritta in «quartiere Cassia» e registrare di nuovo l'apertura vocale dicendo «Quartiere Cassia» anziché solo «Cassia».",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Tra 00:02 e 00:15 accorciare la sigla del quiz e la sequenza della ruota per far comparire la domanda e le opzioni entro 12 secondi dall'inizio.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:15 riempire o distribuire meglio lo spazio verticale: la scheda della domanda è concentrata in alto lasciando un ampio vuoto nero sotto.",
+    "tipo": "gratuita",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6433,
+   "token_out": 411,
+   "usd": 0.00637,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [
+  "la voce dice il nome senza «quartiere» all'inizio («Cassia 1537, una domanda per chi passa dalla storta. E ecco a voi il cuiziole di…»): va detto «quartiere Cassia»"
+ ],
+ "esito": "modifica",
+ "motivi": [
+  "reel 6 sotto 6,5",
+  "la voce dice il nome senza «quartiere» all'inizio («Cassia 1537, una domanda per chi passa dalla storta. E ecco a voi il cuiziole di…»): va detto «quartiere Cassia»"
+ ],
+ "avvisi_codice": [
+  "coda di 4.7 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:26"
+}

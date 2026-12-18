@@ -1,0 +1,136 @@
+{
+ "durata_s": 53.9,
+ "larghezza": 540,
+ "altezza": 960,
+ "audio": true,
+ "loudness_lufs": -14.0,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 3,
+ "voce": {
+  "testo": "tre cose su prima valle due sono vere una è una bugia uno negli anni 20 la via di prima valle si chiamava via del pidocchio rossellini girò roma città aperta tra le case popolari di via borromeo 3 il parco del pineto con la pineta sacchetti è il secondo parco più grande di roma qual è falsa 4 secondi 1 vero 2 falso lì rossellini girò Europa 51 nel 1951 alcune con parsi erano abitanti veri del quartiere 3 vero l'avevi capito scrivi nei commenti il numero che avevi scelto",
+  "segmenti": [
+   {
+    "da": 0.0,
+    "a": 9.3,
+    "t": "tre cose su prima valle due sono vere una è una bugia uno negli anni 20 la via di prima"
+   },
+   {
+    "da": 9.3,
+    "a": 17.5,
+    "t": "valle si chiamava via del pidocchio rossellini girò roma città aperta tra le case popolari"
+   },
+   {
+    "da": 17.5,
+    "a": 25.5,
+    "t": "di via borromeo 3 il parco del pineto con la pineta sacchetti è il secondo parco più grande"
+   },
+   {
+    "da": 25.5,
+    "a": 41.9,
+    "t": "di roma qual è falsa 4 secondi 1 vero 2 falso lì rossellini girò Europa 51 nel 1951"
+   },
+   {
+    "da": 41.9,
+    "a": 49.6,
+    "t": "alcune con parsi erano abitanti veri del quartiere 3 vero l'avevi capito scrivi nei"
+   },
+   {
+    "da": 49.6,
+    "a": 51.4,
+    "t": "commenti il numero che avevi scelto"
+   }
+  ],
+  "fine_voce_s": 51.4,
+  "inizio_voce_s": 0.0
+ },
+ "coda_s": 2.5,
+ "correzioni_codice": [
+  "coda accorciata da 4.1 s a 2.5 s",
+  "volume portato a -14.0 LUFS, picco -1.5 dBTP (prima -14.16 LUFS, picco 0.17)"
+ ],
+ "avvisi": [],
+ "dettaglio_fasce": [
+  [
+   15.399999618530273,
+   14.800000190734863,
+   0.8999999761581421
+  ],
+  [
+   15.399999618530273,
+   18.299999237060547,
+   0.8999999761581421
+  ],
+  [
+   21.799999237060547,
+   37.0,
+   6.199999809265137
+  ],
+  [
+   22.100000381469727,
+   37.29999923706055,
+   6.199999809265137
+  ],
+  [
+   15.5,
+   28.600000381469727,
+   6.699999809265137
+  ],
+  [
+   15.600000381469727,
+   28.700000762939453,
+   6.699999809265137
+  ],
+  [
+   16.299999237060547,
+   30.299999237060547,
+   6.400000095367432
+  ],
+  [
+   16.799999237060547,
+   30.700000762939453,
+   6.400000095367432
+  ],
+  [
+   16.799999237060547,
+   28.299999237060547,
+   0.8999999761581421
+  ],
+  [
+   16.799999237060547,
+   28.299999237060547,
+   2.799999952316284
+  ],
+  [
+   15.800000190734863,
+   28.299999237060547,
+   0.8999999761581421
+  ],
+  [
+   21.399999618530273,
+   32.900001525878906,
+   0.8999999761581421
+  ],
+  [
+   21.399999618530273,
+   32.900001525878906,
+   0.8999999761581421
+  ],
+  [
+   21.700000762939453,
+   36.400001525878906,
+   0.8999999761581421
+  ],
+  [
+   9.0,
+   0.5,
+   0.8999999761581421
+  ],
+  [
+   9.100000381469727,
+   11.800000190734863,
+   0.8999999761581421
+  ]
+ ],
+ "terzo_basso_vuoto_quota": 0.62
+}

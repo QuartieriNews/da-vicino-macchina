@@ -1,0 +1,116 @@
+{
+ "id": "chi-era-aurelio-1",
+ "rubrica": "chi-era",
+ "account": "aurelio",
+ "file": "/home/claude/macchina/innesto/estratti/chi-era-13-aurelio/Chi era - Aurelio 1 - Via Gregorio VII.mp4",
+ "titolo": "Aurelio 1 - Via Gregorio VII",
+ "contenuto": {
+  "voto": 5.0,
+  "giudizio": "Banale",
+  "motivi": [
+   "È una sintesi biografica da libro di scuola (Canossa, lotta per le investiture) senza alcuna sorpresa.",
+   "Non c'è un legame reale con il quartiere Aurelio oltre all'intitolazione della via.",
+   "Manca completamente la domanda finale che coinvolga chi abita o passa nella zona."
+  ],
+  "modifiche": [
+   {
+    "cosa": "Aggiungere un aneddoto meno noto legato alla via stessa o alla decisione urbanistica di intitolarla proprio qui vicino a San Pietro, invece del classico riassunto scolastico.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale rivolta a chi vive il quartiere (es. chiedere un dettaglio visivo della via o abitudini dei residenti).",
+    "tipo": "voce",
+    "priorita": "alta"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 1045,
+   "token_out": 271,
+   "usd": 0.0018,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "reel": {
+  "voto": 5.5,
+  "giudizio": "Medio",
+  "motivi": [
+   "Partenza da 8: -1 grave perché nei primi 2 secondi non compare né si cita «quartiere Aurelio» come da regola dei nomi, -1 grave perché manca del tutto la mappa OpenStreetMap con la via in oro.",
+   "-0.5 lieve per la chiusura a 57 s senza una domanda/invito a rispondere (dice solo «Ora lo sai...»).",
+   "Totale: 8 - 1 - 1 - 0.5 = 5.5."
+  ],
+  "modifiche": [
+   {
+    "cosa": "A 00:00 inserire la dicitura «quartiere Aurelio» nella prima scritta e farla pronunciare all'inizio della voce secondo la regola dei nomi.",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:02 inserire la mappa OpenStreetMap con Via Gregorio VII evidenziata in oro sotto la targa stradale.",
+    "tipo": "gratuita",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "A 00:57 sostituire la frase di chiusura con una domanda sul luogo sia detta che scritta, invitando a rispondere.",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 6807,
+   "token_out": 367,
+   "usd": 0.00648,
+   "modello": "gemini-3.8-flash"
+  }
+ },
+ "blocchi": [],
+ "esito": "modifica",
+ "motivi": [
+  "contenuto 5.0 sotto 6,5",
+  "reel 5.5 sotto 6,5"
+ ],
+ "avvisi_codice": [
+  "coda di 4.3 s dopo l'ultima frase: tagliarla a 2,5 s"
+ ],
+ "quando": "2026-11-23 09:49",
+ "contenuto_v1": {
+  "voto": 4.5,
+  "giudizio": "Banale",
+  "motivi": [
+   "È una sintesi biografica e storica da sussidiario, priva di un vero legame locale a parte il nome della via",
+   "Le date storiche sono del tutto sballate (parla di 1773 anziché 1073)",
+   "Manca completamente la domanda finale legata al luogo per coinvolgere gli abitanti"
+  ],
+  "modifiche": [
+   {
+    "cosa": "Correggere le date storiche madornali (Gregorio VII fu papa tra il 1073 e il 1085, Canossa è del 1077)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Aggiungere un dettaglio specifico sul quartiere (perché la via è intitolata a lui qui, come e quando è nata l'arteria vicino a San Pietro)",
+    "tipo": "voce",
+    "priorita": "alta"
+   },
+   {
+    "cosa": "Inserire una domanda finale sul quartiere rivolta a chi ci vive o ci passa",
+    "tipo": "voce",
+    "priorita": "media"
+   }
+  ],
+  "fatti_dubbi": [
+   "Date storiche errate di sette secoli: diventa papa nel 1073 (non 1773), Canossa è del 1077 (non 1777), l'assedio di Roma e la morte sono nel 1084 e 1085 (non 1884 e 1885)"
+  ],
+  "fatti_senza_fonte": [],
+  "_uso": {
+   "token_in": 948,
+   "token_out": 417,
+   "usd": 0.00227,
+   "modello": "gemini-3.8-flash"
+  }
+ }
+}

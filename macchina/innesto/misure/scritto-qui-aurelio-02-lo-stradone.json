@@ -1,0 +1,166 @@
+{
+ "durata_s": 43.1,
+ "larghezza": 1080,
+ "altezza": 1920,
+ "audio": true,
+ "loudness_lufs": -14.1,
+ "picco_dbfs": -1.4,
+ "fermi_oltre_8s": [],
+ "tagli": 0,
+ "voce": {
+  "testo": "Valle Aurelia, lungo lo stradone c'è un bar, il porcacci. Ogni giorno ci si sede un uomo in pensione e guarda. Le scale mobili della metro ferme da mesi. Ma il quartiere ha una storia lunga, da queste colline d'argilla per secoli sono usciti mattoni di Roma. Dele fornaci resta una ciminiera. E' una leggenda. Nel 1908, Lening sarebbe passato da qui, a Valle dell'Inferno. Sarà vero? Questa storia è in un libro, lo stradone, di Francesco Pecoraro. E tu, a Valle Aurelia, da quali bar guardi il quartiere?",
+  "segmenti": [
+   {
+    "da": 0.3,
+    "a": 5.3,
+    "t": "Valle Aurelia, lungo lo stradone c'è un bar, il porcacci."
+   },
+   {
+    "da": 5.3,
+    "a": 9.3,
+    "t": "Ogni giorno ci si sede un uomo in pensione e guarda."
+   },
+   {
+    "da": 9.3,
+    "a": 12.3,
+    "t": "Le scale mobili della metro ferme da mesi."
+   },
+   {
+    "da": 12.3,
+    "a": 18.5,
+    "t": "Ma il quartiere ha una storia lunga, da queste colline d'argilla per secoli sono usciti"
+   },
+   {
+    "da": 18.5,
+    "a": 19.5,
+    "t": "mattoni di Roma."
+   },
+   {
+    "da": 19.5,
+    "a": 22.5,
+    "t": "Dele fornaci resta una ciminiera."
+   },
+   {
+    "da": 22.5,
+    "a": 24.5,
+    "t": "E' una leggenda."
+   },
+   {
+    "da": 24.5,
+    "a": 30.5,
+    "t": "Nel 1908, Lening sarebbe passato da qui, a Valle dell'Inferno."
+   },
+   {
+    "da": 30.5,
+    "a": 32.5,
+    "t": "Sarà vero?"
+   },
+   {
+    "da": 32.5,
+    "a": 37.5,
+    "t": "Questa storia è in un libro, lo stradone, di Francesco Pecoraro."
+   },
+   {
+    "da": 37.5,
+    "a": 42.5,
+    "t": "E tu, a Valle Aurelia, da quali bar guardi il quartiere?"
+   }
+  ],
+  "fine_voce_s": 42.5,
+  "inizio_voce_s": 0.3
+ },
+ "coda_s": 0.6,
+ "tagli_al_minuto": 0.0,
+ "schermo": {
+  "dettaglio_fasce": [
+   [
+    20.700000762939453,
+    35.400001525878906,
+    14.800000190734863
+   ],
+   [
+    10.5,
+    40.29999923706055,
+    14.0
+   ],
+   [
+    20.899999618530273,
+    23.200000762939453,
+    18.899999618530273
+   ],
+   [
+    19.799999237060547,
+    19.5,
+    16.0
+   ],
+   [
+    7.599999904632568,
+    30.399999618530273,
+    15.0
+   ],
+   [
+    3.9000000953674316,
+    27.0,
+    17.799999237060547
+   ],
+   [
+    3.9000000953674316,
+    17.5,
+    16.799999237060547
+   ],
+   [
+    5.699999809265137,
+    21.399999618530273,
+    19.399999618530273
+   ],
+   [
+    5.699999809265137,
+    17.100000381469727,
+    20.600000381469727
+   ],
+   [
+    10.899999618530273,
+    21.299999237060547,
+    4.400000095367432
+   ],
+   [
+    10.899999618530273,
+    19.100000381469727,
+    4.900000095367432
+   ],
+   [
+    11.600000381469727,
+    24.799999237060547,
+    18.399999618530273
+   ],
+   [
+    5.800000190734863,
+    35.599998474121094,
+    22.299999237060547
+   ],
+   [
+    5.900000095367432,
+    33.20000076293945,
+    22.100000381469727
+   ],
+   [
+    17.100000381469727,
+    29.600000381469727,
+    13.199999809265137
+   ],
+   [
+    17.100000381469727,
+    29.600000381469727,
+    13.199999809265137
+   ]
+  ],
+  "terzo_basso_vuoto_quota": 0.0
+ },
+ "avvisi": [],
+ "regola_nomi": {
+  "ok": null,
+  "perche": "il nome del quartiere non è detto nei primi 10 secondi: controlla il revisore del reel"
+ },
+ "modello_voce": "base",
+ "id": "scritto-qui-aurelio-02-lo-stradone"
+}
