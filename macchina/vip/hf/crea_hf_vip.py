@@ -545,8 +545,8 @@ if nc_t is not None:
                  f'\ntl.to("#nc", {{ opacity: 0, y: -30, duration: 0.4 }}, {r(nc_t + 3.4)});'
                  f'\ntl.to("#tg", {{ opacity: 0, duration: 0.2 }}, {r(nc_t)}); tl.to("#tg", {{ opacity: 1, duration: 0.3 }}, {r(nc_t + 3.6)});')
 if hook:
-    hy = min(1080, max(320, hook.get("y", 760)))
-    sopra_body += (f'<p class="ctr" id="hk" style="top:{hy}px;padding:22px 26px;border-radius:24px;background:#0B0B0BD0;box-shadow:inset 0 0 0 4px {CREAM};'
+    # in basso, al posto dei sottotitoli (muti per 2,8 s): così non copre il testo della prima scena
+    sopra_body += (f'<p class="ctr" id="hk" style="top:auto;bottom:{1920 - 1236}px;padding:22px 26px;border-radius:24px;background:#0B0B0BD0;box-shadow:inset 0 0 0 4px {CREAM};'
                    f'font:800 52px/1.2 Inter;color:{CREAM}">{esc(hook["text"])}</p>')
     sopra_js += ('\ntl.fromTo("#hk", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.25);'
                  '\ntl.to("#hk", { opacity: 0, duration: 0.35 }, 2.8);')
