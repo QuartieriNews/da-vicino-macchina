@@ -44,23 +44,25 @@ def main():
     albero = set(subprocess.run(["git", "-C", MAG, "ls-tree", "-r", "--name-only", "HEAD", "immagini"],
                                 capture_output=True, text=True).stdout.split())  # anche i file fuori dal checkout sparso
     righe, esito = [], {}
+    rifai = {x for a in sys.argv if a.startswith("--rifai=") for x in a.split("=", 1)[1].split(",")}  # foto da riscaricare
+    via = set()
     wm.login()
     for slug in args:
         acc = slug.split("-")[1]
         quartiere = acc.title()
         rif = set(re.findall(r'"([A-Za-z][\w-]*:\d+)"', json.dumps(S[slug]["beats"])))  # pic, pics delle scene doppie…
         for k in sorted(rif):
-            if not k or (f"immagini:{k}" in N and f"immagini/{N[f'immagini:{k}']}" in albero):
+            if not k or (k not in rifai and f"immagini:{k}" in N and f"immagini/{N[f'immagini:{k}']}" in albero):
                 continue
             pool, n = k.rsplit(":", 1)
-            lst = P.get(pool) or P.get(pool.lower())
-            if not lst or int(n) >= len(lst):
+            lst = P.get(pool) or P.get(pool.lower()) or []
+            it = next((x for x in lst if x.get("id") == int(n)), None)  # il numero è l'«id» della foto, non la posizione
+            if not it:
                 esito[k] = "non trovata in pics.json"
                 continue
-            it = lst[int(n)]
             nome = N.get(f"immagini:{k}") or f"vip-{re.sub(r'[^a-z0-9]+', '-', pool.lower()).strip('-')}-{int(n):02d}.jpg"
             dest = f"{MAG}/immagini/{nome}"
-            if not os.path.exists(dest):
+            if k in rifai or not os.path.exists(dest):
                 orig = pulisci(it.get("orig")) or pulisci(it.get("thumb"))
                 # sempre una miniatura standard più stretta del file: l'originale fa scattare il blocco di 600 s
                 url = wm.miniatura(orig, it.get("w") or 4000, 1920)
@@ -77,6 +79,9 @@ def main():
                     im.thumbnail((2400, 2400))
                 im.save(dest, quality=90)
             N[f"immagini:{k}"] = nome
+            if k in rifai and nome in gia:
+                via.add(nome)
+                gia.discard(nome)
             if nome not in gia:
                 autore = re.sub(r"(Unknown author)+", "autore sconosciuto", it.get("artist") or "").strip() or "autore sconosciuto"
                 sogg = (it.get("desc") or it.get("title", "").replace("File:", "").rsplit(".", 1)[0])[:120]
@@ -84,6 +89,12 @@ def main():
                               "autore": autore, "licenza": it.get("license") or ""})
                 gia.add(nome)
             esito[k] = nome
+    if via:
+        tenute = [r for r in csv.DictReader(open(cat_f, encoding="utf-8")) if r["file"] not in via]
+        with open(cat_f, "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=["file", "quartiere", "soggetto", "fonte", "autore", "licenza"])
+            w.writeheader()
+            w.writerows(tenute)
     if righe:
         with open(cat_f, "a", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=["file", "quartiere", "soggetto", "fonte", "autore", "licenza"])
