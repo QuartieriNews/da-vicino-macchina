@@ -59,7 +59,7 @@ Le tre carte: 1. «In piazza Cavour il primo teatro Adriano era di legno: bruci�
 | 6. Coda | 14:14-14:17 | `in_coda.py` ok, ma **la didascalia restava vuota** (vedi correzioni). Pagina-coda versione 41. Poi, controllando i temi, ho visto che **Perché…? Prati 3 del 30/12 parla del tram 19** e Prati 2 del 23/12 del tempio valdese: la carta del tram a due giorni di distanza va contro «stesso tema ad almeno 10 giorni». Coda rifatta dalle copie di sicurezza di `in_coda.py` con il giorno fisso **lun 11/1** (12 giorni dal 30/12; vicini liberi). Pagina-coda versione 42; le altre 182 voci identiche. Il 28/12 di Prati resta un buco per il prossimo giro (senza tram né valdesi). |
 | 6. Originale | 14:15-14:17 | Ricodificato come `pacco.py` (7,5 MB), `attesa/una-e-falsa-prati-5.mp4` e riga in `attesa/indice.json` nel ramo `uscite` (commit `6381247`, poi `2d70c14` per la data). Worktree sparso: serve `git add --sparse`. |
 | 7. Magazzino e spese | 14:18-14:22 | 2 immagini e 9 voci con le righe in `catalogo-quiz.csv` (commit `c7a6507`). Spese nel documento di progetto e in `lavoro/spesa.json`. |
-| 8. Esiti, diario, commit | 14:22-14:27 | |
+| 8. Esiti, diario, commit | 14:22-14:27 | Push rifiutato una volta (la regia aveva spinto `3acdc23` nel frattempo): rebase senza conflitti. |
 
 ### Correzioni al codice (e perché)
 
@@ -78,6 +78,10 @@ Le tre carte: 1. «In piazza Cavour il primo teatro Adriano era di legno: bruci�
 8. **`in_coda.py`** scrive «Copre lun 11/1» ma non tiene conto dei temi; e se lo si rilancia per spostare un contenuto, bisogna ripartire dalle sue copie (`lavoro/*-prima-officina.json`), altrimenti la casella vecchia resta occupata. Funziona, ma andrebbe scritto.
 9. **`attesa/indice.json`** nel ramo `uscite` ha ancora le 19 righe dei contenuti che la regia ha messo nel pacco alle 12:55 (OFFICINA §2.1 dice di toglierle). Non le ho toccate: è lavoro della regia, e un giro dell'officina non deve cambiare le voci degli altri.
 10. **Registro nel repository non allineato alla pagina-coda:** 8 righe sono ancora «da confermare» anche se Riccardo le ha decise a novembre (decisioni già «lette»). Non toccate.
+
+### Controllo dei testi a schermo (arrivato durante il giro)
+
+Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` della regia: `codice/zona_sicura.py` e OFFICINA §2.9 («fuori zona» blocca i quiz). L'ho passato sul reel già in coda: nessuna frase vietata, ma **«fuori zona» in 10 fotogrammi su 24**. Non sono testi da leggere messi male: sono le **carte sul tavolo in basso** di Una è falsa (il «?» sul dorso, letto da tesseract come «ele», alto 318 px, e i timbri VERO/FALSO), cioè il «terzo basso pieno» voluto dal formato corretto il 2/12. Così com'è, **ogni Una è falsa fatta con `crea_hf_falsa.py` non passa il nuovo controllo**. Non ho cambiato il formato approvato in un giro di prova: il reel resta in coda con un avviso visibile nella scheda (pagina-coda versione 43), e la scelta va alla regia: o il controllo ignora le carte del tavolo (fascia sotto i 1248 px senza testo da leggere), o le carte del tavolo perdono i timbri e il «?». Risultato completo in `officina/specs/una-e-falsa-prati-5-zona.json`.
 
 ### Per il turno di notte a 12 giri
 

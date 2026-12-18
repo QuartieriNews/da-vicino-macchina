@@ -34,7 +34,8 @@
   "origine": "officina: giorni vuoti del Piano",
   "nota": "Una è falsa nuova dall'officina (giro di prova del 18/12): teatro Adriano di legno, tram da piazza della Libertà, metro A a Ottaviano. Bugia: la 2. Messa all'11/1 e non al 28/12 perché Perché…? Prati 3 (30/12) parla del tram 19 e Prati 2 (23/12) del tempio valdese: stesso tema a meno di 10 giorni.",
   "lancio": "Copre lun 11/1",
-  "lancio_ord": 20270111
+  "lancio_ord": 20270111,
+  "avviso": "Controllo dei testi a schermo (zona_sicura.py, arrivato durante il giro): «fuori zona» in 10 fotogrammi su 24. Sono le carte sul tavolo in basso, parte del formato di Una è falsa: il punto interrogativo sul dorso e i timbri VERO/FALSO, che ripetono quello che la tabella in alto dice già dentro la zona sicura. Nessuna frase vietata. Da decidere in regia se il formato va cambiato."
  },
  {
   "id": "chi-era-prati-9",

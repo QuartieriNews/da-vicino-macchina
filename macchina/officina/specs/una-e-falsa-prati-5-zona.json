@@ -1,0 +1,76 @@
+{
+ "video": "una-e-falsa-prati-5.mp4",
+ "esito": "fuori zona",
+ "fotogrammi": 24,
+ "fuori_zona": 10,
+ "fuori_zona_testo": 10,
+ "frasi_vietate": [],
+ "esempi": [
+  {
+   "t": 1.1,
+   "trovato": [
+    {
+     "fascia": "sotto 1248 px",
+     "parole": "ele",
+     "n": 1,
+     "alte_px": 318
+    }
+   ]
+  },
+  {
+   "t": 3.2,
+   "trovato": [
+    {
+     "fascia": "sotto 1248 px",
+     "parole": "ele",
+     "n": 1,
+     "alte_px": 318
+    }
+   ]
+  },
+  {
+   "t": 9.5,
+   "trovato": [
+    {
+     "fascia": "sotto 1248 px",
+     "parole": "ele",
+     "n": 1,
+     "alte_px": 318
+    }
+   ]
+  },
+  {
+   "t": 28.6,
+   "trovato": [
+    {
+     "fascia": "sotto 1248 px",
+     "parole": "ERO",
+     "n": 1,
+     "alte_px": 52
+    }
+   ]
+  },
+  {
+   "t": 30.8,
+   "trovato": [
+    {
+     "fascia": "sotto 1248 px",
+     "parole": "ERO",
+     "n": 1,
+     "alte_px": 52
+    }
+   ]
+  },
+  {
+   "t": 35.0,
+   "trovato": [
+    {
+     "fascia": "sotto 1248 px",
+     "parole": "VERO",
+     "n": 1,
+     "alte_px": 56
+    }
+   ]
+  }
+ ]
+}
