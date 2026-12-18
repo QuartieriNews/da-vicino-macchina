@@ -1,0 +1,209 @@
+{
+ "slug": "prati_9",
+ "account": "Prati",
+ "color": "#B04E37",
+ "mun": "I",
+ "street": {
+  "kind": "Piazza",
+  "name": "Adriana"
+ },
+ "narration": "Nel quartiere Prati c'è una piazza che porta il nome di un imperatore, e della sua tomba. È piazza Adriana. Ma chi era? Adriano fu imperatore di Roma e morì nel 138. Proprio qui accanto si fece costruire la tomba: iniziata nel 135, la finì Antonino Pio un anno dopo la sua morte. Oggi la chiamiamo Castel Sant'Angelo. In cima, secondo gli studiosi, c'era Adriano su una quadriga, come il dio del sole: il suo nome di famiglia, Elio, suonava come Helios. Poi, nel 537, i Goti assediarono Roma. Racconta lo storico Procopio che i difensori spezzarono le statue del mausoleo e ne tirarono i pezzi addosso agli assalitori. E anche il nome del quartiere viene da lì: i prati di Castello. E tu, lo sapevi che le statue di Adriano finirono addosso ai Goti?",
+ "music": "/home/claude/davicino/music/antica_3.mp3",
+ "fonti": "Adriano (76-138) e il suo mausoleo, iniziato nel 135 e finito nel 139 da Antonino Pio, oggi Castel Sant'Angelo; quadriga in cima (ricostruzione degli studiosi); Elio come Helios; statue lanciate contro i Goti nel 537 secondo Procopio; nome dei Prati di Castello: Turismo Roma, «Mausoleo di Adriano (Castel Sant'Angelo)» e «Rione XXII Prati»; ArcheoRoma, «Castel Sant'Angelo». Scheda «Soggetti da vicino» prati--chi-era--piazza-adriana (verifica: confermato).",
+ "question_cue": "@Ma chi era?",
+ "subs_from": "@È piazza Adriana",
+ "opening": {
+  "file": "File:Castel Sant'Angelo at dusk, Rome, Italy.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.35,
+  "zone": "Quartiere Prati",
+  "text": [
+   "Una piazza",
+   "e la tomba di un imperatore"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@che porta il nome",
+   "file": "File:2024-10-12 Rome, Piazza Adriana.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Piazza Adriana, oggi",
+    "cue": "@e della sua tomba"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È piazza Adriana",
+   "file": "/home/claude/davicino/data/maps/prati_9.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@Adriano fu imperatore",
+   "file": "File:Bust Hadrian Musei Capitolini MC817.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "namecard": {
+    "title": "Adriano",
+    "sub": "imperatore, 76-138",
+    "cue": "@imperatore di Roma"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Proprio qui accanto",
+   "file": "File:Behind Castel Sant'Angelo - Mausoleo di Adriano - panoramio.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "La sua tomba, accanto alla piazza",
+    "cue": "@si fece costruire"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@la finì Antonino Pio",
+   "file": "File:Antoninus Pius Palatino Inv1219.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "namecard": {
+    "title": "Antonino Pio",
+    "sub": "la finisce nel 139",
+    "cue": "@Antonino Pio un"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Oggi la chiamiamo",
+   "file": "File:Castel Sant'Angelo in Rome (9).jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Castel Sant'Angelo",
+    "cue": "@Castel Sant'Angelo"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@In cima, secondo",
+   "file": "File:Reconstruction of the Mausoleum of Hadrian (above) and a View of the Castel S. Angelo (below) MET DP800341.jpg",
+   "zoom": [
+    1.75,
+    1.85
+   ],
+   "from": [
+    0.64,
+    0.2
+   ],
+   "to": [
+    0.64,
+    0.18
+   ],
+   "chip": {
+    "text": "Il mausoleo com'era, secondo Jan Goeree (1700 circa)",
+    "cue": "@su una quadriga"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@il suo nome di famiglia",
+   "file": "File:Bust Hadrian Musei Capitolini MC817.jpg",
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "from": [
+    0.5,
+    0.3
+   ],
+   "to": [
+    0.5,
+    0.3
+   ],
+   "chip": {
+    "text": "Elio, come Helios: il sole",
+    "cue": "@suonava come"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Poi, nel 537",
+   "big": "537",
+   "small": [
+    "i Goti",
+    "assediano Roma"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "print",
+   "cue": "@assediarono Roma",
+   "file": "File:Tancredi Scarpelli - Byzantine General Belisarius defending Rome in 537-538.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "L'assedio dei Goti, in una tavola di Tancredi Scarpelli",
+    "cue": "@i difensori"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@spezzarono le statue",
+   "file": "File:Castel Sant'Angelo e il ponte antistante, 1549 - Archivio Accademia delle Scienze Torino, Millon 48 14 107.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "La tomba diventata castello, in una stampa del 1549",
+    "cue": "@addosso agli"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@E anche il nome",
+   "file": "File:Prati di Castello 1100960-1.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "I prati di Castello, oggi il quartiere Prati",
+    "cue": "@i prati di Castello"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo sapevi",
+  "question": [
+   "Sapevi che le statue di Adriano",
+   "finirono addosso ai Goti?"
+  ],
+  "q_cue": "@E tu, lo sapevi",
+  "file": "/home/claude/davicino/data/maps/prati_9.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

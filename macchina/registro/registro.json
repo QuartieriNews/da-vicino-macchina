@@ -4421,6 +4421,52 @@
   ],
   "titolo": "Prati 8 - Piazza dei Tribunali"
  },
+ "chi-era-prati-9": {
+  "account": "prati",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-9/chi-era-prati-9.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-prati-9",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "prati--chi-era--piazza-adriana",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-18T11:03:55+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-18T11:03:55+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-18T11:03:55+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-18: pronto per la coda",
+    "quando": "2026-12-18T11:07:23+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-18T11:07:23+00:00"
+   }
+  ],
+  "titolo": "Prati 9 - Piazza Adriana"
+ },
  "chi-era-primavalle-1": {
   "account": "primavalle",
   "file": {

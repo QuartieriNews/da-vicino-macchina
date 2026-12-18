@@ -17,7 +17,7 @@ sys_argv = sys.argv; sys.argv = ["pacco"]
 PK = {}; exec(src[:src.index("def reel(")], PK)
 sys.argv = sys_argv
 
-OGGI = "2026-12-16"
+OGGI = time.strftime("%Y-%m-%d")  # 18/12: data del giro, non più fissa
 REV = json.load(open("lavoro/rivedi16.json"))
 NOMI_RUB = {"il-quizzone": "Il Quizzone", "una-e-falsa": "Una è falsa", "chi-era": "Chi era?",
             "vip-del-quartiere": "I VIP del quartiere", "scritto-qui": "Scritto qui", "dipinto-qui": "Dipinto qui"}
@@ -56,7 +56,7 @@ def main():
     R = reg.Registro(); L = json.load(open("coda/lancio.json")); C = json.load(open("coda/coda.json"))
 
     # il Parco archeologico è approvato e nel pacco il 10/1: esce dalla coda
-    C = [x for x in C if x["id"] != "dipinto-qui-centocelle-parco-archeologico"]
+    # 18/12: tolta la riga che toglieva dalla coda il Parco archeologico (valeva solo per il 16/12: non si toccano le altre voci)
 
     def rub(g):
         if g is None: return None
@@ -112,7 +112,7 @@ def main():
             motivi_c = rv["contenuto"].get("motivi", []); motivi_r = rv["reel"].get("motivi", [])
             sugg = [m["cosa"] for x in (rv["contenuto"], rv["reel"]) for m in x.get("modifiche", [])]
             R.cambia(i, "da valutare", "16/12: verificato il fatto segnalato dal revisore, era giusto")
-        R.cambia(i, "materiali", "16/12: pronto per la coda"); R.cambia(i, "da confermare", "in coda (officina)")
+        R.cambia(i, "materiali", f"{OGGI}: pronto per la coda"); R.cambia(i, "da confermare", "in coda (officina)")
         srcv = PK["sorgente_reel"](i)
         dur = anteprima(srcv, i)
         try:
@@ -129,7 +129,7 @@ def main():
               "correzioni_codice": ["volume portato a -14 LUFS, picco sotto -1,5 dBTP"], "didascalia": cap,
               "didascalia_nota": "" if cap else "La didascalia arriva con i materiali del post.",
               "carosello": None, "stato": "da_confermare", "versione": ((vecchio or {}).get("versione") or 1) + (1 if vecchio else 0),
-              "inserito": time.strftime("%Y-%m-%d %H:%M"), "origine": "officina: giorni vuoti del Piano",
+              "inserito": time.strftime("%Y-%m-%d %H:%M"), "origine": "officina: giorni vuoti del Piano", "nota": nota,
               "lancio": f"Copre {g['giorno']}",
               "lancio_ord": int(iso(g["giorno"]).strftime("%Y%m%d"))}
         nuovi.append(it)
