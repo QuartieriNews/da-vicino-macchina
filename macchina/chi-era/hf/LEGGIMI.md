@@ -1,0 +1,7 @@
+# Chi era? su HyperFrames (dal 18/12)
+
+- `produci_chiera.py <material/<slug>.json> <lavoro> --id chi-era-<pagina>-<n>`: materiali dal magazzino (`dal_magazzino.py`), progetto HyperFrames (`crea_hf_chiera.py`), `hyperframes check` (zero errori), render, −14 LUFS, `foglio.jpg`, `zona_sicura.py`. Circa 7 minuti, nessuna spesa.
+- Tempi e audio restano quelli del vecchio motore (`scripts/reel.py`, importato da `/home/claude/davicino/scripts`): agganci, durata delle scene, domanda finale, mix di voce, musica ed effetti. Cambia solo l'immagine.
+- Solo il formato 3 (le puntate dell'officina) e le scene `photo`, `plaque`, `print`, `date`: per le altre (voce d'epoca, moneta, mappa disegnata) si usa ancora `reel.py render`.
+- Grafica: etichetta «Chi era? · <Pagina> da vicino» da 296 px su fondo scuro; cartellino del nome in alto al posto dell'etichetta; cartellini a 960 px e crediti sopra i sottotitoli; sottotitoli di due righe da 30 caratteri, parola detta in oro, fino a 1236 px; targa larga 840 px da 372 px; stampe non oltre 1,08 di ingrandimento; domanda finale su una fascia scura; cartello finale senza la riga dell'IA, con fonti e crediti delle immagini.
+- `dal_magazzino.py` ritrova foto (registro `data/img/credits.json` → `immagini/catalogo-chi-era.csv`), mappa della targa, musica e voce (`voci/catalogo-chi-era.csv`), e ricalcola i tempi delle parole con faster-whisper se mancano. Con i tempi ricalcolati una scena può durare poco meno di 1,5 s: il controllo del vecchio motore qui accetta 1,2 s (`CHIERA_MIN_SCENA`).
