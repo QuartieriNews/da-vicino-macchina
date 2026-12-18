@@ -26,7 +26,7 @@ def crediti():
     import glob
     righe = [r for f in sorted(glob.glob(f"{MAG}/immagini/catalogo-*.csv")) for r in csv.DictReader(open(f, encoding="utf-8"))]
     for r in righe:
-        autore = re.sub(r"(Unknown author)+|(Autore sconosciuto)+", "autore sconosciuto", (r.get("autore") or "").strip()) or "autore sconosciuto"
+        autore = re.sub(r"(Unknown author)+|(Autore sconosciuto)+", "autore sconosciuto", re.sub(r"^(Foto|Photo|Photograph)\s+", "", (r.get("autore") or "").strip())) or "autore sconosciuto"
         lic = (r.get("licenza") or "").strip()
         out[r["file"]] = f"Foto {autore}" + (f" · {lic}" if lic else "")
     return out
