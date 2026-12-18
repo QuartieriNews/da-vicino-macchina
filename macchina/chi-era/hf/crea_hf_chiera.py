@@ -22,6 +22,7 @@ import sys
 from PIL import Image
 
 ROOT = "/home/claude/davicino"
+os.environ.setdefault("CHIERA_MIN_SCENA", "1.2")      # con i tempi ricalcolati una scena può durare un soffio meno di 1,5 s
 sys.path.insert(0, f"{ROOT}/scripts")
 import reel as R  # noqa: E402
 

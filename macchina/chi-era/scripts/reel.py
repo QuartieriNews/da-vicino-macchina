@@ -1274,7 +1274,7 @@ class Reel:
         for a, b in zip(seq, seq[1:]):
             a.t1 = b.t0
             a0 = getattr(a, "t0", 0.0)
-            if b.t0 < a0 + 1.5:
+            if b.t0 < a0 + float(os.environ.get("CHIERA_MIN_SCENA", 1.5)):   # HyperFrames (hf/) usa 1,2: tempi ricalcolati con whisper
                 raise SystemExit(f"{m['slug']}: scene in ordine sbagliato o troppo brevi ({type(a).__name__} {a0:.2f} -> {type(b).__name__} {b.t0:.2f})")
         self.t_voice_end = self.words[-1]["end"]
         self.t_end = self.t_voice_end + (TAIL3 if self.f3 else TAIL) + XF
