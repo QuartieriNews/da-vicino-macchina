@@ -1,10 +1,11 @@
 # Stato «da vicino»
 
-Aggiornato ven 18/12 alle 10:28. File generato da `strumenti/stato.py`: non si corregge a mano. Le righe complete sono in `calendario.csv`, le regole in `regole.json`.
+Aggiornato ven 18/12 alle 10:36. File generato da `strumenti/stato.py`: non si corregge a mano. Le righe complete sono in `calendario.csv`, le regole in `regole.json`.
 
 ## Avvisi
 
-- Dal 18/12 alle 10:26 il turno di programmazione ha il testo nuovo: dieci giorni avanti, al massimo 12 post per giro, esito segnato anche nel database della pagina-coda (collezione «programmazioni»). Il primo giro con il testo nuovo è il 18/12 alle 13:47. Il turno «Aggiorna calendario» non legge ancora quel database: finché non lo legge, il Calendario da vicino può mostrare «nel pacco» post già programmati.
+- Dal 18/12 il turno di programmazione guarda dieci giorni avanti (al massimo 12 post per giro) e segna ciò che programma anche nel database della pagina-coda (collezione «programmazioni»); dalle 10:34 il turno «Aggiorna calendario» legge quel database. Il primo giro con il testo nuovo è il 18/12 alle 13:47.
+- Il «Buongiorno della regia» legge ancora solo programmazioni.json del repository: può segnare «non programmato» post che il turno ha programmato ma non è riuscito a scrivere lì.
 - Questi avvisi si tolgono da regole.json quando non sono più veri.
 
 ## Anticipo, pagina per pagina
