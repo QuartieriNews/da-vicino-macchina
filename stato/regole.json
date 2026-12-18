@@ -1,132 +1,148 @@
 {
-  "_cosa_e": "Le regole del calendario «da vicino». Le legge strumenti/stato.py. Per cambiare una regola si cambia qui, non nel codice.",
-  "pagine": [
-    {
-      "id": "prati",
-      "nome": "Prati",
-      "ora": "18:30",
-      "ora_schedina": "15:00",
-      "ora_seconda_uscita": "13:00"
-    },
-    {
-      "id": "ostia",
-      "nome": "Ostia",
-      "ora": "18:35",
-      "ora_schedina": "15:05",
-      "ora_seconda_uscita": "13:05"
-    },
-    {
-      "id": "monteverde",
-      "nome": "Monteverde",
-      "ora": "18:40",
-      "ora_schedina": "15:10",
-      "ora_seconda_uscita": "13:10"
-    },
-    {
-      "id": "garbatella",
-      "nome": "Garbatella",
-      "ora": "18:45",
-      "ora_schedina": "15:15",
-      "ora_seconda_uscita": "13:15"
-    },
-    {
-      "id": "centocelle",
-      "nome": "Centocelle",
-      "ora": "18:50",
-      "ora_schedina": "15:20",
-      "ora_seconda_uscita": "13:20"
-    },
-    {
-      "id": "montesacro",
-      "nome": "Montesacro",
-      "ora": "18:55",
-      "ora_schedina": "15:25",
-      "ora_seconda_uscita": "13:25"
-    }
-  ],
-  "obiettivi": {
-    "caricamento_giorni": 7,
-    "scorta_giorni": 28,
-    "_nota": "Decisi da Riccardo il 17/12: post programmati con almeno una settimana di anticipo, contenuti approvati con un mese di anticipo. Non valgono per le rubriche che aspettano i dati del giorno (calcio)."
+ "_cosa_e": "Le regole del calendario «da vicino». Le legge strumenti/stato.py. Per cambiare una regola si cambia qui, non nel codice.",
+ "pagine": [
+  {
+   "id": "prati",
+   "nome": "Prati",
+   "ora": "18:30",
+   "ora_schedina": "15:00",
+   "ora_seconda_uscita": "13:00"
   },
-  "settimana_tipo": {
-    "da": "2026-12-14",
-    "lun": [
-      "Una è falsa",
-      "Il Quizzone"
-    ],
-    "mar": [
-      "La schedina del quartiere"
-    ],
-    "mer": [
-      "Chi era?"
-    ],
-    "gio": [
-      "Il weekend"
-    ],
-    "ven": [
-      "Tutti al campo"
-    ],
-    "sab": [
-      "I VIP del quartiere"
-    ],
-    "dom": [
-      "Dipinto qui",
-      "Scritto qui"
-    ],
-    "_nota": "Regia, sezione 6 (decisa il 4/12). Dove ci sono due rubriche si alternano a settimane."
+  {
+   "id": "ostia",
+   "nome": "Ostia",
+   "ora": "18:35",
+   "ora_schedina": "15:05",
+   "ora_seconda_uscita": "13:05"
   },
-  "calcio": {
-    "rubriche": [
-      "La schedina del quartiere",
-      "Tutti al campo"
-    ],
-    "senza_calcio": [
-      "2026-12-22",
-      "2026-12-25",
-      "2026-12-29",
-      "2027-01-01",
-      "2027-01-05"
-    ],
-    "_nota_pausa": "Pausa invernale LND: si riparte con Tutti al campo venerdì 8/1 e La schedina martedì 12/1. Nei giorni senza calcio esce una rubrica di scorta.",
-    "doppia_uscita_dal": "2027-01-08",
-    "riserva": {
-      "mar": [
-        "Il Quizzone",
-        "Una è falsa"
-      ],
-      "ven": [
-        "Chi era?"
-      ]
-    },
-    "_nota_doppia": "Decisa da Riccardo il 17/12: nei giorni del calcio esce anche una rubrica di scorta, programmata in anticipo, e resta anche quando il calcio arriva in tempo. Rubrica e orario della riserva sono una proposta di Claude: il venerdì Chi era? all'ora di pranzo (Tutti al campo resta la sera), il martedì l'altro quiz all'ora solita (La schedina resta alle 15), perché il mercoledì è già di Chi era?."
+  {
+   "id": "monteverde",
+   "nome": "Monteverde",
+   "ora": "18:40",
+   "ora_schedina": "15:10",
+   "ora_seconda_uscita": "13:10"
   },
-  "non_in_produzione": {
-    "Il weekend": "nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+  {
+   "id": "garbatella",
+   "nome": "Garbatella",
+   "ora": "18:45",
+   "ora_schedina": "15:15",
+   "ora_seconda_uscita": "13:15"
   },
-  "uscite_extra": [
-    {
-      "data": "2026-12-18",
-      "slot": "calcio",
-      "rubrica": "La schedina del quartiere",
-      "ora": "ora_schedina",
-      "stato": "in_produzione",
-      "nota": "unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
-    }
-  ],
-  "note_giorno": {
-    "2026-12-15": "La schedina spostata a venerdì 18/12: quel giorno non è uscito niente"
+  {
+   "id": "centocelle",
+   "nome": "Centocelle",
+   "ora": "18:50",
+   "ora_schedina": "15:20",
+   "ora_seconda_uscita": "13:20"
   },
-  "avvisi": [
-    "Dal 18/12 il turno di programmazione guarda dieci giorni avanti (al massimo 12 post per giro) e segna ciò che programma anche nel database della pagina-coda (collezione «programmazioni»); dalle 10:34 il turno «Aggiorna calendario» legge quel database. Il primo giro con il testo nuovo è il 18/12 alle 13:47.",
-    "Il «Buongiorno della regia» legge ancora solo programmazioni.json del repository: può segnare «non programmato» post che il turno ha programmato ma non è riuscito a scrivere lì.",
-    "Questi avvisi si tolgono da regole.json quando non sono più veri."
-  ],
-  "_avvisi": "Righe mostrate in cima a STATO.md: cose vere adesso che le fonti non sanno dire. Vanno tolte quando non servono più.",
-  "officina": {
-    "reel_per_giro": 1,
-    "giri": "uno all'ora nella notte (proposta: dall'1 alle 6)",
-    "stop_scarti_di_fila": 3,
-    "_nota": "Decise da Riccardo il 18/12: un reel alla volta, ognuno in una sessione nuova, con il controllo dei fotogrammi e dei due revisori prima di chiudere il giro; stop dopo 3 reel scartati di fila. Dettagli in macchina/officina/OFFICINA.md, «Regole del giro»."
+  {
+   "id": "montesacro",
+   "nome": "Montesacro",
+   "ora": "18:55",
+   "ora_schedina": "15:25",
+   "ora_seconda_uscita": "13:25"
   }
+ ],
+ "obiettivi": {
+  "caricamento_giorni": 7,
+  "scorta_giorni": 28,
+  "_nota": "Decisi da Riccardo il 17/12: post programmati con almeno una settimana di anticipo, contenuti approvati con un mese di anticipo. Non valgono per le rubriche che aspettano i dati del giorno (calcio)."
+ },
+ "settimana_tipo": {
+  "da": "2026-12-14",
+  "lun": [
+   "Una è falsa",
+   "Il Quizzone"
+  ],
+  "mar": [
+   "La schedina del quartiere"
+  ],
+  "mer": [
+   "Chi era?"
+  ],
+  "gio": [
+   "Il weekend"
+  ],
+  "ven": [
+   "Tutti al campo"
+  ],
+  "sab": [
+   "I VIP del quartiere"
+  ],
+  "dom": [
+   "Dipinto qui",
+   "Scritto qui"
+  ],
+  "_nota": "Regia, sezione 6 (decisa il 4/12). Dove ci sono due rubriche si alternano a settimane."
+ },
+ "calcio": {
+  "rubriche": [
+   "La schedina del quartiere",
+   "Tutti al campo"
+  ],
+  "senza_calcio": [
+   "2026-12-22",
+   "2026-12-25",
+   "2026-12-29",
+   "2027-01-01",
+   "2027-01-05"
+  ],
+  "_nota_pausa": "Pausa invernale LND: si riparte con Tutti al campo venerdì 8/1 e La schedina martedì 12/1. Nei giorni senza calcio esce una rubrica di scorta.",
+  "doppia_uscita_dal": "2027-01-08",
+  "riserva": {
+   "mar": [
+    "Il Quizzone",
+    "Una è falsa"
+   ],
+   "ven": [
+    "Chi era?"
+   ]
+  },
+  "_nota_doppia": "Decisa da Riccardo il 17/12: nei giorni del calcio esce anche una rubrica di scorta, programmata in anticipo, e resta anche quando il calcio arriva in tempo. Rubrica e orario della riserva sono una proposta di Claude: il venerdì Chi era? all'ora di pranzo (Tutti al campo resta la sera), il martedì l'altro quiz all'ora solita (La schedina resta alle 15), perché il mercoledì è già di Chi era?."
+ },
+ "non_in_produzione": {
+  "Il weekend": "nessuno lo produce: finché non c'è il suo turno, il giovedì esce una rubrica di scorta"
+ },
+ "uscite_extra": [
+  {
+   "data": "2026-12-18",
+   "slot": "calcio",
+   "rubrica": "La schedina del quartiere",
+   "ora": "ora_schedina",
+   "stato": "in_produzione",
+   "nota": "unica schedina prima della pausa (risultati dell'11-14/12): la prepara la chat del calcio il 17/12 pomeriggio, serve il sì di Riccardo"
+  }
+ ],
+ "note_giorno": {
+  "2026-12-15": "La schedina spostata a venerdì 18/12: quel giorno non è uscito niente",
+  "2026-12-25": "Niente calcio: esce la seconda puntata di Chi era? della settimana (due a settimana dal 18/12)",
+  "2027-01-01": "Niente calcio: esce la seconda puntata di Chi era? della settimana (due a settimana dal 18/12)"
+ },
+ "avvisi": [
+  "Dal 18/12 il turno di programmazione guarda dieci giorni avanti (al massimo 12 post per giro) e segna ciò che programma anche nel database della pagina-coda (collezione «programmazioni»); dalle 10:34 il turno «Aggiorna calendario» legge quel database. Il primo giro con il testo nuovo è il 18/12 alle 13:47.",
+  "Il «Buongiorno della regia» legge ancora solo programmazioni.json del repository: può segnare «non programmato» post che il turno ha programmato ma non è riuscito a scrivere lì.",
+  "Questi avvisi si tolgono da regole.json quando non sono più veri."
+ ],
+ "_avvisi": "Righe mostrate in cima a STATO.md: cose vere adesso che le fonti non sanno dire. Vanno tolte quando non servono più.",
+ "officina": {
+  "reel_per_giro": 1,
+  "giri": "uno all'ora nella notte (proposta: dall'1 alle 6)",
+  "stop_scarti_di_fila": 3,
+  "_nota": "Decise da Riccardo il 18/12: un reel alla volta, ognuno in una sessione nuova, con il controllo dei fotogrammi e dei due revisori prima di chiudere il giro; stop dopo 3 reel scartati di fila. Dettagli in macchina/officina/OFFICINA.md, «Regole del giro»."
+ },
+ "chi_era": {
+  "a_settimana": 2,
+  "giorni": {
+   "mer": "18:30-18:55 (rubrica del giorno)",
+   "ven": "13:00-13:25 nei giorni del calcio (dall'8/1), all'ora solita nei venerdì senza calcio"
+  },
+  "mesi_minimi": 7,
+  "quote_zone_secondarie": [
+   "1/4",
+   "1/3",
+   "1/2"
+  ],
+  "_nota": "Decisioni di Riccardo del 18/12: due Chi era? a settimana per pagina; storie per almeno 7 mesi per ogni pagina; zone secondarie (Borgo per Prati, Acilia per Ostia…) di norma 1 puntata su 4, mai due di fila; se non basta, la quota sale al minimo necessario (1 su 3, poi 1 su 2) e torna giù quando la ricerca aggiunge storie del centro. Il calcolo è in strumenti/quote_zone.py; il giorno del venerdì è una proposta di Claude (Riccardo ha deciso il numero, non il giorno)."
+ }
 }

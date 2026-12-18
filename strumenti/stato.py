@@ -373,6 +373,18 @@ def main():
                 soggetti[(acc, rub)] = (f"fino a {n}" if senza_zona else n) if not sec else \
                     f"{n} + {sec} nelle zone secondarie (al massimo 1 su 4)"
 
+    # Chi era?: storie del centro e delle zone secondarie, quota e mesi coperti (strumenti/quote_zone.py, regole del 18/12)
+    quote = {}
+    if x.soggetti:
+        import sys as _sys
+        _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import quote_zone
+        quote = quote_zone.calcola(x.soggetti, x.registro)
+        for acc, q in quote.items():
+            soggetti[(acc, "chi-era")] = (f"{q['centro']} centro + {q['secondarie']} secondarie · "
+                                          f"quota {q['quota']} · {q['mesi']} mesi a 2 a settimana")
+        json.dump(quote, open(os.path.join(x.out_dir, "chi-era-quote.json"), "w"), ensure_ascii=False, indent=1)
+
     # ── STATO.md ───────────────────────────────────────────────────────────────────────────────
     nomi = {p["id"]: p["nome"] for p in pagine}
     L = []
@@ -384,10 +396,15 @@ def main():
     w(quando + ". File generato da `strumenti/stato.py`: non si corregge a mano. "
       "Le righe complete sono in `calendario.csv`, le regole in `regole.json`.")
     w("")
-    if regole.get("avvisi"):
+    avvisi = list(regole.get("avvisi", []))
+    for acc, q in quote.items():
+        if q["mesi"] < quote_zone.MESI_MINIMI:
+            avvisi.append(f"Chi era? {acc}: storie per {q['mesi']} mesi anche con la quota massima ({q['quota']}): "
+                          f"serve un ripasso della ricerca sulle vie del centro.")
+    if avvisi:
         w("## Avvisi")
         w("")
-        for t in regole["avvisi"]:
+        for t in avvisi:
             w("- " + t)
         w("")
     w("## Anticipo, pagina per pagina")
