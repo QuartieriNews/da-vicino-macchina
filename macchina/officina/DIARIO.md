@@ -38,9 +38,9 @@ Un giro per voce, il più recente in fondo. Esiti in `esiti.json`.
 5. Foto da controllare: la tavola di Tancredi Scarpelli (circa 1929) è «pubblico dominio» su Commons, ma Scarpelli è morto nel 1957, quindi in Italia i diritti durano fino al 2027. Per dicembre le foto non libere sono ammesse (decisione del 4/12), con il credito, che c'è; per gennaio meglio sostituirla.
 6. Il revisore del contenuto chiede di dare più spazio ai «prati di Castello»: è nel campo suggerimenti della coda.
 
-## 18/12/2026, 13:45-14:27 · giro di prova dei quiz (sessione nuova, turno programmato, nessuno a guardare)
+## 18/12/2026, 13:45-14:21 · giro di prova dei quiz (sessione nuova, turno programmato, nessuno a guardare)
 
-**Esito: in coda.** Una è falsa · Prati 5 (`una-e-falsa-prati-5`), per lunedì 11/1 (casella «Una è falsa» del Piano). Bugia: la carta 2. Voti: contenuto 7,5 («Interessante»), reel 8 («Molto interessante»). Durata del giro: circa 42 minuti, di cui 10 di attesa imposta da Wikimedia. Spesa: circa 0,04 € (voce 0,03, revisori due volte 0,01), in `claude/spese-strumenti.md` e in `lavoro/spesa.json`.
+**Esito: in coda.** Una è falsa · Prati 5 (`una-e-falsa-prati-5`), per lunedì 11/1 (casella «Una è falsa» del Piano). Bugia: la carta 2. Voti: contenuto 7,5 («Interessante»), reel 8 («Molto interessante»). Durata del giro: circa 36 minuti, di cui 10 di attesa imposta da Wikimedia. Spesa: circa 0,04 € (voce 0,03, revisori due volte 0,01), in `claude/spese-strumenti.md` e in `lavoro/spesa.json`.
 
 Le tre carte: 1. «In piazza Cavour il primo teatro Adriano era di legno: bruciò dopo sette mesi» (vero, maggio 1895, dove oggi c'è la chiesa valdese); 2. «Da piazza della Libertà, a inizio Novecento, partiva un tram per Ostia» (falso: andava a Civita Castellana, 1906-1932, stazione liberty); 3. «Per diciannove anni la metro A finiva qui, a Ottaviano» (vero, 1980-1999). Fonti: Wikipedia in italiano, «Teatro Adriano», «Tranvia Roma-Civita Castellana», «Ottaviano (metropolitana di Roma)», lette con l'API e la firma del progetto.
 
@@ -58,8 +58,8 @@ Le tre carte: 1. «In piazza Cavour il primo teatro Adriano era di legno: bruci�
 | 6. Registro e revisori | 14:08-14:10 | `registra_nuovo.py` ok; `rivedi16.py`: 7,5 e 8, «coda». Il revisore del reel ha chiesto «Tre cose sul quartiere Prati» anche nella scritta d'apertura (regola dei nomi): scheda corretta e rimontata con `--solo-tempi` (stessa voce, gratis, 4 minuti), revisori ripassati: 7,5 e 8. |
 | 6. Coda | 14:14-14:17 | `in_coda.py` ok, ma **la didascalia restava vuota** (vedi correzioni). Pagina-coda versione 41. Poi, controllando i temi, ho visto che **Perché…? Prati 3 del 30/12 parla del tram 19** e Prati 2 del 23/12 del tempio valdese: la carta del tram a due giorni di distanza va contro «stesso tema ad almeno 10 giorni». Coda rifatta dalle copie di sicurezza di `in_coda.py` con il giorno fisso **lun 11/1** (12 giorni dal 30/12; vicini liberi). Pagina-coda versione 42; le altre 182 voci identiche. Il 28/12 di Prati resta un buco per il prossimo giro (senza tram né valdesi). |
 | 6. Originale | 14:15-14:17 | Ricodificato come `pacco.py` (7,5 MB), `attesa/una-e-falsa-prati-5.mp4` e riga in `attesa/indice.json` nel ramo `uscite` (commit `6381247`, poi `2d70c14` per la data). Worktree sparso: serve `git add --sparse`. |
-| 7. Magazzino e spese | 14:18-14:22 | 2 immagini e 9 voci con le righe in `catalogo-quiz.csv` (commit `c7a6507`). Spese nel documento di progetto e in `lavoro/spesa.json`. |
-| 8. Esiti, diario, commit | 14:22-14:27 | Push rifiutato una volta (la regia aveva spinto `3acdc23` nel frattempo): rebase senza conflitti. |
+| 7. Magazzino e spese | 14:15-14:17 | 2 immagini e 9 voci con le righe in `catalogo-quiz.csv` (commit `c7a6507`). Spese nel documento di progetto e in `lavoro/spesa.json`. |
+| 8. Esiti, diario, commit | 14:17-14:21 | Push rifiutato una volta (la regia aveva spinto `3acdc23` nel frattempo): rebase senza conflitti. |
 
 ### Correzioni al codice (e perché)
 
@@ -85,5 +85,5 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 
 ### Per il turno di notte a 12 giri
 
-- Il giro di un quiz, senza intoppi, è di circa 25 minuti; qui 42 per l'attesa di Wikimedia (10 min) e lo spostamento di giorno. Con 12 giri in una notte (uno l'ora) i tempi stanno larghi.
+- Il giro di un quiz, senza intoppi, è di circa 25 minuti; qui 36 per l'attesa di Wikimedia (10 min) e lo spostamento di giorno. Con 12 giri in una notte (uno l'ora) i tempi stanno larghi.
 - Rischi da tenere d'occhio con 12 giri: Wikimedia (un errore sulle miniature costa 10 minuti), le 100 richieste al giorno di Gemini TTS (12 letture vanno bene), i temi vicini nel Piano (punto 4), e la pagina-coda ripubblicata 12 volte (ogni giro rilegge la versione viva prima di pubblicare).
