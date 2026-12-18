@@ -142,7 +142,7 @@ def caption(slug):
                  + ("; Wikisource, Purgatorio XI" if slug == "marconi" else "") + "; Wikidata.",
                  "Mappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright",
                  "Immagini da Wikimedia Commons: " + e["credits_short"].replace("mappa © OpenStreetMap; ", "").replace("; mappa © OpenStreetMap", ""),
-                 "Voce, musica e video realizzati con l'IA da fonti aperte." + (" Video con licenza CC BY-SA 4.0." if by_sa else ""),
+                 ("Video con licenza CC BY-SA 4.0." if by_sa else ""),  # 18/12: niente riga «fatto con l'IA» (decisione del 26/11)
                  "", f"#ChiEra #{tag} #Roma #Municipio{e['mun']} #StoriadiRoma"]
         return "\n".join(lines)
     return caption_old(slug)
@@ -155,7 +155,7 @@ def caption_old(slug):
     lines = [TEASER[slug], "",
              "Fonti: Wikipedia (" + "; ".join(WIKI[slug]) + ")" + (", Wikisource (Purgatorio, canto XI)" if slug == "marconi" else "") + " e Wikidata.",
              "Immagini: " + e["credits_short"],
-             "Voce, musica e video realizzati con l'IA da fonti aperte." + (" Video con licenza CC BY-SA 4.0." if by_sa else ""),
+             ("Video con licenza CC BY-SA 4.0." if by_sa else ""),  # 18/12: niente riga «fatto con l'IA» (decisione del 26/11)
              "", f"#ChiEra #{tag} #Roma #Municipio{e['mun']} #StoriadiRoma"]
     return "\n".join(lines)
 

@@ -49,9 +49,11 @@ La sezione 2 qui sotto descrive il lavoro di una notte intera: con queste regole
    - **Didascalia** dal modello della rubrica (`didascalia.modello`), con fonti e crediti; nessuna riga che dica che il video è fatto con l'IA.
    - Poi come per Chi era?: `officina/registra_nuovo.py <id> <pagina> <il-quizzone|una-e-falsa> "<titolo>" <video> "<soggetto>" <didascalia.txt>`, `codice/rivedi16.py <id>`, `officina/in_coda.py`, originale in `uscite/attesa/`.
 7. **I VIP del quartiere, Dipinto qui, Scritto qui:** il codice di produzione non è ancora qui (`claude/vip-del-quartiere-codice.md`, il motore del pittore, `claude/scritto-qui-*.md`): l'officina non li produce.
-8. **Materiali nel magazzino:** voci, immagini e mappe nuove in `da-vicino-materiali` con la riga di catalogo (fonte, autore, licenza). Mai nel repository pubblico `QuartieriNews/QN`.
-9. **Spese:** ogni voce e ogni giro di revisori in `claude/spese-strumenti.md`, dentro il budget della macchina (30 € al mese, contatore in `lavoro/spesa.json`).
-10. **A Riccardo:** un messaggio solo se ci sono contenuti nuovi in coda (quanti e per quali giorni) o un blocco.
+8. **Musica (decisione di Riccardo del 18/12, 13:43: «preferibilmente ma non esclusivamente» musiche già presenti):** prima si cerca nei cataloghi del magazzino (`musica/catalogo-*.csv`) un brano che vada bene per il reel. Se nessuno racconta bene il personaggio o il tema (succede soprattutto nei VIP, dove la musica aiuta a descrivere la persona: epoca, mestiere, carattere), si genera un brano nuovo con ElevenLabs (eccezione già approvata nelle istruzioni del progetto; Lyria no, finché Riccardo non lo approva), lo si registra nelle spese e lo si carica subito nel magazzino con la riga di catalogo, così diventa riusabile. Nella nota per Riccardo si scrive se il brano è nuovo e perché.
+9. **Controllo dei testi a schermo (18/12), per ogni reel prima dei revisori:** `python3 codice/zona_sicura.py <video> --json <cartella>/zona.json`. «errore» (riga «fatto con l'IA», «Ogni martedì») = il reel non passa il cancello finché non è corretto. «fuori zona» = testo da leggere sotto i 1248 px o sotto i pulsanti: blocca i quiz (HyperFrames li tiene già dentro); per Chi era? e VIP, che oggi hanno i sottotitoli troppo in basso, è una nota per Riccardo finché il loro montaggio non è corretto.
+10. **Materiali nel magazzino:** voci, immagini e mappe nuove in `da-vicino-materiali` con la riga di catalogo (fonte, autore, licenza). Mai nel repository pubblico `QuartieriNews/QN`.
+11. **Spese:** ogni voce e ogni giro di revisori in `claude/spese-strumenti.md`, dentro il budget della macchina (30 € al mese, contatore in `lavoro/spesa.json`).
+12. **A Riccardo:** un messaggio solo se ci sono contenuti nuovi in coda (quanti e per quali giorni) o un blocco.
 
 ## 3. Limiti conosciuti
 

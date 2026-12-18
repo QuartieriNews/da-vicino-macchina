@@ -1208,8 +1208,8 @@ class EndCard:
         self.items = [Placed(name, "bebas", size, CREAM + (255,), 617, cx=OW / 2, shadow=True),
                       Placed("da vicino", "serif_i", 120, CREAM + (255,), 781, cx=OW / 2),
                       Placed("Due volte a settimana · Chi era?", "inter_sb", 40, CREAM + (255,), 981, cx=OW / 2),
-                      Placed("Fonti: " + m.get("sources_short", "Wikipedia, Wikidata, Wikimedia Commons"), "inter_m", 28, CREAM + (215,), 1098, cx=OW / 2),
-                      Placed("Voce e video realizzati con l'IA da fonti aperte", "inter_m", 28, CREAM + (215,), 1146, cx=OW / 2)]
+                      Placed("Fonti: " + m.get("sources_short", "Wikipedia, Wikidata, Wikimedia Commons"), "inter_m", 28, CREAM + (215,), 1098, cx=OW / 2)]
+        # 18/12: tolta la riga «Voce e video realizzati con l'IA da fonti aperte» (decisione di Riccardo del 26/11)
         f = font("inter_m", 25)
         words, lines, cur = m["image_credits"].split(), [], ""
         for w in words:
