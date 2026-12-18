@@ -400,15 +400,15 @@ for i, b in enumerate(beats):
         body = '<div class="full"><img src="assets/img/fondo.jpg" alt=""></div>'
         items = [{"pic": b["pic"], "name": b.get("caption")}] if k == "print" else b.get("pics", [])
         n_it = len(items)
-        wpx = min(b.get("w", 520) * 1.25, 640) if n_it == 1 else 360
+        wpx = min(b.get("w", 520), 520) if n_it == 1 else 360   # la stampa finisce sopra i 1000 px: credito e sottotitoli restano liberi
         for n, it in enumerate(items):
             p = PICS[str(it["pic"])]
             x = CX - wpx / 2 if n_it == 1 else CX - wpx - 20 + n * (wpx + 40)
             ang = b.get("angle", -2) if n_it == 1 else (-3 if n == 0 else 3)
-            body += (f'<figure id="pr{n}" style="position:absolute;left:{x:.0f}px;top:{380 if n_it == 1 else 470}px;width:{wpx:.0f}px;margin:0;padding:16px 16px 0;background:#F7F1E8;'
-                     f'box-shadow:0 24px 60px #0007;transform:rotate({ang}deg)"><img src="{p["src"]}" alt="" style="width:100%;height:{wpx * 1.18:.0f}px;object-fit:cover;display:block">'
+            body += (f'<figure id="pr{n}" style="position:absolute;left:{x:.0f}px;top:{350 if n_it == 1 else 470}px;width:{wpx:.0f}px;margin:0;padding:16px 16px 0;background:#F7F1E8;'
+                     f'box-shadow:0 24px 60px #0007;transform:rotate({ang}deg)"><img src="{p["src"]}" alt="" style="width:100%;height:{wpx * (1.05 if n_it == 1 else 1.18):.0f}px;object-fit:cover;display:block">'
                      f'<figcaption style="{fontcss("caveat")};font-size:44px;line-height:1.1;color:{INK};text-align:center;padding:10px 4px 14px">{esc(it.get("name") or "")}</figcaption></figure>'
-                     f'<p class="credit" style="top:{292 + 30 * n}px">{esc(p["credit"])}</p>')
+                     f'<p class="credit" style="bottom:{822 + 44 * n}px">{esc(p["credit"])}</p>')
             tt = 0.15 if n == 0 or it.get("cue") is None else rel(it.get("cue"))
             js += f'\ntl.fromTo("#pr{n}", {{ opacity: 0, y: 120, rotation: {ang * 3} }}, {{ opacity: 1, y: 0, rotation: {ang}, duration: 0.55, ease: "power3.out" }}, {r(tt)});'
     elif k == "map":
@@ -436,27 +436,37 @@ for i, b in enumerate(beats):
         mi = b["map_img"]
         Wm, Hm = mi["w"], mi["h"]
         xs, ys = [p[0] for p in mi["stops"]], [p[1] for p in mi["stops"]]
-        cw = min(max((max(xs) - min(xs)) * 1.6, (max(ys) - min(ys)) * 1.6 * 1080 / 1920, Wm * 0.25), Wm, Hm * 1080 / 1920)
-        kk = 1080 / cw
+        # le tappe stanno tra 430 e 1000 px in verticale e tra 200 e 860 in orizzontale: sopra i sottotitoli e il credito
+        serve = max((max(xs) - min(xs)) * 1080 / 620, (max(ys) - min(ys)) * 1080 / 540, Wm * 0.25)
         cx_, cy_ = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
-        cx_ = min(max(cx_, cw / 2), Wm - cw / 2)
-        ch = 1920 / kk
-        cy_ = min(max(cy_, ch / 2), Hm - ch / 2)
+        pannello = serve > min(Wm, Hm * 1080 / 1920)      # viaggio troppo lungo per la mappa a tutto schermo: mappa più piccola, su fondo
+        cw = serve if pannello else min(serve, Wm, Hm * 1080 / 1920)
+        kk = 1080 / cw
+        if not pannello:
+            cx_ = min(max(cx_, cw / 2), Wm - cw / 2)
+            cy_ = min(max(cy_, 715 / kk), Hm - 1205 / kk)
         sx = lambda x: 540 + (x - cx_) * kk
-        sy = lambda y: 900 + (y - cy_) * kk
+        sy = lambda y: 715 + (y - cy_) * kk
         paths = ""
         for n, pth in enumerate(mi["paths"]):
             pts = " ".join(f"{sx(x):.1f},{sy(y):.1f}" for x, y in pth)
             paths += f'<polyline id="pa{n}" points="{pts}" fill="none" stroke="{GOLD}" stroke-width="10" stroke-linecap="round" stroke-dasharray="4000" stroke-dashoffset="4000"/>'
-        body = (f'<div style="position:absolute;left:{540 - cx_ * kk:.0f}px;top:{900 - cy_ * kk:.0f}px;width:{Wm * kk:.0f}px;height:{Hm * kk:.0f}px">'
+        body = (('<div class="full"><img src="assets/img/fondo.jpg" alt=""></div>' if pannello else '') +
+                f'<div style="position:absolute;left:{540 - cx_ * kk:.0f}px;top:{715 - cy_ * kk:.0f}px;width:{Wm * kk:.0f}px;height:{Hm * kk:.0f}px'
+                + (';border-radius:18px;overflow:hidden;box-shadow:0 20px 60px #0008' if pannello else '') + '">'
                 f'<img src="{mi["file"]}" alt="" style="width:100%;height:100%;display:block"></div>'
                 f'<svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0">{paths}</svg>'
                 f'<p class="credit">Mappa: Natural Earth</p>')
         arr = [0.3] + [rel(s_.get("cue")) for s_ in b["stops"][1:]]
+        messi = []                                        # cartellini già messi: uno vicino all'altro va sotto il punto
         for n, (s_, (x, y)) in enumerate(zip(b["stops"], mi["stops"])):
-            X, Y = min(860, max(160, sx(x))), min(1180, max(330, sy(y)))
+            X, Y = min(860, max(200, sx(x))), min(1000, max(430, sy(y)))
+            ty_ = Y - 84
+            if any(abs(ty_ - t_) < 52 and abs(X - x_) < 380 for x_, t_ in messi):
+                ty_ = Y + 30
+            messi.append((X, ty_))
             body += (f'<i id="sd{n}" style="position:absolute;left:{X - 16:.0f}px;top:{Y - 16:.0f}px;width:32px;height:32px;border-radius:50%;background:{GOLD};border:5px solid {INK}"></i>'
-                     f'<p class="chip" id="sc{n}" style="top:{Y - 84:.0f}px;left:{X:.0f}px;font-size:30px">{esc(s_["label"])}</p>')
+                     f'<p class="chip" id="sc{n}" style="top:{ty_:.0f}px;left:{X:.0f}px;font-size:30px">{esc(s_["label"])}</p>')
             js += (f'\ntl.fromTo("#sd{n}", {{ scale: 0 }}, {{ scale: 1, duration: 0.3, ease: "back.out(2)" }}, {r(arr[n])});'
                    f'\ntl.fromTo("#sc{n}", {{ opacity: 0, y: 16 }}, {{ opacity: 1, y: 0, duration: 0.3 }}, {r(arr[n] + 0.1)});')
             sfx("pop", t0 + arr[n], -10)
