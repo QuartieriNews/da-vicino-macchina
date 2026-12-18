@@ -40,14 +40,17 @@ def main():
     P = json.load(open(pics_f))
     cat_f = f"{MAG}/immagini/catalogo-vip.csv"
     gia = {r["file"] for r in csv.DictReader(open(cat_f, encoding="utf-8"))}
+    import subprocess
+    albero = set(subprocess.run(["git", "-C", MAG, "ls-tree", "-r", "--name-only", "HEAD", "immagini"],
+                                capture_output=True, text=True).stdout.split())  # anche i file fuori dal checkout sparso
     righe, esito = [], {}
     wm.login()
     for slug in args:
         acc = slug.split("-")[1]
         quartiere = acc.title()
-        for b in S[slug]["beats"]:
-            k = str(b.get("pic") or "")
-            if not k or f"immagini:{k}" in N:
+        rif = set(re.findall(r'"([A-Za-z][\w-]*:\d+)"', json.dumps(S[slug]["beats"])))  # pic, pics delle scene doppie…
+        for k in sorted(rif):
+            if not k or (f"immagini:{k}" in N and f"immagini/{N[f'immagini:{k}']}" in albero):
                 continue
             pool, n = k.rsplit(":", 1)
             lst = P.get(pool) or P.get(pool.lower())
@@ -55,7 +58,7 @@ def main():
                 esito[k] = "non trovata in pics.json"
                 continue
             it = lst[int(n)]
-            nome = f"vip-{re.sub(r'[^a-z0-9]+', '-', pool.lower()).strip('-')}-{int(n):02d}.jpg"
+            nome = N.get(f"immagini:{k}") or f"vip-{re.sub(r'[^a-z0-9]+', '-', pool.lower()).strip('-')}-{int(n):02d}.jpg"
             dest = f"{MAG}/immagini/{nome}"
             if not os.path.exists(dest):
                 orig = pulisci(it.get("orig")) or pulisci(it.get("thumb"))
