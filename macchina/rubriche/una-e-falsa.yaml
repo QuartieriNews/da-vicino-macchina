@@ -21,7 +21,7 @@ reel:
     - {momento: verdetti, da_s: 30, a_s: 45, cosa: "timbri vero, vero, falso e la correzione della bugia"}
     - {momento: uscita, da_s: 45, a_s: 50, cosa: "«Ci sei cascato?» e invito a dire il numero nei commenti"}
   stile: "carte di carta con il numero, timbri vero e falso, colore dell'account"
-  codice: "da portare nel repository: claude/quiz-del-quartiere-codice.md e claude/quiz-del-quartiere-codice-serie.md"
+  codice: "macchina/quiz/ (produci.py, crea_hf.py per Il Quizzone e crea_hf_falsa.py per Una è falsa), portato il 18/12"
 
 soggetti:
   materia: illimitata

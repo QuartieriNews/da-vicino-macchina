@@ -1,0 +1,90 @@
+{
+ "tipo": "quizzone",
+ "id": "quizzone-cinecitta-1",
+ "pagina": "Cinecittà",
+ "q": "Cinecittà",
+ "apertura_sopra": "Quartiere",
+ "year": 1959,
+ "color": "#23434F",
+ "puntata": "Puntata 1 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/scritto-qui-cinecitta-cinecitta-entrance-of-the-cinecitta-studios-in-rome-ita.jpg",
+  "credit": "Foto Supercazzola · pubblico dominio",
+  "pos": "50% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Cinema",
+  "Com'era",
+  "Strade",
+  "Sport",
+  "Parole",
+  "Prezzi",
+  "Primati",
+  "TV"
+ ],
+ "theme": 0,
+ "label": "1959 · Teatro 5 di Cinecittà",
+ "question": "Fellini fa ricostruire una strada di Roma dentro Cinecittà. Quale?",
+ "options": [
+  "Via del Corso",
+  "Via Veneto",
+  "Via Condotti"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-cinecitta-via-veneto-set-1959.jpg",
+  "credit": "Foto Archivio Cicconi, 1959 · pubblico dominio",
+  "pos": "50% 50%"
+ },
+ "reveal_cap": "Per <em>«La dolce vita»</em>, nel Teatro 5",
+ "chip": "Nel 1961 la riusò il film «Totò, Peppino e... la dolce vita»",
+ "rad_q": "In che anno è nata Cinecittà?",
+ "rad_hint": "19<span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/scritto-qui-cinecitta-cinecitta-entree-des-studios-cinecitta-rome.jpg",
+  "credit": "Foto JRibaX · CC BY-SA 3.0",
+  "pos": "58% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «La dolce vita» e «Studi di Cinecittà»<br>Foto: Supercazzola e Archivio Cicconi (pubblico dominio), JRibaX (CC BY-SA 3.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voci": {
+  "a1": "voci/quiz-cinecitta-1-a1.mp3",
+  "a2": "voci/quiz-cinecitta-1-a2.mp3",
+  "a3": "voci/quiz-cinecitta-1-a3.mp3",
+  "a4": "voci/quiz-cinecitta-1-a4.mp3",
+  "a5": "voci/quiz-cinecitta-1-a5.mp3",
+  "a6": "voci/quiz-cinecitta-1-a6.mp3",
+  "a7": "voci/quiz-cinecitta-1-a7.mp3"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1959"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "via"
+  ],
+  "foto": [
+   "a6",
+   "per"
+  ],
+  "chip": [
+   "a6",
+   "anno"
+  ],
+  "rad_q": [
+   "a7",
+   "in"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ }
+}

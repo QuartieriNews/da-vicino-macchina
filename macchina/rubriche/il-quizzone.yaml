@@ -22,7 +22,7 @@ reel:
     - {momento: raddoppio, da_s: 30, a_s: 45, cosa: "seconda domanda più difficile, risposta nei commenti"}
     - {momento: uscita, da_s: 45, a_s: 50, cosa: "invito a rispondere, coda sotto i 3 secondi"}
   stile: "pelle d'epoca decisa dall'anno della domanda (bianco e nero, seppia, videocassetta, studio TV), contatore dell'anno, tabellone con tre risposte, colore dell'account"
-  codice: "da portare nel repository: claude/quiz-del-quartiere-codice.md e claude/quiz-del-quartiere-codice-serie.md"
+  codice: "macchina/quiz/ (produci.py, crea_hf.py per Il Quizzone e crea_hf_falsa.py per Una è falsa), portato il 18/12"
 
 soggetti:
   materia: illimitata

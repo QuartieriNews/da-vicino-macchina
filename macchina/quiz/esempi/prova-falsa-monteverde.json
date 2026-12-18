@@ -1,0 +1,72 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-monteverde-1",
+ "pagina": "Monteverde",
+ "q": "Monteverde",
+ "color": "#2F6B45",
+ "h1": "Tre cose su Monteverde.",
+ "h2": "Una me la sono inventata.",
+ "lie": 1,
+ "cards": [
+  {
+   "text": "Nel 1849, qui al Vascello, Garibaldi difese Roma dai francesi.",
+   "short": "Garibaldi difese il Vascello",
+   "chip": "Il Vascello nel 1849, sul Gianicolo",
+   "img": "immagini/quiz-monteverde-vascello-lecchi-1849.jpg",
+   "pos": "45% 62%",
+   "credit": "Foto Stefano Lecchi, 1849 · pubblico dominio",
+   "note": "Vero: giugno 1849"
+  },
+  {
+   "text": "Il Gianicolo, sopra Monteverde, è uno dei sette colli di Roma.",
+   "short": "Il Gianicolo è uno dei sette colli",
+   "chip": "Fontana dell'Acqua Paola, sul Gianicolo",
+   "img": "immagini/quiz-monteverde-fontana-paola.jpg",
+   "pos": "50% 40%",
+   "credit": "Foto Jensens · pubblico dominio",
+   "note": "Non è tra i sette colli"
+  },
+  {
+   "text": "Pier Paolo Pasolini ha abitato qui, in via Fonteiana.",
+   "short": "Pasolini abitò in via Fonteiana",
+   "chip": "Monteverde, Ponte Bianco",
+   "img": "immagini/scritto-qui-monteverde-ponte-bianco-circonvallazione-gianicolense.jpg",
+   "pos": "50% 55%",
+   "credit": "Foto Lalupa · CC BY-SA 3.0",
+   "note": "Vero: dal 1954 al 1959"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Repubblica Romana (1849)», «Gianicolo», «Pier Paolo Pasolini»<br>Foto: Stefano Lecchi, 1849, e Jensens (pubblico dominio), Lalupa (CC BY-SA 3.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voci": {
+  "b1": "voci/quiz-monteverde-1-b1.mp3",
+  "b2": "voci/quiz-monteverde-1-b2.mp3",
+  "b3": "voci/quiz-monteverde-1-b3.mp3",
+  "b4": "voci/quiz-monteverde-1-b4.mp3",
+  "b5": "voci/quiz-monteverde-1-b5.mp3",
+  "b6": "voci/quiz-monteverde-1-b6.mp3",
+  "b7": "voci/quiz-monteverde-1-b7.mp3",
+  "b8": "voci/quiz-monteverde-1-b8.mp3",
+  "b9": "voci/quiz-monteverde-1-b9.mp3"
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b7",
+   "falso"
+  ],
+  "fix": [
+   "b7",
+   "il"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ }
+}
