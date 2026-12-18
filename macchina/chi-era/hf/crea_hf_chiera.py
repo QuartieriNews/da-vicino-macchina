@@ -215,9 +215,14 @@ def main():
         body += f'<p class="chip" id="cc" style="top:{372 + ph * sc + 22:.0f}px">{esc(c["chip"])}</p>'
         js += f'\ntl.fromTo("#cc", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.35 }}, {r(XF)});'
     qs = min(R.fit_size(l, "serif_i", c.get("size", 100), MAXW - 20) for l in c["question"])
-    body += (f'<div class="ctr ombra" id="qq" style="top:{max(700, c.get("q_top", 820))}px;font:italic 400 {qs}px/1.08 \'Instrument Serif\'">'
+    qtop = max(700, c.get("q_top", 820))
+    # fascia scura dietro la domanda: sulla mappa le scritte delle vie non devono confondersi con la domanda
+    body += (f'<div id="qf" style="position:absolute;left:0;right:0;top:{qtop - 90}px;height:{int(qs * 1.08 * len(c["question"])) + 180}px;'
+             f'background:linear-gradient(#0000,#000000a8 28%,#000000a8 72%,#0000);opacity:0"></div>')
+    body += (f'<div class="ctr ombra" id="qq" style="top:{qtop}px;font:italic 400 {qs}px/1.08 \'Instrument Serif\'">'
              + "".join(f"<p>{esc(l)}</p>" for l in c["question"]) + "</div>" + credit_html(cl.credit))
-    js += f'\ntl.fromTo("#qq", {{ opacity: 0, y: 18 }}, {{ opacity: 1, y: 0, duration: 0.4 }}, {r(cl.t_q - 0.1 - a0)});'
+    js += (f'\ntl.fromTo("#qf", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.4 }}, {r(cl.t_q - 0.2 - a0)});'
+           f'\ntl.fromTo("#qq", {{ opacity: 0, y: 18 }}, {{ opacity: 1, y: 0, duration: 0.4 }}, {r(cl.t_q - 0.1 - a0)});')
     js = f'\ntl.fromTo("#root", {{ opacity: 0 }}, {{ opacity: 1, duration: {XF}, ease: "none" }}, 0);' + js
     comps["chiusura"] = scene("chiusura", d, "", body, js)
     clips.append(("chiusura", a0, d))
