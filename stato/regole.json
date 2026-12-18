@@ -118,8 +118,7 @@
     "2026-12-15": "La schedina spostata a venerdì 18/12: quel giorno non è uscito niente"
   },
   "avvisi": [
-    "Sabato 19/12: secondo il registro del turno di programmazione (documento di progetto claude/pubblicazione-manuale-business-suite.md) i 6 post sono stati programmati il 17/12 tra le 13:50 e le 14:05. Qui sotto risultano solo «approvati» perché il turno non riesce a scrivere programmazioni.json nel repository. Da ricontrollare in Business Suite.",
-    "Edge del PC PERSONALE era fuori da Facebook il 17/12 alle 23:30: finché Riccardo non rientra, il turno non programma niente.",
+    "Il testo nuovo del turno di programmazione (dieci giorni avanti, esito segnato nel database della pagina-coda) aspetta l'approvazione di Riccardo da una conversazione collegata al PC PERSONALE: fino ad allora il turno guarda 3 giorni avanti e non segna ciò che programma.",
     "Questi avvisi si tolgono da regole.json quando non sono più veri."
   ],
   "_avvisi": "Righe mostrate in cima a STATO.md: cose vere adesso che le fonti non sanno dire. Vanno tolte quando non servono più."

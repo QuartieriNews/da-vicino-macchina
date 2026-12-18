@@ -1,11 +1,10 @@
 # Stato «da vicino»
 
-Generato gio 17/12 alle 23:39, calcolato come se fosse ven 18/12. File generato da `strumenti/stato.py`: non si corregge a mano. Le righe complete sono in `calendario.csv`, le regole in `regole.json`.
+Aggiornato ven 18/12 alle 10:05. File generato da `strumenti/stato.py`: non si corregge a mano. Le righe complete sono in `calendario.csv`, le regole in `regole.json`.
 
 ## Avvisi
 
-- Sabato 19/12: secondo il registro del turno di programmazione (documento di progetto claude/pubblicazione-manuale-business-suite.md) i 6 post sono stati programmati il 17/12 tra le 13:50 e le 14:05. Qui sotto risultano solo «approvati» perché il turno non riesce a scrivere programmazioni.json nel repository. Da ricontrollare in Business Suite.
-- Edge del PC PERSONALE era fuori da Facebook il 17/12 alle 23:30: finché Riccardo non rientra, il turno non programma niente.
+- Il testo nuovo del turno di programmazione (dieci giorni avanti, esito segnato nel database della pagina-coda) aspetta l'approvazione di Riccardo da una conversazione collegata al PC PERSONALE: fino ad allora il turno guarda 3 giorni avanti e non segna ciò che programma.
 - Questi avvisi si tolgono da regole.json quando non sono più veri.
 
 ## Anticipo, pagina per pagina
@@ -14,15 +13,15 @@ Obiettivi: post **programmati** per i prossimi 7 giorni, contenuti **approvati**
 
 | Pagina | Programmato fino a | Approvato fino a | Con ciò che è in coda | Da fare entro 15/1 |
 |---|---|---|---|---|
-| Prati | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | dom 27/12 · 9 g | 17 |
-| Ostia | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 12 |
-| Monteverde | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 14 |
-| Garbatella | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 14 |
-| Centocelle | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | lun 28/12 · 10 g | 13 |
-| Montesacro | niente · 0 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 15 |
+| Prati | sab 19/12 · 1 g su 7 | lun 21/12 · 3 g su 28 | dom 27/12 · 9 g | 17 |
+| Ostia | sab 19/12 · 1 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 12 |
+| Monteverde | sab 19/12 · 1 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 14 |
+| Garbatella | sab 19/12 · 1 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 14 |
+| Centocelle | sab 19/12 · 1 g su 7 | lun 21/12 · 3 g su 28 | lun 28/12 · 10 g | 13 |
+| Montesacro | sab 19/12 · 1 g su 7 | lun 21/12 · 3 g su 28 | gio 31/12 · 13 g | 15 |
 
-Prossimi 7 giorni, tutte le pagine: 34 approvato, 8 da approvare.
-Prossimi 28 giorni: 85 da fare, 65 approvato, 18 da approvare.
+Prossimi 7 giorni, tutte le pagine: 28 approvato, 8 da approvare, 6 programmato.
+Prossimi 28 giorni: 85 da fare, 59 approvato, 18 da approvare, 6 programmato.
 
 ## Le prossime tre settimane
 
@@ -31,7 +30,7 @@ P programmato · A approvato, nel pacco · c in coda da approvare · m in produz
 | Giorno | Prati | Ostia | Monteverde | Garbatella | Centocelle | Montesacro |
 |---|---|---|---|---|---|---|
 | **oggi** ven 18/12 | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo | m La schedina del quartiere + P Tutti al campo |
-| sab 19/12 | A I VIP del quartiere | A I VIP del quartiere | A I VIP del quartiere | A Chi era? | A I VIP del quartiere | A I VIP del quartiere |
+| sab 19/12 | P I VIP del quartiere | P I VIP del quartiere | P I VIP del quartiere | P Chi era? | P I VIP del quartiere | P I VIP del quartiere |
 | dom 20/12 | A Dipinto qui | A Dipinto qui | A Dipinto qui | A Dipinto qui | A Dipinto qui | A Dipinto qui |
 | lun 21/12 | A I VIP del quartiere | A Il Quizzone | A Il Quizzone | A Una è falsa | A Il Quizzone | A Chi era? |
 | mar 22/12 | c Scritto qui | c Chi era? | c I VIP del quartiere | c Scritto qui | c Scritto qui | c Scritto qui |
@@ -75,7 +74,7 @@ P programmato · A approvato, nel pacco · c in coda da approvare · m in produz
 - gio 31/12 · Garbatella · I VIP del quartiere · Francesco Zizola
 - sab 2/1 · Garbatella · I VIP del quartiere · Agostino Di Bartolomei
 
-**34 post approvati e non ancora in Business Suite** nei prossimi 7 giorni (sab 19/12, dom 20/12, lun 21/12, mer 23/12, gio 24/12, ven 25/12): li programma il turno, che oggi guarda solo 3 giorni avanti.
+**28 post approvati e non ancora in Business Suite** nei prossimi 7 giorni (dom 20/12, lun 21/12, mer 23/12, gio 24/12, ven 25/12): li programma il turno, che oggi guarda solo 3 giorni avanti.
 
 ## Che cosa manca fino a ven 15/1
 
