@@ -69,10 +69,14 @@ def main():
                 if not url:
                     esito[k] = "URL di Wikimedia non riconosciuto"
                     continue
-                try:
-                    raw = wm.get(url, raw=True)
-                except Exception as e:  # noqa: BLE001
-                    esito[k] = f"non scaricata: {e}"
+                raw = None
+                for u_ in dict.fromkeys([url, wm.miniatura(orig, it.get("w") or 4000, 960)]):  # se la grande risponde 429, la 960
+                    try:
+                        raw = wm.get(u_, raw=True)
+                        break
+                    except Exception as e:  # noqa: BLE001
+                        esito[k] = f"non scaricata: {e}"
+                if raw is None:
                     continue
                 im = Image.open(io.BytesIO(raw)).convert("RGB")
                 if max(im.size) > 2400:
