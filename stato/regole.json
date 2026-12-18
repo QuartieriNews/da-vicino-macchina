@@ -133,10 +133,10 @@
  "_avvisi": "Righe mostrate in cima a STATO.md: cose vere adesso che le fonti non sanno dire. Vanno tolte quando non servono più.",
  "officina": {
   "reel_per_giro": 1,
-  "giri": "uno all'ora nella notte (proposta: dall'1 alle 6)",
+  "giri": "12 a notte, uno all'ora dalle 0:07 alle 11:07 (dal 19/12; prima 6, dall'1:07 alle 6:07)",
   "stop_scarti_di_fila": 3,
   "_nota": "Decise da Riccardo il 18/12: un reel alla volta, ognuno in una sessione nuova, con il controllo dei fotogrammi e dei due revisori prima di chiudere il giro; stop dopo 3 reel scartati di fila. Dettagli in macchina/officina/OFFICINA.md, «Regole del giro».",
-  "turno": "trig_01Qqcim1HVAMEprQm3jU245R, «Officina notturna · da vicino», ogni notte alle 1:07, 2:07, 3:07, 4:07, 5:07 e 6:07 (ora di Roma), in cloud, dal 19/12",
+  "turno": "trig_01Qqcim1HVAMEprQm3jU245R, «Officina notturna · da vicino», in cloud, 12 giri dalle 0:07 alle 11:07 (ora di Roma); il giro delle 11:07 manda a Riccardo il riepilogo della notte",
   "cosa_produce": "Chi era? nei suoi giorni (mercoledì e venerdì senza calcio) e, dal 18/12, Il Quizzone e Una è falsa (lunedì, martedì di scorta senza calcio, caselle di scorta), entro 28 giorni; prima prende in carico le decisioni di Riccardo e mette gli approvati nel pacco",
   "_nota_quiz": "Decisa da Riccardo il 18/12 («ok approvato. Procediamo»): i due quiz entrano nell'officina con il codice di macchina/quiz/; dopo una prova in una sessione nuova i giri passano da 6 a 12 a notte e poi a 18 per recuperare circa 100 reel e arrivare a 28 giorni di anticipo.",
   "_nota_piano": "18/12: il Piano finiva il 10/1. Ogni giro lo allunga con strumenti/piano_avanti.py fino a oggi + 42 giorni e aggiunge la seconda casella dei giorni del calcio dall'8/1 (venerdì Chi era? alle 13:00, martedì l'altro quiz). Il calendario la mostra sotto la casella del giorno."
