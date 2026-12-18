@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-prati-5",
+ "pagina": "Prati",
+ "q": "Prati",
+ "color": "#8E3B46",
+ "h1": "Tre cose sul quartiere Prati.",
+ "h2": "Una me la sono inventata.",
+ "lie": 1,
+ "cards": [
+  {
+   "text": "In piazza Cavour il primo teatro Adriano era di legno: bruciò dopo sette mesi.",
+   "short": "Il teatro di legno bruciato",
+   "chip": "Il Politeama Adriano bruciato",
+   "img": "immagini/quiz-prati-politeama-adriano-1895.jpg",
+   "pos": "50% 50%",
+   "credit": "Autore ignoto, 1895 · pubblico dominio",
+   "note": "Vero: maggio 1895"
+  },
+  {
+   "text": "Da piazza della Libertà, a inizio Novecento, partiva un tram per Ostia.",
+   "short": "Il tram per Ostia",
+   "chip": "Un tram d'epoca",
+   "img": "immagini/quiz-torre-angela-tram.jpg",
+   "pos": "50% 55%",
+   "credit": "Foto dor.szko · CC0",
+   "note": "Andava a Civita Castellana"
+  },
+  {
+   "text": "Per diciannove anni la metro A finiva qui, a Ottaviano.",
+   "short": "La metro A finiva a Ottaviano",
+   "chip": "Ottaviano, metro A",
+   "img": "immagini/quiz-prati-metro-ottaviano.jpg",
+   "pos": "50% 50%",
+   "credit": "Foto Chris Sampson · CC BY 2.0",
+   "note": "Vero: dal 1980 al 1999"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Teatro Adriano», «Tranvia Roma-Civita Castellana», «Ottaviano (metropolitana di Roma)»<br>Foto: autore ignoto, 1895 (pubblico dominio), dor.szko (CC0), Chris Sampson (CC BY 2.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose sul quartiere Prati. Una me la sono inventata.",
+  "b2": "Uno. In piazza Cavour il primo teatro Adriano era di legno: bruciò dopo sette mesi.",
+  "b3": "Due. Da piazza della Libertà, a inizio Novecento, partiva un tram per Ostia.",
+  "b4": "Tre. Per diciannove anni la metro A finiva qui, a Ottaviano.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: vero. Era il milleottocentonovantacinque, dove oggi c'è la chiesa valdese.",
+  "b7": "Due: falso! Il tram andava a Civita Castellana, e partiva da una stazione in stile liberty.",
+  "b8": "Tre: vero. Dal millenovecentottanta al millenovecentonovantanove.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b7",
+   "falso"
+  ],
+  "fix": [
+   "b7",
+   "il"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "voci/una-e-falsa-prati-5-b1.mp3",
+  "b2": "voci/una-e-falsa-prati-5-b2.mp3",
+  "b3": "voci/una-e-falsa-prati-5-b3.mp3",
+  "b4": "voci/una-e-falsa-prati-5-b4.mp3",
+  "b5": "voci/una-e-falsa-prati-5-b5.mp3",
+  "b6": "voci/una-e-falsa-prati-5-b6.mp3",
+  "b7": "voci/una-e-falsa-prati-5-b7.mp3",
+  "b8": "voci/una-e-falsa-prati-5-b8.mp3",
+  "b9": "voci/una-e-falsa-prati-5-b9.mp3"
+ }
+}

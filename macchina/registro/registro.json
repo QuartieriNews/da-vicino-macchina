@@ -21190,6 +21190,53 @@
    "reel": 7.0
   }
  },
+ "una-e-falsa-prati-5": {
+  "account": "prati",
+  "didascalia": "Una è falsa, a Prati: quale? Scrivi 1, 2 o 3 nei commenti.\n\nFonti: Wikipedia, «Teatro Adriano», «Tranvia Roma-Civita Castellana», «Ottaviano (metropolitana di Roma)».\nImmagini: «Il Politeama Adriano di Roma, bruciato il 13 maggio» (1895), autore ignoto, pubblico dominio, da Wikimedia Commons; tram d'epoca, foto dor.szko (CC0), da Flickr; stazione di Ottaviano, foto Chris Sampson (CC BY 2.0), da Wikimedia Commons.",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-prati-5/una-e-falsa-prati-5.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-prati-5",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Prati: Teatro Adriano di legno (1895), tranvia Roma-Civita Castellana da piazza della Libertà, metro A capolinea Ottaviano 1980-1999",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-18T13:08:41+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-18T13:08:41+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-18T13:08:41+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-18: pronto per la coda",
+    "quando": "2026-12-18T13:17:08+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-18T13:17:08+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Prati 5: il teatro di legno, il tram, la metro a Ottaviano"
+ },
  "vip-aurelio-aurora-giovinazzo": {
   "account": "aurelio",
   "file": {

@@ -1,5 +1,79 @@
 [
  {
+  "id": "una-e-falsa-prati-5",
+  "rubrica": "Una è falsa",
+  "quartiere": "Prati",
+  "account": "prati",
+  "colore": "#2F3A4A",
+  "titolo": "Una è falsa · Prati 5: il teatro di legno, il tram, la metro a Ottaviano",
+  "sottotitolo": "Copre lun 11/1 · Una è falsa nuova dall'officina (giro di prova del 18/12): teatro Adriano di legno, tram da piazza della Libertà, metro A a Ottaviano. Bugia: la 2. Messa all'11/1 e non al 28/12 perché Perché…? Prati 3 (30/12) parla del tram 19 e Prati 2 (23/12) del tempio valdese: stesso tema a meno di 10 giorni.",
+  "durata_s": 50.9,
+  "video": "v/una-e-falsa-prati-5.mp4",
+  "copertina": "p/una-e-falsa-prati-5.jpg",
+  "voto_contenuto": 7.5,
+  "voto_reel": 8.0,
+  "motivi_contenuto": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Specificare brevemente nel terzo fatto che Ottaviano è stata capolinea per 19 anni prima del prolungamento verso Battistini, per rendere la chiusura ancora più incisiva."
+  ],
+  "motivi_reel": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Una è falsa, a Prati: quale? Scrivi 1, 2 o 3 nei commenti.\n\nFonti: Wikipedia, «Teatro Adriano», «Tranvia Roma-Civita Castellana», «Ottaviano (metropolitana di Roma)».\nImmagini: «Il Politeama Adriano di Roma, bruciato il 13 maggio» (1895), autore ignoto, pubblico dominio, da Wikimedia Commons; tram d'epoca, foto dor.szko (CC0), da Flickr; stazione di Ottaviano, foto Chris Sampson (CC BY 2.0), da Wikimedia Commons.",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-18 14:17",
+  "origine": "officina: giorni vuoti del Piano",
+  "nota": "Una è falsa nuova dall'officina (giro di prova del 18/12): teatro Adriano di legno, tram da piazza della Libertà, metro A a Ottaviano. Bugia: la 2. Messa all'11/1 e non al 28/12 perché Perché…? Prati 3 (30/12) parla del tram 19 e Prati 2 (23/12) del tempio valdese: stesso tema a meno di 10 giorni.",
+  "lancio": "Copre lun 11/1",
+  "lancio_ord": 20270111
+ },
+ {
+  "id": "chi-era-prati-9",
+  "rubrica": "Chi era?",
+  "quartiere": "Prati",
+  "account": "prati",
+  "colore": "#2F3A4A",
+  "titolo": "Prati 9 - Piazza Adriana",
+  "sottotitolo": "Copre gio 31/12 · Officina, prima prova del 18/12: puntata nuova di Chi era? dalla scheda «Soggetti da vicino» Piazza Adriana (Adriano, il mausoleo e le statue contro i Goti nel 537), verifica «confermato»; copione solo con i fatti della scheda.",
+  "durata_s": 60.3,
+  "video": "v/chi-era-prati-9.mp4",
+  "copertina": "p/chi-era-prati-9.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 8.0,
+  "motivi_contenuto": [
+   "Giudizio: Medio"
+  ],
+  "suggerimenti_contenuto": [
+   "Dare più risalto al legame toponomastico locale (i 'Prati di Castello') per rafforzare l'identità del quartiere invece di concentrarsi solo sulla storia romana generale"
+  ],
+  "motivi_reel": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Piazza Adriana porta il nome dell'imperatore che qui accanto si fece costruire la tomba: oggi è Castel Sant'Angelo. E nel 537, racconta Procopio, le sue statue finirono addosso ai Goti.\n\nSapevi che le statue di Adriano finirono addosso ai Goti? Scrivilo nei commenti.\n\nFonti: Turismo Roma, «Mausoleo di Adriano (Castel Sant'Angelo)» e «Rione XXII Prati»; ArcheoRoma, «Castel Sant'Angelo» (Procopio e l'assedio del 537).\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: Jebulon (CC0); Alexkom000 (CC BY 4.0); Marie-Lan Nguyen (Public domain); qwesy qwesy (CC BY 3.0); Jastrow (Public domain); Krzysztof Golik (CC BY-SA 4.0); Jan Goeree (CC0); Tancredi Scarpelli (Public domain); Enea Vico (?) e Antonio Lafreri (Public domain); Lalupa (CC BY-SA 3.0).\n\n#ChiEra #Prati #Roma #MunicipioI #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-18 12:07",
+  "origine": "officina: giorni vuoti del Piano",
+  "nota": "Officina, prima prova del 18/12: puntata nuova di Chi era? dalla scheda «Soggetti da vicino» Piazza Adriana (Adriano, il mausoleo e le statue contro i Goti nel 537), verifica «confermato»; copione solo con i fatti della scheda.",
+  "lancio": "Copre gio 31/12",
+  "lancio_ord": 20261231
+ },
+ {
   "id": "chi-era-prati-7",
   "rubrica": "Chi era?",
   "quartiere": "Prati",

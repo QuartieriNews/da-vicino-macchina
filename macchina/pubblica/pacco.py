@@ -93,6 +93,8 @@ def didascalia(i, acc):
     if i.startswith("dipinto-qui-") and not i.endswith("-carosello"):
         s = open("/home/claude/pubblica/dipinto90.html").read()
         return H.unescape(re.search(r'<pre id="cap-' + re.escape(i) + r'">(.*?)</pre>', s, re.S).group(1))
+    f = f"{M}/innesto/rifatti/{i}/didascalia.txt"  # 18/12: quiz nuovi dell'officina (una-e-falsa-*, il-quizzone-*)
+    if os.path.exists(f): return open(f).read()
     return C.get(i, {}).get("didascalia") or R[i]["didascalia"]
 
 def sorgente_reel(i):
