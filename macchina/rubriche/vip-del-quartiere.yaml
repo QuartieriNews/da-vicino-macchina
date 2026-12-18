@@ -27,14 +27,18 @@ soggetti:
   fonti:
     - "elenco della rubrica (claude/vip-del-quartiere-elenco.md)"
     - "Wikipedia in italiano e Wikidata (API ufficiali con la firma del progetto)"
-    - "immagini con licenza PD, CC0, CC BY o CC BY-SA (niente NC o ND)"
+    - "immagini con licenza PD, CC0, CC BY o CC BY-SA (niente NC o ND), per i luoghi"
+    - "foto della persona: prima Wikipedia e Wikimedia Commons, poi fonti giornalistiche (articoli, interviste, siti dei giornali); ammesse anche senza licenza libera (decisione di Riccardo del 18/12)"
   regole:
     - "il legame con il quartiere è confermato da una fonte prima di scrivere: nato, cresciuto o vissuto lì, con un luogo preciso"
     - "chi ci ha solo lavorato o studiato non basta"
+    - "FOTO OBBLIGATORIA per i personaggi recenti (decisione di Riccardo del 18/12): se della persona esistono fotografie (in pratica chi è vissuto nel Novecento o dopo), il reel la mostra. Un personaggio recente senza una foto trovata resta «soggetto candidato» e non entra in produzione. Riccardo accetta il rischio del copyright"
+    - "la foto deve ritrarre con certezza quella persona; credito sempre a schermo e in didascalia (testata e fotografo, se noto); niente watermark; se arriva una richiesta di rimozione, il post si toglie"
+    - "per i personaggi più antichi, un ritratto (dipinto, incisione, busto) se esiste"
   esclusi:
     - "politici in carica (regola non ancora decisa: fino ad allora non se ne fanno)"
     - "immagini fatte con l'IA"
-    - "foto o video della persona scaricati dal web (solo se li fornisce Riccardo, con autore e licenza)"
+    - "video della persona scaricati dal web (le foto sì: vedi regole)"
   fatti_con_fonte: true
   esaurito_quando: "non restano persone con un legame confermato da una fonte"
 
@@ -50,6 +54,7 @@ revisore_contenuto:
 revisore_reel:
   criteri:
     - "nei primi 2 secondi il nome del quartiere e la frase o l'immagine più forte"
+    - "personaggio recente (Novecento o dopo): la sua foto si vede, con il credito; senza la foto il reel non passa (voto massimo 4, da rifare)"
     - "i luoghi della storia si vedono, al posto di cartelli di solo testo"
     - "nessun cartello di solo testo oltre 3 secondi, stessa immagine al massimo 8"
     - "nessuna immagine fatta con l'IA"
