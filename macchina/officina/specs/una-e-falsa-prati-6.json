@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-prati-6",
+ "pagina": "Prati",
+ "q": "Prati",
+ "color": "#8E3B46",
+ "h1": "Tre cose sul quartiere Prati.",
+ "h2": "Una me la sono inventata.",
+ "lie": 2,
+ "cards": [
+  {
+   "text": "Sul ponte Nenni la metro A esce all'aperto: l'unico tratto in superficie.",
+   "short": "La metro A all'aperto",
+   "chip": "Ponte Pietro Nenni",
+   "img": "immagini/quiz-prati-metro-ponte-nenni.jpg",
+   "pos": "50% 60%",
+   "credit": "Foto Lucaf1 · Commons, attribuzione",
+   "note": "Vero: sul Tevere"
+  },
+  {
+   "text": "Per costruire Prati il terreno fu alzato con terra di riporto, contro le piene.",
+   "short": "Il terreno alzato",
+   "chip": "I Prati di Castello, Roesler Franz",
+   "img": "immagini/quiz-prati-prati-di-castello-roesler-franz.jpg",
+   "pos": "50% 50%",
+   "credit": "Ettore Roesler Franz · pubblico dominio",
+   "note": "Vero: contro le piene"
+  },
+  {
+   "text": "Il lungotevere dei Mellini si chiama così per i mulini sul fiume.",
+   "short": "Mellini, dai mulini",
+   "chip": "Lungotevere dei Mellini",
+   "img": "immagini/quiz-prati-lungotevere-mellini.jpg",
+   "pos": "35% 50%",
+   "credit": "Foto Lalupa · CC BY-SA 3.0",
+   "note": "Dalla famiglia Mellini"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Prati (rione di Roma)», «Ponte Pietro Nenni», «Lungotevere dei Mellini»<br>Foto: Lucaf1 (Commons, attribuzione), Ettore Roesler Franz (pubblico dominio), Lalupa (CC BY-SA 3.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose sul quartiere Prati. Una me la sono inventata.",
+  "b2": "Uno. Sul ponte Pietro Nenni la metro A esce all'aperto: è l'unico tratto in superficie di tutta la linea.",
+  "b3": "Due. Per costruire Prati il terreno fu alzato con terra di riporto, per difenderlo dalle piene del Tevere.",
+  "b4": "Tre. Il lungotevere dei Mellini si chiama così per i mulini che macinavano il grano sul fiume.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: vero. I binari escono dalle parti di via Cesare Beccaria, attraversano il fiume e tornano sotto terra verso via degli Scipioni.",
+  "b7": "Due: vero. Prima, quando il Tevere esondava, questi prati finivano sott'acqua e facevano da cuscinetto per il resto della città.",
+  "b8": "Tre: falso! Il nome viene dai Mellini, una famiglia nobile romana che aveva una casa a piazza Navona.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b8",
+   "falso"
+  ],
+  "fix": [
+   "b8",
+   "il"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "voci/una-e-falsa-prati-6-b1.mp3",
+  "b2": "voci/una-e-falsa-prati-6-b2.mp3",
+  "b3": "voci/una-e-falsa-prati-6-b3.mp3",
+  "b4": "voci/una-e-falsa-prati-6-b4.mp3",
+  "b5": "voci/una-e-falsa-prati-6-b5.mp3",
+  "b6": "voci/una-e-falsa-prati-6-b6.mp3",
+  "b7": "voci/una-e-falsa-prati-6-b7.mp3",
+  "b8": "voci/una-e-falsa-prati-6-b8.mp3",
+  "b9": "voci/una-e-falsa-prati-6-b9.mp3"
+ }
+}

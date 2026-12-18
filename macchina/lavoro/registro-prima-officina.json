@@ -1102,6 +1102,7 @@
  },
  "chi-era-centocelle-7": {
   "account": "centocelle",
+  "confermato_il": "2026-12-18T11:34:18.915Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-centocelle-7/chi-era-centocelle-7.mp4"
   },
@@ -1112,7 +1113,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "centocelle--chi-era--via-di-acqua-bullicante",
-  "stato": "da valutare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -1130,6 +1131,24 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:34:24+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:34:24+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "Centocelle 7 - Via di Acqua Bullicante"
@@ -1884,6 +1903,7 @@
  },
  "chi-era-garbatella-7": {
   "account": "garbatella",
+  "confermato_il": "2026-12-18T11:34:03.667Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-garbatella-7/chi-era-garbatella-7.mp4"
   },
@@ -1894,7 +1914,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "garbatella--chi-era--via-giovannipoli",
-  "stato": "da valutare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -1912,6 +1932,24 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:34:09+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:34:09+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "Garbatella 7 - Via Giovannipoli"
@@ -2643,6 +2681,7 @@
  },
  "chi-era-montesacro-7": {
   "account": "montesacro",
+  "confermato_il": "2026-12-18T11:35:11.611Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-montesacro-7/chi-era-montesacro-7.mp4"
   },
@@ -2653,7 +2692,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "montesacro--chi-era--via-villa-di-faonte",
-  "stato": "da valutare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -2671,6 +2710,24 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:34:55+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:34:55+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "Montesacro 7 - Via Villa di Faonte"
@@ -3406,6 +3463,7 @@
  },
  "chi-era-ostia-6": {
   "account": "ostia",
+  "confermato_il": "2026-12-18T11:33:11.090Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/chi-era-10-ostia/Chi era - Ostia 6 - Lungomare Duilio.mp4"
   },
@@ -3446,7 +3504,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "chi-era",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -3476,6 +3534,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:29:54+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "Ostia 6 - Lungomare Duilio",
@@ -3486,6 +3550,7 @@
  },
  "chi-era-ostia-7": {
   "account": "ostia",
+  "confermato_il": "2026-12-18T11:35:03.405Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-ostia-7/chi-era-ostia-7.mp4"
   },
@@ -3496,7 +3561,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "ostia--chi-era--piazza-cesario-console",
-  "stato": "da valutare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -3514,6 +3579,24 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-17T09:20:29+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:34:39+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:34:39+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "Ostia 7 - Piazza Cesario Console"
@@ -4283,6 +4366,7 @@
  },
  "chi-era-prati-7": {
   "account": "prati",
+  "confermato_il": "2026-12-18T11:33:52.598Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-7/chi-era-prati-7.mp4"
   },
@@ -4293,7 +4377,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "prati--chi-era--viale-delle-milizie",
-  "stato": "da valutare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -4311,12 +4395,31 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:33:37+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:33:37+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "Prati 7 - Viale delle Milizie"
  },
  "chi-era-prati-8": {
   "account": "prati",
+  "confermato_il": "2026-12-18T11:34:48.735Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-8/chi-era-prati-8.mp4"
   },
@@ -4327,7 +4430,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "prati--chi-era--piazza-dei-tribunali",
-  "stato": "da valutare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -4345,9 +4448,80 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-17T09:20:28+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "16/12: pronto per la coda",
+    "quando": "2026-12-17T09:33:52+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-17T09:33:52+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "Prati 8 - Piazza dei Tribunali"
+ },
+ "chi-era-prati-9": {
+  "account": "prati",
+  "confermato_il": "2026-12-18T11:36:21.759Z",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-9/chi-era-prati-9.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-prati-9",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "prati--chi-era--piazza-adriana",
+  "stato": "confermato",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-18T11:03:55+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-18T11:03:55+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-18T11:03:55+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-18: pronto per la coda",
+    "quando": "2026-12-18T11:07:23+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-18T11:07:23+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
+   }
+  ],
+  "titolo": "Prati 9 - Piazza Adriana"
  },
  "chi-era-primavalle-1": {
   "account": "primavalle",
@@ -17467,6 +17641,7 @@
  },
  "scritto-qui-centocelle-03-dove-finisce-roma": {
   "account": "centocelle",
+  "confermato_il": "2026-12-18T11:32:13.287Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A2/a/scritto-qui-centocelle-03-dove-finisce-roma-1080p.mp4"
   },
@@ -17492,7 +17667,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "scritto-qui",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -17528,6 +17703,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:30:38+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "scritto qui centocelle 03 dove finisce roma",
@@ -18083,6 +18264,7 @@
  },
  "scritto-qui-garbatella-03-le-luci-nelle-case-degli-altri": {
   "account": "garbatella",
+  "confermato_il": "2026-12-18T11:31:36.020Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-garbatella-03-le-luci-nelle-case-degli-altri-1080p.mp4"
   },
@@ -18099,7 +18281,7 @@
   "origine": "reel già fatti, zip del 23 novembre (Scritto qui B1-B4)",
   "riapprovazione": true,
   "rubrica": "scritto-qui",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -18147,6 +18329,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:30:22+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "scritto qui garbatella 03 le luci nelle case degli altri",
@@ -18529,6 +18717,7 @@
  },
  "scritto-qui-montesacro-01-primavera-di-bellezza": {
   "account": "montesacro",
+  "confermato_il": "2026-12-18T11:31:51.380Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B2/b/scritto-qui-montesacro-01-primavera-di-bellezza-1080p.mp4"
   },
@@ -18550,7 +18739,7 @@
   "origine": "reel già fatti, zip del 23 novembre (Scritto qui B1-B4)",
   "riapprovazione": true,
   "rubrica": "scritto-qui",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -18598,6 +18787,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:30:54+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "scritto qui montesacro 01 primavera di bellezza",
@@ -19807,6 +20002,7 @@
  },
  "scritto-qui-prati-03-amicissimi": {
   "account": "prati",
+  "confermato_il": "2026-12-18T11:32:05.945Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-B4/b/scritto-qui-prati-03-amicissimi-1080p.mp4"
   },
@@ -19832,7 +20028,7 @@
   ],
   "origine": "reel già fatti, zip del 23 novembre (Scritto qui B1-B4)",
   "rubrica": "scritto-qui",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -19868,6 +20064,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:29:38+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "scritto qui prati 03 amicissimi",
@@ -19916,6 +20118,7 @@
  },
  "scritto-qui-prati-04-distrazione": {
   "account": "prati",
+  "confermato_il": "2026-12-18T11:33:39.232Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A4/a/scritto-qui-prati-04-distrazione-1080p.mp4"
   },
@@ -19946,7 +20149,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "scritto-qui",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -19982,6 +20185,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:31:24+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "scritto qui prati 04 distrazione",
@@ -19992,6 +20201,7 @@
  },
  "scritto-qui-prati-05-roma-zola": {
   "account": "prati",
+  "confermato_il": "2026-12-18T11:33:18.163Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/scritto-qui-reel-1080p-A4/a/scritto-qui-prati-05-roma-zola-1080p.mp4"
   },
@@ -20027,7 +20237,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "scritto-qui",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -20063,6 +20273,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:31:10+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "scritto qui prati 05 roma zola",
@@ -20973,6 +21189,87 @@
    "contenuto": 6.5,
    "reel": 7.0
   }
+ },
+ "una-e-falsa-prati-5": {
+  "account": "prati",
+  "didascalia": "Una è falsa, a Prati: quale? Scrivi 1, 2 o 3 nei commenti.\n\nFonti: Wikipedia, «Teatro Adriano», «Tranvia Roma-Civita Castellana», «Ottaviano (metropolitana di Roma)».\nImmagini: «Il Politeama Adriano di Roma, bruciato il 13 maggio» (1895), autore ignoto, pubblico dominio, da Wikimedia Commons; tram d'epoca, foto dor.szko (CC0), da Flickr; stazione di Ottaviano, foto Chris Sampson (CC BY 2.0), da Wikimedia Commons.",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-prati-5/una-e-falsa-prati-5.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-prati-5",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Prati: Teatro Adriano di legno (1895), tranvia Roma-Civita Castellana da piazza della Libertà, metro A capolinea Ottaviano 1980-1999",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-18T13:08:41+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-18T13:08:41+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-18T13:08:41+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-18: pronto per la coda",
+    "quando": "2026-12-18T13:17:08+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-18T13:17:08+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Prati 5: il teatro di legno, il tram, la metro a Ottaviano"
+ },
+ "una-e-falsa-prati-6": {
+  "account": "prati",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-prati-6/una-e-falsa-prati-6.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-prati-6",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Prati: ponte Nenni (metro A in superficie), terra di riporto contro le piene, lungotevere dei Mellini (bugia: mulini)",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-18T23:36:08+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-18T23:36:08+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-18T23:36:08+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Prati 6: la metro sul ponte Nenni, il terreno alzato, i Mellini"
  },
  "vip-aurelio-aurora-giovinazzo": {
   "account": "aurelio",
@@ -22626,6 +22923,7 @@
  },
  "vip-garbatella-agostino-di-bartolomei": {
   "account": "garbatella",
+  "confermato_il": "2026-12-18T11:36:30.144Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-agostino-di-bartolomei.mp4"
   },
@@ -22666,7 +22964,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "vip-del-quartiere",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -22696,6 +22994,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:32:32+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "vip garbatella agostino di bartolomei",
@@ -22914,6 +23218,7 @@
  },
  "vip-garbatella-francesco-zizola": {
   "account": "garbatella",
+  "confermato_il": "2026-12-18T11:36:24.993Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-francesco-zizola.mp4"
   },
@@ -22949,7 +23254,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "vip-del-quartiere",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -22979,6 +23284,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:32:17+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "vip garbatella francesco zizola",
@@ -23051,6 +23362,7 @@
  },
  "vip-garbatella-maurizio-arena": {
   "account": "garbatella",
+  "confermato_il": "2026-12-18T11:36:12.212Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte3-di-5/garbatella/vip-garbatella-maurizio-arena.mp4"
   },
@@ -23081,7 +23393,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "vip-del-quartiere",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -23111,6 +23423,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:32:01+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "vip garbatella maurizio arena",
@@ -24260,6 +24578,7 @@
  },
  "vip-monteverde-frida-giannini": {
   "account": "monteverde",
+  "confermato_il": "2026-12-18T11:32:52.055Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte4-di-5/monteverde/vip-monteverde-frida-giannini.mp4"
   },
@@ -24295,7 +24614,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "vip-del-quartiere",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -24325,6 +24644,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:30:07+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "vip monteverde frida giannini",
@@ -25852,6 +26177,7 @@
  },
  "vip-prati-francesco-saverio-nitti": {
   "account": "prati",
+  "confermato_il": "2026-12-18T11:33:34.656Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/estratti/vip-del-quartiere-tutti-i-reel-parte1-di-5/prati/vip-prati-francesco-saverio-nitti.mp4"
   },
@@ -25902,7 +26228,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "vip-del-quartiere",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "da valutare",
@@ -25938,6 +26264,12 @@
     "da": "materiali",
     "motivo": "in coda (regia, 16/12)",
     "quando": "2026-12-16T20:31:41+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-18T11:46:24+00:00"
    }
   ],
   "titolo": "vip prati francesco saverio nitti",

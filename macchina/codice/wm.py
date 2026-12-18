@@ -74,6 +74,7 @@ def misura_sicura(larghezza_file, voluta=1920):
 def miniatura(url_originale, larghezza_file, voluta=1920):
     """URL della miniatura standard di un file di Commons, costruito dall'URL dell'originale."""
     w = misura_sicura(larghezza_file, voluta)
+    url_originale = (url_originale or "").split("?", 1)[0]   # dal 19/12 l'API aggiunge ?utm_source=… all'URL
     m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/[^/]+)/(\w/\w\w)/([^/]+)$", url_originale or "")
     if not m:
         return None

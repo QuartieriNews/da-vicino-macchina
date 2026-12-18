@@ -416,8 +416,17 @@
     "giorno": "dom 27/12",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-prati-7",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Prati 7 - Viale delle Milizie",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 28/12",
@@ -430,8 +439,17 @@
     "giorno": "mar 29/12",
     "formato": "reel",
     "rubrica_giorno": "scorta (niente calcio)",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-prati-8",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Prati 8 - Piazza dei Tribunali",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mer 30/12",
@@ -453,8 +471,17 @@
     "giorno": "gio 31/12",
     "formato": "reel",
     "rubrica_giorno": "Il weekend",
-    "slot": null,
-    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+    "slot": {
+     "id": "chi-era-prati-9",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Prati 9 - Piazza Adriana",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "ven 1/1",
@@ -514,6 +541,16 @@
     "chiusa": true
    },
    {
+    "giorno": "ven 8/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:00",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
     "giorno": "sab 9/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
@@ -524,6 +561,221 @@
     "giorno": "dom 10/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 11/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": {
+     "id": "una-e-falsa-prati-5",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Una è falsa · Prati 5: il teatro di legno, il tram, la metro a Ottaviano",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:30",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 13/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 14/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:00",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 16/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 17/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 18/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:30",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 20/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 21/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:00",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 23/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 24/1",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 25/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:30",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 27/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 28/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:00",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
@@ -1138,8 +1390,17 @@
     "giorno": "mar 29/12",
     "formato": "reel",
     "rubrica_giorno": "scorta (niente calcio)",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-montesacro-7",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Montesacro 7 - Via Villa di Faonte",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mer 30/12",
@@ -1231,6 +1492,16 @@
     "chiusa": true
    },
    {
+    "giorno": "ven 8/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:25",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
     "giorno": "sab 9/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
@@ -1241,6 +1512,212 @@
     "giorno": "dom 10/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 11/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:55",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 13/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 14/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:25",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 16/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 17/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 18/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:55",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 20/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 21/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:25",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 23/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 24/1",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 25/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:55",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 27/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 28/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:25",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
@@ -1875,8 +2352,17 @@
     "giorno": "lun 28/12",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-centocelle-7",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Centocelle 7 - Via di Acqua Bullicante",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 29/12",
@@ -1984,6 +2470,16 @@
     "chiusa": true
    },
    {
+    "giorno": "ven 8/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:20",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
     "giorno": "sab 9/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
@@ -2014,6 +2510,212 @@
      "nota": "approvato da Riccardo il 13/12; nel pacco il 10/1 su istruzione della regia del 16/12"
     },
     "manca": null
+   },
+   {
+    "giorno": "lun 11/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:50",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 13/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 14/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:20",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 16/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 17/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 18/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:50",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 20/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 21/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:20",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 23/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 24/1",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 25/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:50",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 27/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 28/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:20",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -2820,8 +3522,17 @@
     "giorno": "lun 28/12",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-garbatella-7",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Garbatella 7 - Via Giovannipoli",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 29/12",
@@ -2938,6 +3649,16 @@
     "chiusa": true
    },
    {
+    "giorno": "ven 8/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:15",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
     "giorno": "sab 9/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
@@ -2948,6 +3669,212 @@
     "giorno": "dom 10/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 11/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:45",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 13/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 14/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:15",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 16/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 17/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 18/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:45",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 20/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 21/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:15",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 23/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 24/1",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 25/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:45",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 27/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 28/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:15",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
@@ -3555,8 +4482,17 @@
     "giorno": "mar 29/12",
     "formato": "reel",
     "rubrica_giorno": "scorta (niente calcio)",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-ostia-7",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Ostia 7 - Piazza Cesario Console",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mer 30/12",
@@ -3657,6 +4593,16 @@
     "chiusa": true
    },
    {
+    "giorno": "ven 8/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:05",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
     "giorno": "sab 9/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
@@ -3687,6 +4633,212 @@
      "nota": "approvato da Riccardo il 13/12 sera; riserva al posto di Scritto qui"
     },
     "manca": null
+   },
+   {
+    "giorno": "lun 11/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:35",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 13/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 14/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:05",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 16/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 17/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 18/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:35",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 20/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 21/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:05",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 23/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 24/1",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 25/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:35",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 27/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 28/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:05",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -4444,6 +5596,16 @@
     "chiusa": true
    },
    {
+    "giorno": "ven 8/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:10",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
     "giorno": "sab 9/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
@@ -4463,6 +5625,212 @@
     "giorno": "dom 10/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 11/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 12/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:40",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 13/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 14/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 15/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:10",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 16/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 17/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 18/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 19/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:40",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 20/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 21/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 22/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:10",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 23/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 24/1",
+    "formato": "reel",
+    "rubrica_giorno": "Scritto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 25/1",
+    "formato": "reel",
+    "rubrica_giorno": "Una è falsa",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "La schedina del quartiere",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "mar 26/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "18:40",
+    "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
+   },
+   {
+    "giorno": "mer 27/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "gio 28/1",
+    "formato": "reel",
+    "rubrica_giorno": "Il weekend",
+    "slot": null,
+    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Tutti al campo",
+    "slot": null,
+    "manca": "lo prepara la chat del calcio",
+    "chiusa": true
+   },
+   {
+    "giorno": "ven 29/1",
+    "formato": "reel",
+    "rubrica_giorno": "Chi era?",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "seconda": true,
+    "ora": "13:10",
+    "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }

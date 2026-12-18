@@ -432,8 +432,17 @@
     "giorno": "lun 28/12",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "una-e-falsa-prati-6",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Una è falsa · Prati 6: la metro sul ponte Nenni, il terreno alzato, i Mellini",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 29/12",
@@ -771,6 +780,13 @@
     "seconda": true,
     "ora": "13:00",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -1706,6 +1722,13 @@
     "seconda": true,
     "ora": "13:25",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -2695,6 +2718,13 @@
     "seconda": true,
     "ora": "13:20",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -3849,6 +3879,13 @@
     "seconda": true,
     "ora": "13:15",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -4804,6 +4841,13 @@
     "seconda": true,
     "ora": "13:05",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -5791,6 +5835,13 @@
     "seconda": true,
     "ora": "13:10",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
+   },
+   {
+    "giorno": "sab 30/1",
+    "formato": "reel",
+    "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"

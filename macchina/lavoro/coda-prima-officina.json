@@ -1,5 +1,305 @@
 [
  {
+  "id": "una-e-falsa-prati-5",
+  "rubrica": "Una è falsa",
+  "quartiere": "Prati",
+  "account": "prati",
+  "colore": "#2F3A4A",
+  "titolo": "Una è falsa · Prati 5: il teatro di legno, il tram, la metro a Ottaviano",
+  "sottotitolo": "Copre lun 11/1 · Una è falsa nuova dall'officina (giro di prova del 18/12): teatro Adriano di legno, tram da piazza della Libertà, metro A a Ottaviano. Bugia: la 2. Messa all'11/1 e non al 28/12 perché Perché…? Prati 3 (30/12) parla del tram 19 e Prati 2 (23/12) del tempio valdese: stesso tema a meno di 10 giorni.",
+  "durata_s": 50.9,
+  "video": "v/una-e-falsa-prati-5.mp4",
+  "copertina": "p/una-e-falsa-prati-5.jpg",
+  "voto_contenuto": 7.5,
+  "voto_reel": 8.0,
+  "motivi_contenuto": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Specificare brevemente nel terzo fatto che Ottaviano è stata capolinea per 19 anni prima del prolungamento verso Battistini, per rendere la chiusura ancora più incisiva."
+  ],
+  "motivi_reel": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Una è falsa, a Prati: quale? Scrivi 1, 2 o 3 nei commenti.\n\nFonti: Wikipedia, «Teatro Adriano», «Tranvia Roma-Civita Castellana», «Ottaviano (metropolitana di Roma)».\nImmagini: «Il Politeama Adriano di Roma, bruciato il 13 maggio» (1895), autore ignoto, pubblico dominio, da Wikimedia Commons; tram d'epoca, foto dor.szko (CC0), da Flickr; stazione di Ottaviano, foto Chris Sampson (CC BY 2.0), da Wikimedia Commons.",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-18 14:17",
+  "origine": "officina: giorni vuoti del Piano",
+  "nota": "Una è falsa nuova dall'officina (giro di prova del 18/12): teatro Adriano di legno, tram da piazza della Libertà, metro A a Ottaviano. Bugia: la 2. Messa all'11/1 e non al 28/12 perché Perché…? Prati 3 (30/12) parla del tram 19 e Prati 2 (23/12) del tempio valdese: stesso tema a meno di 10 giorni.",
+  "lancio": "Copre lun 11/1",
+  "lancio_ord": 20270111,
+  "avviso": "Controllo dei testi a schermo (zona_sicura.py, arrivato durante il giro): «fuori zona» in 10 fotogrammi su 24. Sono le carte sul tavolo in basso, parte del formato di Una è falsa: il punto interrogativo sul dorso e i timbri VERO/FALSO, che ripetono quello che la tabella in alto dice già dentro la zona sicura. Nessuna frase vietata. Da decidere in regia se il formato va cambiato."
+ },
+ {
+  "id": "chi-era-prati-9",
+  "rubrica": "Chi era?",
+  "quartiere": "Prati",
+  "account": "prati",
+  "colore": "#2F3A4A",
+  "titolo": "Prati 9 - Piazza Adriana",
+  "sottotitolo": "Copre gio 31/12 · Officina, prima prova del 18/12: puntata nuova di Chi era? dalla scheda «Soggetti da vicino» Piazza Adriana (Adriano, il mausoleo e le statue contro i Goti nel 537), verifica «confermato»; copione solo con i fatti della scheda.",
+  "durata_s": 60.3,
+  "video": "v/chi-era-prati-9.mp4",
+  "copertina": "p/chi-era-prati-9.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 8.0,
+  "motivi_contenuto": [
+   "Giudizio: Medio"
+  ],
+  "suggerimenti_contenuto": [
+   "Dare più risalto al legame toponomastico locale (i 'Prati di Castello') per rafforzare l'identità del quartiere invece di concentrarsi solo sulla storia romana generale"
+  ],
+  "motivi_reel": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Piazza Adriana porta il nome dell'imperatore che qui accanto si fece costruire la tomba: oggi è Castel Sant'Angelo. E nel 537, racconta Procopio, le sue statue finirono addosso ai Goti.\n\nSapevi che le statue di Adriano finirono addosso ai Goti? Scrivilo nei commenti.\n\nFonti: Turismo Roma, «Mausoleo di Adriano (Castel Sant'Angelo)» e «Rione XXII Prati»; ArcheoRoma, «Castel Sant'Angelo» (Procopio e l'assedio del 537).\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: Jebulon (CC0); Alexkom000 (CC BY 4.0); Marie-Lan Nguyen (Public domain); qwesy qwesy (CC BY 3.0); Jastrow (Public domain); Krzysztof Golik (CC BY-SA 4.0); Jan Goeree (CC0); Tancredi Scarpelli (Public domain); Enea Vico (?) e Antonio Lafreri (Public domain); Lalupa (CC BY-SA 3.0).\n\n#ChiEra #Prati #Roma #MunicipioI #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-18 12:07",
+  "origine": "officina: giorni vuoti del Piano",
+  "nota": "Officina, prima prova del 18/12: puntata nuova di Chi era? dalla scheda «Soggetti da vicino» Piazza Adriana (Adriano, il mausoleo e le statue contro i Goti nel 537), verifica «confermato»; copione solo con i fatti della scheda.",
+  "lancio": "Copre gio 31/12",
+  "lancio_ord": 20261231
+ },
+ {
+  "id": "chi-era-prati-7",
+  "rubrica": "Chi era?",
+  "quartiere": "Prati",
+  "account": "prati",
+  "colore": "#2F3A4A",
+  "titolo": "Prati 7 - Viale delle Milizie",
+  "sottotitolo": "Copre dom 27/12 · Puntata nuova di Chi era? (officina, 17/12) dalla scheda «Soggetti da vicino» Viale delle Milizie (Buffalo Bill e i butteri, 1890), verifica «confermato»; copione solo con i fatti della scheda.",
+  "durata_s": 55.3,
+  "video": "v/chi-era-prati-7.mp4",
+  "copertina": "p/chi-era-prati-7.jpg",
+  "voto_contenuto": 7.5,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Rendere la domanda finale più coinvolgente invece del semplice 'lo sapevi', per esempio chiedendo se parteggiano per i butteri o per i cowboy",
+   "A 30 s e 44 s sostituire le fotografie di persone con illustrazioni d'epoca, manifesti o incisioni storiche prive di fotografie reali",
+   "A 25 s e 35 s sostituire o arricchire i cartelli di solo testo/cifre con illustrazioni o scene visive dell'evento per evitare sequenze statiche"
+  ],
+  "motivi_reel": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Il viale dei butteri contro Buffalo Bill. Viale delle Milizie, la vecchia Piazza d'Armi e la sfida dell'8 marzo 1890.\n\nSapevi che a piazza Mazzini i butteri sfidarono Buffalo Bill? Scrivilo nei commenti.\n\nFonti: A. Pasqualini, «Personaggi di Roma antica nelle strade di Roma moderna»; Turismo Roma, «Giardini di piazza Mazzini»; AGI, «Quella volta che Augustarello domò Buffalo Bill» (6 marzo 2024).\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: autore ignoto (CC0); Carlomorino (Public domain); lienyuan lee (CC BY 3.0); Chabe01 (CC BY-SA 4.0); Albarubescens (CC BY-SA 4.0); autore ignoto (Public domain); Giovanni Fattori (Public domain); Moffett, Chicago (Public domain).\n\n#ChiEra #Prati #Roma #MunicipioI #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-17 10:33",
+  "origine": "officina: giorni vuoti del Piano",
+  "lancio": "Copre dom 27/12",
+  "lancio_ord": 20261227
+ },
+ {
+  "id": "chi-era-prati-8",
+  "rubrica": "Chi era?",
+  "quartiere": "Prati",
+  "account": "prati",
+  "colore": "#2F3A4A",
+  "titolo": "Prati 8 - Piazza dei Tribunali",
+  "sottotitolo": "Copre mar 29/12 · Puntata nuova di Chi era? (officina, 17/12) dalla scheda «Soggetti da vicino» Piazza dei Tribunali (Crepereia Tryphaena), verifica «confermato»; copione solo con i fatti della scheda.",
+  "durata_s": 63.5,
+  "video": "v/chi-era-prati-8.mp4",
+  "copertina": "p/chi-era-prati-8.jpg",
+  "voto_contenuto": 8.0,
+  "voto_reel": 8.5,
+  "motivi_contenuto": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Migliorare la domanda finale per stimolare l'interazione, chiedendo ad esempio se sono mai andati a vedere la bambola alla Centrale Montemartini o quale dettaglio del Palazzaccio li incuriosisce di più."
+  ],
+  "motivi_reel": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Sotto il Palazzaccio dormiva una ragazza con la sua bambola. Piazza dei Tribunali e Crepereia Tryphaena, ritrovata nel 1889.\n\nSapevi che sotto il Palazzaccio dormiva Crepereia? Scrivilo nei commenti.\n\nFonti: Centrale Montemartini (Musei Capitolini), «Crepereia Tryphaena» e «Sarcofago di Crepereia Tryphaena»; Turismo Roma, «Palazzo di Giustizia».\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: Lalupa (CC BY-SA 4.0); Jebulon (CC0); Diego Delso (CC BY-SA 4.0); Luciano Tronati (CC BY-SA 4.0); autore ignoto (Public domain); Briner2306 (CC BY-SA 4.0).\n\n#ChiEra #Prati #Roma #MunicipioI #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-17 10:34",
+  "origine": "officina: giorni vuoti del Piano",
+  "lancio": "Copre mar 29/12",
+  "lancio_ord": 20261229
+ },
+ {
+  "id": "chi-era-garbatella-7",
+  "rubrica": "Chi era?",
+  "quartiere": "Garbatella",
+  "account": "garbatella",
+  "colore": "#2F3A4A",
+  "titolo": "Garbatella 7 - Via Giovannipoli",
+  "sottotitolo": "Copre lun 28/12 · Puntata nuova di Chi era? (officina, 17/12) dalla scheda «Soggetti da vicino» Via Giovannipoli (le mura di Giovanni VIII), verifica «confermato»; copione solo con i fatti della scheda.",
+  "durata_s": 55.1,
+  "video": "v/chi-era-garbatella-7.mp4",
+  "copertina": "p/chi-era-garbatella-7.jpg",
+  "voto_contenuto": 8.0,
+  "voto_reel": 8.0,
+  "motivi_contenuto": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Correggere la pronuncia/trascrizione da 'Giovannopoli' e 'Gregorio Poli' a 'Giovannipoli' e 'Gregoriopoli'",
+   "Rendere la domanda finale più diretta e focalizzata sul luogo, chiedendo ad esempio se sono mai andati a vedere i resti dentro l'orto dei monaci"
+  ],
+  "motivi_reel": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "La città scomparsa con il nome di un papa. Via Giovannipoli e le mura di Giovanni VIII intorno a San Paolo.\n\nSapevi che San Paolo aveva le sue mura? Scrivilo nei commenti.\n\nFonti: Treccani, «Giovanni VIII»; Vatican News; Basilica di San Paolo fuori le mura, «Orto dei monaci».\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: Johann Nepomuk Schönberg (Public domain); Oleografia Panigati e Meneghini Milano (CC0); Alberto Fernandez Fernandez (CC BY 2.5); Utente1989 (CC BY-SA 4.0); Lalupa (CC BY-SA 3.0); Rita batacchi (CC BY-SA 4.0).\n\n#ChiEra #Garbatella #Roma #MunicipioVIII #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-17 10:34",
+  "origine": "officina: giorni vuoti del Piano",
+  "lancio": "Copre lun 28/12",
+  "lancio_ord": 20261228
+ },
+ {
+  "id": "chi-era-centocelle-7",
+  "rubrica": "Chi era?",
+  "quartiere": "Centocelle",
+  "account": "centocelle",
+  "colore": "#6A4C8C",
+  "titolo": "Centocelle 7 - Via di Acqua Bullicante",
+  "sottotitolo": "Copre lun 28/12 · Puntata nuova di Chi era? (officina, 17/12) dalla scheda «Soggetti da vicino» Via di Acqua Bullicante (il lago dell'ex SNIA), verifica «confermato»; copione solo con i fatti della scheda. La via è al Pigneto, nell'area della pagina: la voce lo dice.",
+  "durata_s": 55.1,
+  "video": "v/chi-era-centocelle-7.mp4",
+  "copertina": "p/chi-era-centocelle-7.jpg",
+  "voto_contenuto": 8.0,
+  "voto_reel": 6.5,
+  "motivi_contenuto": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Formulare la domanda finale in modo più aperto per stimolare i commenti sul quartiere (es. 'Sei mai stato al lago dell'Ex Snia?') invece di una chiusa da 'sì/no'.",
+   "A 0-2 s correggere la scritta e la voce iniziale: il canale è 'Centocelle da vicino' ma viene indicato e detto 'Pigneto'.",
+   "A 15 s ingrandire l'immagine del plastico del vulcano per riempire meglio il formato verticale ed evitare lo sfondo vuoto."
+  ],
+  "motivi_reel": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "L'acqua che ribolle e il lago nato da uno scavo. Via di Acqua Bullicante e il lago dell'ex SNIA.\n\nSapevi che il nome della via ricordava già quell'acqua? Scrivilo nei commenti.\n\nFonti: Studio geologico sull'ex SNIA Viscosa (FIDAF); AGI.\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: Albarubescens (CC BY-SA 4.0); Musei Civici di Velletri (CC0); Flazaza (CC BY-SA 4.0); Giacomo Ficola (CC BY 3.0).\n\n#ChiEra #Centocelle #Roma #MunicipioV #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-17 10:34",
+  "origine": "officina: giorni vuoti del Piano",
+  "lancio": "Copre lun 28/12",
+  "lancio_ord": 20261228
+ },
+ {
+  "id": "chi-era-ostia-7",
+  "rubrica": "Chi era?",
+  "quartiere": "Ostia",
+  "account": "ostia",
+  "colore": "#1F6E9C",
+  "titolo": "Ostia 7 - Piazza Cesario Console",
+  "sottotitolo": "Copre mar 29/12 · Puntata nuova di Chi era? (officina, 17/12) dalla scheda «Soggetti da vicino» Piazza Cesario Console (battaglia di Ostia, 849), verifica «confermato»; copione solo con i fatti della scheda.",
+  "durata_s": 61.5,
+  "video": "v/chi-era-ostia-7.mp4",
+  "copertina": "p/chi-era-ostia-7.jpg",
+  "voto_contenuto": 8.0,
+  "voto_reel": 7.5,
+  "motivi_contenuto": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Migliorare la domanda finale legandola anche alla piazza specifica, ad esempio: 'Sei mai passato a Piazza Cesario Console sapendo che qui si decise la salvezza di Roma?'",
+   "A 0:21 e 0:32 sostituire l'affresco di Raffaello già mostrato prima con illustrazioni o dettagli differenti dello scontro per evitare la ripetizione continua della stessa opera.",
+   "A 0:36 variare l'inquadratura del mare rispetto a quella iniziale di 0:08, usando ad esempio un mare agitato o in tempesta per accompagnare il testo."
+  ],
+  "motivi_reel": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Nell'849 una tempesta decise la battaglia di Ostia. Piazza Cesario Console e le navi contro i Saraceni.\n\nSapevi che a Ostia una tempesta decise una battaglia? Scrivilo nei commenti.\n\nFonti: Wikipedia, «Battaglia di Ostia (849)» (dal Liber Pontificalis); Musei Vaticani, «Stanza dell'Incendio di Borgo».\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: Raphael (Public domain); Utente1989 (CC BY-SA 4.0); Oleografia Panigati e Meneghini Milano (CC0); autore ignoto (Public domain).\n\n#ChiEra #Ostia #Roma #MunicipioX #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-17 10:34",
+  "origine": "officina: giorni vuoti del Piano",
+  "lancio": "Copre mar 29/12",
+  "lancio_ord": 20261229
+ },
+ {
+  "id": "chi-era-montesacro-7",
+  "rubrica": "Chi era?",
+  "quartiere": "Montesacro",
+  "account": "montesacro",
+  "colore": "#4F6B3A",
+  "titolo": "Montesacro 7 - Via Villa di Faonte",
+  "sottotitolo": "Copre mar 29/12 · Puntata nuova di Chi era? (officina, 17/12) dalla scheda «Soggetti da vicino» Via Villa di Faonte (Nerone), verifica «confermato»; copione solo con i fatti della scheda. L'identificazione della villa è incerta: la voce lo dice.",
+  "durata_s": 56.6,
+  "video": "v/chi-era-montesacro-7.mp4",
+  "copertina": "p/chi-era-montesacro-7.jpg",
+  "voto_contenuto": 8.0,
+  "voto_reel": 7.0,
+  "motivi_contenuto": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Rendere la domanda finale più coinvolgente per chi abita lì, chiedendo ad esempio se conoscevano gli scavi di via Passo del Turchino invece di un generico 'lo sapevi?'.",
+   "A 41 s sostituire il busto replicato con una foto dei resti archeologici o una mappa/inquadratura dell'incrocio tra via delle Vigne Nuove e via Passo del Turchino.",
+   "A 47 s cambiare l'immagine ripetuta del busto di Nerone con un'altra opera o un reperto differente per evitare la ripetizione."
+  ],
+  "motivi_reel": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "L'ultima notte di Nerone, forse a Montesacro. Via Villa di Faonte e il racconto di Svetonio.\n\nSapevi che forse Nerone è morto a Montesacro? Scrivilo nei commenti.\n\nFonti: Svetonio, «Vita di Nerone»; Turismo Roma, «Villa di Faonte».\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: shakko (CC BY-SA 4.0); Yair-haklai (CC BY-SA 4.0); Jamie Heath (CC BY-SA 2.0); Suetonius (Public domain).\n\n#ChiEra #Montesacro #Roma #MunicipioIII #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-17 10:35",
+  "origine": "officina: giorni vuoti del Piano",
+  "lancio": "Copre mar 29/12",
+  "lancio_ord": 20261229
+ },
+ {
   "id": "scritto-qui-prati-03-amicissimi",
   "rubrica": "Scritto qui",
   "quartiere": "Prati",
