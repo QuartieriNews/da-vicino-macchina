@@ -371,7 +371,7 @@ def main():
                     else:
                         n += 1
                 soggetti[(acc, rub)] = (f"fino a {n}" if senza_zona else n) if not sec else \
-                    f"{n} + {sec} di {next((s.get('zona') for s in schede if s.get('secondaria')), 'zona secondaria')} (al massimo 1 su 4)"
+                    f"{n} + {sec} nelle zone secondarie (al massimo 1 su 4)"
 
     # ── STATO.md ───────────────────────────────────────────────────────────────────────────────
     nomi = {p["id"]: p["nome"] for p in pagine}
