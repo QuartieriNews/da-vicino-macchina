@@ -2,6 +2,17 @@
 
 Preparato il 17/12 dalla chat della macchina (istruzione della regia approvata da Riccardo il 17/12, punto 5). **Il turno non è creato**: lo propone la regia a Riccardo. Questo file dice che cosa deve fare una sessione nuova, da sola, con questo repository.
 
+## Regole del giro (decise da Riccardo il 18/12)
+
+- **Un reel per giro.** Ogni giro è una sessione nuova che produce un solo reel, dall'inizio alla fine, e poi si chiude. Niente lavoro in parallelo: nessun agente che produce un altro reel nello stesso momento. Così ogni reel parte pulito, con in testa solo la scheda della rubrica e quella del soggetto.
+- **Più giri nella notte, a distanza.** Il turno notturno parte più volte, un'ora dopo l'altra (proposta: dall'1 alle 6). L'ora di distanza serve anche ai limiti di Wikimedia e delle voci di Gemini.
+- **Il cancello.** Un giro finisce solo quando il suo reel ha passato il controllo dei fotogrammi e i due revisori ed è in coda per Riccardo, oppure è scartato con il motivo scritto. Il giro dopo legge quell'esito prima di cominciare.
+- **Lo stop.** Se gli ultimi **3** reel dell'officina sono stati scartati di fila, il giro non produce: scrive il perché e si ferma, e a Riccardo arriva il messaggio con i motivi. Si riparte dopo che la regia ha capito e corretto la causa.
+- **Gli esiti** stanno in `officina/esiti.json`, una lista, il più recente per ultimo: `{"quando", "id", "pagina", "giorno", "esito": "in coda" | "scartato" | "fermo", "voti", "motivo"}`. Il diario dei giri, con tempi ed errori, sta in `officina/DIARIO.md`.
+- **Gli originali in attesa.** Il video 1080 di un reel in coda si salva nel ramo `uscite`, cartella `attesa/<id>.mp4`, con la sua riga in `attesa/indice.json`: serve a metterlo nel pacco dopo il sì di Riccardo, quando la sessione che l'ha fatto non c'è più.
+
+La sezione 2 qui sotto descrive il lavoro di una notte intera: con queste regole lo si fa un reel per giro.
+
 ## 1. Preparare l'ambiente (una volta per sessione)
 
 1. Clonare questo repository (ramo `main`) e il magazzino privato `QuartieriNews/da-vicino-materiali` (immagini, voci, musiche, effetti, con i cataloghi). Il pacco uscite è il ramo `uscite` di questo repository (clone sparso: vedi `claude/regia-da-vicino.md`, «Il pacco uscite»).

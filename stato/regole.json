@@ -122,5 +122,11 @@
     "Il «Buongiorno della regia» legge ancora solo programmazioni.json del repository: può segnare «non programmato» post che il turno ha programmato ma non è riuscito a scrivere lì.",
     "Questi avvisi si tolgono da regole.json quando non sono più veri."
   ],
-  "_avvisi": "Righe mostrate in cima a STATO.md: cose vere adesso che le fonti non sanno dire. Vanno tolte quando non servono più."
+  "_avvisi": "Righe mostrate in cima a STATO.md: cose vere adesso che le fonti non sanno dire. Vanno tolte quando non servono più.",
+  "officina": {
+    "reel_per_giro": 1,
+    "giri": "uno all'ora nella notte (proposta: dall'1 alle 6)",
+    "stop_scarti_di_fila": 3,
+    "_nota": "Decise da Riccardo il 18/12: un reel alla volta, ognuno in una sessione nuova, con il controllo dei fotogrammi e dei due revisori prima di chiudere il giro; stop dopo 3 reel scartati di fila. Dettagli in macchina/officina/OFFICINA.md, «Regole del giro»."
+  }
 }
