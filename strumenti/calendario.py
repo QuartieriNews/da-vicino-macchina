@@ -101,18 +101,19 @@ def main():
     a.add_argument("--oggi", default=None)
     a.add_argument("--manuale-fino", default="2026-12-06", help="fino a questa data i post del Piano sono stati programmati a mano")
     a.add_argument("--inizio", default="2026-12-01")
-    a.add_argument("--fine", default="2027-01-10")
+    a.add_argument("--fine", default=None, help="di default l'ultimo giorno del Piano (18/12: il Piano si allunga da solo)")
     a.add_argument("--settimana-da", default="2026-12-14", help="da questa data le caselle senza contenuto prendono la rubrica della settimana tipo")
     x = a.parse_args()
 
     oggi = dt.date.fromisoformat(x.oggi) if x.oggi else dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date()
     manuale = dt.date.fromisoformat(x.manuale_fino)
-    inizio, fine = dt.date.fromisoformat(x.inizio), dt.date.fromisoformat(x.fine)
+    inizio = dt.date.fromisoformat(x.inizio)
     settimana_da = dt.date.fromisoformat(x.settimana_da)
     uscite = json.load(open(x.uscite))
     prog = json.load(open(x.programmazioni))
     piano = json.load(open(x.piano))
     dec = json.load(open(x.decisioni)) if x.decisioni and os.path.exists(x.decisioni) else {}
+    fine = dt.date.fromisoformat(x.fine) if x.fine else max(data_piano(g["giorno"], 2026) for v in piano.values() for g in v.get("giorni", []))
 
     pagine = list(PAGINE)
     note = {p[0] for p in pagine}
@@ -121,30 +122,91 @@ def main():
             note.add(u["account"])
             pagine.append((u["account"], u["account"].replace("-", " ").title(), "#555555", u.get("ora", "18:30")))
 
-    pacco = {(u["data"], u["account"]): u for u in uscite}
+    # 18/12: dall'8/1 i giorni del calcio hanno due uscite per pagina; la seconda è la casella del Piano con "seconda": true
+    seconde_id = {}
+    for acc_, v_ in piano.items():
+        for g_ in v_.get("giorni", []):
+            if g_.get("seconda") and (g_.get("slot") or {}).get("id"):
+                seconde_id[(data_piano(g_["giorno"], 2026).isoformat(), acc_)] = g_["slot"]["id"]
+    pacco, pacco2, per_k = {}, {}, {}
+    for u in uscite:
+        per_k.setdefault((u["data"], u["account"]), []).append(u)
+    CALCIO_R = ("Tutti al campo", "La schedina del quartiere")
+    for k_, righe_ in per_k.items():
+        sec = next((u for u in righe_ if u["id"] == seconde_id.get(k_)), None)
+        if sec is None and len(righe_) > 1:   # due righe senza seconda casella nel Piano: la seconda è quella che non è del calcio
+            sec = next((u for u in righe_ if u.get("rubrica") not in CALCIO_R), righe_[-1])
+        if sec is not None:
+            pacco2[k_] = sec
+        resto_ = [u for u in righe_ if u is not sec]
+        if resto_:
+            pacco[k_] = resto_[0]
     in_bs = {}  # (data, account) -> id programmati in Business Suite secondo programmazioni.json
     for kk, vv in prog.items():
         if vv.get("stato") == "programmato" and kk.count("|") == 2:
             i_, d_, a_ = kk.split("|")
             in_bs.setdefault((d_, a_), []).append(i_)
-    slot = {}
+    slot, slot2 = {}, {}
     online = {}
     for acc, v in piano.items():
         online[acc] = v.get("online_dal")
         for g in v.get("giorni", []):
             d = data_piano(g["giorno"], 2026)
-            slot[(d.isoformat(), acc)] = g
+            if g.get("seconda"):
+                slot2[(d.isoformat(), acc)] = g
+            else:
+                slot[(d.isoformat(), acc)] = g
 
     if x.elenca_decisioni:
         ids = []
-        for (data, acc), g in slot.items():
+        for (data, acc), g in [(k, v) for k, v in slot.items()] + [(k, v) for k, v in slot2.items()]:
             s = g.get("slot") or {}
-            if acc in note and data not in RUBRICA_GIORNO and data >= max(oggi, manuale + dt.timedelta(days=1)).isoformat() and not g.get("chiusa") and s.get("id") and (data, acc) not in pacco:
+            nel_pacco = (pacco2 if g.get("seconda") else pacco).get((data, acc), {}).get("id") == s.get("id")
+            if acc in note and data not in RUBRICA_GIORNO and data >= max(oggi, manuale + dt.timedelta(days=1)).isoformat() and not g.get("chiusa") and s.get("id") and not nel_pacco:
                 ids.append(s["id"])
                 if s["id"].endswith("-carosello"):
                     ids.append(s["id"][: -len("-carosello")])
         print(json.dumps(sorted(set(ids))))
         return
+
+    def casella(d, acc, ora, n_pag, u, g, prevedi):
+        """Una casella (giorno × pagina × uscita): dal pacco, poi dal Piano, poi dalla settimana tipo."""
+        c = {"stato": "vuoto"}
+        if u:
+            p = prog.get(f'{u["id"]}|{u["data"]}|{acc}', {})
+            st = {"programmato": "programmato", "errore": "errore"}.get(p.get("stato"), "pronto")
+            if d < oggi and st == "programmato":
+                st = "uscito"
+            c = {"stato": st, "id": u["id"], "rubrica": u.get("rubrica") or rubrica_da_id(u["id"]), "formato": u.get("formato", ""),
+                 "titolo": titolo_da_didascalia(u.get("didascalia")), "ora": u.get("ora", ora)}
+            if p.get("nota"):
+                c["nota"] = p["nota"]
+        elif prevedi and d.isoformat() in RUBRICA_GIORNO:
+            c = {"stato": "previsto", "rubrica": RUBRICA_GIORNO[d.isoformat()], "ora": ora}
+        elif g is not None and not g.get("chiusa"):
+            s = g.get("slot") or {}
+            ora_g = g.get("ora") or ora
+            if s.get("id"):
+                c = {"id": s["id"], "rubrica": s.get("rubrica_nome") or rubrica_da_id(s["id"]), "formato": s.get("formato", ""),
+                     "titolo": s.get("titolo", ""), "ora": ora_g}
+                if d <= manuale:
+                    c["stato"] = "uscito" if d < oggi else "programmato"
+                    c["nota"] = "programmato a mano"
+                else:
+                    e = dec.get(s["id"], {})
+                    c["stato"] = {"approva": "approvato", "modifica": "da_modificare", "boccia": "bocciato"}.get(e.get("esito"), "da_approvare")
+                    if e.get("nota"):
+                        c["nota"] = e["nota"]
+                    base = s["id"][: -len("-carosello")] if s["id"].endswith("-carosello") else None
+                    if base and dec.get(base, {}).get("esito") == "approva" and c["stato"] != "approvato":
+                        c["alternativa"] = "reel della stessa storia già approvato"
+            elif g.get("seconda"):
+                c = {"stato": "previsto", "rubrica": g.get("rubrica_giorno"), "ora": ora_g, "nota": g.get("nota", "")}
+            elif g.get("manca"):
+                c = {"stato": "vuoto", "nota": str(g["manca"])}
+        elif prevedi and d >= settimana_da:
+            c = previsto(d, settimana_da, n_pag, ora)
+        return c
 
     giorni, conta = [], {}
     d = inizio
@@ -152,46 +214,19 @@ def main():
         celle = {}
         for n_pag, (acc, nome, col, ora) in enumerate(pagine):
             k = (d.isoformat(), acc)
-            c = {"stato": "vuoto"}
-            if k in pacco:
-                u = pacco[k]
-                p = prog.get(f'{u["id"]}|{u["data"]}|{acc}', {})
-                st = {"programmato": "programmato", "errore": "errore"}.get(p.get("stato"), "pronto")
-                if d < oggi and st == "programmato":
-                    st = "uscito"
-                c = {"stato": st, "id": u["id"], "rubrica": u.get("rubrica") or rubrica_da_id(u["id"]), "formato": u.get("formato", ""),
-                     "titolo": titolo_da_didascalia(u.get("didascalia")), "ora": u.get("ora", ora)}
-                if p.get("nota"):
-                    c["nota"] = p["nota"]
-            elif d.isoformat() in RUBRICA_GIORNO:
-                c = {"stato": "previsto", "rubrica": RUBRICA_GIORNO[d.isoformat()], "ora": ora}
-            elif k in slot and not slot[k].get("chiusa"):
-                g = slot[k]
-                s = g.get("slot") or {}
-                if s.get("id"):
-                    c = {"id": s["id"], "rubrica": s.get("rubrica_nome") or rubrica_da_id(s["id"]), "formato": s.get("formato", ""),
-                         "titolo": s.get("titolo", ""), "ora": ora}
-                    if d <= manuale:
-                        c["stato"] = "uscito" if d < oggi else "programmato"
-                        c["nota"] = "programmato a mano"
-                    else:
-                        e = dec.get(s["id"], {})
-                        c["stato"] = {"approva": "approvato", "modifica": "da_modificare", "boccia": "bocciato"}.get(e.get("esito"), "da_approvare")
-                        if e.get("nota"):
-                            c["nota"] = e["nota"]
-                        base = s["id"][: -len("-carosello")] if s["id"].endswith("-carosello") else None
-                        if base and dec.get(base, {}).get("esito") == "approva" and c["stato"] != "approvato":
-                            c["alternativa"] = "reel della stessa storia già approvato"
-                elif g.get("manca"):
-                    c = {"stato": "vuoto", "nota": str(g["manca"])}
-            elif d >= settimana_da:
-                c = previsto(d, settimana_da, n_pag, ora)
+            c = casella(d, acc, ora, n_pag, pacco.get(k), slot.get(k), True)
             if d.isoformat() in AVVISI and not (c.get("rubrica") in ("Tutti al campo", "La schedina del quartiere") and c["stato"] != "previsto"):
                 c["avviso"] = AVVISI[d.isoformat()]
-            altri = [i for i in in_bs.get(k, []) if i != c.get("id")]
+            altri = [i for i in in_bs.get(k, []) if i not in (c.get("id"), (pacco2.get(k) or {}).get("id"))]
             if altri and d >= oggi:
                 testo = "In Business Suite è ancora programmato " + ", ".join(altri) + ": va cancellato" + (" e sostituito con questo." if c.get("id") else ".")
                 c["avviso"] = testo + (" " + c["avviso"] if c.get("avviso") else "")
+            if k in pacco2 or k in slot2:
+                c2 = casella(d, acc, ora, n_pag, pacco2.get(k), slot2.get(k), False)
+                if c2.get("stato") != "vuoto" or c2.get("nota"):
+                    c["seconda"] = c2
+                    if d >= oggi:
+                        conta[c2["stato"]] = conta.get(c2["stato"], 0) + 1
             celle[acc] = c
             if d >= oggi:
                 conta[c["stato"]] = conta.get(c["stato"], 0) + 1
@@ -201,6 +236,7 @@ def main():
     out = {
         "aggiornato": dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime("%Y-%m-%dT%H:%M"),
         "oggi": oggi.isoformat(),
+        "fine": fine.isoformat(),
         "pagine": [{"id": p[0], "nome": p[1], "colore": p[2], "ora": p[3]} for p in pagine],
         "conta_da_oggi": conta,
         "fonti": "Pacco uscite e programmazioni (ramo uscite di QuartieriNews/da-vicino-macchina), Piano e decisioni della pagina-coda; fino al "

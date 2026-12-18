@@ -147,7 +147,7 @@ for acc in ["prati", "ostia", "monteverde", "garbatella", "centocelle", "montesa
             reel(src_, f"{OUT}/{rel}", copia=i.startswith("vip-") and os.path.getsize(src_) < 20 * 2**20)
         else:
             carosello(f"{M}/{r['file']['schede']}", f"{OUT}/{rel}")
-        righe.append({"data": data, "account": acc, "asset_id": ASSET[acc], "ora": ORA[acc], "id": i,
+        righe.append({"data": data, "account": acc, "asset_id": ASSET[acc], "ora": g.get("ora") or ORA[acc], "id": i,  # 18/12: la seconda uscita del giorno ha la sua ora
                       "rubrica": g["rubrica_giorno"] if s.get("rubrica_nome") is None else s["rubrica_nome"],
                       "formato": formato, "file": rel, "didascalia": pulisci(didascalia(i, acc)),
                       "approvato_il": (r.get("confermato_il") or "2026-11-30")[:10]})

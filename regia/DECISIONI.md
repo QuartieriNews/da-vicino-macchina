@@ -21,3 +21,9 @@ Una riga per decisione, la più recente in fondo. Le decisioni prima del 18/12 s
 - Riccardo: «ok approvato. Procediamo», sulla proposta della regia: portare Il Quizzone e Una è falsa nell'officina, così produce più di Chi era?; quando la prova in una sessione nuova passa, i giri passano da 6 a 12 al giorno e poi a 18 per il recupero (circa 100 reel mancanti per arrivare a 28 giorni di anticipo).
 - Fatto: codice in `macchina/quiz/` (formato corretto della prova HyperFrames del 2/12: domanda entro 12 s, terzo basso pieno, coda di 2 s, nessuna riga «realizzato con l'IA»), sezione 6 di `macchina/officina/OFFICINA.md`, `stato/regole.json` (voce `officina`). Prova senza spesa sui due reel del 2/12: entrambi rifatti dall'inizio alla fine (Una è falsa in 6 minuti, il Quizzone in 10: la grana di pellicola rallenta il render).
 - Proposta di Claude (non decisa da Riccardo): i quiz coprono le loro caselle, il martedì di scorta e le caselle di scorta; le caselle di VIP, Dipinto qui e Scritto qui solo a meno di 7 giorni e se non c'è altro.
+
+## 18/12, 13:31 · Il Piano oltre il 10/1 e la seconda uscita dei giorni del calcio
+
+- Riccardo: «prossimo punto». Il punto della regia era mettere nel Piano le caselle della seconda Chi era? del venerdì (dall'8/1).
+- Trovato: il Piano finiva il 10/1 e `officina/in_coda.py` assegnava giorni solo tra il 22/12 e il 10/1; tutto il sistema (Piano, pacco, calendario) prevedeva un'uscita al giorno per pagina. Con 12 giri a notte i reel per dopo il 10/1 sarebbero rimasti senza giorno.
+- Fatto: `strumenti/piano_avanti.py` (Piano sempre a 42 giorni, seconda casella dei giorni del calcio: venerdì Chi era? alle 13:00, martedì l'altro quiz), `in_coda.py` con finestra mobile di 28 giorni e scelta della casella giusta nei giorni doppi, `pacco.py` con l'ora della casella, `strumenti/calendario.py` e la pagina «Calendario da vicino» con la seconda uscita sotto la casella del giorno e il calendario fino all'ultimo giorno del Piano.

@@ -18,6 +18,7 @@ PK = {}; exec(src[:src.index("def reel(")], PK)
 sys.argv = sys_argv
 
 OGGI = time.strftime("%Y-%m-%d")  # 18/12: data del giro, non più fissa
+OGGI_D = dt.date.fromisoformat(OGGI)
 REV = json.load(open("lavoro/rivedi16.json"))
 NOMI_RUB = {"il-quizzone": "Il Quizzone", "una-e-falsa": "Una è falsa", "chi-era": "Chi era?",
             "vip-del-quartiere": "I VIP del quartiere", "scritto-qui": "Scritto qui", "dipinto-qui": "Dipinto qui"}
@@ -63,20 +64,26 @@ def main():
         if g.get("chiusa"): return "calcio" if "calcio" in (g.get("manca") or "") else "pacco"
         return (g.get("slot") or {}).get("rubrica")
 
-    def giorno(acc, d):
-        return next((g for g in L[acc]["giorni"] if iso(g["giorno"]) == d), None)
+    def giorni_di(acc, d):  # 18/12: dall'8/1 i giorni del calcio hanno due caselle (la seconda ha "seconda": true e "ora")
+        return [g for g in L[acc]["giorni"] if iso(g["giorno"]) == d]
+
+    def giorno(acc, d, rubrica=None):
+        """La casella libera di quel giorno: prima quella della rubrica del contenuto, poi un'altra libera e non chiusa."""
+        libere = [g for g in giorni_di(acc, d) if not g.get("chiusa") and not (g.get("slot") or {}).get("id")]
+        nome = NOMI_RUB.get(rubrica)
+        return next((g for g in libere if g.get("rubrica_giorno") == nome), libere[0] if libere else None)
 
     def va_bene(acc, g, rubrica):
         d = iso(g["giorno"])
-        vicini = [giorno(acc, d + dt.timedelta(days=k)) for k in (-1, 1)]
+        vicini = [v for k in (-1, 0, 1) for v in giorni_di(acc, d + dt.timedelta(days=k)) if v is not g]
         return all(rub(v) != rubrica for v in vicini)
 
     posti = {}
     # 1) martedì 22/12, giorni fissati
     for i, tipo, nota, gg in LISTA:
         if gg:
-            acc = R.righe[i]["account"]; g = giorno(acc, iso(gg))
-            assert g and not (g.get("slot") or {}).get("id"), (i, gg)
+            acc = R.righe[i]["account"]; g = giorno(acc, iso(gg), R.righe[i]["rubrica"])
+            assert g, ("nessuna casella libera", i, gg)
             posti[i] = g
             g["slot"] = {"id": i, "rubrica": R.righe[i]["rubrica"]}
     # 2) poi Prati dal 24/12, poi le altre pagine, in ordine di data
@@ -86,7 +93,8 @@ def main():
         cand = [x for x in resto if R.righe[x[0]]["account"] == acc]
         for g in L[acc]["giorni"]:
             d = iso(g["giorno"])
-            if not (dt.date(2026, 12, 22) <= d <= dt.date(2027, 1, 10)) or g.get("chiusa") or (g.get("slot") or {}).get("id"):
+            # 18/12: finestra mobile, da domani a 28 giorni (prima era fissa, 22/12-10/1)
+            if not (OGGI_D < d <= OGGI_D + dt.timedelta(days=28)) or g.get("chiusa") or (g.get("slot") or {}).get("id"):
                 continue
             c = next((x for x in cand if va_bene(acc, g, R.righe[x[0]]["rubrica"])), None)
             if not c: continue
@@ -122,7 +130,7 @@ def main():
         vecchio = next((x for x in C if x["id"] == i), None)
         it = {"id": i, "rubrica": NOMI_RUB[r["rubrica"]], "quartiere": NOME_ACC[acc], "account": acc,
               "colore": COLORI.get(acc, "#2F3A4A"), "titolo": r.get("titolo") or i,
-              "sottotitolo": f"Copre {g['giorno']} · {nota}", "durata_s": round(dur, 1),
+              "sottotitolo": f"Copre {g['giorno']}" + (f" alle {g['ora']}" if g.get("seconda") else "") + f" · {nota}", "durata_s": round(dur, 1),
               "video": f"v/{i}.mp4", "copertina": f"p/{i}.jpg", "voto_contenuto": vc, "voto_reel": vr,
               "motivi_contenuto": [m for m in motivi_c if m], "suggerimenti_contenuto": sugg,
               "motivi_reel": [m for m in motivi_r if m], "suggerimenti_reel": [],
@@ -130,7 +138,7 @@ def main():
               "didascalia_nota": "" if cap else "La didascalia arriva con i materiali del post.",
               "carosello": None, "stato": "da_confermare", "versione": ((vecchio or {}).get("versione") or 1) + (1 if vecchio else 0),
               "inserito": time.strftime("%Y-%m-%d %H:%M"), "origine": "officina: giorni vuoti del Piano", "nota": nota,
-              "lancio": f"Copre {g['giorno']}",
+              "lancio": f"Copre {g['giorno']}" + (f" alle {g['ora']}" if g.get("seconda") else ""),
               "lancio_ord": int(iso(g["giorno"]).strftime("%Y%m%d"))}
         nuovi.append(it)
         g["slot"] = {"id": i, "rubrica": r["rubrica"], "rubrica_nome": NOMI[r["rubrica"]], "titolo": r.get("titolo") or i,
@@ -140,7 +148,7 @@ def main():
         print(g["giorno"], acc, i, vc, vr, flush=True)
     # in cima alla coda: prima il 22/12 (Prati per primo), poi Prati, poi le altre pagine per data
     pos = {a: k for k, a in enumerate(ordine)}
-    nuovi.sort(key=lambda x: (x["lancio_ord"] != 20261222, x["account"] != "prati", x["lancio_ord"], pos[x["account"]]))
+    nuovi.sort(key=lambda x: (x["lancio_ord"], pos[x["account"]]))
     ids = {x["id"] for x in nuovi}
     C = nuovi + [x for x in C if x["id"] not in ids]
     R.salva()
