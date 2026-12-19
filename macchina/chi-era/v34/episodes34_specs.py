@@ -234,7 +234,7 @@ V34[s] = dict(
     scenes=[
         plaque(s, "È via", "Gordiani · Municipio V"),
         P(s, "photo", "Sono tre", "File:Roman Coin, Sestertius of Gordian III (FindID 576332).jpg", "Gordiano III, il nipote, su una moneta", "nipote,",
-          credit="Portable Antiquities Scheme · CC BY-SA 2.0"),
+          credit="Portable Antiquities Scheme · CC BY-SA 2.0", zoom=[1.30, 1.36], **{"from": [0.31, 0.41], "to": [0.31, 0.39]}),   # 19/12: la moneta col ritratto, senza il metro della foto
         P(s, "photo", "Il primo, Gordiano", "File:Bust of Gordian I - Palazzo Nuovo - Musei Capitolini - Rome 2016 (2).jpg", None, None, credit="Foto José Luiz · CC BY-SA 4.0",
           namecard={"title": "Gordiano I", "sub": "il nonno · busto ai Musei Capitolini", "cue": C(s, "Gordiano,")}),
         P(s, "photo", "Nel 238", "File:Sesterzio in rame di Gordiano I.jpg", "238 · imperatore: una sua moneta", "imperatore,", credit="Foto CRIX · CC BY-SA 4.0"),

@@ -29,6 +29,8 @@ MUSICA = {**{f"antica_{n}": f"chi-era-roma-antica-0{n}" for n in range(1, 5)},
           "antica": "chi-era-roma-antica-01", "rinasc": "chi-era-rinascimento-seicento-01", "otto": "chi-era-ottocento-01",
           "medievale_a": "chi-era-medioevo-canossa-02", "medievale_b": "chi-era-medioevo-canossa-01",
           "caffe_1": "chi-era-racconto-caffe-romano-01", "caffe_2": "chi-era-racconto-caffe-romano-02"}
+EFFETTI = {"battle": "chi-era-battaglia-nella-nebbia-01.mp3", "applause": "chi-era-applausi-all-opera-01.mp3",
+           "sea": "chi-era-mare-e-gabbiani-01.mp3"}   # nomi del vecchio motore → effetti/ del magazzino
 
 
 def chiave(u):
@@ -85,7 +87,14 @@ def main(mpath):
             continue
         if "/data/maps/" in p:
             via = f"{m['street']['kind']} {m['street']['name']}".lower()
-            r = next((r for r in cat if r["quartiere"].lower() == m["account"].lower() and r["soggetto"].lower() == f"mappa di {via}"), None)
+            per_nome = f"chi-era-mappa-{os.path.basename(p)}"          # chi-era-mappa-<slug>[_wide].png, come la disegna il motore
+            if any(r["file"] == per_nome for r in cat):
+                collega(p, f"immagini/{per_nome}")
+                fatto.append(os.path.basename(p))
+                continue
+            stessa = [r for r in cat if r["quartiere"].lower() == m["account"].lower()]
+            r = next((r for r in stessa if r["soggetto"].lower() == f"mappa di {via}"), None) or \
+                next((r for r in stessa if r["soggetto"].lower().startswith(f"mappa di {via} (")), None)   # «(via in oro…)»
         else:
             c = per_percorso.get(p)
             nome = per_fonte.get(chiave(c.get("page") or c.get("title"))) if c else None
@@ -101,6 +110,16 @@ def main(mpath):
         nome = os.path.splitext(os.path.basename(mu))[0]
         collega(mu, f"musica/{MUSICA.get(nome, nome)}.mp3")
         fatto.append(os.path.basename(mu))
+    # effetti del vecchio motore (data/sfx/<nome>.wav) → magazzino effetti/ (dal 19/12)
+    for x in m.get("sfx", []):
+        f = x.get("file", "")
+        if f and not os.path.exists(f):
+            nome = os.path.splitext(os.path.basename(f))[0]
+            if nome not in EFFETTI:
+                manca.append(f)
+                continue
+            collega(f, f"effetti/{EFFETTI[nome]}")
+            fatto.append(f"effetto {EFFETTI[nome]}")
     # voce e tempi
     if not os.path.exists(m["voice"]):
         via = f"{m['street']['kind']} {m['street']['name']}"
