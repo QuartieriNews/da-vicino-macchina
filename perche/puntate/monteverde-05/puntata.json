@@ -1,0 +1,336 @@
+{
+  "numero": 5,
+  "seguito": "si chiama così",
+  "quartiere": "Monteverde",
+  "titolo": "Perché si chiama Monteverde, se il suo tufo è giallo?",
+  "durata": 72.1,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Monteverde, tufo lionato, cave sotterranee, Gianicolo, Mons Aureus, Monte d'Oro, San Pietro in Montorio."
+  },
+  "ancore": {
+    "hook": 0,
+    "monteverde1": "monteverde",
+    "tufo1": "tufo",
+    "giallo1": "giallo",
+    "siamo": "siamo",
+    "sotto": "sotto",
+    "gallerie": "gallerie",
+    "secoli": "secoli",
+    "cavato": "cavato",
+    "torniamo": "torniamo",
+    "secondo": "secondo",
+    "collina1": "collina",
+    "cavare": "cavare",
+    "roma": "roma",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "roma"
+    },
+    "ultime": "ultime",
+    "novecento": "novecento",
+    "esplosivo": "l'esplosivo",
+    "lionato": "lionato",
+    "leone": "leone",
+    "giallo2": {
+      "parola": "giallo",
+      "dopo": "leone"
+    },
+    "allora1": "allora",
+    "verde2": "verde",
+    "due": "due",
+    "alcuni": "alcuni",
+    "riflesso": "riflesso",
+    "verdastro": "verdastro",
+    "altri": "altri",
+    "campi": "campi",
+    "vigne": "vigne",
+    "ville": "ville",
+    "vicinoE": {
+      "parola": "e",
+      "dopo": "ville"
+    },
+    "vicino": "vicino",
+    "medioevo": "medioevo",
+    "gianicolo": "gianicolo",
+    "mons": "mons",
+    "oro1": "d'oro",
+    "sabbia": "sabbia",
+    "pietro": "pietro",
+    "montorio": "montorio",
+    "risp": {
+      "parola": "e",
+      "dopo": "montorio"
+    },
+    "leggenda": "leggenda",
+    "documento": "documento",
+    "sicuro": "sicuro",
+    "terra": "terra",
+    "oro2": {
+      "parola": "d'oro",
+      "dopo": "terra"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "oro2"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "verde",
+      "da": "allora1"
+    },
+    {
+      "nome": "vicino",
+      "da": "vicinoE"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "monteverde1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "giallo1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "sotto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "gallerie",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "secoli",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "secondo",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-880",
+      "su": "collina1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "roma",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "ultime",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "novecento",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "esplosivo",
+      "sposta": -0.02,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-940",
+      "su": "lionato",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "leone",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "allora1",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "due",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "alcuni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "altri",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "vigne",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "ville",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "vicinoE",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "vicino",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "mons",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "oro1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "pietro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "leggenda",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "documento",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "terra",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Pleiades, «Monteverde» (Gianicolo): tufo cavato sulla collina dal II secolo a.C. — https://pleiades.stoa.org/places/422978",
+    "ISPRA, Memorie descrittive della Carta geologica d'Italia 99 (Lanzini): cava sotterranea di tufo lionato a Monteverde attiva fino ai primi decenni del Novecento, anche con l'esplosivo — https://www.isprambiente.gov.it/it/pubblicazioni/periodici-tecnici/memorie-descrittive-della-carta-geologica-ditalia/memdes99/memdes_99_lanzini.pdf",
+    "Telepass Moveo, «Monteverde»: il nome dal tufo di colore verde-giallognolo — https://moveo.telepass.com/monteverde-quartiere-roma/",
+    "Romeing, «Quartiere Monteverde»: il nome dal verde di ville e campi o dal tufo verdognolo — https://www.romeing.it/it/quartiere-monteverde-roma/",
+    "Turismo Roma, Gianicolo: nel Medioevo Mons Aureus per il colore della sabbia, da cui San Pietro in Montorio — https://turismoroma.it/it/node/683"
+  ]
+}

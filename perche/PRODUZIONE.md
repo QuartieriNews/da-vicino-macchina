@@ -125,7 +125,7 @@ Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per crear
 | 5 | garbatella-04 · Il ponte Giulio Rocco | nove anni? | Vindemiatrix | 27/12 | ✅ fatta 19/12 20:30, 74 s, −15,5 LUFS; in attesa del via di Riccardo |
 | 6 | montesacro-04 · L'Acqua Sacra | alla fonte? | Umbriel | 27/12 | ✅ fatta 19/12 21:35, 70,5 s, −15,5 LUFS; due frasi cambiate per la voce («si scava un pozzo» si sentiva «puzzo» → «si scava in profondità»; «Perché alla fonte» si sentiva «per chi ha la fonte» → «Perché vanno alla fonte», riletta a parte e montata); in attesa del via di Riccardo |
 | 7 | prati-05 · Lo stemma | il castello? | Vindemiatrix | 2/1 | ✅ fatta 19/12 22:35, 63,9 s, −15,5 LUFS; in attesa del via di Riccardo |
-| 8 | monteverde-05 · Il nome | si chiama così? | Umbriel | 2/1 | da fare |
+| 8 | monteverde-05 · Il nome | si chiama così? | Umbriel | 2/1 | ✅ fatta 19/12 23:58, 72,1 s, −15,5 LUFS; la prima richiesta di voce rifiutata da Gemini (SAFETY, senza audio), la seconda buona; «Perché Monteverde, allora?» si sentiva «per chi monte verde» → «E allora, perché si chiama Monteverde?», riletta a parte e montata; in attesa del via di Riccardo |
 | 9 | ostia-05 · La scogliera | sott'acqua? | Vindemiatrix | 2/1 | da fare |
 | 10 | centocelle-05 · L'aeroporto | senza aerei? | Umbriel | 3/1 | da fare |
 | 11 | garbatella-05 · Il lotto 24 | un architetto? | Vindemiatrix | 2/1 | da fare |
