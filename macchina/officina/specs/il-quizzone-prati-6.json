@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-prati-6",
+ "pagina": "Prati",
+ "q": "Prati",
+ "apertura_sopra": "Quartiere",
+ "year": 1917,
+ "color": "#8E3B46",
+ "puntata": "Puntata 6 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-prati-suffragio-lungotevere.jpg",
+  "credit": "Foto Lalupa · CC BY-SA 3.0",
+  "pos": "37% 60%"
+ },
+ "line": "Pochi la indovinano.",
+ "themes": [
+  "Chiese",
+  "Strade",
+  "Mercati",
+  "Treni",
+  "Parole",
+  "Teatri",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1917 · Lungotevere Prati",
+ "question": "La chiesa tutta guglie del lungotevere ha un soprannome. Quale?",
+ "options": [
+  "Piccola Notre-Dame",
+  "Piccolo Duomo",
+  "Piccola Westminster"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/dipinto-qui-prati-sacro-cuore-del-suffragio.jpg",
+  "credit": "Foto acediscovery · CC BY 4.0",
+  "pos": "50% 45%"
+ },
+ "reveal_cap": "Il <em>piccolo Duomo</em> di Milano",
+ "chip": "La facciata? Tutta in cemento armato",
+ "rad_q": "Che forma ha l'ex voto nella croce?",
+ "rad_hint": "C<span id=\"rd-qm\">????</span>",
+ "rad": {
+  "img": "immagini/quiz-prati-suffragio.jpg",
+  "credit": "Foto Carlo Raso · pubblico dominio",
+  "pos": "50% 15%"
+ },
+ "sources": "Fonti: Wikipedia, «Chiesa del Sacro Cuore del Suffragio»<br>Foto: Lalupa (CC BY-SA 3.0), acediscovery (CC BY 4.0), Carlo Raso (pubblico dominio)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Quartiere Prati, millenovecentodiciassette. Pochi la indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Prati!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: chiese!",
+  "a5": "Lungotevere Prati, accanto al Palazzo di Giustizia, apre una chiesa tutta guglie. Come la chiamano? Forse la piccola Notre-Dame? Forse il piccolo Duomo di Milano? Forse la piccola Westminster? Cinque secondi!",
+  "a6": "Il piccolo Duomo di Milano! È il Sacro Cuore del Suffragio, con diciannove statue di santi. E oggi in pochi lo sanno: la facciata è tutta in cemento armato.",
+  "a7": "Raddoppi? Nella croce in cima al campanile c'è un piccolo ex voto. Che forma ha? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1917"
+  ],
+  "riga": [
+   "a1",
+   "pochi"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "sacro"
+  ],
+  "chip": [
+   "a6",
+   "oggi"
+  ],
+  "rad_q": [
+   "a7",
+   "nella"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-prati-6/voci/il-quizzone-prati-6-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-prati-6/voci/il-quizzone-prati-6-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-prati-6/voci/il-quizzone-prati-6-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-prati-6/voci/il-quizzone-prati-6-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-prati-6/voci/il-quizzone-prati-6-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-prati-6/voci/il-quizzone-prati-6-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-prati-6/voci/il-quizzone-prati-6-a7.mp3"
+ }
+}

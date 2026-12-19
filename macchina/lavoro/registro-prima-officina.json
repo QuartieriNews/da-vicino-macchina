@@ -10692,7 +10692,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "circonvallazione Gianicolense, la più antica delle circonvallazioni di Roma (piano regolatore 1909); raddoppio: il ponte sul Tevere sullo stesso asse (ponte Testaccio)",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10710,6 +10710,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-19T09:34:24+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-19: pronto per la coda",
+    "quando": "2026-12-19T09:37:58+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-19T09:37:58+00:00"
    }
   ],
   "titolo": "Il Quizzone · Monteverde 6: 1909, la circonvallazione Gianicolense"
@@ -10851,6 +10863,40 @@
    }
   ],
   "titolo": "Il Quizzone · Prati 5: 1928, la fontana di piazza dei Quiriti"
+ },
+ "il-quizzone-prati-6": {
+  "account": "prati",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-prati-6/il-quizzone-prati-6.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-prati-6",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Chiesa del Sacro Cuore del Suffragio, lungotevere Prati: il soprannome «piccolo Duomo di Milano»; raddoppio: l'ex voto a forma di cuore nella croce del campanile",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-19T10:41:30+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-19T10:41:30+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-19T10:41:30+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Prati 6: 1917, il piccolo Duomo del lungotevere"
  },
  "il-weekend-aurelio-2026-12-12-reel": {
   "account": "aurelio",
