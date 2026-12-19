@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-centocelle-5",
+ "pagina": "Centocelle",
+ "q": "Centocelle",
+ "color": "#6A4C8C",
+ "h1": "Tre cose sul quartiere Centocelle.",
+ "h2": "Una me la sono inventata.",
+ "lie": 1,
+ "cards": [
+  {
+   "text": "Nel 1951 la futura regina Elisabetta II visitò il Borgo Ragazzi don Bosco.",
+   "short": "La visita di Elisabetta",
+   "chip": "Elisabetta e Filippo, 1950-51",
+   "img": "immagini/quiz-centocelle-elisabetta-filippo-1951.jpg",
+   "pos": "50% 36%",
+   "credit": "Studio of Baron · CC BY 2.0",
+   "note": "Vero: aprile 1951"
+  },
+  {
+   "text": "Il tram 19 parte da piazza dei Gerani e arriva fino al Colosseo.",
+   "short": "Il 19 fino al Colosseo",
+   "chip": "Il tram a piazza dei Gerani",
+   "img": "immagini/quiz-centocelle-tram-piazza-gerani.jpg",
+   "pos": "45% 55%",
+   "credit": "Foto Kurt Rasmussen · Commons, attribuzione",
+   "note": "Va a piazza Risorgimento"
+  },
+  {
+   "text": "Per sette mesi la metro C è finita qui, alla stazione Parco di Centocelle.",
+   "short": "Il capolinea della metro C",
+   "chip": "Stazione Parco di Centocelle",
+   "img": "immagini/quiz-centocelle-metro-c-parco-di-centocelle.jpg",
+   "pos": "65% 55%",
+   "credit": "Foto CAPTAIN RAJU · CC BY-SA 4.0",
+   "note": "Vero: 2014-2015"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Centocelle», «Prenestino-Centocelle», «Parco di Centocelle (metropolitana di Roma)», «Linea C (metropolitana di Roma)»<br>Foto: Studio of Baron (Library and Archives Canada, CC BY 2.0), Kurt Rasmussen (Commons, attribuzione), CAPTAIN RAJU (CC BY-SA 4.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose sul quartiere Centocelle. Una me la sono inventata.",
+  "b2": "Uno. Nel millenovecentocinquantuno la futura regina Elisabetta visitò il Borgo don Bosco.",
+  "b3": "Due. Il tram diciannove parte da piazza dei Gerani e arriva fino al Colosseo.",
+  "b4": "Tre. Per sette mesi la metro C è finita qui, alla stazione Parco di Centocelle.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: vero. Era l'aprile del millenovecentocinquantuno.",
+  "b7": "Due: falso! Il diciannove arriva a piazza Risorgimento, a due passi da San Pietro: attraversa mezza Roma.",
+  "b8": "Tre: vero. Fino al giugno del duemilaquindici, quando la linea arrivò a Lodi.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b7",
+   "falso"
+  ],
+  "fix": [
+   "b7",
+   "il"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b1.mp3",
+  "b2": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b2.mp3",
+  "b3": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b3.mp3",
+  "b4": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b4.mp3",
+  "b5": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b5.mp3",
+  "b6": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b6.mp3",
+  "b7": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b7.mp3",
+  "b8": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b8.mp3",
+  "b9": "/home/claude/lavoro-quiz/una-e-falsa-centocelle-5/voci/una-e-falsa-centocelle-5-b9.mp3"
+ }
+}
