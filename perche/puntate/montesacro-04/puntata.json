@@ -1,0 +1,374 @@
+{
+  "numero": 4,
+  "seguito": "alla fonte",
+  "quartiere": "Montesacro",
+  "titolo": "Perché a Montesacro la gente va a riempire le bottiglie a una fonte?",
+  "durata": 70.5,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Montesacro, via Passo del Furlo, Acqua Sacra, Città Giardino Aniene, Monte Sacro, Marco Lodoli, cannelle, nasone."
+  },
+  "ancore": {
+    "hook": 0,
+    "bottiglie1": "bottiglie",
+    "fonte1": "fonte",
+    "siamo": "siamo",
+    "passo": "passo",
+    "fila": "fila",
+    "taniche1": "taniche",
+    "sorgente": "sorgente",
+    "minerale1": "minerale",
+    "piena": "piena",
+    "torniamo": "torniamo",
+    "a1911": "1911",
+    "scava": "scava",
+    "acqua1": {
+      "parola": "un'acqua",
+      "dopo": "scava"
+    },
+    "frizzante": "frizzante",
+    "chiamano": "chiamano",
+    "sacra1": {
+      "parola": "sacra",
+      "dopo": "chiamano"
+    },
+    "dett": {
+      "parola": "c'è",
+      "dopo": "sacra1"
+    },
+    "lacqua": {
+      "parola": "l'acqua",
+      "dopo": "dett"
+    },
+    "quartiere": "quartiere",
+    "citta": "città",
+    "villini": "villini",
+    "dopo2": {
+      "parola": "dopo",
+      "dopo": "villini"
+    },
+    "nome": {
+      "parola": "e",
+      "dopo": "dopo2"
+    },
+    "culto": "culto",
+    "miracolo": "miracolo",
+    "monte": {
+      "parola": "monte",
+      "dopo": "miracolo"
+    },
+    "collina": "collina",
+    "poi": {
+      "parola": "poi",
+      "dopo": "collina"
+    },
+    "centanni": "cent'anni",
+    "fermata": "fermata",
+    "lodoli": "lodoli",
+    "taniche2": {
+      "parola": "taniche",
+      "dopo": "lodoli"
+    },
+    "romani1": {
+      "parola": "romani",
+      "dopo": "lodoli"
+    },
+    "fino": {
+      "parola": "fino",
+      "dopo": "romani1"
+    },
+    "cannelle": "cannelle",
+    "vetro": "vetro",
+    "privata": "privata",
+    "nasone": "nasone",
+    "risp": {
+      "parola": "perché",
+      "dopo": "nasone"
+    },
+    "minerale2": {
+      "parola": "minerale",
+      "dopo": "risp"
+    },
+    "secolo2": {
+      "parola": "secolo",
+      "dopo": "risp"
+    },
+    "qui2": {
+      "parola": "qui",
+      "dopo": "secolo2"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "qui2"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "nome",
+      "da": "nome"
+    },
+    {
+      "nome": "secolo",
+      "da": "poi"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "bottiglie1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "fonte1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "passo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "fila",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "sorgente",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "minerale1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "a1911",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-700",
+      "su": "scava",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "acqua1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "sacra1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "lacqua",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "citta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "dopo2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "nome",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "culto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "miracolo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "monte",
+      "sposta": -0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "whoosh",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "centanni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "lodoli",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "taniche2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "cannelle",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "vetro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "privata",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "nasone",
+      "sposta": -0.05,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "minerale2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "secolo2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Acqua Sacra, «Storia»: pozzo perforato nel 1911, acqua a media mineralizzazione, alle cannelle o in vetro — https://www.acquasacra.it/storia/",
+    "RomaToday, passeggiata alla Città Giardino e alla fonte dell'Acqua Sacra (14 settembre 2025): leggera effervescenza naturale — https://www.romatoday.it/eventi/passeggiata-citta-giardino-montesacro-fonte-dell-acqua-sacra-14-settembre-2025.html",
+    "Estate Romana, «Acqua Sacra»: sorgente privata; nessuna prova di un culto legato al nome — https://www.estateromana.com/proposte/acqua-sacra/",
+    "Turista curioso: il nome viene dal Monte Sacro — https://turistacurioso.it/magazine/quali-sono-le-sorgenti-di-acqua-minerale-visitabili-italia",
+    "Marco Lodoli, «Isole», citato alla fonte dell'Acqua Sacra — https://redirect.foursquare.com/v/fonte-acqua-sacra/4e8857f70cd6eb4081ad85dc",
+    "Turismo Roma: la cooperativa Città Giardino Aniene del 1919 — https://www.turismoroma.it/es/node/1827"
+  ]
+}
