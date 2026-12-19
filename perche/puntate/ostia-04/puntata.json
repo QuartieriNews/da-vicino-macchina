@@ -1,0 +1,374 @@
+{
+  "numero": 4,
+  "seguito": "Metromare",
+  "quartiere": "Ostia",
+  "titolo": "Perché il treno di Ostia adesso si chiama Metromare?",
+  "durata": 69.5,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Ostia, Roma-Lido, Metromare, Caronte, Regione Lazio, Atac, Cotral, Astral, Rimini, Riccione, Romagna, Acilia, Il Foglio."
+  },
+  "ancore": {
+    "hook": 0,
+    "treno1": "treno",
+    "chiama": "chiama",
+    "metro1": "metromare",
+    "siamo": "siamo",
+    "stazione": "stazione",
+    "tutti": "tutti",
+    "stata": "stata",
+    "a1924": "1924",
+    "mare": "mare",
+    "torniamo": "torniamo",
+    "a2021": "2021",
+    "regione1": {
+      "parola": "regione",
+      "dopo": "torniamo"
+    },
+    "slogan": "slogan",
+    "caronte1": "caronte",
+    "metro2": {
+      "parola": "metromare",
+      "dopo": "caronte1"
+    },
+    "traghett": "traghettatore",
+    "peggiore": "peggiore",
+    "nel": {
+      "parola": "nel",
+      "dopo": "peggiore"
+    },
+    "luglio": "luglio",
+    "atac": "atac",
+    "cotral": "cotral",
+    "astral": "astral",
+    "cambia": "cambia",
+    "nome1": {
+      "parola": "nome",
+      "dopo": "cambia"
+    },
+    "dett": {
+      "parola": "c'è",
+      "dopo": "nome1"
+    },
+    "metro3": {
+      "parola": "metromare",
+      "dopo": "dett"
+    },
+    "rimini": "rimini",
+    "riccione": "riccione",
+    "romagna": "romagna",
+    "copiato": "copiato",
+    "causa": "causa",
+    "poi": {
+      "parola": "poi",
+      "dopo": "causa"
+    },
+    "nove": "9",
+    "lunedi": "lunedì",
+    "quindici": "quindici",
+    "capolinea": "capolinea",
+    "tre": {
+      "parola": "tre",
+      "dopo": "capolinea"
+    },
+    "acilia": "acilia",
+    "risp": {
+      "parola": "perché",
+      "dopo": "acilia"
+    },
+    "gestore": "gestore",
+    "nomeN": {
+      "parola": "nome",
+      "dopo": "gestore"
+    },
+    "lasciarsi": "lasciarsi",
+    "disagi": "disagi",
+    "nov2": {
+      "parola": "novembre",
+      "dopo": "disagi"
+    },
+    "foglio": "foglio",
+    "normalita": "normalità",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "normalita"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "gestore",
+      "da": "nel"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "poi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "treno1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "metro1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "stazione",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "stata",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "a1924",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "a2021",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "slogan",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "caronte1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "metro2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "peggiore",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "nel",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "luglio",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "atac",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "cotral",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "astral",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "nome1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "metro3",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "rimini",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "riccione",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "copiato",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "causa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "nove",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "lunedi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "quindici",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tre",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "acilia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "nomeN",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "lasciarsi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "foglio",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Regione Lazio, «Roma-Lido, Metromare: il treno di Ostia compie 100 anni»: la linea dal 1924, dal luglio 2022 a Cotral e Astral con il nome Metromare — https://regione.lazio.it/notizie/Roma-Lido-Metromare-treno-Ostia-compie-100-anni",
+    "Regione Lazio, «Da Caronte a Metromare»: lo slogan del 2021 e la «linea ferroviaria peggiore d'Italia» — https://regione.lazio.it/notizie/Roma-Lido-Regione-Lazio-Caronte-Metromare",
+    "ATAC: le ferrovie regionali cambiano gestore il 1° luglio 2022 — https://www.atac.roma.it/en/media/news/2022/08/08/regional-railways-changed-operator-on-1-july-2022",
+    "il Resto del Carlino (Rimini), «La Roma-Lido diventa Metromare: copiati, ma non faremo causa» — https://www.ilrestodelcarlino.it/rimini/cronaca/la-roma-lido-diventa-metromare-copiati-ma-non-faremo-causa-30f58954",
+    "Dire, 9/11/2026: nuovo orario, un treno ogni 15 minuti dal lunedì al sabato dai capolinea di Porta San Paolo e Cristoforo Colombo; tre corse in più da Acilia alle 6:10, 7:10 e 8:10 — https://www.dire.it/09-11-2026/1286554-roma-scatta-il-nuovo-orario-per-la-metromare-treni-ogni-quarto-dora/",
+    "Il Foglio, 19/11/2026: la Metromare è «quasi tornata alla normalità» — https://www.ilfoglio.it/en/roma-capoccia/2026/11/19/news/metromare-once-a-shambles-is-now-almost-back-to-normal--414063"
+  ]
+}
