@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-ostia-5",
+ "pagina": "Ostia",
+ "q": "Ostia",
+ "apertura_sopra": "Siamo a",
+ "year": 1934,
+ "color": "#1F6E9C",
+ "puntata": "Puntata 5 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-ostia-poste-piazzale-della-posta.jpg",
+  "credit": "Foto Gunnar Klack · CC BY-SA 4.0",
+  "pos": "50% 55%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Fontane",
+  "Strade",
+  "Spiaggia",
+  "Treni",
+  "Parole",
+  "Pinete",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1934 · Piazzale della Posta",
+ "question": "Nel portico del nuovo ufficio postale c'è una vasca azzurra. Di che cosa è rivestita?",
+ "options": [
+  "Maiolica",
+  "Vetro di Murano",
+  "Marmo di Carrara"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-ostia-poste-vasca-azzurra.jpg",
+  "credit": "Foto ME (Everydayand) · CC BY 4.0",
+  "pos": "50% 62%"
+ },
+ "reveal_cap": "<em>Vetro di Murano</em>, mattoni azzurri",
+ "chip": "Progetto di Angiolo Mazzoni, inaugurato nel 1934",
+ "rad_q": "Che cosa rappresenta la fontana di rame?",
+ "rad_hint": "Due s<span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/quiz-ostia-poste-1934.jpg",
+  "credit": "Foto del 1934 · pubblico dominio",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Ufficio postale di Ostia Lido»<br>Foto: Gunnar Klack (CC BY-SA 4.0), ME (CC BY 4.0), autore ignoto 1934 (pubblico dominio)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Ostia, millenovecentotrentaquattro. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Ostia!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: fontane!",
+  "a5": "Apre l'ufficio postale di piazzale della Posta. Nel portico c'è una vasca azzurra. Di che cosa è rivestita? Forse di maiolica? Forse di vetro di Murano? Forse di marmo di Carrara? Cinque secondi!",
+  "a6": "Vetro di Murano! Mattoni di vetro azzurro, una novità assoluta per un edificio di allora. Il progetto è di Angiolo Mazzoni, e la vasca sembra quella di un'antica terma.",
+  "a7": "Raddoppi? Al centro della vasca c'è una fontana di rame. Che cosa rappresenta? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1934"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "mattoni"
+  ],
+  "chip": [
+   "a6",
+   "progetto"
+  ],
+  "rad_q": [
+   "a7",
+   "al"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-ostia-5/voci/il-quizzone-ostia-5-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-ostia-5/voci/il-quizzone-ostia-5-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-ostia-5/voci/il-quizzone-ostia-5-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-ostia-5/voci/il-quizzone-ostia-5-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-ostia-5/voci/il-quizzone-ostia-5-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-ostia-5/voci/il-quizzone-ostia-5-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-ostia-5/voci/il-quizzone-ostia-5-a7.mp3"
+ }
+}
