@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-monteverde-5",
+ "pagina": "Monteverde",
+ "q": "Monteverde",
+ "apertura_sopra": "Siamo a",
+ "year": 1921,
+ "color": "#2F6B45",
+ "puntata": "Puntata 5 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-monteverde-ponte-bianco-gianicolense.jpg",
+  "credit": "Foto Lalupa · CC BY-SA 3.0",
+  "pos": "50% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Stemmi",
+  "Strade",
+  "Ponti",
+  "Ville",
+  "Parole",
+  "Tram",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1921 · Quartiere Gianicolense",
+ "question": "Il Comune dà al quartiere il suo stemma. Che cosa c'è disegnato?",
+ "options": [
+  "La lupa",
+  "Giano bifronte",
+  "Un'aquila"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-monteverde-asse-giano-bifronte.jpg",
+  "credit": "Asse romano · foto Johny Sysel, CC BY 4.0",
+  "pos": "50% 50%"
+ },
+ "reveal_cap": "<em>Giano bifronte</em>, d'oro su campo verde",
+ "chip": "Il Gianicolo, per tradizione, prende il nome dal dio Giano",
+ "rad_q": "Che numero ha il quartiere Gianicolense?",
+ "rad_hint": "Q. <span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/quiz-monteverde-via-ippolito-nievo.jpg",
+  "credit": "Foto Lalupa · CC BY-SA 3.0",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Gianicolense», «Quartieri di Roma» e «Gianicolo»<br>Foto: Lalupa (CC BY-SA 3.0), Johny Sysel (CC BY 4.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Monteverde, millenovecentoventuno. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Monteverde!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: stemmi!",
+  "a5": "Il Comune dà al quartiere il suo stemma. Che cosa c'è disegnato? Forse la lupa? Forse Giano bifronte? Forse un'aquila? Cinque secondi!",
+  "a6": "Giano bifronte! Una testa d'oro con due facce, su un campo verde. Il motivo? Il colle è il Gianicolo, che secondo la tradizione prende il nome proprio da Giano.",
+  "a7": "Raddoppi? Per il Comune, Monteverde è un quartiere con un numero romano. Quale? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1921"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "una"
+  ],
+  "chip": [
+   "a6",
+   "motivo"
+  ],
+  "rad_q": [
+   "a7",
+   "per"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-monteverde-5/voci/il-quizzone-monteverde-5-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-monteverde-5/voci/il-quizzone-monteverde-5-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-monteverde-5/voci/il-quizzone-monteverde-5-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-monteverde-5/voci/il-quizzone-monteverde-5-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-monteverde-5/voci/il-quizzone-monteverde-5-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-monteverde-5/voci/il-quizzone-monteverde-5-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-monteverde-5/voci/il-quizzone-monteverde-5-a7.mp3"
+ }
+}
