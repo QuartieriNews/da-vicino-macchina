@@ -1,0 +1,90 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-montesacro-5",
+ "pagina": "Montesacro",
+ "q": "Montesacro",
+ "apertura_sopra": "Siamo a",
+ "year": 1532,
+ "color": "#4F6B3A",
+ "puntata": "Puntata 5 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/scritto-qui-montesacro-ponte-nomentano-joseph-wright-of-derby-1734-1797-a-view-of-th.jpg",
+  "credit": "Joseph Wright of Derby · pubblico dominio",
+  "pos": "50% 45%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Ponti",
+  "Com'era",
+  "Strade",
+  "Sport",
+  "Parole",
+  "Mestieri",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1532 · Ponte Nomentano",
+ "question": "Il ponte Nomentano cambia mestiere. Che cosa diventa?",
+ "options": [
+  "Una prigione",
+  "Una dogana",
+  "Un mulino"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/scritto-qui-montesacro-ponte-nomentano-stadteinwarts-richtung-westnordwest-die-bruck.jpg",
+  "credit": "Foto Falk2 · CC BY-SA 4.0",
+  "pos": "50% 50%"
+ },
+ "reveal_cap": "<em>Una dogana</em>, all'ingresso della città",
+ "chip": "Dal 1997 ci si passa solo a piedi",
+ "rad_q": "Quale re incontrò qui il papa, nell'800?",
+ "rad_hint": "C<span id=\"rd-qm\">. M.</span>",
+ "rad": {
+  "img": "immagini/scritto-qui-montesacro-ponte-nomentano-e-l-aniene.jpg",
+  "credit": "Foto Albarubescens · CC BY-SA 4.0",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Ponte Nomentano» e «Monte Sacro (Roma)»<br>Immagini: Joseph Wright of Derby (pubblico dominio), Falk2 e Albarubescens (CC BY-SA 4.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Montesacro, millecinquecentotrentadue. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Montesacro!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: ponti!",
+  "a5": "Il ponte Nomentano cambia mestiere. Che cosa diventa? Forse una prigione? Forse una dogana? Forse un mulino? Cinque secondi!",
+  "a6": "Una dogana! Per chi arrivava da nord era il passaggio obbligato verso Roma, e lo è rimasto fino al millenovecentoventiquattro, quando aprì il ponte Tazio. Oggi ci si passa solo a piedi.",
+  "a7": "Raddoppi? Secondo una tradizione, su questo ponte, nell'anno ottocento, il papa Leone Terzo incontrò un re. Quale? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1532"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "per"
+  ],
+  "chip": [
+   "a6",
+   "oggi"
+  ],
+  "rad_q": [
+   "a7",
+   "secondo"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ }
+}

@@ -1486,8 +1486,17 @@
     "giorno": "lun 4/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "il-quizzone-montesacro-5",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il Quizzone · Montesacro 5: 1532, il ponte Nomentano cambia mestiere",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 5/1",

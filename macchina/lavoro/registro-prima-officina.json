@@ -10510,6 +10510,40 @@
   ],
   "titolo": "Agosto 1805: sul Monte Sacro un giovane straniero giura di liberare la sua terra. Chi è?"
  },
+ "il-quizzone-montesacro-5": {
+  "account": "montesacro",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-montesacro-5/il-quizzone-montesacro-5.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-montesacro-5",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Ponte Nomentano",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-19T07:25:14+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-19T07:25:14+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-19T07:25:14+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Montesacro 5: 1532, il ponte Nomentano cambia mestiere"
+ },
  "il-quizzone-monteverde-5": {
   "account": "monteverde",
   "file": {
@@ -10614,7 +10648,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Prati: fontana delle Cariatidi di Attilio Selva in piazza dei Quiriti (1928), statue nude e scandalo; raddoppio: i Quiriti e la città sabina di Cures",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10632,6 +10666,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-19T06:26:54+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-19: pronto per la coda",
+    "quando": "2026-12-19T06:31:17+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-19T06:31:17+00:00"
    }
   ],
   "titolo": "Il Quizzone · Prati 5: 1928, la fontana di piazza dei Quiriti"
