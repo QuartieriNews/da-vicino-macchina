@@ -200,15 +200,15 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 > Perché davanti alla spiaggia di Ostia c'è una scogliera nascosta sott'acqua?
 > Siamo sulla spiaggia di Ostia, tra il Pontile e il Canale dei Pescatori. Il mare sembra libero. Ma sotto la superficie corre una barriera di scogli lunga circa tre chilometri.
 > Torniamo agli anni Settanta. Il Tevere, frenato dalle dighe, porta al mare sempre meno sabbia. E la spiaggia comincia a ritirarsi.
-> Dal 1957 si provano le scogliere fuori dall'acqua, a Ostia Ponente. Ma l'erosione si sposta più in là, verso Levante.
+> Già dal 1957 si provano le scogliere fuori dall'acqua, a Ostia Ponente. Ma l'erosione si sposta più in là, verso Levante.
 > C'è un dettaglio che conoscono in pochi. Intorno al 1990 arriva la «spiaggia sospesa»: sabbia presa al largo con una nave, versata sulla riva e trattenuta da una scogliera tutta sommersa. Dalla spiaggia non si vede, ma lavora.
-> Fino a oggi: dopo trent'anni la Regione l'ha rimessa a posto, e la sabbia nuova continua a servire, soprattutto a Levante.
+> Fino a oggi: dopo trent'anni la Regione l'ha rimessa a posto, e la sabbia nuova continua a servire, soprattutto a Levante, dove è in progetto un nuovo ripascimento da quasi quattrocentomila metri cubi.
 > Perché sott'acqua, allora? Perché così trattiene la sabbia e frena le onde, senza togliere la vista del mare.
 > Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 > Ostia… da vicino.
 
 **Fonti:** dal 1957 barriere emergenti a Ponente, erosione spostata a Levante, «spiaggia sospesa» del 1990 con sabbia dal largo e barriera soffolta di circa 3 km ([Senato ragazzi, ricerca](https://www.senatoragazzi.it/media/uploads/indagine-conoscitiva_lss-labriola_roma.pdf)); progetto del 1988 con barriera sommersa tra Pontile e Canale dei Pescatori ([Mondo Balneare](https://www.mondobalneare.com/?p=41763)); 3 km di soffolta «posizionata trent'anni fa» ripristinati dal Pontile al Canale ([Regione Lazio](https://regione.lazio.it/notizie/ostia-terminata-prima-fase-interventi-erosione)); barriera degli anni '90 a nord del canale ([Il Post](https://www.ilpost.it/2024/03/18/lidi-ostia-erosione/)).
-**Al giro:** stato del ripascimento di Ostia Levante (dicembre 2026); se c'è un fatto nuovo, una frase.
+**Al giro:** stato del ripascimento di Ostia Levante (dicembre 2026); se c'è un fatto nuovo, una frase. → Controllato il 20/12: progetto esecutivo di ripascimento di Ostia Levante (Canale dei Pescatori → stabilimento Mariposa, circa 390.000 m³, [parere Regione Lazio 27/4/2026](https://www.regione.lazio.it/sites/default/files/2026-07/INF-PAR-5361-27-04-2026.pdf)); frase aggiunta.
 **Scene:** spiaggia vista di lato con la barriera sotto il pelo dell'acqua; fiume con diga e granelli che diminuiscono, timbro «ANNI '70»; scogli emergenti «1957» e freccia dell'erosione verso Levante; nave che pompa sabbia, timbro «1990»; onde che si rompono sopra la barriera; risposta.
 
 ## 10 · Centocelle · PERCHÉ senza aerei?

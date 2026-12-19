@@ -1,0 +1,335 @@
+{
+  "numero": 5,
+  "seguito": "sott'acqua",
+  "quartiere": "Ostia",
+  "titolo": "Perché davanti alla spiaggia di Ostia c'è una scogliera nascosta sott'acqua?",
+  "durata": 75.5,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Ostia, Pontile, Canale dei Pescatori, Tevere, Ostia Ponente, Levante, spiaggia sospesa, scogliera sommersa, ripascimento."
+  },
+  "ancore": {
+    "hook": 0,
+    "spiaggia1": "spiaggia",
+    "scogliera1": "scogliera",
+    "nascosta": "nascosta",
+    "siamo": "siamo",
+    "pontile": "pontile",
+    "canale": "canale",
+    "libero": "libero",
+    "ma1": "ma",
+    "superficie": "superficie",
+    "tre": "tre",
+    "chilometri": "chilometri",
+    "torniamo": "torniamo",
+    "settanta": "settanta",
+    "tevere": "tevere",
+    "dighe": "dighe",
+    "meno": "meno",
+    "ritirarsi": "ritirarsi",
+    "gia": "già",
+    "y1957": "1957",
+    "scogliere2": "scogliere",
+    "fuori": "fuori",
+    "ponente": "ponente",
+    "erosione": "l'erosione",
+    "levante1": "levante",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "levante1"
+    },
+    "y1990": "1990",
+    "sospesa": "sospesa",
+    "largo": "largo",
+    "nave": "nave",
+    "versata": "versata",
+    "trattenuta": "trattenuta",
+    "sommersa": "sommersa",
+    "vede": "vede",
+    "fino": "fino",
+    "trent": "trent'anni",
+    "rimessa": "rimessa",
+    "nuova": "nuova",
+    "levante2": {
+      "parola": "levante",
+      "dopo": "nuova"
+    },
+    "progetto": "progetto",
+    "quattro": "quattrocentomila",
+    "risp": {
+      "parola": "perché",
+      "dopo": "quattro"
+    },
+    "trattiene": "trattiene",
+    "frena": "frena",
+    "vista": "vista",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "vista"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "prove",
+      "da": "gia"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "scogliera1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "nascosta",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "pontile",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "canale",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "superficie",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "tre",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "settanta",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-880",
+      "su": "tevere",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "dighe",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "meno",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "gia",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y1957",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "scogliere2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "ponente",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "levante1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "y1990",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "sospesa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "nave",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "sommersa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "vede",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "trent",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "rimessa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "levante2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "quattro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "trattiene",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "frena",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "vista",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Senato & Ragazzi, indagine del liceo Labriola di Roma: dal 1957 barriere emergenti a Ostia Ponente, erosione spostata a Levante, «spiaggia sospesa» del 1990 con sabbia dal largo e barriera soffolta di circa 3 km — https://www.senatoragazzi.it/media/uploads/indagine-conoscitiva_lss-labriola_roma.pdf",
+    "Mondo Balneare: progetto del 1988 con barriera sommersa tra il Pontile e il Canale dei Pescatori — https://www.mondobalneare.com/?p=41763",
+    "Regione Lazio, «Ostia, terminata la prima fase di interventi»: circa 3 km di scogliera soffolta dal Pontile al Canale dei Pescatori ripristinati, ripascimento sui tratti più colpiti — https://regione.lazio.it/notizie/ostia-terminata-prima-fase-interventi-erosione",
+    "Il Post, «La spiaggia di Ostia continua a restringersi» (2024): erosione soprattutto a sud del Canale dei Pescatori — https://www.ilpost.it/2024/03/18/lidi-ostia-erosione/",
+    "Regione Lazio, parere n. 5361 del 27/04/2026: progetto esecutivo di ripascimento di Ostia Levante dal Canale dei Pescatori allo stabilimento Mariposa, circa 390.000 m³ di sabbia da cave marine — https://www.regione.lazio.it/sites/default/files/2026-07/INF-PAR-5361-27-04-2026.pdf"
+  ]
+}
