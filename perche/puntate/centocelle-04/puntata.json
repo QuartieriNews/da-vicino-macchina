@@ -1,0 +1,359 @@
+{
+  "numero": 4,
+  "seguito": "non passa più",
+  "quartiere": "Centocelle",
+  "titolo": "Perché a Centocelle il trenino giallo non passa più?",
+  "durata": 79.2,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Centocelle, Casilina, Roma-Fiuggi-Alatri-Frosinone, San Cesareo, Giardinetti, Termini, Tor Vergata, metro C."
+  },
+  "ancore": {
+    "hook": 0,
+    "trenino1": "trenino",
+    "giallo1": "giallo",
+    "non1": "non",
+    "siamo": "siamo",
+    "casilina": "casilina",
+    "secolo": "secolo",
+    "stretto": "stretto",
+    "case": "case",
+    "trenino2": {
+      "parola": "trenino",
+      "dopo": "siamo"
+    },
+    "torniamo": "torniamo",
+    "dodici": "12",
+    "a1916": "1916",
+    "ferrovia": "ferrovia",
+    "proprio": "proprio",
+    "fiuggi2": {
+      "parola": "fiuggi",
+      "dopo": "proprio"
+    },
+    "poi": {
+      "parola": "poi",
+      "dopo": "fiuggi2"
+    },
+    "accorcia": "accorcia",
+    "tratto1": "tratto",
+    "tratto2": {
+      "parola": "tratto",
+      "dopo": "tratto1"
+    },
+    "a1984": "1984",
+    "cesareo": "cesareo",
+    "resta": "resta",
+    "giardinetti": "giardinetti",
+    "cent3": {
+      "parola": "centocelle",
+      "dopo": "giardinetti"
+    },
+    "dett": {
+      "parola": "c'è",
+      "dopo": "cent3"
+    },
+    "deposito1": {
+      "parola": "deposito",
+      "dopo": "dett"
+    },
+    "storico": "storico",
+    "a1926": "1926",
+    "giugno": "giugno",
+    "porte": "porte",
+    "salutare": "salutare",
+    "fino": {
+      "parola": "fino",
+      "dopo": "salutare"
+    },
+    "ferrovia2": {
+      "parola": "ferrovia",
+      "dopo": "fino"
+    },
+    "dismessa": "dismessa",
+    "autobus": "autobus",
+    "metro": "metro",
+    "risp": {
+      "parola": "perché",
+      "dopo": "metro"
+    },
+    "tram": "tram",
+    "previsto": "previsto",
+    "vergata": "vergata",
+    "deposito2": {
+      "parola": "deposito",
+      "dopo": "vergata"
+    },
+    "gara": "gara",
+    "milioni": "milioni",
+    "marzo": "marzo",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "marzo"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "accorcia",
+      "da": "poi"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "trenino1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "non1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "casilina",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "secolo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "trenino2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "dodici",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "ferrovia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "fiuggi2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "accorcia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "tratto1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "tratto2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "a1984",
+      "sposta": -0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-880",
+      "su": "giardinetti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "cent3",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "storico",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "a1926",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "porte",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "ferrovia2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "dismessa",
+      "sposta": -0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-880",
+      "su": "autobus",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "metro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "tram",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "vergata",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "deposito2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "gara",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "marzo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Roma Mobilità, Tm del 10 giugno 2026: la Roma–Fiuggi–Alatri–Frosinone inaugurata il 12 giugno 1916; il treno storico del 1926; giornate al deposito di Centocelle il 13-14 e 20-21 giugno 2026 — https://romamobilita.it/wp-content/uploads/2026/06/TM_10giugno2026.pdf",
+    "Roma Mobilità, Tm del 1° giugno 2026: la ferrovia Termini–Centocelle dismessa in via definitiva; al suo posto i bus 104, 105, 105L e 409 — https://romamobilita.it/wp-content/uploads/2026/06/TM_1giugno26.pdf",
+    "ferrovie.it, 1° aprile 2026: pubblicata il 31 marzo la gara da 252 milioni per la tranvia Termini–Giardinetti–Tor Vergata con il nuovo deposito di Centocelle — https://www.ferrovie.it/portale/articoli/17722/pdf",
+    "Vedi Roma in bici: nel 1984 sospeso il servizio verso San Cesareo — https://www.vediromainbici.it/calendario-2016/18-foto-e-schede-2016/66-2016-01-10-dal-parco-di-centocelle-a-villa-gordiani",
+    "Trasporti Italia: disattivata la tratta Centocelle–Giardinetti — https://www.trasporti-italia.com/?p=22312"
+  ]
+}
