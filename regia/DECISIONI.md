@@ -66,3 +66,8 @@ Una riga per decisione, la più recente in fondo. Le decisioni prima del 18/12 s
 - Da tenere d'occhio riempiendo gennaio: Ostia ha due uscite in zona secondaria (17/1 Ostia Antica, 24/1 Acilia); tra le due vanno contenuti del centro. Il file di Montesacro 4 pesa 67 MB (grana e nebbia dello sfondo): GitHub avvisa sopra i 50 MB, il limite vero è 100.
 - Restano fuori (non nel motore ricostruito o non confermati): i carousel di Scritto qui confermati (Centocelle 2, Garbatella 1, Montesacro 2, Ostia 1) e i «da modificare» (Garbatella 5, Prati 1 e 2, i carousel di Monteverde 4 e Prati 3).
 
+## 19/12, 08:35 · Centocelle, due Scritto qui di fila
+
+- Riccardo: «Sì» (spostarne uno). Spostato Scritto qui Centocelle 5 «Daniele Cortis» dal 26/12 al 13/1: era il giorno prima di Centocelle 4 (27/12) e a meno di 10 giorni da Villa Gordiani (31/12) e Acquedotto Alessandrino (3/1), stessa zona della Prenestina. Il 26/12 Centocelle resta senza post finché non entra un contenuto approvato.
+- Visto: `programmazioni.json` arriva solo al 20/12 (ultimo aggiornamento 18/12 alle 10:08); i turni di programmazione delle 13:47 e 21:47 del 18/12 non hanno segnato nulla.
+
