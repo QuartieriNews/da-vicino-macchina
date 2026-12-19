@@ -874,7 +874,7 @@
   "istruzioni": [],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "chi-era",
-  "stato": "confermato",
+  "stato": "in calendario",
   "storico": [
    {
     "a": "da valutare",
@@ -898,6 +898,12 @@
     "da": "da confermare",
     "motivo": "approvato da Riccardo nella coda",
     "quando": "2026-11-23T16:00:59+00:00"
+   },
+   {
+    "a": "in calendario",
+    "da": "confermato",
+    "motivo": "rifatto su HyperFrames (formato 3) e nel pacco il 2027-01-29 (regia 19/12)",
+    "quando": "2026-12-19T09:07:52+00:00"
    }
   ],
   "titolo": "05 centocelle 3 via dei gordiani",
@@ -1720,7 +1726,7 @@
   "istruzioni": [],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "chi-era",
-  "stato": "confermato",
+  "stato": "in calendario",
   "storico": [
    {
     "a": "da valutare",
@@ -1744,6 +1750,12 @@
     "da": "da confermare",
     "motivo": "approvato da Riccardo nella coda",
     "quando": "2026-11-23T16:00:59+00:00"
+   },
+   {
+    "a": "in calendario",
+    "da": "confermato",
+    "motivo": "rifatto su HyperFrames (formato 3) e nel pacco il 2027-01-06 (regia 19/12)",
+    "quando": "2026-12-19T08:55:42+00:00"
    }
   ],
   "titolo": "Garbatella 4 - Largo Alvaro Amici",
@@ -2462,7 +2474,7 @@
   "istruzioni": [],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "chi-era",
-  "stato": "confermato",
+  "stato": "in calendario",
   "storico": [
    {
     "a": "da valutare",
@@ -2486,6 +2498,12 @@
     "da": "da confermare",
     "motivo": "approvato da Riccardo nella coda",
     "quando": "2026-11-23T16:00:59+00:00"
+   },
+   {
+    "a": "in calendario",
+    "da": "confermato",
+    "motivo": "rifatto su HyperFrames (formato 3) e nel pacco il 2027-01-06 (regia 19/12)",
+    "quando": "2026-12-19T08:55:42+00:00"
    }
   ],
   "titolo": "Montesacro 3 - Via di Sacco Pastore",
@@ -2875,7 +2893,7 @@
   "istruzioni": [],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "chi-era",
-  "stato": "confermato",
+  "stato": "in calendario",
   "storico": [
    {
     "a": "da valutare",
@@ -2899,6 +2917,12 @@
     "da": "da confermare",
     "motivo": "approvato da Riccardo nella coda",
     "quando": "2026-11-23T16:00:59+00:00"
+   },
+   {
+    "a": "in calendario",
+    "da": "confermato",
+    "motivo": "rifatto su HyperFrames (formato 3) e nel pacco il 2027-01-06 (regia 19/12)",
+    "quando": "2026-12-19T08:55:42+00:00"
    }
   ],
   "titolo": "Monteverde 3 - Via Camillo de Lellis",
@@ -3302,7 +3326,7 @@
   "istruzioni": [],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "chi-era",
-  "stato": "confermato",
+  "stato": "in calendario",
   "storico": [
    {
     "a": "da valutare",
@@ -3326,6 +3350,12 @@
     "da": "da confermare",
     "motivo": "approvato da Riccardo nella coda",
     "quando": "2026-11-23T16:00:59+00:00"
+   },
+   {
+    "a": "in calendario",
+    "da": "confermato",
+    "motivo": "rifatto su HyperFrames (formato 3) e nel pacco il 2027-01-06 (regia 19/12)",
+    "quando": "2026-12-19T08:55:42+00:00"
    }
   ],
   "titolo": "Ostia 3 - Viale Paolo Orlando",
@@ -4092,7 +4122,7 @@
   ],
   "origine": "reel già fatti, zip del 22 novembre",
   "rubrica": "chi-era",
-  "stato": "confermato",
+  "stato": "in calendario",
   "storico": [
    {
     "a": "da valutare",
@@ -4134,6 +4164,12 @@
     "da": "da confermare",
     "motivo": "approvato da Riccardo nella coda",
     "quando": "2026-12-04T16:50:38+00:00"
+   },
+   {
+    "a": "in calendario",
+    "da": "confermato",
+    "motivo": "rifatto su HyperFrames (formato 3) e nel pacco il 2027-01-06 (regia 19/12)",
+    "quando": "2026-12-19T08:55:42+00:00"
    }
   ],
   "titolo": "01 prati 3 via crescenzio",
@@ -10644,6 +10680,40 @@
   ],
   "titolo": "Il Quizzone · Monteverde 5: 1921, lo stemma del quartiere Gianicolense"
  },
+ "il-quizzone-monteverde-6": {
+  "account": "monteverde",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-monteverde-6/il-quizzone-monteverde-6.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-monteverde-6",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "circonvallazione Gianicolense, la più antica delle circonvallazioni di Roma (piano regolatore 1909); raddoppio: il ponte sul Tevere sullo stesso asse (ponte Testaccio)",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-19T09:34:24+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-19T09:34:24+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-19T09:34:24+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Monteverde 6: 1909, la circonvallazione Gianicolense"
+ },
  "il-quizzone-ostia-5": {
   "account": "ostia",
   "file": {
@@ -10702,7 +10772,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Palazzo del Governatorato di Ostia, piazza della Stazione Vecchia: davanti c'era la stazione capolinea della Roma-Lido (1924); raddoppio: la Vittoria alata copiata sul portale",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10720,6 +10790,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-19T08:50:19+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-19: pronto per la coda",
+    "quando": "2026-12-19T08:53:59+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-19T08:53:59+00:00"
    }
   ],
   "titolo": "Il Quizzone · Ostia 6: 1924, piazza della Stazione Vecchia"

@@ -549,8 +549,17 @@
     "giorno": "mer 6/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-prati-3",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "chi era prati 3",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-06 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 7/1",
@@ -1545,8 +1554,17 @@
     "giorno": "mer 6/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-montesacro-3",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "chi era montesacro 3",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-06 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 7/1",
@@ -2893,8 +2911,17 @@
     "giorno": "ven 29/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "chi-era-centocelle-3",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "chi era centocelle 3",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-29 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "13:20",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
@@ -3837,8 +3864,17 @@
     "giorno": "mer 6/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-garbatella-4",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "chi era garbatella 4",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-06 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 7/1",
@@ -4830,8 +4866,17 @@
     "giorno": "lun 4/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "il-quizzone-ostia-6",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il Quizzone · Ostia 6: 1924, piazza della Stazione Vecchia",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 5/1",
@@ -4844,8 +4889,17 @@
     "giorno": "mer 6/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-ostia-3",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "chi era ostia 3",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-06 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 7/1",
@@ -5901,8 +5955,17 @@
     "giorno": "mer 6/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-monteverde-3",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "chi era monteverde 3",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-06 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 7/1",

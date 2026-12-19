@@ -1,0 +1,56 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-monteverde-6",
+ "pagina": "Monteverde",
+ "q": "Monteverde",
+ "apertura_sopra": "Siamo a",
+ "year": 1909,
+ "color": "#2F6B45",
+ "puntata": "Puntata 6 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/scritto-qui-monteverde-monteverde-circonvallazione-gianicolense-in-rome.jpg",
+  "credit": "Foto Captain Raju · CC BY-SA 4.0",
+  "pos": "40% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": ["Strade", "Ponti", "Ville", "Parole", "Tram", "Cinema", "Primati", "Piazze"],
+ "theme": 6,
+ "label": "1909 · Circonvallazione Gianicolense",
+ "question": "Fra le circonvallazioni di Roma, questa ha un primato. Quale?",
+ "options": ["È la più antica", "È l'unica senza alberi", "È l'unica senza tram"],
+ "correct": 0,
+ "reveal": {
+  "img": "immagini/scritto-qui-monteverde-monteverde-nuovo-circonvallazione-gianicolense-rome-italy.jpg",
+  "credit": "Foto Umberto Rotundo · CC BY 2.0",
+  "pos": "40% 50%"
+ },
+ "reveal_cap": "<em>La più antica</em> delle circonvallazioni di Roma",
+ "chip": "Il tracciato è nel piano regolatore del 1909",
+ "rad_q": "Quale ponte sul Tevere è sulla stessa strada?",
+ "rad_hint": "T<span id=\"rd-qm\">????</span>",
+ "rad": {
+  "img": "immagini/dipinto-qui-marconi-ponte-testaccio.jpg",
+  "credit": "Foto Lalupa · CC BY-SA 4.0",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Circonvallazione Gianicolense» e «Gianicolense»<br>Foto: Captain Raju (CC BY-SA 4.0), Umberto Rotundo (CC BY 2.0), Lalupa (CC BY-SA 4.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Monteverde, millenovecentonove. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Monteverde!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: primati!",
+  "a5": "Il piano regolatore disegna la circonvallazione Gianicolense. Fra le circonvallazioni di Roma, ha un primato. Quale? Forse è la più antica? Forse è l'unica senza alberi? Forse è l'unica senza tram? Cinque secondi!",
+  "a6": "La più antica! Le altre, dall'Ostiense alla Tiburtina, sono arrivate tutte dopo. Il motivo? Il suo tracciato era già nel piano regolatore del millenovecentonove.",
+  "a7": "Raddoppi? Sullo stesso asse c'è un ponte sul Tevere, ma il pezzo di strada per arrivarci non è mai stato fatto. Quale ponte? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": ["a1", "1909"],
+  "riga": ["a1", "una"],
+  "opzioni": ["a5", "forse"],
+  "foto": ["a6", "le"],
+  "chip": ["a6", "motivo"],
+  "rad_q": ["a7", "sullo"],
+  "rad_cta": ["a7", "rispondi"]
+ }
+}
