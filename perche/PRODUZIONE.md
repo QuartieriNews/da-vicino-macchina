@@ -107,3 +107,30 @@ Riportate il 6/12 alle 04:00 le righe di Monteverde 1, Garbatella 1 e Centocelle
 
 - Via libera di Riccardo (15/12, 17:04). 5 frasi generate a parte con `strumenti/voce.py` (cartelle temporanee con il solo testo della frase), pause oltre 0,4 s accorciate, velocità +15% (Umbriel) e +12% (Garbatella 1, più lenta sulla data) per stare al passo della voce intorno, poi messe al posto della frase vecchia nella voce già corretta (copia in `scartate/voce-pre-frasi.mp3`). Testo, ancore, durata (voce + 1,4 s) aggiornati; Garbatella 1 con `abbassa_musica` sulla nuova posizione della data.
 - Rifatti i 5 video, finitura come il 13/12, consegnati in `Perche_frasi_rifatte_15dic.zip`. Spesa: circa 0,02 € (registrata).
+
+## Giro 4 · 20 puntate nuove, una all'ora (dal 19/12/2026 sera)
+
+Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per creare dei buoni testi e poi producine uno ogni ora». Storie scelte da lui, schede e copioni in `STORIE-GIRO4.md` (copia del documento di progetto `claude/rubrica-perche-giro4.md`). Ogni giro: programmare subito il giro dopo (send_later, 60 min) → controlli «Al giro» della scheda → `nuova_puntata.py` → `testo.txt` e fonti in `puntata.json` → `voce.py` → `allinea.py` → ancore, scene, effetti → `scene.js` → `costruisci.py` → lint → snapshot guardati → render → `finitura.py` → voce nel magazzino (`voci/perche-<quartiere>-NN.mp3` + catalogo) → codice qui → riga in `claude/spese-strumenti.md` → cartella-post → video e didascalia a Riccardo per l'approvazione. Nel pacco solo dopo il suo via.
+
+| # | Puntata | Seguito | Voce | Uscita proposta | Stato |
+|---|---|---|---|---|---|
+| 1 | prati-04 · I muraglioni | i muraglioni? | Vindemiatrix | 28/12 | da fare |
+| 2 | monteverde-04 · I pappagalli | i pappagalli? | Umbriel | 27/12 | da fare |
+| 3 | ostia-04 · Metromare | Metromare? | Vindemiatrix | 27/12 | da fare |
+| 4 | centocelle-04 · Il trenino giallo | non passa più? | Umbriel | 27/12 | da fare |
+| 5 | garbatella-04 · Il ponte Giulio Rocco | nove anni? | Vindemiatrix | 27/12 | da fare |
+| 6 | montesacro-04 · L'Acqua Sacra | alla fonte? | Umbriel | 27/12 | da fare |
+| 7 | prati-05 · Lo stemma | il castello? | Vindemiatrix | 2/1 | da fare |
+| 8 | monteverde-05 · Il nome | si chiama così? | Umbriel | 2/1 | da fare |
+| 9 | ostia-05 · La scogliera | sott'acqua? | Vindemiatrix | 2/1 | da fare |
+| 10 | centocelle-05 · L'aeroporto | senza aerei? | Umbriel | 3/1 | da fare |
+| 11 | garbatella-05 · Il lotto 24 | un architetto? | Vindemiatrix | 2/1 | da fare |
+| 12 | montesacro-05 · Le nutrie | le nutrie? | Umbriel | 2/1 | da fare |
+| 13 | prati-06 · Della Vittoria | le battaglie? | Vindemiatrix | 6/1 | da fare |
+| 14 | monteverde-06 · Le tartarughe | americane? | Umbriel | 7/1 | da fare |
+| 15 | ostia-06 · I pini | adesso? | Vindemiatrix | 6/1 | da fare |
+| 16 | centocelle-06 · Il mercato dei Mirti | il mercato? | Umbriel | 7/1 | da fare |
+| 17 | garbatella-06 · I lavatoi | in cortile? | Vindemiatrix | 6/1 | da fare |
+| 18 | montesacro-06 · Le montagne | le montagne? | Umbriel | 10/1 | da fare |
+| 19 | ostia-07 · La villa di Plinio | di Plinio? | Vindemiatrix | 10/1 | da fare |
+| 20 | monteverde-07 · Il mercato di via Niccolini | trasloca? | Umbriel | 10/1 | da fare |
