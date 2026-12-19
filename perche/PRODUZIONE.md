@@ -112,9 +112,11 @@ Riportate il 6/12 alle 04:00 le righe di Monteverde 1, Garbatella 1 e Centocelle
 
 Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per creare dei buoni testi e poi producine uno ogni ora». Storie scelte da lui, schede e copioni in `STORIE-GIRO4.md` (copia del documento di progetto `claude/rubrica-perche-giro4.md`). Ogni giro: programmare subito il giro dopo (send_later, 60 min) → controlli «Al giro» della scheda → `nuova_puntata.py` → `testo.txt` e fonti in `puntata.json` → `voce.py` → `allinea.py` → ancore, scene, effetti → `scene.js` → `costruisci.py` → lint → snapshot guardati → render → `finitura.py` → voce nel magazzino (`voci/perche-<quartiere>-NN.mp3` + catalogo) → codice qui → riga in `claude/spese-strumenti.md` → cartella-post → video e didascalia a Riccardo per l'approvazione. Nel pacco solo dopo il suo via.
 
+**19/12, 17:25 · Riccardo:** «procedi alla creazione del primo solamente adesso e poi ti confermo che mi piace». La produzione oraria è ferma dopo la n.1 (giro successivo cancellato): si riparte solo con il suo via.
+
 | # | Puntata | Seguito | Voce | Uscita proposta | Stato |
 |---|---|---|---|---|---|
-| 1 | prati-04 · I muraglioni | i muraglioni? | Vindemiatrix | 28/12 | da fare |
+| 1 | prati-04 · I muraglioni | i muraglioni? | Vindemiatrix | 28/12 | ✅ fatta 19/12 17:25, 71,2 s, −15,5 LUFS, picco −1,5; in attesa del via di Riccardo |
 | 2 | monteverde-04 · I pappagalli | i pappagalli? | Umbriel | 27/12 | da fare |
 | 3 | ostia-04 · Metromare | Metromare? | Vindemiatrix | 27/12 | da fare |
 | 4 | centocelle-04 · Il trenino giallo | non passa più? | Umbriel | 27/12 | da fare |

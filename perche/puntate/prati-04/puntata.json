@@ -1,0 +1,305 @@
+{
+  "numero": 4,
+  "seguito": "i muraglioni",
+  "quartiere": "Prati",
+  "titolo": "Perché nel quartiere Prati il Tevere scorre tra muri così alti?",
+  "durata": 71.2,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Prati, lungotevere, muraglioni, travertino, Tevere, idrometro di Ripetta, Vittorio Emanuele secondo, Firenze, Garibaldi, Raffaele Canevari."
+  },
+  "ancore": {
+    "hook": 0,
+    "tevere1": "tevere",
+    "muri1": "muri",
+    "siamo": "siamo",
+    "lungo": "lungotevere",
+    "affacciarti": "affacciarti",
+    "acqua1": {
+      "parola": "l'acqua",
+      "dopo": "affacciarti"
+    },
+    "muragl1": "muraglioni",
+    "travertino": "travertino",
+    "torniamo": "torniamo",
+    "data": "28",
+    "roma": {
+      "parola": "roma",
+      "dopo": "torniamo"
+    },
+    "dieci": "dieci",
+    "rompe": "rompe",
+    "allaga": "allaga",
+    "ripetta": "ripetta",
+    "diciassette": "diciassette",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "diciassette"
+    },
+    "re": {
+      "parola": "re",
+      "dopo": "dett"
+    },
+    "prima": {
+      "parola": "prima",
+      "dopo": "re"
+    },
+    "arriva": "arriva",
+    "d31": "31",
+    "lampo": "lampo",
+    "riparte": "riparte",
+    "firenze": "firenze",
+    "poi": {
+      "parola": "poi",
+      "dopo": "firenze"
+    },
+    "garibaldi": "garibaldi",
+    "canale": "canale",
+    "vince": "vince",
+    "canevari": "canevari",
+    "alti2": {
+      "parola": "alti",
+      "dopo": "canevari"
+    },
+    "anno1926": "1926",
+    "risp": {
+      "parola": "perché",
+      "dopo": "anno1926"
+    },
+    "reggere": "reggere",
+    "muragl2": {
+      "parola": "muraglioni",
+      "dopo": "risp"
+    },
+    "finite": "finite",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "finite"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "rimedio",
+      "da": "poi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "tevere1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "muri1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "lungo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "acqua1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "muragl1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "data",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "dieci",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "allaga",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "ripetta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "diciassette",
+      "sposta": 0.0,
+      "vol": 0.55
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "re",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "prima",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "d31",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-940",
+      "su": "lampo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "riparte",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "garibaldi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "vince",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "canevari",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "anno1926",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "reggere",
+      "sposta": -0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "finite",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, «Le lapidi delle inondazioni»: piena del 26-29 dicembre 1870, acque oltre i 17 metri, il re Vittorio Emanuele II a Roma per la prima volta, muraglioni su progetto di Raffaele Canevari terminati nel 1926 — https://turismoroma.it/it/le-lapidi-delle-inondazioni",
+    "Museo di Roma in Trastevere, scheda su E. Roesler Franz: il Tevere rompe gli argini alle 22 del 28 dicembre 1870; visita lampo del re il 31 dicembre e ritorno a Firenze in serata — https://www.museodiromaintrastevere.it/it/node/9435/attachment",
+    "Archivio di Stato di Roma: 17,22 m sopra lo zero dell'idrometro di Ripetta il 28-29 dicembre 1870; legge del 6 luglio 1875 dopo l'intervento di Garibaldi — https://archiviodistatoroma.cultura.gov.it/wp-content/uploads/2022/11/2020_GEP_ASR_UTV_presentazione-mostra.pdf",
+    "L'Ingegneria civile e le arti industriali, 1901: il 31 dicembre 1870 il re «accorreva da Firenze inaspettato» — https://digit.biblio.polito.it/secure/4739/1/15_ING.CIV.%20ART_IND_1901_N.15.pdf",
+    "R. Pavia, «Lungotevere boulevard»: progetto di legge di Garibaldi (1875) per un canale; proposte Canevari e Bettocchi — https://tiberland.coopculture.it/export/sites/tiberland/documents/lungotevere-boulevard_rosario-pavia.pdf",
+    "Sapienza, progetto di Garibaldi del 1875 per un canale scolmatore — https://iris.uniroma1.it/handle/11573/1772085"
+  ]
+}
