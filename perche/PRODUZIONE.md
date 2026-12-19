@@ -114,9 +114,11 @@ Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per crear
 
 **19/12, 17:25 · Riccardo:** «procedi alla creazione del primo solamente adesso e poi ti confermo che mi piace». La produzione oraria è ferma dopo la n.1 (giro successivo cancellato): si riparte solo con il suo via.
 
+**19/12, 17:37 · Riccardo:** «Bello. Procedi a produrre uno ogni ora». Produzione oraria ripresa dalla n.2.
+
 | # | Puntata | Seguito | Voce | Uscita proposta | Stato |
 |---|---|---|---|---|---|
-| 1 | prati-04 · I muraglioni | i muraglioni? | Vindemiatrix | 28/12 | ✅ fatta 19/12 17:25, 71,2 s, −15,5 LUFS, picco −1,5; in attesa del via di Riccardo |
+| 1 | prati-04 · I muraglioni | i muraglioni? | Vindemiatrix | 28/12 | ✅ fatta 19/12 17:25, 71,2 s; approvata da Riccardo il 19/12 alle 17:37 («Bello»), nel pacco il 28/12 alle 18:30 |
 | 2 | monteverde-04 · I pappagalli | i pappagalli? | Umbriel | 27/12 | da fare |
 | 3 | ostia-04 · Metromare | Metromare? | Vindemiatrix | 27/12 | da fare |
 | 4 | centocelle-04 · Il trenino giallo | non passa più? | Umbriel | 27/12 | da fare |
