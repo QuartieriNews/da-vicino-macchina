@@ -124,7 +124,7 @@ Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per crear
 | 4 | centocelle-04 · Il trenino giallo | non passa più? | Umbriel | 27/12 | ✅ fatta 19/12 19:30, 79,2 s, −15,5 LUFS; cantiere del tram ricontrollato al giro (nessuna novità dopo la gara di marzo); in attesa del via di Riccardo |
 | 5 | garbatella-04 · Il ponte Giulio Rocco | nove anni? | Vindemiatrix | 27/12 | ✅ fatta 19/12 20:30, 74 s, −15,5 LUFS; in attesa del via di Riccardo |
 | 6 | montesacro-04 · L'Acqua Sacra | alla fonte? | Umbriel | 27/12 | ✅ fatta 19/12 21:35, 70,5 s, −15,5 LUFS; due frasi cambiate per la voce («si scava un pozzo» si sentiva «puzzo» → «si scava in profondità»; «Perché alla fonte» si sentiva «per chi ha la fonte» → «Perché vanno alla fonte», riletta a parte e montata); in attesa del via di Riccardo |
-| 7 | prati-05 · Lo stemma | il castello? | Vindemiatrix | 2/1 | da fare |
+| 7 | prati-05 · Lo stemma | il castello? | Vindemiatrix | 2/1 | ✅ fatta 19/12 22:35, 63,9 s, −15,5 LUFS; in attesa del via di Riccardo |
 | 8 | monteverde-05 · Il nome | si chiama così? | Umbriel | 2/1 | da fare |
 | 9 | ostia-05 · La scogliera | sott'acqua? | Vindemiatrix | 2/1 | da fare |
 | 10 | centocelle-05 · L'aeroporto | senza aerei? | Umbriel | 3/1 | da fare |

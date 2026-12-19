@@ -1,0 +1,317 @@
+{
+  "numero": 5,
+  "seguito": "il castello",
+  "quartiere": "Prati",
+  "titolo": "Perché nel quartiere Prati lo stemma ha Castel Sant'Angelo, che a Prati non c'è?",
+  "durata": 63.9,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Prati, Castel Sant'Angelo, Mausoleo di Adriano, rione Borgo, prati di Castello, calesse."
+  },
+  "ancore": {
+    "hook": 0,
+    "stemma1": "stemma",
+    "nonce": {
+      "parola": "non",
+      "dopo": "stemma1"
+    },
+    "siamo": "siamo",
+    "targhe": "targhe",
+    "azzurro": "azzurro",
+    "argento": "d'argento",
+    "mausoleo": "mausoleo",
+    "castel2": {
+      "parola": "castel",
+      "dopo": "mausoleo"
+    },
+    "torniamo": "torniamo",
+    "a1921": "1921",
+    "ultimo": "ultimo",
+    "ventidue": "ventiduesimo",
+    "fuori": "fuori",
+    "mura": "mura",
+    "stemma3": {
+      "parola": "stemma",
+      "dopo": "mura"
+    },
+    "dett": {
+      "parola": "c'è",
+      "dopo": "stemma3"
+    },
+    "castello4": {
+      "parola": "castello",
+      "dopo": "dett"
+    },
+    "borgo": "borgo",
+    "confine": "confine",
+    "ma": {
+      "parola": "ma",
+      "dopo": "confine"
+    },
+    "campi": "campi",
+    "fiume": "fiume",
+    "chiamavano": "chiamavano",
+    "prati2": {
+      "parola": "prati",
+      "dopo": "chiamavano"
+    },
+    "accanto": "accanto",
+    "calesse": "calesse",
+    "barca": "barca",
+    "gita": "gita",
+    "fino": {
+      "parola": "fino",
+      "dopo": "gita"
+    },
+    "accorciato": "accorciato",
+    "rimasto": "rimasto",
+    "risp": {
+      "parola": "perché",
+      "dopo": "rimasto"
+    },
+    "ufficiale": "ufficiale",
+    "forse": "forse",
+    "nome2": {
+      "parola": "nome",
+      "dopo": "forse"
+    },
+    "vuol": "vuol",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "vuol"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "campi",
+      "da": "ma"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "stemma1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "nonce",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "targhe",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "azzurro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "argento",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "mausoleo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "a1921",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-880",
+      "su": "ventidue",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "fuori",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "stemma3",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "castello4",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "borgo",
+      "sposta": -0.05,
+      "vol": 0.5
+    },
+    {
+      "suono": "pop-880",
+      "su": "confine",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "ma",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "campi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "prati2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "calesse",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "barca",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "accorciato",
+      "sposta": 0.1,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "ufficiale",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "forse",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "nome2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, «Rione XXII Prati»: istituito nel 1921, ultimo rione; stemma con il Mausoleo d'Adriano d'argento su azzurro — https://turismoroma.it/it/page/rione-xxii-prati",
+    "Turismo Roma, Prati: il nome dai «prati di Castello», raggiunti in calessino o lungo il fiume; il castello nel rione Borgo, scelto forse per la vicinanza — https://turismoroma.it/it/node/51748",
+    "Wikipedia, «Rioni of Rome»: Prati unico rione fuori dalle mura di Urbano VIII — https://en.wikipedia.org/wiki/Rioni_of_Rome",
+    "Wikipedia, «Prati»: Prati di Castello riferito a Castel Sant'Angelo — https://en.wikipedia.org/wiki/Prati"
+  ]
+}
