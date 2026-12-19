@@ -93,7 +93,10 @@ def didascalia(i, acc):
         g = open(f"{M}/storie/scritto/galleria.html").read()
         return H.unescape(re.search(r'<pre id="cap-' + re.escape(f"{acc_}-{n}-{slug}") + r'">(.*?)</pre>', g, re.S).group(1))
     if i.startswith("dipinto-qui-") and not i.endswith("-carosello"):
-        s = open("/home/claude/pubblica/dipinto90.html").read()
+        f = f"{M}/innesto/rifatti/{i}/didascalia.txt"  # 19/12: Dipinto qui rimontati su HyperFrames
+        if os.path.exists(f): return open(f).read()
+        g = "/home/claude/pubblica/dipinto90.html"
+        s = open(g if os.path.exists(g) else os.path.join(os.path.dirname(os.path.abspath(__file__)), "dipinto90.html")).read()
         return H.unescape(re.search(r'<pre id="cap-' + re.escape(i) + r'">(.*?)</pre>', s, re.S).group(1))
     f = f"{M}/innesto/rifatti/{i}/didascalia.txt"  # 18/12: quiz nuovi dell'officina (una-e-falsa-*, il-quizzone-*)
     if os.path.exists(f): return open(f).read()
