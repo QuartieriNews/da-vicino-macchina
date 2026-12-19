@@ -69,7 +69,7 @@ Una riga per decisione, la più recente in fondo. Le decisioni prima del 18/12 s
 ## 19/12, 08:35 · Centocelle, due Scritto qui di fila
 
 - Riccardo: «Sì» (spostarne uno). Spostato Scritto qui Centocelle 5 «Daniele Cortis» dal 26/12 al 13/1: era il giorno prima di Centocelle 4 (27/12) e a meno di 10 giorni da Villa Gordiani (31/12) e Acquedotto Alessandrino (3/1), stessa zona della Prenestina. Il 26/12 Centocelle resta senza post finché non entra un contenuto approvato.
-- Visto: `programmazioni.json` arriva solo al 20/12 (ultimo aggiornamento 18/12 alle 10:08); i turni di programmazione delle 13:47 e 21:47 del 18/12 non hanno segnato nulla.
+- Correzione (08:50): la programmazione arriva al 22/12, non al 20/12. Il turno delle 13:47 del 18/12 ha programmato 21 e 22/12 per le 6 pagine e l'ha segnato nel database della pagina-coda (collezione `programmazioni`), non in `programmazioni.json`. Il turno delle 21:47 del 18/12 è durato 43 secondi: non ha programmato niente.
 
 ## 19/12, 08:45 · Centocelle 26/12
 
