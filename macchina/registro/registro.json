@@ -21468,6 +21468,7 @@
  },
  "una-e-falsa-centocelle-4": {
   "account": "centocelle",
+  "confermato_il": "2026-12-19T07:39:00+00:00",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-centocelle-4/una-e-falsa-centocelle-4.mp4"
   },
@@ -21478,7 +21479,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Quarticciolo e Tor Tre Teste: vie pugliesi, il nome di Tor Tre Teste, le quattro miglia",
-  "stato": "da confermare",
+  "stato": "in calendario",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -21508,6 +21509,18 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T01:14:29+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato dalla regia su delega di Riccardo (19/12 08:39: «Fai quello che ritieni abbia più senso fare»), dopo il foglio dei fotogrammi e la zona sicura",
+    "quando": "2026-12-19T07:40:54+00:00"
+   },
+   {
+    "a": "in calendario",
+    "da": "confermato",
+    "motivo": "nel pacco per sab 26/12 (Centocelle)",
+    "quando": "2026-12-19T07:40:54+00:00"
    }
   ],
   "titolo": "Le vie pugliesi · Le teste dei briganti · Quattro miglia"

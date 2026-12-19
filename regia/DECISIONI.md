@@ -71,3 +71,7 @@ Una riga per decisione, la più recente in fondo. Le decisioni prima del 18/12 s
 - Riccardo: «Sì» (spostarne uno). Spostato Scritto qui Centocelle 5 «Daniele Cortis» dal 26/12 al 13/1: era il giorno prima di Centocelle 4 (27/12) e a meno di 10 giorni da Villa Gordiani (31/12) e Acquedotto Alessandrino (3/1), stessa zona della Prenestina. Il 26/12 Centocelle resta senza post finché non entra un contenuto approvato.
 - Visto: `programmazioni.json` arriva solo al 20/12 (ultimo aggiornamento 18/12 alle 10:08); i turni di programmazione delle 13:47 e 21:47 del 18/12 non hanno segnato nulla.
 
+## 19/12, 08:45 · Centocelle 26/12
+
+- Riccardo (08:39): «Fai quello che ritieni abbia più senso fare». La regia ha guardato Una è falsa Centocelle 4 (fatta dall'officina stanotte, giro 2: foglio dei fotogrammi, zona sicura senza frasi vietate, fatti da Wikipedia) e l'ha messa nel pacco per sab 26/12 al posto dello Scritto qui spostato al 13/1. Registro: confermato (su delega) → in calendario; tolta da `attesa/`; nella pagina-coda risulta confermata. Didascalia con gli hashtag della rubrica aggiunti. L'id nel pacco è quello del registro (`una-e-falsa-centocelle-4`, senza «quiz-»).
+
