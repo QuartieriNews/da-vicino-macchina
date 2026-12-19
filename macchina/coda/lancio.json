@@ -841,6 +841,13 @@
     "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 31/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -1853,6 +1860,13 @@
     "giorno": "sab 30/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 31/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
@@ -2941,6 +2955,13 @@
     "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 31/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -3859,8 +3880,17 @@
     "giorno": "lun 4/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "il-quizzone-garbatella-6",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il Quizzone · Garbatella 6: 1920, il nome della pace sociale",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 5/1",
@@ -4183,6 +4213,22 @@
     "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 31/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-garbatella-albergo-rosso-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui garbatella albergo rosso carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-31 (piano_dal_pacco.py)"
+    },
+    "manca": null
    }
   ],
   "online_dal": "mar 1/12"
@@ -5208,6 +5254,22 @@
     "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 31/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-ostia-regina-pacis",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui ostia regina pacis",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-31 (piano_dal_pacco.py)"
+    },
+    "manca": null
    }
   ],
   "online_dal": "mar 1/12"
@@ -6283,6 +6345,22 @@
     "rubrica_giorno": "I VIP del quartiere",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "dom 31/1",
+    "formato": "reel",
+    "rubrica_giorno": "Dipinto qui",
+    "slot": {
+     "id": "dipinto-qui-monteverde-casino-del-bel-respiro-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui monteverde casino del bel respiro carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-31 (piano_dal_pacco.py)"
+    },
+    "manca": null
    }
   ],
   "online_dal": "mar 1/12"

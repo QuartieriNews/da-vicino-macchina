@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-garbatella-6",
+ "pagina": "Garbatella",
+ "q": "Garbatella",
+ "apertura_sopra": "Siamo alla",
+ "year": 1920,
+ "color": "#B04E37",
+ "puntata": "Puntata 6 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/scritto-qui-garbatella-garbatella-garbatella-via-giustino-de-jacobis.jpg",
+  "credit": "Cartolina d'epoca · pubblico dominio",
+  "pos": "50% 50%"
+ },
+ "line": "Pochi la indovinano.",
+ "themes": [
+  "Nomi",
+  "Strade",
+  "Mercati",
+  "Treni",
+  "Teatri",
+  "Primati",
+  "Cinema",
+  "Feste"
+ ],
+ "theme": 0,
+ "label": "1920 · Un nome da scegliere",
+ "question": "Uno dei nomi proposti parla di pace sociale. Quale?",
+ "options": [
+  "Fratellanza",
+  "Aurora",
+  "Concordia"
+ ],
+ "correct": 2,
+ "reveal": {
+  "img": "immagini/chi-era-garbatella-garbatella113a.jpg",
+  "credit": "Foto indeciso42 · CC BY-SA 4.0",
+  "pos": "50% 40%"
+ },
+ "reveal_cap": "<em>Concordia</em>, per la pace sociale",
+ "chip": "Il nome si discute fino al 1930 circa",
+ "rad_q": "Qui sarebbe nata la città di Romolo: che nome?",
+ "rad_hint": "R<span id=\"rd-qm\">??????</span>",
+ "rad": {
+  "img": "immagini/quiz-garbatella-lupa-capitolina.jpg",
+  "credit": "Lupa capitolina · foto pubblico dominio",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Garbatella»<br>Foto: cartolina d'epoca (pubblico dominio), indeciso42 (CC BY-SA 4.0), Wikimedia Commons (pubblico dominio)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Garbatella, millenovecentoventi. Pochi la indovinano.",
+  "a2": "Ed ecco a voi il Quizzone della Garbatella!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: nomi!",
+  "a5": "Il quartiere nasce, ma il nome si discute per anni. Una delle proposte parla di pace sociale. Quale? Forse Fratellanza? Forse Aurora? Forse Concordia? Cinque secondi!",
+  "a6": "Concordia! Il nome resta in discussione fino al millenovecentotrenta circa. Alla fine vince Garbatella.",
+  "a7": "Raddoppi? Un altro nome veniva da una leggenda: qui, e non sul Palatino, sarebbe nata la città di Romolo. Che nome era? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1920"
+  ],
+  "riga": [
+   "a1",
+   "pochi"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "il"
+  ],
+  "chip": [
+   "a6",
+   "alla"
+  ],
+  "rad_q": [
+   "a7",
+   "un"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-garbatella-6/voci/il-quizzone-garbatella-6-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-garbatella-6/voci/il-quizzone-garbatella-6-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-garbatella-6/voci/il-quizzone-garbatella-6-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-garbatella-6/voci/il-quizzone-garbatella-6-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-garbatella-6/voci/il-quizzone-garbatella-6-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-garbatella-6/voci/il-quizzone-garbatella-6-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-garbatella-6/voci/il-quizzone-garbatella-6-a7.mp3"
+ }
+}

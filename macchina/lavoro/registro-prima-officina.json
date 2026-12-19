@@ -10542,6 +10542,40 @@
   ],
   "titolo": "Il Quizzone · Garbatella 5: 1978, la visita a San Francesco Saverio"
  },
+ "il-quizzone-garbatella-6": {
+  "account": "garbatella",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-garbatella-6/il-quizzone-garbatella-6.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-garbatella-6",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Garbatella: i nomi proposti per il quartiere (Concordia, Remuria) prima di Garbatella",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-19T23:27:17+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-19T23:27:17+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-19T23:27:17+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Garbatella 6: 1920, il nome della pace sociale"
+ },
  "il-quizzone-montesacro-4": {
   "account": "montesacro",
   "file": {
@@ -10876,7 +10910,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Chiesa del Sacro Cuore del Suffragio, lungotevere Prati: il soprannome «piccolo Duomo di Milano»; raddoppio: l'ex voto a forma di cuore nella croce del campanile",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10894,6 +10928,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-19T10:41:30+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-19: pronto per la coda",
+    "quando": "2026-12-19T10:47:01+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-19T10:47:01+00:00"
    }
   ],
   "titolo": "Il Quizzone · Prati 6: 1917, il piccolo Duomo del lungotevere"
