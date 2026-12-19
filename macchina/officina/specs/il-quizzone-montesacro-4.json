@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-montesacro-4",
+ "pagina": "Montesacro",
+ "q": "Montesacro",
+ "apertura_sopra": "Siamo a",
+ "year": 1805,
+ "color": "#4F6B3A",
+ "puntata": "Puntata 4 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/dipinto-qui-montesacro-veduta-dall-alto.jpg",
+  "credit": "Foto Luca Aless · CC BY-SA 3.0",
+  "pos": "50% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Giuramenti",
+  "Com'era",
+  "Strade",
+  "Sport",
+  "Parole",
+  "Ponti",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "Agosto 1805 · Monte Sacro",
+ "question": "Sul Monte Sacro un giovane straniero giura di liberare la sua terra. Chi è?",
+ "options": [
+  "Giuseppe Garibaldi",
+  "Simón Bolívar",
+  "José de San Martín"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-montesacro-bolivar-gil-de-castro-1825.jpg",
+  "credit": "José Gil de Castro, 1825 · pubblico dominio",
+  "pos": "50% 22%"
+ },
+ "reveal_cap": "<em>Simón Bolívar</em>, 22 anni, sul Monte Sacro",
+ "chip": "Oggi lo ricorda un busto nel parco che porta il suo nome",
+ "rad_q": "In che giorno di agosto giurò Bolívar?",
+ "rad_hint": "<span id=\"rd-qm\">??</span>/8",
+ "rad": {
+  "img": "immagini/quiz-montesacro-francobollo-juramento-monte-sacro-1955.jpg",
+  "credit": "Francobollo del Venezuela, 1955 · foto Mark Morgan, pubblico dominio",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Monte Sacro (Roma)» e «Simón Bolívar»; Wikipedia in spagnolo, «Juramento del Monte Sacro»<br>Foto: Luca Aless (CC BY-SA 3.0), José Gil de Castro e Mark Morgan (pubblico dominio)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Montesacro, milleottocentocinque. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Montesacro!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: giuramenti!",
+  "a5": "Sul Monte Sacro un giovane straniero giura di liberare la sua terra. Chi è? Forse Garibaldi? Forse Simón Bolívar? Forse San Martín? Cinque secondi!",
+  "a6": "Simón Bolívar! Aveva ventidue anni. Qui, dove la plebe romana si era ribellata ai patrizi, giurò di liberare il Venezuela. Oggi lo ricorda un busto, nel parco che porta il suo nome.",
+  "a7": "Raddoppi? In che giorno di agosto giurò Bolívar? Un indizio: quel giorno, a Roma, era festa. Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1805"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "aveva"
+  ],
+  "chip": [
+   "a6",
+   "oggi"
+  ],
+  "rad_q": [
+   "a7",
+   "in"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-montesacro-4/voci/il-quizzone-montesacro-4-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-montesacro-4/voci/il-quizzone-montesacro-4-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-montesacro-4/voci/il-quizzone-montesacro-4-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-montesacro-4/voci/il-quizzone-montesacro-4-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-montesacro-4/voci/il-quizzone-montesacro-4-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-montesacro-4/voci/il-quizzone-montesacro-4-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-montesacro-4/voci/il-quizzone-montesacro-4-a7.mp3"
+ }
+}

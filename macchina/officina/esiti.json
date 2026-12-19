@@ -58,5 +58,17 @@
    "reel": 8.0
   },
   "motivo": "turno di notte, giro 3: Una è falsa Centocelle 5 (Elisabetta al Borgo Ragazzi don Bosco nel 1951, bugia: tram 19 «fino al Colosseo», metro C con capolinea a Parco di Centocelle) per ven 1/1; prodotto per mar 29/12 con l'id centocelle-4, ma il giro 2 girava ancora e ha preso lo stesso id e la stessa casella (commit delle 02:17): rinominato in centocelle-5 e spostato alla casella vuota più vicina; in coda per Riccardo (pagina-coda versione 46), originale in attesa nel ramo uscite"
+ },
+ {
+  "quando": "2026-12-19 03:50 (Roma)",
+  "id": "il-quizzone-montesacro-4",
+  "pagina": "montesacro",
+  "giorno": "2027-01-01",
+  "esito": "in coda",
+  "voti": {
+   "contenuto": 8.0,
+   "reel": 6.5
+  },
+  "motivo": "turno di notte, giro 4: Il Quizzone di Montesacro 4 (agosto 1805, Simón Bolívar giura sul Monte Sacro di liberare la sua terra; raddoppio: il giorno, 15 agosto) per ven 1/1, casella di scorta vuota più vicina (vicini 31/12 Chi era?, 2/1 VIP vuoto); in coda per Riccardo (pagina-coda versione 47), originale in attesa nel ramo uscite. Primo giro con il lucchetto officina/in-corso.json"
  }
 ]
