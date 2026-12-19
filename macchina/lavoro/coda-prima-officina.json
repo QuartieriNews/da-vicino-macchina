@@ -1,5 +1,42 @@
 [
  {
+  "id": "il-quizzone-montesacro-5",
+  "rubrica": "Il Quizzone",
+  "quartiere": "Montesacro",
+  "account": "montesacro",
+  "colore": "#4F6B3A",
+  "titolo": "Il Quizzone · Montesacro 5: 1532, il ponte Nomentano cambia mestiere",
+  "sottotitolo": "Copre lun 4/1 · Officina, turno di notte 19/12, giro 9: Il Quizzone di Montesacro, ponte Nomentano: nel 1532 il ponte cambia mestiere e diventa una dogana (distrattori: una prigione, un mulino); passaggio obbligato verso Roma per chi veniva da nord fino al 1924, quando aprì il ponte Tazio; dal 1997 solo pedonale. Raddoppio: secondo una tradizione, nell'800 il papa Leone III incontrò qui un re, quale (Carlo Magno, la risposta non è nel video). Voti 7 e 8; il revisore suggerisce di indicare nella spiegazione le torri e la merlatura che si vedono ancora oggi. Voce letta una volta, domanda in scena a 11,2 s, durata 49,8 s. Foto tutte già nel magazzino, nessuno scarico da Wikimedia. Nota: il Quizzone di Montesacro esce anche venerdì 1/1 (Bolívar), tre giorni prima.",
+  "durata_s": 49.8,
+  "video": "v/il-quizzone-montesacro-5.mp4",
+  "copertina": "p/il-quizzone-montesacro-5.jpg",
+  "voto_contenuto": 7.0,
+  "voto_reel": 8.0,
+  "motivi_contenuto": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Aggiungere un dettaglio visivo nella spiegazione (es. la garitta e la merlatura che ricordano proprio il controllo del dazio) per collegarlo meglio a ciò che chi passa a piedi osserva oggi."
+  ],
+  "motivi_reel": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Il Quizzone di Montesacro: nel 1532 il ponte Nomentano cambia mestiere. Che cosa diventa? A) Una prigione, B) Una dogana, C) Un mulino.\nScrivi A, B o C nei commenti. E il raddoppio: secondo una tradizione, su questo ponte nell'anno 800 il papa Leone III incontrò un re. Quale?\n\nFonti: Wikipedia, «Ponte Nomentano» e «Monte Sacro (Roma)».\nImmagini: veduta del ponte Nomentano di Joseph Wright of Derby, Derby Museum and Art Gallery (pubblico dominio), da Wikimedia Commons; il passaggio sul ponte, foto Falk2 (CC BY-SA 4.0), da Wikimedia Commons; il ponte Nomentano e l'Aniene, foto Albarubescens (CC BY-SA 4.0), da Wikimedia Commons.\n\n#Montesacrodavicino #ilquizzone #roma #quiz",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-19 08:29",
+  "origine": "officina: giorni vuoti del Piano",
+  "nota": "Officina, turno di notte 19/12, giro 9: Il Quizzone di Montesacro, ponte Nomentano: nel 1532 il ponte cambia mestiere e diventa una dogana (distrattori: una prigione, un mulino); passaggio obbligato verso Roma per chi veniva da nord fino al 1924, quando aprì il ponte Tazio; dal 1997 solo pedonale. Raddoppio: secondo una tradizione, nell'800 il papa Leone III incontrò qui un re, quale (Carlo Magno, la risposta non è nel video). Voti 7 e 8; il revisore suggerisce di indicare nella spiegazione le torri e la merlatura che si vedono ancora oggi. Voce letta una volta, domanda in scena a 11,2 s, durata 49,8 s. Foto tutte già nel magazzino, nessuno scarico da Wikimedia. Nota: il Quizzone di Montesacro esce anche venerdì 1/1 (Bolívar), tre giorni prima.",
+  "lancio": "Copre lun 4/1",
+  "lancio_ord": 20270104
+ },
+ {
   "id": "il-quizzone-prati-5",
   "rubrica": "Il Quizzone",
   "quartiere": "Prati",
@@ -255,12 +292,12 @@
   "didascalia": "Una è falsa, a Centocelle e dintorni: quale? Scrivi 1, 2 o 3 nei commenti.\n\nFonti: Wikipedia, «Quarticciolo», «Tor Tre Teste», «Chiesa di Sant'Anna a Tor Tre Teste»\nFoto: Nicholas Frisardi (Wikimedia Commons, CC BY-SA 3.0), Llodi (Wikimedia Commons, pubblico dominio)",
   "didascalia_nota": "",
   "carosello": null,
-  "stato": "da_confermare",
+  "stato": "confermato",
   "versione": 1,
   "inserito": "2026-12-19 02:14",
   "origine": "officina: giorni vuoti del Piano",
   "nota": "Officina, turno di notte del 19/12 (giro 2): Una è falsa Centocelle 4 — al Quarticciolo vie con nomi di città pugliesi (vero), il nome Quarticciolo dalle quattro miglia da Porta Maggiore (vero), bugia: Tor Tre Teste «dalle teste di tre briganti» (viene da un bassorilievo con tre volti sulla torre). Fonti: Wikipedia. Musica del magazzino (vip-basso-giocoso-03), nessun brano nuovo. Casella: mar 29/12, scorta senza calcio (lunedì 28 c'è Chi era?, quindi niente quiz a fianco; il Quizzone di Centocelle esce già il 21/12 e il 4/1, per questo Una è falsa). Voci di sei frasi accelerate del 10% per stare sotto i 60 s.",
-  "lancio": "Copre mar 29/12",
+  "lancio": "Nel pacco per sab 26/12 (approvato dalla regia su delega di Riccardo, 19/12)",
   "lancio_ord": 20261229
  },
  {

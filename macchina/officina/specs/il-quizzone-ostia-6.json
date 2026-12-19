@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-ostia-6",
+ "pagina": "Ostia",
+ "q": "Ostia",
+ "apertura_sopra": "Siamo a",
+ "year": 1924,
+ "color": "#1F6E9C",
+ "puntata": "Puntata 6 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-ostia-governatorato-torre.jpg",
+  "credit": "Foto Mac9 · CC BY-SA 2.5",
+  "pos": "50% 40%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Piazze",
+  "Spiaggia",
+  "Treni",
+  "Pinete",
+  "Parole",
+  "Primati",
+  "Cinema",
+  "Palazzi"
+ ],
+ "theme": 0,
+ "label": "1924 · Piazza della Stazione Vecchia",
+ "question": "Il palazzo sta in piazza della Stazione Vecchia. Quale stazione c'era davanti?",
+ "options": [
+  "Una posta per i cavalli",
+  "Il treno da Roma",
+  "Una base di idrovolanti"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-ostia-stazione-ostia-mare.jpg",
+  "credit": "Foto d'epoca · pubblico dominio",
+  "pos": "50% 50%"
+ },
+ "reveal_cap": "<em>Il capolinea</em> della Roma-Lido",
+ "chip": "Prima pietra il 10 agosto 1924, con l'arrivo del treno",
+ "rad_q": "Che statua è copiata sul portone?",
+ "rad_hint": "V<span id=\"rd-qm\">????</span>",
+ "rad": {
+  "img": "immagini/quiz-ostia-governatorato-portale.jpg",
+  "credit": "Foto Mac9 · CC BY-SA 2.5",
+  "pos": "50% 60%"
+ },
+ "sources": "Fonti: Wikipedia, «Palazzo del Governatorato (Roma)»<br>Foto: Mac9 (CC BY-SA 2.5), autore ignoto, anni 1924-1944 (pubblico dominio)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Ostia, millenovecentoventiquattro. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Ostia!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: piazze!",
+  "a5": "Si posa la prima pietra del palazzo del Governatorato, oggi sede del Municipio. La sua piazza si chiama della Stazione Vecchia. Quale stazione c'era lì davanti? Forse una posta per i cavalli? Forse il capolinea del treno da Roma? Forse una base di idrovolanti? Cinque secondi!",
+  "a6": "Il capolinea del treno da Roma! Proprio di fronte c'era la stazione della Roma-Lido, e la prima pietra del palazzo si posa insieme all'inaugurazione della ferrovia. La stazione fu distrutta in guerra e poi demolita.",
+  "a7": "Raddoppi? Sul portone d'ingresso c'è la copia di una statua trovata negli scavi di Ostia antica. Che cosa rappresenta? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1924"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "proprio"
+  ],
+  "chip": [
+   "a6",
+   "prima"
+  ],
+  "rad_q": [
+   "a7",
+   "sul"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-ostia-6/voci/il-quizzone-ostia-6-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-ostia-6/voci/il-quizzone-ostia-6-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-ostia-6/voci/il-quizzone-ostia-6-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-ostia-6/voci/il-quizzone-ostia-6-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-ostia-6/voci/il-quizzone-ostia-6-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-ostia-6/voci/il-quizzone-ostia-6-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-ostia-6/voci/il-quizzone-ostia-6-a7.mp3"
+ }
+}

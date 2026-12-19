@@ -4830,8 +4830,17 @@
     "giorno": "lun 4/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "il-quizzone-ostia-6",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il Quizzone · Ostia 6: 1924, piazza della Stazione Vecchia",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 5/1",

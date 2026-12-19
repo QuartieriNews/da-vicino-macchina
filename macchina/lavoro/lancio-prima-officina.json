@@ -519,8 +519,17 @@
     "giorno": "dom 3/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-prati-ponte-regina-margherita",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui prati ponte regina margherita",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-03 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 4/1",
@@ -610,8 +619,17 @@
     "giorno": "mar 12/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-quizzone-prati-4-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone prati 4 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-12 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:30",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -681,8 +699,17 @@
     "giorno": "mar 19/1",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-una-e-falsa-prati-2-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "quiz una e falsa prati 2 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-19 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:30",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -1479,15 +1506,33 @@
     "giorno": "dom 3/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-montesacro-ponte-nomentano",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui montesacro ponte nomentano",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-03 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 4/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "il-quizzone-montesacro-5",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il Quizzone · Montesacro 5: 1532, il ponte Nomentano cambia mestiere",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 5/1",
@@ -1546,8 +1591,17 @@
     "giorno": "lun 11/1",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "quiz-una-e-falsa-montesacro-3-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "quiz una e falsa montesacro 3 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-11 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 12/1",
@@ -1561,8 +1615,17 @@
     "giorno": "mar 12/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-quizzone-montesacro-3-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone montesacro 3 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-12 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:55",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -1610,8 +1673,17 @@
     "giorno": "dom 17/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-montesacro-parco-delle-valli-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui montesacro parco delle valli carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-17 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 18/1",
@@ -1681,8 +1753,17 @@
     "giorno": "dom 24/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "scritto-qui-montesacro-04-fuga",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui montesacro 04 fuga",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-24 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 25/1",
@@ -2348,14 +2429,14 @@
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
     "slot": {
-     "id": "scritto-qui-centocelle-05-daniele-cortis",
-     "rubrica": "scritto-qui",
-     "rubrica_nome": "Scritto qui",
-     "titolo": "scritto qui centocelle 05 daniele cortis",
+     "id": "una-e-falsa-centocelle-4",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "una e falsa centocelle 4",
      "formato": "reel",
-     "livello": "confermato",
-     "stato_reel": "confermato",
-     "nota": "riserva al posto di I VIP del quartiere (scorta approvata)"
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2026-12-26 (piano_dal_pacco.py)"
     },
     "manca": null
    },
@@ -2466,8 +2547,17 @@
     "giorno": "dom 3/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-centocelle-acquedotto-alessandrino",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui centocelle acquedotto alessandrino",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-03 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 4/1",
@@ -2575,8 +2665,17 @@
     "giorno": "mar 12/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-quizzone-centocelle-1-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone centocelle 1 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-12 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:50",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -2585,8 +2684,17 @@
     "giorno": "mer 13/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "scritto-qui-centocelle-05-daniele-cortis",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui centocelle 05 daniele cortis",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-13 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 14/1",
@@ -2624,8 +2732,17 @@
     "giorno": "dom 17/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-centocelle-chiesa-dio-padre-misericordioso-carosello",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui centocelle chiesa dio padre misericordioso carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-17 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 18/1",
@@ -2646,8 +2763,17 @@
     "giorno": "mar 19/1",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-una-e-falsa-centocelle-1-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "quiz una e falsa centocelle 1 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-19 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:50",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -2688,15 +2814,33 @@
     "giorno": "sab 23/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "vip-centocelle-pasquale-panella-carosello",
+     "rubrica": "vip-del-quartiere",
+     "rubrica_nome": "I VIP del quartiere",
+     "titolo": "vip centocelle pasquale panella carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-23 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "dom 24/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "scritto-qui-centocelle-01-teorema-incompletezza",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui centocelle 01 teorema incompletezza",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-24 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 25/1",
@@ -3663,8 +3807,17 @@
     "giorno": "dom 3/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-garbatella-piazza-sant-eurosia",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui garbatella piazza sant eurosia",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-03 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 4/1",
@@ -3723,15 +3876,33 @@
     "giorno": "dom 10/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-garbatella-fontana-della-carlotta",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui garbatella fontana della carlotta",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-10 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 11/1",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "quiz-una-e-falsa-garbatella-1-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "quiz una e falsa garbatella 1 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-11 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 12/1",
@@ -3745,8 +3916,17 @@
     "giorno": "mar 12/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-quizzone-garbatella-4-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone garbatella 4 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-12 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:45",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -3755,8 +3935,17 @@
     "giorno": "mer 13/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-garbatella-3-carosello",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "chi era garbatella 3 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-13 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 14/1",
@@ -3794,8 +3983,17 @@
     "giorno": "dom 17/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-garbatella-san-paolo-fuori-le-mura",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui garbatella san paolo fuori le mura",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-17 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 18/1",
@@ -3865,8 +4063,17 @@
     "giorno": "dom 24/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "scritto-qui-garbatella-01-una-vita-violenta-carosello",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui garbatella 01 una vita violenta carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-24 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 25/1",
@@ -4716,8 +4923,17 @@
     "giorno": "mar 12/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-quizzone-ostia-1-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone ostia 1 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-12 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:35",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -4765,8 +4981,17 @@
     "giorno": "dom 17/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-ostia-antica-decumano-massimo",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui ostia antica decumano massimo",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-17 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 18/1",
@@ -4787,8 +5012,17 @@
     "giorno": "mar 19/1",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-una-e-falsa-ostia-2-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "quiz una e falsa ostia 2 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-19 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:35",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -4836,8 +5070,17 @@
     "giorno": "dom 24/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "scritto-qui-ostia-05-la-meta-di-sophia",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui ostia 05 la meta di sophia",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-24 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 25/1",
@@ -5628,8 +5871,17 @@
     "giorno": "dom 3/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-monteverde-porta-san-pancrazio",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui monteverde porta san pancrazio",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-03 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 4/1",
@@ -5697,15 +5949,33 @@
     "giorno": "dom 10/1",
     "formato": "reel",
     "rubrica_giorno": "Scritto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "scritto-qui-monteverde-05-roma-zola",
+     "rubrica": "scritto-qui",
+     "rubrica_nome": "Scritto qui",
+     "titolo": "scritto qui monteverde 05 roma zola",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-10 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 11/1",
     "formato": "reel",
     "rubrica_giorno": "Una è falsa",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "quiz-una-e-falsa-monteverde-3-carosello",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "quiz una e falsa monteverde 3 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-11 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 12/1",
@@ -5719,8 +5989,17 @@
     "giorno": "mar 12/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "quiz-quizzone-monteverde-1-carosello",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "quiz quizzone monteverde 1 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-12 (piano_dal_pacco.py)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "18:40",
     "nota": "seconda uscita del martedì del calcio: l'altro quiz (regole: calcio.riserva)"
@@ -5729,8 +6008,17 @@
     "giorno": "mer 13/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-monteverde-4-carosello",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "chi era monteverde 4 carosello",
+     "formato": "carosello",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-13 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 14/1",
@@ -5768,8 +6056,17 @@
     "giorno": "dom 17/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "dipinto-qui-monteverde-fontana-acqua-paola",
+     "rubrica": "dipinto-qui",
+     "rubrica_nome": "Dipinto qui",
+     "titolo": "dipinto qui monteverde fontana acqua paola",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-17 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 18/1",
