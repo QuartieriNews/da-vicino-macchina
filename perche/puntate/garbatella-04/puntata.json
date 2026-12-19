@@ -1,0 +1,348 @@
+{
+  "numero": 4,
+  "seguito": "nove anni",
+  "quartiere": "Garbatella",
+  "titolo": "Perché il ponte tra Garbatella e Ostiense è rimasto chiuso nove anni?",
+  "durata": 74.0,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Garbatella, Ostiense, via Giulio Rocco, metro B, Centro Italia, Regione."
+  },
+  "ancore": {
+    "hook": 0,
+    "ponte1": "ponte",
+    "chiuso1": "chiuso",
+    "nove1": "nove",
+    "siamo": "siamo",
+    "giulio": "giulio",
+    "binari1": "binari",
+    "metro1": "metro",
+    "treno1": "treno",
+    "unisce": "unisce",
+    "torniamo": "torniamo",
+    "a2016": "2016",
+    "terremoto": "terremoto",
+    "a1921": "1921",
+    "chiuso2": {
+      "parola": "chiuso",
+      "dopo": "a1921"
+    },
+    "giro": "giro",
+    "passano": "passano",
+    "fermi1": "fermi",
+    "comune": "comune",
+    "vicenda": "vicenda",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "vicenda"
+    },
+    "nuovo1": {
+      "parola": "nuovo",
+      "dopo": "dett"
+    },
+    "acciaio": "acciaio",
+    "ton": "trecentosettanta",
+    "sette": "7",
+    "gru": "gru",
+    "calato": "calato",
+    "treni": "treni",
+    "fino": "fino",
+    "gennaio": "gennaio",
+    "largo": "largo",
+    "cinque": "cinque",
+    "marciapiedi": "marciapiedi",
+    "costo": "costo",
+    "meta": "metà",
+    "risp": {
+      "parola": "perché",
+      "dopo": "meta"
+    },
+    "ferrovia": {
+      "parola": "ferrovia",
+      "dopo": "risp"
+    },
+    "fermo": "fermo",
+    "alla": {
+      "parola": "alla",
+      "dopo": "fermo"
+    },
+    "nuovo2": {
+      "parola": "nuovo",
+      "dopo": "alla"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "nuovo2"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "anni",
+      "da": "passano"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "ponte1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "nove1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "giulio",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "metro1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "treno1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "unisce",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "a2016",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-700",
+      "su": "terremoto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "a1921",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiuso2",
+      "sposta": -0.05,
+      "vol": 0.5
+    },
+    {
+      "suono": "pop-820",
+      "su": "giro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "passano",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "fermi1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "vicenda",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "acciaio",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "ton",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "sette",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-700",
+      "su": "calato",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "treni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "gennaio",
+      "sposta": -0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "largo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "cinque",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "marciapiedi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "costo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "meta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "ferrovia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "fermo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "nuovo2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Roma si trasforma, «Ponte Giulio Rocco»: chiuso dal 26 ottobre 2016 dopo il terremoto — https://www.romasitrasforma.it/en/intervento/sustainability/ponte-giulio-rocco",
+    "Regione Lazio, «Inaugurato a Roma il ponte Giulio Rocco»: vecchio ponte del 1921; nuovo ponte in acciaio da 370 tonnellate, largo 13,40 m contro 8,40, marciapiedi raddoppiati; gru da 53 m e 750 t; 4,8 milioni con il 50% della Regione; treni fermi solo pochi giorni — https://regione.lazio.it/notizie/trasporti-mobilita-sostenibile/Inaugurato-Roma-Ponte-Giulio-Rocco-grazie-cofinanziamento-Regione-Lazio",
+    "AGI, 7 settembre 2025: varato il ponte Giulio Rocco; «vicenda lunga e travagliata», lavori fermi da anni — https://www.agi.it/cronaca/news/2025-09-07/roma-garbatella-varato-ponte-giulio-rocco-percorribile-da-dicembre-33052675/",
+    "Italpress: «nove anni di attesa» — https://www.italpress.com/?p=575034",
+    "Roma Mobilità, gennaio 2026: il ponte riapre — https://romamobilita.it/wp-content/uploads/2026/01/ilovepdf_merged-20_compressed.pdf"
+  ]
+}

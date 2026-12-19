@@ -122,7 +122,7 @@ Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per crear
 | 2 | monteverde-04 · I pappagalli | i pappagalli? | Umbriel | 27/12 | ✅ fatta 19/12 17:58, 67,4 s, −15,5 LUFS; voce riletta una volta («Pamphilj» letto come «Pamfigli»: nel testo letto ora «Pamphili», sottotitoli e scritte restano «Pamphilj»); in attesa del via di Riccardo |
 | 3 | ostia-04 · Metromare | Metromare? | Vindemiatrix | 27/12 | ✅ fatta 19/12 18:55, 69,5 s, −15,5 LUFS; orario del 9/11 ricontrollato al giro (invariato); in attesa del via di Riccardo |
 | 4 | centocelle-04 · Il trenino giallo | non passa più? | Umbriel | 27/12 | ✅ fatta 19/12 19:30, 79,2 s, −15,5 LUFS; cantiere del tram ricontrollato al giro (nessuna novità dopo la gara di marzo); in attesa del via di Riccardo |
-| 5 | garbatella-04 · Il ponte Giulio Rocco | nove anni? | Vindemiatrix | 27/12 | da fare |
+| 5 | garbatella-04 · Il ponte Giulio Rocco | nove anni? | Vindemiatrix | 27/12 | ✅ fatta 19/12 20:30, 74 s, −15,5 LUFS; in attesa del via di Riccardo |
 | 6 | montesacro-04 · L'Acqua Sacra | alla fonte? | Umbriel | 27/12 | da fare |
 | 7 | prati-05 · Lo stemma | il castello? | Vindemiatrix | 2/1 | da fare |
 | 8 | monteverde-05 · Il nome | si chiama così? | Umbriel | 2/1 | da fare |
