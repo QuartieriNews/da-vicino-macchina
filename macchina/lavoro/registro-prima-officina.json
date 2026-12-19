@@ -10430,7 +10430,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Chiesa di San Francesco Saverio alla Garbatella, piazza Damiano Sauli: la prima parrocchia visitata da Giovanni Paolo II (3 dicembre 1978) e la tela della Madonna del Divino Amore",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10448,6 +10448,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-19T05:38:36+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-19: pronto per la coda",
+    "quando": "2026-12-19T05:45:54+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-19T05:45:54+00:00"
    }
   ],
   "titolo": "Il Quizzone · Garbatella 5: 1978, la visita a San Francesco Saverio"
@@ -10589,6 +10601,40 @@
    }
   ],
   "titolo": "Il Quizzone · Ostia 5: 1934, la vasca dell'ufficio postale"
+ },
+ "il-quizzone-prati-5": {
+  "account": "prati",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-prati-5/il-quizzone-prati-5.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-prati-5",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Prati: fontana delle Cariatidi di Attilio Selva in piazza dei Quiriti (1928), statue nude e scandalo; raddoppio: i Quiriti e la città sabina di Cures",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-19T06:26:54+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-19T06:26:54+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-19T06:26:54+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Prati 5: 1928, la fontana di piazza dei Quiriti"
  },
  "il-weekend-aurelio-2026-12-12-reel": {
   "account": "aurelio",

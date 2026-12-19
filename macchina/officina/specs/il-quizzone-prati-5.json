@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-prati-5",
+ "pagina": "Prati",
+ "q": "Prati",
+ "apertura_sopra": "Quartiere",
+ "year": 1928,
+ "color": "#8E3B46",
+ "puntata": "Puntata 5 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-prati-piazza-dei-quiriti-veduta.jpg",
+  "credit": "Foto Diego Delso · CC BY-SA 4.0",
+  "pos": "50% 60%"
+ },
+ "line": "Pochi la indovinano.",
+ "themes": [
+  "Fontane",
+  "Strade",
+  "Mercati",
+  "Treni",
+  "Parole",
+  "Teatri",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1928 · Piazza dei Quiriti",
+ "question": "In piazza dei Quiriti arriva una fontana nuova. Perché fa scandalo?",
+ "options": [
+  "Costa troppo",
+  "Ha le statue nude",
+  "Fa troppo rumore"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-prati-fontana-cariatidi-quiriti.jpg",
+  "credit": "Foto Marek Śliwecki · CC BY-SA 4.0",
+  "pos": "50% 50%"
+ },
+ "reveal_cap": "Quattro <em>cariatidi</em> senza veli",
+ "chip": "Di Attilio Selva: oggi è la fontana delle Cariatidi",
+ "rad_q": "Da quale città sabina venivano i Quiriti?",
+ "rad_hint": "C<span id=\"rd-qm\">????</span>",
+ "rad": {
+  "img": "immagini/quiz-prati-piazza-dei-quiriti-giardino.jpg",
+  "credit": "Foto Lalupa · CC BY-SA 3.0",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Piazza dei Quiriti», «Attilio Selva»<br>Foto: Diego Delso (CC BY-SA 4.0), Marek Śliwecki (CC BY-SA 4.0), Lalupa (CC BY-SA 3.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Quartiere Prati, millenovecentoventotto. Pochi la indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Prati!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: fontane!",
+  "a5": "Piazza dei Quiriti. Al centro arriva una fontana nuova, e per molti è uno scandalo. Perché? Forse costa troppo? Forse ha le statue nude? Forse fa troppo rumore? Cinque secondi!",
+  "a6": "Le statue nude! Quattro cariatidi senza veli reggono la vasca più alta: le ha scolpite Attilio Selva. Oggi la chiamano fontana delle Cariatidi.",
+  "a7": "Raddoppi? Per una teoria, i Quiriti erano gli abitanti di una città dei Sabini. Quale? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1928"
+  ],
+  "riga": [
+   "a1",
+   "pochi"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "quattro"
+  ],
+  "chip": [
+   "a6",
+   "oggi"
+  ],
+  "rad_q": [
+   "a7",
+   "per"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-prati-5/voci/il-quizzone-prati-5-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-prati-5/voci/il-quizzone-prati-5-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-prati-5/voci/il-quizzone-prati-5-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-prati-5/voci/il-quizzone-prati-5-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-prati-5/voci/il-quizzone-prati-5-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-prati-5/voci/il-quizzone-prati-5-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-prati-5/voci/il-quizzone-prati-5-a7.mp3"
+ }
+}
