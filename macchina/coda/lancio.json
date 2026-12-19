@@ -2377,8 +2377,17 @@
     "giorno": "mar 29/12",
     "formato": "reel",
     "rubrica_giorno": "scorta (niente calcio)",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "una-e-falsa-centocelle-4",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Le vie pugliesi · Le teste dei briganti · Quattro miglia",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mer 30/12",

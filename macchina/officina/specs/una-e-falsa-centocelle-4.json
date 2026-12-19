@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-centocelle-4",
+ "pagina": "Centocelle",
+ "q": "Centocelle",
+ "color": "#6A4C8C",
+ "h1": "Tre cose su Centocelle e dintorni.",
+ "h2": "Una me la sono inventata.",
+ "lie": 1,
+ "cards": [
+  {
+   "text": "Al Quarticciolo tutte le vie portano il nome di una città della Puglia.",
+   "short": "Le vie pugliesi",
+   "chip": "Via Ascoli Satriano, Quarticciolo",
+   "img": "immagini/quiz-centocelle-quarticciolo-palazzi.jpg",
+   "pos": "50% 50%",
+   "credit": "Foto Nicholas Frisardi · CC BY-SA 3.0",
+   "note": "Vero: tutte pugliesi"
+  },
+  {
+   "text": "Tor Tre Teste si chiama così per le teste di tre briganti appese alla torre.",
+   "short": "Le teste dei briganti",
+   "chip": "La torre di Tor Tre Teste",
+   "img": "immagini/quiz-centocelle-tor-tre-teste-torre.jpg",
+   "pos": "50% 45%",
+   "credit": "Foto Llodi · pubblico dominio",
+   "note": "Un bassorilievo con tre volti"
+  },
+  {
+   "text": "Il nome Quarticciolo viene dalla distanza: quattro miglia da Porta Maggiore.",
+   "short": "Quattro miglia",
+   "chip": "Piazza del Quarticciolo",
+   "img": "immagini/quiz-centocelle-quarticciolo-piazza-neve.jpg",
+   "pos": "50% 50%",
+   "credit": "Foto Nicholas Frisardi · CC BY-SA 3.0",
+   "note": "Vero: quattro miglia"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Quarticciolo», «Tor Tre Teste», «Chiesa di Sant'Anna a Tor Tre Teste»<br>Foto: Nicholas Frisardi (Commons, CC BY-SA 3.0), Llodi (Commons, pubblico dominio)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose su Centocelle e dintorni. Una me la sono inventata.",
+  "b2": "Uno. Al Quarticciolo tutte le vie portano il nome di una città della Puglia.",
+  "b3": "Due. Tor Tre Teste si chiama così per le teste di tre briganti, appese alla torre.",
+  "b4": "Tre. Il nome Quarticciolo viene dalla distanza: quattro miglia da Porta Maggiore.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: vero. Via Manfredonia, via Ostuni, via Castellaneta: tutte città pugliesi.",
+  "b7": "Due: falso! Il nome viene da un bassorilievo con tre volti, murato sulla torre medievale.",
+  "b8": "Tre: vero. Ed è stata l'ultima borgata ufficiale del Governatorato di Roma.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre nei commenti."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b7",
+   "falso"
+  ],
+  "fix": [
+   "b7",
+   "il"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "voci/una-e-falsa-centocelle-4-b1.mp3",
+  "b2": "voci/una-e-falsa-centocelle-4-b2.mp3",
+  "b3": "voci/una-e-falsa-centocelle-4-b3.mp3",
+  "b4": "voci/una-e-falsa-centocelle-4-b4.mp3",
+  "b5": "voci/una-e-falsa-centocelle-4-b5.mp3",
+  "b6": "voci/una-e-falsa-centocelle-4-b6.mp3",
+  "b7": "voci/una-e-falsa-centocelle-4-b7.mp3",
+  "b8": "voci/una-e-falsa-centocelle-4-b8.mp3",
+  "b9": "voci/una-e-falsa-centocelle-4-b9.mp3"
+ }
+}
