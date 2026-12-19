@@ -10418,6 +10418,52 @@
    "reel": 7.5
   }
  },
+ "il-quizzone-garbatella-5": {
+  "account": "garbatella",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-garbatella-5/il-quizzone-garbatella-5.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-garbatella-5",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Chiesa di San Francesco Saverio alla Garbatella, piazza Damiano Sauli: la prima parrocchia visitata da Giovanni Paolo II (3 dicembre 1978) e la tela della Madonna del Divino Amore",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-19T05:38:36+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-19T05:38:36+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-19T05:38:36+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-19: pronto per la coda",
+    "quando": "2026-12-19T05:45:54+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-19T05:45:54+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Garbatella 5: 1978, la visita a San Francesco Saverio"
+ },
  "il-quizzone-montesacro-4": {
   "account": "montesacro",
   "file": {

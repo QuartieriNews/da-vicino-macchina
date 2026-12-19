@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-garbatella-5",
+ "pagina": "Garbatella",
+ "q": "Garbatella",
+ "apertura_sopra": "Siamo alla",
+ "year": 1978,
+ "color": "#B04E37",
+ "puntata": "Puntata 5 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-garbatella-san-francesco-saverio-cupola.jpg",
+  "credit": "Foto Anthony M. · CC BY 2.0",
+  "pos": "50% 45%"
+ },
+ "line": "Pochi la indovinano.",
+ "themes": [
+  "Visite",
+  "Strade",
+  "Mercati",
+  "Treni",
+  "Parole",
+  "Teatri",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1978 · Piazza Damiano Sauli",
+ "question": "A San Francesco Saverio arriva un ospite eletto da poco. Chi è?",
+ "options": [
+  "Sandro Pertini",
+  "Giovanni Paolo II",
+  "Giulio Carlo Argan"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-garbatella-giovanni-paolo-ii-1984.jpg",
+  "credit": "Foto Presidenza della Repubblica · attribuzione",
+  "pos": "50% 18%"
+ },
+ "reveal_cap": "<em>Giovanni Paolo II</em>, papa da ottobre",
+ "chip": "La sua prima visita a una parrocchia di Roma",
+ "rad_q": "La Madonna soccorre Roma: dopo che cosa?",
+ "rad_hint": "19<span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/quiz-garbatella-san-francesco-saverio-transetto.jpg",
+  "credit": "Foto Pufui PcPifpef · CC BY-SA 4.0",
+  "pos": "50% 55%"
+ },
+ "sources": "Fonti: Wikipedia, «Chiesa di San Francesco Saverio alla Garbatella»<br>Foto: Anthony M. (CC BY 2.0), Presidenza della Repubblica (attribuzione), Pufui PcPifpef (CC BY-SA 4.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Garbatella, millenovecentosettantotto. Pochi la indovinano.",
+  "a2": "Ed ecco a voi il Quizzone della Garbatella!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: visite!",
+  "a5": "Domenica tre dicembre, piazza Damiano Sauli. Alla chiesa di San Francesco Saverio arriva un ospite eletto da poco. Chi è? Forse Sandro Pertini? Forse Giovanni Paolo Secondo? Forse il sindaco Argan? Cinque secondi!",
+  "a6": "Giovanni Paolo Secondo! Papa da ottobre, sceglie proprio la Garbatella per la sua prima visita a una parrocchia di Roma. Al quartiere lo legava un ricordo personale.",
+  "a7": "Raddoppi? Nel transetto una tela mostra la Madonna del Divino Amore che soccorre Roma. Dopo che cosa? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1978"
+  ],
+  "riga": [
+   "a1",
+   "pochi"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "papa"
+  ],
+  "chip": [
+   "a6",
+   "sceglie"
+  ],
+  "rad_q": [
+   "a7",
+   "nel"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-garbatella-5/voci/il-quizzone-garbatella-5-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-garbatella-5/voci/il-quizzone-garbatella-5-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-garbatella-5/voci/il-quizzone-garbatella-5-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-garbatella-5/voci/il-quizzone-garbatella-5-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-garbatella-5/voci/il-quizzone-garbatella-5-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-garbatella-5/voci/il-quizzone-garbatella-5-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-garbatella-5/voci/il-quizzone-garbatella-5-a7.mp3"
+ }
+}
