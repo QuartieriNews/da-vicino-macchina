@@ -1,0 +1,365 @@
+{
+  "numero": 4,
+  "seguito": "i pappagalli",
+  "quartiere": "Monteverde",
+  "titolo": "Perché a Villa Pamphilj ci sono i pappagalli verdi?",
+  "durata": 67.4,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Villa Pamphili, Monteverde, parrocchetti dal collare, Africa, Asia, voliera, Fiumicino, nidificano, cavità."
+  },
+  "ancore": {
+    "hook": 0,
+    "villa1": "villa",
+    "papp1": "pappagalli",
+    "verdi1": "verdi",
+    "siamo": "siamo",
+    "villa2": {
+      "parola": "villa",
+      "dopo": "siamo"
+    },
+    "monteverde": "monteverde",
+    "alzi": "alzi",
+    "senti": "senti",
+    "stormi": "stormi",
+    "chiassosi": "chiassosi",
+    "coda": "coda",
+    "parr1": {
+      "parola": "parrocchetti",
+      "dopo": "siamo"
+    },
+    "collare1": "collare",
+    "africa": "africa",
+    "torniamo": "torniamo",
+    "settanta": "settanta",
+    "roma1": {
+      "parola": "roma",
+      "dopo": "torniamo"
+    },
+    "volano": "volano",
+    "liberati": "liberati",
+    "voliera": "voliera",
+    "racconta": "racconta",
+    "casse": "casse",
+    "fiumicino": "fiumicino",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "fiumicino"
+    },
+    "nido": "nido",
+    "niente": "niente",
+    "usano": "usano",
+    "buchi": "buchi",
+    "vecchi1": {
+      "parola": "vecchi",
+      "dopo": "buchi"
+    },
+    "villa3": {
+      "parola": "villa",
+      "dopo": "vecchi1"
+    },
+    "tanti": "tanti",
+    "fino": "fino",
+    "giugno": "giugno",
+    "studio": "studio",
+    "quaranta": "quarantaquattro",
+    "nidificano": "nidificano",
+    "queste": "queste",
+    "collare2": {
+      "parola": "collare",
+      "dopo": "queste"
+    },
+    "risp": {
+      "parola": "perché",
+      "dopo": "collare2"
+    },
+    "inverni": "inverni",
+    "cibo": "cibo",
+    "alberi3": {
+      "parola": "alberi",
+      "dopo": "cibo"
+    },
+    "per3": {
+      "parola": "per",
+      "dopo": "alberi3"
+    },
+    "tropicale": "tropicale",
+    "perfetto": "perfetto",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "perfetto"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "papp1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "verdi1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "villa2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "monteverde",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "stormi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "chiassosi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "parr1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "collare1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "africa",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "settanta",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "volano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "liberati",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "voliera",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "casse",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "fiumicino",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "nido",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "niente",
+      "sposta": 0.0,
+      "vol": 0.5
+    },
+    {
+      "suono": "pop-880",
+      "su": "buchi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "vecchi1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "villa3",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "giugno",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "studio",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "quaranta",
+      "sposta": 0.0,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-820",
+      "su": "nidificano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "queste",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "inverni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "cibo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "alberi3",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "perfetto",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Wanted in Rome, «Rome's parakeets»: parrocchetti fuggiti o liberati alla fine degli anni '70 e negli anni '80; colonie a Villa Pamphilj, Caffarella, Villa Borghese — https://wantedinrome.com/whatson/romes-parakeets.html",
+    "Il Giornale, «Quella grande voliera chiamata Roma»: origine in Africa e Asia, il racconto delle casse aperte a Fiumicino, nidi nelle cavità dei tronchi — https://www.ilgiornale.it/news/quella-grande-voliera-chiamata-roma.html",
+    "Battisti e altri, Rivista Italiana di Ornitologia (pubblicato il 3 giugno 2026): 44 specie nidificanti a Villa Doria Pamphilj (184 ettari), tra cui Psittacula krameri — https://sisn.pagepress.org/rio/article/view/932",
+    "My Personal Trainer, «Nuvole verdi sopra Roma»: clima mite, cibo e alberi adatti — https://www.my-personaltrainer.it/mypet/nuvole-verdi-sopra-roma-perche-l-invasione-dei-pappagalli-in-citta-nasconde-un-insidia-inaspettata.html",
+    "ISPRA, Life ASAP (2017): parrocchetti a Villa Pamphili — https://www.isprambiente.gov.it/it/istituto-informa/comunicati-stampa/anno-2017/roma-capitale-degli-alieni"
+  ]
+}
