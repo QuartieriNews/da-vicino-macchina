@@ -279,7 +279,7 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 > Nel 1911 Roma festeggia i cinquant'anni dell'Italia unita. Sulla spianata arrivano i padiglioni dell'Esposizione, e intorno nascono le prime case.
 > C'è un dettaglio che conoscono in pochi. Quando il quartiere viene istituito, nel 1921, non si chiama Della Vittoria: si chiama Milvio, come il ponte. Il nome nuovo arriva solo nel 1935.
 > Fino a oggi: piazza Mazzini al centro, e tutto intorno le strade a raggiera con i luoghi del fronte.
-> Perché le battaglie, allora? Perché sul vecchio campo dei soldati Roma ha voluto ricordare la guerra vinta: nei nomi delle strade, e poi in quello del quartiere.
+> Perché le battaglie, allora? Sul vecchio campo dei soldati, Roma ha voluto ricordare la guerra vinta: nei nomi delle strade, e poi in quello del quartiere.
 > Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 > Prati… da vicino.
 

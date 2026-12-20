@@ -1,0 +1,300 @@
+{
+  "numero": 6,
+  "seguito": "le battaglie",
+  "quartiere": "Prati",
+  "titolo": "Perché accanto al quartiere Prati, intorno a piazza Mazzini, le strade portano nomi di battaglie?",
+  "durata": 73.0,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Prati, piazza Mazzini, Della Vittoria, via Sabotino, via Monte Nero, Piazza d'Armi, Esposizione del 1911, Milvio."
+  },
+  "ancore": {
+    "hook": 0,
+    "mazzini1": "mazzini",
+    "strade1": "strade",
+    "battaglie": "battaglie",
+    "siamo": "siamo",
+    "vittoria1": "vittoria",
+    "sabotino": "sabotino",
+    "monte": "monte",
+    "targhe": "targhe",
+    "monti": "monti",
+    "fiumi": "fiumi",
+    "guerra1": "guerra",
+    "torniamo": "torniamo",
+    "spianata": "spianata",
+    "armi": "d'armi",
+    "esercitazioni": "esercitazioni",
+    "y1911": "1911",
+    "cinquant": "cinquant'anni",
+    "padiglioni": "padiglioni",
+    "case": "case",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "case"
+    },
+    "istituito": "istituito",
+    "y1921": "1921",
+    "milvio": "milvio",
+    "ponte": "ponte",
+    "y1935": "1935",
+    "fino": "fino",
+    "mazzini2": {
+      "parola": "mazzini",
+      "dopo": "fino"
+    },
+    "raggiera": "raggiera",
+    "fronte2": {
+      "parola": "fronte",
+      "dopo": "raggiera"
+    },
+    "risp": {
+      "parola": "perché",
+      "dopo": "fronte2"
+    },
+    "campo": "campo",
+    "vinta": "vinta",
+    "nomi2": {
+      "parola": "nomi",
+      "dopo": "vinta"
+    },
+    "quartiere3": {
+      "parola": "quartiere",
+      "dopo": "nomi2"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "quartiere3"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "strade1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "battaglie",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "vittoria1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "sabotino",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "monte",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "monti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "guerra1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "torniamo",
+      "sposta": 0.35,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-820",
+      "su": "armi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1911",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "padiglioni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "case",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "y1921",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "milvio",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "ponte",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1935",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "mazzini2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "raggiera",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "fronte2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "campo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "vinta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "nomi2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, Giardini di piazza Mazzini: la Piazza d'Armi, l'Esposizione del 1911 con i padiglioni e i primi villini — https://turismoroma.it/it/luoghi/giardini-di-piazza-mazzini",
+    "Wikivoyage, «Della Vittoria»: quartiere istituito nel 1921 come Milvio, rinominato Della Vittoria; prime case tra via Sabotino e via Monte Nero — https://it.wikivoyage.org/wiki/Della_Vittoria",
+    "SoloLibri, recensione di «Il quartiere XV Della Vittoria a Roma» (P. Cintoli, 2026): il nome dalla vittoria nella Prima guerra mondiale, strade radiali da piazza Mazzini — https://www.sololibri.net/Il-quartiere-XV-Della-Vittoria-a-Roma-Paola-Cintoli.html",
+    "Immobiliare.it, quartiere Della Vittoria: il nome dal 1935 — https://www.immobiliare.it/news/vivere-a/roma/cosa-vedere-e-cosa-fare-al-quartiere-della-vittoria-a-roma-239069/",
+    "A. Gallia, Cartografia storica e strumenti digitali: le vie di Roma legate alla Grande Guerra (Sabotino, Monte Nero, Monte Santo, Podgora) — https://www.ponzaracconta.it/wp-content/uploads/2019/03/Cartografia_storica_e_strumenti_digitali.pdf"
+  ]
+}
