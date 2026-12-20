@@ -1,0 +1,363 @@
+{
+  "numero": 6,
+  "seguito": "le montagne",
+  "quartiere": "Montesacro",
+  "titolo": "Perché a Montesacro le strade hanno i nomi delle montagne?",
+  "durata": 76.6,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Montesacro, Monte Sacro, viale Gottardo, via Cimone, via Maiella, via Monte Rosa, piazza degli Euganei, Città Giardino Aniene, Aniene, Alpi, Appennini, Gargano, via Monte Nevoso, provincia di Fiume, Gabriele D'Annunzio, principe di Montenevoso, Jugoslavia, Slovenia, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "montesacro1": "montesacro",
+    "strade1": "strade",
+    "montagne1": "montagne",
+    "siamo": "siamo",
+    "viale": "viale",
+    "cimone": "cimone",
+    "maiella": "maiella",
+    "rosa": "rosa",
+    "euganei": "euganei",
+    "atlante1": "atlante",
+    "torniamo": "torniamo",
+    "y1924": "1924",
+    "citta": "città",
+    "villini": "villini",
+    "impiegati": "impiegati",
+    "nome1": "nome",
+    "sacro": "sacro",
+    "collina": "collina",
+    "strade2": {
+      "parola": "strade",
+      "dopo": "collina"
+    },
+    "monti": "monti",
+    "alpi": "alpi",
+    "appennini": "appennini",
+    "gargano": "gargano",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "gargano"
+    },
+    "anche": {
+      "parola": "anche",
+      "dopo": "dett"
+    },
+    "y1924b": {
+      "parola": "1924",
+      "dopo": "dett"
+    },
+    "italiano": "italiano",
+    "fiume": "fiume",
+    "re": "re",
+    "dannunzio": "d'annunzio",
+    "principe": "principe",
+    "guerra": "guerra",
+    "y1947": "1947",
+    "jugoslavia": "jugoslavia",
+    "slovenia": "slovenia",
+    "fino": {
+      "parola": "fino",
+      "dopo": "slovenia"
+    },
+    "ancora": "ancora",
+    "italia": "italia",
+    "risp": {
+      "parola": "e",
+      "dopo": "italia"
+    },
+    "documento": "documento",
+    "quartiere2": {
+      "parola": "quartiere",
+      "dopo": "documento"
+    },
+    "atlante2": {
+      "parola": "atlante",
+      "dopo": "documento"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "atlante2"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "strade1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "montagne1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "viale",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "cimone",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "maiella",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "rosa",
+      "sposta": -0.45,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "euganei",
+      "sposta": -0.65,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "atlante1",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y1924",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "citta",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "villini",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "sacro",
+      "sposta": -0.3,
+      "vol": 0.34
+    },
+    {
+      "suono": "pop-700",
+      "su": "collina",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "alpi",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "appennini",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "gargano",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "anche",
+      "sposta": 0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "italiano",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "fiume",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "re",
+      "sposta": -0.3,
+      "vol": 0.34
+    },
+    {
+      "suono": "pop-820",
+      "su": "dannunzio",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "guerra",
+      "sposta": -0.45,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "y1947",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "jugoslavia",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "slovenia",
+      "sposta": -0.5,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "ancora",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "italia",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "documento",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "quartiere2",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "atlante2",
+      "sposta": -0.35,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Wikipedia, Monte Sacro (quarter): la Città Giardino Aniene prende il nome di Monte Sacro nel 1924; vie Adamello, Dolomiti, Euganei, Gargano, Gottardo, Maiella, Monte Bianco, Monte Nevoso, Monte Rosa, Rocciamelone — https://en.wikipedia.org/wiki/Monte_Sacro_(quarter)",
+    "Turismo Roma: via Cimone, il quartiere per gli impiegati dei ministeri e delle ferrovie — https://www.turismoroma.it/es/node/1827",
+    "Vedi Roma in bici, Montesacro (2010): strade intitolate a montagne italiane — https://www.vediromainbici.it/Storico/Testi%202010/2010.05.30%20Montesacro.htm",
+    "Wikipedia, Province of Fiume: provincia italiana dal 1924 al 1947, con il Monte Nevoso — https://www.wikipedia.org/wiki/Province_of_Fiume",
+    "Vittoriale degli Italiani: D'Annunzio principe di Montenevoso, 14 marzo 1924 — https://www.vittoriale.it/en/history",
+    "dLib.si: il Snežnik (Monte Nevoso) in Slovenia — https://www.dlib.si/stream/URN:NBN:SI:DOC-T0KDI453/49169c21-967f-4de9-b76d-a240ebaf8c08/PDF"
+  ]
+}
