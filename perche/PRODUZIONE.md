@@ -142,3 +142,25 @@ Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per crear
 | 18 | montesacro-06 · Le montagne | le montagne? | Umbriel | 5/1 12:55 | ✅ fatta 20/12 10:20, 76,6 s, −15,5 LUFS; una richiesta rifiutata dal filtro di Gemini (senza audio), poi lettura intera; «E allora, perché proprio le montagne?» si sentiva «per chi»: riletta a parte e montata; riletta anche la frase del 1924 per un «e» in più («nel verde e per gli impiegati»), ma la nuova lettura non era migliore ed è stata scartata; nel pacco il 5/1 alle 12:55 (5 giorni dopo il Chi era? sul Sempione del 31/12, eccezione per il periodo chiesto da Riccardo) |
 | 19 | ostia-07 · La villa di Plinio | di Plinio? | Vindemiatrix | 3/1 18:35 | da fare; va nel pacco appena fatta (approvazione del 20/12), alla data qui a sinistra |
 | 20 | monteverde-07 · Il mercato di via Niccolini | trasloca? | Umbriel | 2/1 18:40 | da fare; va nel pacco appena fatta (approvazione del 20/12), alla data qui a sinistra |
+
+
+## Giro 5 (deciso il 20/12, 10:50)
+
+**20/12, 10:50 · Riccardo**, alla domanda sul giro 5: «Sì, storie scelte da te». Due puntate per pagina (12), una all'ora dopo la n.20, e vanno nel pacco senza aspettare il via, come il giro 4. Obiettivo della regia: un mese di contenuti nel pacco (fino al 19/1) e 7 giorni sempre programmati su Meta. Nello stesso momento l'Officina è passata a 24 giri al giorno.
+
+Regole per ogni giro: ricerca e controllo dei fatti all'inizio del giro (le schede con ★ e le fonti sono in `claude/rubrica-perche-candidate.md`; le storie «da cercare» si scelgono al giro e si scrivono in STORIE-GIRO4.md, sezione «Giro 5»); doppioni contro pacco e coda dell'Officina (anche le didascalie); data scelta a produzione finita con `giorni.py`: un giorno libero dal 7/1 al 19/1 (mai il 6/1), mai il giorno prima o dopo un altro Perché della pagina, stesso tema ad almeno 10 giorni, zone vicine al massimo 1 su 4. Orario 18:30-18:55 se il giorno è libero, 12:30-12:55 se c'è già un post. Poi pacco (codifica come `pacco_giro4.py`, riga in uscite.json con approvato_il 2026-12-20), pagina di revisione, magazzino, spese, messaggio a Riccardo con il video.
+
+| # | Puntata | Storia | Voce | Note | Stato |
+|---|---|---|---|---|---|
+| 21 | prati-07 | Perché la metro C passerà tre volte sotto il Tevere? (candidate Prati 6) | Vindemiatrix | almeno 10 giorni dopo il tram 19 del 30/12 | da fare |
+| 22 | ostia-08 | Perché sul lungomare la strada sparirà sotto le dune? (candidate Ostia 1, ★) | Vindemiatrix | due versioni (Italia Nostra) almeno in didascalia | da fare |
+| 23 | centocelle-07 | Perché a Centocelle le strade hanno nomi di alberi e fiori? (da cercare) | Umbriel | se la ricerca non regge: candidate Centocelle 3 (i villini) | da fare |
+| 24 | montesacro-07 | Perché a Montesacro c'è una fontana fatta di marmi antichi? (candidate Montesacro 5) | Umbriel | | da fare |
+| 25 | garbatella-07 | Perché alla Garbatella c'è un cinema-teatro come il Palladium? (da cercare) | Vindemiatrix | | da fare |
+| 26 | monteverde-08 | Perché a Villa Pamphilj c'è una biblioteca di alberi? (candidate Monteverde 5) | Umbriel | almeno 10 giorni dopo le tartarughe (5/1): dal 15/1 | da fare |
+| 27 | prati-08 | Perché la Rai ha lasciato il palazzo del cavallo? (candidate Prati 1, ★, zona vicina) | Vindemiatrix | almeno 10 giorni dopo Prati n.6 (2/1); niente cronaca giudiziaria | da fare |
+| 28 | ostia-09 | da cercare (Ostia, zona principale) | Vindemiatrix | | da fare |
+| 29 | centocelle-08 | Perché a Centocelle ci sono tanti villini? (candidate Centocelle 3) | Umbriel | se usata al n.23, un'altra da cercare | da fare |
+| 30 | montesacro-08 | Perché la metro B1 si ferma a Jonio? (candidate Montesacro 1, ★) | Umbriel | almeno 10 giorni dal viadotto (30/12) e dalla «Una è falsa» Montesacro 4 (Jonio) | da fare |
+| 31 | garbatella-08 | da cercare (Garbatella) | Vindemiatrix | evitare: nome Concordia (Quizzone Garbatella 6), lotti (n.6), fermata della metro (Una è falsa 5) | da fare |
+| 32 | monteverde-09 | da cercare (Monteverde) | Umbriel | un solo mercato (c'è già via Niccolini) | da fare |
