@@ -167,7 +167,7 @@ Regole per ogni giro: ricerca e controllo dei fatti all'inizio del giro (le sche
 
 | # | Puntata | Storia | Voce | Note | Stato |
 |---|---|---|---|---|---|
-| 21 | prati-08 | Perché la metro C passerà tre volte sotto il Tevere? (candidate Prati 6) | Vindemiatrix | almeno 10 giorni dopo il tram 19 del 30/12 | da fare |
+| 21 | prati-08 | Perché la metro C che arriverà a Prati passerà tre volte sotto il Tevere? (candidate Prati 6) | Vindemiatrix | almeno 10 giorni dopo il tram 19 del 30/12 | ✅ fatta 20/12 22:25, 63,5 s, −15,5 LUFS (picco −1,5); 1 richiesta di voce, nessuna frase riletta, nessun ritocco di velocità; nel pacco il 9/1 alle 18:30 |
 | 22 | ostia-08 | Perché sul lungomare la strada sparirà sotto le dune? (candidate Ostia 1, ★) | Vindemiatrix | due versioni (Italia Nostra) almeno in didascalia | da fare |
 | 23 | centocelle-08 | Perché a Centocelle ci sono tanti villini? (candidate Centocelle 3) | Umbriel | se usata in R1, un'altra da cercare | da fare |
 | 24 | montesacro-08 | Perché la metro B1 si ferma a Jonio? (candidate Montesacro 1, ★) | Umbriel | almeno 10 giorni dal viadotto (30/12) e dalla «Una è falsa» Montesacro 4 (Jonio) | da fare |
