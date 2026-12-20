@@ -1,0 +1,354 @@
+{
+  "numero": 6,
+  "seguito": "il mercato",
+  "quartiere": "Centocelle",
+  "titolo": "Perché il mercato di Centocelle non sta più in piazza dei Mirti?",
+  "durata": 71.3,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Centocelle, piazza dei Mirti, via dei Platani, via delle Giunchiglie, piazza delle Peonie, viale della Primavera, mercato Insieme, metro C."
+  },
+  "ancore": {
+    "hook": 0,
+    "mercato1": "mercato",
+    "mirti1": "mirti",
+    "siamo": "siamo",
+    "cuore": "cuore",
+    "pedonale": "pedonale",
+    "metro1": "metro",
+    "decenni": "decenni",
+    "mercato2": {
+      "parola": "mercato",
+      "dopo": "decenni"
+    },
+    "torniamo": "torniamo",
+    "dopoguerra": "dopoguerra",
+    "nasce": "nasce",
+    "aperto": "all'aperto",
+    "banchi": "banchi",
+    "platani": "platani",
+    "giunchiglie": "giunchiglie",
+    "peonie": "peonie",
+    "intorno": "intorno",
+    "y1982": "1982",
+    "tram": "tram",
+    "binari": "binari",
+    "bordo": "bordo",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "bordo"
+    },
+    "settembre": "settembre",
+    "y2006": "2006",
+    "trasf": "trasferisce",
+    "coperto1": "coperto",
+    "primavera": "primavera",
+    "insieme": {
+      "parola": "insieme",
+      "dopo": "primavera"
+    },
+    "portici": "portici",
+    "anno": "l'anno",
+    "cantiere1": "cantiere",
+    "fino": {
+      "parola": "fino",
+      "dopo": "cantiere1"
+    },
+    "giugno": "giugno",
+    "y2015": "2015",
+    "stazione": "stazione",
+    "rinasce": "rinasce",
+    "auto": "auto",
+    "risp": {
+      "parola": "perché",
+      "dopo": "auto"
+    },
+    "y2006b": {
+      "parola": "2006",
+      "dopo": "risp"
+    },
+    "spostato": "spostato",
+    "minuti": "minuti",
+    "piedi": "piedi",
+    "otto": "otto",
+    "tornata": "tornata",
+    "incontra": "incontra",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "incontra"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "mercato1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "mirti1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "cuore",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "pedonale",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "metro1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "decenni",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "mercato2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "dopoguerra",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "banchi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "platani",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "giunchiglie",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "peonie",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1982",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-880",
+      "su": "tram",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "bordo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "y2006",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "trasf",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "coperto1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "insieme",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "anno",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-940",
+      "su": "cantiere1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "giugno",
+      "sposta": -0.35,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "stazione",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "rinasce",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "auto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "y2006b",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "minuti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "otto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tornata",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, Mercato Insieme: mercato nato nel dopoguerra con il quartiere, dal 2006 su viale della Primavera — https://turismoroma.it/en/places/mercato-insieme",
+    "Centocelle Urban Mag, i mercati di Centocelle: trasferimento a settembre 2006, banchi su via delle Giunchiglie, negozi sotto i portici — https://centocelleurbanmag.it/mercati-centocelle/",
+    "Abitare a Roma, «Centocelle, imprenditoria»: il mercato lungo via dei Platani e via delle Giunchiglie fino a piazza delle Peonie; il tram fino al 1982 — https://abitarearoma.it/wp/wp-content/uploads/2019/03/CentocelleImprenditoria.pdf",
+    "Piazza der Popolo, Centocelle, le origini: la piazza disegnata dai binari del tram — https://www.piazzaderpopolo.it/centocelle--le-origini-e-lo-sviluppo",
+    "Wikipedia, stazione Mirti (metro C): lavori dal 2007, apertura il 29 giugno 2015 — https://en.wikipedia.org/wiki/Mirti_(Rome_Metro)",
+    "Zero, piazza dei Mirti: piazza pedonale — https://zero.eu/en/luoghi/210210-piazza-dei-mirti,roma/"
+  ]
+}

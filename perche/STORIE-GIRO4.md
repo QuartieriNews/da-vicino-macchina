@@ -335,7 +335,7 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 > E intorno alla piazza, fino al 1982, gira anche il tram: sono i suoi binari a disegnarne il bordo.
 > C'è un dettaglio che conoscono in pochi. A settembre 2006 il mercato si trasferisce al coperto, in un edificio su viale della Primavera: il mercato Insieme, con i negozi sotto i portici. L'anno dopo, in piazza arriva il cantiere della metro C.
 > Fino al 29 giugno 2015, quando apre la stazione Mirti e la piazza rinasce senza auto.
-> Perché non sta più lì, allora? Perché nel 2006 il mercato si è spostato al coperto, a pochi minuti a piedi. E la piazza, dopo otto anni di cantiere, è tornata il posto dove ci si incontra.
+> Perché non sta più lì, allora? Nel 2006 il mercato si è spostato al coperto, a pochi minuti a piedi. E la piazza, dopo otto anni di cantiere, è tornata il posto dove ci si incontra.
 > Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 > Centocelle… da vicino.
 
