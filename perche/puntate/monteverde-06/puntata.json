@@ -1,0 +1,371 @@
+{
+  "numero": 6,
+  "seguito": "americane",
+  "quartiere": "Monteverde",
+  "titolo": "Perché nei laghetti di Villa Pamphilj nuotano tartarughe americane?",
+  "durata": 68.3,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Villa Pamphili, Monteverde, tartarughe americane, Stati Uniti, Unione Europea, specie invasive, tartaruga palustre."
+  },
+  "ancore": {
+    "hook": 0,
+    "laghetti": "laghetti",
+    "tartarughe1": "tartarughe",
+    "americane1": "americane",
+    "siamo": "siamo",
+    "monteverde": "monteverde",
+    "sole": "sole",
+    "sassi": "sassi",
+    "fila": "fila",
+    "tartarughe2": {
+      "parola": "tartarughe",
+      "dopo": "fila"
+    },
+    "macchia1": "macchia",
+    "rossa1": "rossa",
+    "gialla1": "gialla",
+    "occhio": "l'occhio",
+    "vengono": "vengono",
+    "stati": "stati",
+    "torniamo": "torniamo",
+    "novanta": "novanta",
+    "negozi": "negozi",
+    "piccolissime": "piccolissime",
+    "centimetri": "centimetri",
+    "vaschetta": "vaschetta",
+    "isolotto": "l'isolotto",
+    "crescono": "crescono",
+    "fretta": "fretta",
+    "parco": "parco",
+    "lasciano": "lasciano",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "lasciano"
+    },
+    "y1997": "1997",
+    "unione": "l'unione",
+    "vieta": "vieta",
+    "importare": "importare",
+    "rossa2": {
+      "parola": "rossa",
+      "dopo": "importare"
+    },
+    "commercio": "commercio",
+    "gialla2": {
+      "parola": "gialla",
+      "dopo": "commercio"
+    },
+    "y2016": "2016",
+    "specie": "specie",
+    "invasive": "invasive",
+    "vendere": "vendere",
+    "allevare": "allevare",
+    "liberare": "liberare",
+    "fino": "fino",
+    "laghi": "laghi",
+    "restano": "restano",
+    "cibo": "cibo",
+    "spazio": "spazio",
+    "palustre": "palustre",
+    "risp": {
+      "parola": "perché",
+      "dopo": "palustre"
+    },
+    "comprate": "comprate",
+    "abbandonate": "abbandonate",
+    "avete": "avete",
+    "liberatela": "liberatela",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "liberatela"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "tartarughe1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "americane1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "monteverde",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "sassi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "fila",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "tartarughe2",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "rossa1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "gialla1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "stati",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "novanta",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-820",
+      "su": "negozi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "vaschetta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "isolotto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "fretta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "lasciano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "y1997",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "unione",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "rossa2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "gialla2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y2016",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "invasive",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "vendere",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "allevare",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "liberare",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "laghi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "cibo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "spazio",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "palustre",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "comprate",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "abbandonate",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "liberatela",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "ISPRA, «Roma capitale degli alieni» (progetto Life ASAP, 2017): testuggini della Florida nei laghetti di Villa Pamphili — https://www.isprambiente.gov.it/it/istituto-informa/comunicati-stampa/anno-2017/roma-capitale-degli-alieni",
+    "ISPRA, Life ASAP, raccomandazioni su Trachemys: le macchie dietro l'occhio, sottospecie a orecchie rosse e a orecchie gialle — https://www.specieinvasive.isprambiente.it/file/LifeASAP_Raccomandazioni-Trachemys-estese.pdf",
+    "Il Giorno, tartarughe americane: di moda negli anni '90 e abbandonate nei laghetti — https://www.ilgiorno.it/brescia/cronaca/brescia-tartarughe-americane-1.7638912",
+    "Regione Sardegna: vendute di pochi centimetri, crescita rapida; divieti di vendita, allevamento e rilascio — https://old.regione.sardegna.it/documenti/1_82_20200303152330.pdf",
+    "Università di Milano-Bicocca e Università di Teramo: stop all'importazione delle orecchie rosse nel 1997, commercio spostato sulle altre sottospecie — https://boa.unimib.it/handle/10281/28102",
+    "Ministero dell'Ambiente, linee guida su Trachemys scripta: la specie nella lista europea delle specie esotiche invasive dal 2016 — https://www.mase.gov.it/sites/default/files/archivio/allegati/biodiversita/Linee_guida_animali_compagnia_specie_esotiche_invasive_appendice_Trachemys_scripta.pdf",
+    "Comune di Abbiategrasso, «La casa di Tarta»: competizione con la testuggine palustre europea — https://abbiategrasso-api.municipiumapp.it/s3/7/allegati/ambiente/a4-folder-la-casa-di-tarta.pdf",
+    "Università di Padova (tesi di M. Angelici): origine nel sud-est degli Stati Uniti — https://thesis.unipd.it/retrieve/efa33592-ce5c-498a-b7a9-88687ba8a689/Angelici_Marta.pdf"
+  ]
+}

@@ -299,7 +299,7 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 > C'è un dettaglio che conoscono in pochi. Nel 1997 l'Unione Europea vieta di importare quelle con la macchia rossa. E il commercio passa a quelle con la macchia gialla.
 > Poi, nel 2016, tutta la specie entra nella lista europea delle specie invasive: non si può più vendere, allevare né liberare.
 > Fino a oggi: nei laghi di Roma restano, e tolgono cibo e spazio alla nostra tartaruga palustre.
-> Perché americane, allora? Perché le abbiamo comprate noi, e poi le abbiamo abbandonate. Se ne avete una, non liberatela.
+> Perché americane, allora? Le abbiamo comprate noi, e poi le abbiamo abbandonate. Se ne avete una, non liberatela.
 > Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 > Monteverde… da vicino.
 
