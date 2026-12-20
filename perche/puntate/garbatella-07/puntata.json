@@ -1,0 +1,316 @@
+{
+  "numero": 7,
+  "seguito": "un terminal",
+  "quartiere": "Garbatella",
+  "titolo": "Perché all'Ostiense c'è un terminal per gli aerei dove si fa la spesa?",
+  "durata": 77.0,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Garbatella, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "terminal1": "terminal",
+    "spesa": "spesa",
+    "siamo": "siamo",
+    "garbatella": "garbatella",
+    "stazione": "stazione",
+    "edificio": "edificio",
+    "archi": "archi",
+    "binari": "binari",
+    "dentro": "dentro",
+    "pasta": "pasta",
+    "ristoranti": "ristoranti",
+    "torniamo": "torniamo",
+    "y1990": "1990",
+    "mondiali": {
+      "parola": "mondiali",
+      "dopo": "torniamo"
+    },
+    "maggio": "maggio",
+    "fiumicino": "fiumicino",
+    "treni": {
+      "parola": "treni",
+      "dopo": "torniamo"
+    },
+    "mezzora": "mezz'ora",
+    "architetto": "architetto",
+    "lafuente": "lafuente",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "lafuente"
+    },
+    "termini1": {
+      "parola": "termini",
+      "dopo": "dett"
+    },
+    "piace": "piace",
+    "taxi": "taxi",
+    "valigie": "valigie",
+    "scale": "scale",
+    "sottopasso": "sottopasso",
+    "poi": "poi",
+    "termini2": {
+      "parola": "termini",
+      "dopo": "poi"
+    },
+    "vuoto": "vuoto",
+    "ventina": "ventina",
+    "fino": "fino",
+    "y2012": "2012",
+    "restaurato": "restaurato",
+    "eataly": "eataly",
+    "risp": {
+      "parola": "e",
+      "dopo": "eataly"
+    },
+    "porta": "porta",
+    "aereo": {
+      "parola": "aereo",
+      "dopo": "risp"
+    },
+    "oggi2": {
+      "parola": "oggi",
+      "dopo": "risp"
+    },
+    "carrelli": "carrelli",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "carrelli"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "poi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "terminal1",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "spesa",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "garbatella",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "stazione",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "dentro",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "pasta",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "ristoranti",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "mondiali",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "maggio",
+      "sposta": -0.15,
+      "vol": 0.7
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "treni",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "mezzora",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "lafuente",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "termini1",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "taxi",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "valigie",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "sottopasso",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "termini2",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "vuoto",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y2012",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-940",
+      "su": "eataly",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "porta",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-940",
+      "su": "carrelli",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "voce_gemini": "Vindemiatrix",
+  "glossario": "Ostiense, Garbatella, Fiumicino, Julio Lafuente, Termini, Eataly, Mondiali.",
+  "fonti": [
+    "L'Unità, 22 maggio 1990, pagina di Roma («Italia '90 vista da vicino»): da domenica 27 maggio il primo treno dall'aeroporto alle 5,35 diretto alla stazione Ostiense, Roma-Fiumicino in 20 minuti — https://archivio.unita.news/assets/main/1990/05/22/page_021.pdf",
+    "Wikipedia, «Rome–Fiumicino railway»: linea aperta il 27 maggio 1990, servizio diretto all'inizio da Roma Ostiense, poi esteso a Termini — https://en.wikipedia.org/wiki/Rome%E2%80%93Fiumicino_railway",
+    "Deseret News (AP), 23 dicembre 1990, «Italians aren't taking kindly to Rome's new City Air Terminal»: il City Air Terminal stava a Termini, per i Mondiali spostato nel nuovo edificio annesso alla stazione Ostiense; pochi taxi, scale mobili e lungo sottopasso per la metro; treni per Fiumicino ogni 20 minuti, 25 minuti di viaggio — https://www.deseret.com/1990/12/23/18897582/italians-aren-t-taking-kindly-to-rome-s-new-city-air-terminal",
+    "Blitz quotidiano, giugno 2012: l'Air Terminal Ostiense progettato dall'architetto spagnolo Julio Lafuente per i Mondiali del '90, quasi mai utilizzato; apertura di Eataly il 21 giugno — https://archivio.blitzquotidiano.it/economia/roma-eataly-oscar-farinetti-terminal-ostiense-1264429",
+    "L'Unità, 17 giugno 2012, pagina 21: Eataly nell'ex Air Terminal di Italia '90, apertura il 21 giugno — https://archivio.unita.news/assets/main/2012/06/17/page_021.pdf",
+    "Wanted in Rome, «Eataly» e «Eataly opens in Rome»: più di 20 ristoranti nell'ex air terminal, piazzale XII Ottobre 1492 — https://www.wantedinrome.com/yellowpage/eataly.html · https://www.wantedinrome.com/news/eataly-opens-in-rome.html",
+    "Rome the Second Time: l'edificio rimasto inutilizzato per circa vent'anni fino all'arrivo di Eataly nel 2012 — https://www.romethesecondtime.com/search/label/Air%20Terminal%20Ostiense · https://nwretail.blogspot.com/2024/04/no-its-not-abandoned-this-is-just-how.html"
+  ]
+}

@@ -488,6 +488,24 @@ E allora, perché un regalo? Era il dono dei cattolici del mondo per il giubileo
 Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 Prati… da vicino.
 
+### R4 · Garbatella · PERCHÉ un terminal?
+
+**Domanda:** «Perché all'Ostiense c'è un terminal per gli aerei dove si fa la spesa?»
+
+**Scelta (20/12, giro delle 20:02):** il Palladium previsto in tabella non regge: è uscito come Dipinto qui il 20/12 e sta in piazza Bartolomeo Romano, la stessa dei bagni pubblici del Perché Garbatella 2 (23/12). Scartati anche Centrale Montemartini e Gazometro (carte della Una è falsa Garbatella 4 del 21/12). Riserva: l'Air Terminal Ostiense, zona Ostiense della pagina, cosa che si vede oggi (Eataly), mai usata nelle rubriche (controllati pacco, coda dell'Officina e documenti).
+
+Copione:
+
+Perché all'Ostiense c'è un terminal per gli aerei dove si fa la spesa?
+Siamo all'Ostiense, a due passi dalla Garbatella, accanto alla stazione. Un edificio enorme, con grandi archi, affacciato sui binari. Dentro, oggi, pasta, vino e più di venti ristoranti.
+Torniamo al 1990. Roma si prepara ai Mondiali di calcio. Il 27 maggio apre la nuova ferrovia per Fiumicino, e i treni dell'aeroporto arrivano proprio qui: in meno di mezz'ora sei in città. Il terminal lo disegna un architetto spagnolo, Julio Lafuente.
+C'è un dettaglio che conoscono in pochi. Prima dei Mondiali, il terminal dell'aeroporto stava a Termini. Qui piace poco: i taxi sono rari, e per prendere la metro con le valigie servono scale mobili e un lungo sottopasso.
+Poi i treni per l'aeroporto arrivano fino a Termini. E il terminal dell'Ostiense resta quasi vuoto per una ventina d'anni.
+Fino al 2012: l'edificio viene restaurato, e il 21 giugno apre Eataly.
+E allora, perché un terminal? Era la porta di Roma per chi arrivava in aereo ai Mondiali. Oggi, al posto delle valigie, si riempiono i carrelli.
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+Garbatella… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.
