@@ -4140,8 +4140,17 @@
     "giorno": "ven 15/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "chi-era-garbatella-8",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Garbatella 8 - Via della Stazione Ostiense",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "13:15",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"

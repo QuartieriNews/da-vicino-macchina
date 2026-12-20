@@ -1646,8 +1646,17 @@
     "giorno": "ven 8/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "chi-era-montesacro-8",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Chi era? Via della Torre Salaria, Montesacro",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "13:25",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"

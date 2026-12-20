@@ -2018,6 +2018,52 @@
   ],
   "titolo": "Garbatella 7 - Via Giovannipoli"
  },
+ "chi-era-garbatella-8": {
+  "account": "garbatella",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-garbatella-8/chi-era-garbatella-8.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-garbatella-8",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "Garbatella 8 - Via della Stazione Ostiense",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T19:29:06+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T19:29:06+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T19:29:06+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T19:39:15+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T19:39:15+00:00"
+   }
+  ],
+  "titolo": "Garbatella 8 - Via della Stazione Ostiense"
+ },
  "chi-era-marconi-1": {
   "account": "marconi",
   "confermato_il": "2026-11-23T10:28:18.865Z",

@@ -1,0 +1,159 @@
+{
+ "slug": "garbatella_8",
+ "account": "Garbatella",
+ "color": "#B04E37",
+ "mun": "VIII",
+ "street": {
+  "kind": "Via",
+  "name": "della Stazione Ostiense"
+ },
+ "narration": "Alla Garbatella c'è una via che porta il nome di una stazione. È via della Stazione Ostiense. E quella stazione fu tirata su in soli 45 giorni. Il motivo? Nel maggio del 1938 a Roma doveva arrivare Adolf Hitler, in treno. Circa 500 operai lavorarono alla stazione per accoglierlo. La sera del 3 maggio il treno speciale arrivò. Ad aspettarlo c'erano il re e Mussolini. Ma l'ospite scese in una stazione non finita: in parte era ancora provvisoria. L'edificio definitivo, dell'architetto Roberto Narducci, era quasi identico. Fu inaugurato una seconda volta il 28 ottobre 1940. E tu, ci sei passato chissà quante volte: lo sapevi che questa stazione è nata in 45 giorni, per una visita?",
+ "music": "/home/claude/da-vicino-materiali/musica/vip-archi-sobrio-02.mp3",
+ "fonti": "Stazione di Roma Ostiense costruita in 45 giorni da circa 500 operai per la visita di Hitler del maggio 1938, stazione non finita: S. Diebner, Pegasus 6/2004, pp. 149-174 (BBAW). Treno speciale la sera del 3 maggio 1938, accolto dal re e da Mussolini; stazione in parte provvisoria; edificio definitivo di Roberto Narducci, seconda inaugurazione il 28 ottobre 1940: Vedi Roma in bici, scheda Stazioni Tiburtina, Ostiense, Piramide (2014); Traces of Evil; TracesOfWar, «Station Roma Ostiense». Scheda «Soggetti da vicino» garbatella--chi-era--via-della-stazione-ostiense (verifica: confermato).",
+ "question_cue": "@Ma l'ospite",
+ "subs_from": "@È via della",
+ "opening": {
+  "file": "File:Roma Ostiense railway station in 2018.01.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.4,
+  "zone": "Garbatella",
+  "text": [
+   "Una stazione",
+   "in 45 giorni"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@c'è una via",
+   "file": "File:Stazione Ostiense - Rome.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La stazione Ostiense",
+    "cue": "@porta il nome"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È via della",
+   "file": "/home/claude/davicino/data/maps/garbatella_8.png",
+   "zone": "Garbatella · Municipio VIII",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@E quella stazione",
+   "file": "File:Roma Ostiense railway station in 2018.02.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "La stazione Ostiense, oggi",
+    "cue": "@tirata su"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Nel maggio",
+   "big": "1938",
+   "small": [
+    "Hitler",
+    "in visita a Roma"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@Circa 500",
+   "file": "File:RomaOstiense2.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il portico della stazione",
+    "cue": "@lavorarono"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@La sera del",
+   "file": "File:Q10 stazione Ostiense binari 1000987.JPG",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "I binari verso la stazione",
+    "cue": "@treno speciale"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Ad aspettarlo",
+   "file": "File:Stazione Ostiense - Rome.jpg",
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@Ma l'ospite",
+   "file": "File:Roma Ostiense railway station in 2018.01.jpg",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "chip": {
+    "text": "Il Pegaso sulla facciata",
+    "cue": "@non finita"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@L'edificio definitivo",
+   "file": "File:Stazione Ostiense in 1940.jpg",
+   "maxw": 600,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chip": {
+    "text": "La stazione nel 1940",
+    "cue": "@Roberto Narducci"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Fu inaugurato",
+   "big": "1940",
+   "small": [
+    "28 ottobre,",
+    "seconda inaugurazione"
+   ],
+   "lead": -0.3
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, ci",
+  "question": [
+   "Nata in 45 giorni",
+   "per una visita: lo sapevi?"
+  ],
+  "q_cue": "@E tu, ci",
+  "file": "/home/claude/davicino/data/maps/garbatella_8.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}
