@@ -1159,6 +1159,52 @@
   ],
   "titolo": "Centocelle 7 - Via di Acqua Bullicante"
  },
+ "chi-era-centocelle-8": {
+  "account": "centocelle",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-centocelle-8/chi-era-centocelle-8.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-centocelle-8",
+  "istruzioni": [
+   {
+    "cosa": "Tor Sapienza non rientra nelle zone dichiarate per l'account Centocelle (la ricerca dei soggetti la segna nel quartiere): decide la regia",
+    "da": "revisori",
+    "tipo": "zona"
+   }
+  ],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "centocelle--chi-era--via-di-tor-sapienza",
+  "stato": "da modificare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T05:53:13+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T05:53:13+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T05:53:13+00:00"
+   },
+   {
+    "a": "da modificare",
+    "da": "da valutare",
+    "motivo": "officina 20/12 giro 7: scartato al cancello, revisori «modifica» (6,5 e 8): Tor Sapienza fuori dalle zone dichiarate per Centocelle",
+    "quando": "2026-12-20T05:54:51+00:00"
+   }
+  ],
+  "titolo": "Centocelle 8 - Via di Tor Sapienza"
+ },
  "chi-era-cinecitta-1": {
   "account": "cinecitta",
   "file": {

@@ -1,0 +1,187 @@
+{
+ "slug": "centocelle_8",
+ "account": "Centocelle",
+ "color": "#6A4C8C",
+ "mun": "V",
+ "street": {
+  "kind": "Via",
+  "name": "di Tor Sapienza"
+ },
+ "narration": "Vicino a Centocelle, a Tor Sapienza, c'è una via che porta il nome di una torre. È via di Tor Sapienza. Ma chi era questa Sapienza? Non è l'università. Nel Duecento, tra la Collatina e la Prenestina, sorse una torre quadrata in mattoni. Il 15 agosto 1457 la comprò il cardinale Domenico Capranica, che la affidò agli studenti perugini del Collegio di San Girolamo. Furono loro a ribattezzarla «Sapienza nuova», e la torre diventò Tor Sapienza. Nel 1923 un ferroviere molisano, Michele Testa, con una cooperativa costruì qui le prime venticinque case: era nata la borgata. Nella Seconda guerra mondiale i tedeschi usarono la torre come deposito di munizioni. In ritirata lo fecero saltare, e l'alta torre centrale crollò. E tu, lo sapevi che Tor Sapienza deve il nome a degli studenti?",
+ "music": "/home/claude/davicino/music/rinasc_2.mp3",
+ "fonti": "Torre del Duecento tra Collatina e Prenestina; acquisto del cardinale Domenico Capranica il 15 agosto 1457 e affidamento agli studenti perugini del Collegio di San Girolamo, che la chiamarono «Sapienza nuova»; borgata inaugurata il 20 maggio 1923 dalla cooperativa del ferroviere molisano Michele Testa, prime 25 case; deposito di munizioni tedesco fatto saltare nella ritirata, crollo della torre centrale: Wikipedia, «Tor Sapienza» e «Michele Testa»; Vedi Roma in bici, scheda della gita a Tor Sapienza (2014). Scheda «Soggetti da vicino» centocelle--chi-era--via-di-tor-sapienza (verifica: confermato).",
+ "question_cue": "@Ma chi era",
+ "subs_from": "@È via di Tor",
+ "opening": {
+  "file": "File:Tor Sapienza stazione.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.4,
+  "zone": "Tor Sapienza",
+  "text": [
+   "Una torre",
+   "e una Sapienza misteriosa"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@c'è una via",
+   "file": "File:A.G.S. Mercato Tor sapienza.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Tor Sapienza, oggi",
+    "cue": "@il nome di"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È via di Tor",
+   "file": "/home/claude/davicino/data/maps/centocelle_8.png",
+   "zone": "Tor Sapienza · Municipio V",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@Non è l'università",
+   "file": "File:La Sapienza Università di Roma.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "No, non è questa Sapienza",
+    "cue": "@l'università"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Nel Duecento",
+   "file": "File:Tor Tre Teste.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Una torre del Duecento poco lontano, a Tor Tre Teste",
+    "cue": "@sorse una torre"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Il 15 agosto",
+   "big": "1457",
+   "small": [
+    "il cardinale",
+    "compra la torre"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@la comprò",
+   "file": "File:Cardinal domenico capranica.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Domenico Capranica",
+    "sub": "cardinale",
+    "cue": "@Domenico Capranica"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@agli studenti perugini",
+   "file": "File:Colonna - palazzo Capranica 1150504.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il palazzo del cardinale Capranica, a Roma",
+    "cue": "@Collegio di San"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Furono loro",
+   "file": "File:Tor Sapienza stazione.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "«Sapienza nuova»: Tor Sapienza",
+    "cue": "@diventò Tor Sapienza"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@1923 un",
+   "big": "1923",
+   "small": [
+    "nasce la borgata"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@Michele Testa",
+   "file": "File:Tor Sapienza railway station in 2024.11.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "namecard": {
+    "title": "Michele Testa",
+    "sub": "ferroviere, 1875-1944",
+    "cue": "@Michele Testa"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Nella Seconda guerra",
+   "file": "File:Bundesarchiv Bild 101I-310-0880-27, Italien, bei Rom, Panzer VI (Tiger I) auf Straße.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Carri tedeschi vicino a Roma, 1944",
+    "cue": "@i tedeschi usarono"
+   },
+   "credit": "Bundesarchiv / Engel · CC BY-SA 3.0 de"
+  },
+  {
+   "type": "date",
+   "cue": "@e l'alta torre",
+   "big": "1944",
+   "small": [
+    "la ritirata tedesca:",
+    "la torre crolla"
+   ],
+   "lead": -0.3
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo sapevi",
+  "question": [
+   "Sapevi che Tor Sapienza",
+   "deve il nome a degli studenti?"
+  ],
+  "q_cue": "@E tu, lo sapevi",
+  "file": "/home/claude/davicino/data/maps/centocelle_8.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}
