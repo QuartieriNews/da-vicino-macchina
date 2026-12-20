@@ -617,8 +617,17 @@
     "giorno": "sab 9/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-prati-08",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche prati 08",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-09 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "dom 10/1",
@@ -4140,8 +4149,17 @@
     "giorno": "ven 15/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "chi-era-garbatella-8",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Garbatella 8 - Via della Stazione Ostiense",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "13:15",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"

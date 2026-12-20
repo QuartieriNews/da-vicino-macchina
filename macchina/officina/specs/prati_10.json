@@ -1,0 +1,197 @@
+{
+ "slug": "prati_10",
+ "account": "I Prati",
+ "color": "#8E3B46",
+ "mun": "I",
+ "street": {
+  "kind": "Viale",
+  "name": "Giulio Cesare"
+ },
+ "narration": "Nel quartiere Prati c'è un viale che porta il nome dell'uomo più famoso di Roma antica. È viale Giulio Cesare. E secondo Cicerone, questa piana Cesare voleva cambiarla. Luglio del 45 avanti Cristo, un anno prima delle Idi di marzo. Cicerone scrive ad Attico una notizia avuta da un certo Capitone: c'è una legge per ingrandire Roma. Il Tevere sarà deviato dal ponte Milvio, lungo i monti Vaticani. Il Campo Marzio sarà riempito di case. E il campo Vaticano, la piana dove oggi c'è Prati, diventerà quasi un nuovo Campo Marzio. La legge passerà, dice Capitone, perché Cesare la vuole. Poi arrivò il pugnale di Bruto, e tutto si fermò. Il fiume rimase dov'era. E qui restarono i prati, per altri diciannove secoli. E tu, lo sapevi che Cesare voleva spostare il Tevere?",
+ "music": "/home/claude/davicino/music/antica_2.mp3",
+ "fonti": "Lettera di Cicerone ad Attico del luglio 45 a.C. (Epistulae ad Atticum XIII 33a): la notizia di Capitone sulla legge per ingrandire Roma, il Tevere deviato dal ponte Milvio lungo i monti Vaticani, il Campo Marzio da riempire di case, il campo Vaticano «quasi un Campo Marzio», la legge che passerà «perché Cesare la vuole»: testo latino, The Latin Library; trad. E. S. Shuckburgh, Letters to Atticus vol. 3, lettera XXXIIIa (Project Gutenberg). Scheda «Soggetti da vicino» prati--chi-era--viale-giulio-cesare (verifica: confermato).",
+ "question_cue": "@Poi arrivò",
+ "subs_from": "@È viale Giulio",
+ "opening": {
+  "file": "File:Monte Mario e il Tevere.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.4,
+  "zone": "Prati",
+  "text": [
+   "Cesare voleva",
+   "spostare il Tevere"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@c'è un viale",
+   "file": "File:Roma (27925621647).jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Viale Giulio Cesare",
+    "cue": "@porta il nome"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È viale Giulio",
+   "file": "/home/claude/davicino/data/maps/prati_10.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@E secondo Cicerone",
+   "file": "File:M. Tullius Cicero, Capitoline Museum, Rome (cropped).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Cicerone, Musei Capitolini",
+    "cue": "@questa piana"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Luglio del",
+   "big": "45 a.C.",
+   "small": [
+    "un anno prima",
+    "delle Idi di marzo"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@un anno prima",
+   "file": "File:Head of Julius Caesar from Tusculum MAntTorino 2089 n01.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Giulio Cesare, ritratto di Tuscolo",
+    "cue": "@delle Idi"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Cicerone scrive",
+   "file": "File:M. Tullius Cicero, Capitoline Museum, Rome (cropped).jpg",
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@Il Tevere sarà",
+   "file": "File:Ponte Milvio HD.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "Il ponte Milvio",
+    "cue": "@dal ponte"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Il Campo Marzio",
+   "file": "File:Roma 2011 08 07 Lungotevere Prati e ponte Cavour.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il Tevere tra Prati e Campo Marzio",
+    "cue": "@riempito di"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@E il campo Vaticano",
+   "file": "File:Roma-prati.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Prati accanto al Vaticano, oggi",
+    "cue": "@dove oggi"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@La legge passerà",
+   "file": "File:Retrato de Julio César (26724093101).jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Giulio Cesare",
+    "cue": "@perché Cesare"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Poi arrivò",
+   "big": "44 a.C.",
+   "small": [
+    "le Idi di marzo"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@e tutto si",
+   "file": "File:Vincenzo Camuccini - La morte di Cesare.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La morte di Cesare, Camuccini",
+    "cue": "@si fermò"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@E qui restarono",
+   "file": "File:Roma. Il nuovo quartiere dei Prati, visto dal Pincio (xilografia).jpg",
+   "maxw": 1000,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chip": {
+    "text": "Il nuovo quartiere dei Prati, visto dal Pincio",
+    "cue": "@per altri"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo",
+  "question": [
+   "Cesare voleva",
+   "spostare il Tevere: lo sapevi?"
+  ],
+  "q_cue": "@E tu, lo",
+  "file": "/home/claude/davicino/data/maps/prati_10.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

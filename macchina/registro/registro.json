@@ -4197,6 +4197,52 @@
    "reel": 7.0
   }
  },
+ "chi-era-prati-10": {
+  "account": "prati",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-10/chi-era-prati-10.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-prati-10",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "prati--chi-era--viale-giulio-cesare",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T21:32:46+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T21:32:46+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T21:32:46+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T21:34:45+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T21:34:45+00:00"
+   }
+  ],
+  "titolo": "Prati 10 - Viale Giulio Cesare"
+ },
  "chi-era-prati-2": {
   "account": "prati",
   "confermato_il": "2026-11-30",
