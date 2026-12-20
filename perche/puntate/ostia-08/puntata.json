@@ -1,0 +1,355 @@
+{
+  "numero": 8,
+  "seguito": "le dune",
+  "quartiere": "Ostia",
+  "titolo": "Perché sul lungomare di Ostia l'asfalto lascerà il posto alle dune?",
+  "durata": 68.2,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Ostia, lungomare, Parco del Mare, Canale dei Pescatori, via delle Quinqueremi, piazzale Magellano, piazzale Cristoforo Colombo, Parco delle Dune, Italia Nostra, quattrocento parcheggi, 2028, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "lungomare1": "lungomare",
+    "asfalto1": "l'asfalto",
+    "dune1": "dune",
+    "siamo": "siamo",
+    "lungomare2": {
+      "parola": "lungomare",
+      "dopo": "siamo"
+    },
+    "oggi": "oggi",
+    "quattro": "quattro",
+    "corsie": "corsie",
+    "parcheggi1": "parcheggi",
+    "dagiu": {
+      "parola": "da",
+      "dopo": "parcheggi1"
+    },
+    "giugno": "giugno",
+    "cantieri": "cantieri",
+    "parco1": {
+      "parola": "parco",
+      "dopo": "cantieri"
+    },
+    "canale1": "canale",
+    "quinqueremi": "quinqueremi",
+    "progetto1": "progetto",
+    "sette": "sette",
+    "costa": "costa",
+    "magellano": "magellano",
+    "colombo": "colombo",
+    "nascera": "nascerà",
+    "dune2": {
+      "parola": "dune",
+      "dopo": "nascera"
+    },
+    "ridurra": "ridurrà",
+    "meta": "metà",
+    "duemila": "duemila",
+    "piante": "piante",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "piante"
+    },
+    "auto": "auto",
+    "spariranno": "spariranno",
+    "parallela": "parallela",
+    "ponte": "ponte",
+    "non2": {
+      "parola": "non",
+      "dopo": "ponte"
+    },
+    "accordo": "d'accordo",
+    "italia": "italia",
+    "restera": "resterà",
+    "quattrocento": "quattrocento",
+    "fine": "fine",
+    "y2028": "2028",
+    "risp": {
+      "parola": "e",
+      "dopo": "y2028"
+    },
+    "prima": {
+      "parola": "prima",
+      "dopo": "risp"
+    },
+    "loro": "loro",
+    "riportare": "riportare",
+    "ambiente": {
+      "parola": "l'ambiente",
+      "dopo": "riportare"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "riportare"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "dagiu"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "voci",
+      "da": "non2"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "asfalto1",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "dune1",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "lungomare2",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "quattro",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "parcheggi1",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dagiu",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "giugno",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "parco1",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "canale1",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "quinqueremi",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "progetto1",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "sette",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "magellano",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "colombo",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "nascera",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "ridurra",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "meta",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "duemila",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "auto",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "parallela",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "ponte",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "non2",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "italia",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "restera",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "quattrocento",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fine",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y2028",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "prima",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "loro",
+      "sposta": -0.6,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "ambiente",
+      "sposta": -0.4,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Regione Lazio, 17/12/2024, «Parco del mare di Ostia: via libera alla convenzione tra Regione Lazio e Roma Capitale»: parco ottenuto eliminando la strada a quattro corsie del lungomare e ripristinando l'ambiente dunale originario; circa 24 milioni di fondi PR FESR Lazio; cantieri chiusi entro il 31/12/2028 — https://regione.lazio.it/notizie/parco-mare-ostia-convenzione-roma-capitale",
+    "Turismo Roma, 11/2/2026, «Il Parco del mare di Ostia prende forma»: circa 7,4 km di lungomare, Parco delle Dune da piazzale Magellano a piazza Cristoforo Colombo con la ricostruzione della duna marina, asfalto ridotto del 55%, oltre 2.000 nuove piantagioni, nuovo ponte carrabile sul Canale dei Pescatori, 23,8 milioni FESR più 30 milioni di Roma Capitale, fine entro il 2028 — https://turismoroma.it/it/notizie/il-parco-del-mare-di-ostia-prende-forma-presentato-il-progetto-durante-e-i-tavoli-di",
+    "Commissario straordinario, scheda dell'intervento n. 276 «Parco del mare»: viabilità complanare con il nuovo ponte sul Canale dei Pescatori e un tratto tra via Benino e via dei Sandolini verso via delle Quinqueremi — https://commissari.gov.it/media/2gwjmpy5/rm20260001019-scheda.pdf",
+    "Affaritaliani, 23/6/2026, «Ostia cambia pelle, dicendo addio al vecchio asfalto»: primi cantieri tra il Canale dei Pescatori e via dei Quinqueremi, circa 2.000 alberi, fine prevista nel 2028 — https://www.affaritaliani.it/roma/ostia-cambia-pelle-dicendo-addio-allasfalto-in-arrivo-dune-e-2mila-alberi.html",
+    "Italia Nostra Litorale Romano, osservazioni al progetto di fattibilità del Parco del Mare (15/10/2025): la strada resta lungo tutto il lungomare, dimezzata solo in un tratto; quasi 400 posti auto in meno — https://www.italianostra.org/wp-content/uploads/OSSERVAZIONI-ITALIA-NOSTRA-ciclabile-e-illuminazione.pdf",
+    "Wanted in Rome, «Rome unveils plans for seafront park at Ostia»: il Parco delle Dune restituisce il paesaggio di sabbia originario della costa — https://www.wantedinrome.com/news/rome-unveils-plans-for-seafront-park-at-ostia.html"
+  ]
+}

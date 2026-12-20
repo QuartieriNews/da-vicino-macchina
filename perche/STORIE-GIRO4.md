@@ -526,6 +526,27 @@ E allora, perché tre volte? Perché le fermate stanno un po' su una riva e un p
 Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 Prati… da vicino.
 
+## 22 · Ostia · PERCHÉ le dune?
+
+- Puntata: ostia-08, voce Vindemiatrix, nel pacco l'8/1 alle 18:35 (giorno libero; 12 giorni dopo la scogliera del 27/12, 5 dopo la villa di Plinio del 3/1).
+- Domanda: «Perché sul lungomare di Ostia l'asfalto lascerà il posto alle dune?» (candidate Ostia 1). Cambiata rispetto alla scheda («la strada sparirà sotto le dune»): il progetto sposta le auto su una strada parallela e Italia Nostra sostiene che una strada resta lungo tutto il lungomare, quindi «sparirà» sarebbe troppo.
+- Fatti: Parco del Mare ottenuto eliminando la strada a quattro corsie del lungomare e ripristinando l'ambiente dunale originario; circa 24 milioni di fondi europei (PR FESR Lazio 2021-2027), lavori entro il 31/12/2028 (Regione Lazio, 17/12/2024). Progetto presentato l'11/2/2026: circa 7,4 km di lungomare, Parco delle Dune da piazzale Magellano a piazzale Cristoforo Colombo con la ricostruzione della duna marina, asfalto ridotto del 55%, oltre 2.000 piante nuove, nuovo ponte carrabile sul Canale dei Pescatori, 30 milioni in più da Roma Capitale (Turismo Roma). Viabilità complanare con il nuovo ponte e un tratto tra via Benino e via dei Sandolini verso via delle Quinqueremi (scheda dell'intervento n. 276, commissari.gov.it). Primi cantieri a giugno 2026 tra il Canale dei Pescatori e via delle Quinqueremi (Affaritaliani 23/6/2026; Dire 16/6/2026: «lavori inizieranno nei prossimi giorni»).
+- Le due versioni: per Comune e Regione la strada a quattro corsie diventa parco e le auto passano su una strada parallela; per Italia Nostra (osservazioni al progetto di fattibilità, 15/10/2025) la strada resta lungo tutto il lungomare, dimezzata solo in un tratto, con quasi 400 parcheggi in meno e oltre 30.000 m² di verde esistente occupati da parcheggi e nuova strada. Nel copione e nella didascalia.
+- Al giro (20/12, 23:10): Ostia n.1 (16/12) parla di cabine e lungomuro: qui il lungomuro non si nomina. Il Quizzone Ostia del 7/1 (colonia marina del lungomare Toscanelli) e del 12/1 (simbolo del lungomare nel 1940): fatti diversi.
+- Fonti: https://regione.lazio.it/notizie/parco-mare-ostia-convenzione-roma-capitale · https://turismoroma.it/it/notizie/il-parco-del-mare-di-ostia-prende-forma-presentato-il-progetto-durante-e-i-tavoli-di · https://commissari.gov.it/media/2gwjmpy5/rm20260001019-scheda.pdf · https://www.affaritaliani.it/roma/ostia-cambia-pelle-dicendo-addio-allasfalto-in-arrivo-dune-e-2mila-alberi.html · https://www.italianostra.org/wp-content/uploads/OSSERVAZIONI-ITALIA-NOSTRA-ciclabile-e-illuminazione.pdf · https://www.wantedinrome.com/news/rome-unveils-plans-for-seafront-park-at-ostia.html
+
+Copione:
+
+Perché sul lungomare di Ostia l'asfalto lascerà il posto alle dune?
+Siamo sul lungomare di Ostia. Oggi qui ci sono quattro corsie di strada e file di parcheggi.
+Da giugno sono partiti i primi cantieri del Parco del Mare, tra il Canale dei Pescatori e via delle Quinqueremi. Il progetto riguarda più di sette chilometri di costa. Tra piazzale Magellano e piazzale Cristoforo Colombo nascerà il Parco delle Dune: l'asfalto si ridurrà di più della metà, con duemila piante nuove.
+C'è un dettaglio che conoscono in pochi. Le auto non spariranno: passeranno su una strada parallela, con un ponte nuovo sul Canale dei Pescatori.
+Non tutti sono d'accordo. Per Italia Nostra una strada resterà lungo tutto il mare, e si perderanno quasi quattrocento parcheggi.
+La fine dei lavori è prevista entro il 2028.
+E allora, perché le dune? Perché prima della strada, qui c'erano proprio loro. Il progetto vuole riportare l'ambiente com'era.
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+Ostia… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.
