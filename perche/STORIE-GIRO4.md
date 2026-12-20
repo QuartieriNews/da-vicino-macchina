@@ -449,6 +449,26 @@ E allora, perché fiori e alberi? La risposta è semplice: così ha deciso il Co
 Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 Centocelle… da vicino.
 
+## R2 · Montesacro · PERCHÉ marmi antichi?
+
+- Puntata: montesacro-07, voce Umbriel, nel pacco il 27/12 alle 12:55 (secondo post del giorno).
+- Domanda: «Perché in piazza Sempione c'è una fontana fatta con i pezzi di antichi edifici romani?»
+- Fatti (Turismo Roma, scheda «Fontana con Tazza»): nel piccolo parco di piazza Sempione, fontana realizzata sotto la direzione del De Vico (Raffaele de Vico), inaugurata il 21 aprile 1925, Natale di Roma; grande tazza centrale di marmo pentelico, ricavata ricomponendo marmi antichi; tazza poligonale fatta con pezzi di marmo di antiche costruzioni romane che giacevano nei magazzini comunali; piscina circolare dal bordo modanato, su un piccolo gradino, con colonnine di marmo intorno; di fronte al mausoleo di Menenio Agrippa. Il marmo pentelico viene dal monte Pentelico, vicino ad Atene: è il marmo del Partenone (conoscenza generale).
+- Al giro (20/12): la storia regge; nel copione «mausoleo detto di Menenio Agrippa», per prudenza sull'attribuzione. Tema diverso dalla fonte dell'Acqua Sacra (25/12): qui il punto sono i marmi riusati, non l'acqua.
+- Doppioni: nessuno nel pacco e nella coda (fontana, tazza, pentelico, marmi).
+- Fonte: https://www.turismoroma.it/it/node/1380 · https://turismoroma.it/en/places/fontana-con-tazza
+
+Copione:
+
+Perché in piazza Sempione c'è una fontana fatta con i pezzi di antichi edifici romani?
+Siamo a Montesacro, nel giardino di piazza Sempione. Al centro c'è una grande vasca rotonda, e in mezzo una tazza di marmo bianco. A guardarla, sembra una fontana come tante.
+Torniamo al 21 aprile 1925, il Natale di Roma. La città giardino sta crescendo, e nel piccolo parco si inaugura una fontana, sotto la direzione dell'architetto Raffaele De Vico.
+C'è un dettaglio che conoscono in pochi. La tazza è fatta di marmo pentelico, quello che arriva dalla Grecia, lo stesso del Partenone. Ma nessuno l'ha cavato apposta: è stata ricomposta con pezzi di antiche costruzioni romane, che giacevano nei magazzini del Comune.
+Fino a oggi: la fontana è ancora lì, su un piccolo gradino, circondata da colonnine di marmo. E davanti c'è il mausoleo detto di Menenio Agrippa.
+E allora, perché quei marmi antichi? Il Comune li aveva in magazzino, e li ha rimessi in piazza.
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+Montesacro… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.

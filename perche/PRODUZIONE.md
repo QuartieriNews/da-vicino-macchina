@@ -153,7 +153,7 @@ Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per crear
 | # | Puntata | Storia | Voce | Data nel pacco | Stato |
 |---|---|---|---|---|---|
 | R1 | centocelle-07 | Perché a Centocelle le strade hanno i nomi di fiori e alberi? (ricerca del 20/12: delibera del 1925, botanici dal 1953, viale della Botanica soppresso nel 1976; Ecomuseo Casilino) | Umbriel | 27/12 12:50 | ✅ fatta 20/12 14:20, 77 s, −15,5 LUFS (picco −1,5); 2 richieste di voce: «soppresso» (si sentiva «suppresso», ora «cancellato») e la risposta (suonava come una domanda; ora «La risposta è semplice: …») rilette insieme e montate; la «città giardino con un ettaro a lotto» non ha fonti serie e non si dice; nel pacco |
-| R2 | montesacro-07 | Perché a Montesacro c'è una fontana fatta di marmi antichi? (candidate Montesacro 5) | Umbriel | 27/12 12:55 | da fare |
+| R2 | montesacro-07 | Perché in piazza Sempione c'è una fontana fatta con i pezzi di antichi edifici romani? (fontana con tazza, 21/4/1925, De Vico; marmo pentelico ricomposto dai magazzini comunali; Turismo Roma) | Umbriel | 27/12 12:55 | ✅ fatta 20/12 16:20, 72 s, loudness in finitura; 2 richieste di voce (la prima rifiutata dal filtro di Gemini, senza audio), nessuna frase riletta; «mausoleo detto di Menenio Agrippa» per prudenza; nel pacco |
 | R3 | prati-07 | da cercare, zona principale (no metro C: tram 19 il 30/12; no Rai: zona vicina dopo il 2/1; no mercato dell'Unità se è nel pacco) | Vindemiatrix | 4/1 12:30 | da fare |
 | R4 | garbatella-07 | Perché alla Garbatella c'è un cinema-teatro come il Palladium? (da cercare) | Vindemiatrix | 4/1 12:45 | da fare |
 

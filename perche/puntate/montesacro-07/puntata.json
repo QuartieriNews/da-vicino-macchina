@@ -1,0 +1,272 @@
+{
+  "numero": 7,
+  "seguito": "marmi antichi",
+  "quartiere": "Montesacro",
+  "titolo": "Perché in piazza Sempione c'è una fontana fatta con i pezzi di antichi edifici romani?",
+  "durata": 72.1,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Montesacro, piazza Sempione, Natale di Roma, città giardino, Raffaele De Vico, marmo pentelico, Partenone, Menenio Agrippa, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "fontana1": "fontana",
+    "pezzi1": "pezzi",
+    "siamo": "siamo",
+    "sempione2": {
+      "parola": "sempione",
+      "dopo": "siamo"
+    },
+    "vasca": "vasca",
+    "tazza1": "tazza",
+    "come": "come",
+    "torniamo": "torniamo",
+    "y1925": "1925",
+    "natale": "natale",
+    "citta": "città",
+    "parco": "parco",
+    "inaugura": "inaugura",
+    "raffaele": "raffaele",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "raffaele"
+    },
+    "tazza2": {
+      "parola": "tazza",
+      "dopo": "dett"
+    },
+    "pentelico": "pentelico",
+    "grecia": "grecia",
+    "partenone": "partenone",
+    "nessuno": "nessuno",
+    "ricomposta": "ricomposta",
+    "magazzini": "magazzini",
+    "fino": "fino",
+    "gradino": "gradino",
+    "colonnine": "colonnine",
+    "mausoleo": "mausoleo",
+    "menenio": "menenio",
+    "risp": {
+      "parola": "e",
+      "dopo": "menenio"
+    },
+    "comune2": {
+      "parola": "comune",
+      "dopo": "risp"
+    },
+    "rimessi": "rimessi",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "rimessi"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "fontana1",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "pezzi1",
+      "sposta": -0.4,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "sempione2",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "vasca",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tazza1",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "come",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y1925",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-880",
+      "su": "natale",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "citta",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "inaugura",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "raffaele",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "pentelico",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "partenone",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "ricomposta",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "magazzini",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "gradino",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "colonnine",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "mausoleo",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-940",
+      "su": "comune2",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, «Fontana con Tazza» (piazza Sempione): fontana realizzata sotto la direzione del De Vico, inaugurata il 21 aprile 1925, Natale di Roma; grande tazza centrale di marmo pentelico ricavata dalla ricomposizione di marmi antichi; tazza poligonale fatta con pezzi di marmo di antiche costruzioni romane che giacevano nei magazzini comunali; su un piccolo gradino, con colonnine di marmo; di fronte al mausoleo di Menenio Agrippa — https://www.turismoroma.it/it/node/1380",
+    "Turismo Roma, scheda in inglese «Fontana con tazza» — https://turismoroma.it/en/places/fontana-con-tazza"
+  ]
+}
