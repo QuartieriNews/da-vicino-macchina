@@ -3239,6 +3239,7 @@
  },
  "chi-era-monteverde-7": {
   "account": "monteverde",
+  "confermato_il": "2026-12-20T09:36:06.718Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-monteverde-7/chi-era-monteverde-7.mp4"
   },
@@ -3249,7 +3250,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "monteverde--chi-era--via-di-monte-verde",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -3279,6 +3280,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T06:52:48+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Monteverde 7 - Via di Monte Verde"
@@ -10590,6 +10597,7 @@
  },
  "il-quizzone-centocelle-4": {
   "account": "centocelle",
+  "confermato_il": "2026-12-20T09:38:31.848Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-centocelle-4/il-quizzone-centocelle-4.mp4"
   },
@@ -10600,7 +10608,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Centocelle fino al 1961 parte del Prenestino-Labicano (Q. VII): la delibera del 13 settembre 1961 crea il Prenestino-Centocelle (Q. XIX); raddoppio: il numero del vecchio quartiere",
-  "stato": "da valutare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10618,12 +10626,31 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-20T09:39:12+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T09:42:08+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T09:42:08+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Centocelle 4: 1961, il quartiere che non c'era"
  },
  "il-quizzone-garbatella-5": {
   "account": "garbatella",
+  "confermato_il": "2026-12-20T09:35:20.973Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-garbatella-5/il-quizzone-garbatella-5.mp4"
   },
@@ -10634,7 +10661,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Chiesa di San Francesco Saverio alla Garbatella, piazza Damiano Sauli: la prima parrocchia visitata da Giovanni Paolo II (3 dicembre 1978) e la tela della Madonna del Divino Amore",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10664,12 +10691,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T05:45:54+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Garbatella 5: 1978, la visita a San Francesco Saverio"
  },
  "il-quizzone-garbatella-6": {
   "account": "garbatella",
+  "confermato_il": "2026-12-20T09:35:39.343Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-garbatella-6/il-quizzone-garbatella-6.mp4"
   },
@@ -10680,7 +10714,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Garbatella: i nomi proposti per il quartiere (Concordia, Remuria) prima di Garbatella",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10710,12 +10744,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T23:31:39+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Garbatella 6: 1920, il nome della pace sociale"
  },
  "il-quizzone-montesacro-4": {
   "account": "montesacro",
+  "confermato_il": "2026-12-20T09:35:27.139Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-montesacro-4/il-quizzone-montesacro-4.mp4"
   },
@@ -10726,7 +10767,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Il giuramento di Simón Bolívar sul Monte Sacro (15 agosto 1805)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10756,12 +10797,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T02:41:48+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Agosto 1805: sul Monte Sacro un giovane straniero giura di liberare la sua terra. Chi è?"
  },
  "il-quizzone-montesacro-5": {
   "account": "montesacro",
+  "confermato_il": "2026-12-20T09:35:41.127Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-montesacro-5/il-quizzone-montesacro-5.mp4"
   },
@@ -10772,7 +10820,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Ponte Nomentano",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10802,6 +10850,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T07:29:14+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Montesacro 5: 1532, il ponte Nomentano cambia mestiere"
@@ -10854,6 +10908,7 @@
  },
  "il-quizzone-monteverde-5": {
   "account": "monteverde",
+  "confermato_il": "2026-12-20T09:35:34.174Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-monteverde-5/il-quizzone-monteverde-5.mp4"
   },
@@ -10864,7 +10919,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "stemma del quartiere Gianicolense (Giano bifronte d'oro su campo verde, 1921); raddoppio: il numero del quartiere (Q. XII)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10894,12 +10949,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T03:45:14+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Monteverde 5: 1921, lo stemma del quartiere Gianicolense"
  },
  "il-quizzone-monteverde-6": {
   "account": "monteverde",
+  "confermato_il": "2026-12-20T09:35:43.040Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-monteverde-6/il-quizzone-monteverde-6.mp4"
   },
@@ -10910,7 +10972,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "circonvallazione Gianicolense, la più antica delle circonvallazioni di Roma (piano regolatore 1909); raddoppio: il ponte sul Tevere sullo stesso asse (ponte Testaccio)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10940,12 +11002,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T09:37:58+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Monteverde 6: 1909, la circonvallazione Gianicolense"
  },
  "il-quizzone-ostia-5": {
   "account": "ostia",
+  "confermato_il": "2026-12-20T09:35:14.508Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-ostia-5/il-quizzone-ostia-5.mp4"
   },
@@ -10956,7 +11025,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Ufficio postale di Ostia Lido, piazzale della Posta: la vasca di vetro di Murano e la fontana delle sirene",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -10986,12 +11055,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T04:49:21+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Ostia 5: 1934, la vasca dell'ufficio postale"
  },
  "il-quizzone-ostia-6": {
   "account": "ostia",
+  "confermato_il": "2026-12-20T09:35:45.687Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-ostia-6/il-quizzone-ostia-6.mp4"
   },
@@ -11002,7 +11078,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Palazzo del Governatorato di Ostia, piazza della Stazione Vecchia: davanti c'era la stazione capolinea della Roma-Lido (1924); raddoppio: la Vittoria alata copiata sul portale",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -11032,12 +11108,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T08:53:59+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Ostia 6: 1924, piazza della Stazione Vecchia"
  },
  "il-quizzone-ostia-7": {
   "account": "ostia",
+  "confermato_il": "2026-12-20T09:36:04.229Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-ostia-7/il-quizzone-ostia-7.mp4"
   },
@@ -11048,7 +11131,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Colonia marina Vittorio Emanuele III, lungomare Paolo Toscanelli: come arrivavano in spiaggia i bambini senza attraversare la strada? Un sottopassaggio sotto il lungomare (inaugurata il 24 gennaio 1932, Vincenzo Fasolo, regina Elena); raddoppio: la biblioteca Elsa Morante (dal 2001)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -11078,12 +11161,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T08:37:47+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Ostia 7: 1932, la colonia marina del lungomare"
  },
  "il-quizzone-prati-5": {
   "account": "prati",
+  "confermato_il": "2026-12-20T09:35:36.222Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-prati-5/il-quizzone-prati-5.mp4"
   },
@@ -11094,7 +11184,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Prati: fontana delle Cariatidi di Attilio Selva in piazza dei Quiriti (1928), statue nude e scandalo; raddoppio: i Quiriti e la città sabina di Cures",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -11124,12 +11214,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T06:31:17+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Prati 5: 1928, la fontana di piazza dei Quiriti"
  },
  "il-quizzone-prati-6": {
   "account": "prati",
+  "confermato_il": "2026-12-20T09:35:49.324Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-prati-6/il-quizzone-prati-6.mp4"
   },
@@ -11140,7 +11237,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Chiesa del Sacro Cuore del Suffragio, lungotevere Prati: il soprannome «piccolo Duomo di Milano»; raddoppio: l'ex voto a forma di cuore nella croce del campanile",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -11170,6 +11267,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T10:47:01+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Il Quizzone · Prati 6: 1917, il piccolo Duomo del lungotevere"
@@ -22103,6 +22206,7 @@
  },
  "una-e-falsa-centocelle-5": {
   "account": "centocelle",
+  "confermato_il": "2026-12-20T09:35:32.119Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-centocelle-5/una-e-falsa-centocelle-5.mp4"
   },
@@ -22113,7 +22217,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Elisabetta al Borgo Ragazzi don Bosco (1951), tram 19 da piazza dei Gerani (bugia: fino al Colosseo; va a piazza Risorgimento), metro C con capolinea a Parco di Centocelle (2014-2015)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22143,12 +22247,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-19T01:49:56+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Una è falsa · Centocelle 5: la visita di Elisabetta, il tram 19, il capolinea della metro C"
  },
  "una-e-falsa-centocelle-6": {
   "account": "centocelle",
+  "confermato_il": "2026-12-20T09:35:58.394Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-centocelle-6/una-e-falsa-centocelle-6.mp4"
   },
@@ -22159,7 +22270,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Centocelle: nel 1944 il comando partigiano in un'osteria di piazza dei Mirti (bugia: nel Forte Prenestino), Sant'Ireneo in via dei Castani titolo cardinalizio dal 2015, Paolo VI nella Via Crucis della Sacra Famiglia di Nazareth (piazzale delle Gardenie, 1972)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22189,12 +22300,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T04:31:30+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Una è falsa · Centocelle 6: i partigiani del 1944, Sant'Ireneo, la Via Crucis della Sacra Famiglia"
  },
  "una-e-falsa-garbatella-5": {
   "account": "garbatella",
+  "confermato_il": "2026-12-20T09:35:52.213Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-garbatella-5/una-e-falsa-garbatella-5.mp4"
   },
@@ -22205,7 +22323,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Lotto 24 (casette modello del 1929, architetti diversi in gara; bugia: un solo architetto), fermata Garbatella della metro B spostata di circa 200 metri nel 1990 (la prima del 1955 da piazza Vallauri), palazzo della Regione Lazio set di film di Fantozzi",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22235,12 +22353,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T01:33:50+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Una è falsa · Garbatella 5: il lotto 24, la metro spostata, il palazzo di Fantozzi"
  },
  "una-e-falsa-montesacro-4": {
   "account": "montesacro",
+  "confermato_il": "2026-12-20T09:36:00.583Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-montesacro-4/una-e-falsa-montesacro-4.mp4"
   },
@@ -22251,7 +22376,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "San Clemente in via Val Santerno: messa nella cripta (1959) fino alla chiesa consacrata nel 1995; prime case di Montesacro nel 1919 (bugia: i tranvieri; erano gli impiegati delle Ferrovie dello Stato, lungo la Nomentana verso Prati Fiscali); stazione Jonio della B1 a 28 metri di profondità (aperta nel 2015)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22281,12 +22406,53 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T00:30:40+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Una è falsa · Montesacro 4: la messa nella cripta, le prime case, la metro a Jonio"
  },
+ "una-e-falsa-montesacro-5": {
+  "account": "montesacro",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-montesacro-5/una-e-falsa-montesacro-5.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-montesacro-5",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Tre cose su Montesacro: il poeta Giovanni Giudici alla sede del liceo Giulio Cesare (1939), il regista Antonio Margheriti nato a Montesacro e firmato Anthony M. Dawson, la targa di Rino Gaetano in via Nomentana Nuova (falso: era nato a Crotone, qui visse dal 1970)",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T11:44:54+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T11:44:54+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T11:44:54+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Montesacro 5: Giudici al Giulio Cesare, Margheriti alias Dawson, la targa di Rino Gaetano"
+ },
  "una-e-falsa-ostia-4": {
   "account": "ostia",
+  "confermato_il": "2026-12-20T09:35:54.283Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-ostia-4/una-e-falsa-ostia-4.mp4"
   },
@@ -22297,7 +22463,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Cineland nella ex Meccanica Romana, Regina Pacis e la Prima guerra mondiale, sagra della tellina",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22327,12 +22493,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T02:31:15+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Una è falsa · Ostia 4: il cinema nella fabbrica, Regina Pacis, le nozze col mare"
  },
  "una-e-falsa-prati-5": {
   "account": "prati",
+  "confermato_il": "2026-12-20T09:36:09.606Z",
   "didascalia": "Una è falsa, a Prati: quale? Scrivi 1, 2 o 3 nei commenti.\n\nFonti: Wikipedia, «Teatro Adriano», «Tranvia Roma-Civita Castellana», «Ottaviano (metropolitana di Roma)».\nImmagini: «Il Politeama Adriano di Roma, bruciato il 13 maggio» (1895), autore ignoto, pubblico dominio, da Wikimedia Commons; tram d'epoca, foto dor.szko (CC0), da Flickr; stazione di Ottaviano, foto Chris Sampson (CC BY 2.0), da Wikimedia Commons.",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-prati-5/una-e-falsa-prati-5.mp4"
@@ -22344,7 +22517,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Prati: Teatro Adriano di legno (1895), tranvia Roma-Civita Castellana da piazza della Libertà, metro A capolinea Ottaviano 1980-1999",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22374,12 +22547,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-18T13:17:08+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Una è falsa · Prati 5: il teatro di legno, il tram, la metro a Ottaviano"
  },
  "una-e-falsa-prati-6": {
   "account": "prati",
+  "confermato_il": "2026-12-20T09:35:08.516Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-prati-6/una-e-falsa-prati-6.mp4"
   },
@@ -22390,7 +22570,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Prati: ponte Nenni (metro A in superficie), terra di riporto contro le piene, lungotevere dei Mellini (bugia: mulini)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22420,12 +22600,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-18T23:37:41+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Una è falsa · Prati 6: la metro sul ponte Nenni, il terreno alzato, i Mellini"
  },
  "una-e-falsa-prati-7": {
   "account": "prati",
+  "confermato_il": "2026-12-20T09:35:56.773Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-prati-7/una-e-falsa-prati-7.mp4"
   },
@@ -22436,7 +22623,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Prati: mercato dell'Unità di via Cola di Rienzo (1928), chiese su strade secondarie (Santa Maria del Rosario, via degli Scipioni), ponte Matteotti nato ponte del Littorio nel 1929 (bugia: Matteotti dal 1929)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22466,6 +22653,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T03:47:21+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-20T11:15:07+00:00"
    }
   ],
   "titolo": "Una è falsa · Prati 7: il mercato del 1928, le chiese in seconda fila, il ponte del Littorio"

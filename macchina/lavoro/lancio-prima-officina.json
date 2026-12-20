@@ -512,8 +512,17 @@
     "giorno": "sab 2/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-prati-06",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche prati 06",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-02 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "dom 3/1",
@@ -1533,8 +1542,17 @@
     "giorno": "sab 2/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-montesacro-05",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche montesacro 05",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-02 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "dom 3/1",
@@ -2599,8 +2617,17 @@
     "giorno": "sab 2/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-centocelle-05",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche centocelle 05",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-02 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "dom 3/1",
@@ -2661,8 +2688,17 @@
     "giorno": "gio 7/1",
     "formato": "reel",
     "rubrica_giorno": "Il weekend",
-    "slot": null,
-    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+    "slot": {
+     "id": "il-quizzone-centocelle-4",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il Quizzone · Centocelle 4: 1961, il quartiere che non c'era",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "ven 8/1",
@@ -4950,8 +4986,17 @@
     "giorno": "dom 3/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-ostia-07",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche ostia 07",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-03 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "lun 4/1",
@@ -6043,8 +6088,17 @@
     "giorno": "sab 2/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-monteverde-07",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche monteverde 07",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-02 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "dom 3/1",
@@ -6082,8 +6136,17 @@
     "giorno": "mar 5/1",
     "formato": "reel",
     "rubrica_giorno": "scorta (niente calcio)",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-monteverde-06",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche monteverde 06",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-05 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "mer 6/1",

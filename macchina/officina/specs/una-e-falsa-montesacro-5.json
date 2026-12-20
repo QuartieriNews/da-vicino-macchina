@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-montesacro-5",
+ "pagina": "Montesacro",
+ "q": "Montesacro",
+ "color": "#4F6B3A",
+ "h1": "Tre cose sul quartiere Montesacro.",
+ "h2": "Una me la sono inventata.",
+ "lie": 2,
+ "cards": [
+  {
+   "text": "Il poeta Giovanni Giudici, nel 1939, si iscrisse alla sede di Montesacro del liceo Giulio Cesare.",
+   "short": "Giudici al Giulio Cesare",
+   "chip": "Liceo Giulio Cesare, corso Trieste",
+   "img": "immagini/quiz-montesacro-liceo-giulio-cesare.jpg",
+   "pos": "50% 50%",
+   "credit": "Foto Blackcat · CC BY-SA 4.0",
+   "note": "Vero: la sede staccata degli anni Trenta"
+  },
+  {
+   "text": "Il regista Margheriti, nato a Montesacro, firmava Anthony M. Dawson.",
+   "short": "Margheriti, alias Dawson",
+   "chip": "Antonio Margheriti, regista",
+   "img": "immagini/quiz-montesacro-antonio-margheriti.jpg",
+   "pos": "55% 40%",
+   "credit": "Foto · pubblico dominio",
+   "note": "Vero: un nome inglese vendeva di più"
+  },
+  {
+   "text": "In via Nomentana Nuova una targa ricorda la casa dove nacque Rino Gaetano.",
+   "short": "Rino Gaetano, nato qui",
+   "chip": "Rino Gaetano",
+   "img": "immagini/quiz-montesacro-rino-gaetano.jpg",
+   "pos": "50% 35%",
+   "credit": "Foto obbino · CC BY 2.0",
+   "note": "Nato a Crotone, qui dal 1970"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Giovanni Giudici», «Liceo classico statale Giulio Cesare», «Antonio Margheriti», «Rino Gaetano»<br>Foto: Blackcat (CC BY-SA 4.0), obbino (CC BY 2.0), autore ignoto (pubblico dominio)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose sul quartiere Montesacro. Una me la sono inventata.",
+  "b2": "Uno. Il poeta Giovanni Giudici, nel millenovecentotrentanove, si iscrisse alla sede di Montesacro del liceo Giulio Cesare.",
+  "b3": "Due. Il regista Antonio Margheriti, nato a Montesacro, firmava i suoi film Anthony M. Dawson.",
+  "b4": "Tre. In via Nomentana Nuova, una targa ricorda la casa dove nacque Rino Gaetano.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: vero. Era una sede staccata del liceo, che oggi non c'è più.",
+  "b7": "Due: vero. Un nome inglese si vendeva meglio. E Sergio Leone lo chiamò per una scena di Giù la testa.",
+  "b8": "Tre: falso! Era nato a Crotone. Qui visse dal millenovecentosettanta, e la targa dice: ma il cielo è sempre più blu.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b8",
+   "falso"
+  ],
+  "fix": [
+   "b8",
+   "era"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b1.mp3",
+  "b2": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b2.mp3",
+  "b3": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b3.mp3",
+  "b4": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b4.mp3",
+  "b5": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b5.mp3",
+  "b6": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b6.mp3",
+  "b7": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b7.mp3",
+  "b8": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b8.mp3",
+  "b9": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-5/voci/una-e-falsa-montesacro-5-b9.mp3"
+ }
+}

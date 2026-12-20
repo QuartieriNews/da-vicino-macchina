@@ -1622,8 +1622,17 @@
     "giorno": "gio 7/1",
     "formato": "reel",
     "rubrica_giorno": "Il weekend",
-    "slot": null,
-    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+    "slot": {
+     "id": "una-e-falsa-montesacro-5",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Una è falsa · Montesacro 5: Giudici al Giulio Cesare, Margheriti alias Dawson, la targa di Rino Gaetano",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "ven 8/1",
