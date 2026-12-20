@@ -2638,8 +2638,17 @@
     "giorno": "mar 5/1",
     "formato": "reel",
     "rubrica_giorno": "scorta (niente calcio)",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "una-e-falsa-centocelle-6",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Una è falsa · Centocelle 6: i partigiani del 1944, Sant'Ireneo, la Via Crucis della Sacra Famiglia",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mer 6/1",

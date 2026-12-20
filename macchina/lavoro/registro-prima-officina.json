@@ -21929,6 +21929,40 @@
   ],
   "titolo": "Una è falsa · Centocelle 5: la visita di Elisabetta, il tram 19, il capolinea della metro C"
  },
+ "una-e-falsa-centocelle-6": {
+  "account": "centocelle",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-centocelle-6/una-e-falsa-centocelle-6.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-centocelle-6",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Centocelle: nel 1944 il comando partigiano in un'osteria di piazza dei Mirti (bugia: nel Forte Prenestino), Sant'Ireneo in via dei Castani titolo cardinalizio dal 2015, Paolo VI nella Via Crucis della Sacra Famiglia di Nazareth (piazzale delle Gardenie, 1972)",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T04:30:06+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T04:30:06+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T04:30:06+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Centocelle 6: i partigiani del 1944, Sant'Ireneo, la Via Crucis della Sacra Famiglia"
+ },
  "una-e-falsa-garbatella-5": {
   "account": "garbatella",
   "file": {
@@ -22172,7 +22206,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Prati: mercato dell'Unità di via Cola di Rienzo (1928), chiese su strade secondarie (Santa Maria del Rosario, via degli Scipioni), ponte Matteotti nato ponte del Littorio nel 1929 (bugia: Matteotti dal 1929)",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22190,6 +22224,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-20T03:46:14+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T03:47:21+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T03:47:21+00:00"
    }
   ],
   "titolo": "Una è falsa · Prati 7: il mercato del 1928, le chiese in seconda fila, il ponte del Littorio"
