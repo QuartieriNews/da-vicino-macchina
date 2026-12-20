@@ -1,0 +1,397 @@
+{
+  "numero": 7,
+  "seguito": "trasloca",
+  "quartiere": "Monteverde",
+  "titolo": "Perché il mercato di Monteverde Vecchio lascia via Niccolini?",
+  "durata": 67.4,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Monteverde Vecchio, via Niccolini, Assemblea capitolina, via Federico Torre, via Alberto Mario, Giubileo, Municipio, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "monteverde1": "monteverde",
+    "lascia": "lascia",
+    "siamo": "siamo",
+    "niccolini2": {
+      "parola": "niccolini",
+      "dopo": "siamo"
+    },
+    "rionale": "rionale",
+    "y1938": "1938",
+    "frutta": "frutta",
+    "verdura": "verdura",
+    "chiacchiere": "chiacchiere",
+    "torniamo": "torniamo",
+    "y2026": "2026",
+    "assemblea": "l'assemblea",
+    "approva": "approva",
+    "voti24": "ventiquattro",
+    "favore": "favore",
+    "andra": "andrà",
+    "poco": "poco",
+    "torre": "torre",
+    "mario": "mario",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "mario"
+    },
+    "progetto": {
+      "parola": "progetto",
+      "dopo": "dett"
+    },
+    "milione": "milione",
+    "giubileo": "giubileo",
+    "incontri": "incontri",
+    "cittadini": "cittadini",
+    "commercianti": "commercianti",
+    "municipio": "municipio",
+    "raddoppiato": "raddoppiato",
+    "due": {
+      "parola": "due",
+      "dopo": "raddoppiato"
+    },
+    "vecchiasede": {
+      "parola": "e",
+      "dopo": "due"
+    },
+    "chiude": "chiude",
+    "secondo": "secondo",
+    "piazza": "piazza",
+    "alberi": "alberi",
+    "panchine": "panchine",
+    "passaggi": "passaggi",
+    "nuovo2": {
+      "parola": "il",
+      "dopo": "passaggi"
+    },
+    "banchi24": {
+      "parola": "ventiquattro",
+      "dopo": "nuovo2"
+    },
+    "altri": "altri",
+    "spazio": "spazio",
+    "perfino": "perfino",
+    "sera": "sera",
+    "risp": {
+      "parola": "e",
+      "dopo": "sera"
+    },
+    "inadeguata": "inadeguata",
+    "vuole": "vuole",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "vuole"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "piazza",
+      "da": "vecchiasede"
+    },
+    {
+      "nome": "nuovo",
+      "da": "nuovo2"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "monteverde1",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "lascia",
+      "sposta": -0.5,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "niccolini2",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "rionale",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1938",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-700",
+      "su": "frutta",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "verdura",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "chiacchiere",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y2026",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "assemblea",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "approva",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "voti24",
+      "sposta": -0.3,
+      "vol": 0.34
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "andra",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "torre",
+      "sposta": -0.5,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "mario",
+      "sposta": -0.5,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "milione",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "giubileo",
+      "sposta": -0.5,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "cittadini",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "commercianti",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "municipio",
+      "sposta": -0.4,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "raddoppiato",
+      "sposta": -0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "due",
+      "sposta": -0.15,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "vecchiasede",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "vecchiasede",
+      "sposta": 0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "secondo",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "piazza",
+      "sposta": -0.3,
+      "vol": 0.34
+    },
+    {
+      "suono": "pop-700",
+      "su": "alberi",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "panchine",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "passaggi",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "nuovo2",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "banchi24",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "altri",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "spazio",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "sera",
+      "sposta": -0.4,
+      "vol": 0.34
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "inadeguata",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-940",
+      "su": "vuole",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Gambero Rosso, 15/6/2026: il mercato di via Niccolini trasloca; nuova sede tra via Federico Torre e via Alberto Mario; delibera dell'Assemblea capitolina con 24 voti favorevoli; mercato del 1938 in condizioni inadeguate; 24 posti più 6 a rotazione; un milione dal Giubileo raddoppiato dal Municipio dopo gli incontri con cittadini e operatori; la vecchia area diventa uno spazio con alberi, panchine e percorsi pedonali; somministrazione anche la sera — https://www.gamberorosso.it/notizie/rubriche/storie/mercato-monteverde-vecchio-via-niccolini-trasloco-piazza/",
+    "Roma si trasforma (Roma Capitale): riqualificazione del mercato rionale Niccolini «Monteverde Vecchio», banchi spostati nel tratto tra via Federico Torre e via Alberto Mario — https://www.romasitrasforma.it/en/intervento/sustainability/redevelopment-niccolini-monteverde-vecchio-local-market",
+    "Commissario per il Giubileo: variante urbanistica per l'area del mercato rionale Niccolini, Municipio XII — https://commissari.gov.it/media/pi1nltww/01-verifica-preliminare-di-sostenibilit_urbanistica-signed-1.pdf"
+  ]
+}
