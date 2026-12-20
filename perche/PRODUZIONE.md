@@ -146,6 +146,19 @@ Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per crear
 | 20 | monteverde-07 · Il mercato di via Niccolini | trasloca? | Umbriel | 2/1 18:40 | ✅ fatta 20/12 12:15, 67 s, −15,5 LUFS (picco −1,9); al giro: nessuna notizia del trasloco dopo l'«autunno 2026» previsto, copione al futuro («andrà», «prevede»); 1938 confermato nel testo di Gambero Rosso; 2 richieste di voce: «rionale» e «spesa» (Whisper sentiva «orionale», «spisa») rilette insieme a parte e montate; «più sei a rotazione» detto «altri a rotazione»; nota: Porta Portese (Monteverde 1) esce il 30/12, solo 3 giorni prima (regola dei 10 giorni non rispettabile dentro la finestra 23/12-6/1 chiesta da Riccardo); approvata il 20/12 con tutto il giro 4, nel pacco |
 
 
+## Rinforzi per la finestra 24/12-6/1 (richiesta del 20/12, 12:31)
+
+**20/12, 12:31 · Riccardo**: «non riusciamo a produrre un perche in piu dove manca il 27 e arrivare ovunque a 5?». Dal 24/12 al 6/1 Ostia e Monteverde hanno 5 Perché; Prati, Garbatella, Centocelle e Montesacro 4. Quattro puntate in più, prima del giro 5, con data già fissata (niente `giorni.py`): Centocelle e Montesacro il 27/12 come secondo post; Prati il 4/1 (il 27/12 è il giorno prima dei muraglioni del 28/12); Garbatella il 4/1 (ha già il 27/12). Approvate come il giro 4 e il giro 5: nel pacco senza aspettare il via, approvato_il 2026-12-20. Stesse regole del giro 5 per ricerca, doppioni, voce (al massimo 3 richieste), pagina di revisione «Perché… dal 24 dicembre al 6 gennaio» (aggiungere la riga), magazzino, spese, messaggio.
+
+| # | Puntata | Storia | Voce | Data nel pacco | Stato |
+|---|---|---|---|---|---|
+| R1 | centocelle-07 | Perché a Centocelle le strade hanno nomi di alberi e fiori? (da cercare; riserva: i villini, candidate Centocelle 3) | Umbriel | 27/12 12:50 | da fare |
+| R2 | montesacro-07 | Perché a Montesacro c'è una fontana fatta di marmi antichi? (candidate Montesacro 5) | Umbriel | 27/12 12:55 | da fare |
+| R3 | prati-07 | da cercare, zona principale (no metro C: tram 19 il 30/12; no Rai: zona vicina dopo il 2/1; no mercato dell'Unità se è nel pacco) | Vindemiatrix | 4/1 12:30 | da fare |
+| R4 | garbatella-07 | Perché alla Garbatella c'è un cinema-teatro come il Palladium? (da cercare) | Vindemiatrix | 4/1 12:45 | da fare |
+
+Dopo i rinforzi i numeri del giro 5 per queste pagine scalano di uno (tabella qui sotto già aggiornata).
+
 ## Giro 5 (deciso il 20/12, 10:50)
 
 **20/12, 10:50 · Riccardo**, alla domanda sul giro 5: «Sì, storie scelte da te». Due puntate per pagina (12), una ogni due ore dopo la n.20 (correzione del 20/12, 10:55), e vanno nel pacco senza aspettare il via, come il giro 4. Obiettivo della regia: un mese di contenuti nel pacco (fino al 19/1) e 7 giorni sempre programmati su Meta. Nello stesso momento l'Officina è passata a 24 giri al giorno.
@@ -154,15 +167,15 @@ Regole per ogni giro: ricerca e controllo dei fatti all'inizio del giro (le sche
 
 | # | Puntata | Storia | Voce | Note | Stato |
 |---|---|---|---|---|---|
-| 21 | prati-07 | Perché la metro C passerà tre volte sotto il Tevere? (candidate Prati 6) | Vindemiatrix | almeno 10 giorni dopo il tram 19 del 30/12 | da fare |
+| 21 | prati-08 | Perché la metro C passerà tre volte sotto il Tevere? (candidate Prati 6) | Vindemiatrix | almeno 10 giorni dopo il tram 19 del 30/12 | da fare |
 | 22 | ostia-08 | Perché sul lungomare la strada sparirà sotto le dune? (candidate Ostia 1, ★) | Vindemiatrix | due versioni (Italia Nostra) almeno in didascalia | da fare |
-| 23 | centocelle-07 | Perché a Centocelle le strade hanno nomi di alberi e fiori? (da cercare) | Umbriel | se la ricerca non regge: candidate Centocelle 3 (i villini) | da fare |
-| 24 | montesacro-07 | Perché a Montesacro c'è una fontana fatta di marmi antichi? (candidate Montesacro 5) | Umbriel | | da fare |
-| 25 | garbatella-07 | Perché alla Garbatella c'è un cinema-teatro come il Palladium? (da cercare) | Vindemiatrix | | da fare |
+| 23 | centocelle-08 | Perché a Centocelle ci sono tanti villini? (candidate Centocelle 3) | Umbriel | se usata in R1, un'altra da cercare | da fare |
+| 24 | montesacro-08 | Perché la metro B1 si ferma a Jonio? (candidate Montesacro 1, ★) | Umbriel | almeno 10 giorni dal viadotto (30/12) e dalla «Una è falsa» Montesacro 4 (Jonio) | da fare |
+| 25 | garbatella-08 | da cercare (Garbatella) | Vindemiatrix | evitare: nome Concordia (Quizzone Garbatella 6), lotti (n.6), fermata della metro (Una è falsa 5), Palladium (R4) | da fare |
 | 26 | monteverde-08 | Perché a Villa Pamphilj c'è una biblioteca di alberi? (candidate Monteverde 5) | Umbriel | almeno 10 giorni dopo le tartarughe (5/1): dal 15/1 | da fare |
-| 27 | prati-08 | Perché la Rai ha lasciato il palazzo del cavallo? (candidate Prati 1, ★, zona vicina) | Vindemiatrix | almeno 10 giorni dopo Prati n.6 (2/1); niente cronaca giudiziaria | da fare |
+| 27 | prati-09 | Perché la Rai ha lasciato il palazzo del cavallo? (candidate Prati 1, ★, zona vicina) | Vindemiatrix | almeno 10 giorni dopo Prati n.6 (2/1); niente cronaca giudiziaria | da fare |
 | 28 | ostia-09 | da cercare (Ostia, zona principale) | Vindemiatrix | | da fare |
-| 29 | centocelle-08 | Perché a Centocelle ci sono tanti villini? (candidate Centocelle 3) | Umbriel | se usata al n.23, un'altra da cercare | da fare |
-| 30 | montesacro-08 | Perché la metro B1 si ferma a Jonio? (candidate Montesacro 1, ★) | Umbriel | almeno 10 giorni dal viadotto (30/12) e dalla «Una è falsa» Montesacro 4 (Jonio) | da fare |
-| 31 | garbatella-08 | da cercare (Garbatella) | Vindemiatrix | evitare: nome Concordia (Quizzone Garbatella 6), lotti (n.6), fermata della metro (Una è falsa 5) | da fare |
+| 29 | centocelle-09 | da cercare (Centocelle) | Umbriel | | da fare |
+| 30 | montesacro-09 | da cercare (Montesacro) | Umbriel | niente acqua e fontane a meno di 10 giorni da R2 | da fare |
+| 31 | garbatella-09 | da cercare (Garbatella) | Vindemiatrix | evitare: nome Concordia (Quizzone Garbatella 6), lotti (n.6), fermata della metro (Una è falsa 5) | da fare |
 | 32 | monteverde-09 | da cercare (Monteverde) | Umbriel | un solo mercato (c'è già via Niccolini) | da fare |
