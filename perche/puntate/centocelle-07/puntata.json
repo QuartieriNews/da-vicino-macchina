@@ -1,0 +1,306 @@
+{
+  "numero": 7,
+  "seguito": "fiori e alberi",
+  "quartiere": "Centocelle",
+  "titolo": "Perché a Centocelle le strade hanno i nomi di fiori e alberi?",
+  "durata": 77.4,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Centocelle, via dei Castani, via delle Rose, via dei Glicini, piazza dei Mirti, via Tor de' Schiavi, Regio Commissario, Pirotta, Chiovenda, viale della Botanica, Palmiro Togliatti, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "strade": "strade",
+    "fiori1": "fiori",
+    "siamo": "siamo",
+    "castani": "castani",
+    "rose": "rose",
+    "glicini": "glicini",
+    "mirti": "mirti",
+    "giardino": "giardino",
+    "torniamo": "torniamo",
+    "y1924": "1924",
+    "intorno": "intorno",
+    "tracciano": "tracciano",
+    "campagna": "campagna",
+    "nel25": {
+      "parola": "nel",
+      "dopo": "campagna"
+    },
+    "delibera": "delibera",
+    "regola": "regola",
+    "nomi3": {
+      "parola": "nomi",
+      "dopo": "regola"
+    },
+    "dett": {
+      "parola": "c'è",
+      "dopo": "regola"
+    },
+    "y1953": "1953",
+    "botanici": "botanici",
+    "pirotta": "pirotta",
+    "chiovenda": "chiovenda",
+    "flora": "flora",
+    "viale1": {
+      "parola": "viale",
+      "dopo": "flora"
+    },
+    "fino": "fino",
+    "y1976": "1976",
+    "cancellato": "cancellato",
+    "palmiro": "palmiro",
+    "viadotto": "viadotto",
+    "ancora": {
+      "parola": "ancora",
+      "dopo": "viadotto"
+    },
+    "risp": {
+      "parola": "e",
+      "dopo": "ancora"
+    },
+    "semplice": "semplice",
+    "giardino2": {
+      "parola": "giardino",
+      "dopo": "semplice"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "semplice"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "strade",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "fiori1",
+      "sposta": -0.4,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "castani",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "rose",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "glicini",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "mirti",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "giardino",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y1924",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "intorno",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "tracciano",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-700",
+      "su": "nel25",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "delibera",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "nomi3",
+      "sposta": -0.3,
+      "vol": 0.34
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "y1953",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-700",
+      "su": "pirotta",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "chiovenda",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "viale1",
+      "sposta": -0.3,
+      "vol": 0.34
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1976",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-880",
+      "su": "cancellato",
+      "sposta": -0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "palmiro",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "viadotto",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "semplice",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-940",
+      "su": "giardino2",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Ecomuseo Casilino ad Duas Lauros, «I luoghi della botanica fra Centocelle e Alessandrino»: delibera del Regio Commissario n. 1281 del 30/7/1925 (nomi di fiori e di alberi per le nuove strade del suburbio Prenestino-Labicano); delibera del Consiglio comunale n. 923 del 14/7/1953 (nomi dei botanici, viale della Botanica); delibera della Giunta n. 10998 dell'1/12/1976 (soppressione del viale della Botanica dopo l'intitolazione a Palmiro Togliatti); viadotto della Botanica — https://www.ecomuseocasilino.it/site/cat/percorsi-nei-luoghi-del-selvatico-urbano/",
+    "Rerum Romanarum, Quartiere Prenestino-Centocelle: primo nucleo di strade tracciato nel 1924 intorno a via Tor de' Schiavi, con nomi di piante — https://www.rerumromanarum.com/2015/03/quartiere-prenestino-centocelle.html",
+    "Zero, «Benvenuti a Centocelle»: via dei Castani, via delle Rose, piazza dei Mirti, via dei Glicini — https://zero.eu/news/benvenuti-a-centocelle/"
+  ]
+}

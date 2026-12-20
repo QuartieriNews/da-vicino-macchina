@@ -426,6 +426,29 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 
 ---
 
+## Giro 5 e rinforzi (dal 20/12)
+
+## R1 · Centocelle · PERCHÉ fiori e alberi?
+
+- Puntata: centocelle-07, voce Umbriel, nel pacco il 27/12 alle 12:50 (secondo post del giorno).
+- Domanda: «Perché a Centocelle le strade hanno i nomi di fiori e alberi?»
+- Fatti: prime strade tracciate nel 1924 intorno a via Tor de' Schiavi (Rerum Romanarum); delibera del Regio Commissario n. 1281 del 30/7/1925: nomi alle nuove strade del suburbio Prenestino-Labicano «di fiori e di alberi»; delibera del Consiglio comunale n. 923 del 14/7/1953: arrivano i nomi dei botanici (via Pirotta, via Chiovenda: Pirotta e Chiovenda sono gli autori della «Flora romana» del 1900-1901) e nasce il viale della Botanica; delibera della Giunta n. 10998 dell'1/12/1976: il viale della Botanica è soppresso dopo l'intitolazione dell'arteria Tuscolana-Tiburtina a Palmiro Togliatti; il viadotto dell'autostrada sopra viale Togliatti si chiama ancora «della Botanica» (Ecomuseo Casilino ad Duas Lauros). Vie citate: dei Castani, delle Rose, dei Glicini, piazza dei Mirti (Zero).
+- Al giro (20/12): la ricerca sulla «città giardino» con un ettaro a lotto non ha fonti serie: non si dice. La risposta resta la delibera del 1925.
+- Doppioni: nessuno nel pacco e nella coda (Pirotta, Chiovenda, Botanica, nomi di fiori). Il mercato dei Mirti (n.6, 5/1) parla della piazza, non del nome.
+- Fonti: https://www.ecomuseocasilino.it/site/cat/percorsi-nei-luoghi-del-selvatico-urbano/ · https://www.rerumromanarum.com/2015/03/quartiere-prenestino-centocelle.html · https://zero.eu/news/benvenuti-a-centocelle/
+
+Copione:
+
+Perché a Centocelle le strade hanno i nomi di fiori e alberi?
+Siamo a Centocelle. Via dei Castani, via delle Rose, via dei Glicini, piazza dei Mirti: a leggere le targhe, sembra di stare in un giardino.
+Torniamo al 1924. Intorno a via Tor de' Schiavi si tracciano le prime strade di una zona nuova, in mezzo alla campagna.
+Nel luglio del 1925 una delibera del Regio Commissario dà i nomi alle nuove strade. La regola è scritta nero su bianco: nomi di fiori e di alberi.
+C'è un dettaglio che conoscono in pochi. Dal 1953 alle piante si aggiungono i botanici: via Pirotta e via Chiovenda ricordano gli studiosi che hanno descritto la flora di Roma. E nasce anche un viale della Botanica.
+Fino a oggi: il viale della Botanica non c'è più. Nel 1976 viene cancellato, quando la grande strada della zona prende il nome di Palmiro Togliatti. Ma il viadotto dell'autostrada, lì sopra, si chiama ancora della Botanica.
+E allora, perché fiori e alberi? La risposta è semplice: così ha deciso il Comune, nel 1925. E il giardino, almeno sulle targhe, è rimasto.
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+Centocelle… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.
