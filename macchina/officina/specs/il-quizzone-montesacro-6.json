@@ -1,0 +1,90 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-montesacro-6",
+ "pagina": "Montesacro",
+ "q": "Montesacro",
+ "apertura_sopra": "Siamo a",
+ "year": 1988,
+ "color": "#4F6B3A",
+ "puntata": "Puntata 6 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/dipinto-qui-montesacro-veduta-dall-alto.jpg",
+  "credit": "Foto Luca Aless · CC BY-SA 3.0",
+  "pos": "50% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Chiese",
+  "Com'era",
+  "Strade",
+  "Sport",
+  "Parole",
+  "Mestieri",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1988 · Via Monte Meta",
+ "question": "In via Monte Meta apre una chiesa tutta di cemento. A chi è dedicata?",
+ "options": [
+  "Santa Rita",
+  "Santa Gemma Galgani",
+  "San Francesco"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/dipinto-qui-montesacro-santa-gemma-galgani.jpg",
+  "credit": "Foto Lalupa · CC BY-SA 3.0",
+  "pos": "50% 40%"
+ },
+ "reveal_cap": "<em>Santa Gemma Galgani</em>, in via Monte Meta",
+ "chip": "Parrocchia dal 1975, chiesa dal 1988",
+ "rad_q": "Chi la visitò il 30 gennaio 1994?",
+ "rad_hint": "G<span id=\"rd-qm\">. P. II</span>",
+ "rad": {
+  "img": "immagini/quiz-montesacro-papamobile-panda.jpg",
+  "credit": "Foto Detectandpreserve · CC BY-SA 3.0",
+  "pos": "50% 55%"
+ },
+ "sources": "Fonti: Wikipedia, «Chiesa di Santa Gemma Galgani (Roma, Monte Sacro)» e «Monte Sacro (Roma)»<br>Immagini: Luca Aless, Lalupa e Detectandpreserve (CC BY-SA 3.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Montesacro, millenovecentottantotto. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Montesacro!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: chiese!",
+  "a5": "In via Monte Meta si inaugura una chiesa tutta di cemento, con il campanile su viale Adriatico. A chi è dedicata? Forse a santa Rita? Forse a santa Gemma Galgani? Forse a san Francesco? Cinque secondi!",
+  "a6": "Santa Gemma Galgani! Il campanile è una torre di cemento con tre campane, una sopra l'altra, e si vede da viale Adriatico. La parrocchia esisteva già dal millenovecentosettantacinque.",
+  "a7": "Raddoppi? Il trenta gennaio millenovecentonovantaquattro, in questa chiesa arrivò un visitatore molto speciale. Chi era? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1988"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "il"
+  ],
+  "chip": [
+   "a6",
+   "la"
+  ],
+  "rad_q": [
+   "a7",
+   "il"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ }
+}
