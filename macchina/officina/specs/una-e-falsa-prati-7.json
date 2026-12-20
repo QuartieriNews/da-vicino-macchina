@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-prati-7",
+ "pagina": "Prati",
+ "q": "Prati",
+ "color": "#8E3B46",
+ "h1": "Tre cose sul quartiere Prati.",
+ "h2": "Una me la sono inventata.",
+ "lie": 2,
+ "cards": [
+  {
+   "text": "Il mercato coperto di via Cola di Rienzo ha quasi cent'anni: è del 1928.",
+   "short": "Mercato di quasi cent'anni",
+   "chip": "Mercato dell'Unità",
+   "img": "immagini/chi-era-prati-mercato-dell-unita-via-cola-di-rienzo-roma.jpg",
+   "pos": "50% 50%",
+   "credit": "Foto Jordiferrer · CC BY-SA 4.0",
+   "note": "Vero: del 1928"
+  },
+  {
+   "text": "Le chiese di Prati non stanno sulla via principale: lo Stato di allora, in lite con il Papa, gli dava un lotto qualsiasi.",
+   "short": "Chiese in seconda fila",
+   "chip": "Via degli Scipioni",
+   "img": "immagini/quiz-prati-santa-maria-del-rosario-via-degli-scipioni.jpg",
+   "pos": "50% 45%",
+   "credit": "Foto Mister No · CC BY 3.0",
+   "note": "Vero: non su via Ottaviano"
+  },
+  {
+   "text": "Il ponte Matteotti si chiama così dal giorno dell'inaugurazione, nel 1929.",
+   "short": "Matteotti dal 1929",
+   "chip": "Ponte Matteotti",
+   "img": "immagini/quiz-prati-ponte-matteotti.jpg",
+   "pos": "50% 50%",
+   "credit": "Foto EgrettaGarzetta · CC BY-SA 4.0",
+   "note": "Era il ponte del Littorio"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Prati (rione di Roma)», «Chiesa di Santa Maria del Rosario in Prati», «Ponte Giacomo Matteotti»<br>Foto: Jordiferrer (CC BY-SA 4.0), Mister No (CC BY 3.0), EgrettaGarzetta (CC BY-SA 4.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose sul quartiere Prati. Una me la sono inventata.",
+  "b2": "Uno. Il mercato coperto di via Cola di Rienzo ha quasi cent'anni: è del millenovecentoventotto.",
+  "b3": "Due. Le chiese di Prati non stanno sulla via principale: lo Stato di allora, in lite con il Papa, gli dava un lotto qualsiasi.",
+  "b4": "Tre. Il ponte Matteotti si chiama così dal giorno dell'inaugurazione, nel millenovecentoventinove.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: vero. È il mercato dell'Unità.",
+  "b7": "Due: vero. Santa Maria del Rosario sta in via degli Scipioni, non su via Ottaviano.",
+  "b8": "Tre: falso! Nasce come ponte del Littorio: il nome di Matteotti arriva nel millenovecentoquarantacinque.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b8",
+   "falso"
+  ],
+  "fix": [
+   "b8",
+   "nasce"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b1.mp3",
+  "b2": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b2.mp3",
+  "b3": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b3.mp3",
+  "b4": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b4.mp3",
+  "b5": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b5.mp3",
+  "b6": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b6.mp3",
+  "b7": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b7.mp3",
+  "b8": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b8.mp3",
+  "b9": "/home/claude/lavoro-quiz/una-e-falsa-prati-7/voci/una-e-falsa-prati-7-b9.mp3"
+ }
+}

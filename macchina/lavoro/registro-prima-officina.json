@@ -22033,7 +22033,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Cineland nella ex Meccanica Romana, Regina Pacis e la Prima guerra mondiale, sagra della tellina",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22051,6 +22051,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-20T02:29:46+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T02:31:15+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T02:31:15+00:00"
    }
   ],
   "titolo": "Una è falsa · Ostia 4: il cinema nella fabbrica, Regina Pacis, le nozze col mare"
@@ -22147,6 +22159,40 @@
    }
   ],
   "titolo": "Una è falsa · Prati 6: la metro sul ponte Nenni, il terreno alzato, i Mellini"
+ },
+ "una-e-falsa-prati-7": {
+  "account": "prati",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-prati-7/una-e-falsa-prati-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-prati-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Prati: mercato dell'Unità di via Cola di Rienzo (1928), chiese su strade secondarie (Santa Maria del Rosario, via degli Scipioni), ponte Matteotti nato ponte del Littorio nel 1929 (bugia: Matteotti dal 1929)",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T03:46:14+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T03:46:14+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T03:46:14+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Prati 7: il mercato del 1928, le chiese in seconda fila, il ponte del Littorio"
  },
  "vip-aurelio-aurora-giovinazzo": {
   "account": "aurelio",
