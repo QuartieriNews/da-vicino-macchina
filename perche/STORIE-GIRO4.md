@@ -316,7 +316,7 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 > Torniamo al 2018. Nel sud-est di Roma arriva un insetto dal Nord America: la cocciniglia tartaruga. La femmina è lunga poco più di quattro millimetri, ha un guscio come una piccola tartaruga, e succhia la linfa del pino. I rami diventano neri, e l'albero si secca.
 > C'è un dettaglio che conoscono in pochi. Il pino si può curare con una specie di flebo: un insetticida iniettato nel tronco. Al Parco archeologico di Ostia antica lo fanno dal 2021. Ma va ripetuto, e Italia Nostra denuncia che spesso non succede.
 > Fino a oggi: nell'agosto 2025, nel parco X Giugno, quattordici pini abbattuti d'urgenza.
-> Perché adesso, allora? Perché un pino morto in piedi può cadere. Il Comune taglia per sicurezza; le associazioni chiedono più cure, prima della motosega.
+> Perché adesso, allora? Un pino morto in piedi può cadere. Il Comune taglia per sicurezza; le associazioni chiedono più cure, prima della motosega.
 > Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 > Ostia… da vicino.
 

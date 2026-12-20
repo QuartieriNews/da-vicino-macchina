@@ -1,0 +1,342 @@
+{
+  "numero": 6,
+  "seguito": "adesso",
+  "quartiere": "Ostia",
+  "titolo": "Perché a Ostia, da qualche anno, si tagliano così tanti pini?",
+  "durata": 68.1,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Ostia, via dei Pescatori, cocciniglia tartaruga, Parco archeologico di Ostia antica, Italia Nostra, parco Dieci Giugno."
+  },
+  "ancore": {
+    "hook": 0,
+    "tagliano": "tagliano",
+    "pini1": "pini",
+    "siamo": "siamo",
+    "citta": "città",
+    "pini2": {
+      "parola": "pini",
+      "dopo": "citta"
+    },
+    "pescatori": "pescatori",
+    "parchi": "parchi",
+    "pineta": "pineta",
+    "spesso": "spesso",
+    "ceppo": "ceppo",
+    "torniamo": "torniamo",
+    "y2018": "2018",
+    "roma": "roma",
+    "insetto": "insetto",
+    "america": "america",
+    "cocciniglia": "cocciniglia",
+    "femmina": "femmina",
+    "millimetri": "millimetri",
+    "guscio": "guscio",
+    "succhia": "succhia",
+    "linfa": "linfa",
+    "neri": "neri",
+    "secca": "secca",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "secca"
+    },
+    "curare": "curare",
+    "flebo": "flebo",
+    "insetticida": "insetticida",
+    "tronco": "tronco",
+    "parco1": {
+      "parola": "parco",
+      "dopo": "tronco"
+    },
+    "y2021": "2021",
+    "ripetuto": "ripetuto",
+    "italia": "italia",
+    "denuncia": "denuncia",
+    "succede": "succede",
+    "fino": "fino",
+    "agosto": "nell'agosto",
+    "y2025": "2025",
+    "dieci": "dieci",
+    "quattordici": "quattordici",
+    "abbattuti": "abbattuti",
+    "urgenza": "d'urgenza",
+    "risp": {
+      "parola": "perché",
+      "dopo": "urgenza"
+    },
+    "morto": "morto",
+    "cadere": "cadere",
+    "comune": "comune",
+    "sicurezza": "sicurezza",
+    "associazioni": "associazioni",
+    "cure": "cure",
+    "motosega": "motosega",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "motosega"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "tagliano",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "pini1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "citta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "pescatori",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "parchi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "pineta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "ceppo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y2018",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "america",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "cocciniglia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "millimetri",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "succhia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "neri",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "secca",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "flebo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "insetticida",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y2021",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-820",
+      "su": "ripetuto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "italia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y2025",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "dieci",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "quattordici",
+      "sposta": 0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "abbattuti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "morto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "comune",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "associazioni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "cure",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Regione Lazio, Toumeyella parvicornis: prima segnalazione nel Lazio a metà 2018, nel sud-est di Roma; insetto di origine nordamericana — https://regione.lazio.it/cittadini/agricoltura/avversita-piante/toumeyella-parvicornis",
+    "greenMe, la cocciniglia tartaruga: la femmina al massimo di 4,4 mm, il nome dal guscio, il pino che diventa nero — https://www.greenme.it/?p=1431061",
+    "AGI, «Cocciniglia marrone e burocrazia uccidono i pini» (2021): succhia la linfa fino a seccare l'albero — https://www.agi.it/blog-italia/new-botanics/post/2021-11-29/cocciniglia-marrone-e-burocrazia-uccidono-pini-14720732/",
+    "Ministero della Cultura, endoterapia sui pini domestici al Parco archeologico di Ostia antica, da maggio 2021 — https://cultura.gov.it/evento/cura-del-verde-monitoraggio-e-endoterapia-sui-pini-domestici-al-parco-archeologico-di-ostia-antica",
+    "RomaToday (via Ground News), 12/8/2025: 14 pini abbattuti d'urgenza nel parco X Giugno — https://ground.news/article/ostia-farewell-to-14-pine-trees-in-the-x-giugno-park-urgently-cut-down",
+    "RomaToday (via Ground News), marzo 2025: nuovi abbattimenti in via dei Pescatori — https://ground.news/article/via-dei-pescatori-new-fellings-have-begun-there-are-another-30-pine-trees-to-cut",
+    "Affaritaliani, Italia Nostra sulle cure non ripetute — https://www.affaritaliani.it/tags/pini-marittimi.html",
+    "Il Post, «Gli alberi morti in piedi di Roma» (2024) — https://www.ilpost.it/2024/04/14/alberi-malati-abbattimenti-cadute-roma/"
+  ]
+}
