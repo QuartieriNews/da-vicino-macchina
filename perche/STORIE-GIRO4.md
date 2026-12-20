@@ -27,7 +27,7 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 | 15 | ostia-06 · I pini | adesso? | Vindemiatrix | 6/1 |
 | 16 | centocelle-06 · Il mercato dei Mirti | il mercato? | Umbriel | 7/1 (10 giorni dal trenino) |
 | 17 | garbatella-06 · I lavatoi | in cortile? | Vindemiatrix | 6/1 (10 giorni dalla doccia del 23/12) |
-| 18 | montesacro-06 · Le montagne | le montagne? | Umbriel | 10/1 (10 giorni da Chi era? Sempione del 31/12) |
+| 18 | montesacro-06 · Le montagne | le montagne? | Umbriel | 6/1 (periodo 23/12-6/1 chiesto da Riccardo il 20/12; 6 giorni dopo il Chi era? sul Sempione) |
 | 19 | ostia-07 · La villa di Plinio (zona vicina) | di Plinio? | Vindemiatrix | 10/1 |
 | 20 | monteverde-07 · Il mercato di via Niccolini | trasloca? | Umbriel | 10/1 (10 giorni da Porta Portese del 30/12) |
 
@@ -374,7 +374,7 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 > E le sue strade portano nomi di monti: dalle Alpi agli Appennini, fino al Gargano.
 > C'è un dettaglio che conoscono in pochi. C'è anche via Monte Nevoso. Nel 1924 il Monte Nevoso era italiano, nella nuova provincia di Fiume, e quell'anno il re fece Gabriele D'Annunzio principe di Montenevoso. Dopo la guerra, nel 1947, la montagna passa alla Jugoslavia. Oggi è in Slovenia.
 > Fino a oggi: la via c'è ancora, anche se la montagna non è più in Italia.
-> Perché le montagne, allora? Un documento che lo spieghi non l'abbiamo trovato. Ma il quartiere porta il nome di un monte, e le sue strade sono diventate un atlante di montagne.
+> E allora, perché proprio le montagne? Un documento che lo spieghi non l'abbiamo trovato. Ma il quartiere porta il nome di un monte, e le sue strade sono diventate un atlante di montagne.
 > Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 > Montesacro… da vicino.
 
