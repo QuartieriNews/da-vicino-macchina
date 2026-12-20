@@ -1,0 +1,292 @@
+{
+  "numero": 5,
+  "seguito": "senza aerei",
+  "quartiere": "Centocelle",
+  "titolo": "Perché a Centocelle c'è ancora un aeroporto, ma nessun aereo decolla più?",
+  "durata": 64.0,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Centocelle, aeroporto Francesco Baracca, Regia Aeronautica, COVI, Capo di Stato Maggiore della Difesa, Aeronautica."
+  },
+  "ancore": {
+    "hook": 0,
+    "aeroporto1": "aeroporto",
+    "aereo1": "aereo",
+    "decolla": "decolla",
+    "siamo": "siamo",
+    "via": "via",
+    "recinzione": "recinzione",
+    "militare": "militare",
+    "baracca": "baracca",
+    "partenza": "partenza",
+    "torniamo": "torniamo",
+    "novembre": "novembre",
+    "primo": "primo",
+    "sfila": "sfila",
+    "regia": "regia",
+    "decenni": {
+      "parola": "per",
+      "dopo": "regia"
+    },
+    "motori": "motori",
+    "cinquanta": "cinquanta",
+    "dismesso": "dismesso",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "dismesso"
+    },
+    "dentro": "dentro",
+    "covi": "covi",
+    "capo": "capo",
+    "operazioni": "operazioni",
+    "accanto": "accanto",
+    "aeronautica2": "dell'aeronautica",
+    "roma2": "roma",
+    "fino": "fino",
+    "parco": "parco",
+    "militare2": {
+      "parola": "militare",
+      "dopo": "parco"
+    },
+    "risp": {
+      "parola": "perché",
+      "dopo": "militare2"
+    },
+    "andati": "andati",
+    "militari": "militari",
+    "nome": "nome",
+    "comandi": "comandi",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "comandi"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "decenni",
+      "da": "decenni"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "aereo1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "decolla",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "via",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "militare",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "baracca",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "partenza",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "novembre",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-880",
+      "su": "primo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "sfila",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "regia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "decenni",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "cinquanta",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "dismesso",
+      "sposta": -0.02,
+      "vol": 0.6
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "covi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "capo",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "accanto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "parco",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "militare2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "andati",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "militari",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "nome",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Forgotten Airfields, «Centocelle»: il primo campo d'aviazione d'Italia; prima parata della Regia Aeronautica il 4 novembre 1923 — https://www.forgottenairfields.com/airfield-centocelle-554.html",
+    "Artribune: l'aeroporto di Centocelle dismesso alla fine degli anni Cinquanta — https://www.artribune.com/?p=1258219",
+    "Wikipedia, «Joint Operations Command (Italy)»: il COVI ha sede all'aeroporto di Centocelle, strumento del Capo di Stato Maggiore della Difesa per le operazioni — https://en.wikipedia.org/wiki/Joint_Operations_Command_(Italy)",
+    "Wikipedia, «Structure of the Italian Air Force»: Comando Aeronautica Militare Roma e Comando Aeroporto di Centocelle — https://en.wikipedia.org/wiki/Structure_of_the_Italian_Air_Force",
+    "Ministero della Difesa: aeroporto Francesco Baracca, via di Centocelle 301 — https://difesa.it/assets/allegati/49571/cv_daniele_delbravo_2.pdf"
+  ]
+}

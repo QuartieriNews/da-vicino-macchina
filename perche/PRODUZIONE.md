@@ -127,7 +127,7 @@ Richiesta di Riccardo (19/12, 16:56): «Continua con tutte le ricerche per crear
 | 7 | prati-05 · Lo stemma | il castello? | Vindemiatrix | 2/1 | ✅ fatta 19/12 22:35, 63,9 s, −15,5 LUFS; in attesa del via di Riccardo |
 | 8 | monteverde-05 · Il nome | si chiama così? | Umbriel | 2/1 | ✅ fatta 19/12 23:58, 72,1 s, −15,5 LUFS; la prima richiesta di voce rifiutata da Gemini (SAFETY, senza audio), la seconda buona; «Perché Monteverde, allora?» si sentiva «per chi monte verde» → «E allora, perché si chiama Monteverde?», riletta a parte e montata; in attesa del via di Riccardo |
 | 9 | ostia-05 · La scogliera | sott'acqua? | Vindemiatrix | 2/1 | ✅ fatta 20/12 00:40, 75,5 s, −15,5 LUFS; controllo al giro: per Ostia Levante c'è il progetto esecutivo di un nuovo ripascimento da circa 390.000 m³ (parere regionale del 27/4/2026) → aggiunta una frase al copione; «Sabbia presa al largo…» riletta a parte e montata (Whisper sentiva «a prisa all'argo», «trattinuta»); in attesa del via di Riccardo |
-| 10 | centocelle-05 · L'aeroporto | senza aerei? | Umbriel | 3/1 | da fare |
+| 10 | centocelle-05 · L'aeroporto | senza aerei? | Umbriel | 3/1 | ✅ fatta 20/12 01:40, 64 s, −15,6 LUFS; «Dentro quella recinzione c'è il Covi» si sentiva «Dintro… ricinzione… coffe» → «Lì dentro c'è il Còvi» (a schermo «COVI»), riletta a parte e montata; la chiusura diceva «Ogni posto ha un per chi» → presa dalla voce di Monteverde n.5 (stessa voce Umbriel); in attesa del via di Riccardo |
 | 11 | garbatella-05 · Il lotto 24 | un architetto? | Vindemiatrix | 2/1 | da fare |
 | 12 | montesacro-05 · Le nutrie | le nutrie? | Umbriel | 2/1 | da fare |
 | 13 | prati-06 · Della Vittoria | le battaglie? | Vindemiatrix | 6/1 | da fare |
