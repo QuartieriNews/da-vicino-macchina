@@ -1,0 +1,317 @@
+{
+  "numero": 5,
+  "seguito": "un architetto",
+  "quartiere": "Garbatella",
+  "titolo": "Perché alla Garbatella, nel lotto 24, ogni casa porta il nome del suo architetto?",
+  "durata": 71.3,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Garbatella, lotto 24, barocchetto, Istituto Case Popolari, case modello, Mario De Renzi, Plinio Marconi, Mario Marchi, Gino Cancellotti."
+  },
+  "ancore": {
+    "hook": 0,
+    "lotto": "lotto",
+    "casa1": "casa",
+    "nome1": "nome",
+    "architetto1": "architetto",
+    "siamo": "siamo",
+    "tredici": "tredici",
+    "palazzine": "palazzine",
+    "diverse": "diverse",
+    "barocchetto": "barocchetto",
+    "ingresso": "all'ingresso",
+    "disegnata": "disegnata",
+    "torniamo": "torniamo",
+    "settembre": "settembre",
+    "congresso": "congresso",
+    "arrivano": "arrivano",
+    "mondo1": "mondo",
+    "istituto": "l'istituto",
+    "mostrare1": "mostrare",
+    "vetrina1": "vetrina",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "vetrina1"
+    },
+    "tredici2": {
+      "parola": "tredici",
+      "dopo": "dett"
+    },
+    "quattro": "quattro",
+    "sei": "sei",
+    "derenzi": "renzi",
+    "marconi": "marconi",
+    "marchi": "marchi",
+    "cancellotti": "cancellotti",
+    "poi": "poi",
+    "delegati": "delegati",
+    "mostra": "mostra",
+    "visita": "visita",
+    "restano": "restano",
+    "famiglie": "famiglie",
+    "risp": {
+      "parola": "perché",
+      "dopo": "famiglie"
+    },
+    "vetrina2": {
+      "parola": "vetrina",
+      "dopo": "risp"
+    },
+    "firmato": "firmato",
+    "mondo2": {
+      "parola": "mondo",
+      "dopo": "firmato"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "mondo2"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "vetrina",
+      "da": "istituto"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "mostra",
+      "da": "poi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "nome1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "architetto1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "tredici",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "barocchetto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "ingresso",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "settembre",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-880",
+      "su": "congresso",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "arrivano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "istituto",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "mostrare1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "vetrina1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "tredici2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "quattro",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "sei",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "derenzi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "marconi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "marchi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "cancellotti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "poi",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "mostra",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "restano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "famiglie",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "vetrina2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "firmato",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "mondo2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "A. Kallis (Keele University): il XII congresso della International Federation for Housing and Town Planning a Roma, settembre 1929; tredici case modello presentate ai delegati — https://eprints.keele.ac.uk/6058/",
+    "A. Kallis: tredici case di sei architetti costruite in quattro mesi sul lotto XXIV della Garbatella — https://keele-repository.worktribe.com/OutputFile/469410",
+    "Ciudad y Territorio: il nome italiano del congresso internazionale dell'abitazione e dei piani regolatori — https://recyt.fecyt.es/index.php/CyTET/article/download/76592/46924/245128",
+    "italia.it, Garbatella: 13 edifici in stile barocchetto, con il nome dell'architetto all'ingresso — https://www.italia.it/pt/lacio/roma/garbatella",
+    "Blog «amo Roma» con le foto delle targhe: case di De Renzi, Marchi, Marconi, Cancellotti — https://larry-amoroma.blogspot.com/2011/03",
+    "ArchiDiAP, Garbatella: le case modello del lotto 24, 1929 — https://archidiap.com/beta/assets/uploads/2018/05/garbatella-1.pdf"
+  ]
+}
