@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-garbatella-7",
+ "pagina": "Garbatella",
+ "q": "Garbatella",
+ "apertura_sopra": "Siamo alla",
+ "year": 1933,
+ "color": "#B04E37",
+ "puntata": "Puntata 7 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-garbatella-tor-marancia-torre.jpg",
+  "credit": "Foto Lalupa · pubblico dominio",
+  "pos": "50% 50%"
+ },
+ "line": "Pochi la indovinano.",
+ "themes": [
+  "Soprannomi",
+  "Strade",
+  "Mercati",
+  "Treni",
+  "Teatri",
+  "Primati",
+  "Cinema",
+  "Feste"
+ ],
+ "theme": 0,
+ "label": "1933 · Borgata Tor Marancia",
+ "question": "I romani le danno il nome di una città lontana. Quale?",
+ "options": [
+  "Calcutta",
+  "Shanghai",
+  "Bombay"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-garbatella-welcome-to-shanghai.jpg",
+  "credit": "Foto indeciso42 · CC BY-SA 4.0",
+  "pos": "22% 50%"
+ },
+ "reveal_cap": "<em>Shanghai</em>, per gli allagamenti",
+ "chip": "Baracche abbattute nel 1948, poi le case popolari",
+ "rad_q": "Quale scrittore la usò in un romanzo?",
+ "rad_hint": "P<span id=\"rd-qm\">???????</span>",
+ "rad": {
+  "img": "immagini/quiz-garbatella-pasolini-1962.jpg",
+  "credit": "Foto Anatole Saderman · pubblico dominio",
+  "pos": "50% 30%"
+ },
+ "sources": "Fonti: Wikipedia, «Tor Marancia» e «Garbatella»<br>Foto: Lalupa (pubblico dominio), indeciso42 (CC BY-SA 4.0), Anatole Saderman (pubblico dominio)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Garbatella, millenovecentotrentatré. Pochi la indovinano.",
+  "a2": "Ed ecco a voi il Quizzone della Garbatella!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: soprannomi!",
+  "a5": "Accanto alla Garbatella nasce la borgata di Tor Marancia: baracche in una conca che si allaga a ogni pioggia. I romani le danno il nome di una città lontana. Quale? Forse Calcutta? Forse Shanghai? Forse Bombay? Cinque secondi!",
+  "a6": "Shanghai! Per via degli allagamenti, la chiamano Sciangai. Nel millenovecentoquarantotto le baracche vengono abbattute, e arrivano le case popolari.",
+  "a7": "Raddoppi? Quel soprannome ispirò un grande scrittore per la Piccola Shangai di un suo romanzo. Chi era? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1933"
+  ],
+  "riga": [
+   "a1",
+   "pochi"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "per"
+  ],
+  "chip": [
+   "a6",
+   "nel"
+  ],
+  "rad_q": [
+   "a7",
+   "quel"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-garbatella-7/voci/il-quizzone-garbatella-7-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-garbatella-7/voci/il-quizzone-garbatella-7-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-garbatella-7/voci/il-quizzone-garbatella-7-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-garbatella-7/voci/il-quizzone-garbatella-7-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-garbatella-7/voci/il-quizzone-garbatella-7-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-garbatella-7/voci/il-quizzone-garbatella-7-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-garbatella-7/voci/il-quizzone-garbatella-7-a7.mp3"
+ }
+}
