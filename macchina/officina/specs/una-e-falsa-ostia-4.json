@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-ostia-4",
+ "pagina": "Ostia",
+ "q": "Ostia",
+ "color": "#1F6E9C",
+ "h1": "Tre cose su Ostia.",
+ "h2": "Una me la sono inventata.",
+ "lie": 1,
+ "cards": [
+  {
+   "text": "Il Cineland è nato dentro la prima fabbrica di Ostia, nata per costruire trattori.",
+   "short": "Il cinema nella fabbrica",
+   "chip": "Il Cineland, viale dei Romagnoli",
+   "img": "immagini/quiz-ostia-cineland-ex-meccanica-romana.jpg",
+   "pos": "40% 45%",
+   "credit": "Foto Ra Boe · CC BY 3.0",
+   "note": "Vero: la STIMA, del 1929"
+  },
+  {
+   "text": "La chiesa di Regina Pacis l'hanno costruita dopo la Seconda guerra mondiale, come voto per la pace.",
+   "short": "Regina Pacis, dopo la guerra",
+   "chip": "Santa Maria Regina Pacis",
+   "img": "immagini/dipinto-qui-ostia-regina-pacis.jpg",
+   "pos": "50% 45%",
+   "credit": "Foto Fczarnowski · CC BY-SA 3.0",
+   "note": "Del 1928: la Prima guerra"
+  },
+  {
+   "text": "Alla sagra della tellina, a fine agosto, si celebra il matrimonio tra i pescatori e il mare.",
+   "short": "Sposi con il mare",
+   "chip": "Le telline",
+   "img": "immagini/quiz-ostia-telline.jpg",
+   "pos": "40% 55%",
+   "credit": "Foto Dugornay/Ifremer · CC BY 4.0",
+   "note": "Vero: al Borghetto dei Pescatori"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Ostia (Roma)», «Ex Meccanica Romana», «Chiesa di Santa Maria Regina Pacis»<br>Foto: Ra Boe (CC BY 3.0), Fczarnowski (CC BY-SA 3.0), Dugornay/Ifremer (CC BY 4.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose su Ostia. Una me la sono inventata.",
+  "b2": "Uno. Il Cineland è nato dentro la prima fabbrica di Ostia, nata per costruire trattori.",
+  "b3": "Due. La chiesa di Regina Pacis l'hanno costruita dopo la Seconda guerra mondiale, come voto per la pace.",
+  "b4": "Tre. Alla sagra della tellina, a fine agosto, si celebra il matrimonio tra i pescatori e il mare.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: vero. Era la Società Trattori Italiani, aperta nel millenovecentoventinove.",
+  "b7": "Due: falso! Consacrata nel millenovecentoventotto: la guerra da far finire era la Prima.",
+  "b8": "Tre: vero. La Madonna Stella Maris va in processione in barca.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b7",
+   "falso"
+  ],
+  "fix": [
+   "b7",
+   "consacrata"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b1.mp3",
+  "b2": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b2.mp3",
+  "b3": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b3.mp3",
+  "b4": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b4.mp3",
+  "b5": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b5.mp3",
+  "b6": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b6.mp3",
+  "b7": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b7.mp3",
+  "b8": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b8.mp3",
+  "b9": "/home/claude/lavoro-quiz/una-e-falsa-ostia-4/voci/una-e-falsa-ostia-4-b9.mp3"
+ }
+}

@@ -1,5 +1,42 @@
 [
  {
+  "id": "una-e-falsa-ostia-4",
+  "rubrica": "Una è falsa",
+  "quartiere": "Ostia",
+  "account": "ostia",
+  "colore": "#1F6E9C",
+  "titolo": "Una è falsa · Ostia 4: il cinema nella fabbrica, Regina Pacis, le nozze col mare",
+  "sottotitolo": "Copre mar 5/1 · Officina, turno di notte 20/12, giro 4: Una è falsa di Ostia, tre fatti del quartiere. 1) Il Cineland è nato dentro la prima fabbrica di Ostia, nata per costruire trattori (vero: la STIMA, Società Trattori Italiani e Macchine Agricole, aperta nel 1929 su viale dei Romagnoli; poi Breda Meccanica Romana, chiusa nel 1973; il cinema ha aperto nel 1999). 2) La chiesa di Regina Pacis l'hanno costruita dopo la Seconda guerra mondiale, come voto per la pace (falso: proposta nel 1916 perché finisse la Prima guerra mondiale, prima pietra 1919, consacrata nel 1928). 3) Alla sagra della tellina, a fine agosto, si celebra il matrimonio tra i pescatori e il mare (vero: al Borghetto dei Pescatori, con la processione in barca della Madonna Stella Maris). Voti 7,5 e 8, nessun fatto dubbio (suggerimento: spiegare meglio il rito delle nozze col mare). Durata 59,3 s, al limite. Fonti: Wikipedia, «Ostia (Roma)», «Ex Meccanica Romana», «Chiesa di Santa Maria Regina Pacis». Due foto nuove da Commons (Ra Boe, CC BY 3.0: il Cineland dall'alto; Olivier Dugornay/Ifremer, CC BY 4.0: telline), ora nel magazzino; Regina Pacis dal magazzino (Fczarnowski). Musica del magazzino (vip-basso-giocoso-03). Nota: la carta 3 mostra delle telline, non la sagra (su Commons non c'è una foto della sagra).",
+  "durata_s": 59.3,
+  "video": "v/una-e-falsa-ostia-4.mp4",
+  "copertina": "p/una-e-falsa-ostia-4.jpg",
+  "voto_contenuto": 7.5,
+  "voto_reel": 8.0,
+  "motivi_contenuto": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_contenuto": [
+   "Nel fatto 3 spiega meglio in cosa consiste il rito delle 'nozze col mare' (il lancio dell'anello dal peschereccio), per dare ancora più sostanza alla tradizione."
+  ],
+  "motivi_reel": [
+   "Giudizio: Molto interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Una è falsa, a Ostia: quale? Scrivi 1, 2 o 3 nei commenti.\n\nFonti: Wikipedia, «Ostia (Roma)», «Ex Meccanica Romana», «Chiesa di Santa Maria Regina Pacis».\nImmagini: il Cineland nella ex Meccanica Romana, foto Ra Boe (CC BY 3.0), da Wikimedia Commons; chiesa di Santa Maria Regina Pacis, foto Fczarnowski (CC BY-SA 3.0), da Wikimedia Commons; telline, foto Olivier Dugornay/Ifremer (CC BY 4.0), da Wikimedia Commons.",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-20 03:31",
+  "origine": "officina: giorni vuoti del Piano",
+  "nota": "Officina, turno di notte 20/12, giro 4: Una è falsa di Ostia, tre fatti del quartiere. 1) Il Cineland è nato dentro la prima fabbrica di Ostia, nata per costruire trattori (vero: la STIMA, Società Trattori Italiani e Macchine Agricole, aperta nel 1929 su viale dei Romagnoli; poi Breda Meccanica Romana, chiusa nel 1973; il cinema ha aperto nel 1999). 2) La chiesa di Regina Pacis l'hanno costruita dopo la Seconda guerra mondiale, come voto per la pace (falso: proposta nel 1916 perché finisse la Prima guerra mondiale, prima pietra 1919, consacrata nel 1928). 3) Alla sagra della tellina, a fine agosto, si celebra il matrimonio tra i pescatori e il mare (vero: al Borghetto dei Pescatori, con la processione in barca della Madonna Stella Maris). Voti 7,5 e 8, nessun fatto dubbio (suggerimento: spiegare meglio il rito delle nozze col mare). Durata 59,3 s, al limite. Fonti: Wikipedia, «Ostia (Roma)», «Ex Meccanica Romana», «Chiesa di Santa Maria Regina Pacis». Due foto nuove da Commons (Ra Boe, CC BY 3.0: il Cineland dall'alto; Olivier Dugornay/Ifremer, CC BY 4.0: telline), ora nel magazzino; Regina Pacis dal magazzino (Fczarnowski). Musica del magazzino (vip-basso-giocoso-03). Nota: la carta 3 mostra delle telline, non la sagra (su Commons non c'è una foto della sagra).",
+  "lancio": "Copre mar 5/1",
+  "lancio_ord": 20270105
+ },
+ {
   "id": "una-e-falsa-garbatella-5",
   "rubrica": "Una è falsa",
   "quartiere": "Garbatella",

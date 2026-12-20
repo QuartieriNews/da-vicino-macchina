@@ -21941,7 +21941,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Lotto 24 (casette modello del 1929, architetti diversi in gara; bugia: un solo architetto), fermata Garbatella della metro B spostata di circa 200 metri nel 1990 (la prima del 1955 da piazza Vallauri), palazzo della Regione Lazio set di film di Fantozzi",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -21959,6 +21959,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-20T01:31:54+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T01:33:50+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T01:33:50+00:00"
    }
   ],
   "titolo": "Una è falsa · Garbatella 5: il lotto 24, la metro spostata, il palazzo di Fantozzi"
@@ -22008,6 +22020,40 @@
    }
   ],
   "titolo": "Una è falsa · Montesacro 4: la messa nella cripta, le prime case, la metro a Jonio"
+ },
+ "una-e-falsa-ostia-4": {
+  "account": "ostia",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-ostia-4/una-e-falsa-ostia-4.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-ostia-4",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Cineland nella ex Meccanica Romana, Regina Pacis e la Prima guerra mondiale, sagra della tellina",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T02:29:46+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T02:29:46+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T02:29:46+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Ostia 4: il cinema nella fabbrica, Regina Pacis, le nozze col mare"
  },
  "una-e-falsa-prati-5": {
   "account": "prati",
