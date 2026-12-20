@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-ostia-7",
+ "pagina": "Ostia",
+ "q": "Ostia",
+ "apertura_sopra": "Siamo a",
+ "year": 1932,
+ "color": "#1F6E9C",
+ "puntata": "Puntata 7 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-ostia-colonia-marina-facciata.jpg",
+  "credit": "Foto Chabe01 · CC BY-SA 4.0",
+  "pos": "50% 60%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Piazze",
+  "Spiaggia",
+  "Treni",
+  "Pinete",
+  "Parole",
+  "Primati",
+  "Cinema",
+  "Palazzi"
+ ],
+ "theme": 1,
+ "label": "1932 · Lungomare Toscanelli",
+ "question": "Come arrivavano in spiaggia i bambini della colonia, senza attraversare la strada?",
+ "options": [
+  "Su un ponte di legno",
+  "In un sottopassaggio",
+  "Con un trenino"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-ostia-colonia-marina-spiaggia.jpg",
+  "credit": "Foto Chabe01 · CC BY-SA 4.0",
+  "pos": "75% 50%"
+ },
+ "reveal_cap": "<em>Un sottopassaggio</em> sotto il lungomare",
+ "chip": "Inaugurata il 24 gennaio 1932, con la regina Elena",
+ "rad_q": "A quale scrittrice è intitolata la biblioteca?",
+ "rad_hint": "M<span id=\"rd-qm\">????</span>",
+ "rad": {
+  "img": "immagini/quiz-ostia-colonia-marina-cappella.jpg",
+  "credit": "Foto Chabe01 · CC BY-SA 4.0",
+  "pos": "50% 40%"
+ },
+ "sources": "Fonti: Wikipedia, «Colonia marina Vittorio Emanuele III», «Ostia (Roma)»<br>Foto: Chabe01 (CC BY-SA 4.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Ostia, millenovecentotrentadue. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Ostia!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: spiaggia!",
+  "a5": "Sul lungomare Toscanelli apre la colonia marina dei bambini. Come arrivavano in spiaggia senza attraversare la strada? Forse su un ponte di legno? Forse in un sottopassaggio? Forse con un trenino? Cinque secondi!",
+  "a6": "In un sottopassaggio! Proprio sotto il lungomare, per portare i ragazzi in spiaggia al sicuro. La colonia di Vincenzo Fasolo aprì il ventiquattro gennaio, con la regina Elena.",
+  "a7": "Raddoppi? Dal duemilauno nella colonia c'è una biblioteca. A quale scrittrice romana è intitolata? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1932"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "proprio"
+  ],
+  "chip": [
+   "a6",
+   "colonia"
+  ],
+  "rad_q": [
+   "a7",
+   "dal"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-ostia-7/voci/il-quizzone-ostia-7-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-ostia-7/voci/il-quizzone-ostia-7-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-ostia-7/voci/il-quizzone-ostia-7-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-ostia-7/voci/il-quizzone-ostia-7-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-ostia-7/voci/il-quizzone-ostia-7-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-ostia-7/voci/il-quizzone-ostia-7-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-ostia-7/voci/il-quizzone-ostia-7-a7.mp3"
+ }
+}

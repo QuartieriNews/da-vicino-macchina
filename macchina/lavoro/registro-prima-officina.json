@@ -3249,7 +3249,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "monteverde--chi-era--via-di-monte-verde",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -3267,6 +3267,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-20T06:50:37+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T06:52:48+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T06:52:48+00:00"
    }
   ],
   "titolo": "Monteverde 7 - Via di Monte Verde"
@@ -10760,6 +10772,52 @@
   ],
   "titolo": "Il Quizzone · Montesacro 5: 1532, il ponte Nomentano cambia mestiere"
  },
+ "il-quizzone-montesacro-6": {
+  "account": "montesacro",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-montesacro-6/il-quizzone-montesacro-6.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-montesacro-6",
+  "istruzioni": [
+   {
+    "cosa": "Contenuto 6 su 6,5: serve un fatto curioso e locale nella spiegazione (non solo le campane) o un soggetto più forte; il reel (7) chiede la domanda entro 10 s e una foto della chiesa dietro la domanda",
+    "da": "revisori",
+    "tipo": "contenuto"
+   }
+  ],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Chiesa di Santa Gemma Galgani, via Monte Meta (inaugurata 1988; visita di Giovanni Paolo II, 1994)",
+  "stato": "da modificare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T07:32:27+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T07:32:27+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T07:32:27+00:00"
+   },
+   {
+    "a": "da modificare",
+    "da": "da valutare",
+    "motivo": "officina 20/12 giro 9: scartato al cancello, revisori «modifica» (contenuto 6, reel 7): soggetto debole (la dedica della chiesa di Santa Gemma Galgani), spiegazione senza un fatto curioso; domanda a 11,7 s",
+    "quando": "2026-12-20T07:38:58+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Montesacro 6: 1988, la chiesa di cemento di via Monte Meta"
+ },
  "il-quizzone-monteverde-5": {
   "account": "monteverde",
   "file": {
@@ -10943,6 +11001,40 @@
    }
   ],
   "titolo": "Il Quizzone · Ostia 6: 1924, piazza della Stazione Vecchia"
+ },
+ "il-quizzone-ostia-7": {
+  "account": "ostia",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-ostia-7/il-quizzone-ostia-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-ostia-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Colonia marina Vittorio Emanuele III, lungomare Paolo Toscanelli: come arrivavano in spiaggia i bambini senza attraversare la strada? Un sottopassaggio sotto il lungomare (inaugurata il 24 gennaio 1932, Vincenzo Fasolo, regina Elena); raddoppio: la biblioteca Elsa Morante (dal 2001)",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T08:34:35+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T08:34:35+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T08:34:35+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Ostia 7: 1932, la colonia marina del lungomare"
  },
  "il-quizzone-prati-5": {
   "account": "prati",
