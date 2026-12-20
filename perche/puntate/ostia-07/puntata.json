@@ -1,0 +1,332 @@
+{
+  "numero": 7,
+  "seguito": "di Plinio",
+  "quartiere": "Ostia",
+  "titolo": "Perché nella pineta di Castel Fusano c'è una villa che porta il nome di Plinio?",
+  "durata": 80.1,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Ostia, Castel Fusano, villa di Plinio, Plinio il Giovane, villa della Palombara, palombi, Eugenia Salza Prina Ricotti, Castelporziano, Ortensio, Cicerone, viale della Villa di Plinio, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "castel": "castel",
+    "plinio1": "plinio",
+    "siamo": "siamo",
+    "ostia1": "ostia",
+    "pini": "pini",
+    "resti": "resti",
+    "cortile": "cortile",
+    "tutti": "tutti",
+    "torniamo": "torniamo",
+    "secolo": "secolo",
+    "giovane": "giovane",
+    "senatore": "senatore",
+    "mare": "mare",
+    "lettera": "lettera",
+    "stanze": "stanze",
+    "portico": "portico",
+    "onde": "onde",
+    "y1713": "1713",
+    "ruderi": "ruderi",
+    "decide": "decide",
+    "posizione": "posizione",
+    "iscrizione": "iscrizione",
+    "prova": "prova",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "prova"
+    },
+    "palombara": "palombara",
+    "caccia": "caccia",
+    "palombi": "palombi",
+    "piccioni": "piccioni",
+    "poi": {
+      "parola": "poi",
+      "dopo": "piccioni"
+    },
+    "y1984": "1984",
+    "archeologa": "l'archeologa",
+    "scavi": "scavi",
+    "altra": "un'altra",
+    "castelporziano": "castelporziano",
+    "fino": "fino",
+    "chiusa": "chiusa",
+    "lavori": "lavori",
+    "strada": "strada",
+    "viale": "viale",
+    "risp": {
+      "parola": "perché",
+      "dopo": "viale"
+    },
+    "leggenda": "leggenda",
+    "laveva": "l'aveva",
+    "nome": {
+      "parola": "nome",
+      "dopo": "laveva"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "nome"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "studio",
+      "da": "poi"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "castel",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "plinio1",
+      "sposta": -0.6,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "ostia1",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "resti",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tutti",
+      "sposta": 0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "secolo",
+      "sposta": -0.15,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "giovane",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "lettera",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "stanze",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "portico",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "onde",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1713",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "iscrizione",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "prova",
+      "sposta": -0.3,
+      "vol": 0.34
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "palombara",
+      "sposta": -0.5,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "palombi",
+      "sposta": -0.5,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1984",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-700",
+      "su": "scavi",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "altra",
+      "sposta": -0.3,
+      "vol": 0.34
+    },
+    {
+      "suono": "pop-820",
+      "su": "castelporziano",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "chiusa",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "viale",
+      "sposta": -0.6,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "leggenda",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "laveva",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "nome",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, Villa di Plinio: complesso scoperto nel 1713 e identificato con la villa di Plinio il Giovane (61-114 d.C.); sito temporaneamente chiuso per i lavori del PNRR — https://turismoroma.it/it/luoghi/villa-di-plinio",
+    "MuseiOnline: identificazione «sulla sola base di dati di carattere topografico», lettera all'amico Gallo — https://museionline.info/roma-musei-e-monumenti/villa-di-plinio",
+    "Turismo Roma, Riserva del Litorale Romano: detta anche villa della Palombara, dal grande leccio usato nell'Ottocento per la caccia ai palombi — https://turismoroma.it/en/places/state-natural-reserve-roman-coast-pineta-di-castelfusano",
+    "Buonaguro, Camardo, Saviane, Villa della Palombara: la villa di Plinio oggi identificata a Grotte di Piastra, Castelporziano — https://www.romanports.org/images/plinius/Villa_della_Palombara_2007-2008_-_leggero.pdf",
+    "Roman Gardens, Laurentinum: Salza Prina Ricotti (1984) e il confronto con la lettera — https://roman-gardens.github.io/test-drafts/place/italia/laurentinum/index.xml",
+    "Soprintendenza speciale di Roma (2026): la via Severiana e la villa di Plinio, interventi archeologici — https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/03/id-327-La-via-Severiana-e-la-Villa-di-Plinio_interventi-archeologici.pdf"
+  ]
+}

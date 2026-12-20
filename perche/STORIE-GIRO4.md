@@ -393,14 +393,15 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 > Torniamo al primo secolo dopo Cristo. Plinio il Giovane, scrittore e senatore, ha una villa sul mare. La descrive in una lettera a un amico: le stanze, il portico, la vista sulle onde.
 > Nel 1713 qui si trovano dei ruderi, e si decide che sono proprio quelli. Solo per la posizione: nessuna iscrizione, nessuna prova.
 > C'è un dettaglio che conoscono in pochi. Nell'Ottocento la chiamavano anche villa della Palombara, perché qui si andava a caccia di palombi, i piccioni selvatici.
-> Poi, nel 1984, l'archeologa Eugenia Salza Prina Ricotti confronta la lettera con gli scavi: la villa di Plinio, scrive, è un'altra, più a sud, dentro Castelporziano. E c'è chi pensa a Ortensio, il rivale di Cicerone.
+> Poi, nel 1984, l'archeologa Eugenia Salza Prina Ricotti confronta la lettera con gli scavi: la villa di Plinio, scrive, è un'altra, più a sud, dentro Castelporziano.
+> Fino a oggi: la villa è chiusa per i lavori di restauro, ma la strada che ci porta si chiama ancora viale della Villa di Plinio.
 > Perché di Plinio, allora? Leggenda a metà: Plinio una villa su questa costa l'aveva, ma probabilmente non era questa. Il nome però è rimasto.
 > Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 > Ostia… da vicino.
 
 **Fonti:** scoperta nel 1713, identificata con la villa di Plinio il Giovane (61-114 d.C.) ([Turismo Roma](https://turismoroma.it/it/luoghi/villa-di-plinio)); identificazione «sulla sola base di dati di carattere topografico», lettera all'amico Gallo ([MuseiOnline](https://museionline.info/roma-musei-e-monumenti/villa-di-plinio)); Palombara dalla caccia ai palombi nell'Ottocento, villa di Plinio oggi identificata nella Villa Magna di Grotte di Piastra a Castelporziano ([Buonaguro, Camardo, Saviane](https://www.romanports.org/images/plinius/Villa_della_Palombara_2007-2008_-_leggero.pdf)); Salza Prina Ricotti 1984 e confronto con la pianta ([Roman Gardens](https://roman-gardens.github.io/test-drafts/place/italia/laurentinum/index.xml)); Ortensio Ortalo rivale di Cicerone ([Il Fatto Quotidiano](https://www.ilfattoquotidiano.it/2014/09/08/ostia-ecco-la-villa-cd-di-plinio-che-forse-non-vedrete-mai/1113902/)); Epistulae 2,17 ([Padova University Press](https://www.padovauniversitypress.it/system/files/download-count/attachments/2025-12/9788869385049.pdf)).
 **Zona vicina:** conta nella quota 1 su 4 di Ostia.
-**Al giro:** controllare se la villa è aperta alle visite (se sì, una riga in didascalia).
+**Al giro:** controllare se la villa è aperta alle visite (se sì, una riga in didascalia). Fatto il 20/12: sito temporaneamente chiuso per i lavori del PNRR (Turismo Roma) → aggiunta la frase «Fino a oggi»; tolta quella su Ortensio per stare negli 80 s.
 **Scene:** pineta e colonne; timbro «I SEC. d.C.», rotolo con la lettera; vanga e timbro «1713», punto interrogativo; colombi in volo «Palombara»; mappa con la freccia verso Castelporziano, timbro «1984»; busto di Ortensio con «?»; risposta «leggenda a metà».
 
 ## 20 · Monteverde · PERCHÉ trasloca?
