@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-montesacro-4",
+ "pagina": "Montesacro",
+ "q": "Montesacro",
+ "color": "#4F6B3A",
+ "h1": "Tre cose sul quartiere Montesacro.",
+ "h2": "Una me la sono inventata.",
+ "lie": 1,
+ "cards": [
+  {
+   "text": "In via Val Santerno, per più di trent'anni la messa di San Clemente si è detta nella cripta.",
+   "short": "La messa nella cripta",
+   "chip": "San Clemente, via Val Santerno",
+   "img": "immagini/quiz-montesacro-san-clemente-val-santerno.jpg",
+   "pos": "50% 50%",
+   "credit": "Foto Croberto68 · CC BY-SA 3.0",
+   "note": "Vero: chiesa finita nel 1995"
+  },
+  {
+   "text": "Le prime case di Montesacro, nel 1919, le costruirono i tranvieri di Roma.",
+   "short": "Le case dei tranvieri",
+   "chip": "Villini della città giardino",
+   "img": "immagini/quiz-montesacro-citta-giardino-villini.jpg",
+   "pos": "40% 40%",
+   "credit": "Foto Lalupa · CC BY-SA 3.0",
+   "note": "Erano i ferrovieri"
+  },
+  {
+   "text": "Alla fermata Jonio della metro B1 i binari sono a 28 metri sotto terra.",
+   "short": "Jonio, 28 metri sotto",
+   "chip": "Piazzale Jonio",
+   "img": "immagini/quiz-montesacro-piazzale-jonio.jpg",
+   "pos": "60% 50%",
+   "credit": "Foto Lalupa · CC BY-SA 3.0",
+   "note": "Vero: aperta nel 2015"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Chiesa di San Clemente (Roma)», «Storia del Municipio Roma III», «Jonio (metropolitana di Roma)»<br>Foto: Croberto68 e Lalupa (CC BY-SA 3.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose sul quartiere Montesacro. Una me la sono inventata.",
+  "b2": "Uno. In via Val Santerno, per più di trent'anni, la messa di San Clemente si è detta nella cripta.",
+  "b3": "Due. Le prime case di Montesacro, nel millenovecentodiciannove, le costruirono i tranvieri di Roma.",
+  "b4": "Tre. Alla fermata Jonio della metro, i binari sono a ventotto metri sotto terra.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: vero. La chiesa di sopra è stata consacrata solo nel millenovecentonovantacinque.",
+  "b7": "Due: falso! Erano gli impiegati delle Ferrovie dello Stato, lungo la Nomentana verso Prati Fiscali.",
+  "b8": "Tre: vero. La stazione ha aperto nel duemilaquindici.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b7",
+   "falso"
+  ],
+  "fix": [
+   "b7",
+   "erano"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b1.mp3",
+  "b2": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b2.mp3",
+  "b3": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b3.mp3",
+  "b4": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b4.mp3",
+  "b5": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b5.mp3",
+  "b6": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b6.mp3",
+  "b7": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b7.mp3",
+  "b8": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b8.mp3",
+  "b9": "/home/claude/lavoro-quiz/una-e-falsa-montesacro-4/voci/una-e-falsa-montesacro-4-b9.mp3"
+ }
+}

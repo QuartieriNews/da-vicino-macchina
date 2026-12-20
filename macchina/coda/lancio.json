@@ -1563,8 +1563,17 @@
     "giorno": "mar 5/1",
     "formato": "reel",
     "rubrica_giorno": "scorta (niente calcio)",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "una-e-falsa-montesacro-4",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Una è falsa · Montesacro 4: la messa nella cripta, le prime case, la metro a Jonio",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mer 6/1",

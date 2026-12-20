@@ -3880,8 +3880,17 @@
     "giorno": "lun 4/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "il-quizzone-garbatella-6",
+     "rubrica": "il-quizzone",
+     "rubrica_nome": "Il Quizzone",
+     "titolo": "Il Quizzone · Garbatella 6: 1920, il nome della pace sociale",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 5/1",
