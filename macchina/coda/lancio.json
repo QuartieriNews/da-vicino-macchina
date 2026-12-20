@@ -6111,8 +6111,17 @@
     "giorno": "ven 8/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "chi-era-monteverde-7",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Monteverde 7 - Via di Monte Verde",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "13:10",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"

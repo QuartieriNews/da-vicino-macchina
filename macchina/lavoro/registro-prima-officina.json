@@ -1159,6 +1159,52 @@
   ],
   "titolo": "Centocelle 7 - Via di Acqua Bullicante"
  },
+ "chi-era-centocelle-8": {
+  "account": "centocelle",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-centocelle-8/chi-era-centocelle-8.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-centocelle-8",
+  "istruzioni": [
+   {
+    "cosa": "Tor Sapienza non rientra nelle zone dichiarate per l'account Centocelle (la ricerca dei soggetti la segna nel quartiere): decide la regia",
+    "da": "revisori",
+    "tipo": "zona"
+   }
+  ],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "centocelle--chi-era--via-di-tor-sapienza",
+  "stato": "da modificare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T05:53:13+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T05:53:13+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T05:53:13+00:00"
+   },
+   {
+    "a": "da modificare",
+    "da": "da valutare",
+    "motivo": "officina 20/12 giro 7: scartato al cancello, revisori «modifica» (6,5 e 8): Tor Sapienza fuori dalle zone dichiarate per Centocelle",
+    "quando": "2026-12-20T05:54:51+00:00"
+   }
+  ],
+  "titolo": "Centocelle 8 - Via di Tor Sapienza"
+ },
  "chi-era-cinecitta-1": {
   "account": "cinecitta",
   "file": {
@@ -3190,6 +3236,40 @@
    "contenuto": 5.0,
    "reel": 8.0
   }
+ },
+ "chi-era-monteverde-7": {
+  "account": "monteverde",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-monteverde-7/chi-era-monteverde-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-monteverde-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "monteverde--chi-era--via-di-monte-verde",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T06:50:37+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T06:50:37+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T06:50:37+00:00"
+   }
+  ],
+  "titolo": "Monteverde 7 - Via di Monte Verde"
  },
  "chi-era-ostia-1": {
   "account": "ostia",
@@ -21941,7 +22021,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Centocelle: nel 1944 il comando partigiano in un'osteria di piazza dei Mirti (bugia: nel Forte Prenestino), Sant'Ireneo in via dei Castani titolo cardinalizio dal 2015, Paolo VI nella Via Crucis della Sacra Famiglia di Nazareth (piazzale delle Gardenie, 1972)",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -21959,6 +22039,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-20T04:30:06+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T04:31:30+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T04:31:30+00:00"
    }
   ],
   "titolo": "Una è falsa · Centocelle 6: i partigiani del 1944, Sant'Ireneo, la Via Crucis della Sacra Famiglia"

@@ -570,5 +570,21 @@
   "giudizio_contenuto": "Medio",
   "giudizio_reel": "Molto interessante",
   "video": "lavoro/giro16/chi-era-centocelle-8.mp4"
+ },
+ "chi-era-monteverde-7": {
+  "contenuto": 8.0,
+  "reel": 7.0,
+  "esito": "coda",
+  "motivi": [],
+  "nome": "regola non necessaria per questo account",
+  "fatti_dubbi": [],
+  "modifiche": [
+   "Correggere la domanda finale per evitare la doppia negazione e renderla più naturale (es. 'E tu, sapevi che sotto i palazzi di via di Monteverde c'era un'antica catacomba?')",
+   "a 30 s sostituire l'immagine del tufo con una diversa rappresentazione di cava sotterranea o documento per evitare la ripetizione",
+   "a 36 s sostituire lo schizzo dell'ingresso con un'altra incisione o pianta per non riusare la stessa immagine di 11 s"
+  ],
+  "giudizio_contenuto": "Molto interessante",
+  "giudizio_reel": "Interessante",
+  "video": "lavoro/giro16/chi-era-monteverde-7.mp4"
  }
 }

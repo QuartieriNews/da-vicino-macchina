@@ -1,0 +1,203 @@
+{
+ "slug": "monteverde_7",
+ "account": "Monteverde",
+ "color": "#2F6B45",
+ "mun": "XII",
+ "street": {
+  "kind": "Via",
+  "name": "di Monte Verde"
+ },
+ "narration": "Nel quartiere Monteverde c'è una via che porta il nome del colle stesso. È via di Monte Verde. Ma che cosa nascondeva questo colle? Qui, un tempo, si cavava il tufo. E proprio le cave custodivano un segreto. Il 14 dicembre 1602 Antonio Bosio, l'esploratore delle catacombe, scese sotto questa collina: c'era un cimitero ebraico. Quasi tre secoli dopo, nell'ottobre 1904, in una cava sulla via di Monteverde crollò un pilastro e venne giù un pezzo di collina: riapparvero gallerie e tombe. Durò poco. Frane, cave e la dinamite del 1919 la cancellarono, e sopra sorsero i palazzi. Restano circa duecento iscrizioni del terzo e quarto secolo: oggi sono ai Musei Vaticani. E tu, lo sapevi che sotto Monteverde c'era una catacomba ebraica?",
+ "music": "/home/claude/davicino/music/antica_4.mp3",
+ "fonti": "Le cave di tufo del colle: Wikipedia, «Monteverde (colle di Roma)» e «Gianicolense». Catacomba ebraica: visita di Antonio Bosio il 14 dicembre 1602, ritrovamento dell'ottobre 1904 in una cava sulla via di Monteverde per il crollo di un pilastro, distruzione tra frane, cave e dinamite (1919), circa duecento iscrizioni del III-IV secolo ai Musei Vaticani: J. Dello Russo, «The Monteverde Jewish Catacombs on the via Portuense» (Roma Subterranea Judaica); Musei Vaticani, Lapidario Ebraico; schede Commons delle iscrizioni (Fabrizio Garrisi). Scheda «Soggetti da vicino» monteverde--chi-era--via-di-monte-verde (verifica: confermato).",
+ "question_cue": "@Ma che cosa",
+ "subs_from": "@È via di Monte",
+ "opening": {
+  "file": "File:P14- Iscrizione di Salutia, dalla catacomba di Monteverde, III-IV sec. -FG.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.4,
+  "zone": "Monteverde",
+  "text": [
+   "Un segreto",
+   "sotto la collina"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@c'è una via",
+   "file": "File:Q12 v Carini palazzo ACEA P1000403.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Monteverde, oggi",
+    "cue": "@porta il nome"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È via di Monte",
+   "file": "/home/claude/davicino/data/maps/monteverde_7.png",
+   "zone": "Monteverde · Municipio XII",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@Qui, un tempo",
+   "file": "File:Tufo Giallo aus Viterbo.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il tufo delle cave",
+    "cue": "@si cavava"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@E proprio le cave",
+   "file": "File:Catacombe dei Santi Marcellino e Pietro. Graven, GD009629.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "type": "date",
+   "cue": "@Il 14 dicembre",
+   "big": "1602",
+   "small": [
+    "Antonio Bosio",
+    "scende sottoterra"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@Antonio Bosio",
+   "file": "File:Engraving of Junius Bassus Sarcophagus.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Da «Roma sotterranea», il libro di Bosio",
+    "cue": "@l'esploratore delle"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@c'era un cimitero",
+   "file": "File:Jewish catacombs - 2769706136.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Una catacomba ebraica sull'Appia",
+    "cue": "@cimitero ebraico"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@nell'ottobre 1904",
+   "big": "1904",
+   "small": [
+    "crolla un pilastro",
+    "riappaiono le tombe"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@in una cava",
+   "file": "File:Tufo Giallo aus Viterbo.jpg",
+   "zoom": [
+    1.1,
+    1.0
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@riapparvero gallerie",
+   "file": "File:Catacombe dei Santi Marcellino e Pietro. Graven, GD009629.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Gallerie e tombe, come queste",
+    "cue": "@gallerie e tombe"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Frane, cave",
+   "big": "1919",
+   "small": [
+    "la dinamite",
+    "e poi i palazzi"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@1919 la cancellarono",
+   "file": "File:Q12 - c ne Gianicolense a Ponte Bianco P1000404.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Monteverde, i palazzi di oggi",
+    "cue": "@i palazzi"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Restano circa",
+   "file": "File:P14- Iscrizione di Salutia, dalla catacomba di Monteverde, III-IV sec. -FG.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Salutia: il candelabro e il rotolo della Legge",
+    "cue": "@duecento iscrizioni"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@oggi sono ai",
+   "file": "File:Lapidario Ebraico -FG1.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Musei Vaticani, Lapidario ebraico",
+    "cue": "@Musei Vaticani"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo sapevi",
+  "question": [
+   "Sapevi che sotto Monteverde",
+   "c'era una catacomba ebraica?"
+  ],
+  "q_cue": "@E tu, lo sapevi",
+  "file": "/home/claude/davicino/data/maps/monteverde_7.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

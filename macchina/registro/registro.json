@@ -3237,6 +3237,52 @@
    "reel": 8.0
   }
  },
+ "chi-era-monteverde-7": {
+  "account": "monteverde",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-monteverde-7/chi-era-monteverde-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-monteverde-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "monteverde--chi-era--via-di-monte-verde",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T06:50:37+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T06:50:37+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T06:50:37+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T06:52:48+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T06:52:48+00:00"
+   }
+  ],
+  "titolo": "Monteverde 7 - Via di Monte Verde"
+ },
  "chi-era-ostia-1": {
   "account": "ostia",
   "confermato_il": "2026-12-13",
