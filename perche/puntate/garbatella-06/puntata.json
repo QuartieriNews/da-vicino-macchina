@@ -1,0 +1,345 @@
+{
+  "numero": 6,
+  "seguito": "in cortile",
+  "quartiere": "Garbatella",
+  "titolo": "Perché alla Garbatella i panni si lavavano e si stendevano tutti insieme, in cortile?",
+  "durata": 74.1,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Garbatella, lotto, lavatoi, stenditoi, San Paolo, Istituto Case Popolari, città giardino, ballatoi."
+  },
+  "ancore": {
+    "hook": 0,
+    "panni1": "panni",
+    "insieme1": "insieme",
+    "cortile1": "cortile",
+    "siamo": "siamo",
+    "lotto": "lotto",
+    "case1": "case",
+    "giardino1": "giardino",
+    "scale1": "scale",
+    "lavatoi1": "lavatoi",
+    "fili": "fili",
+    "tutti2": {
+      "parola": "tutti",
+      "dopo": "fili"
+    },
+    "torniamo": "torniamo",
+    "y1920": "1920",
+    "paolo": "paolo",
+    "istituto": "l'istituto",
+    "famiglie": "famiglie",
+    "inghilterra": "dall'inghilterra",
+    "giardino2": {
+      "parola": "giardino",
+      "dopo": "inghilterra"
+    },
+    "luce": "luce",
+    "spazio1": "spazio",
+    "verde": "verde",
+    "lotti": "lotti",
+    "cortile2": {
+      "parola": "cortile",
+      "dopo": "lotti"
+    },
+    "orti": "orti",
+    "lavatoi2": {
+      "parola": "lavatoi",
+      "dopo": "orti"
+    },
+    "stenditoi": "stenditoi",
+    "paesino": "paesino",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "paesino"
+    },
+    "cortili": "cortili",
+    "avanzato": "avanzato",
+    "erano2": {
+      "parola": "erano",
+      "dopo": "avanzato"
+    },
+    "cuore": "cuore",
+    "scale2": {
+      "parola": "scale",
+      "dopo": "cuore"
+    },
+    "ballatoi": "ballatoi",
+    "incontrare": "incontrare",
+    "fino": "fino",
+    "cancelli": "cancelli",
+    "balconi": "balconi",
+    "bambini": "bambini",
+    "risp": {
+      "parola": "perché",
+      "dopo": "bambini"
+    },
+    "paese": "paese",
+    "bucato": "bucato",
+    "compagnia": "compagnia",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "compagnia"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "panni1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "cortile1",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "lotto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "case1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "giardino1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "lavatoi1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tutti2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y1920",
+      "sposta": -0.05,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "istituto",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "inghilterra",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "inghilterra",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "luce",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "spazio1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "verde",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "lotti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "orti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "lavatoi2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "stenditoi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-940",
+      "su": "cuore",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "scale2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "ballatoi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "incontrare",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "cancelli",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "bambini",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "paese",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "bucato",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "compagnia",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "italia.it, quartiere Garbatella: lotti con case al massimo di tre piani, giardini, cortili, lavatoi e stenditoi «come in un paesino» — https://www.italia.it/it/lazio/roma/quartiere-garbatella",
+    "Turismo Roma, passeggiare nelle città giardino: il modello inglese per le classi operaie, cortili e piccoli orti — https://turismoroma.it/it/roma-passeggiare-nelle-citta-giardino",
+    "arte.it, Garbatella: dal 1920, Istituto Case Popolari, sulle colline davanti a San Paolo — https://www.arte.it/luogo/garbatella-535",
+    "SiViaggia, itinerario alla Garbatella: ballatoi e cortili per la vita comunitaria — https://siviaggia.it/idee-di-viaggio/garbatella-roma-itinerario/552463/amp/",
+    "Travel The Wom, Garbatella: cancelli aperti, panni stesi, bambini in cortile — https://travel.thewom.it/italia/lazio/roma/garbatella-cosa-vedere.html"
+  ]
+}

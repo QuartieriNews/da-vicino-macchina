@@ -355,7 +355,7 @@ Regole: `claude/rubrica-perche-formato.md`. Voci per pagina come nei primi giri:
 > Il quartiere cresce a lotti: gruppi di case intorno a un cortile comune, con orti, lavatoi e stenditoi, proprio come in un paesino.
 > C'è un dettaglio che conoscono in pochi. I cortili non erano uno spazio avanzato: erano il cuore del progetto. Scale, ballatoi e lavatoi in comune servivano a far incontrare la gente.
 > Fino a oggi: i cancelli spesso aperti, i panni stesi sui balconi, i bambini che giocano in cortile.
-> Perché tutti insieme, allora? Perché la Garbatella è stata pensata come un paese dentro la città. E qui anche il bucato si faceva in compagnia.
+> Perché tutti insieme, allora? La Garbatella è stata pensata come un paese dentro la città. E qui anche il bucato si faceva in compagnia.
 > Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 > Garbatella… da vicino.
 
