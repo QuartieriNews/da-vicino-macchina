@@ -469,6 +469,25 @@ E allora, perché quei marmi antichi? Il Comune li aveva in magazzino, e li ha r
 Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 Montesacro… da vicino.
 
+## R3 · Prati · PERCHÉ un regalo?
+
+- Puntata: prati-07, voce Vindemiatrix, nel pacco il 4/1 alle 12:30 (secondo post del giorno).
+- Domanda: «Perché a Prati c'è una chiesa regalata al Papa da mezzo mondo?» (San Gioacchino, via Pompeo Magno)
+- Fatti: chiesa voluta per il giubileo sacerdotale di Leone XIII (Gioacchino Pecci), dedicata a san Gioacchino in ricordo del suo nome di battesimo; lavori dal 1891, aperta nel 1898, finita tra il 1898 e il 1911 (Turismo Roma; CNA); appello ai cattolici del mondo del sacerdote francese Antonio Brugidou, 27 nazioni rispondono, 14 hanno una cappella con il loro nome; «chiesa pontificia» perché proprietà del Papa, che «quel regalo dovette in gran parte pagarselo» (Touring Club); due colonne alla porta donate dallo zar di Russia; cupola di alluminio traforata con stelle di cristallo che fanno entrare la luce; parrocchia dal 1905 (Turismo Roma).
+- Al giro (20/12): niente metro C, Rai, mercato dell'Unità, Palazzaccio (Chi era? 29/12), Tevere e ponti (28/12, 3/1), Castel Sant'Angelo (25/12, 31/12, 6/1). Attenzione: il 4/1 su Prati esce anche Il Quizzone del Sacro Cuore del Suffragio (un'altra chiesa) e il 20/12 è uscito Dipinto qui di San Gioacchino: stesso luogo a 15 giorni, regola dei 10 giorni rispettata; angolo diverso (la storia del dono, non il quadro). Prati era la pagina più piena: altre storie libere non c'erano.
+- Fonti: https://turismoroma.it/it/node/734 · https://turismoroma.it/it/luoghi/chiesa-di-san-gioacchino-prati · https://www.touringclub.it/eventi/roma-san-gioacchino-in-prati · https://www.ewtnnews.com/world/europe/this-roman-church-was-a-gift-from-catholics-around-the-world-to-leo-xiii
+
+Copione:
+
+Perché a Prati c'è una chiesa regalata al Papa da mezzo mondo?
+Siamo a Prati, in via Pompeo Magno, davanti alla chiesa di San Gioacchino. Da fuori sembra una chiesa come tante. Dentro ci sono quattordici cappelle, e ognuna porta il nome di una nazione.
+Torniamo alla fine dell'Ottocento. Papa Leone XIII, al secolo Gioacchino Pecci, festeggia i cinquant'anni da sacerdote. Un sacerdote francese lancia un appello ai cattolici di tutto il mondo: costruiamo una chiesa dedicata al suo santo. Rispondono ventisette nazioni, e i lavori cominciano nel 1891.
+C'è un dettaglio che conoscono in pochi. Le due colonne accanto alla porta le ha donate lo zar di Russia. E la cupola è di alluminio, traforata da stelle di cristallo: quando entra la luce, sembra un cielo.
+Fino a oggi: è parrocchia dal 1905, e la chiamano chiesa pontificia, perché appartiene al Papa.
+E allora, perché un regalo? Era il dono dei cattolici del mondo per il giubileo di Leone XIII. Anche se, a quanto si racconta, buona parte del conto la pagò il Papa.
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+Prati… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.

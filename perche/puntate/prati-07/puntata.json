@@ -1,0 +1,285 @@
+{
+  "numero": 7,
+  "seguito": "un regalo",
+  "quartiere": "Prati",
+  "titolo": "Perché a Prati c'è una chiesa regalata al Papa da mezzo mondo?",
+  "durata": 75.7,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Prati, via Pompeo Magno, San Gioacchino, Leone XIII, Gioacchino Pecci, zar di Russia, chiesa pontificia, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "regalata": "regalata",
+    "mezzo": "mezzo",
+    "siamo": "siamo",
+    "pompeo": "pompeo",
+    "gioacchino1": {
+      "parola": "gioacchino",
+      "dopo": "siamo"
+    },
+    "come": "come",
+    "quattordici": "quattordici",
+    "nazione": "nazione",
+    "torniamo": "torniamo",
+    "papa2": {
+      "parola": "papa",
+      "dopo": "torniamo"
+    },
+    "leone": "leone",
+    "pecci": "pecci",
+    "cinquanta": "cinquant'anni",
+    "francese": "francese",
+    "appello": "appello",
+    "mondo2": {
+      "parola": "mondo",
+      "dopo": "appello"
+    },
+    "costruiamo": "costruiamo",
+    "rispondono": "rispondono",
+    "lavori": "lavori",
+    "y1891": "1891",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "y1891"
+    },
+    "colonne": "colonne",
+    "zar": "zar",
+    "cupola": "cupola",
+    "alluminio": "alluminio",
+    "stelle": "stelle",
+    "luce": "luce",
+    "cielo": "cielo",
+    "fino": "fino",
+    "y1905": "1905",
+    "pontificia": "pontificia",
+    "appartiene": "appartiene",
+    "risp": {
+      "parola": "e",
+      "dopo": "appartiene"
+    },
+    "dono": "dono",
+    "anche": "anche",
+    "conto": "conto",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "conto"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "regalata",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "mezzo",
+      "sposta": -0.4,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "pompeo",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "gioacchino1",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "quattordici",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "nazione",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "leone",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "cinquanta",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "appello",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "rispondono",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "y1891",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "zar",
+      "sposta": -0.4,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "cupola",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "alluminio",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "stelle",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "cielo",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "y1905",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "pontificia",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "dono",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-940",
+      "su": "conto",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Turismo Roma, «Chiesa di San Gioacchino in Prati»: voluta da Leone XIII per il suo giubileo sacerdotale, lavori dal 1891, finiti tra il 1898 e il 1911; architetto Raffaele Ingami; porta centrale con due colonne donate dallo zar di Russia; cupola di alluminio traforata con stelle di cristallo che fanno entrare la luce; 14 cappelle dedicate alle nazioni cattoliche che contribuirono; parrocchia dal 1905 — https://turismoroma.it/it/node/734 · https://turismoroma.it/it/luoghi/chiesa-di-san-gioacchino-prati",
+    "Touring Club Italiano, «Roma, San Gioacchino in Prati»: chiesa pontificia, proprietà del Papa; appello di Brugidou ai cattolici del mondo; 27 nazioni risposero, 14 adornarono una cappella; il Papa «quel regalo dovette in gran parte pagarselo» — https://www.touringclub.it/eventi/roma-san-gioacchino-in-prati",
+    "EWTN News / CNA, «This Roman church was a gift from Catholics around the world to Leo XIII»: dono per i 50 anni di sacerdozio, chiesa dedicata il 20 agosto 1898 — https://www.ewtnnews.com/world/europe/this-roman-church-was-a-gift-from-catholics-around-the-world-to-leo-xiii"
+  ]
+}
