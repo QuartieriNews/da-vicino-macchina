@@ -3905,8 +3905,17 @@
     "giorno": "mar 5/1",
     "formato": "reel",
     "rubrica_giorno": "scorta (niente calcio)",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "una-e-falsa-garbatella-5",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Una è falsa · Garbatella 5: il lotto 24, la metro spostata, il palazzo di Fantozzi",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "mer 6/1",

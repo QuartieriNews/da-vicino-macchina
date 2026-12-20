@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-garbatella-5",
+ "pagina": "Garbatella",
+ "q": "Garbatella",
+ "color": "#B04E37",
+ "h1": "Tre cose sul quartiere Garbatella.",
+ "h2": "Una me la sono inventata.",
+ "lie": 0,
+ "cards": [
+  {
+   "text": "Le tredici casette modello del lotto ventiquattro le ha disegnate tutte lo stesso architetto.",
+   "short": "Lotto 24, un solo architetto",
+   "chip": "Villini della Garbatella",
+   "img": "immagini/scritto-qui-garbatella-villini-dal-ponte.jpg",
+   "pos": "40% 50%",
+   "credit": "Foto Camelia.boban · CC BY-SA 4.0",
+   "note": "Architetti diversi, in gara"
+  },
+  {
+   "text": "La fermata Garbatella della metro, nel 1990, si è spostata di duecento metri.",
+   "short": "La metro spostata",
+   "chip": "Metro B, fermata Garbatella",
+   "img": "immagini/quiz-garbatella-metro-b-ingresso.jpg",
+   "pos": "45% 50%",
+   "credit": "Foto Blackcat · CC BY-SA 4.0",
+   "note": "Vero: prima era del 1955"
+  },
+  {
+   "text": "Il palazzo della Regione Lazio, lungo la Colombo, ha fatto da set ad alcuni film di Fantozzi.",
+   "short": "Il palazzo di Fantozzi",
+   "chip": "Palazzo della Regione Lazio",
+   "img": "immagini/quiz-garbatella-palazzo-regione-lazio.jpg",
+   "pos": "55% 50%",
+   "credit": "Foto CAPTAIN RAJU · CC BY-SA 4.0",
+   "note": "Vero: il palazzo di Fantozzi"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «Garbatella», «Garbatella (metropolitana di Roma)»<br>Foto: Camelia.boban, Blackcat, CAPTAIN RAJU (CC BY-SA 4.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose sul quartiere Garbatella. Una me la sono inventata.",
+  "b2": "Uno. Le tredici casette modello del lotto numero ventiquattro le ha disegnate tutte lo stesso architetto.",
+  "b3": "Due. La fermata Garbatella della metro, nel millenovecentonovanta, si è spostata di duecento metri.",
+  "b4": "Tre. Il palazzo della Regione Lazio, lungo la Colombo, ha fatto da set ad alcuni film di Fantozzi.",
+  "b5": "Quale è falsa? Quattro secondi.",
+  "b6": "Uno: falso! Erano architetti diversi, in gara nel millenovecentoventinove: i nomi sono incisi agli ingressi.",
+  "b7": "Due: vero. La vecchia stazione, del millenovecentocinquantacinque, si prendeva da piazza Vallauri.",
+  "b8": "Tre: vero. C'è chi lo chiama ancora il palazzo di Fantozzi.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b6",
+   "falso"
+  ],
+  "fix": [
+   "b6",
+   "erano"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b1.mp3",
+  "b2": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b2.mp3",
+  "b3": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b3.mp3",
+  "b4": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b4.mp3",
+  "b5": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b5.mp3",
+  "b6": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b6.mp3",
+  "b7": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b7.mp3",
+  "b8": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b8.mp3",
+  "b9": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-5/voci/una-e-falsa-garbatella-5-b9.mp3"
+ }
+}

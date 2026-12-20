@@ -21929,6 +21929,40 @@
   ],
   "titolo": "Una è falsa · Centocelle 5: la visita di Elisabetta, il tram 19, il capolinea della metro C"
  },
+ "una-e-falsa-garbatella-5": {
+  "account": "garbatella",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-garbatella-5/una-e-falsa-garbatella-5.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-garbatella-5",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Lotto 24 (casette modello del 1929, architetti diversi in gara; bugia: un solo architetto), fermata Garbatella della metro B spostata di circa 200 metri nel 1990 (la prima del 1955 da piazza Vallauri), palazzo della Regione Lazio set di film di Fantozzi",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T01:31:54+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T01:31:54+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T01:31:54+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Garbatella 5: il lotto 24, la metro spostata, il palazzo di Fantozzi"
+ },
  "una-e-falsa-montesacro-4": {
   "account": "montesacro",
   "file": {
@@ -21941,7 +21975,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "San Clemente in via Val Santerno: messa nella cripta (1959) fino alla chiesa consacrata nel 1995; prime case di Montesacro nel 1919 (bugia: i tranvieri; erano gli impiegati delle Ferrovie dello Stato, lungo la Nomentana verso Prati Fiscali); stazione Jonio della B1 a 28 metri di profondità (aperta nel 2015)",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -21959,6 +21993,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-20T00:29:18+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T00:30:40+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T00:30:40+00:00"
    }
   ],
   "titolo": "Una è falsa · Montesacro 4: la messa nella cripta, le prime case, la metro a Jonio"
