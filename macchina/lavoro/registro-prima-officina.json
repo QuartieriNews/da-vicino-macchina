@@ -11012,6 +11012,40 @@
   ],
   "titolo": "Il Quizzone · Monteverde 6: 1909, la circonvallazione Gianicolense"
  },
+ "il-quizzone-monteverde-7": {
+  "account": "monteverde",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-monteverde-7/il-quizzone-monteverde-7.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-monteverde-7",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Il tram 8 del Casaletto (1998) sostituisce la storica linea 13 di piazza San Giovanni di Dio; raddoppio: l'anno dell'arrivo a piazza Venezia (2013)",
+  "stato": "da valutare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T13:34:31+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T13:34:31+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T13:34:31+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Monteverde 7: 1998, il nuovo tram 8 prende il posto del 13"
+ },
  "il-quizzone-ostia-5": {
   "account": "ostia",
   "confermato_il": "2026-12-20T09:35:14.508Z",
@@ -22428,7 +22462,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Tre cose su Montesacro: il poeta Giovanni Giudici alla sede del liceo Giulio Cesare (1939), il regista Antonio Margheriti nato a Montesacro e firmato Anthony M. Dawson, la targa di Rino Gaetano in via Nomentana Nuova (falso: era nato a Crotone, qui visse dal 1970)",
-  "stato": "da valutare",
+  "stato": "da confermare",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22446,6 +22480,18 @@
     "da": "in produzione",
     "motivo": "officina: montaggio pronto",
     "quando": "2026-12-20T11:44:54+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T11:46:19+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T11:46:19+00:00"
    }
   ],
   "titolo": "Una è falsa · Montesacro 5: Giudici al Giulio Cesare, Margheriti alias Dawson, la targa di Rino Gaetano"

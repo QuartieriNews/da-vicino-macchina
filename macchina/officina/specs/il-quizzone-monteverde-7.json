@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-monteverde-7",
+ "pagina": "Monteverde",
+ "q": "Monteverde",
+ "apertura_sopra": "Siamo a",
+ "year": 1998,
+ "color": "#2F6B45",
+ "puntata": "Puntata 7 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-monteverde-tram-8-casaletto-1998.jpg",
+  "credit": "Foto Indeciso42 · CC BY 4.0",
+  "pos": "50% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Strade",
+  "Ville",
+  "Tram",
+  "Chiese",
+  "Cinema",
+  "Piazze",
+  "Parole",
+  "Scuole"
+ ],
+ "theme": 2,
+ "label": "1998 · Il nuovo tram 8",
+ "question": "Prende il posto di una linea storica. Quale?",
+ "options": [
+  "Il 13",
+  "Il 28",
+  "Il 19"
+ ],
+ "correct": 0,
+ "reveal": {
+  "img": "immagini/quiz-monteverde-tram-13-san-giovanni-di-dio.jpg",
+  "credit": "Foto Kurt Rasmussen · con attribuzione",
+  "pos": "35% 50%"
+ },
+ "reveal_cap": "<em>Il 13</em> a piazza San Giovanni di Dio, 1989",
+ "chip": "Il 28 di Monteverde Vecchio: autobus dal 1960",
+ "rad_q": "Quando arriva a piazza Venezia?",
+ "rad_hint": "20<span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/quiz-monteverde-tram-8-piazza-venezia.jpg",
+  "credit": "Foto Fallaner · CC BY-SA 4.0",
+  "pos": "62% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Rete tranviaria di Roma» e «Monteverde (Roma)»<br>Foto: Indeciso42 (CC BY 4.0), Kurt Rasmussen (con attribuzione), Fallaner (CC BY-SA 4.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Monteverde, millenovecentonovantotto. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Monteverde!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: tram!",
+  "a5": "Il ventitré marzo parte il nuovo tram otto, dal Casaletto. Prende il posto di una linea storica, che aveva il capolinea a piazza San Giovanni di Dio. Quale? Forse il tredici? Forse il ventotto? Forse il diciannove? Cinque secondi!",
+  "a6": "Il tredici! Univa Monteverde a Largo Preneste, dall'altra parte di Roma. E il ventotto? Era il tram di Monteverde Vecchio, diventato autobus nel millenovecentosessanta.",
+  "a7": "Raddoppi? Oggi l'otto parte da piazza Venezia. Ma in che anno ci è arrivato? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1998"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "univa"
+  ],
+  "chip": [
+   "a6",
+   "era"
+  ],
+  "rad_q": [
+   "a7",
+   "ma"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-monteverde-7/voci/il-quizzone-monteverde-7-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-monteverde-7/voci/il-quizzone-monteverde-7-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-monteverde-7/voci/il-quizzone-monteverde-7-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-monteverde-7/voci/il-quizzone-monteverde-7-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-monteverde-7/voci/il-quizzone-monteverde-7-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-monteverde-7/voci/il-quizzone-monteverde-7-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-monteverde-7/voci/il-quizzone-monteverde-7-a7.mp3"
+ }
+}
