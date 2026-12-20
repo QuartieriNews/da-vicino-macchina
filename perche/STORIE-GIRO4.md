@@ -506,6 +506,26 @@ E allora, perché un terminal? Era la porta di Roma per chi arrivava in aereo ai
 Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 Garbatella… da vicino.
 
+## 21 · Prati · PERCHÉ tre volte?
+
+- Puntata: prati-08, voce Vindemiatrix, nel pacco il 9/1 alle 18:30 (giorno libero, 10 giorni dopo il tram 19 del 30/12).
+- Domanda: «Perché la metro C che arriverà a Prati passerà tre volte sotto il Tevere?» (candidate Prati 6)
+- Fatti: cantiere della stazione Ottaviano in via Barletta, tra viale delle Milizie e viale Giulio Cesare, con interscambio con la linea A; cantieri della tratta T2 (Chiesa Nuova, Piazza Pia/Castel Sant'Angelo, Ottaviano, Mazzini) partiti il 25/2/2026 (AGI 18/2/2026; Roma Mobilità 25/2/2026; Wanted in Rome); cantieri di Auditorium e Farnesina dal 23/7/2026 (Webuild, ferrovie.it). Tre attraversamenti del Tevere: Piazza Pia/Castel Sant'Angelo-Chiesa Nuova (scavo «poco più di 20 metri» sotto il letto del fiume, Webuild), Mazzini-Auditorium, Auditorium-Farnesina tra Ponte Milvio e Ponte Duca d'Aosta (Affaritaliani, ferrovie.it, Webuild). Auditorium nel Flaminio, Farnesina capolinea vicino al Foro Italico (Webuild). Fine prevista nel 2037, il sindaco conta di arrivare nel 2036 (AGI 18/2/2026; Wanted in Rome): detta come previsione.
+- Risposta: le fermate stanno a turno sulle due rive (centro storico; Borgo e Prati; Flaminio; Foro Italico), quindi la linea passa il fiume avanti e indietro. Controllato sulla geografia: Chiesa Nuova e Auditorium sulla riva sinistra, piazza Pia, Ottaviano, Mazzini e Farnesina sulla destra.
+- Al giro (20/12, 22:05): il tram 19 (30/12) parla del cantiere di Ottaviano come causa: qui l'angolo è il fiume, a 10 giorni. La Una è falsa Prati del 11/1 cita la stazione Ottaviano della linea A (fonte e foto): fatto diverso. Tevere e muraglioni il 28/12: tema diverso (le piene), a 12 giorni.
+- Fonti: https://www.agi.it/cronaca/video/2026-02-18/metro-c-roma-lavori-gualtieri-35677910/ · https://romamobilita.it/wp-content/uploads/2026/02/tm_25022026.pdf · https://www.wantedinrome.com/news/rome-starts-work-on-four-new-metro-c-subway-stations.html · https://www.webuildgroup.com/en/media/press-notes/rome-metro-c-work-begins-auditorium-farnesina-stations/ · https://www.ferrovie.it/portale/articoli/18146/pdf · https://www.affaritaliani.it/roma/la-metro-c-punta-verso-nord-al-via-i-cantieri-per-auditorium-e-farnesina.html
+
+Copione:
+
+Perché la metro C che arriverà a Prati passerà tre volte sotto il Tevere?
+Siamo in via Barletta, a Prati. Da febbraio qui c'è un cantiere: sarà la stazione Ottaviano della metro C, con il cambio per la linea A.
+Il nuovo tratto partirà da piazza Venezia. Prima Chiesa Nuova, nel centro storico. Poi la metro passa sotto il fiume, poco più di venti metri sotto il fondo, e arriva a piazza Pia, accanto a Castel Sant'Angelo. Poi Ottaviano e Mazzini.
+C'è un dettaglio che conoscono in pochi. Dopo Mazzini la metro torna sull'altra riva, all'Auditorium, nel quartiere Flaminio. E poi passa il fiume una terza volta, tra Ponte Milvio e Ponte Duca d'Aosta, fino alla Farnesina, vicino al Foro Italico.
+La fine dei lavori è prevista per il 2037; il sindaco conta di finire nel 2036.
+E allora, perché tre volte? Perché le fermate stanno un po' su una riva e un po' sull'altra: per toccarle tutte, la metro deve passare il Tevere avanti e indietro.
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+Prati… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.

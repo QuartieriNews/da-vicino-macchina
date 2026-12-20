@@ -1,0 +1,387 @@
+{
+  "numero": 8,
+  "seguito": "tre volte",
+  "quartiere": "Prati",
+  "titolo": "Perché la metro C che arriverà a Prati passerà tre volte sotto il Tevere?",
+  "durata": 63.5,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Prati, metro C, Tevere, via Barletta, stazione Ottaviano, linea A, piazza Venezia, Chiesa Nuova, piazza Pia, Castel Sant'Angelo, Mazzini, Auditorium, Flaminio, Ponte Milvio, Ponte Duca d'Aosta, Farnesina, Foro Italico, 2037, 2036, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "metro1": "metro",
+    "tre1": "tre",
+    "tevere1": "tevere",
+    "siamo": "siamo",
+    "barletta": "barletta",
+    "febbraio": "febbraio",
+    "cantiere": "cantiere",
+    "stazione": "stazione",
+    "ottaviano1": "ottaviano",
+    "metroc2": {
+      "parola": "metro",
+      "dopo": "ottaviano1"
+    },
+    "cambio": "cambio",
+    "lineaA": {
+      "parola": "linea",
+      "dopo": "cambio"
+    },
+    "nuovo": "nuovo",
+    "venezia": "venezia",
+    "chiesa": "chiesa",
+    "storico": "storico",
+    "poi1": {
+      "parola": "poi",
+      "dopo": "storico"
+    },
+    "fiume1": "fiume",
+    "venti": "venti",
+    "fondo": "fondo",
+    "pia": "pia",
+    "castel": "castel",
+    "ottaviano2": {
+      "parola": "ottaviano",
+      "dopo": "castel"
+    },
+    "mazzini1": {
+      "parola": "mazzini",
+      "dopo": "ottaviano2"
+    },
+    "dett": {
+      "parola": "c'è",
+      "dopo": "mazzini1"
+    },
+    "mazzini2": {
+      "parola": "mazzini",
+      "dopo": "dett"
+    },
+    "torna": "torna",
+    "riva1": {
+      "parola": "riva",
+      "dopo": "torna"
+    },
+    "auditorium": "all'auditorium",
+    "flaminio": "flaminio",
+    "poi3": {
+      "parola": "poi",
+      "dopo": "flaminio"
+    },
+    "terza": "terza",
+    "milvio": "milvio",
+    "aosta": "d'aosta",
+    "farnesina": "farnesina",
+    "foro": "foro",
+    "fine": "fine",
+    "y2037": "2037",
+    "sindaco": "sindaco",
+    "y2036": "2036",
+    "risp": {
+      "parola": "e",
+      "dopo": "y2036"
+    },
+    "fermate": "fermate",
+    "riva2": {
+      "parola": "riva",
+      "dopo": "fermate"
+    },
+    "tutte": "tutte",
+    "avanti": "avanti",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "avanti"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "nuovo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "fine"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "tre1",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "tevere1",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "barletta",
+      "sposta": -0.3,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "febbraio",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-700",
+      "su": "cantiere",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "ottaviano1",
+      "sposta": -0.25,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "metroc2",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "lineaA",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "nuovo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "venezia",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "chiesa",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fiume1",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "fiume1",
+      "sposta": -0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "venti",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "venti",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "pia",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "castel",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "ottaviano2",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "mazzini1",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "torna",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "riva1",
+      "sposta": -0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "auditorium",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "flaminio",
+      "sposta": -0.4,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "poi3",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "terza",
+      "sposta": 0.25,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "milvio",
+      "sposta": -0.5,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "farnesina",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "fine",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y2037",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-760",
+      "su": "sindaco",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "y2036",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "riva2",
+      "sposta": -0.45,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "tutte",
+      "sposta": -0.45,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "avanti",
+      "sposta": -0.4,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "AGI, 18/2/2026, «Metro C Roma, lavori al via»: tratta T2 con quattro nuove stazioni tra Chiesa Nuova e piazza Mazzini, lavori dal 25 febbraio; scadenza formale 2037, Gualtieri: «contiamo di arrivare al traguardo nel 2036» — https://www.agi.it/cronaca/video/2026-02-18/metro-c-roma-lavori-gualtieri-35677910/",
+    "Roma Mobilità, notiziario del 25/2/2026: «Metro C, oggi l'avvio dei lavori»; per la stazione Ottaviano occupazione in via Barletta — https://romamobilita.it/wp-content/uploads/2026/02/tm_25022026.pdf",
+    "Wanted in Rome, «Rome starts work on four new Metro C subway stations»: Ottaviano in via Barletta tra viale delle Milizie e viale Giulio Cesare, interscambio con la linea A; tutte le nuove stazioni fino a Farnesina previste per il 2037 — https://www.wantedinrome.com/news/rome-starts-work-on-four-new-metro-c-subway-stations.html",
+    "Webuild, comunicato del 23/7/2026: avvio dei lavori di Auditorium e Farnesina; tre passaggi sotto il Tevere (Farnesina-Auditorium, Auditorium-Mazzini, Piazza Pia/Castel Sant'Angelo-Chiesa Nuova), il terzo con scavo a poco più di 20 metri sotto il letto del fiume; Auditorium nel Flaminio, Farnesina capolinea vicino al Foro Italico — https://www.webuildgroup.com/en/media/press-notes/rome-metro-c-work-begins-auditorium-farnesina-stations/",
+    "ferrovie.it, 23/7/2026, «Metro C di Roma, al via i cantieri delle nuove stazioni Auditorium e Farnesina»: cantieri di Chiesa Nuova, Piazza Pia/Castel Sant'Angelo, Ottaviano e Mazzini avviati nel febbraio 2026; tre attraversamenti del Tevere — https://www.ferrovie.it/portale/articoli/18146/pdf",
+    "Affaritaliani, 26/7/2026, «La Metro C punta verso Nord»: attraversamento tra Farnesina e Auditorium tra Ponte Milvio e Ponte Duca d'Aosta — https://www.affaritaliani.it/roma/la-metro-c-punta-verso-nord-al-via-i-cantieri-per-auditorium-e-farnesina.html"
+  ]
+}
