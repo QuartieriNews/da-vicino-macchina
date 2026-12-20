@@ -10588,6 +10588,52 @@
    "reel": 7.5
   }
  },
+ "il-quizzone-centocelle-4": {
+  "account": "centocelle",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-centocelle-4/il-quizzone-centocelle-4.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "il-quizzone-centocelle-4",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "il-quizzone",
+  "soggetto": "Centocelle fino al 1961 parte del Prenestino-Labicano (Q. VII): la delibera del 13 settembre 1961 crea il Prenestino-Centocelle (Q. XIX); raddoppio: il numero del vecchio quartiere",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T09:39:12+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T09:39:12+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T09:39:12+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T09:42:08+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T09:42:08+00:00"
+   }
+  ],
+  "titolo": "Il Quizzone · Centocelle 4: 1961, il quartiere che non c'era"
+ },
  "il-quizzone-garbatella-5": {
   "account": "garbatella",
   "file": {

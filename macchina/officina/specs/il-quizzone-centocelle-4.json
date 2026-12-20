@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-centocelle-4",
+ "pagina": "Centocelle",
+ "q": "Centocelle",
+ "apertura_sopra": "Quartiere",
+ "year": 1961,
+ "color": "#6A4C8C",
+ "puntata": "Puntata 4 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-centocelle-graffiti-04.jpg",
+  "credit": "Foto Nicholas Gemini · CC BY-SA 4.0",
+  "pos": "50% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Piazze",
+  "Confini",
+  "Tram",
+  "Parchi",
+  "Parole",
+  "Primati",
+  "Cinema",
+  "Fiori"
+ ],
+ "theme": 1,
+ "label": "1961 · Centocelle",
+ "question": "Fino al 1961 Centocelle non era un quartiere a sé. Di quale faceva parte?",
+ "options": [
+  "Tuscolano",
+  "Prenestino-Labicano",
+  "Collatino"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-centocelle-targa-piazza-teofrasto.jpg",
+  "credit": "Foto Nicholas Gemini · CC BY-SA 4.0",
+  "pos": "0% 8%"
+ },
+ "reveal_cap": "Dal <em>Prenestino-Labicano</em> nasce il Q. XIX",
+ "chip": "Delibera del 13 settembre 1961",
+ "rad_q": "E il vecchio, che numero aveva?",
+ "rad_hint": "V<span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/quiz-centocelle-graffiti-60.jpg",
+  "credit": "Foto Nicholas Gemini · CC BY-SA 4.0",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Prenestino-Centocelle», «Prenestino-Labicano», «Centocelle»<br>Foto: Nicholas Gemini (CC BY-SA 4.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Quartiere Centocelle, millenovecentosessantuno. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Centocelle!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: confini!",
+  "a5": "Fino a quell'anno Centocelle non era un quartiere a sé. Di quale faceva parte? Forse del Tuscolano? Forse del Prenestino-Labicano? Forse del Collatino? Cinque secondi!",
+  "a6": "Del Prenestino-Labicano! Proprio quell'anno una delibera stacca la parte tra viale della Primavera e viale Togliatti, e nasce il quartiere diciannove.",
+  "a7": "Raddoppi? Sulle targhe di oggi c'è scritto Q diciannove. Ma che numero aveva il vecchio Prenestino-Labicano? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1961"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "proprio"
+  ],
+  "chip": [
+   "a6",
+   "delibera"
+  ],
+  "rad_q": [
+   "a7",
+   "ma"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-centocelle-4/voci/il-quizzone-centocelle-4-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-centocelle-4/voci/il-quizzone-centocelle-4-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-centocelle-4/voci/il-quizzone-centocelle-4-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-centocelle-4/voci/il-quizzone-centocelle-4-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-centocelle-4/voci/il-quizzone-centocelle-4-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-centocelle-4/voci/il-quizzone-centocelle-4-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-centocelle-4/voci/il-quizzone-centocelle-4-a7.mp3"
+ }
+}
