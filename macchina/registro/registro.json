@@ -2802,6 +2802,52 @@
   ],
   "titolo": "Montesacro 7 - Via Villa di Faonte"
  },
+ "chi-era-montesacro-8": {
+  "account": "montesacro",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-montesacro-8/chi-era-montesacro-8.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-montesacro-8",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "Montesacro 8 - Via della Torre Salaria",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T17:35:27+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T17:35:27+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T17:35:27+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-20: pronto per la coda",
+    "quando": "2026-12-20T17:37:21+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T17:37:21+00:00"
+   }
+  ],
+  "titolo": "Chi era? Via della Torre Salaria, Montesacro"
+ },
  "chi-era-monteverde-1": {
   "account": "monteverde",
   "file": {

@@ -1,0 +1,210 @@
+{
+ "slug": "montesacro_8",
+ "account": "Montesacro",
+ "color": "#4F6B3A",
+ "mun": "III",
+ "street": {
+  "kind": "Via",
+  "name": "della Torre Salaria"
+ },
+ "narration": "Nel quartiere Montesacro c'è una via che porta il nome di una torre. È via della Torre Salaria. E la torre è ancora lì, accanto al Ponte Salario, dove la via Salaria attraversa l'Aniene. È una torre di guardia del Medioevo, costruita sopra una grande tomba romana in tufo. La tradizione la chiama «sepolcro di Mario». Nel 1819 il pittore inglese William Turner la disegnò dal Monte Antenne, insieme al ponte. Quel foglio oggi è alla Tate di Londra. Il ponte, invece, ebbe meno fortuna. L'altra torre, quella sopra il ponte, non c'è più. E nel 1867 il ponte fu fatto saltare, per fermare i garibaldini. Fu ricostruito nel 1874. E tu, l'avevi mai notata, questa torre sopra una tomba romana?",
+ "music": "/home/claude/davicino/music/otto_3.mp3",
+ "fonti": "Torre Salaria, torre di guardia medievale su una tomba romana in tufo detta «sepolcro di Mario», accanto al Ponte Salario sull'Aniene; disegno di J.M.W. Turner del 1819 dal Monte Antenne: Tate, «The River Aniene with the Ponte Salario and Torre Salaria, Rome». Ponte Salario, torre sul ponte scomparsa, ponte fatto saltare nel 1867 e ricostruito nel 1874: Turismo Roma, «Ponte Salario»; Rome Art Lover e Stanford Imago Urbis, Vasi tavola 83. Scheda «Soggetti da vicino» montesacro--chi-era--via-della-torre-salaria (verifica: confermato).",
+ "question_cue": "@Il ponte, invece",
+ "subs_from": "@È via della",
+ "opening": {
+  "file": "File:Torre Salaria Roma.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.4,
+  "zone": "Montesacro",
+  "text": [
+   "Una torre",
+   "sopra una tomba"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@c'è una via",
+   "file": "File:Il fiume Aniene.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "L'Aniene da Ponte Salario",
+    "cue": "@porta il nome"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È via della",
+   "file": "/home/claude/davicino/data/maps/montesacro_8.png",
+   "zone": "Montesacro · Municipio III",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@E la torre",
+   "file": "File:Torre Salaria Roma.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "La Torre Salaria, oggi",
+    "cue": "@ancora lì"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@dove la via",
+   "file": "File:Ponte salario antico.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il Ponte Salario sull'Aniene",
+    "cue": "@attraversa l'Aniene"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@È una torre",
+   "file": "File:Gezicht op de Ponte Salaro, RP-P-1959-239.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Torre e ponte in un'incisione del 1753",
+    "cue": "@di guardia"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@costruita sopra",
+   "file": "File:Piranesi-16058.jpg",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "chip": {
+    "text": "Piranesi, «Veduta del Ponte Salario»",
+    "cue": "@tomba romana"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@La tradizione",
+   "file": "File:Torre Salaria Roma.jpg",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "chip": {
+    "text": "Sotto la torre, la tomba romana",
+    "cue": "@sepolcro di Mario"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Nel 1819",
+   "big": "1819",
+   "small": [
+    "William Turner",
+    "disegna la torre"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@il pittore inglese",
+   "file": "File:Turner selfportrait (cropped).jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "William Turner, autoritratto",
+    "cue": "@William Turner"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@la disegnò",
+   "file": "File:Erhard Ponte Salario 1820.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "Le due torri nel 1820 (J. C. Erhard)",
+    "cue": "@insieme al ponte"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Quel foglio",
+   "file": "File:Erhard Ponte Salario 1820.jpg",
+   "zoom": [
+    1.12,
+    1.0
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@Il ponte, invece",
+   "file": "File:Giovanni Battista Piranesi, Veduta del Ponte Salario, 1756-1757, NGA 30162.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "La torre sopra il ponte, nel Settecento",
+    "cue": "@L'altra torre"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@E nel 1867",
+   "big": "1867",
+   "small": [
+    "il ponte",
+    "salta in aria"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@il ponte fu fatto",
+   "file": "File:Ponte Salario - uno degli archi romani.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il ponte di oggi, con un arco romano",
+    "cue": "@Fu ricostruito"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, l'avevi",
+  "question": [
+   "L'avevi mai notata,",
+   "la torre sopra una tomba?"
+  ],
+  "q_cue": "@E tu, l'avevi",
+  "file": "/home/claude/davicino/data/maps/montesacro_8.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}
