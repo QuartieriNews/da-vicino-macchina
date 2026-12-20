@@ -607,8 +607,17 @@
     "giorno": "ven 8/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina",
+    "slot": {
+     "id": "chi-era-prati-10",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Prati 10 - Viale Giulio Cesare",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null,
     "seconda": true,
     "ora": "13:00",
     "nota": "seconda uscita del venerdì del calcio, alle 13:00 (regole: chi_era)"
@@ -873,6 +882,13 @@
     "giorno": "dom 31/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 1/2",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
@@ -1930,6 +1946,13 @@
     "giorno": "dom 31/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 1/2",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
@@ -3050,6 +3073,13 @@
     "giorno": "dom 31/1",
     "formato": "reel",
     "rubrica_giorno": "Dipinto qui",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+   },
+   {
+    "giorno": "lun 1/2",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
     "slot": null,
     "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
@@ -4346,6 +4376,13 @@
      "nota": "nel pacco il 2027-01-31 (piano_dal_pacco.py)"
     },
     "manca": null
+   },
+   {
+    "giorno": "lun 1/2",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -5414,6 +5451,13 @@
      "nota": "nel pacco il 2027-01-31 (piano_dal_pacco.py)"
     },
     "manca": null
+   },
+   {
+    "giorno": "lun 1/2",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"
@@ -6541,6 +6585,13 @@
      "nota": "nel pacco il 2027-01-31 (piano_dal_pacco.py)"
     },
     "manca": null
+   },
+   {
+    "giorno": "lun 1/2",
+    "formato": "reel",
+    "rubrica_giorno": "Il Quizzone",
+    "slot": null,
+    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
    }
   ],
   "online_dal": "mar 1/12"

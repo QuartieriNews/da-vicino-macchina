@@ -3834,6 +3834,52 @@
   ],
   "titolo": "Ostia 7 - Piazza Cesario Console"
  },
+ "chi-era-ostia-8": {
+  "account": "ostia",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-ostia-8/chi-era-ostia-8.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-ostia-8",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "ostia--chi-era--piazza-tor-san-michele",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-20T23:26:31+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-20T23:26:31+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-20T23:26:31+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-21: pronto per la coda",
+    "quando": "2026-12-20T23:36:54+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-20T23:36:54+00:00"
+   }
+  ],
+  "titolo": "Ostia 8 - Piazza Tor San Michele"
+ },
  "chi-era-pietralata-1": {
   "account": "pietralata",
   "file": {

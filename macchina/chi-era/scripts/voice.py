@@ -30,6 +30,8 @@ def tts(text, voice, model):
         except urllib.error.HTTPError as e:
             msg = e.read()[:300].decode(errors="replace")
             print("  HTTP", e.code, msg.replace(KEY, "***"), flush=True)
+            if e.code == 429 and "PerDay" in msg:
+                raise SystemExit("LIMITE GIORNALIERO GEMINI (429): non si riprova")
             if e.code in (429, 500, 503):
                 time.sleep(15 * (a + 1)); continue
             raise

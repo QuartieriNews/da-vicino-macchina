@@ -1,0 +1,189 @@
+{
+ "slug": "ostia_8",
+ "account": "Ostia",
+ "color": "#1F6E9C",
+ "mun": "X",
+ "street": {
+  "kind": "Piazza",
+  "name": "Tor San Michele"
+ },
+ "narration": "A Ostia c'è una piazza che porta il nome dell'edificio più antico del Lido. È piazza Tor San Michele. Ma che cos'è? Il 15 settembre 1557 una piena del Tevere cambiò il corso del fiume, e il castello di Ostia, che faceva da dogana, rimase fuori uso. Così, per difendere la nuova foce, dal 1559 si costruì una torre, su un progetto attribuito a Michelangelo. Papa Pio quinto la dedicò a san Michele arcangelo: era il nome che aveva preso entrando nei frati domenicani. Allora la torre stava a una cinquantina di metri dalla riva. Nel 1589 alcune navi saracene le passarono davanti: i suoi cannoni erano in pessimo stato. E oggi il mare è a più di un chilometro. E tu, lo sapevi che il mare si è allontanato così tanto dalla torre?",
+ "music": "/home/claude/davicino/music/rinasc_2.mp3",
+ "fonti": "Tor San Michele: piena del Tevere del 15 settembre 1557 e castello di Ostia fuori uso; torre dal 1559 su progetto attribuito a Michelangelo, dedicata da Pio V a san Michele arcangelo (il suo nome da domenicano); in origine a circa 50 metri dalla riva, oggi il mare a più di un chilometro (circa due per Wikipedia; misurato sulla carta circa 1,2-1,3 km); navi saracene nell'agosto 1589 con i cannoni in pessimo stato: Wikipedia, Tor San Michele; Turismo Roma (Roma Capitale); Ministero della cultura; FAI I luoghi del cuore. Scheda «Soggetti da vicino» ostia--chi-era--piazza-tor-san-michele (verifica: confermato).",
+ "question_cue": "@Ma che cos'è?",
+ "subs_from": "@È piazza Tor",
+ "opening": {
+  "file": "File:Tor San Michele (Ostia).jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.4,
+  "zone": "Ostia",
+  "text": [
+   "Il mare era qui.",
+   "Oggi è a più di un chilometro"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "plaque",
+   "cue": "@È piazza Tor",
+   "file": "/home/claude/davicino/data/maps/ostia_8.png",
+   "zone": "Ostia · Municipio X",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "date",
+   "cue": "@settembre 1557",
+   "big": "1557",
+   "small": [
+    "una piena",
+    "del Tevere"
+   ],
+   "lead": 0
+  },
+  {
+   "type": "photo",
+   "cue": "@una piena del",
+   "file": "File:Fiumara Grande all'alba.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La foce del Tevere, oggi",
+    "cue": "@cambiò il corso"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@e il castello",
+   "file": "File:Castello di Giulio II Ostia Antica.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il castello di Ostia",
+    "cue": "@faceva da dogana"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Così, per difendere",
+   "file": "File:TOR SAN MICHELE OSTIA FRONTE.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Una torre per la nuova foce",
+    "cue": "@si costruì"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@su un progetto",
+   "file": "File:Miguel Ángel, por Daniele da Volterra (detalle).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Michelangelo",
+    "sub": "progetto attribuito",
+    "cue": "@attribuito a Michelangelo"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Papa Pio quinto",
+   "file": "File:Bartolomeo Passarotti Pope Pius V.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Pio V",
+    "sub": "la dedicò a san Michele",
+    "cue": "@la dedicò"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@era il nome",
+   "file": "File:Bust portrait of Pope Pius V MET DP836551.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Pio V, frate domenicano",
+    "cue": "@entrando nei frati"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Allora la torre",
+   "file": "File:Johann Peter Krafft - Künstlerfreunde lösen einen Kanonenschuss auf der Festung Michele bei Ostia (Ferdinand Jagemann und Peter Krafft) - 6638 - Österreichische Galerie Belvedere.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La torre nell'Ottocento, dipinta da Krafft",
+    "cue": "@una cinquantina"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Nel 1589",
+   "big": "1589",
+   "small": [
+    "navi saracene",
+    "davanti alla torre"
+   ],
+   "lead": -0.2
+  },
+  {
+   "type": "print",
+   "cue": "@alcune navi",
+   "file": "File:Willem van de Velde the Younger - An Action off the Barbary Coast with Galleys and English Ships - Google Art Project.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Cannoni in pessimo stato",
+    "cue": "@le passarono"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@E oggi il mare",
+   "file": "File:Spiaggia di Ostia ponente.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Oggi il mare è a più di un chilometro",
+    "cue": "@un chilometro"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo sapevi",
+  "question": [
+   "Sapevi che il mare",
+   "si è allontanato dalla torre?"
+  ],
+  "q_cue": "@E tu, lo sapevi",
+  "file": "File:Tor San Michele (faro).jpg",
+  "zoom": [
+   1.0,
+   1.08
+  ]
+ }
+}
