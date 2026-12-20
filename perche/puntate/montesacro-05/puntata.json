@@ -1,0 +1,318 @@
+{
+  "numero": 5,
+  "seguito": "le nutrie",
+  "quartiere": "Montesacro",
+  "titolo": "Perché lungo l'Aniene, a Montesacro, nuotano animali che sembrano piccoli castori?",
+  "durata": 78.1,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Aniene, Montesacro, nutria, nutrie, castorino, Alessandria, Sud America, Tevere, aironi, martin pescatori."
+  },
+  "ancore": {
+    "hook": 0,
+    "montesacro1": "montesacro",
+    "nuotano": "nuotano",
+    "castori": "castori",
+    "siamo": "siamo",
+    "canne": "canne",
+    "baffi": "baffi",
+    "arancioni": "arancioni",
+    "coda": "coda",
+    "castoro": "castoro",
+    "nutria1": "nutria",
+    "torniamo": "torniamo",
+    "y1928": "1928",
+    "sud": "sud",
+    "pelliccia1": "pelliccia",
+    "alessandria": "alessandria",
+    "conigli": "conigli",
+    "inganna": "inganna",
+    "castorino": "castorino",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "castorino"
+    },
+    "moda1": "moda",
+    "scappano": "scappano",
+    "liberate": "liberate",
+    "abbattimento": "l'abbattimento",
+    "spargono": "spargono",
+    "roma": "roma",
+    "tevere": "tevere",
+    "aniene3": {
+      "parola": "dell'aniene",
+      "dopo": "tevere"
+    },
+    "parti": "parti",
+    "tane": "tane",
+    "argini": "argini",
+    "fino": "fino",
+    "aironi": "aironi",
+    "martin": "martin",
+    "ospite": "l'ospite",
+    "lontano": "lontano",
+    "risp": {
+      "parola": "perché",
+      "dopo": "lontano"
+    },
+    "moda2": {
+      "parola": "moda",
+      "dopo": "risp"
+    },
+    "lasciate": "lasciate",
+    "fiume": {
+      "parola": "fiume",
+      "dopo": "lasciate"
+    },
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "fiume"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "storia",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "roma",
+      "da": "roma"
+    },
+    {
+      "nome": "oggi",
+      "da": "fino"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "nuotano",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-880",
+      "su": "castori",
+      "sposta": -0.05,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "baffi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "arancioni",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "coda",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "nutria1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y1928",
+      "sposta": -0.05,
+      "vol": 0.7
+    },
+    {
+      "suono": "pop-880",
+      "su": "sud",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "alessandria",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "conigli",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "castorino",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "moda1",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "scappano",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "liberate",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "roma",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "tevere",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "aniene3",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "parti",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tane",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "fino",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "aironi",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "martin",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "moda2",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "lasciate",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "fiume",
+      "sposta": 0.0,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "greenMe, «La nutria: storia…»: in Italia dal 1928, primo allevamento ad Alessandria, pelliccia venduta come «castorino», fughe e rilasci per evitare i costi di abbattimento, due parti l'anno — https://www.greenme.it/news/approfondimenti/nutria-storia-malattie/",
+    "MeteoWeb (2016): a Roma le nutrie hanno colonizzato gli argini del Tevere e dell'Aniene — http://www.meteoweb.eu/2016/05/la-nutria-specie-aliena-proveniente-dal-sud-america-colonizzato-fiumi-italiani/686027/",
+    "AGI (2025): nutrie introdotte dal Sud America per la pelliccia — https://www.agi.it/scienza/news/2025-02-14/strategie-di-difesa-delle-nutrie-29997714/",
+    "Ministero dell'Ambiente, Piano di gestione della nutria (2020): argini danneggiati dalle tane — https://www.mase.gov.it/sites/default/files/archivio/allegati/biodiversita/piano_gestione_nutria_maggio2020.pdf",
+    "Turismo Roma, Riserva naturale della Valle dell'Aniene: aironi e martin pescatore — https://turismoroma.it/it/luoghi/riserva-naturale-della-valle-dellaniene"
+  ]
+}
