@@ -785,3 +785,10 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 | 4-7. Produzione | - | Non cominciata: le 100 richieste di voce del giorno sono finite all'1:2x (giro dell'1:07) e il contatore riparte alle 9:00. Il limite non è stato riprovato in questo giro: ci si è basati sull'esito dell'1:07 e sul commit c3e6f11 (Perché…? Centocelle 8, anche lui in attesa della voce). |
 
 **Richieste di voce del giro: 0. Spesa: 0 €.** Avviso a Riccardo mandato da questo giro: i giri fino alle 7:07 possono chiudere con il solo esito, senza ripeterlo; quello delle 8:07 lo mette nel riepilogo della notte. Il primo giro dopo le 9 (10:07) riprende Chi era? Garbatella 9 con i passi scritti sopra.
+
+## Giro del 21/12 alle 3:07 (3:10-3:15): fermo per limite di Gemini, nessun reel
+
+- Ambiente: `reset` a 64913a4 (macchina) e a66731d (magazzino), macchina verificata con `git ls-remote`. Segreti e cartelle di lavoro non preparati: non servivano.
+- Decisioni: 294 nella pagina-coda, nessuna nuova. Nessuno stop dei 3 scarti.
+- Produzione non cominciata: voci di Gemini finite all'1:2x, il contatore riparte alle 9:00 (limite non riprovato, ci si basa sull'esito dell'1:07). Piano non allungato.
+- Richieste di voce: 0. Spesa: 0 €. Riccardo è già stato avvisato dal giro delle 2:07: avviso non ripetuto. Il giro delle 10:07 riprende Chi era? Garbatella 9.
