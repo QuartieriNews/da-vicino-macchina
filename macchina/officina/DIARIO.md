@@ -848,7 +848,7 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 2. **`magazzino_chi_era.py`** lascia vuota la voce nel catalogo se manca `voice_meta.json` (lettura ripresa dal magazzino): scritta «Umbriel» a mano.
 3. **`didascalia_chi_era.py`** scrive «autore ignoto (CC BY 2.5)» per l'avorio del Victoria and Albert Museum: corretto a mano nella didascalia; nel cartello finale resta «autore ignoto», mentre il credito sulla scena è giusto.
 
-## Giro del 21/12 alle 8:07 (8:10-9:40): Chi era? Centocelle 9 → in coda (6/1)
+## Giro del 21/12 alle 8:07 (8:10-9:34): Chi era? Centocelle 9 → in coda (6/1)
 
 | Passo | Ora | Che cosa |
 |---|---|---|
@@ -859,8 +859,8 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 | 5. Attesa | 8:30-9:01 | Voce non chiesta prima dell'azzeramento delle 9: materiali pronti, poi mezz'ora di attesa. |
 | 5. Voce | 9:01-9:03 | 1 lettura Vindemiatrix, **54,7 s al primo colpo**; `align.py` 0,926. |
 | 6. Montaggio e cancello | 9:03-9:31 | Tre render (4-5 min l'uno). Il primo: apertura troppo scura, statua di Teofrasto con la testa tagliata, un cartellino troncato: corretti. Revisori sul secondo: **6,5 e 7,5, «modifica»**, il nome «Eudemo» è incerto (altre edizioni di Gellio hanno Menedemo). Frase riletta senza nome (1 richiesta) e montata nelle pause (37,6-41,45 s). Terzo render, 58,6 s; `zona_sicura.py`: nessuna frase vietata. Revisori: **6,5 e 8, «coda»**, nessun fatto dubbio. |
-| 6. Coda e originale | 9:31-9:36 | `fetch` prima della coda: un Perché…? Garbatella 8 (16/1), nessun conflitto. Pagina-coda viva uguale al repository; aggiornata al primo invio, **versione 75**. Originale in `attesa/chi-era-centocelle-9.mp4` (ramo `uscite`, commit `8f6a072`). |
-| 7. Magazzino e spese | 9:36-9:40 | Voce, mappa e immagini (commit `93187ae`). Circa 0,04 €: voci 0,03 (1.504 token), revisori 0,01. `eur`, `usd` e `voci_tts_eur` in `lavoro/spesa.json` ricorretti a mano. |
+| 6. Coda e originale | 9:31-9:33 | `fetch` prima della coda: un Perché…? Garbatella 8 (16/1), nessun conflitto. Pagina-coda viva uguale al repository; aggiornata al primo invio, **versione 75**. Originale in `attesa/chi-era-centocelle-9.mp4` (ramo `uscite`, commit `8f6a072`). |
+| 7. Magazzino e spese | 9:32-9:34 | Voce, mappa e immagini (commit `93187ae`). Circa 0,04 €: voci 0,03 (1.504 token), revisori 0,01. `eur`, `usd` e `voci_tts_eur` in `lavoro/spesa.json` ricorretti a mano. |
 
 **Richieste di voce: 2.**
 
