@@ -871,3 +871,26 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 3. **Cartellini:** oltre circa 45 lettere vengono troncati senza avviso.
 4. **Il giro delle 8:07 cade a cavallo dell'azzeramento delle 9:** quando il limite è finito conviene preparare tutto e chiedere la voce alle 9:01.
 5. Restano: gli approvati in `attesa/` senza giorno (Una è falsa Prati 6, Montesacro 4, Centocelle 6 e Il Quizzone Ostia 5), le voci finite prima del previsto, `rivedi16.py` che riscrive `eur`.
+
+## Giro del 21/12 alle 10:07 (10:10-10:45): Chi era? Montesacro 9 → in coda (13/1)
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 10:10-10:12 | Il solo `reset` del prompt portava a una versione vecchia (82642f8): `fetch` dei due repository, pochi secondi, poi `reset` (macchina 7b65a1e uguale a `git ls-remote`, magazzino 93187ae). Segreti, collegamenti, `davicino`, `ambiente.sh` ok (TETTO_EUR 6,04). Clone sparso di `uscite`. |
+| 2-3. Esiti e decisioni | 10:12 | Nessuno stop dei 3 scarti. Nessuna decisione nuova. |
+| 4. Buco | 10:12-10:14 | `piano_avanti.py`: 0 giorni nuovi. `piano_dal_pacco.py`: 0 riempite, 140 allineate, 19 da guardare. Saltati: 7/1 Prati (tenuto per Una è falsa Prati 6); 8/1 Centocelle (il 9/1 è già Chi era?) e 8/1 Ostia (c'è il Perché…? n.8); **11/1 Centocelle, Una è falsa: tenuto per Una è falsa Centocelle 6**, già approvata e senza giorno; 11/1 Ostia (il 10/1 è già Una è falsa). Poi mer 13/1, Chi era?, vuoto per Prati e Montesacro: scelta **Montesacro** (più schede del centro). Saltate le schede rank 5 e 7 (come nel giro delle 18:07 del 20/12), 9 (Resistenza), 11 (nome con una sola fonte), 12 (edifici d'autore, poche foto), 13 e 15 (Ponte Nomentano: Dipinto qui del 3/1 e Quizzone del 4/1). Scelta la **rank 20, via delle Isole Curzolane**. Lucchetto `d261bb7`. |
+| 5. Fatti e immagini | 10:14-10:19 | La scheda dà la cattura a Curzola come fatto; Wikipedia la dice leggenda (più probabile Laiazzo): nel copione è «una vecchia tradizione» e «oggi c'è chi dubita». Immagini da Commons (attese di 1-47 s, rispettate); nessuna foto della via, il Tufello è in due foto in bianco e nero del 2012. Via aggiunta a `chi-era/data/zones.json`. |
+| 5. Voce | 10:16-10:20 | **1 lettura** Vindemiatrix, 142 parole: 72,8 s, troppo lunga (numeri in lettere e pause ampie). Gratis: tolte «i mercati» e «Un anno dopo Marco è libero, e torna a Venezia.», pause accorciate misurandole sull'audio (non sui tempi di whisper, che ne vedono la metà), velocità +3%: 56 s. |
+| 6. Montaggio e cancello | 10:21-10:37 | Due render (circa 7 min l'uno). Nel primo il cartellino del mosaico era troncato e il volto di Marco Polo coperto dai sottotitoli: ritaglio della foto e testo più corto. Foglio e fotogrammi guardati: ok. `zona_sicura.py`: nessuna frase vietata (i «fuori zona» sono lettere lette dall'OCR nelle foto). Revisori: **7 e 8, «coda»**, nessun fatto dubbio. Il suggerimento sulla data «2298» è un errore della trascrizione: riascoltata con whisper small e medium, la voce dice 1298. |
+| 6. Coda e originale | 10:37-10:41 | `fetch` prima della coda: un Perché…? Monteverde 8 (18/1), nessun conflitto. Pagina-coda viva uguale al repository, pubblicata al primo invio, **versione 76**. Originale (13,6 MB) in `attesa/chi-era-montesacro-9.mp4` (ramo `uscite`, commit `1cc8a13`). |
+| 7. Magazzino e spese | 10:41-10:45 | Voce, mappa e 15 immagini (commit `02f6f9f`). Circa 0,04 €: voce 0,03 (1.841 token audio), revisori 0,01. `eur`, `usd` e `voci_tts_eur` ricorretti a mano. |
+
+**Richieste di voce: 1.**
+
+### Da sistemare (giro del 21/12 alle 10:07)
+
+1. **Il prompt del turno fa `reset --hard origin/main` senza `fetch`:** si leggono esiti e regole del giorno prima. Aggiungere `git fetch origin main`.
+2. **Per la regia:** Una è falsa Centocelle 6 starebbe bene lun 11/1, Una è falsa Montesacro 4 mar 19/1 (seconda casella), Una è falsa Prati 6 gio 7/1. Sono approvate e aspettano solo il giorno.
+3. **`magazzino_chi_era.py`** taglia i nomi a 70 lettere: due file di Commons con lo stesso inizio finiscono sullo stesso nome e il secondo si perde senza avviso (miniatura n. 169 aggiunta a mano). Anche l'indirizzo dei «(ritaglio)» va ancora corretto a mano.
+4. **`fit_voice.py`** accorcia poco quando whisper allunga le parole sopra le pause: conviene misurare i silenzi sull'audio.
+5. **Copioni con numeri in lettere:** contare le parole come si leggono («milleduecentonovantotto» vale cinque), restare sotto le 120.

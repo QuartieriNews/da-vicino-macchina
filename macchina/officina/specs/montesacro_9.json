@@ -1,0 +1,249 @@
+{
+ "slug": "montesacro_9",
+ "account": "Montesacro",
+ "color": "#4F6B3A",
+ "mun": "III",
+ "street": {
+  "kind": "Via",
+  "name": "delle Isole Curzolane"
+ },
+ "narration": "A Montesacro, al Tufello, c'è una via che porta dritta a una battaglia navale. È via delle Isole Curzolane. Ma che isole sono? Sono in Dalmazia, nella Croazia di oggi. La più famosa è Curzola. Settembre milleduecentonovantotto. Davanti all'isola si scontrano novanta navi di Venezia e settantotto di Genova. Vince Genova. E secondo una vecchia tradizione, tra i prigionieri c'è un mercante tornato da poco dalla Cina: Marco Polo. Oggi c'è chi dubita che l'abbiano preso proprio lì. Ma prigioniero dei genovesi lo fu davvero. E in prigionia incontra uno scrittore, Rustichello da Pisa. Marco ricorda, Rustichello scrive: le carovane, la corte del Gran Khan. Nasce così il Milione, uno dei libri più famosi del Medioevo. E tu, passando in via delle Isole Curzolane, avevi mai pensato a Marco Polo?",
+ "music": "/home/claude/davicino/music/medievale_a.mp3",
+ "fonti": "Isole Curzolane (Dalmazia meridionale, da non confondere con le Curzolari): Wikipedia; battaglia di Curzola, settembre 1298, 90 navi veneziane contro 78 genovesi: Wikipedia, «Battaglia di Curzola»; Marco Polo prigioniero dei genovesi, tradizione della cattura a Curzola (Ramusio) e dubbi degli studiosi (forse Laiazzo), incontro con Rustichello: Treccani, Dizionario Biografico, «Polo, Marco»; Wikipedia, «Marco Polo». Scheda «Soggetti da vicino» montesacro--chi-era--via-delle-isole-curzolane (verifica: confermato).",
+ "question_cue": "@Ma che isole",
+ "subs_from": "@È via delle",
+ "opening": {
+  "file": "File:Korčula Old Town, Croatia (2024).jpg",
+  "zoom": [
+   1.0,
+   1.12
+  ],
+  "dark": 0.15,
+  "zone": "Montesacro",
+  "text": [
+   "Dal Tufello",
+   "a Marco Polo"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@via che porta",
+   "file": "File:TUFELLOMELAINA5200812.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il Tufello",
+    "cue": "@dritta a"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È via delle",
+   "file": "/home/claude/davicino/data/maps/montesacro_9.png",
+   "zone": "Montesacro · Municipio III",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@Sono in Dalmazia",
+   "file": "File:Središnja Dalmacija i zap. Hercegovina. STS106-703-26 3.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "La Dalmazia, vista dallo spazio",
+    "cue": "@nella Croazia"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@La più famosa",
+   "file": "File:Korcula-from-sea-001.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "L'isola di Curzola, oggi Korčula",
+    "cue": "@è Curzola"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Settembre milleduecentonovantotto",
+   "big": "1298",
+   "small": [
+    "settembre,",
+    "nell'Adriatico"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@Davanti all'isola",
+   "file": "File:Venetian galley at Curzola-engraving.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "La battaglia, in una stampa dell'Ottocento",
+    "cue": "@novanta navi"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Vince Genova",
+   "file": "File:THE TRIUMPH OF LAMBA DORIA.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Il trionfo dell'ammiraglio Lamba Doria",
+    "cue": "@Genova. E"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@tra i prigionieri",
+   "file": "File:Caravane sur la Route de la soie - Atlas catalan.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Mercanti verso la Cina, su una mappa del 1375",
+    "cue": "@un mercante"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Marco Polo. Oggi",
+   "file": "File:Marco Polo Mosaic from Palazzo Tursi.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Marco Polo",
+    "sub": "mercante veneziano",
+    "cue": "@Polo. Oggi"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@dubita che",
+   "file": "File:Genova - Palazzo San Giorgio visto dal Bigo.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Genova, Palazzo San Giorgio",
+    "cue": "@Ma prigioniero"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@E in prigionia",
+   "file": "File:Palazzo tursi sal rappresentanza 31869 (ritaglio).jpg",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chip": {
+    "text": "Marco Polo, in un mosaico a Genova",
+    "cue": "@incontra uno"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Marco ricorda",
+   "file": "File:Bern, Burgerbibliothek, Cod. 125, f. 273v – Marco Polo Devisement du monde, Jean de Mandeville Voyages, Jean le Long d'Ypres Récits de voyages.JPG",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Il suo libro, copiato a mano",
+    "cue": "@Rustichello scrive"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@le carovane",
+   "file": "File:Marco Polo with elephants and camels arriving at Hormuz on the Gulf of Persia from India.jpeg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "L'arrivo a Hormuz, in Persia",
+    "cue": "@carovane"
+   },
+   "crop": [
+    0,
+    0.06,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@corte del Gran",
+   "file": "File:YuanEmperorAlbumKhubilaiPortrait.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Kublai, il Gran Khan",
+    "cue": "@Gran Khan"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Nasce così",
+   "file": "File:Marco Polo, Livre des merveilles ; Odoric de Pordenone, Itinerarium de mirabilibus orientalium Tartarorum (118 of 610) (cropped).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Il Milione, miniato nel Quattrocento",
+    "cue": "@il Milione"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@uno dei libri",
+   "file": "File:Marco Polo, Livre des merveilles ; Odoric de Pordenone, Itinerarium de mirabilibus orientalium Tartarorum (169 of 610) (cropped).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Una storia di pietre preziose",
+    "cue": "@libri più"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, passando",
+  "question": [
+   "Una via del Tufello",
+   "e Marco Polo: lo sapevi?"
+  ],
+  "q_cue": "@E tu, passando",
+  "file": "/home/claude/davicino/data/maps/montesacro_9.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}
