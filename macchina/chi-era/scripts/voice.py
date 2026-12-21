@@ -28,9 +28,9 @@ def tts(text, voice, model):
         try:
             return json.load(urllib.request.urlopen(req, timeout=300))
         except urllib.error.HTTPError as e:
-            msg = e.read()[:300].decode(errors="replace")
+            full = e.read().decode(errors="replace"); msg = full[:300]
             print("  HTTP", e.code, msg.replace(KEY, "***"), flush=True)
-            if e.code == 429 and "PerDay" in msg:
+            if e.code == 429 and ("PerDay" in full or "per_day" in full):   # il motivo sta dopo i primi 300 caratteri
                 raise SystemExit("LIMITE GIORNALIERO GEMINI (429): non si riprova")
             if e.code in (429, 500, 503):
                 time.sleep(15 * (a + 1)); continue

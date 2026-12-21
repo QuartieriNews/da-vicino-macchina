@@ -382,5 +382,14 @@
    "reel": 7.5
   },
   "motivo": "giro del 21/12 alle 0:07: Chi era? Ostia 8, piazza Tor San Michele (scheda rank 12, centro, Lido di Ostia Ponente): la piena del Tevere del 15 settembre 1557 sposta il fiume e lascia fuori uso il castello di Ostia; dal 1559 la torre per difendere la nuova foce, progetto attribuito a Michelangelo; Pio V la dedica a san Michele arcangelo, il suo nome da domenicano; allora a una cinquantina di metri dalla riva; nel 1589 navi saracene le passano davanti perché i cannoni sono in pessimo stato; oggi il mare a più di un chilometro (primi revisori «modifica»: la scheda diceva circa due chilometri, sulla carta 1,2-1,3 km; frase rifatta). Pensato per ven 8/1 (seconda casella di Chi era?), spostato a mer 13/1 perché a giro avviato è entrato nel pacco il Perché…? Ostia 8 (le dune del Parco del Mare) l'8/1. In coda per Riccardo (pagina-coda versione 73), originale in attesa nel ramo uscite. Durata 57,7 s. 2 richieste di voce"
+ },
+ {
+  "quando": "2026-12-21 01:32 (Roma)",
+  "id": "chi-era-garbatella-9",
+  "pagina": "garbatella",
+  "giorno": "2027-01-08",
+  "esito": "fermo",
+  "voti": {},
+  "motivo": "fermo per limite: la chiave Gemini ha finito le 100 richieste di voce del giorno (errore 429 GenerateRequestsPerDay, riparte alle 9:00 di Roma del 21/12). Giro delle 1:07: Chi era? Garbatella 9, via di Santa Galla (scheda rank 22, centro), pensato per ven 8/1, seconda casella di Chi era? (13:15). NON è uno scarto: copione, scheda (specs/garbatella_9.json, tempi controllati), mappa, 12 immagini e lettura intera (magazzino, voci/chi-era-garbatella-via-di-santa-galla-v0-da-correggere.mp3) sono pronti. DA RIPRENDERE nel primo giro dopo le 9, prima di scegliere un altro buco: manca solo una frase riletta («Galla era una nobile romana, figlia del console Simmaco. Si sposò, e dopo un anno era già vedova.»: whisper sente «bitova/vetova» e «consul»), poi montaggio, revisori e coda; passi nel DIARIO. Per i giri prima delle 9: il limite vale anche per loro, nessun reel nuovo si può leggere. 1 richiesta di voce riuscita"
  }
 ]

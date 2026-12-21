@@ -77,9 +77,9 @@ def leggi(testo, tipo, lavoro, nome):
                 break
             print("nessun audio:", cand.get("finishReason"), flush=True)
         except urllib.error.HTTPError as err:
-            msg = err.read()[:400].decode(errors="replace").replace(key, "***")
+            msg = err.read().decode(errors="replace").replace(key, "***")   # intero: il motivo del 429 sta in fondo
             print("HTTP", err.code, msg[:300], flush=True)
-            if err.code in (400, 401, 402, 403) or "PerDay" in msg:
+            if err.code in (400, 401, 402, 403) or "PerDay" in msg or "per_day" in msg:
                 raise SystemExit(2)
         time.sleep(20 * (a + 1))
     else:

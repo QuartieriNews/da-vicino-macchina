@@ -1,0 +1,239 @@
+{
+ "slug": "garbatella_9",
+ "account": "Garbatella",
+ "color": "#B04E37",
+ "mun": "VIII",
+ "street": {
+  "kind": "Via",
+  "name": "di Santa Galla"
+ },
+ "narration": "Alla Garbatella c'è una via per una donna che preferì la barba a un secondo marito. È via di Santa Galla. Galla era una nobile romana, figlia del console Simmaco. Si sposò, e dopo un anno era già vedova. I medici, racconta papa Gregorio Magno, la avvertirono: se non ti risposi, ti crescerà la barba. Lei scelse lo stesso di restare sola, con Dio. La sua chiesa stava in centro, vicino alla Bocca della Verità. Accanto, nel Seicento, gli Odescalchi aprirono un ospizio per i poveri che non avevano dove dormire. Poi, negli anni Trenta, per fare spazio alla via del Mare, la chiesa fu demolita. Ma Galla non sparì: nel 1940 le costruirono una chiesa nuova, qui alla Garbatella. E tu, al posto di Galla, che cosa avresti scelto: il marito o la barba?",
+ "music": "/home/claude/da-vicino-materiali/musica/chi-era-medioevo-canossa-02.mp3",
+ "fonti": "Galla, figlia del console Simmaco, vedova dopo un anno; i medici e la barba: Gregorio Magno, Dialoghi IV, 13 (Univ. Friburgo, Bibliothek der Kirchenväter); Vatican News, «Santa Galla vedova romana». Ospizio degli Odescalchi «per li poveri, che non hanno dove dormire»: G. Vasi, 1761, in Roman Art Lover. Chiesa vecchia verso la Bocca della Verità, demolita negli anni Trenta per la via del Mare; chiesa nuova del 1940 di Tullio Rossi: Turismo Roma, «Chiesa di Santa Galla»; it.wikipedia, «Chiesa di Santa Galla (Roma)», «Chiesa scomparsa di Santa Galla». Scheda «Soggetti da vicino» garbatella--chi-era--via-di-santa-galla (verifica: confermato).",
+ "question_cue": "@Lei scelse",
+ "subs_from": "@È via di",
+ "opening": {
+  "file": "File:Roma, chiesa di Santa Galla - Facciata e campanile.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.4,
+  "zone": "Garbatella",
+  "text": [
+   "Meglio la barba",
+   "di un marito"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@una donna che",
+   "file": "File:Mosaic of Theodora - Basilica San Vitale (Ravenna, Italy).jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "pos": [
+    0.72,
+    0.5
+   ],
+   "chip": {
+    "text": "Dame del VI secolo, Ravenna",
+    "cue": "@preferì"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È via di",
+   "file": "/home/claude/davicino/data/maps/garbatella_9.png",
+   "zone": "Garbatella · Municipio VIII",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": "@Galla era una",
+   "file": "File:Leaf Symmachi VandA 212-1865.jpg",
+   "maxw": 560,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "credit": "Foto Victoria and Albert Museum · CC BY 2.5",
+   "chip": {
+    "text": "Avorio della famiglia dei Simmachi",
+    "cue": "@figlia del"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Si sposò",
+   "file": "File:Mosaic of Theodora - Basilica San Vitale (Ravenna, Italy).jpg",
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "pos": [
+    0.72,
+    0.5
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@I medici",
+   "file": "File:Francisco de Goya - Saint Gregory the Great, Pope - Google Art Project.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Gregorio Magno, di Goya",
+    "cue": "@Magno"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@la avvertirono",
+   "file": "File:Al-Razi book illumination, Torino D.I.14.jpg",
+   "maxw": 860,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chip": {
+    "text": "Un medico, miniatura del 1466",
+    "cue": "@se non"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Lei scelse",
+   "file": "File:Roma, chiesa di Santa Galla - Interno.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Santa Galla, l'interno",
+    "cue": "@restare sola"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@La sua chiesa",
+   "file": "File:Chiesa ed Ospizio di S. Galla - Plate 177 - Giuseppe Vasi.jpg",
+   "maxw": 960,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chip": {
+    "text": "La vecchia chiesa, di Vasi",
+    "cue": "@stava in"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@vicino alla",
+   "file": "File:Roma, Piazza della Bocca della verità.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Piazza Bocca della Verità",
+    "cue": "@Bocca della"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Accanto",
+   "file": "File:Livio Odescalchi (1655-1713), by Jakob-Ferdinand Voet.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Livio Odescalchi",
+    "cue": "@gli Odescalchi"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@un ospizio",
+   "file": "File:Chiesa ed Ospizio di S. Galla - Plate 177 - Giuseppe Vasi.jpg",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "chip": {
+    "text": "La chiesa e l'ospizio",
+    "cue": "@per i poveri"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Poi negli anni",
+   "file": "File:S.Galla Roma.jpg",
+   "maxw": 700,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "chip": {
+    "text": "La chiesa demolita",
+    "cue": "@per fare spazio"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Ma Galla",
+   "file": "File:Roma, chiesa di Santa Galla - Altare, lato anteriore.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "L'altare della vecchia chiesa",
+    "cue": "@Galla non"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@nel 1940",
+   "big": "1940",
+   "small": [
+    "la chiesa nuova",
+    "alla Garbatella"
+   ],
+   "lead": -0.3
+  },
+  {
+   "type": "photo",
+   "cue": "@una chiesa nuova",
+   "file": "File:Roma (Q. Ostiense) - S. Galla 1 Esterno.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Santa Galla, oggi",
+    "cue": "@qui alla"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, al",
+  "question": [
+   "Il marito o la barba?",
+   "Tu che cosa sceglievi?"
+  ],
+  "q_cue": "@che cosa avresti",
+  "file": "/home/claude/davicino/data/maps/garbatella_9.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

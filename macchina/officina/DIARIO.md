@@ -750,3 +750,28 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 3. **`voice.py` fermo sul 429 giornaliero:** aggiunto il controllo (`PerDay` nel messaggio → si ferma senza riprovare), anche nella copia del repository. Le vie aggiunte in questo giro sono ora anche in `macchina/chi-era/data/zones.json` del repository (prima restavano nella copia `davicino`).
 4. **`streetmap.py`:** il nome della via deve essere quello di OpenStreetMap («Piazza di Tor San Michele»), non quello della scheda; se no la mappa non evidenzia niente e nessun controllo lo segnala.
 5. Restano i punti dei giri precedenti (`rivedi16.py` che riscrive `eur`, Centocelle senza schede del centro, 7/1 di Prati tenuto per Una è falsa Prati 6, i 4 approvati in `attesa/`, Garbatella e Centocelle ancora vuote l'8/1).
+
+## Giro del 21/12 alle 1:07 (1:10-1:35): Chi era? Garbatella 9 → fermo per limite di Gemini (da riprendere dopo le 9)
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 1:10-1:13 | Repository già clonati, ma `fetch` e `reset` insieme oltre i 2 minuti: interrotto a metà, `origin/main` locale era rimasto vecchio (82642f8) e il primo `reset` ha riportato indietro il clone. Accorto confrontando con `git ls-remote`, riallineato a 56f393d (macchina) e 1c5f63f (magazzino). Ambiente vuoto: segreti, collegamenti, `davicino`, `ambiente.sh` ok (TETTO_EUR 5,96). |
+| 2-3. Esiti e decisioni | 1:13 | Ultimi tre esiti: in coda. 294 decisioni, nessuna nuova. |
+| 4. Buco | 1:13-1:16 | `piano_avanti.py`: 0 giorni nuovi. `piano_dal_pacco.py`: 0 riempite, 137 allineate, 19 da guardare. 6/1 Centocelle (niente schede del centro) e 7/1 Prati (tenuto) saltati; poi **ven 8/1, seconda casella di Chi era?, Garbatella**. Schede del centro: saltate rank 13 Regina degli Apostoli (la bomba: l'orologio dell'Albergo Rosso, fermo per le bombe, esce il 30/12), 14 Moletta (immagini deboli), 15 Costantino (basilica di San Paolo, Dipinto qui del 17/1), 16 Sant'Eurosia (Dipinto qui del 3/1), 17 Conce (zona Ostiense, Air Terminal il 4/1 e stazione il 15/1). Scelta la **rank 22, via di Santa Galla**. Lucchetto `5cb14a3`. |
+| 5. Fatti e immagini | 1:16-1:24 | L'agente per le pagine web è rimasto fermo 5 minuti su una richiesta di permesso: nessuna pagina letta (errore già scritto nel giro delle 7:07 del 20/12). Fatti dalla scheda «confermato», più Wikipedia via API. 13 immagini da Commons (tre 429 di 12, 48 e 34 s e uno di 29, rispettati). Mappa ok, via aggiunta a `zones.json` del repository. |
+| 5. Voce | 1:21-1:28 | Copione di 135 parole, 1 lettura Umbriel riuscita (58,2 s; con le pause 54,9 s, reel 58,2 s). Whisper, due modelli: «vedova» si sente «bitova/vetova», «console» si sente «consul». La rilettura della frase è stata rifiutata: **limite giornaliero** (100 richieste al giorno), riparte alle 9:00. |
+| Chiusura | 1:28-1:35 | Come da regola: esito «fermo», niente montaggio né revisori. Materiali nel magazzino (commit `a66731d`), scheda in `specs/garbatella_9.json` con i tempi controllati (`controlla.py`: nessun problema). Lucchetto tolto. Spesa: circa 0,03 € (1.467 token audio). |
+
+### Come riprendere (primo giro dopo le 9)
+
+1. `getimg.py` con i titoli «File:…» della scheda (o le stesse immagini dal magazzino) e `streetmap.py garbatella_9 "Via di Santa Galla" "#B04E37"`.
+2. Voce: `voci/chi-era-garbatella-via-di-santa-galla-v0-da-correggere.mp3` come `work/garbatella_9/voice.wav`; `chi_era_nuovo.py`, `align.py`; rileggere con Umbriel solo «Galla era una nobile romana, figlia del console Simmaco. Si sposò, e dopo un anno era già vedova.» (nella lettura intera sta tra 8,8 s e «I medici», taglio nelle pause) e montarla; di nuovo `align.py` (dopo aver tolto `voice_raw.wav` e `words_raw.json`), `fit_voice.py garbatella_9 51.8 55.0`, `controlla.py`.
+3. `produci_chiera.py`, foglio, `zona_sicura.py`, revisori, coda. Voce finale nel magazzino come `…-v1.mp3`; la riga e il file `v0` si tolgono. Prima di mettere in coda ricontrollare l'8/1 (i Perché…? possono averlo preso).
+
+### Da sistemare (giro del 21/12 alle 1:07)
+
+1. **Il controllo del limite giornaliero in `voice.py` non funzionava:** cercava `PerDay` nei primi 300 caratteri dell'errore, ma Google lo scrive dopo. Per questo il giro ha riprovato: almeno 6 richieste rifiutate (senza costo) prima di riconoscere il limite. Corretto in `voice.py` e in `quiz/voci.py` (leggono l'errore intero).
+2. **Le 100 richieste sono finite all'1:2x**, ma nel registro delle spese dalle 9 del 20/12 le letture riuscite sono circa 30. Le altre non risultano: forse contano anche le richieste rifiutate o ripetute, o c'è un'altra chat che usa la chiave. Da guardare in AI Studio.
+3. **I giri dalle 2:07 alle 8:07 non possono produrre** voci: conviene che leggano questo esito e chiudano subito.
+4. **Ambiente:** dopo un `fetch` interrotto confrontare sempre `git ls-remote origin main` con `git rev-parse origin/main` prima del `reset`.
+5. **Non usare l'agente per le pagine web** nei giri senza persona (5 minuti persi).
