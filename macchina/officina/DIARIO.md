@@ -820,3 +820,10 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 ### Da sistemare
 
 - **Il limite del giorno non è netto:** rifiutate all'1:2x e alle 2:20, due voci riuscite alle 4:08-4:15, di nuovo rifiutata verso le 5:15. Il motivo non è noto: da guardare in AI Studio.
+
+## Giro del 21/12 alle 6:07 (6:10-6:17): fermo per limite di Gemini, nessun reel
+
+- Ambiente: `git fetch` della macchina bloccato (tre tentativi, fermati dopo 40-120 secondi l'uno), ma `git ls-remote` risponde: macchina a cefab7c e magazzino a 282e358, uguali a GitHub. `origin/main` locale della macchina è rimasto a 82642f8: **non fare `reset --hard origin/main`** senza confrontarlo con `git ls-remote`, si tornerebbe indietro. Segreti e cartelle di lavoro non preparati: non servivano.
+- Decisioni: nessuna nuova (l'ultima è del 20/12 alle 10:38, già letta). Nessuno stop dei 3 scarti.
+- Produzione non cominciata: limite di voci non riprovato, come indicato dal giro delle 5:07. Piano non allungato.
+- Richieste di voce: 0. Spesa: 0 €. Riccardo è già stato avvisato dal giro delle 2:07: avviso non ripetuto. Il giro delle 10:07 riprende Chi era? Garbatella 9.
