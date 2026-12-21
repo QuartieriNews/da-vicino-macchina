@@ -799,3 +799,24 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 - Decisioni: 294 nella pagina-coda, nessuna nuova. Nessuno stop dei 3 scarti.
 - Produzione non cominciata: voci di Gemini finite all'1:2x, il contatore riparte alle 9:00 (limite non riprovato, ci si basa sull'esito dell'1:07). Piano non allungato.
 - Richieste di voce: 0. Spesa: 0 €. Riccardo è già stato avvisato dal giro delle 2:07: avviso non ripetuto. Il giro delle 10:07 riprende Chi era? Garbatella 9.
+
+## Giro del 21/12 alle 5:07 (5:10-05:16): fermo per limite di Gemini, nessun reel
+
+| Passo | Che cosa |
+|---|---|
+| Ambiente | Primo `fetch` dei due repository insieme interrotto dopo 2 minuti; rifatto in sottofondo, ok (macchina 53054bd, verificata con `git ls-remote`; magazzino 282e358). Segreti, `davicino`, `ambiente.sh` (TETTO_EUR 5,99), clone sparso di `uscite`: pronti. |
+| Esiti e decisioni | Nessuno stop dei 3 scarti. 294 decisioni, nessuna nuova. |
+| Buco | Ripreso Chi era? Garbatella 9: l'8/1 della Garbatella nel pacco è ancora vuoto. `piano_avanti.py`: 0 giorni nuovi. `piano_dal_pacco.py`: 1 casella riempita, 19 da guardare; `lancio.json` rimesso com'era perché la pagina-coda non è stata ripubblicata: lo rifà il prossimo giro che produce. |
+| Preparazione | Le 12 immagini e la mappa prese dal magazzino, nessuna richiesta a Wikimedia. Lettura v0 allineata (0,959): «vedova» si sente ancora «bitova». |
+| Voce | **1 richiesta, rifiutata** (429, limite giornaliero), non riprovata. Il tentativo è stato fatto perché, dopo il rifiuto dell'1:2x, il Perché…? Centocelle 8 aveva ottenuto due voci tra le 4:08 e le 4:15. |
+
+**Richieste di voce: 1, rifiutata. Spesa: 0 €.** Niente montaggio né revisori. Riccardo è già stato avvisato dal giro delle 2:07: avviso non ripetuto, va nel riepilogo delle 8:07.
+
+### Per il giro che riprende Garbatella 9 (dopo le 9)
+
+1. Al posto di `getimg.py`: `python3 macchina/officina/immagini_dal_magazzino.py macchina/officina/specs/garbatella_9.json` (nuovo, prende immagini e crediti dal catalogo). La mappa è `chi-era-garbatella-mappa-via-di-santa-galla.jpg`, da salvare come `davicino/data/maps/garbatella_9.png`.
+2. Tagli della frase da rifare nella lettura v0, nel mezzo delle pause: **8,1 s** (pausa 7,59-8,66) e **16,2 s** (pausa 15,64-16,67). Livello medio della voce intorno alla frase da pareggiare prima di montarla.
+
+### Da sistemare
+
+- **Il limite del giorno non è netto:** rifiutate all'1:2x e alle 2:20, due voci riuscite alle 4:08-4:15, di nuovo rifiutata alle 5:2x. Il motivo non è noto: da guardare in AI Studio.
