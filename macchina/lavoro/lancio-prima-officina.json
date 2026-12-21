@@ -1779,8 +1779,17 @@
     "giorno": "sab 16/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-montesacro-08",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche montesacro 08",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-16 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "dom 17/1",
@@ -2854,8 +2863,17 @@
     "giorno": "gio 14/1",
     "formato": "reel",
     "rubrica_giorno": "Il weekend",
-    "slot": null,
-    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+    "slot": {
+     "id": "perche-centocelle-08",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche centocelle 08",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-14 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "ven 15/1",
@@ -5232,8 +5250,17 @@
     "giorno": "mer 13/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-ostia-8",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Ostia 8 - Piazza Tor San Michele",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 14/1",

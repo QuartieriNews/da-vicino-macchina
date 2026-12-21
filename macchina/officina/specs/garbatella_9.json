@@ -7,7 +7,7 @@
   "kind": "Via",
   "name": "di Santa Galla"
  },
- "narration": "Alla Garbatella c'è una via per una donna che preferì la barba a un secondo marito. È via di Santa Galla. Galla era una nobile romana, figlia del console Simmaco. Si sposò, e dopo un anno era già vedova. I medici, racconta papa Gregorio Magno, la avvertirono: se non ti risposi, ti crescerà la barba. Lei scelse lo stesso di restare sola, con Dio. La sua chiesa stava in centro, vicino alla Bocca della Verità. Accanto, nel Seicento, gli Odescalchi aprirono un ospizio per i poveri che non avevano dove dormire. Poi, negli anni Trenta, per fare spazio alla via del Mare, la chiesa fu demolita. Ma Galla non sparì: nel 1940 le costruirono una chiesa nuova, qui alla Garbatella. E tu, al posto di Galla, che cosa avresti scelto: il marito o la barba?",
+ "narration": "Alla Garbatella c'è una via per una donna che preferì la barba a un secondo marito. È via di Santa Galla. Galla era una nobile romana, figlia del console Simmaco. I medici, racconta papa Gregorio Magno, la avvertirono: se non ti risposi, ti crescerà la barba. Lei scelse lo stesso di restare sola, con Dio. La sua chiesa stava in centro, vicino alla Bocca della Verità. Accanto, nel Seicento, gli Odescalchi aprirono un ospizio per i poveri che non avevano dove dormire. Poi, negli anni Trenta, per fare spazio alla via del Mare, la chiesa fu demolita. Ma Galla non sparì: nel 1940 le costruirono una chiesa nuova, qui alla Garbatella. E tu, al posto di Galla, che cosa avresti scelto: il marito o la barba?",
  "music": "/home/claude/da-vicino-materiali/musica/chi-era-medioevo-canossa-02.mp3",
  "fonti": "Galla, figlia del console Simmaco, vedova dopo un anno; i medici e la barba: Gregorio Magno, Dialoghi IV, 13 (Univ. Friburgo, Bibliothek der Kirchenväter); Vatican News, «Santa Galla vedova romana». Ospizio degli Odescalchi «per li poveri, che non hanno dove dormire»: G. Vasi, 1761, in Roman Art Lover. Chiesa vecchia verso la Bocca della Verità, demolita negli anni Trenta per la via del Mare; chiesa nuova del 1940 di Tullio Rossi: Turismo Roma, «Chiesa di Santa Galla»; it.wikipedia, «Chiesa di Santa Galla (Roma)», «Chiesa scomparsa di Santa Galla». Scheda «Soggetti da vicino» garbatella--chi-era--via-di-santa-galla (verifica: confermato).",
  "question_cue": "@Lei scelse",
@@ -64,19 +64,6 @@
     "text": "Avorio della famiglia dei Simmachi",
     "cue": "@figlia del"
    }
-  },
-  {
-   "type": "photo",
-   "cue": "@Si sposò",
-   "file": "File:Mosaic of Theodora - Basilica San Vitale (Ravenna, Italy).jpg",
-   "zoom": [
-    1.12,
-    1.0
-   ],
-   "pos": [
-    0.72,
-    0.5
-   ]
   },
   {
    "type": "photo",

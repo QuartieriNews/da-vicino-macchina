@@ -827,3 +827,23 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 - Decisioni: nessuna nuova (l'ultima è del 20/12 alle 10:38, già letta). Nessuno stop dei 3 scarti.
 - Produzione non cominciata: limite di voci non riprovato, come indicato dal giro delle 5:07. Piano non allungato.
 - Richieste di voce: 0. Spesa: 0 €. Riccardo è già stato avvisato dal giro delle 2:07: avviso non ripetuto. Il giro delle 10:07 riprende Chi era? Garbatella 9.
+
+## Giro del 21/12 alle 7:07 (7:10-7:40): Chi era? Garbatella 9 → in coda (8/1), senza richieste di voce
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 7:10-7:14 | `fetch` e `reset` dei due repository insieme entro i 2 minuti, uguali a `git ls-remote` (macchina 2382edd, magazzino e600222). Segreti, collegamenti, `davicino`, `ambiente.sh` ok (TETTO_EUR 5,99). Clone sparso di `uscite`. |
+| 2-3. Esiti e decisioni | 7:14 | Nessuno stop dei 3 scarti. 294 decisioni, nessuna nuova. |
+| 4. Buco | 7:14 | `piano_avanti.py`: 0 giorni nuovi. `piano_dal_pacco.py`: 2 caselle riempite, 137 allineate, 19 da guardare. Ripreso Garbatella 9: l'8/1 della Garbatella è ancora libero (vicini 7/1 Quizzone, 9/1 vuoto). |
+| 5. Voce | 7:15-7:16 | **0 richieste a Gemini, limite non riprovato.** Tolta dalla lettura v0 la frase «Si sposò, e dopo un anno era già vedova.» (taglio 12,72-16,38 s, nelle pause): «un secondo marito» e «se non ti risposi» dicono già che Galla è vedova, e la didascalia lo scrive. Tolta anche la sua scena. `align.py` 0,952, `fit_voice.py 51.8 57`: 52,6 s di voce. Whisper medium sente bene il resto; «console» resta poco chiaro (probabilità 0,24, quasi «consul»), segnalato a Riccardo nella nota. Immagini e mappa dal magazzino, nessuna richiesta a Wikimedia. |
+| 6. Montaggio e cancello | 7:16-7:25 | HyperFrames: render in 4 min 25 s, 55,9 s. Foglio guardato: ok. `zona_sicura.py`: nessuna frase vietata (i «fuori zona» sono scritte nelle foto e nomi della mappa). Revisori: **8 e 7,5, «coda»**, nessun fatto dubbio. Il revisore del reel segnala scritte sovrapposte a 27-29 s: fotogrammi guardati ogni mezzo secondo, transizione pulita, falso allarme. |
+| 6. Coda e originale | 7:25-7:37 | Ven 8/1 alle 13:15. Pagina-coda viva uguale al repository; pubblicata al primo invio, **versione 74**. Originale in `attesa/chi-era-garbatella-9.mp4` con la riga in `attesa/indice.json` (ramo `uscite`, commit `b2ff167`). |
+| 7. Magazzino e spese | 7:37-7:40 | Voce v1 al posto della v0 (commit `6f63e58`). Solo i revisori: circa 0,01 €. `eur` in `lavoro/spesa.json` ricorretto a mano (5,4944: `rivedi16.py` lo aveva riscritto più basso). |
+
+**Richieste di voce: 0. Per il riepilogo delle 8:07:** un reel in più in coda (Garbatella 8/1); niente più da riprendere dopo le 9.
+
+### Da sistemare (giro del 21/12 alle 7:07)
+
+1. **Quando il limite delle voci ferma un reel per una sola frase, prima provare a togliere la frase:** costa zero e qui avrebbe chiuso il reel già all'1:07.
+2. **`magazzino_chi_era.py`** lascia vuota la voce nel catalogo se manca `voice_meta.json` (lettura ripresa dal magazzino): scritta «Umbriel» a mano.
+3. **`didascalia_chi_era.py`** scrive «autore ignoto (CC BY 2.5)» per l'avorio del Victoria and Albert Museum: corretto a mano nella didascalia; nel cartello finale resta «autore ignoto», mentre il credito sulla scena è giusto.

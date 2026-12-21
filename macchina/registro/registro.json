@@ -2064,6 +2064,52 @@
   ],
   "titolo": "Garbatella 8 - Via della Stazione Ostiense"
  },
+ "chi-era-garbatella-9": {
+  "account": "garbatella",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-garbatella-9/chi-era-garbatella-9.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-garbatella-9",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "Santa Galla, la nobile romana che preferì la barba a un secondo marito",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-21T06:23:30+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-21T06:23:30+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-21T06:23:30+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-21: pronto per la coda",
+    "quando": "2026-12-21T06:25:23+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-21T06:25:23+00:00"
+   }
+  ],
+  "titolo": "Garbatella 9 - Via di Santa Galla"
+ },
  "chi-era-marconi-1": {
   "account": "marconi",
   "confermato_il": "2026-11-23T10:28:18.865Z",
