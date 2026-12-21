@@ -1205,6 +1205,52 @@
   ],
   "titolo": "Centocelle 8 - Via di Tor Sapienza"
  },
+ "chi-era-centocelle-9": {
+  "account": "centocelle",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/chi-era-centocelle-9/chi-era-centocelle-9.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "chi-era-centocelle-9",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "chi-era",
+  "soggetto": "centocelle--chi-era--piazza-teofrasto",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-21T08:18:56+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-21T08:18:56+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-21T08:18:56+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-21: pronto per la coda",
+    "quando": "2026-12-21T08:31:39+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-21T08:31:39+00:00"
+   }
+  ],
+  "titolo": "Centocelle 9 - Piazza Teofrasto"
+ },
  "chi-era-cinecitta-1": {
   "account": "cinecitta",
   "file": {

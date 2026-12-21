@@ -2740,8 +2740,17 @@
     "giorno": "mer 6/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-centocelle-9",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Centocelle 9 - Piazza Teofrasto",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 7/1",
@@ -4225,8 +4234,17 @@
     "giorno": "sab 16/1",
     "formato": "reel",
     "rubrica_giorno": "I VIP del quartiere",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-garbatella-08",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche garbatella 08",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-16 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "dom 17/1",

@@ -847,3 +847,27 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 1. **Quando il limite delle voci ferma un reel per una sola frase, prima provare a togliere la frase:** costa zero e qui avrebbe chiuso il reel già all'1:07.
 2. **`magazzino_chi_era.py`** lascia vuota la voce nel catalogo se manca `voice_meta.json` (lettura ripresa dal magazzino): scritta «Umbriel» a mano.
 3. **`didascalia_chi_era.py`** scrive «autore ignoto (CC BY 2.5)» per l'avorio del Victoria and Albert Museum: corretto a mano nella didascalia; nel cartello finale resta «autore ignoto», mentre il credito sulla scena è giusto.
+
+## Giro del 21/12 alle 8:07 (8:10-9:40): Chi era? Centocelle 9 → in coda (6/1)
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 8:10-8:15 | `fetch` e `reset` dei due repository entro i 2 minuti, uguali a `git ls-remote` (macchina 5592d37, magazzino 6f63e58). Segreti, collegamenti, `davicino`, `ambiente.sh` ok (TETTO_EUR 5,99). Clone sparso di `uscite`. |
+| 2-3. Esiti e decisioni | 8:15 | Nessuno stop dei 3 scarti. Nessuna decisione nuova (l'ultima è del 20/12 alle 10:38). |
+| 4. Buco | 8:15-8:17 | `piano_avanti.py`: 0 giorni nuovi. `piano_dal_pacco.py`: 0 riempite, 139 allineate, 19 da guardare. Il buco più vicino è **mer 6/1, Chi era? Centocelle**. I giri dal 20/12 lo saltavano per «schede del centro finite», ma `quote_zone.py` ne conta 71 del centro: finite sono solo quelle con `rank` alto. Tra le altre, `rank` 80, **piazza Teofrasto** (zona Prenestino-Centocelle). Vicini 5/1 Perché…? n.6 e 7/1 Quizzone 4. Temi dei 10 giorni prima e dopo: il più vicino è il Perché…? n.7 sulle strade con i nomi di fiori (27/12, 10 giorni prima), argomento diverso. La targa della piazza si vede nel Quizzone 4 del 7/1: qui non usata. Lucchetto `3fee1fc`. |
+| 5. Copione e immagini | 8:17-8:30 | Copione di 133 parole. Aneddoti detti come tali («si racconta»). Wikimedia con `wm.py` e `getimg.py` (attese di 1-48 s, rispettate). Scartata la coppa del Louvre (nudo). |
+| 5. Attesa | 8:30-9:01 | Voce non chiesta prima dell'azzeramento delle 9: materiali pronti, poi mezz'ora di attesa. |
+| 5. Voce | 9:01-9:03 | 1 lettura Vindemiatrix, **54,7 s al primo colpo**; `align.py` 0,926. |
+| 6. Montaggio e cancello | 9:03-9:31 | Tre render (4-5 min l'uno). Il primo: apertura troppo scura, statua di Teofrasto con la testa tagliata, un cartellino troncato: corretti. Revisori sul secondo: **6,5 e 7,5, «modifica»**, il nome «Eudemo» è incerto (altre edizioni di Gellio hanno Menedemo). Frase riletta senza nome (1 richiesta) e montata nelle pause (37,6-41,45 s). Terzo render, 58,6 s; `zona_sicura.py`: nessuna frase vietata. Revisori: **6,5 e 8, «coda»**, nessun fatto dubbio. |
+| 6. Coda e originale | 9:31-9:36 | `fetch` prima della coda: un Perché…? Garbatella 8 (16/1), nessun conflitto. Pagina-coda viva uguale al repository; aggiornata al primo invio, **versione 75**. Originale in `attesa/chi-era-centocelle-9.mp4` (ramo `uscite`, commit `8f6a072`). |
+| 7. Magazzino e spese | 9:36-9:40 | Voce, mappa e immagini (commit `93187ae`). Circa 0,04 €: voci 0,03 (1.504 token), revisori 0,01. `eur`, `usd` e `voci_tts_eur` in `lavoro/spesa.json` ricorretti a mano. |
+
+**Richieste di voce: 2.**
+
+### Da sistemare (giro del 21/12 alle 8:07)
+
+1. **Centocelle non è senza schede del centro:** ne restano circa 70, quasi tutte su persone che danno il nome alle vie (botanici, artisti), con punteggi intorno a 5-6. Da saltare solo quelle fuori dalle zone dei revisori (Tor Sapienza, Collatino, Torre Spaccata), finché la regia non decide.
+2. **`crea_hf_chiera.py`: uno zoom iniziale alto (1,5) ingrandisce sempre dal centro** e taglia la testa delle figure, `from`/`to` non bastano. Conviene ritagliare prima l'immagine e registrarla in `credits.json` con « (ritaglio)»; `magazzino_chi_era.py` poi scrive un indirizzo di Commons che non esiste, corretto a mano nel catalogo.
+3. **Cartellini:** oltre circa 45 lettere vengono troncati senza avviso.
+4. **Il giro delle 8:07 cade a cavallo dell'azzeramento delle 9:** quando il limite è finito conviene preparare tutto e chiedere la voce alle 9:01.
+5. Restano: gli approvati in `attesa/` senza giorno (Una è falsa Prati 6, Montesacro 4, Centocelle 6 e Il Quizzone Ostia 5), le voci finite prima del previsto, `rivedi16.py` che riscrive `eur`.

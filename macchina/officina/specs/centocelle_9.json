@@ -1,0 +1,261 @@
+{
+ "slug": "centocelle_9",
+ "account": "Centocelle",
+ "color": "#6A4C8C",
+ "mun": "V",
+ "street": {
+  "kind": "Piazza",
+  "name": "Teofrasto"
+ },
+ "narration": "A Centocelle c'è una piazza che porta il nome di un filosofo scelto con un sorso di vino. È piazza Teofrasto. Ma chi era? Nasce a Lesbo quasi duemilaquattrocento anni fa. Si chiama Tirtamo. Si racconta che fu Aristotele, il suo maestro, a cambiargli nome: Teofrasto, per la grazia con cui parlava. Quando Aristotele è vecchio, gli allievi chiedono: chi guiderà la scuola? Lui non fa nomi. Si fa portare due vini, uno di Rodi e uno di Lesbo. Li assaggia. Sono buoni tutti e due, ma quello di Lesbo è più dolce. Un altro allievo veniva da Rodi. Teofrasto, da Lesbo. Tutti capirono. Guidò la scuola per trentacinque anni. E scrisse due grandi trattati sulle piante: è il padre della botanica. E tu, lo sapevi che dietro questa piazza c'è una gara di vini?",
+ "music": "/home/claude/davicino/music/antica_1.mp3",
+ "fonti": "Teofrasto di Ereso (Lesbo), 371-287 a.C. circa: nome di nascita Tirtamo e cambio di nome attribuito ad Aristotele (Strabone, Diogene Laerzio; per i moderni è un aneddoto); prova dei vini di Rodi e di Lesbo e l'altro allievo di Rodi (Eudemo o Menedemo secondo le edizioni: il nome non si dice): Aulo Gellio, Notti attiche XIII 5 (aneddoto); guida del Liceo per 35 anni, circa 2000 allievi, i due trattati sulle piante: Wikipedia, «Teofrasto»; La storia delle piante, trad. F. Ferri Mancini, Roma, Loescher 1900. Scheda «Soggetti da vicino» centocelle--chi-era--piazza-teofrasto (verifica: confermato).",
+ "question_cue": "@Ma chi era?",
+ "subs_from": "@È piazza Teofrasto",
+ "opening": {
+  "file": "File:Teofrasto Orto botanico PA.jpg",
+  "zoom": [
+   1.0,
+   1.1
+  ],
+  "dark": 0.15,
+  "zone": "Centocelle",
+  "text": [
+   "Scelto con un",
+   "sorso di vino"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@il nome di",
+   "file": "File:Graffiti in Centocelle 22.JPG",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Centocelle, oggi",
+    "cue": "@un filosofo"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È piazza Teofrasto",
+   "file": "/home/claude/davicino/data/maps/centocelle_9.png",
+   "zone": "Centocelle · Municipio V",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "photo",
+   "cue": "@Nasce a Lesbo",
+   "file": "File:Molyvos.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "L'isola di Lesbo, in Grecia",
+    "cue": "@duemilaquattrocento anni"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Si chiama Tirtamo",
+   "file": "File:Theophrastus. Line engraving by S. Beyssent after Mlle C. Re Wellcome V0005784.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Teofrasto",
+    "sub": "nato Tirtamo",
+    "cue": "@Tirtamo"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@fu Aristotele",
+   "file": "File:Aristotle Altemps Inv8575.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Aristotele, Palazzo Altemps a Roma",
+    "cue": "@il suo maestro"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@per la grazia",
+   "file": "File:Teofrasto Orto botanico PA (ritaglio).jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Teofrasto, Orto botanico di Palermo",
+    "cue": "@con cui"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Quando Aristotele",
+   "file": "File:Sanzio 01 Plato Aristotle.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Aristotele, a destra, dipinto da Raffaello",
+    "cue": "@vecchio, gli"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@chi guiderà",
+   "file": "File:Athens Aristotle's Lyceum.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Il Liceo di Aristotele, ad Atene",
+    "cue": "@la scuola?"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Si fa portare",
+   "file": "File:Rhodian wine amphora GR 1864.7-5.167.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "Un'anfora da vino di Rodi",
+    "cue": "@uno di Rodi"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Li assaggia",
+   "file": "File:Kylix, stemless MET DP1657.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Una coppa da vino greca",
+    "cue": "@assaggia"
+   },
+   "crop": [
+    0.03,
+    0.03,
+    0.97,
+    0.97
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@ma quello di",
+   "file": "File:Black figure amphora, Dionysos and satyrs, 530-500 BC, AM Syracuse, 121520x.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "L'uva e il vino, su un vaso greco",
+    "cue": "@è più dolce"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Un altro allievo",
+   "file": "File:Lindos Rhodes 3.jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "L'isola di Rodi",
+    "cue": "@da Rodi"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@da Lesbo. Tutti",
+   "file": "File:Eresos Lesvou from road.jpg",
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "chip": {
+    "text": "Ereso, il paese di Teofrasto",
+    "cue": "@Tutti capirono"
+   },
+   "from": [
+    0.35,
+    0.3
+   ],
+   "to": [
+    0.45,
+    0.3
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@Guidò la scuola",
+   "file": "File:The School of Athens by Raffaello Sanzio da Urbino (ritaglio).jpg",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "chip": {
+    "text": "I filosofi antichi, dipinti da Raffaello",
+    "cue": "@per trentacinque"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@E scrisse",
+   "file": "File:Theodorus Gaza, preface.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "La sua opera sulle piante, in latino",
+    "cue": "@sulle piante"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@è il padre",
+   "file": "File:Beifuß (Wiener Dioskurides).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Una pianta in un codice antico",
+    "cue": "@della botanica"
+   }
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, lo",
+  "question": [
+   "Dietro la piazza,",
+   "una gara di vini: lo sapevi?"
+  ],
+  "q_cue": "@E tu, lo",
+  "file": "/home/claude/davicino/data/maps/centocelle_9.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}
