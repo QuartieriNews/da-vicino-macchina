@@ -55,7 +55,7 @@ def main():
                 break
             print("risposta senza audio:", cand.get("finishReason"), flush=True)
         except urllib.error.HTTPError as e:
-            msg = e.read()[:300].decode(errors="replace").replace(chiave, "***")
+            msg = e.read()[:4000].decode(errors="replace").replace(chiave, "***")
             print("HTTP", e.code, msg, flush=True)
             if e.code in (402, 400, 403):
                 sys.exit(1)  # credito finito o richiesta sbagliata: non si riprova

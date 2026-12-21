@@ -571,6 +571,32 @@ Una prova sicura non c'è: il nome resta un piccolo mistero.
 Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 Centocelle… da vicino.
 
+## 24 · Montesacro · PERCHÉ a Jonio?
+
+- Puntata: montesacro-08, voce Umbriel, nel pacco il 16/1 alle 18:55 (giorno libero; 17 giorni dopo il viadotto del 30/12 e 11 dopo la «Una è falsa» Montesacro 4 del 5/1, in coda, che cita Jonio solo per la profondità; nessun Perché di Montesacro il 15 o il 17).
+- Domanda: «Perché la metro B1 si ferma a Jonio?»
+- Fatti: la B1 apre il 13/6/2012 da Bologna a Conca d'Oro; Jonio apre il 21/4/2015, anniversario della fondazione di Roma (Webuild; Wikipedia). Nel primo progetto (lavori dall'autunno 2005) le fermate erano Nomentana, Sant'Agnese/Annibaliano, Libia e Conca d'Oro; nell'aprile 2007 il Comune toglie la fermata sulla Nomentana (all'incrocio con viale XXI Aprile) e annuncia il prolungamento fino a piazzale Jonio (Wanted in Rome, 15/4/2007; Wikipedia: «al suo posto si decise per un prolungamento»). Nei programmi del Comune la B1, nella configurazione finale, arriva alla Bufalotta, a ridosso del GRA (BEI, sintesi non tecnica Conca d'Oro-Jonio). Progetti oltre Jonio: tre fermate, Vigne Nuove-Mosca-Bufalotta (Conferenza dei servizi del 24/9/2010, poi accantonato: Wikipedia; Quarzo); sette fermate annunciate dall'assessora Meleo (Abitare a Roma); «prolungamento con sistema a fune» nelle linee guida del PUMS (Roma Servizi per la Mobilità) e people mover (RomaToday); nel PUMS approvato dalla Città metropolitana il 13/12/2024 il prolungamento c'è (Carteinregola). Oggi il Comune punta su A oltre Battistini, B oltre Rebibbia e linea D (lettera al MIT da 1,27 miliardi, WLTV 2/12/2026; Fanpage): la B1 non c'è.
+- Temi contesi: metro o impianto a fune (Comune e Municipio III su posizioni diverse, RomaToday); detto solo che i progetti sono stati tanti, senza prendere posizione.
+- Non detto: il motivo esatto della rinuncia alla fermata Nomentana (per Wanted in Rome proteste dei residenti e costi, per Wikipedia la stabilità degli edifici); se e quando arriveranno i fondi.
+- Al giro: nessun altro reel nel pacco o in coda su Bufalotta o sul prolungamento (cercati «Bufalotta», «B1», «Jonio», «people mover»).
+- Fonti: https://www.wantedinrome.com/news/new-plans-for-metro-b1.html · https://it.wikipedia.org/wiki/Linea_B_(metropolitana_di_Roma) · https://www.webuildgroup.com/en/media/press-releases/salini-impregilo-completes-the-last-section-of-the-b1-line-of-rome-s-metro/ · https://www.eib.org/files/pipeline/20110100_nts_it.pdf · https://romamobilita.it/sites/default/files/Linee_Guida_PUMS.pdf · https://www.romatoday.it/zone/montesacro/val-melaina/funicolare-jonio-bufalotta-caudo.html · https://abitarearoma.it/meleo-sette-nuove-fermate-la-linea-b1-della-metro-roma/ · https://www.carteinregola.it/dossier-mobilita-25-marzo-terzo-incontro-metropolitane/ · https://www.wltv.it/il-campidoglio-chiede-127-miliardi-al-governo-per-la-metropolitana/
+
+Copione:
+
+Perché la metro B1 si ferma a Jonio?
+
+Siamo a Montesacro, al capolinea Jonio. Qui la B1 finisce. Ma nei programmi del Comune doveva andare molto più lontano: fino alla Bufalotta, a ridosso del Grande Raccordo Anulare.
+
+C'è un dettaglio che conoscono in pochi. All'inizio, Jonio non era nemmeno nel progetto: la linea doveva fermarsi a Conca d'Oro. Nel 2007 il Comune rinuncia a una fermata sulla Nomentana, e al suo posto allunga la linea fino a qui. Jonio apre il 21 aprile 2015, il giorno del Natale di Roma.
+
+Poi, per andare oltre, i progetti si moltiplicano: con tre fermate, con sette, e perfino con un impianto a fune.
+
+E allora, perché la metro si ferma ancora a Jonio? Il resto della linea è rimasto sulla carta. Il prolungamento è scritto nei piani della mobilità, ma oggi il Comune punta su altre opere: la A oltre Battistini, la B oltre Rebibbia e la nuova linea D.
+
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+
+Montesacro… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.

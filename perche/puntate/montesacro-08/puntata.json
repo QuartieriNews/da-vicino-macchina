@@ -1,0 +1,303 @@
+{
+  "numero": 8,
+  "seguito": "a Jonio",
+  "quartiere": "Montesacro",
+  "titolo": "Perché la metro B1 si ferma a Jonio?",
+  "durata": 73.0,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "metro B1, Jonio, Montesacro, Bufalotta, Grande Raccordo Anulare, Conca d'Oro, Nomentana, Natale di Roma, impianto a fune, Battistini, Rebibbia, linea D, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "ferma1": "ferma",
+    "jonio1": "jonio",
+    "siamo": "siamo",
+    "capolinea": "capolinea",
+    "finisce": "finisce",
+    "programmi": "programmi",
+    "lontano": "lontano",
+    "bufalotta": "bufalotta",
+    "raccordo": "raccordo",
+    "dett": "c'è",
+    "inizio": "all'inizio",
+    "progetto": "progetto",
+    "conca": "conca",
+    "y2007": "2007",
+    "nomentana": "nomentana",
+    "posto": "posto",
+    "allunga": "allunga",
+    "qui": {
+      "parola": "qui",
+      "dopo": "allunga"
+    },
+    "jonio3": {
+      "parola": "jonio",
+      "dopo": "qui"
+    },
+    "apre": "apre",
+    "natale": "natale",
+    "poi": "poi",
+    "moltiplicano": "moltiplicano",
+    "tre": "tre",
+    "sette": "sette",
+    "fune": "fune",
+    "risp": {
+      "parola": "e",
+      "dopo": "fune"
+    },
+    "perche2": {
+      "parola": "perché",
+      "dopo": "risp"
+    },
+    "resto": "resto",
+    "carta": "carta",
+    "prolungamento": "prolungamento",
+    "piani": "piani",
+    "oggi": "oggi",
+    "opere": "opere",
+    "battistini": "battistini",
+    "rebibbia": "rebibbia",
+    "nuova": "nuova",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "nuova"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "progetti",
+      "da": "poi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "jonio1",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "capolinea",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "finisce",
+      "sposta": -0.05,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "lontano",
+      "sposta": -0.4,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "bufalotta",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "raccordo",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "conca",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y2007",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-940",
+      "su": "nomentana",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "allunga",
+      "sposta": -0.1,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "qui",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "apre",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-700",
+      "su": "natale",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "poi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "tre",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "sette",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "fune",
+      "sposta": -0.25,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "perche2",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "resto",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-700",
+      "su": "carta",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "piani",
+      "sposta": -0.1,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "oggi",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-760",
+      "su": "battistini",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "rebibbia",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "nuova",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Wanted in Rome, 15/4/2007: tolta la fermata della B1 su via Nomentana (incrocio con viale XXI Aprile), dopo l'annuncio del prolungamento fino a piazzale Jonio — https://www.wantedinrome.com/news/new-plans-for-metro-b1.html",
+    "Wikipedia, «Linea B (metropolitana di Roma)»: la diramazione B1, la fermata Nomentana eliminata e «al suo posto» il prolungamento verso piazzale Jonio; aperture del 13/6/2012 e del 21/4/2015; i progetti oltre Jonio — https://it.wikipedia.org/wiki/Linea_B_(metropolitana_di_Roma)",
+    "Webuild, comunicato del 21/4/2015: consegnata la tratta Conca d'Oro-Jonio nel giorno dell'anniversario della fondazione di Roma — https://www.webuildgroup.com/en/media/press-releases/salini-impregilo-completes-the-last-section-of-the-b1-line-of-rome-s-metro/",
+    "BEI, sintesi non tecnica del prolungamento Conca d'Oro-Jonio: nei programmi del Comune la B1 arriva alla Bufalotta, a ridosso del GRA — https://www.eib.org/files/pipeline/20110100_nts_it.pdf",
+    "Roma Servizi per la Mobilità, linee guida del PUMS: «prolungamento con sistema a fune della linea B1 Jonio-Bufalotta» — https://romamobilita.it/sites/default/files/Linee_Guida_PUMS.pdf",
+    "Abitare a Roma: l'assessora Meleo annuncia sette nuove fermate tra Jonio e Bufalotta-Porta di Roma — https://abitarearoma.it/meleo-sette-nuove-fermate-la-linea-b1-della-metro-roma/",
+    "RomaToday: people mover o metro tra Jonio e Bufalotta, Comune e Municipio III su posizioni diverse — https://www.romatoday.it/zone/montesacro/val-melaina/funicolare-jonio-bufalotta-caudo.html",
+    "Carteinregola, dossier mobilità (2026): il prolungamento della B1 oltre Jonio è nel PUMS approvato il 13/12/2024 — https://www.carteinregola.it/dossier-mobilita-25-marzo-terzo-incontro-metropolitane/",
+    "WLTV, 2/12/2026: la richiesta di 1,27 miliardi del Campidoglio al MIT (metro A oltre Battistini, linea D, metro B oltre Rebibbia) — https://www.wltv.it/il-campidoglio-chiede-127-miliardi-al-governo-per-la-metropolitana/"
+  ]
+}
