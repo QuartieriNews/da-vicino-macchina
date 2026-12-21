@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+# file di lavoro dei giri dell'officina: video e anteprime non vanno nel repository (originali nel ramo uscite, attesa/)
+macchina/coda/v/
+macchina/coda/p/
+macchina/lavoro/giro16/
+macchina/innesto/rifatti/*/*.mp4
