@@ -557,14 +557,16 @@ Ostia… da vicino.
 - Al giro: nessun reel di Centocelle nel pacco o in coda usa l'origine del nome (cercati «Centum Cellae» e «cento stanze»). L'acquedotto compare nel Perché n.3 (16/12, il tram senza fili) e nel Dipinto qui del 3/1 e del 17/1: angolo diverso, a più di 10 giorni dal n.3. Il nome delle strade (R1, 27/12) è un tema diverso.
 - Fonti: https://www.ilpost.it/2020/05/16/storia-nomi-quartieri-di-roma/ · https://en.wikipedia.org/wiki/Prenestino-Centocelle · https://en.wikipedia.org/wiki/Aqua_Alexandrina · https://collections.vam.ac.uk/item/O1309950/aqueducts---arcade-of-photograph-parker-john-henry · https://gutenberg.org/ebooks/73752.html.images
 
+- Voce (21/12): «Più di centocinquant'anni fa» diventa «Nell'Ottocento» e «perché Centocelle?» diventa «perché si chiama Centocelle?», perché Whisper sentiva «centocinchiant'anni» e «per chi»; il copione qui sotto è quello letto.
+
 Copione:
 
 Perché il quartiere si chiama Centocelle?
 Siamo in via dei Pioppi, a Centocelle. Tra le case corrono gli archi dell'acquedotto Alessandrino: il tratto più lungo ancora in piedi.
 Il nome viene dal latino centum cellae: cento celle, cioè cento stanze, cento ambienti. Ma di cosa? Le ipotesi sono due.
 La prima: qui c'era una cittadella militare, con tante stanze per i soldati. C'è chi dice che l'abbia voluta l'imperatore Costantino.
-C'è un dettaglio che conoscono in pochi. Più di centocinquant'anni fa, un archeologo inglese fotografò questi archi, e scrisse che si trovavano «a Cento Celle».
-E allora, perché Centocelle? Secondo la seconda ipotesi, che diverse fonti considerano più solida, le celle erano proprio gli archi dell'acquedotto, uno dopo l'altro, come tante stanze in fila.
+C'è un dettaglio che conoscono in pochi. Nell'Ottocento, un archeologo inglese fotografò questi archi, e scrisse che si trovavano «a Cento Celle».
+E allora, perché si chiama Centocelle? Secondo la seconda ipotesi, che diverse fonti considerano più solida, le celle erano proprio gli archi dell'acquedotto, uno dopo l'altro, come tante stanze in fila.
 Una prova sicura non c'è: il nome resta un piccolo mistero.
 Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 Centocelle… da vicino.

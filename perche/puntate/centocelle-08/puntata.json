@@ -3,7 +3,7 @@
   "seguito": "Centocelle",
   "quartiere": "Centocelle",
   "titolo": "Perché il quartiere si chiama Centocelle?",
-  "durata": null,
+  "durata": 72.9,
   "audio": {
     "voce": "assets/audio/voce.mp3",
     "musica": "assets/audio/musica.mp3",
@@ -14,15 +14,88 @@
     "glossario_trascrizione": "Centocelle, via dei Pioppi, acquedotto Alessandrino, centum cellae, cento celle, cittadella militare, imperatore Costantino, archeologo inglese, Cento Celle, Quartieri News."
   },
   "ancore": {
-    "inizio": 0,
-    "luogo": "siamo",
-    "passato": "torniamo",
-    "oggi": "fino",
-    "risposta": {
-      "parola": "perché",
-      "dopo": "oggi"
+    "hook": 0,
+    "chiama1": "chiama",
+    "cc1": "centocelle",
+    "siamo": "siamo",
+    "pioppi": "pioppi",
+    "archi1": "archi",
+    "alessandrino": "alessandrino",
+    "tratto": "tratto",
+    "piedi": "piedi",
+    "nome": "nome",
+    "latino": "latino",
+    "centum": "centum",
+    "cento1": "cento",
+    "stanze1": "stanze",
+    "ambienti": "ambienti",
+    "cosa": "cosa",
+    "ipotesi1": "ipotesi",
+    "due": "due",
+    "ip1": {
+      "parola": "la",
+      "dopo": "due"
     },
-    "chiusura": "ogni",
+    "cittadella": "cittadella",
+    "soldati": "soldati",
+    "dice": "dice",
+    "costantino": "costantino",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "costantino"
+    },
+    "ottocento": "nell'ottocento",
+    "archeologo": "archeologo",
+    "fotografo": "fotografò",
+    "archi2": {
+      "parola": "archi",
+      "dopo": "fotografo"
+    },
+    "scrisse": "scrisse",
+    "cc": {
+      "parola": "cento",
+      "dopo": "scrisse"
+    },
+    "risp": {
+      "parola": "e",
+      "dopo": "cc"
+    },
+    "perche2": {
+      "parola": "perché",
+      "dopo": "risp"
+    },
+    "secondo": "secondo",
+    "fonti": "fonti",
+    "solida": "solida",
+    "celle2": {
+      "parola": "celle",
+      "dopo": "solida"
+    },
+    "archi3": {
+      "parola": "archi",
+      "dopo": "celle2"
+    },
+    "uno": "uno",
+    "altro": "l'altro",
+    "stanze2": {
+      "parola": "stanze",
+      "dopo": "altro"
+    },
+    "fila": "fila",
+    "mist": {
+      "parola": "una",
+      "dopo": "fila"
+    },
+    "prova": "prova",
+    "nonce": {
+      "parola": "non",
+      "dopo": "prova"
+    },
+    "mistero": "mistero",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "mistero"
+    },
     "cta": {
       "parola": "quale",
       "dopo": "chiusura"
@@ -31,51 +104,237 @@
   "scene": [
     {
       "nome": "gancio",
-      "da": "inizio"
+      "da": "hook"
     },
     {
-      "nome": "passato",
-      "da": "passato"
+      "nome": "luogo",
+      "da": "siamo"
     },
     {
-      "nome": "oggi",
-      "da": "oggi"
+      "nome": "nome",
+      "da": "nome"
+    },
+    {
+      "nome": "prima",
+      "da": "ip1"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
     },
     {
       "nome": "risposta",
-      "da": "risposta"
+      "da": "risp"
+    },
+    {
+      "nome": "mistero",
+      "da": "mist"
     }
   ],
   "effetti": [
     {
+      "suono": "pop-760",
+      "su": "cc1",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
       "suono": "whoosh",
-      "su": "passato",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "pioppi",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "archi1",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "alessandrino",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "tratto",
+      "sposta": -0.3,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "piedi",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "nome",
       "sposta": -0.25,
       "vol": 0.35
     },
     {
       "suono": "colpo",
-      "su": "passato",
-      "sposta": 0.12,
-      "vol": 0.9
+      "su": "centum",
+      "sposta": -0.1,
+      "vol": 0.6
+    },
+    {
+      "suono": "pop-760",
+      "su": "cento1",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "stanze1",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "cosa",
+      "sposta": -0.15,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-820",
+      "su": "ipotesi1",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "due",
+      "sposta": -0.1,
+      "vol": 0.3
     },
     {
       "suono": "whoosh",
-      "su": "oggi",
+      "su": "ip1",
       "sposta": -0.25,
       "vol": 0.35
     },
     {
+      "suono": "pop-760",
+      "su": "cittadella",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "soldati",
+      "sposta": -0.3,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-700",
+      "su": "dice",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
       "suono": "colpo",
-      "su": "oggi",
+      "su": "costantino",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
       "sposta": 0.1,
-      "vol": 0.9
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "archeologo",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "fotografo",
+      "sposta": 0.0,
+      "vol": 0.34
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "scrisse",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "cc",
+      "sposta": -0.2,
+      "vol": 0.32
     },
     {
       "suono": "whoosh",
-      "su": "risposta",
+      "su": "risp",
       "sposta": -0.25,
       "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "secondo",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "solida",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "archi3",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "uno",
+      "sposta": -0.1,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-700",
+      "su": "stanze2",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "mist",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "nonce",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-880",
+      "su": "mistero",
+      "sposta": -0.3,
+      "vol": 0.32
     },
     {
       "suono": "whoosh-breve",
@@ -95,5 +354,12 @@
       "sposta": -0.05,
       "vol": 0.32
     }
+  ],
+  "fonti": [
+    "Il Post, 16/5/2020, articolo sulla storia dei nomi dei quartieri di Roma: Centocelle viene dal latino centum cellae, cento stanze o ambienti; l'origine è incerta: per Wikipedia un'antica caserma militare, per fonti più accreditate gli archi dell'acquedotto — https://www.ilpost.it/2020/05/16/storia-nomi-quartieri-di-roma/",
+    "Wikipedia (en), «Prenestino-Centocelle»: il nome deriva dalla fortezza Centum Cellae attribuita a Costantino — https://en.wikipedia.org/wiki/Prenestino-Centocelle",
+    "Wikipedia (en), «Aqua Alexandrina»: il tratto in elevato più lungo corre a Centocelle lungo via dei Pioppi e via degli Olmi — https://en.wikipedia.org/wiki/Aqua_Alexandrina",
+    "Victoria and Albert Museum, fotografia di John Henry Parker (1867-70), arcate dell'acquedotto «at Cento Celle» — https://collections.vam.ac.uk/item/O1309950/aqueducts---arcade-of-photograph-parker-john-henry",
+    "John Henry Parker, «The Archaeology of Rome», parte VIII (Gutenberg): l'acquedotto arriva «al luogo chiamato Cento-Celle» — https://gutenberg.org/ebooks/73752.html.images"
   ]
 }
