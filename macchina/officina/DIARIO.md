@@ -819,4 +819,4 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 
 ### Da sistemare
 
-- **Il limite del giorno non è netto:** rifiutate all'1:2x e alle 2:20, due voci riuscite alle 4:08-4:15, di nuovo rifiutata alle 5:2x. Il motivo non è noto: da guardare in AI Studio.
+- **Il limite del giorno non è netto:** rifiutate all'1:2x e alle 2:20, due voci riuscite alle 4:08-4:15, di nuovo rifiutata verso le 5:15. Il motivo non è noto: da guardare in AI Studio.
