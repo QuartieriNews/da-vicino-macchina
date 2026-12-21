@@ -597,6 +597,31 @@ Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 
 Montesacro… da vicino.
 
+## 25 · Garbatella · PERCHÉ il mare?
+
+- Puntata: garbatella-08, voce Vindemiatrix, nel pacco il 16/1 alle 18:45 (giorno libero; 12 giorni dopo il Quizzone Garbatella 6 del 4/1 sul nome Concordia e il 1920; nessun Perché della Garbatella il 15 o il 17). Storia «da cercare» trovata il 21/12: la Garbatella nata per il porto di mare che non c'è mai stato. Quartiere vero (piazza Brin), non zona vicina.
+- Domanda: «Perché la Garbatella è nata pensando al mare?»
+- Fatti: il 18/2/1920 il re Vittorio Emanuele III posa la prima pietra in piazza Benedetto Brin (Wanted in Rome; Città Nuova; Immobiliare.it); la lapide è a destra dell'arco della piazza (Understanding Rome) e nomina, con l'Istituto per le case popolari, l'Ente autonomo per lo sviluppo marittimo e industriale di Roma, lo SMIR (trascrizione in Archidiap). Lo SMIR era presieduto da Paolo Orlando (Archidiap; Cara Garbatella); tra i suoi compiti il porto sulla spiaggia di Ostia, il grande canale marittimo tra il porto di Ostia e Roma e il porto interno presso la basilica di San Paolo (Roma Tre Press, «Ecosistema Ostiense», 2026; The Arteller); la Garbatella nasce per gli operai della zona industriale sottostante (Roma Tre, locandina Memo; Cara Garbatella). Per mancanza di fondi le opere portuali non si fanno (The Arteller; Cara Garbatella: progetto accantonato nel 1922 per il bilancio dello Stato); lo SMIR viene soppresso nel 1923 (Cara Garbatella: marzo 1923; Rerum Romanarum; Loggia Garibaldi). La ferrovia Roma-Ostia apre nel 1924 (Rerum Romanarum: convenzione con la SEFI del febbraio 1924, inaugurazione del 10 agosto; scuola Piero della Francesca: «inaugurata da Mussolini il 10 agosto 1924»).
+- Attenzione: il piccolo «Porto fluviale» sotto il ponte dell'Industria è esistito davvero (dal 1912 agli anni Cinquanta-Sessanta, Tiberland): il copione parla del «grande porto interno» del piano dello SMIR, mai fatto.
+- Non detto: chi ha voluto sopprimere lo SMIR (per alcune fonti il nuovo governo fascista contrario a una Roma industriale): solo il fatto e l'anno.
+- Fonti: https://wantedinrome.com/news/garbatella-romes-garden-city.html · https://archidiap.com/beta/assets/uploads/2018/05/garbatella-1.pdf · https://understandingrome.substack.com/p/quartieri-i-garbatella · https://caragarbatella.it/garbatella-borgo-marinaro-si-ma-fu-soltanto-un-progetto/ · https://caragarbatella.it/garba100-ok/ · https://romatrepress.uniroma3.it/wp-content/uploads/2026/09/ecosistema-ostiense.pdf · https://www.thearteller.com/il-centenario-della-garbatella/ · https://apps.uniroma3.it/ateneo/memo/files/pub_Locandina_a0a2b4c9-f982-4046-9973-7914c2dcbba9.pdf · https://www.rerumromanarum.com/2018/10/stabilimento-roma.html · https://www.loggiagaribaldi1436.it/2024/09/10/paolo-orlando/
+
+Copione:
+
+Perché la Garbatella è nata pensando al mare?
+
+Siamo in piazza Benedetto Brin, alla Garbatella. Accanto all'arco c'è una lapide: qui, il 18 febbraio 1920, il re Vittorio Emanuele III posa la prima pietra del quartiere.
+
+C'è un dettaglio che conoscono in pochi. Sulla lapide, insieme alle case popolari, c'è un ente dal nome strano: l'Ente per lo sviluppo marittimo e industriale di Roma. Marittimo. Ma qui il mare non c'è.
+
+Il piano dell'ingegnere Paolo Orlando era grandioso: un porto sulla spiaggia di Ostia, e un canale accanto al Tevere fino a un grande porto interno, qui sotto, vicino alla basilica di San Paolo. Così le navi sarebbero arrivate fino alle fabbriche dell'Ostiense. E la Garbatella nasce per i loro operai.
+
+E allora, perché le navi non sono mai arrivate? Mancano i soldi: il porto e il canale restano sulla carta, e nel 1923 l'ente viene chiuso. Della grande idea resta il treno per Ostia, che apre nel 1924. E il quartiere cresce lo stesso.
+
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+
+Garbatella… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.

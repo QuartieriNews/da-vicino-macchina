@@ -1,0 +1,309 @@
+{
+  "numero": 8,
+  "seguito": "il mare",
+  "quartiere": "Garbatella",
+  "titolo": "Perché la Garbatella è nata pensando al mare?",
+  "durata": 77.3,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Garbatella, piazza Benedetto Brin, lapide, Vittorio Emanuele III, Ente per lo sviluppo marittimo e industriale di Roma, Paolo Orlando, Ostia, Tevere, basilica di San Paolo, Ostiense, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "garb1": "garbatella",
+    "mare1": "mare",
+    "siamo": "siamo",
+    "brin": "brin",
+    "arco": "all'arco",
+    "lapide": "lapide",
+    "y1920": "1920",
+    "re": "re",
+    "pietra": "pietra",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "pietra"
+    },
+    "lapide2": {
+      "parola": "lapide",
+      "dopo": "dett"
+    },
+    "case": "case",
+    "strano": "strano",
+    "ente": {
+      "parola": "l'ente",
+      "dopo": "strano"
+    },
+    "marittimo": "marittimo",
+    "marittimo2": {
+      "parola": "marittimo",
+      "dopo": "marittimo"
+    },
+    "maren": {
+      "parola": "mare",
+      "dopo": "marittimo2"
+    },
+    "piano": "piano",
+    "orlando": "orlando",
+    "porto1": {
+      "parola": "porto",
+      "dopo": "piano"
+    },
+    "ostia1": "ostia",
+    "canale": "canale",
+    "tevere": "tevere",
+    "interno": "interno",
+    "paolo2": {
+      "parola": "paolo",
+      "dopo": "interno"
+    },
+    "navi": "navi",
+    "fabbriche": "fabbriche",
+    "nasce": "nasce",
+    "operai": "operai",
+    "risp": {
+      "parola": "e",
+      "dopo": "operai"
+    },
+    "perche2": {
+      "parola": "perché",
+      "dopo": "risp"
+    },
+    "mancano": "mancano",
+    "soldi": "soldi",
+    "carta": "carta",
+    "y1923": "1923",
+    "chiuso": "chiuso",
+    "idea": "idea",
+    "treno": "treno",
+    "y1924": "1924",
+    "cresce": "cresce",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "cresce"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "piano",
+      "da": "piano"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "mare1",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "brin",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "lapide",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1920",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-940",
+      "su": "pietra",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-760",
+      "su": "case",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "ente",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "marittimo2",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-700",
+      "su": "maren",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "piano",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "ostia1",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "canale",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "interno",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "paolo2",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "navi",
+      "sposta": -0.1,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "fabbriche",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "operai",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "perche2",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "soldi",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "carta",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "colpo",
+      "su": "y1923",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-880",
+      "su": "treno",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "cresce",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "Wanted in Rome, «Garbatella, Rome's garden city»: la prima pietra in piazza Brin il 18/2/1920 alla presenza del re Vittorio Emanuele III — https://wantedinrome.com/news/garbatella-romes-garden-city.html",
+    "Archidiap, «Borgata-giardino Garbatella»: il testo della lapide (il re, l'Ente autonomo per lo sviluppo marittimo e industriale, l'Istituto delle case popolari, «fondato oggi XVIII febbraio MCMXX») e Paolo Orlando presidente dello SMIR — https://archidiap.com/beta/assets/uploads/2018/05/garbatella-1.pdf",
+    "Understanding Rome: la lapide dell'inaugurazione è a destra dell'arco di piazza Brin — https://understandingrome.substack.com/p/quartieri-i-garbatella",
+    "Cara Garbatella, «Garbatella borgo marinaro? Sì, ma fu soltanto un progetto»: il canale navigabile accanto al Tevere fino a un porto interno poco a valle di San Paolo, accantonato per il bilancio dello Stato; l'ente sciolto nel 1923 — https://caragarbatella.it/garbatella-borgo-marinaro-si-ma-fu-soltanto-un-progetto/",
+    "Roma Tre Press, «Ecosistema Ostiense» (2026): i compiti dello SMIR (porto sulla spiaggia di Ostia, canale marittimo, porto interno presso la basilica di San Paolo) — https://romatrepress.uniroma3.it/wp-content/uploads/2026/09/ecosistema-ostiense.pdf",
+    "The Arteller, «Il centenario della Garbatella»: per mancanza di fondi le opere portuali e marittime non vennero mai realizzate — https://www.thearteller.com/il-centenario-della-garbatella/",
+    "Università Roma Tre, locandina Memo: la Garbatella programmata per «alloggiare specialmente gli operai della zona industriale» — https://apps.uniroma3.it/ateneo/memo/files/pub_Locandina_a0a2b4c9-f982-4046-9973-7914c2dcbba9.pdf",
+    "Rerum Romanarum, «Stabilimento Roma»: soppressione dello SMIR nel 1923 e ferrovia Roma-Ostia del 1924 — https://www.rerumromanarum.com/2018/10/stabilimento-roma.html",
+    "Loggia Garibaldi, «Paolo Orlando»: lo SMIR soppresso ai primi del 1923 — https://www.loggiagaribaldi1436.it/2024/09/10/paolo-orlando/"
+  ]
+}
