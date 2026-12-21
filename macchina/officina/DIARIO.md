@@ -792,3 +792,10 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 - Decisioni: 294 nella pagina-coda, nessuna nuova. Nessuno stop dei 3 scarti.
 - Produzione non cominciata: voci di Gemini finite all'1:2x, il contatore riparte alle 9:00 (limite non riprovato, ci si basa sull'esito dell'1:07). Piano non allungato.
 - Richieste di voce: 0. Spesa: 0 €. Riccardo è già stato avvisato dal giro delle 2:07: avviso non ripetuto. Il giro delle 10:07 riprende Chi era? Garbatella 9.
+
+## Giro del 21/12 alle 4:07 (4:10-4:15): fermo per limite di Gemini, nessun reel
+
+- Ambiente: primo `fetch` dei due repository insieme interrotto dopo 2 minuti, rifatto uno alla volta; macchina a 1ac86f6 (verificata con `git ls-remote`), magazzino a a66731d. Segreti e cartelle di lavoro non preparati: non servivano.
+- Decisioni: 294 nella pagina-coda, nessuna nuova. Nessuno stop dei 3 scarti.
+- Produzione non cominciata: voci di Gemini finite all'1:2x, il contatore riparte alle 9:00 (limite non riprovato, ci si basa sull'esito dell'1:07). Piano non allungato.
+- Richieste di voce: 0. Spesa: 0 €. Riccardo è già stato avvisato dal giro delle 2:07: avviso non ripetuto. Il giro delle 10:07 riprende Chi era? Garbatella 9.
