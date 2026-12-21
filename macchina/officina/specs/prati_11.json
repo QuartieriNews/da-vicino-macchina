@@ -1,0 +1,263 @@
+{
+ "slug": "prati_11",
+ "account": "I Prati",
+ "color": "#8E3B46",
+ "mun": "I",
+ "street": {
+  "kind": "Via",
+  "name": "Leone IV"
+ },
+ "narration": "Nel quartiere Prati c'è una via che arriva alle mura del Vaticano. È via Leone Quarto. Un papa che difese San Pietro con un muro. Ottocentoquarantasei. I saraceni saccheggiano San Pietro, rimasta fuori dalle mura di Roma. L'anno dopo Leone diventa papa, e Borgo prende fuoco. Si racconta che il papa lo fermò con una benedizione. Nell'ottocentoquarantanove i saraceni tornano. Davanti a Ostia trovano le navi di Napoli, e perdono. Alcuni prigionieri finiscono a costruire il muro di Leone, intorno a San Pietro, con quarantaquattro torri. Nasce la Città Leonina, cioè Borgo. Quasi sette secoli dopo, Raffaello e i suoi allievi dipingono tutto in Vaticano: l'incendio, la battaglia, i prigionieri. E tu, passando in via Leone Quarto, sapevi di quale Leone si parla?",
+ "music": "/home/claude/davicino/music/medievale_b.mp3",
+ "fonti": "Leone IV, la lega navale con Napoli e i campani, la vittoria davanti a Ostia, i prigionieri usati come manodopera per le mura della Civitas Leoniana, le 44 torri, il saccheggio di San Pietro dell'846: Treccani, Enciclopedia dei Papi, «Leone IV, santo». L'incendio di Borgo dell'847 spento, secondo il Liber Pontificalis, con la benedizione del papa; la Battaglia di Ostia dipinta nella Stanza dell'Incendio di Borgo: Musei Vaticani. Il nome della strada lungo le mura vaticane: delibera comunale dell'8 maggio 1885 (Rerum Romanarum). Scheda «Soggetti da vicino» prati--chi-era--via-leone-quarto (verifica: confermato).",
+ "question_cue": "@Un papa che",
+ "subs_from": "@È via Leone",
+ "opening": {
+  "file": "File:Battle of Ostia (Raphael) (ritaglio).jpg",
+  "zoom": [
+   1.0,
+   1.08
+  ],
+  "dark": 0.3,
+  "zone": "Prati",
+  "text": [
+   "Un papa",
+   "contro i saraceni"
+  ]
+ },
+ "scenes": [
+  {
+   "type": "photo",
+   "cue": "@una via che",
+   "file": "File:Cetatea Vatican.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Le mura del Vaticano, a Prati",
+    "cue": "@mura del"
+   }
+  },
+  {
+   "type": "plaque",
+   "cue": "@È via Leone",
+   "file": "/home/claude/davicino/data/maps/prati_11.png",
+   "zone": "Prati · Municipio I",
+   "credit": "© OpenStreetMap"
+  },
+  {
+   "type": "print",
+   "cue": "@Un papa che",
+   "file": "File:Leo IV. Leone IV, papa.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "crop": [
+    0.184,
+    0.183,
+    0.844,
+    0.7
+   ],
+   "namecard": {
+    "title": "Leone IV",
+    "sub": "papa dall'847 all'855",
+    "cue": "@difese San"
+   }
+  },
+  {
+   "type": "date",
+   "cue": "@Ottocentoquarantasei",
+   "big": "846",
+   "small": [
+    "i saraceni",
+    "a San Pietro"
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@saraceni saccheggiano",
+   "file": "File:Old St Peter's Basilica, Rome, about the year 1450 restored from ancient authorities (cropped).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "L'antica San Pietro, ricostruita in un disegno",
+    "cue": "@rimasta fuori"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@L'anno dopo",
+   "file": "File:Raphael - Fire in the Borgo.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "L'incendio di Borgo, Raffaello e allievi",
+    "cue": "@e Borgo"
+   },
+   "crop": [
+    0.4,
+    0.22,
+    0.97,
+    0.97
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@Si racconta",
+   "file": "File:Raphael - Fire in the Borgo.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Il papa benedice dalla loggia",
+    "cue": "@una benedizione"
+   },
+   "crop": [
+    0.515,
+    0.175,
+    0.7,
+    0.5
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@Nell'ottocentoquarantanove",
+   "file": "File:Battle of Ostia (Raphael).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "La battaglia di Ostia, Raffaello e allievi",
+    "cue": "@saraceni tornano"
+   },
+   "crop": [
+    0.39,
+    0.15,
+    0.8,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@Davanti a",
+   "file": "File:Battle of Ostia (Raphael) (ritaglio).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Il papa ringrazia per la vittoria",
+    "cue": "@e perdono"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@Alcuni prigionieri",
+   "file": "File:Battle of Ostia (Raphael).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "I prigionieri, nell'affresco",
+    "cue": "@finiscono a"
+   },
+   "crop": [
+    0.47,
+    0.49,
+    0.81,
+    0.93
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "@intorno a",
+   "file": "File:Torre Giovanni Giardini Vaticani 20110705.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Un tratto delle mura, nei Giardini Vaticani",
+    "cue": "@con quarantaquattro"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Nasce la",
+   "file": "File:Passetto di Borgo Rome 20150424.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "Il Passetto di Borgo",
+    "cue": "@cioè Borgo"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "@Quasi sette",
+   "file": "File:Raffaello Sanzio.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "namecard": {
+    "title": "Raffaello",
+    "sub": "pittore, in un autoritratto",
+    "cue": "@Raffaello e"
+   }
+  },
+  {
+   "type": "print",
+   "cue": "@l'incendio la",
+   "file": "File:Incendio di borgo 04.jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "type": "print",
+   "cue": "@la battaglia",
+   "file": "File:Battle of Ostia (Raphael).jpg",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "chip": {
+    "text": "La Stanza dell'Incendio, Musei Vaticani",
+    "cue": "@i prigionieri"
+   },
+   "crop": [
+    0.03,
+    0.1,
+    0.97,
+    0.94
+   ]
+  }
+ ],
+ "closing": {
+  "cue": "@E tu, passando",
+  "question": [
+   "Sapevi di quale Leone",
+   "parla questa via?"
+  ],
+  "q_cue": "@E tu, passando",
+  "file": "/home/claude/davicino/data/maps/prati_11.png",
+  "credit": "© OpenStreetMap",
+  "zoom": [
+   1.18,
+   1.12
+  ]
+ }
+}

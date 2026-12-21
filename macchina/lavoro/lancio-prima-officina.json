@@ -1747,8 +1747,17 @@
     "giorno": "mer 13/1",
     "formato": "reel",
     "rubrica_giorno": "Chi era?",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "chi-era-montesacro-9",
+     "rubrica": "chi-era",
+     "rubrica_nome": "Chi era?",
+     "titolo": "Montesacro 9 - Via delle Isole Curzolane",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "gio 14/1",
@@ -6493,8 +6502,17 @@
     "giorno": "lun 18/1",
     "formato": "reel",
     "rubrica_giorno": "Il Quizzone",
-    "slot": null,
-    "manca": "manca: nessun contenuto approvato e mai uscito per questa pagina"
+    "slot": {
+     "id": "perche-monteverde-08",
+     "rubrica": "perche",
+     "rubrica_nome": "Perché…?",
+     "titolo": "perche monteverde 08",
+     "formato": "reel",
+     "livello": "in calendario",
+     "stato_reel": "in calendario",
+     "nota": "nel pacco il 2027-01-18 (piano_dal_pacco.py)"
+    },
+    "manca": null
    },
    {
     "giorno": "mar 19/1",

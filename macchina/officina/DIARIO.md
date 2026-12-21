@@ -894,3 +894,26 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 3. **`magazzino_chi_era.py`** taglia i nomi a 70 lettere: due file di Commons con lo stesso inizio finiscono sullo stesso nome e il secondo si perde senza avviso (miniatura n. 169 aggiunta a mano). Anche l'indirizzo dei «(ritaglio)» va ancora corretto a mano.
 4. **`fit_voice.py`** accorcia poco quando whisper allunga le parole sopra le pause: conviene misurare i silenzi sull'audio.
 5. **Copioni con numeri in lettere:** contare le parole come si leggono («milleduecentonovantotto» vale cinque), restare sotto le 120.
+
+## Giro del 21/12 alle 12:07 (12:10-12:56): Chi era? Prati 11 → in coda (13/1)
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 12:10-12:12 | Il `reset` del prompt senza `fetch` portava ancora a 82642f8: `fetch` dei due repository, pochi secondi, poi `reset` (macchina ccb6fa0, magazzino 02f6f9f). Segreti, collegamenti, `davicino`, `ambiente.sh` ok (TETTO_EUR 6,08). Clone sparso di `uscite`. |
+| 2-3. Esiti e decisioni | 12:12 | Nessuno stop dei 3 scarti. Nessuna decisione nuova. |
+| 4. Buco | 12:12-12:15 | `piano_avanti.py`: 0 giorni nuovi. `piano_dal_pacco.py`: 1 riempita, 140 allineate, 19 da guardare. Saltati per gli stessi motivi del giro delle 10:07: 7/1 Prati, 8/1 Ostia e Centocelle, 11/1 Ostia e Centocelle. Scelto **mer 13/1 Prati, Chi era?**. Quota di Prati ora 1/4 (`quote_zone.py`), e Prati 9 era di Borgo: solo centro. Saltate rank 11 (piazza Adriana), 26 (piazza dei Quiriti: Quizzone dell'1/1), 23, 27-29 e 34-35 (zone Della Vittoria e Trionfale, o legame debole). Scelta la **rank 56, via Leone IV** (punteggio 7,94). |
+| 5. Fatti e immagini | 12:15-12:22 | Riletti Treccani, Musei Vaticani e la delibera del 1885. Sulla mappa la via di oggi **arriva** alle mura vaticane, non corre lungo di esse: corretto nel copione. Immagini: affreschi di Raffaello e allievi (magazzino e Commons, attese di 1-44 s rispettate). |
+| 5. Voce | 12:17-12:25 | **3 richieste** Vindemiatrix: lettura intera (122 parole, 64,8 s); una con tre frasi (whisper medium sentiva «spinse» per «spense», «costiggia», «bottiga»); una per la frase d'apertura corretta. Montate gratis; tolta «Ma chi era questo Leone?», pause a 0,46 s misurate sull'audio, velocità +3%. |
+| 6. Montaggio e cancello | 12:26-12:45 | Due montaggi: nel primo il ritaglio della loggia non mostrava il papa e il Passetto aveva i cassonetti in primo piano. Foglio guardato: ok. `zona_sicura.py` (sul primo e sul secondo): nessuna frase vietata, i «fuori zona» sono lettere lette dall'OCR nelle immagini. Revisori: **6,5 e 7, «coda»**, nessun fatto dubbio. |
+| 6. Coda e originale | 12:45-12:52 | `fetch` prima della coda: un Perché…? Prati 9 (Rai, viale Mazzini) per il 15/1, tema diverso. Pagina-coda viva uguale al repository, aggiornata al primo invio, **versione 77**. Originale (14,3 MB) in `attesa/chi-era-prati-11.mp4` (ramo `uscite`, commit `bc79a60`). |
+| 7. Magazzino e spese | 12:52-12:56 | Voce, mappa e 7 immagini (commit `c484b41`). Circa 0,05 €: voci 0,04 (2.143 token audio), revisori 0,01. `eur`, `usd` e `voci_tts_eur` ricorretti a mano. |
+
+**Richieste di voce: 3.**
+
+### Da sistemare (giro del 21/12 alle 12:07)
+
+1. **Prompt del turno:** manca sempre `git fetch origin main` prima del `reset`.
+2. **Vindemiatrix chiude alcune «e» in «i»** (spense, costeggia, bottega, sapevi): da ascoltare con whisper medium, evitare queste parole nei copioni.
+3. **`magazzino_chi_era.py`** ricarica come nuove le immagini già nel magazzino per un'altra pagina: tolti a mano due doppioni; indirizzo del «(ritaglio)» corretto a mano.
+4. **La stessa storia su due pagine:** la battaglia di Ostia è anche in Chi era? Ostia 7 (29/12). Le regole guardano solo la stessa pagina: segnalato nella nota per Riccardo.
+5. Restano senza giorno le 4 approvate in `attesa/` (Una è falsa Prati 6, Montesacro 4, Centocelle 6, Il Quizzone Ostia 5): proposte di giorno nel giro delle 10:07.
