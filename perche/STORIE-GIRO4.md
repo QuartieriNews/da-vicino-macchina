@@ -675,6 +675,33 @@ Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 
 Prati… da vicino.
 
+## 28 · Ostia · PERCHÉ il Kursaal?
+
+- Puntata: ostia-09, voce Vindemiatrix. Storia nuova (la tabella diceva «da cercare»). Zona principale: il lungomare di Ostia, allo sbocco della Colombo. Scartate prima: piazza dei Ravennati (già in Chi era? Ostia 5), Ponte della Scafa (zona vicina), palazzo del Pappagallo (risposta troppo ovvia: i colori). Lontano dalla n.8 (dune, 8/1): esce il 18/1.
+- Domanda: «Perché a Ostia il Kursaal, quello del trampolino dei film, è chiuso?»
+- Fatti: lo stabilimento apre il 15/6/1950, progetto di Attilio Lapadula con Pier Luigi Nervi (italia.it; Il Marforio 29/8/2026; Visit Ostia), allo sbocco della via Cristoforo Colombo (Turismo Roma); trampolino alto dieci metri con la K (Fanpage; LaPresse 8/8/2025; Il Faro online 27/5/2025); piscina e trampolino set di film degli anni Cinquanta e Sessanta (italia.it). La Regione Lazio pagò la ricostruzione del trampolino quasi trent'anni fa (Canale Dieci, 2/9/2024). Ultima stagione aperta il 2023; poi la concessione è scaduta e non è stata rinnovata (Abitare a Roma, giugno 2026; Il Faro online: chiusura nel 2024). Nel maggio 2025 il Comune lo assegna a un nuovo gestore (RomaToday, Il Messaggero), ma i danni delle mareggiate sono enormi (Canale Dieci, 22/5/2025) e gli operatori si ritirano davanti a costi stimati in milioni (Abitare a Roma). Estate 2026: tra i cinque stabilimenti che non riaprono (News Balneari). Il 28/7/2026 l'assessore Tobia Zevi: il Comune vuole riaprirlo dopo il Piano di utilizzazione degli arenili, con un bando pluriennale previsto per il 2027-2028 (Il Marforio; Adnkronos). A giugno 2026 interpellanza alla Camera del deputato Luciano Ciocchetti (Il Faro online 4/6/2026).
+- Due versioni (nella didascalia): il Comune prevede il bando nel 2027-2028; l'interpellanza chiede un intervento urgente del Governo per sicurezza, bonifica e recupero.
+- Non detto: niente occupazioni, droga o vandalismo; niente nomi di gestori; la data del 2027-2028 è detta come previsione.
+- Fonti: https://www.italia.it/it/lazio/cosa-fare/ostia-un-mare-di-scoperte · https://turismoroma.it/it/node/35011 · https://visitostia.tv/?p=8367 · https://www.fanpage.it/roma/ostia-in-vendita-a-350mila-euro-lo-storico-trampolino-del-kursaal-sara-acquistato-dalla-spagna/ · https://canaledieci.it/2024/09/02/ostia-perche-non-si-puo-portare-via-il-trampolino-del-kursaal-lo-pago-la-regione-lazio/ · https://abitarearoma.it/ostia-il-kursaal-rischia-di-crollare-il-trampolino-di-nervi-devastato-da-mareggiate-e-vandali-il-caso-arriva-alla-camera/ · https://www.romatoday.it/politica/kursaal-assegnato-nuovo-gestore.html · https://canaledieci.it/2025/05/22/campidoglio-concessioni-balneari-agli-opponenti-pure-una-spiaggia-sequestrata-dalla-procura/ · https://www.newsbalneari.com/ostia-balneare-2026-bandi-roghi-e-lidi-chiusi-una-stagione-nel-caos/ · https://www.ilmarforio.it/ostia-nuove-recinzioni-al-kursaal-accessi-interdetti-e-cartelli-lavori-in-corso-nello-storico-stabilimento/ · https://www.ilfaroonline.it/2026/06/04/ostia-il-caso-kursaal-arriva-in-parlamento-serve-un-intervento-urgente-contro-il-degrado/639431
+
+Copione:
+
+Perché a Ostia il Kursaal, quello del trampolino dei film, è chiuso?
+
+Siamo sul lungomare di Ostia, dove finisce la Colombo. Sopra la spiaggia si alza un trampolino di cemento alto dieci metri, con una grande K in cima. È il Kursaal. Ma i cancelli sono chiusi.
+
+Torniamo al 15 giugno 1950. Apre lo stabilimento progettato da Attilio Lapadula, con l'ingegnere Pier Luigi Nervi. La piscina e il trampolino finiscono nei film degli anni Cinquanta.
+
+C'è un dettaglio che conoscono in pochi. Il trampolino che vediamo oggi è stato ricostruito circa trent'anni fa, e a pagarlo è stata la Regione Lazio.
+
+Fino a oggi: dopo l'estate del 2023 il Kursaal non riapre più. Le mareggiate si mangiano la spiaggia e le prime cabine, e chi doveva gestirlo si tira indietro davanti a lavori da milioni.
+
+Perché è chiuso, allora? Perché rimetterlo in piedi costa tanto, e per ora nessuno lo gestisce. Il Comune vuole riaprirlo: secondo le ultime previsioni, con un bando nel 2027 o nel 2028.
+
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+
+Ostia… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.

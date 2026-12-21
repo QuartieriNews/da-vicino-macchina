@@ -1,0 +1,314 @@
+{
+  "numero": 9,
+  "seguito": "il Kursaal",
+  "quartiere": "Ostia",
+  "titolo": "Perché a Ostia il Kursaal, quello del trampolino dei film, è chiuso?",
+  "durata": 74.9,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "Ostia, Kursaal, trampolino, Colombo, K, Attilio Lapadula, Pier Luigi Nervi, stabilimento, Regione Lazio, mareggiate, cabine, bando, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "trampolino1": "trampolino",
+    "film1": "film",
+    "chiuso1": "chiuso",
+    "siamo": "siamo",
+    "lungomare": "lungomare",
+    "colombo": "colombo",
+    "sopra": "sopra",
+    "trampolino2": {
+      "parola": "trampolino",
+      "dopo": "sopra"
+    },
+    "cemento": "cemento",
+    "dieci": "dieci",
+    "k": "k",
+    "cima": "cima",
+    "kursaal2": {
+      "parola": "kursaal",
+      "dopo": "cima"
+    },
+    "cancelli": "cancelli",
+    "chiusi": "chiusi",
+    "torniamo": "torniamo",
+    "giugno": "giugno",
+    "y1950": "1950",
+    "apre": "apre",
+    "lapadula": "lapadula",
+    "nervi": "nervi",
+    "piscina": "piscina",
+    "film2": {
+      "parola": "film",
+      "dopo": "piscina"
+    },
+    "cinquanta": "cinquanta",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "cinquanta"
+    },
+    "trampolino3": {
+      "parola": "trampolino",
+      "dopo": "dett"
+    },
+    "ricostruito": "ricostruito",
+    "trent": "trent'anni",
+    "pagarlo": "pagarlo",
+    "regione": "regione",
+    "lazio": "lazio",
+    "oggi": "fino",
+    "y2023": "2023",
+    "riapre": "riapre",
+    "mareggiate": "mareggiate",
+    "cabine": "cabine",
+    "gestirlo": "gestirlo",
+    "indietro": "indietro",
+    "milioni": "milioni",
+    "risp": {
+      "parola": "perché",
+      "dopo": "milioni"
+    },
+    "rimetterlo": "rimetterlo",
+    "costa": "costa",
+    "nessuno": "nessuno",
+    "comune": "comune",
+    "riaprirlo": "riaprirlo",
+    "previsioni": "previsioni",
+    "bando": "bando",
+    "y2027": "2027",
+    "y2028": "2028",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "y2028"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "passato",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "oggi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "trampolino1",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "chiuso1",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "colombo",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "dieci",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "k",
+      "sposta": -0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "colpo",
+      "su": "cancelli",
+      "sposta": 0.2,
+      "vol": 0.45
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y1950",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-700",
+      "su": "lapadula",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "nervi",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "film2",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "ricostruito",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "trent",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "regione",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "oggi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y2023",
+      "sposta": -0.1,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh",
+      "su": "mareggiate",
+      "sposta": -0.2,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "cabine",
+      "sposta": -0.1,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "milioni",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "risp",
+      "sposta": 0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "costa",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "comune",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "bando",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "italia.it, Ostia, un mare di scoperte: Kursaal aperto il 15 giugno 1950, progetto di Attilio Lapadula ampliato da Pier Luigi Nervi; la piscina col trampolino set di film degli anni Cinquanta e Sessanta — https://www.italia.it/it/lazio/cosa-fare/ostia-un-mare-di-scoperte",
+    "Turismo Roma, Storia della balneazione: il Kursaal allo sbocco della via Cristoforo Colombo, progetto di Lapadula e Nervi — https://turismoroma.it/it/node/35011",
+    "Visit Ostia, Stabilimento Kursaal: inaugurato il 15 giugno 1950, costruito dalla Nervi & Bartoli; l'idea del trampolino di Lapadula — https://visitostia.tv/?p=8367",
+    "Fanpage: il trampolino con la K alta dieci metri — https://www.fanpage.it/roma/ostia-in-vendita-a-350mila-euro-lo-storico-trampolino-del-kursaal-sara-acquistato-dalla-spagna/",
+    "Canale Dieci, 2/9/2024: la Regione Lazio quasi trent'anni fa pagò la ricostruzione del trampolino — https://canaledieci.it/2024/09/02/ostia-perche-non-si-puo-portare-via-il-trampolino-del-kursaal-lo-pago-la-regione-lazio/",
+    "Abitare a Roma, giugno 2026: aperto l'ultima volta nell'estate 2023, concessione scaduta e non rinnovata, erosione e cabine distrutte, operatori ritirati davanti a costi stimati in milioni — https://abitarearoma.it/ostia-il-kursaal-rischia-di-crollare-il-trampolino-di-nervi-devastato-da-mareggiate-e-vandali-il-caso-arriva-alla-camera/",
+    "RomaToday, maggio 2025: il Comune assegna il Kursaal a un nuovo gestore — https://www.romatoday.it/politica/kursaal-assegnato-nuovo-gestore.html",
+    "News Balneari, 2026: Kursaal tra gli stabilimenti che non riaprono nell'estate 2026 — https://www.newsbalneari.com/ostia-balneare-2026-bandi-roghi-e-lidi-chiusi-una-stagione-nel-caos/",
+    "Il Marforio, 29/8/2026: il 28 luglio l'assessore Zevi conferma l'intenzione di riaprire dopo il Piano degli arenili, con un bando pluriennale previsto per il 2027-2028 — https://www.ilmarforio.it/ostia-nuove-recinzioni-al-kursaal-accessi-interdetti-e-cartelli-lavori-in-corso-nello-storico-stabilimento/",
+    "Il Faro online, 4/6/2026: interpellanza del deputato Luciano Ciocchetti — https://www.ilfaroonline.it/2026/06/04/ostia-il-caso-kursaal-arriva-in-parlamento-serve-un-intervento-urgente-contro-il-degrado/639431"
+  ]
+}
