@@ -648,6 +648,33 @@ Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 
 Monteverde… da vicino.
 
+## 27 · Prati · PERCHÉ il cavallo?
+
+- Puntata: prati-09, voce Vindemiatrix. Candidata Prati 1 ★ di `claude/rubrica-perche-candidate.md`. Zona vicina (Della Vittoria): per Prati è la seconda zona vicina su 9 puntate (l'altra è la n.6 del 2/1), quindi entro «1 su 4»; almeno 10 giorni dopo la n.6, che parla di piazza e viale Mazzini.
+- Domanda: «Perché accanto al quartiere Prati, in viale Mazzini, la Rai ha lasciato il palazzo del cavallo?»
+- Fatti: dal 31/1/2025 cessano le attività nella sede di viale Mazzini 14, dopo i controlli della Asl che trovano amianto oltre i limiti (LaPresse 14/1/2025 e 1/2/2025; Il Fatto Quotidiano 25/1/2025). Trasferimento della sede direzionale nell'immobile in affitto di via Alessandro Severo, approvato dal CdA nel giugno 2024 (LaPresse 28/6/2024); a maggio 2026 circa mille dipendenti lavorano lì, a Roma sud, vicino alla Colombo (Il Foglio 2/5/2026). Il cavallo di Francesco Messina è nei giardini davanti alla sede dal 5/11/1966, alto quasi cinque metri, fuso alla Fonderia Battaglia di Milano (Turismo Roma); per il viaggio era troppo grande per i ponti e le gallerie dell'Autostrada del Sole, gli hanno tagliato la coda e l'hanno rimessa sul posto (Balarm, 15/6/2023). Il cavallo «rimarrà al suo posto» in attesa del rientro (LaPresse 1/2/2025). Il 26/11/2026 la BEI presta 90 milioni per la riqualificazione: facciate e impianti nuovi, struttura mantenuta, bonifica dall'amianto, edificio di circa 32.000 m² degli anni Sessanta; lavori iniziati nel 2026, fine prevista entro la fine del 2031 (Teleborsa e Il Sole 24 Ore Radiocor, 26/11/2026).
+- Due versioni (nella didascalia): la Rai prevede di tornare; Il Foglio (2/5/2026) scrive che molti dubitano del ritorno. Le date più vecchie (consegna 2028, rientro 2030) sono superate dalle previsioni del 26/11/2026.
+- Non detto: nessuna cronaca giudiziaria sull'amianto (né indagini né esposti); niente logo Rai disegnato; il cavallo è disegnato come un cavallo generico, non come copia della scultura.
+- Fonti: https://www.lapresse.it/cronaca/2025/01/14/rai-smart-working-amianto/ · https://www.ilfattoquotidiano.it/2025/01/25/chiude-la-storica-sede-rai-di-viale-mazzini-per-ristrutturazione-e-colpa-degli-livelli-di-amianto-superiori-ai-limiti-di-legge/7851076/ · https://www.lapresse.it/spettacoli/televisione/2025/02/01/rai-viale-mazzini-tra-5-anni-rientro-dipendenti-e-il-cavallo-non-si-sposta/ · https://www.lapresse.it/spettacoli/televisione/2024/06/28/la-rai-trasloca-da-viale-mazzini-lavori-di-ristrutturazione-nella-storica-sede/ · https://www.ilfoglio.it/televisione/2026/05/02/news/il-dramma-della-rai-a-spizzichi-e-mattoni--324367 · https://turismoroma.it/it/node/123897 · https://www.balarm.it/news/forse-non-sai-che-un-artista-siciliano-scolpi-il-cavallo-ferito-simbolo-della-rai-la-storia-137427 · https://www.teleborsa.it/News/2026/11/26/rai-bei-90-milioni-di-euro-per-la-riqualificazione-energetica-della-sede-storica-di-viale-mazzini-205.html · https://en.ilsole24ore.com/radiocor/nRC_26.11.2026_11.30_27410274
+
+Copione:
+
+Perché accanto al quartiere Prati, in viale Mazzini, la Rai ha lasciato il palazzo del cavallo?
+
+Siamo in viale Mazzini, nel quartiere Della Vittoria. Davanti a un palazzo di vetro e acciaio c'è un cavallo di bronzo alto quasi cinque metri: il simbolo della Rai. Ma dietro di lui, gli uffici sono vuoti.
+
+Torniamo al 31 gennaio 2025. Nel palazzo trovano amianto oltre i limiti, e la Rai chiude la sua sede storica. I dipendenti traslocano, quasi tutti in via Alessandro Severo, a Roma sud.
+
+C'è un dettaglio che conoscono in pochi. Nel 1966 il cavallo arriva da Milano, ma è troppo grande per i ponti e le gallerie dell'autostrada. Così gli tagliano la coda, e gliela rimettono qui.
+
+Fino a oggi: nel 2026 partono i lavori, con un prestito europeo di novanta milioni. Via l'amianto, facciate nuove, impianti nuovi. La fine è prevista entro il 2031.
+
+Perché se n'è andata, allora? Per rimettere a nuovo il palazzo. E il cavallo resta al suo posto, ad aspettare che la Rai torni.
+
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+
+Prati… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.

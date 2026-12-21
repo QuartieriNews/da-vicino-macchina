@@ -1,0 +1,375 @@
+{
+  "numero": 9,
+  "seguito": "il cavallo",
+  "quartiere": "Prati",
+  "titolo": "Perché la Rai ha lasciato il palazzo del cavallo, in viale Mazzini?",
+  "durata": 73.6,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Vindemiatrix",
+    "glossario_trascrizione": "quartiere Prati, viale Mazzini, Rai, palazzo del cavallo, quartiere Della Vittoria, cavallo di bronzo, amianto, via Alessandro Severo, Roma sud, autostrada, coda, novanta milioni, 2031, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "lasciato": "lasciato",
+    "cavallo1": "cavallo",
+    "siamo": "siamo",
+    "mazzini2": {
+      "parola": "mazzini",
+      "dopo": "siamo"
+    },
+    "vittoria": "vittoria",
+    "vetro": "vetro",
+    "cavallo2": {
+      "parola": "cavallo",
+      "dopo": "vetro"
+    },
+    "bronzo": "bronzo",
+    "cinque": "cinque",
+    "simbolo": "simbolo",
+    "rai2": {
+      "parola": "rai",
+      "dopo": "simbolo"
+    },
+    "ma": "ma",
+    "uffici": "uffici",
+    "vuoti": "vuoti",
+    "torniamo": "torniamo",
+    "gennaio": "gennaio",
+    "y2025": "2025",
+    "amianto1": "amianto",
+    "limiti": "limiti",
+    "chiude": "chiude",
+    "sede": "sede",
+    "dipendenti": "dipendenti",
+    "traslocano": "traslocano",
+    "severo": "severo",
+    "sud": "sud",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "sud"
+    },
+    "y1966": "1966",
+    "cavallo3": {
+      "parola": "cavallo",
+      "dopo": "y1966"
+    },
+    "milano": "milano",
+    "troppo": "troppo",
+    "ponti": "ponti",
+    "gallerie": "gallerie",
+    "autostrada": "dell'autostrada",
+    "cosi": "così",
+    "tagliano": "tagliano",
+    "coda": "coda",
+    "gliela": "gliela",
+    "rimettono": "rimettono",
+    "qui": "qui",
+    "oggi": "fino",
+    "y2026": "2026",
+    "lavori": "lavori",
+    "prestito": "prestito",
+    "n90": "90",
+    "milioni": "milioni",
+    "via2": {
+      "parola": "via",
+      "dopo": "milioni"
+    },
+    "amianto2": "l'amianto",
+    "facciate": "facciate",
+    "impianti": "impianti",
+    "fine": "fine",
+    "prevista": "prevista",
+    "y2031": "2031",
+    "risp": {
+      "parola": "perché",
+      "dopo": "y2031"
+    },
+    "allora": "allora",
+    "rimettere": "rimettere",
+    "nuovo": "nuovo",
+    "cavallo4": {
+      "parola": "cavallo",
+      "dopo": "rimettere"
+    },
+    "resta": "resta",
+    "posto": {
+      "parola": "posto",
+      "dopo": "resta"
+    },
+    "aspettare": "aspettare",
+    "torni": "torni",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "torni"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "passato",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "oggi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "lasciato",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "cavallo1",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "vittoria",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "cinque",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "simbolo",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "vuoti",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y2025",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-700",
+      "su": "amianto1",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "limiti",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiude",
+      "sposta": -0.05,
+      "vol": 0.45
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "traslocano",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-820",
+      "su": "severo",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "y1966",
+      "sposta": -0.1,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "milano",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "ponti",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "tagliano",
+      "sposta": 0.0,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "rimettono",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "qui",
+      "sposta": -0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "oggi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-760",
+      "su": "y2026",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "n90",
+      "sposta": -0.15,
+      "vol": 0.32
+    },
+    {
+      "suono": "pop-700",
+      "su": "via2",
+      "sposta": -0.15,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "facciate",
+      "sposta": -0.15,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-940",
+      "su": "impianti",
+      "sposta": -0.15,
+      "vol": 0.28
+    },
+    {
+      "suono": "colpo",
+      "su": "y2031",
+      "sposta": -0.1,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "risp",
+      "sposta": 0.05,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "nuovo",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "resta",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "torni",
+      "sposta": -0.15,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "LaPresse, 14/1/2025: smart working per i dipendenti di viale Mazzini 14 dopo i controlli della Asl, amianto oltre la norma; trasferimento previsto in via Alessandro Severo — https://www.lapresse.it/cronaca/2025/01/14/rai-smart-working-amianto/",
+    "Il Fatto Quotidiano, 25/1/2025: dal 31 gennaio cessano le attività nella sede di viale Mazzini — https://www.ilfattoquotidiano.it/2025/01/25/chiude-la-storica-sede-rai-di-viale-mazzini-per-ristrutturazione-e-colpa-degli-livelli-di-amianto-superiori-ai-limiti-di-legge/7851076/",
+    "LaPresse, 1/2/2025: attività cessate venerdì 31 gennaio; il cavallo di Messina rimane al suo posto in attesa del rientro — https://www.lapresse.it/spettacoli/televisione/2025/02/01/rai-viale-mazzini-tra-5-anni-rientro-dipendenti-e-il-cavallo-non-si-sposta/",
+    "LaPresse, 28/6/2024: il CdA approva l'affitto dell'immobile di via Alessandro Severo per la sede direzionale durante i lavori — https://www.lapresse.it/spettacoli/televisione/2024/06/28/la-rai-trasloca-da-viale-mazzini-lavori-di-ristrutturazione-nella-storica-sede/",
+    "Il Foglio, 2/5/2026: palazzo chiuso; circa mille dipendenti a Palazzo Severo, a Roma sud vicino alla Colombo; dubbi sul ritorno — https://www.ilfoglio.it/televisione/2026/05/02/news/il-dramma-della-rai-a-spizzichi-e-mattoni--324367",
+    "Turismo Roma, Il cavallo di viale Mazzini: dal 5 novembre 1966 nei giardini della sede, alto quasi cinque metri, fuso alla Fonderia Battaglia di Milano — https://turismoroma.it/it/node/123897",
+    "Balarm, 15/6/2023: troppo grande per i ponti e le gallerie dell'Autostrada del Sole, gli tagliano la coda e la rimettono sul posto — https://www.balarm.it/news/forse-non-sai-che-un-artista-siciliano-scolpi-il-cavallo-ferito-simbolo-della-rai-la-storia-137427",
+    "Teleborsa e Il Sole 24 Ore Radiocor, 26/11/2026: prestito BEI di 90 milioni; facciate e impianti nuovi, struttura mantenuta, bonifica dall'amianto; lavori iniziati nel 2026, fine prevista entro la fine del 2031 — https://www.teleborsa.it/News/2026/11/26/rai-bei-90-milioni-di-euro-per-la-riqualificazione-energetica-della-sede-storica-di-viale-mazzini-205.html"
+  ]
+}
