@@ -1,0 +1,381 @@
+{
+  "numero": 8,
+  "seguito": "la biblioteca",
+  "quartiere": "Monteverde",
+  "titolo": "Perché a Villa Pamphilj c'è una biblioteca di alberi?",
+  "durata": 77.8,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Villa Pamphili, Monteverde, Giardino dei Giusti, Biblioteca globale degli alberi e dei fiori, FAO, ottantacinque alberi, Africa, Asia, Europa, America Latina, Vicino Oriente, Nord America, Pacifico, ONU, centonovantaquattro paesi, Quartieri News."
+  },
+  "ancore": {
+    "hook": 0,
+    "bibl1": "biblioteca",
+    "alberi1": "alberi",
+    "siamo": "siamo",
+    "monteverde": "monteverde",
+    "giardino": "giardino",
+    "giusti": "giusti",
+    "bosco": "bosco",
+    "giovane": "giovane",
+    "strano": "strano",
+    "bibl2": {
+      "parola": "biblioteca",
+      "dopo": "strano"
+    },
+    "fiori": "fiori",
+    "torniamo": "torniamo",
+    "luglio": "luglio",
+    "y2023": "2023",
+    "direttore": "direttore",
+    "fao1": "fao",
+    "sindaco": "sindaco",
+    "progetto": "progetto",
+    "ettari": "ettari",
+    "mondo1": {
+      "parola": "mondo",
+      "dopo": "ettari"
+    },
+    "ottobre": "ottobre",
+    "primi": "primi",
+    "ottantacinque": "ottantacinque",
+    "quindici": "quindici",
+    "piante": "piante",
+    "dett": {
+      "parola": "c'è",
+      "dopo": "piante"
+    },
+    "sette": "sette",
+    "mappa": "mappa",
+    "africa": "africa",
+    "asia": "asia",
+    "europa": "europa",
+    "latina": "latina",
+    "oriente": "oriente",
+    "nord": "nord",
+    "pacifico": "pacifico",
+    "passi": "passi",
+    "giro": "giro",
+    "oggi": "fino",
+    "y2024": "2024",
+    "percorso": "percorso",
+    "scuole": "scuole",
+    "famiglie": "famiglie",
+    "inquadri": "inquadri",
+    "codice": "codice",
+    "app": "un'app",
+    "racconta": "racconta",
+    "albero": "albero",
+    "risp": {
+      "parola": "e",
+      "dopo": "albero"
+    },
+    "perche2": {
+      "parola": "perché",
+      "dopo": "risp"
+    },
+    "proprio": "proprio",
+    "fao2": {
+      "parola": "fao",
+      "dopo": "proprio"
+    },
+    "onu": "dell'onu",
+    "cibo": "cibo",
+    "sede": "sede",
+    "roma2": {
+      "parola": "roma",
+      "dopo": "sede"
+    },
+    "rappresenta": "rappresenta",
+    "n194": "194",
+    "paesi": "paesi",
+    "piantato": "piantato",
+    "intero": "intero",
+    "parchi": "parchi",
+    "citta": "città",
+    "chiusura": {
+      "parola": "ogni",
+      "dopo": "citta"
+    },
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "hook"
+    },
+    {
+      "nome": "luogo",
+      "da": "siamo"
+    },
+    {
+      "nome": "passato",
+      "da": "torniamo"
+    },
+    {
+      "nome": "dettaglio",
+      "da": "dett"
+    },
+    {
+      "nome": "oggi",
+      "da": "oggi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risp"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "pop-760",
+      "su": "bibl1",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "alberi1",
+      "sposta": -0.2,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "siamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-700",
+      "su": "giardino",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-820",
+      "su": "bosco",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "strano",
+      "sposta": -0.1,
+      "vol": 0.32
+    },
+    {
+      "suono": "whoosh",
+      "su": "torniamo",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "y2023",
+      "sposta": -0.1,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "direttore",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-880",
+      "su": "sindaco",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "ettari",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-700",
+      "su": "mondo1",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "colpo",
+      "su": "ottobre",
+      "sposta": -0.1,
+      "vol": 0.5
+    },
+    {
+      "suono": "pop-820",
+      "su": "ottantacinque",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "quindici",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "dett",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "dett",
+      "sposta": 0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "africa",
+      "sposta": -0.15,
+      "vol": 0.26
+    },
+    {
+      "suono": "pop-760",
+      "su": "asia",
+      "sposta": -0.15,
+      "vol": 0.26
+    },
+    {
+      "suono": "pop-820",
+      "su": "europa",
+      "sposta": -0.15,
+      "vol": 0.26
+    },
+    {
+      "suono": "pop-880",
+      "su": "latina",
+      "sposta": -0.3,
+      "vol": 0.26
+    },
+    {
+      "suono": "pop-940",
+      "su": "oriente",
+      "sposta": -0.3,
+      "vol": 0.26
+    },
+    {
+      "suono": "pop-820",
+      "su": "nord",
+      "sposta": -0.15,
+      "vol": 0.26
+    },
+    {
+      "suono": "pop-760",
+      "su": "pacifico",
+      "sposta": -0.2,
+      "vol": 0.26
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "giro",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "oggi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "y2024",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-700",
+      "su": "scuole",
+      "sposta": -0.2,
+      "vol": 0.28
+    },
+    {
+      "suono": "pop-880",
+      "su": "codice",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "app",
+      "sposta": -0.15,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh",
+      "su": "risp",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "pop-820",
+      "su": "perche2",
+      "sposta": -0.1,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-760",
+      "su": "sede",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "n194",
+      "sposta": -0.1,
+      "vol": 0.5
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "piantato",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "pop-940",
+      "su": "citta",
+      "sposta": -0.2,
+      "vol": 0.3
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ],
+  "fonti": [
+    "FAO, comunicato del 3/7/2023 «Global Library of Trees and Flowers: nel cuore di Roma un arboreto che celebra la biodiversità del pianeta»: lancio di QU Dongyu e Roberto Gualtieri a margine della 43ª Conferenza FAO, circa 2,5 ettari a Villa Pamphili, specie compatibili con l'ambiente locale — https://www.fao.org/newsroom/detail/fao-park-global-library-of-trees-and-flowers-a-green-space-in-the-heart-of-rome-to-celebrate-earth-s-biodiversity/it",
+    "Wanted in Rome, 5/7/2023: vicino al Giardino dei Giusti; più di 90 specie da 7 aree geografiche (tweet di Roma Capitale) — https://www.wantedinrome.com/news/fao-to-create-global-library-of-trees-and-flowers-in-rome-park.html",
+    "Global Agriculture, 16/10/2023: prima fase, 85 alberi e 15 piante scelti dagli esperti FAO e donati da Coldiretti — https://www.global-agriculture.com/global-agriculture/romes-villa-doria-pamphilj-park-showcases-biodiversity-with-new-space-dedicated-to-plants-from-around-the-world/",
+    "FAO, pagina del direttore generale, 24/4/2024: seconda fase, percorso educativo con web app, sette aree, la FAO rappresenta 194 paesi — https://www.fao.org/director-general/news/details/fao-and-the-city-of-rome-s-global-library-of-trees-and-flowers-raises-awareness-about-biodiversity-and-sustainability/en",
+    "FAO e l'Italia, pagina del progetto: le sette aree (Africa, Asia, Europa, America Latina e Caraibi, Vicino Oriente, Nord America, Area del Pacifico) — https://www.fao.org/fao-italy/projects/park/it",
+    "FAO e l'Italia, evento del 24/4/2024: il codice QR da inquadrare con la web app — https://www.fao.org/fao-italy/news-and-events/events-detail/inauguration-of-the-global-library-of-trees-and-flowers---fao-park-on-26-march/en",
+    "Turismo Roma: più di cento alberi e piante su oltre 2,5 ettari, aperto dalle 7 al tramonto — https://turismoroma.it/it/node/173190"
+  ]
+}

@@ -622,6 +622,32 @@ Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 
 Garbatella… da vicino.
 
+## 26 · Monteverde · PERCHÉ una biblioteca di alberi?
+
+- Puntata: monteverde-08, voce Umbriel. Candidata Monteverde 5 di `claude/rubrica-perche-candidate.md`. Quartiere vero (Villa Pamphilj), non zona vicina. Terzo Perché sulla villa (pappagalli 25/12, tartarughe 5/1): tema diverso, almeno 10 giorni dopo le tartarughe.
+- Domanda: «Perché a Villa Pamphilj c'è una biblioteca di alberi?»
+- Fatti: il 3/7/2023, a margine della 43ª Conferenza FAO, il direttore generale QU Dongyu e il sindaco Roberto Gualtieri lanciano il FAO Park – Global Library of Trees and Flowers, circa 2,5 ettari di Villa Pamphili (FAO, comunicato 3/7/2023); vicino al Giardino dei Giusti (Wanted in Rome, 5/7/2023); più di 90 specie da 7 aree del mondo (Roma Capitale, citata da Wanted in Rome; FAO, pagina evento). Il 16/10/2023, prima fase: 85 alberi e 15 piante scelti dagli esperti FAO e donati da Coldiretti (Global Agriculture 16/10/2023; FAO, pagina del direttore generale 24/4/2024). Sette aree: Africa, Asia, Europa, America Latina e Caraibi, Vicino Oriente, Nord America, Area del Pacifico (FAO e l'Italia, pagina del progetto). Il 24/4/2024 parte il percorso educativo per scuole e famiglie con una web app; si scansiona il codice QR (FAO, pagina evento 24/4/2024; pagina del direttore generale). Specie scelte fra quelle compatibili con l'ambiente locale, secondo le linee guida fitosanitarie (FAO, comunicato 3/7/2023). La FAO rappresenta 194 paesi (pagina del direttore generale) e ha sede a Roma. Aperto dalle 7 al tramonto (Turismo Roma).
+- Non detto: «il parco più grande di Roma» (la FAO lo scrive, ma l'Appia Antica è più grande): nel copione «uno dei parchi più grandi della città»; nessuna specie singola nominata a voce (l'unica vista in una fonte FAO è il mirto cileno, Luma apiculata: solo nel disegno, come targhetta).
+- Fonti: https://www.fao.org/newsroom/detail/fao-park-global-library-of-trees-and-flowers-a-green-space-in-the-heart-of-rome-to-celebrate-earth-s-biodiversity/it · https://www.fao.org/director-general/news/details/fao-and-the-city-of-rome-s-global-library-of-trees-and-flowers-raises-awareness-about-biodiversity-and-sustainability/en · https://www.fao.org/fao-italy/projects/park/it · https://www.fao.org/fao-italy/news-and-events/events-detail/inauguration-of-the-global-library-of-trees-and-flowers---fao-park-on-26-march/en · https://www.wantedinrome.com/news/fao-to-create-global-library-of-trees-and-flowers-in-rome-park.html · https://www.global-agriculture.com/global-agriculture/romes-villa-doria-pamphilj-park-showcases-biodiversity-with-new-space-dedicated-to-plants-from-around-the-world/ · https://turismoroma.it/it/node/173190
+
+Copione:
+
+Perché a Villa Pamphili c'è una biblioteca di alberi?
+
+Siamo a Villa Pamphili, a Monteverde. Vicino al Giardino dei Giusti c'è un bosco giovane, con un nome strano: Biblioteca globale degli alberi e dei fiori.
+
+Torniamo al 3 luglio 2023. Il direttore della FAO e il sindaco di Roma lanciano il progetto: due ettari e mezzo di villa per gli alberi di tutto il mondo. Il 16 ottobre arrivano i primi: ottantacinque alberi e quindici piante.
+
+C'è un dettaglio che conoscono in pochi. Gli alberi sono divisi in sette aree, come su una mappa: Africa, Asia, Europa, America Latina, Vicino Oriente, Nord America e Pacifico. In pochi passi fai il giro del mondo.
+
+Fino a oggi: dal 2024 c'è un percorso per scuole e famiglie. Inquadri il codice, e un'app ti racconta ogni albero.
+
+E allora, perché proprio qui? La FAO, l'agenzia dell'ONU per il cibo, ha sede a Roma e rappresenta centonovantaquattro paesi. Così ha piantato il mondo intero in uno dei parchi più grandi della città.
+
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+
+Monteverde… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.
