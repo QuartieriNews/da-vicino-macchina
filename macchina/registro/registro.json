@@ -22823,6 +22823,52 @@
   ],
   "titolo": "Una è falsa · Garbatella 5: il lotto 24, la metro spostata, il palazzo di Fantozzi"
  },
+ "una-e-falsa-garbatella-6": {
+  "account": "garbatella",
+  "file": {
+   "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-garbatella-6/una-e-falsa-garbatella-6.mp4"
+  },
+  "formato": "reel",
+  "giro": 0,
+  "id": "una-e-falsa-garbatella-6",
+  "istruzioni": [],
+  "origine": "officina, puntata nuova",
+  "rubrica": "una-e-falsa",
+  "soggetto": "Casa dei Cesaroni vicino alla Casilina, ponte Settimia Spizzichino (bugia: disegnato da Calatrava), organo di San Filippo Neri in Eurosia dal Camposanto Teutonico",
+  "stato": "da confermare",
+  "storico": [
+   {
+    "a": "soggetto verificato",
+    "motivo": "inserito",
+    "quando": "2026-12-21T13:30:33+00:00"
+   },
+   {
+    "a": "in produzione",
+    "da": "soggetto verificato",
+    "motivo": "officina: copione, voce, immagini",
+    "quando": "2026-12-21T13:30:33+00:00"
+   },
+   {
+    "a": "da valutare",
+    "da": "in produzione",
+    "motivo": "officina: montaggio pronto",
+    "quando": "2026-12-21T13:30:33+00:00"
+   },
+   {
+    "a": "materiali",
+    "da": "da valutare",
+    "motivo": "2026-12-21: pronto per la coda",
+    "quando": "2026-12-21T13:32:57+00:00"
+   },
+   {
+    "a": "da confermare",
+    "da": "materiali",
+    "motivo": "in coda (officina)",
+    "quando": "2026-12-21T13:32:57+00:00"
+   }
+  ],
+  "titolo": "Una è falsa · Garbatella 6: la casa dei Cesaroni, il ponte bianco, l'organo di San Filippo Neri"
+ },
  "una-e-falsa-montesacro-4": {
   "account": "montesacro",
   "confermato_il": "2026-12-20T09:36:00.583Z",

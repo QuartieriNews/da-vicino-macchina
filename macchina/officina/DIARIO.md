@@ -917,3 +917,27 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 3. **`magazzino_chi_era.py`** ricarica come nuove le immagini già nel magazzino per un'altra pagina: tolti a mano due doppioni; indirizzo del «(ritaglio)» corretto a mano.
 4. **La stessa storia su due pagine:** la battaglia di Ostia è anche in Chi era? Ostia 7 (29/12). Le regole guardano solo la stessa pagina: segnalato nella nota per Riccardo.
 5. Restano senza giorno le 4 approvate in `attesa/` (Una è falsa Prati 6, Montesacro 4, Centocelle 6, Il Quizzone Ostia 5): proposte di giorno nel giro delle 10:07.
+
+## Giro del 21/12 alle 14:07 (14:10-14:42): Una è falsa Garbatella 6 → in coda (14/1)
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 14:10-14:13 | `git fetch origin` prima del `reset`, pochi secondi (macchina c139fb1 uguale a `git ls-remote`, magazzino c484b41). Segreti, collegamenti, `davicino`, `ambiente.sh` ok (TETTO_EUR 6,12). Clone sparso di `uscite`. |
+| 2-3. Esiti e decisioni | 14:13 | Nessuno stop dei 3 scarti. Nessuna decisione nuova. |
+| 4. Buco | 14:13-14:16 | `piano_avanti.py`: 0 giorni nuovi. `piano_dal_pacco.py`: Piano invariato. Saltati per gli stessi motivi dei giri di oggi: 7/1 Prati (tenuto per Una è falsa Prati 6), 8/1 Ostia e Centocelle, 11/1 Ostia e Centocelle; 10/1 (Scritto qui) e 9/1 (VIP) non sono dell'officina. Primo buco: **gio 14/1, Il weekend (scorta)**, vuoto per Prati, Ostia, Monteverde, Garbatella e Montesacro. Scelta **Garbatella, Una è falsa** (Il Quizzone è il 7/1 e il 12/1; vicini 13/1 e 15/1 Chi era?). Lucchetto spinto e tolto a fine giro. |
+| 5. Fatti e immagini | 14:16-14:22 | Wikipedia (API) più Turismo Roma, SiViaggia, Immobiliare.it, Italy for Movies e Structurae. Carte: 1) la casa dei Cesaroni non è alla Garbatella, vero (via di Villa Serventi; Wikipedia dice Pigneto, le altre fonti Prenestino: nel copione solo «vicino alla Casilina»); 2) il ponte Settimia Spizzichino «disegnato da Calatrava», **falso**: il progettista si è ispirato anche ai suoi ponti di Siviglia e Valencia; 3) l'organo di San Filippo Neri in Eurosia viene dal Camposanto Teutonico, 1965, vero. Immagini: villino dal magazzino, 2 nuove da Commons (attese 1-54 s, rispettate). |
+| 5. Produzione | 14:22-14:32 | **1 lettura** Vindemiatrix (1.397 token, 42,3 s di voce), nessuna scena debole. Controllo con whisper medium: tutto giusto; il «Tre» dell'ultimo verdetto era molto piano, alzato di 9 dB (gratis). Due montaggi: nel secondo testo della carta 3 e verdetto 2 più corti (il testo toccava la riga «Vera o inventata?»). 54,2 s. |
+| 6. Cancello | 14:32-14:33 | Foglio e fotogrammi guardati: ok. `zona_sicura.py --solo-frasi`: nessuna frase vietata. Revisori: **7 e 8, «coda»**, nessun fatto dubbio. |
+| 6. Coda e originale | 14:33-14:36 | Un commit nuovo prima della coda (Perché…? Ostia 9, il Kursaal), nessun conflitto. Pagina-coda viva uguale al repository, aggiornata al primo invio, **versione 78**. Originale (6,6 MB) in `attesa/una-e-falsa-garbatella-6.mp4` (ramo `uscite`, commit `b01df24`). |
+| 7. Magazzino e spese | 14:28-14:42 | 9 voci e 2 immagini (commit `2a71b5a`). Circa 0,04 €: voce 0,03, revisori 0,01. `eur`, `usd` e `voci_tts_eur` ricorretti a mano. |
+
+**Richieste di voce: 1.**
+
+### Da sistemare (giro del 21/12 alle 14:07)
+
+1. **Restano vuoti il 14/1** Prati, Ostia, Monteverde e Montesacro; poi il 15/1 Chi era? di Ostia, Monteverde, Centocelle e Montesacro.
+2. **`source ambiente.sh | grep …` non esporta le variabili** (la pipe apre un'altra shell): i revisori si fermano sul tetto predefinito di 1,5 €. Usare `source … >/dev/null`.
+3. **Testo delle carte di Una è falsa:** oltre 3 righe (circa 70 lettere) tocca la riga «Vera o inventata?»; il controllo di HyperFrames non lo segnala.
+4. **faster-whisper appena installato non apre i file mp3** (`metadata_errors`, versione di PyAV): si passa l'audio già decodificato con ffmpeg.
+5. **La pagina-coda letta con `path: index.html`** ha intorno il guscio aggiunto alla pubblicazione: va tolto prima di ripubblicare (tenere da `<!DOCTYPE html>` a `</html>`).
+6. Restano senza giorno le 4 approvate in `attesa/` (proposte nel giro delle 10:07; Il Quizzone Ostia 5 starebbe bene lun 18/1). Il prompt del turno non ha ancora il `git fetch`.

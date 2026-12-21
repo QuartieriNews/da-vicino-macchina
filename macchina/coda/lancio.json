@@ -4218,8 +4218,17 @@
     "giorno": "gio 14/1",
     "formato": "reel",
     "rubrica_giorno": "Il weekend",
-    "slot": null,
-    "manca": "manca: Il weekend non è in produzione e la scorta approvata è finita"
+    "slot": {
+     "id": "una-e-falsa-garbatella-6",
+     "rubrica": "una-e-falsa",
+     "rubrica_nome": "Una è falsa",
+     "titolo": "Una è falsa · Garbatella 6: la casa dei Cesaroni, il ponte bianco, l'organo di San Filippo Neri",
+     "formato": "reel",
+     "livello": "da confermare",
+     "stato_reel": "da confermare",
+     "nota": "in coda per Riccardo (officina)"
+    },
+    "manca": null
    },
    {
     "giorno": "ven 15/1",

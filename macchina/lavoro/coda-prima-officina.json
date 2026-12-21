@@ -1,5 +1,44 @@
 [
  {
+  "id": "chi-era-prati-11",
+  "rubrica": "Chi era?",
+  "quartiere": "Prati",
+  "account": "prati",
+  "colore": "#2F3A4A",
+  "titolo": "Prati 11 - Via Leone IV",
+  "sottotitolo": "Copre mer 13/1 · Officina, giro del 21/12 alle 12:07: Chi era? Prati 11, via Leone IV (scheda rank 56 della pagina «Soggetti da vicino», centro). Il papa che dopo il saccheggio dell'846 fa costruire le mura intorno a San Pietro, la battaglia di Ostia dell'849, i prigionieri messi al lavoro e gli affreschi di Raffaello e allievi. La benedizione che ferma l'incendio è detta come racconto. Revisori: 6,5 e 7, «coda», nessun fatto dubbio. Durata 59 s, voce Vindemiatrix (due frasi rilette e montate). Da sapere: la battaglia di Ostia è anche in Chi era? Ostia 7 (29/12, pagina di Ostia). Nella voce «sapevi» suona quasi «sapivi». Mappa © OpenStreetMap; musica del magazzino (chi-era-medioevo-canossa-01).",
+  "durata_s": 59.1,
+  "video": "v/chi-era-prati-11.mp4",
+  "copertina": "p/chi-era-prati-11.jpg",
+  "voto_contenuto": 6.5,
+  "voto_reel": 7.0,
+  "motivi_contenuto": [
+   "Giudizio: Medio"
+  ],
+  "suggerimenti_contenuto": [
+   "Esplicitare meglio il confine tra Prati e le mura vaticane proprio all'inizio di via Leone IV per ancorare la narrazione al quartiere.",
+   "Rendere la domanda finale più coinvolgente, chiedendo se notano ancora le mura o un dettaglio visibile da via Leone IV invece di un semplice 'lo sapevi?'.",
+   "A 00:00 correggere la scritta principale iniziale da 'PRATI' a 'quartiere Prati', come richiesto dalla regola dell'account."
+  ],
+  "motivi_reel": [
+   "Giudizio: Interessante"
+  ],
+  "suggerimenti_reel": [],
+  "correzioni_codice": [
+   "volume portato a -14 LUFS, picco sotto -1,5 dBTP"
+  ],
+  "didascalia": "Saraceni a San Pietro, un incendio, un muro con quarantaquattro torri. Chi era il Leone di via Leone IV, nel quartiere Prati.\n\nSapevi che gli affreschi con la sua storia sono in Vaticano, a due passi da questa via? Scrivilo nei commenti.\n\nFonti: Treccani, Enciclopedia dei Papi, «Leone IV, santo»; Musei Vaticani, Stanza dell'Incendio di Borgo; delibera comunale dell'8 maggio 1885 sui nomi delle strade di Prati (Rerum Romanarum).\nMappa: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright\nImmagini da Wikimedia Commons: Raphael (Public domain); Cezar Suceveanu (CC BY-SA 4.0); Oleografia Panigati e Meneghini Milano (CC0); Henry William Brewer (1836-1903) (Public domain); gugganij (CC BY-SA 3.0); Estormiz (CC0).\n\n#ChiEra #IPrati #Roma #MunicipioI #StoriadiRoma",
+  "didascalia_nota": "",
+  "carosello": null,
+  "stato": "da_confermare",
+  "versione": 1,
+  "inserito": "2026-12-21 12:46",
+  "origine": "officina: giorni vuoti del Piano",
+  "nota": "Officina, giro del 21/12 alle 12:07: Chi era? Prati 11, via Leone IV (scheda rank 56 della pagina «Soggetti da vicino», centro). Il papa che dopo il saccheggio dell'846 fa costruire le mura intorno a San Pietro, la battaglia di Ostia dell'849, i prigionieri messi al lavoro e gli affreschi di Raffaello e allievi. La benedizione che ferma l'incendio è detta come racconto. Revisori: 6,5 e 7, «coda», nessun fatto dubbio. Durata 59 s, voce Vindemiatrix (due frasi rilette e montate). Da sapere: la battaglia di Ostia è anche in Chi era? Ostia 7 (29/12, pagina di Ostia). Nella voce «sapevi» suona quasi «sapivi». Mappa © OpenStreetMap; musica del magazzino (chi-era-medioevo-canossa-01).",
+  "lancio": "Copre mer 13/1",
+  "lancio_ord": 20270113
+ },
+ {
   "id": "chi-era-montesacro-9",
   "rubrica": "Chi era?",
   "quartiere": "Montesacro",

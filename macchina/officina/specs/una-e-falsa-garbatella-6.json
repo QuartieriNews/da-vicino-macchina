@@ -1,0 +1,83 @@
+{
+ "tipo": "falsa",
+ "id": "una-e-falsa-garbatella-6",
+ "pagina": "Garbatella",
+ "q": "Garbatella",
+ "color": "#B04E37",
+ "h1": "Tre cose sul quartiere Garbatella.",
+ "h2": "Una me la sono inventata.",
+ "lie": 1,
+ "cards": [
+  {
+   "text": "La casa dei Cesaroni, quella vista in televisione, non è alla Garbatella.",
+   "short": "La casa dei Cesaroni",
+   "chip": "Un villino della Garbatella",
+   "img": "immagini/vip-garbatella-02.jpg",
+   "pos": "50% 50%",
+   "credit": "Foto Croberto68 · CC BY-SA 3.0",
+   "note": "Vero: sta vicino alla Casilina"
+  },
+  {
+   "text": "Il grande ponte bianco sopra la metro lo ha disegnato Santiago Calatrava.",
+   "short": "Il ponte di Calatrava",
+   "chip": "Ponte Settimia Spizzichino",
+   "img": "immagini/quiz-garbatella-ponte-settimia-spizzichino.jpg",
+   "pos": "62% 50%",
+   "credit": "Foto CAPTAIN RAJU · CC BY-SA 4.0",
+   "note": "Solo ispirato a Calatrava"
+  },
+  {
+   "text": "L'organo di San Filippo Neri prima suonava accanto a San Pietro.",
+   "short": "L'organo di San Filippo Neri",
+   "chip": "In via delle Sette Chiese",
+   "img": "immagini/quiz-garbatella-organo-san-filippo-neri.jpg",
+   "pos": "50% 35%",
+   "credit": "Foto Pufui PcPifpef · CC BY-SA 4.0",
+   "note": "Vero: arrivato nel 1965"
+  }
+ ],
+ "u1": "Ci sei cascato?",
+ "u2": "Scrivi nei commenti quale ti sembrava falsa.",
+ "sources": "Fonti: Wikipedia, «I Cesaroni», «Ponte Settimia Spizzichino», «San Filippo Neri in Eurosia»; Turismo Roma<br>Foto: Croberto68 (CC BY-SA 3.0), CAPTAIN RAJU, Pufui PcPifpef (CC BY-SA 4.0)",
+ "music": "musica/vip-basso-giocoso-03.mp3",
+ "voce": {
+  "b1": "Tre cose sul quartiere Garbatella. Una me la sono inventata.",
+  "b2": "Uno. La casa dei Cesaroni, quella vista in televisione, non è alla Garbatella.",
+  "b3": "Due. Il grande ponte bianco sopra la metro lo ha disegnato Santiago Calatrava.",
+  "b4": "Tre. L'organo di San Filippo Neri, in via delle Sette Chiese, prima suonava accanto a San Pietro.",
+  "b5": "Quale è falsa? Hai quattro secondi.",
+  "b6": "Uno: vero. La casa è vicino alla Casilina. Qui hanno girato la bottiglieria.",
+  "b7": "Due: falso! Non è suo: chi lo ha progettato si è ispirato anche ai ponti di Calatrava in Spagna.",
+  "b8": "Tre: vero. È arrivato nel millenovecentosessantacinque dal Camposanto Teutonico.",
+  "b9": "Ci sei cascato? Scrivi uno, due o tre: quale ti sembrava falsa."
+ },
+ "ancore": {
+  "t2": [
+   "b1",
+   "una"
+  ],
+  "falso": [
+   "b7",
+   "falso"
+  ],
+  "fix": [
+   "b7",
+   "non"
+  ],
+  "u2": [
+   "b9",
+   "uno"
+  ]
+ },
+ "voci": {
+  "b1": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b1.mp3",
+  "b2": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b2.mp3",
+  "b3": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b3.mp3",
+  "b4": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b4.mp3",
+  "b5": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b5.mp3",
+  "b6": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b6.mp3",
+  "b7": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b7.mp3",
+  "b8": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b8.mp3",
+  "b9": "/home/claude/lavoro-quiz/una-e-falsa-garbatella-6/voci/una-e-falsa-garbatella-6-b9.mp3"
+ }
+}
