@@ -1,0 +1,99 @@
+{
+  "numero": 8,
+  "seguito": "Centocelle",
+  "quartiere": "Centocelle",
+  "titolo": "Perché il quartiere si chiama Centocelle?",
+  "durata": null,
+  "audio": {
+    "voce": "assets/audio/voce.mp3",
+    "musica": "assets/audio/musica.mp3",
+    "velocita_musica": "auto",
+    "volume_musica": 0.42,
+    "guadagno_db": 3.0,
+    "voce_gemini": "Umbriel",
+    "glossario_trascrizione": "Centocelle, via dei Pioppi, acquedotto Alessandrino, centum cellae, cento celle, cittadella militare, imperatore Costantino, archeologo inglese, Cento Celle, Quartieri News."
+  },
+  "ancore": {
+    "inizio": 0,
+    "luogo": "siamo",
+    "passato": "torniamo",
+    "oggi": "fino",
+    "risposta": {
+      "parola": "perché",
+      "dopo": "oggi"
+    },
+    "chiusura": "ogni",
+    "cta": {
+      "parola": "quale",
+      "dopo": "chiusura"
+    }
+  },
+  "scene": [
+    {
+      "nome": "gancio",
+      "da": "inizio"
+    },
+    {
+      "nome": "passato",
+      "da": "passato"
+    },
+    {
+      "nome": "oggi",
+      "da": "oggi"
+    },
+    {
+      "nome": "risposta",
+      "da": "risposta"
+    }
+  ],
+  "effetti": [
+    {
+      "suono": "whoosh",
+      "su": "passato",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "passato",
+      "sposta": 0.12,
+      "vol": 0.9
+    },
+    {
+      "suono": "whoosh",
+      "su": "oggi",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "colpo",
+      "su": "oggi",
+      "sposta": 0.1,
+      "vol": 0.9
+    },
+    {
+      "suono": "whoosh",
+      "su": "risposta",
+      "sposta": -0.25,
+      "vol": 0.35
+    },
+    {
+      "suono": "whoosh-breve",
+      "su": "chiusura",
+      "sposta": -0.3,
+      "vol": 0.3
+    },
+    {
+      "suono": "colpo",
+      "su": "chiusura",
+      "sposta": 0.05,
+      "vol": 0.55
+    },
+    {
+      "suono": "pop-760",
+      "su": "cta",
+      "sposta": -0.05,
+      "vol": 0.32
+    }
+  ]
+}

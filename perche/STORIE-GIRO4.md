@@ -547,6 +547,28 @@ E allora, perché le dune? Perché prima della strada, qui c'erano proprio loro.
 Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
 Ostia… da vicino.
 
+## 23 · Centocelle · PERCHÉ Centocelle?
+
+- Puntata: centocelle-08, voce Umbriel, nel pacco il 14/1 alle 18:50 (giorno libero; 9 giorni dopo il mercato del 5/1, lontano dal Quizzone del 12/1 e dalla Una è falsa del 19/1).
+- Riserva al posto dei villini (candidate Centocelle 3): al giro (21/12, 01:15) le sole fonti sui villini sono un articolo di Zero (2020) e una relazione dell'ANPI, e il «perché» (case basse vicino all'aeroporto) è detto come opinione; in più il tema torna sull'aeroporto, già nel Perché n.1 (23/12) e n.5 (2/1). Scelta una storia nuova: l'origine del nome, in forma «leggenda o verità?» con le due ipotesi.
+- Domanda: «Perché il quartiere si chiama Centocelle?»
+- Fatti: il nome viene dal latino centum cellae, «cento stanze» o «cento ambienti»; origine incerta: per alcune fonti (Wikipedia) un'antica caserma militare con molte stanze, attribuita a Costantino; per altre, più accreditate secondo il Post, le cellae erano gli archi dell'acquedotto Alessandrino (Il Post, 16/5/2020). Il tratto in elevato più lungo dell'acquedotto corre a Centocelle lungo via dei Pioppi e via degli Olmi (Wikipedia, «Aqua Alexandrina»; Ancient History Sites). John Henry Parker, archeologo inglese, fotografò tra il 1867 e il 1870 «la parte più perfetta» degli archi «at Cento Celle» (Victoria and Albert Museum) e scrisse che l'acquedotto arriva «al luogo chiamato Cento-Celle» (The Archaeology of Rome, parte VIII).
+- Le due versioni: dette entrambe nel copione, con la chiusura «una prova sicura non c'è».
+- Al giro: nessun reel di Centocelle nel pacco o in coda usa l'origine del nome (cercati «Centum Cellae» e «cento stanze»). L'acquedotto compare nel Perché n.3 (16/12, il tram senza fili) e nel Dipinto qui del 3/1 e del 17/1: angolo diverso, a più di 10 giorni dal n.3. Il nome delle strade (R1, 27/12) è un tema diverso.
+- Fonti: https://www.ilpost.it/2020/05/16/storia-nomi-quartieri-di-roma/ · https://en.wikipedia.org/wiki/Prenestino-Centocelle · https://en.wikipedia.org/wiki/Aqua_Alexandrina · https://collections.vam.ac.uk/item/O1309950/aqueducts---arcade-of-photograph-parker-john-henry · https://gutenberg.org/ebooks/73752.html.images
+
+Copione:
+
+Perché il quartiere si chiama Centocelle?
+Siamo in via dei Pioppi, a Centocelle. Tra le case corrono gli archi dell'acquedotto Alessandrino: il tratto più lungo ancora in piedi.
+Il nome viene dal latino centum cellae: cento celle, cioè cento stanze, cento ambienti. Ma di cosa? Le ipotesi sono due.
+La prima: qui c'era una cittadella militare, con tante stanze per i soldati. C'è chi dice che l'abbia voluta l'imperatore Costantino.
+C'è un dettaglio che conoscono in pochi. Più di centocinquant'anni fa, un archeologo inglese fotografò questi archi, e scrisse che si trovavano «a Cento Celle».
+E allora, perché Centocelle? Secondo la seconda ipotesi, che diverse fonti considerano più solida, le celle erano proprio gli archi dell'acquedotto, uno dopo l'altro, come tante stanze in fila.
+Una prova sicura non c'è: il nome resta un piccolo mistero.
+Ogni posto ha un perché. Quale vuoi scoprire? Scrivilo nei commenti.
+Centocelle… da vicino.
+
 ## Didascalie (regola per tutti)
 
 Riassunto in 2-3 righe con le date; per i temi contesi le due versioni (pini: Comune e associazioni; Metromare: Regione e pendolari; nutrie: niente giudizi); previsioni con «secondo le ultime previsioni»; domanda precisa per i commenti, poi la frase fissa; fonti; crediti delle immagini; «Voce, musica e video realizzati con l'IA da fonti aperte.»; hashtag #Perché #[Quartiere] #Roma.
