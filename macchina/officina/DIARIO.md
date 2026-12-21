@@ -775,3 +775,13 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 3. **I giri dalle 2:07 alle 8:07 non possono produrre** voci: conviene che leggano questo esito e chiudano subito.
 4. **Ambiente:** dopo un `fetch` interrotto confrontare sempre `git ls-remote origin main` con `git rev-parse origin/main` prima del `reset`.
 5. **Non usare l'agente per le pagine web** nei giri senza persona (5 minuti persi).
+
+## Giro del 21/12 alle 2:07 (2:10-2:20): fermo per limite di Gemini, nessun reel
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 2:10-2:15 | Primo `fetch` dei due repository interrotto dopo 2 minuti; rifatto uno alla volta e controllato con `git ls-remote`. `origin/main` locale della macchina era rimasto a 82642f8 e il `fetch` non lo aggiornava (non-fast-forward): riallineato a c3e6f11. Segreti e cartelle di lavoro non preparati: non servivano. |
+| 2-3. Esiti e decisioni | 2:16 | Nessuno stop dei 3 scarti. Nessuna decisione con `letto` diverso da vero. |
+| 4-7. Produzione | - | Non cominciata: le 100 richieste di voce del giorno sono finite all'1:2x (giro dell'1:07) e il contatore riparte alle 9:00. Il limite non è stato riprovato in questo giro: ci si è basati sull'esito dell'1:07 e sul commit c3e6f11 (Perché…? Centocelle 8, anche lui in attesa della voce). |
+
+**Richieste di voce del giro: 0. Spesa: 0 €.** Avviso a Riccardo mandato da questo giro: i giri fino alle 7:07 possono chiudere con il solo esito, senza ripeterlo; quello delle 8:07 lo mette nel riepilogo della notte. Il primo giro dopo le 9 (10:07) riprende Chi era? Garbatella 9 con i passi scritti sopra.

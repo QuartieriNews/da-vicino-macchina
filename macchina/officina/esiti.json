@@ -391,5 +391,14 @@
   "esito": "fermo",
   "voti": {},
   "motivo": "fermo per limite: la chiave Gemini ha finito le 100 richieste di voce del giorno (errore 429 GenerateRequestsPerDay, riparte alle 9:00 di Roma del 21/12). Giro delle 1:07: Chi era? Garbatella 9, via di Santa Galla (scheda rank 22, centro), pensato per ven 8/1, seconda casella di Chi era? (13:15). NON è uno scarto: copione, scheda (specs/garbatella_9.json, tempi controllati), mappa, 12 immagini e lettura intera (magazzino, voci/chi-era-garbatella-via-di-santa-galla-v0-da-correggere.mp3) sono pronti. DA RIPRENDERE nel primo giro dopo le 9, prima di scegliere un altro buco: manca solo una frase riletta («Galla era una nobile romana, figlia del console Simmaco. Si sposò, e dopo un anno era già vedova.»: whisper sente «bitova/vetova» e «consul»), poi montaggio, revisori e coda; passi nel DIARIO. Per i giri prima delle 9: il limite vale anche per loro, nessun reel nuovo si può leggere. 1 richiesta di voce riuscita"
+ },
+ {
+  "quando": "2026-12-21 02:20 (Roma)",
+  "id": "nessuno",
+  "pagina": "",
+  "giorno": "",
+  "esito": "fermo",
+  "voti": {},
+  "motivo": "fermo per limite: giro delle 2:07. Il limite giornaliero di voci di Gemini (100 richieste) è già finito all'1:2x (giro dell'1:07; anche il Perché…? Centocelle 8 aspetta la voce) e riparte alle 9:00 di Roma. Nessuna richiesta di voce fatta, nessuna spesa. NON è uno scarto. Resta da riprendere per primo, dopo le 9, Chi era? Garbatella 9 (esito precedente)"
  }
 ]
