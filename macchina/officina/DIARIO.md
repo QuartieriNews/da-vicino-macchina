@@ -941,3 +941,28 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 4. **faster-whisper appena installato non apre i file mp3** (`metadata_errors`, versione di PyAV): si passa l'audio già decodificato con ffmpeg.
 5. **La pagina-coda letta con `path: index.html`** ha intorno il guscio aggiunto alla pubblicazione: va tolto prima di ripubblicare (tenere da `<!DOCTYPE html>` a `</html>`).
 6. Restano senza giorno le 4 approvate in `attesa/` (proposte nel giro delle 10:07; Il Quizzone Ostia 5 starebbe bene lun 18/1). Il prompt del turno non ha ancora il `git fetch`.
+
+## Giro del 22/12 alle 18:07 (18:10-19:47): Il Quizzone Prati 7 → scartato (14/1)
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 18:10-18:20 | Container nuovo, repository già clonati alle 00:12 ma ambiente vuoto. Il primo comando del prompt (`fetch` e `reset` dei due insieme) **oltre i 2 minuti**; poi uno alla volta: ok (macchina d332af9, magazzino 2a71b5a). `git fetch origin uscite` nel clone pieno resta appeso: clone sparso a parte in `/home/claude/uscite` (`--depth 1 --filter=blob:none --sparse`, `/*.json /*.md /attesa/indice.json`). Segreti nei tre file, collegamenti `macchina` e `pubblica`, `davicino` copiato, `ambiente.sh` ok (TETTO_EUR 6,16). |
+| 2-3. Esiti e decisioni | 18:20 | Ultimi tre esiti in coda. 294 decisioni nella pagina-coda, nessuna nuova (tutte «letto»). |
+| 4. Buco | 18:20-18:24 | `piano_avanti.py`: 6 giorni nuovi, fino al 2/2. `piano_dal_pacco.py`: 1 riempita, 135 allineate, 20 da guardare. Saltati come nei giri del 21/12: 7/1 Prati (tenuto per Una è falsa Prati 6), 8/1 Ostia (Perché…?) e Centocelle (Chi era? il 9/1), 11/1 Ostia e Centocelle; 9/1 e 10/1 non sono dell'officina. Primo buco: **gio 14/1, scorta**, vuoto per Prati, Ostia, Monteverde e Montesacro. Scelto **Prati, Il Quizzone** (Una è falsa il 5/1, 7/1 e 11/1). Temi esclusi (Prati 4/1-24/1): Sacro Cuore del Suffragio, mercato dell'Unità e ponte Matteotti, Crescenzio, viale Giulio Cesare, San Gioacchino, metro C, teatro Adriano e piazza Cavour, tram, Leone IV, Rai, Della Valle, Mamiani. Lucchetto `b1203cc`. |
+| 5. Fatti e immagini | 18:24-18:27 | Wikipedia (API), «Palazzo di Giustizia (Roma)». 3 immagini nuove da Commons (miniature 1920; attese di 1-53 s rispettate, una volta «troppi 429»: aspettato un minuto e ripreso), più la fontana del magazzino. |
+| 5. Prima versione | 18:27-18:47 | La quadriga di Ximenes (1926), raddoppio sull'inaugurazione. **1 lettura** Umbriel (1.229 token). Secondo montaggio gratis (il testo del raddoppio toccava l'indizio). Revisori: **contenuto 5, reel 8,5, «modifica»**: domanda troppo facile (la quadriga si vede); il revisore aggiunge un fatto non nella fonte (quadriga «rimossa dopo il 1915»). |
+| 5. Seconda versione | 18:54-19:16 | Perché «Palazzaccio» (costi e sospetti, inchiesta del 1912, platea di calcestruzzo), raddoppio sulla quadriga. **1 lettura** (1.494 token), 59,7 s. Due montaggi gratis: risposte troppo lunghe uscivano dal riquadro, e la foto del raddoppio mostrava la quadriga (cambiata con la fontana). Revisori: **contenuto 4,5, reel 7, «cestino»** (soprannome «troppo noto»). |
+| 5. Terza versione | 19:20-19:39 | La prima pietra del 14 marzo 1889, compleanno del re Umberto I; raddoppio sulle dieci statue di giureconsulti. **1 lettura** (1.407 token), 54,7 s, un solo montaggio. Revisori: **contenuto 5, reel 6,5, «modifica»** («banale»; chiede di puntare sulla corruzione, cioè la seconda versione). |
+| 6. Cancello | | Foglio guardato e `zona_sicura.py --solo-frasi` puliti in tutte e tre. **Scartato** per il voto del contenuto. Registro: «da modificare». Niente coda, niente originale in `attesa/`. |
+| 7. Magazzino e spese | 19:15-19:47 | Voci della seconda lettura e 3 immagini (commit `ac42bf8`); le voci della terza lettura restano solo nel lavoro (versione scartata). Circa 0,10 €: voci 0,08, revisori 0,02. `eur`, `usd` e `voci_tts_eur` ricorretti a mano. |
+
+**Richieste di voce: 3.**
+
+### Da sistemare (giro del 22/12 alle 18:07)
+
+1. **Nessun giro del 22/12 prima di questo ha lasciato traccia** (ultimo commit 21/12 14:36, nessun esito, nessuna riga di spesa): i giri dalle 16:07 del 21/12 alle 16:07 del 22/12 non hanno scritto nulla. Da controllare nei registri delle sessioni programmate.
+2. **Il primo comando del prompt va ancora oltre i 2 minuti** e il `fetch` del ramo `uscite` nel clone pieno resta appeso: nel prompt servirebbe `git fetch origin main` con `timeout`, uno per repository, e il clone sparso di `uscite`.
+3. **Revisori incoerenti sui quiz del Palazzo di Giustizia:** tre angoli diversi, tre volte «banale» (5; 4,5; 5), e nella terza chiede l'angolo bocciato nella seconda. Per Prati il 14/1 meglio un altro soggetto (non il Palazzo di Giustizia).
+4. **`produci.py --solo-tempi`** vuole il campo `voci` nella scheda (percorsi delle frasi): da aggiungere a mano dopo la prima lettura.
+5. **Testi del Quizzone:** risposte oltre circa 20 lettere e domanda del raddoppio oltre circa 37 lettere escono dal riquadro o toccano l'indizio; `hyperframes check` non lo segnala.
+6. Restano vuoti il 14/1 (Prati, Ostia, Monteverde, Montesacro) e il 15/1 Chi era? di Ostia, Monteverde, Centocelle e Montesacro; restano senza giorno le 4 approvate in `attesa/`.

@@ -1,0 +1,90 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-prati-7",
+ "pagina": "Prati",
+ "q": "Prati",
+ "apertura_sopra": "Quartiere",
+ "year": 1889,
+ "color": "#8E3B46",
+ "puntata": "Puntata 7 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-prati-palazzo-giustizia-fianco.jpg",
+  "credit": "Foto Darafsh · CC BY-SA 3.0",
+  "pos": "40% 60%"
+ },
+ "line": "Pochi la indovinano.",
+ "themes": [
+  "Date",
+  "Strade",
+  "Mercati",
+  "Treni",
+  "Parole",
+  "Teatri",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1889 · Palazzo di Giustizia",
+ "question": "Prima pietra del Palazzo di Giustizia, davanti al re. Perché proprio il 14 marzo?",
+ "options": [
+  "Roma capitale",
+  "Compleanno del re",
+  "Festa del patrono"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-prati-palazzo-giustizia-cantiere.jpg",
+  "credit": "Xilografia del 1893 · pubblico dominio",
+  "pos": "22% 50%"
+ },
+ "reveal_cap": "Il re Umberto compie <em>45 anni</em>",
+ "chip": "Cantiere: dal 1889 al 1911",
+ "rad_q": "Statue di giuristi all'ingresso: quante?",
+ "rad_hint": "<span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/quiz-ov-p4-fontana.jpg",
+  "credit": "Foto w_lemay · CC0",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Palazzo di Giustizia (Roma)»<br>Foto: Darafsh (CC BY-SA 3.0), xilografia del 1893 (CC0), w_lemay (CC0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Quartiere Prati, milleottocentottantanove. Pochi la indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Prati!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: date!",
+  "a5": "Davanti al re Umberto e alla regina Margherita si posa la prima pietra del Palazzo di Giustizia. Perché proprio il quattordici marzo? Forse per Roma capitale? Forse per il compleanno del re? Forse per la festa del patrono? Cinque secondi!",
+  "a6": "Per il compleanno del re! Umberto primo era nato il quattordici marzo. E oggi in pochi lo sanno: per finire il palazzo ci vollero ventidue anni.",
+  "a7": "Raddoppi? Davanti all'ingresso ci sono le statue di grandi giuristi. Quante sono? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1889"
+  ],
+  "riga": [
+   "a1",
+   "pochi"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "umberto"
+  ],
+  "chip": [
+   "a6",
+   "oggi"
+  ],
+  "rad_q": [
+   "a7",
+   "davanti"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ }
+}

@@ -815,5 +815,24 @@
   "giudizio_contenuto": "Interessante",
   "giudizio_reel": "Molto interessante",
   "video": "lavoro/giro16/una-e-falsa-garbatella-6.mp4"
+ },
+ "il-quizzone-prati-7": {
+  "contenuto": 5.0,
+  "reel": 6.5,
+  "esito": "modifica",
+  "motivi": [
+   "contenuto 5.0 sotto 6,5"
+  ],
+  "nome": "la voce dice «quartiere» davanti al nome",
+  "fatti_dubbi": [],
+  "modifiche": [
+   "Cambiare il quesito concentrandosi su un dettaglio visibile o curioso dell'edificio (es. i problemi delle fondamenta cedevoli nel Tevere o le accuse di corruzione all'architetto Calderini) invece del compleanno del Re.",
+   "Arricchire la spiegazione con un fatto poco noto sulla costruzione in piazza Cavour per dare una vera ricompensa a chi ascolta.",
+   "A 00:18 la domanda inizia troppo tardi: tagliare la parte della ruota per anticiparla entro i 12 secondi.",
+   "Tra 00:11 e 00:27 inserire elementi visivi dinamici per evitare la permanenza prolungata del solo cartello di testo."
+  ],
+  "giudizio_contenuto": "Banale",
+  "giudizio_reel": "Medio",
+  "video": "lavoro/giro16/il-quizzone-prati-7.mp4"
  }
 }
