@@ -1207,6 +1207,7 @@
  },
  "chi-era-centocelle-9": {
   "account": "centocelle",
+  "confermato_il": "2026-12-22T18:58:03.394Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-centocelle-9/chi-era-centocelle-9.mp4"
   },
@@ -1217,7 +1218,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "centocelle--chi-era--piazza-teofrasto",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -1247,6 +1248,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-21T08:31:39+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Centocelle 9 - Piazza Teofrasto"
@@ -2066,6 +2073,7 @@
  },
  "chi-era-garbatella-8": {
   "account": "garbatella",
+  "confermato_il": "2026-12-22T18:58:51.743Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-garbatella-8/chi-era-garbatella-8.mp4"
   },
@@ -2076,7 +2084,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "Garbatella 8 - Via della Stazione Ostiense",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -2106,12 +2114,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T19:39:15+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Garbatella 8 - Via della Stazione Ostiense"
  },
  "chi-era-garbatella-9": {
   "account": "garbatella",
+  "confermato_il": "2026-12-22T18:58:32.838Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-garbatella-9/chi-era-garbatella-9.mp4"
   },
@@ -2122,7 +2137,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "Santa Galla, la nobile romana che preferì la barba a un secondo marito",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -2152,6 +2167,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-21T06:25:23+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Garbatella 9 - Via di Santa Galla"
@@ -2942,6 +2963,7 @@
  },
  "chi-era-montesacro-8": {
   "account": "montesacro",
+  "confermato_il": "2026-12-22T18:58:36.735Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-montesacro-8/chi-era-montesacro-8.mp4"
   },
@@ -2952,7 +2974,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "Montesacro 8 - Via della Torre Salaria",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -2982,12 +3004,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T17:37:21+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Chi era? Via della Torre Salaria, Montesacro"
  },
  "chi-era-montesacro-9": {
   "account": "montesacro",
+  "confermato_il": "2026-12-22T18:58:38.368Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-montesacro-9/chi-era-montesacro-9.mp4"
   },
@@ -2998,7 +3027,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "montesacro--chi-era--via-delle-isole-curzolane",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -3028,6 +3057,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-21T09:38:36+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Montesacro 9 - Via delle Isole Curzolane"
@@ -3974,6 +4009,7 @@
  },
  "chi-era-ostia-8": {
   "account": "ostia",
+  "confermato_il": "2026-12-22T18:58:41.148Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-ostia-8/chi-era-ostia-8.mp4"
   },
@@ -3984,7 +4020,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "ostia--chi-era--piazza-tor-san-michele",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -4014,6 +4050,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T23:36:54+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Ostia 8 - Piazza Tor San Michele"
@@ -4383,6 +4425,7 @@
  },
  "chi-era-prati-10": {
   "account": "prati",
+  "confermato_il": "2026-12-22T18:58:36.510Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-10/chi-era-prati-10.mp4"
   },
@@ -4393,7 +4436,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "prati--chi-era--viale-giulio-cesare",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -4423,12 +4466,19 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T21:34:45+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Prati 10 - Viale Giulio Cesare"
  },
  "chi-era-prati-11": {
   "account": "prati",
+  "confermato_il": "2026-12-22T18:58:43.376Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/chi-era-prati-11/chi-era-prati-11.mp4"
   },
@@ -4439,7 +4489,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "chi-era",
   "soggetto": "prati--chi-era--via-leone-quarto",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -4469,6 +4519,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-21T11:46:04+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Prati 11 - Via Leone IV"
@@ -11124,6 +11180,7 @@
  },
  "il-quizzone-garbatella-7": {
   "account": "garbatella",
+  "confermato_il": "2026-12-22T18:58:13.514Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-garbatella-7/il-quizzone-garbatella-7.mp4"
   },
@@ -11134,7 +11191,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Tor Marancia (borgata del 1933 accanto alla Garbatella): il soprannome Shanghai/Sciangai per gli allagamenti; baracche abbattute nel 1948; raddoppio: Pasolini e la Piccola Shangai di Una vita violenta",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -11164,6 +11221,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T15:56:50+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Il Quizzone · Garbatella 7: 1933, Tor Marancia e il soprannome Shanghai"
@@ -11428,6 +11491,7 @@
  },
  "il-quizzone-monteverde-7": {
   "account": "monteverde",
+  "confermato_il": "2026-12-22T18:58:09.873Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/il-quizzone-monteverde-7/il-quizzone-monteverde-7.mp4"
   },
@@ -11438,7 +11502,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "il-quizzone",
   "soggetto": "Il tram 8 del Casaletto (1998) sostituisce la storica linea 13 di piazza San Giovanni di Dio; raddoppio: l'anno dell'arrivo a piazza Venezia (2013)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -11468,6 +11532,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T13:38:06+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Il Quizzone · Monteverde 7: 1998, il nuovo tram 8 prende il posto del 13"
@@ -22877,6 +22947,7 @@
  },
  "una-e-falsa-garbatella-6": {
   "account": "garbatella",
+  "confermato_il": "2026-12-22T18:58:49.071Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-garbatella-6/una-e-falsa-garbatella-6.mp4"
   },
@@ -22887,7 +22958,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Casa dei Cesaroni vicino alla Casilina, ponte Settimia Spizzichino (bugia: disegnato da Calatrava), organo di San Filippo Neri in Eurosia dal Camposanto Teutonico",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -22917,6 +22988,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-21T13:32:57+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Una è falsa · Garbatella 6: la casa dei Cesaroni, il ponte bianco, l'organo di San Filippo Neri"
@@ -22976,6 +23053,7 @@
  },
  "una-e-falsa-montesacro-5": {
   "account": "montesacro",
+  "confermato_il": "2026-12-22T18:58:21.502Z",
   "file": {
    "originale": "/home/claude/macchina/innesto/rifatti/una-e-falsa-montesacro-5/una-e-falsa-montesacro-5.mp4"
   },
@@ -22986,7 +23064,7 @@
   "origine": "officina, puntata nuova",
   "rubrica": "una-e-falsa",
   "soggetto": "Tre cose su Montesacro: il poeta Giovanni Giudici alla sede del liceo Giulio Cesare (1939), il regista Antonio Margheriti nato a Montesacro e firmato Anthony M. Dawson, la targa di Rino Gaetano in via Nomentana Nuova (falso: era nato a Crotone, qui visse dal 1970)",
-  "stato": "da confermare",
+  "stato": "confermato",
   "storico": [
    {
     "a": "soggetto verificato",
@@ -23016,6 +23094,12 @@
     "da": "materiali",
     "motivo": "in coda (officina)",
     "quando": "2026-12-20T11:46:19+00:00"
+   },
+   {
+    "a": "confermato",
+    "da": "da confermare",
+    "motivo": "approvato da Riccardo nella coda",
+    "quando": "2026-12-22T19:19:10+00:00"
    }
   ],
   "titolo": "Una è falsa · Montesacro 5: Giudici al Giulio Cesare, Margheriti alias Dawson, la targa di Rino Gaetano"
