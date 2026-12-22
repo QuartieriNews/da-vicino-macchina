@@ -331,21 +331,25 @@ def main():
                f'<p style="margin:10px 0 0;font:600 34px/1.2 Inter;color:#5B5A61">{esc(nc["sub"])}</p></div></div>')
         sj += (f'\ntl.to("#et", {{ opacity: 0, duration: 0.2 }}, {r(tn)}); tl.fromTo("#nc{n}", {{ opacity: 0, x: -30 }}, {{ opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }}, {r(tn)});'
                f'\ntl.to("#nc{n}", {{ opacity: 0, duration: 0.3 }}, {r(tfine - 0.3)}); tl.to("#et", {{ opacity: 1, duration: 0.3 }}, {r(tfine)});')
-    if nuovo:   # invito a seguire: al posto dell'etichetta, tra 8 e 13 s, mai sopra un cartellino del nome
+    if nuovo:   # invito a seguire tra 8 e 13 s: al posto dell'etichetta, o sotto il cartellino del nome se c'è
         occupati = [(tn - 0.3, tf + 0.3) for _, tn, tf in nomi]
         libero = lambda t: all(t + SEGUI_DUR <= a or t >= b for a, b in occupati)
-        prove = [8.0 + 0.5 * k for k in range(11)] + [13.5 + 0.5 * k for k in range(24)]
-        t_sg = next((t for t in prove if libero(t) and t + SEGUI_DUR < cl.t0 - 3), None)
-        handle = m.get("handle") or HANDLE.get(re.sub(r"_\d+$", "", rl.slug), "@quartierinews")
+        prove = [8.0 + 0.5 * k for k in range(11)]
+        t_sg = next((t for t in prove if libero(t)), 8.5)
+        sotto = not libero(t_sg)            # c'è un cartellino del nome: la fascia va sotto, non sopra
+        top_sg = 500 if sotto else 282
+        handle = m.get("handle") or HANDLE.get(re.sub(r"_\d+\w*$", "", rl.slug), "@quartierinews")
+        if t_sg + SEGUI_DUR >= cl.t0 - 3:
+            t_sg = None
         if t_sg is not None:
-            sb += (f'<div id="sg" style="position:absolute;left:120px;top:282px;display:flex;align-items:center;gap:20px;opacity:0;'
+            sb += (f'<div id="sg" style="position:absolute;left:120px;top:{top_sg}px;display:flex;align-items:center;gap:20px;opacity:0;'
                    f'padding:16px 34px 18px 18px;border-radius:999px;background:#0A0E16E8;box-shadow:0 14px 40px #0007">'
                    f'<i style="width:76px;height:76px;border-radius:50%;background:{acc};box-shadow:inset 0 0 0 5px #FBF6EC55;display:flex;'
                    f'align-items:center;justify-content:center;font:700 56px/1 Inter;color:{CREAM};font-style:normal">+</i>'
                    f'<div><p style="margin:0;font:800 40px/1.1 Inter;color:{CREAM};white-space:nowrap">Segui {esc(handle)}</p>'
                    f'<p style="margin:6px 0 0;font:italic 400 34px/1.1 \'Instrument Serif\';color:{GOLD};white-space:nowrap">le storie delle tue vie, due volte a settimana</p></div></div>')
-            sj += (f'\ntl.to("#et", {{ opacity: 0, duration: 0.2 }}, {r(t_sg)}); tl.fromTo("#sg", {{ opacity: 0, x: -40 }}, {{ opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }}, {r(t_sg)});'
-                   f'\ntl.to("#sg", {{ opacity: 0, duration: 0.3 }}, {r(t_sg + SEGUI_DUR - 0.3)}); tl.to("#et", {{ opacity: 1, duration: 0.3 }}, {r(t_sg + SEGUI_DUR)});')
+            sj += ('' if sotto else f'\ntl.to("#et", {{ opacity: 0, duration: 0.2 }}, {r(t_sg)});') + (f' tl.fromTo("#sg", {{ opacity: 0, x: -40 }}, {{ opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }}, {r(t_sg)});'
+                   f'\ntl.to("#sg", {{ opacity: 0, duration: 0.3 }}, {r(t_sg + SEGUI_DUR - 0.3)});' + ('' if sotto else f' tl.to("#et", {{ opacity: 1, duration: 0.3 }}, {r(t_sg + SEGUI_DUR)});'))
         print(f"invito a seguire: {t_sg} s" if t_sg is not None else "invito a seguire: nessun posto libero", file=sys.stderr)
     comps["sopra"] = scene("sopra", rl.t_end, "", sb, sj)
 

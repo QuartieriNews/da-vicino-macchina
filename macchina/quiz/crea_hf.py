@@ -19,6 +19,15 @@ FONTS = os.path.join(QUIZ, "fonts")
 GSAP = os.environ.get("GSAP_JS", os.path.expanduser("~/.cache/davicino/gsap.min.js"))
 spec = json.load(open(sys.argv[1]))
 HF = sys.argv[2]
+# Formato 2027 (revisione delle rubriche del 22/12/2026, claude/revisione-rubriche-2027.md): la domanda è in scena dal
+# primo fotogramma (via sigla, ruota e «Tema di oggi»: la voce dice solo il quartiere e l'anno, poi la domanda), e dopo
+# la risposta c'è l'invito a seguire. Si accende con "formato_2027": true nella scheda o con QUIZ_2027=1.
+NUOVO = bool(spec.get("formato_2027")) or os.environ.get("QUIZ_2027") == "1"
+HANDLE = {"prati": "@pratidavicino", "triestesalario": "@triestesalariodavicino", "montesacro": "@montesacrodavicino",
+          "pietralata": "@pietralatadavicino", "centocelle": "@centocelledavicino", "torreangela": "@torreangeladavicino",
+          "cinecitta": "@cinecittadavicino", "garbatella": "@garbatelladavicino", "torrino": "@torrinodavicino",
+          "ostia": "@ostiadavicino", "marconi": "@marconidavicino", "monteverde": "@monteverde.davicino",
+          "aurelio": "@aureliodavicino", "primavalle": "@primavalledavicino", "cassia": "@cassiadavicino"}
 W = {k.rsplit("-", 1)[-1]: v for k, v in json.load(open(spec["parole"])).items()}   # a1 ... a7
 A = f"{HF}/assets"
 for d in ("img", "audio", "fonts"):
@@ -99,40 +108,58 @@ def sfx(k, t, g):
     AUD.append(("sfx", k, round(t, 3), g))
 
 
-t0 = 0.0
-a1 = 0.2
-S["hook"] = (t0, a1 + V["a1"] + 0.07)
-sfx("tv", 0.0, -8); voice("a1", a1)
-c_year, c_line = a1 + at(*spec["ancore"]["anno"]), a1 + at(*spec["ancore"]["riga"])
+VD = dict(V)   # durata con cui suona ogni voce (nel formato 2027 la a1 si ferma prima di «Una domanda…»)
+if NUOVO:
+    a1 = 0.3
+    VD["a1"] = round(at(*spec["ancore"]["riga"]) - 0.12, 3)
+    a5 = a1 + VD["a1"] + 0.3
+    cs = a5 + V["a5"] + 0.05
+    S["domanda"] = (0.0, cs + 5.0)
+    sfx("tv", 0.0, -8); voice("a1", a1); voice("a5", a5)
+    for k in range(5):
+        sfx("tick2", cs + k, -4)
+    sfx("bip", cs + 4.85, -14)
+    seg, word = spec["ancore"]["opzioni"]
+    c_opts = [a5 + at(seg, word, n) - 0.1 for n in range(3)]
+    c_year, c_line = a1 + at(*spec["ancore"]["anno"]), 1.0
+    # segnaposto per le scene del formato vecchio (costruite ma non montate)
+    S["hook"], S["sigla"] = (0.0, 1.0), (0.0, 3.0)
+    a2, shrink, a3, spin0, spin = 0.15, 0.5, 0.8, 1.0, 2.2
+    rfin = -(spec["theme"] * 45 + 22.5); r0 = rfin - 1260
+else:
+    t0 = 0.0
+    a1 = 0.2
+    S["hook"] = (t0, a1 + V["a1"] + 0.07)
+    sfx("tv", 0.0, -8); voice("a1", a1)
+    c_year, c_line = a1 + at(*spec["ancore"]["anno"]), a1 + at(*spec["ancore"]["riga"])
 
-t0 = sum(S["hook"])
-a2 = 0.15
-shrink = a2 + V["a2"] - 0.2
-a3 = shrink + 0.3
-spin0, spin = a3 + 0.2, 2.2
-S["sigla"] = (t0, spin0 + spin + 0.15)
-sfx("fanfara", t0, -9); voice("a2", t0 + a2); voice("a3", t0 + a3); sfx("ding1", t0 + spin0 + spin, -6)
-rfin = -(spec["theme"] * 45 + 22.5); r0 = rfin - 1260
-last = math.floor(r0 / 45)
-for i in range(1, 900):
-    x = i / 900
-    k = math.floor((r0 + 1260 * (1 - (1 - x) ** 4)) / 45)      # stessa curva della ruota: power4.out
-    if k != last:
-        sfx("tick1" if len(AUD) % 2 else "tick2", t0 + spin0 + x * spin, -10)
-    last = k
+    t0 = sum(S["hook"])
+    a2 = 0.15
+    shrink = a2 + V["a2"] - 0.2
+    a3 = shrink + 0.3
+    spin0, spin = a3 + 0.2, 2.2
+    S["sigla"] = (t0, spin0 + spin + 0.15)
+    sfx("fanfara", t0, -9); voice("a2", t0 + a2); voice("a3", t0 + a3); sfx("ding1", t0 + spin0 + spin, -6)
+    rfin = -(spec["theme"] * 45 + 22.5); r0 = rfin - 1260
+    last = math.floor(r0 / 45)
+    for i in range(1, 900):
+        x = i / 900
+        k = math.floor((r0 + 1260 * (1 - (1 - x) ** 4)) / 45)      # stessa curva della ruota: power4.out
+        if k != last:
+            sfx("tick1" if len(AUD) % 2 else "tick2", t0 + spin0 + x * spin, -10)
+        last = k
 
-t0 = sum(S["sigla"])
-a4 = 0.1
-a5 = a4 + V["a4"] + 0.1
-cs = a5 + V["a5"] + 0.05
-S["domanda"] = (t0, cs + 5.0)
-voice("a4", t0 + a4); voice("a5", t0 + a5)
-for k in range(5):
-    sfx("tick2", t0 + cs + k, -4)
-sfx("bip", t0 + cs + 4.85, -14)
-seg, word = spec["ancore"]["opzioni"]
-c_opts = [a5 + at(seg, word, n) - 0.1 for n in range(3)]
-
+    t0 = sum(S["sigla"])
+    a4 = 0.1
+    a5 = a4 + V["a4"] + 0.1
+    cs = a5 + V["a5"] + 0.05
+    S["domanda"] = (t0, cs + 5.0)
+    voice("a4", t0 + a4); voice("a5", t0 + a5)
+    for k in range(5):
+        sfx("tick2", t0 + cs + k, -4)
+    sfx("bip", t0 + cs + 4.85, -14)
+    seg, word = spec["ancore"]["opzioni"]
+    c_opts = [a5 + at(seg, word, n) - 0.1 for n in range(3)]
 t0 = sum(S["domanda"])
 a6 = 0.5
 S["rivelazione"] = (t0, a6 + V["a6"] + 0.45)
@@ -168,7 +195,7 @@ n = int(TOTAL / step) + 1
 act = [0] * n
 for e in AUD:
     if e[0] == "voce":
-        a, b = e[2], e[2] + V[e[1]]
+        a, b = e[2], e[2] + VD[e[1]]
         for i in range(max(0, int((a - 0.175) / step)), min(n, int((b + 0.175) / step) + 1)):
             act[i] = 1
 dom = S["domanda"]
@@ -332,6 +359,10 @@ comps["sigla"] = scene("sigla", sg, """
 
 # 3 · domanda
 o = spec["options"]
+if NUOVO:   # regola dei nomi: per Prati «quartiere Prati» già nella prima scritta
+    testata = "Il Quizzone di " + (("quartiere " + spec["q"]) if spec["q"].lower() == "prati" else spec["q"])
+else:
+    testata = "Tema: " + spec["themes"][spec["theme"]]
 comps["domanda"] = scene("domanda", S["domanda"][1], """
 #root .dm-head{position:absolute;left:100px;right:150px;top:296px;display:flex;align-items:center;gap:22px}
 #root .dm-tema{padding:12px 22px 4px;border-radius:14px;background:#fff;color:#000;font:400 54px/1 "Bebas Neue";letter-spacing:.06em;white-space:nowrap}
@@ -347,7 +378,7 @@ comps["domanda"] = scene("domanda", S["domanda"][1], """
 #root .dm-n{position:absolute;left:0;top:0;width:120px;text-align:center;font:400 156px/.8 "Bebas Neue";color:#fff;opacity:0}
 """, f"""
     <div class="studio"></div>
-    <div class="dm-head" id="dm-head"><span class="dm-tema" id="dm-tema">Tema: {esc(spec['themes'][spec['theme']])}</span><span class="dm-label">{esc(spec['label'])}</span></div>
+    <div class="dm-head" id="dm-head"><span class="dm-tema" id="dm-tema">{esc(testata)}</span><span class="dm-label">{esc(spec['label'])}</span></div>
     <div class="dm-board" id="dm-board">
      <p class="dm-q">{esc(spec['question'])}</p>
      <div class="dm-opts">
@@ -471,7 +502,7 @@ comps["fine"] = scene("fine", S["fine"][1], f"""
 
 # cornice: lo studio del telequiz nel terzo basso (bancone con le luci, scritta, pubblico).
 # Solo decorazione: sotto i 1248 px Instagram, TikTok e Shorts coprono con didascalia e pulsanti, quindi niente testo da leggere.
-c0 = S["sigla"][0]
+c0 = 0.0 if NUOVO else S["sigla"][0]
 cd = round(S["fine"][0] - c0, 3)
 heads = ""
 for k in range(9):
@@ -548,25 +579,46 @@ comps["pellicola"] = scene("pellicola", TOTAL, """
       draw();
 """)
 
+T_SEGUI = None
+if NUOVO:
+    del comps["hook"], comps["sigla"]
+    del S["hook"], S["sigla"]
+    handle = spec.get("handle") or HANDLE.get(re.sub(r"[^a-z]", "", spec["pagina"].lower()), "@quartierinews")
+    T_SEGUI = round(S["rivelazione"][0] + 1.3, 3)
+    comps["segui"] = scene("segui", 4.6, f"""
+#root .sg2{{position:absolute;left:66px;top:104px;display:flex;align-items:center;gap:20px;padding:14px 34px 16px 16px;border-radius:999px;background:#0A0E16EE;box-shadow:inset 0 0 0 3px #ffffff60,0 14px 40px #0009}}
+#root .sg2 i{{flex:none;width:84px;height:84px;border-radius:50%;background:{spec['color']};box-shadow:inset 0 0 0 5px #FBF6EC66;display:grid;place-items:center;font:700 58px/1 Inter;color:#FBF6EC;font-style:normal}}
+#root .sg2 b{{display:block;font:800 40px/1.1 Inter;color:#FBF6EC;white-space:nowrap}}
+#root .sg2 span{{display:block;margin-top:6px;font:italic 400 36px/1.1 "Instrument Serif";color:#F2C14E;white-space:nowrap}}
+""", f"""
+    <div class="sg2" id="sg2"><i>+</i><div><b>Segui {esc(handle)}</b><span>un quiz sul tuo quartiere ogni settimana</span></div></div>
+""", """
+      tl.fromTo("#sg2", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0);
+      tl.to("#sg2", { opacity: 0, duration: 0.3 }, 4.3);
+""")
+    sfx("ding1", T_SEGUI, -14)
 for k, html in comps.items():
     open(f"{HF}/compositions/{k}.html", "w").write(html)
 
 # ------------------------------------------------------------------ index.html: scene, audio, musica
 hosts = ""
-order = ["hook", "sigla", "domanda", "rivelazione", "raddoppio", "fine"]
+order = (["domanda", "rivelazione", "raddoppio", "fine"] if NUOVO else ["hook", "sigla", "domanda", "rivelazione", "raddoppio", "fine"])
 for i, k in enumerate(order):
     a, d = S[k]
     hosts += (f'      <div id="{k}" class="clip" data-composition-id="{k}" data-composition-src="compositions/{k}.html" '
               f'data-start="{a}" data-duration="{d}" data-track-index="1" data-track-kind="graphics" style="z-index:1"></div>\n')
 hosts += (f'      <div id="cornice" class="clip" data-composition-id="cornice" data-composition-src="compositions/cornice.html" '
           f'data-start="{c0}" data-duration="{cd}" data-track-index="2" data-track-kind="graphics" style="z-index:5"></div>\n')
+if T_SEGUI is not None:
+    hosts += (f'      <div id="segui" class="clip" data-composition-id="segui" data-composition-src="compositions/segui.html" '
+              f'data-start="{T_SEGUI}" data-duration="4.6" data-track-index="30" data-track-kind="graphics" style="z-index:8"></div>\n')
 hosts += (f'      <div id="pellicola" class="clip" data-composition-id="pellicola" data-composition-src="compositions/pellicola.html" '
           f'data-start="0" data-duration="{TOTAL}" data-track-index="3" data-track-kind="graphics" style="z-index:10"></div>\n')
 audio, nfx = "", 0
 lanes_fx = []
 for e in sorted(AUD, key=lambda e: e[2]):
     if e[0] == "voce":
-        audio += f'      <audio id="voce-{e[1]}" class="clip" src="assets/audio/voce-{e[1]}.mp3" data-start="{e[2]}" data-duration="{V[e[1]]:.3f}" data-track-index="4" data-volume="{vg:.3f}"></audio>\n'
+        audio += f'      <audio id="voce-{e[1]}" class="clip" src="assets/audio/voce-{e[1]}.mp3" data-start="{e[2]}" data-duration="{VD[e[1]]:.3f}" data-track-index="4" data-volume="{vg:.3f}"></audio>\n'
     else:
         nfx += 1
         f = SFX[e[1]]
