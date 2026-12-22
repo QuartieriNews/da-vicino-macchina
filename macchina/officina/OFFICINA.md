@@ -1,5 +1,14 @@
 # Officina «da vicino»: il lavoro che può girare ogni notte
 
+## DAL 22/12 SERA: REVISIONE DELLE RUBRICHE (decisione di Riccardo del 22/12, 20:39) — leggere per primo
+
+Riccardo ha approvato una revisione di tutte le rubriche (documento di progetto `claude/revisione-rubriche-2027.md`). Fino al 31/12 non cambia niente di quello che esce; **dal 1/1 i reel escono nel formato nuovo**, anche quelli già nel pacco, che la regia rifà. Finché qui sotto non compare la sezione «MODELLO 2027 APPROVATO», per l'officina valgono queste regole:
+
+1. **Niente reel nuovi per giorni dal 1/1 in poi** (Chi era? e quiz cambiano apertura, sottotitoli, invito a seguire e chiusura: un reel fatto oggi col formato vecchio andrebbe rifatto). Il giro fa solo il punto 2.1 (decisioni di Riccardo dalla pagina-coda, approvati nel pacco) e i buchi **fino al 31/12** compreso; se non ce ne sono, scrive in `esiti.json` l'esito «fermo» con motivo «in attesa del modello 2027» e si chiude senza messaggi a Riccardo (il riepilogo delle 22:07 lo dice in una riga). Questo esito non conta per lo stop dei 3 scarti.
+2. **Una è falsa: nessuna puntata nuova, mai più finché la regia non dice altro.** Tra i quiz si produce solo Il Quizzone. Le Una è falsa già in coda o nel pacco restano come sono.
+3. **Dipinto qui è ritirato dal 1/1** (le righe di gennaio sono uscite dal pacco, elenco in `ritirati.json` del ramo `uscite`). Le sue caselle di gennaio le riempie la regia con Perché…? e Il Quizzone nel formato nuovo: l'officina non le prende.
+4. **Scritto qui è sospeso:** nessuna puntata nuova né rimontaggio; quelle già nel pacco escono.
+
 Preparato il 17/12 dalla chat della macchina (istruzione della regia approvata da Riccardo il 17/12, punto 5). **Il turno non è creato**: lo propone la regia a Riccardo. Questo file dice che cosa deve fare una sessione nuova, da sola, con questo repository.
 
 ## Regole del giro (decise da Riccardo il 18/12)
