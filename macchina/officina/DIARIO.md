@@ -908,7 +908,7 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 | 6. Coda e originale | 12:45-12:52 | `fetch` prima della coda: un Perché…? Prati 9 (Rai, viale Mazzini) per il 15/1, tema diverso. Pagina-coda viva uguale al repository, aggiornata al primo invio, **versione 77**. Originale (14,3 MB) in `attesa/chi-era-prati-11.mp4` (ramo `uscite`, commit `bc79a60`). |
 | 7. Magazzino e spese | 12:52-12:56 | Voce, mappa e 7 immagini (commit `c484b41`). Circa 0,05 €: voci 0,04 (2.143 token audio), revisori 0,01. `eur`, `usd` e `voci_tts_eur` ricorretti a mano. |
 
-**Richieste di voce: 3.**
+**Richieste di voce: 3.** Pagina-coda aggiornata solo con `lancio.json` (Piano fino al 2/2), **versione 79**.
 
 ### Da sistemare (giro del 21/12 alle 12:07)
 
@@ -953,10 +953,10 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 | 5. Prima versione | 18:27-18:47 | La quadriga di Ximenes (1926), raddoppio sull'inaugurazione. **1 lettura** Umbriel (1.229 token). Secondo montaggio gratis (il testo del raddoppio toccava l'indizio). Revisori: **contenuto 5, reel 8,5, «modifica»**: domanda troppo facile (la quadriga si vede); il revisore aggiunge un fatto non nella fonte (quadriga «rimossa dopo il 1915»). |
 | 5. Seconda versione | 18:54-19:16 | Perché «Palazzaccio» (costi e sospetti, inchiesta del 1912, platea di calcestruzzo), raddoppio sulla quadriga. **1 lettura** (1.494 token), 59,7 s. Due montaggi gratis: risposte troppo lunghe uscivano dal riquadro, e la foto del raddoppio mostrava la quadriga (cambiata con la fontana). Revisori: **contenuto 4,5, reel 7, «cestino»** (soprannome «troppo noto»). |
 | 5. Terza versione | 19:20-19:39 | La prima pietra del 14 marzo 1889, compleanno del re Umberto I; raddoppio sulle dieci statue di giureconsulti. **1 lettura** (1.407 token), 54,7 s, un solo montaggio. Revisori: **contenuto 5, reel 6,5, «modifica»** («banale»; chiede di puntare sulla corruzione, cioè la seconda versione). |
-| 6. Cancello | | Foglio guardato e `zona_sicura.py --solo-frasi` puliti in tutte e tre. **Scartato** per il voto del contenuto. Registro: «da modificare». Niente coda, niente originale in `attesa/`. |
+| 6. Cancello | 19:39 | Foglio guardato e `zona_sicura.py --solo-frasi` puliti in tutte e tre. **Scartato** per il voto del contenuto. Registro: «da modificare». Niente coda, niente originale in `attesa/`. |
 | 7. Magazzino e spese | 19:15-19:47 | Voci della seconda lettura e 3 immagini (commit `ac42bf8`); le voci della terza lettura restano solo nel lavoro (versione scartata). Circa 0,10 €: voci 0,08, revisori 0,02. `eur`, `usd` e `voci_tts_eur` ricorretti a mano. |
 
-**Richieste di voce: 3.**
+**Richieste di voce: 3.** Pagina-coda aggiornata solo con `lancio.json` (Piano fino al 2/2), **versione 79**.
 
 ### Da sistemare (giro del 22/12 alle 18:07)
 
