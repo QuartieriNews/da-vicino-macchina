@@ -1,0 +1,22 @@
+<template id="segui-template">
+  <!-- KIT · invito a seguire durante il reel (file generato da costruisci.py) -->
+  <div data-composition-id="segui" data-width="1080" data-height="1920" data-duration="{{DURATA}}">
+    <svg id="segui-svg" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div>
+  <style>
+    [data-composition-id="segui"] { position: absolute; inset: 0; }
+    #segui-svg { position: absolute; left: 0; top: 0; }
+  </style>
+  <script>
+    (function () {
+      var INIZIO = {{INIZIO}};
+      var svg = document.getElementById("segui-svg");
+      var paint = function (t) { svg.innerHTML = QN.segui(t + INIZIO); };
+      var tl = gsap.timeline({ paused: true, onUpdate: function () { paint(tl.time()); } });
+      tl.to({ p: 0 }, { p: 1, duration: {{DURATA}}, ease: "none" }, 0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["segui"] = tl;
+      paint(0);
+    })();
+  </script>
+</template>

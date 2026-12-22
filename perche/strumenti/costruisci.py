@@ -216,6 +216,22 @@ def main():
     durata = float(pt.get("durata") or pj.get("durata"))
     A = risolvi_ancore(pt["ancore"], parole)
 
+    # ---- invito a seguire (dal 1/1/2027): "segui" in puntata.json = secondi o nome di un'ancora; false = niente ----
+    seg = pt.get("segui", "auto")
+    if seg is not False:
+        if isinstance(seg, (int, float)):
+            t_seg = float(seg)
+        elif isinstance(seg, str) and seg != "auto":
+            if seg not in A:
+                esci(f'"segui": l\'ancora "{seg}" non esiste')
+            t_seg = A[seg] + 0.3
+        else:  # auto: un cambio di scena tra 8 e 13 s (lo spettatore ha già avuto qualcosa), altrimenti 10,5 s
+            inizi = sorted((A[s_["da"]] if isinstance(s_["da"], str) else float(s_["da"])) for s_ in pt["scene"])
+            t_seg = next((x + 0.6 for x in inizi if 8.0 <= x <= 13.0), 10.5)
+        if t_seg < 6.0 or t_seg + 4.6 > A["chiusura"] - 8.0:
+            esci(f"invito a seguire a {t_seg:.1f} s: troppo presto o troppo vicino alla chiusura ({A['chiusura']:.1f} s)")
+        A["segui"] = round(t_seg, 3)
+
     # ---- variabili (Studio → Variables) ----
     qkey = re.sub(r"[^a-z]", "", norm(pt["quartiere"]).replace("à", "a"))
     pre = QUARTIERI.get(qkey, {})
@@ -284,6 +300,23 @@ def main():
     dur_ch = durata - ini_ch
     scrivi(os.path.join(comp, "chiusura.html"), sostituisci(modello("chiusura.html"), {"INIZIO": n3(ini_ch), "DURATA": n3(dur_ch)}))
 
+    host_segui = ""
+    if "segui" in A:
+        scrivi(os.path.join(comp, "segui.html"), sostituisci(modello("segui.html"), {"INIZIO": n3(A["segui"]), "DURATA": "4.6"}))
+        host_segui = f'''      <!-- KIT · invito a seguire -->
+      <div
+        id="segui"
+        data-composition-id="segui"
+        data-composition-src="compositions/segui.html"
+        data-start="{n3(A["segui"])}"
+        data-duration="4.6"
+        data-track-index="5"
+        data-width="1080"
+        data-height="1920"
+        style="z-index: 55"
+      ></div>
+'''
+
     # ---- didascalie ----
     fine_did = ini_ch
     frasi = pj["frasi"]
@@ -349,7 +382,10 @@ def main():
       ></audio>''')
     picchi = json.load(open(os.path.join(KIT, "sfx", "suoni.json")))
     corsie, giro_whoosh = [], 0
-    for k, fx in enumerate(sorted(pt.get("effetti", []), key=lambda e: A[e["su"]] + e.get("sposta", 0))):
+    effetti = list(pt.get("effetti", []))
+    if "segui" in A and pt.get("segui_suono", True):
+        effetti.append({"suono": "pop-820", "su": "segui", "vol": 0.22})
+    for k, fx in enumerate(sorted(effetti, key=lambda e: A[e["su"]] + e.get("sposta", 0))):
         nome = fx["suono"]
         if nome == "whoosh":
             nome = "whoosh-" + "abc"[giro_whoosh % 3]
@@ -382,7 +418,7 @@ def main():
     scrivi(os.path.join(P, "index.html"), sostituisci(modello("radice.html"), {
         "NUMERO": pt["numero"], "QUARTIERE_NOME": pt["quartiere"], "VARIABILI": var_attr, "TITOLO": html.escape(titolo),
         "DURATA": n3(durata), "SCENE": "\n".join(host), "FINE_DIDASCALIE": n3(fine_did),
-        "INIZIO_CHIUSURA": n3(ini_ch), "DURATA_CHIUSURA": n3(dur_ch), "AUDIO": "\n".join(righe)}))
+        "INIZIO_CHIUSURA": n3(ini_ch), "DURATA_CHIUSURA": n3(dur_ch), "AUDIO": "\n".join(righe), "SEGUI": host_segui}))
 
     # ---- file di progetto HyperFrames ----
     nome_prog = os.path.basename(P)
@@ -403,7 +439,9 @@ def main():
 
     print(f"\n{titolo} · {durata:.1f} s · colore {colore}")
     print("\n".join(tabella))
-    print(f"  chiusura      {ini_ch:6.2f} → {durata:6.2f} s")
+    if "segui" in A:
+        print(f"  invito a seguire {A['segui']:6.2f} → {A['segui'] + 4.6:6.2f} s")
+    print(f"  chiusura      {ini_ch:6.2f} → {durata:6.2f} s  ·  variante della chiusura {pt.get('variante_chiusura', 'A')}")
     print(f"  didascalie: {len(gruppi_dati)} gruppi · effetti: {len(pt.get('effetti', []))} su {len(corsie)} corsie")
     print("fatto.")
 

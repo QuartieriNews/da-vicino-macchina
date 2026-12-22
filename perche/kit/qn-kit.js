@@ -227,6 +227,32 @@
     return '<g opacity="' + fade + '">' + o + "</g>";
   };
 
+  // ---------- invito a seguire (dal 1/1/2027, revisione delle rubriche del 22/12/2026) ----------
+  // Una pillola scura esce dal badge in alto a sinistra e copre per ~4,6 s il nome della rubrica:
+  // «Segui @account» + il beneficio. Non tocca la cartolina né le didascalie. Inizio = QN.A.segui.
+  QN.SEGUI_DURATA = 4.6;
+  QN.segui = function (t) {
+    var v = QN.var(), t0 = QN.A.segui;
+    if (t0 === undefined) return "";
+    var d = QN.SEGUI_DURATA, u = t - t0;
+    if (u < 0 || u > d) return "";
+    var apri = eo(P(u, 0, 0.42)), chiudi = 1 - QN.eio(P(u, d - 0.42, 0.42));
+    var k = Math.min(apri, chiudi);
+    var x0 = 58, x1 = lerp(150, 1022, k), y0 = 108, h = 164;
+    var o = '<rect x="210" y="92" width="850" height="200" fill="' + C.paper + '" opacity="' + clamp(k * 1.6) + '"/>'; // copre il nome della rubrica
+    var op = clamp(k * 5);
+    o += '<g opacity="' + op + '"><rect x="' + (x0 + 8) + '" y="' + (y0 + 10) + '" width="' + Math.max(0, x1 - x0) + '" height="' + h + '" rx="' + h / 2 + '" fill="' + C.ink + '" opacity=".25"/>';
+    o += '<rect x="' + x0 + '" y="' + y0 + '" width="' + Math.max(0, x1 - x0) + '" height="' + h + '" rx="' + h / 2 + '" fill="' + C.ink + '"/></g>';
+    var to = clamp((k - 0.55) / 0.35);
+    var fs = Math.min(46, 700 / Math.max(10, ("Segui " + v.handle).length * 0.56));
+    o += '<clipPath id="qn-segui-clip"><rect x="' + x0 + '" y="' + y0 + '" width="' + Math.max(0, x1 - x0 - 30) + '" height="' + h + '" rx="' + h / 2 + '"/></clipPath>';
+    o += '<g clip-path="url(#qn-segui-clip)">' + G(T(232, 182, "Segui " + v.handle, { f: "Int", size: fs, weight: 800, fill: C.card }) +
+      T(232, 236, "per scoprire i perché del tuo quartiere", { f: "Ser", size: 40, fill: C.ql }), "", to) + "</g>";
+    var pulse = 1 + 0.06 * Math.sin(clamp(u / 0.5) * Math.PI);
+    o += '<g transform="translate(130,190) scale(' + pulse + ')">' + QN.badge(72, v.quartiere) + "</g>";
+    return o;
+  };
+
   // le puntate registrano qui le loro scene: QN.scene.nome = function (t) {...}
   QN.scene = QN.scene || {};
 })();
