@@ -508,5 +508,17 @@
    "reel": 6.5
   },
   "motivo": "giro del 22/12 alle 18:07: Il Quizzone Prati 7 per gio 14/1 (casella di scorta, Il weekend). Prima versione: la quadriga di Ettore Ximenes in cima al Palazzo di Giustizia (1926), raddoppio sull'inaugurazione (1911): revisori contenuto 5, reel 8,5, «modifica» (domanda troppo facile, la quadriga si vede; più un dubbio inventato su una rimozione dopo il 1915, non nella fonte). Seconda versione, nuova lettura: perché i romani lo chiamano «Palazzaccio» (costi e sospetti, inchiesta del 1912, platea di calcestruzzo), raddoppio sulla quadriga: contenuto 4,5, reel 7, «cestino» (soprannome già troppo noto). Terza versione, nuova lettura: perché la prima pietra si posa il 14 marzo 1889 (compleanno del re Umberto I), raddoppio sulle dieci statue di giureconsulti: contenuto 5, reel 6,5, «modifica» («banale»; il revisore ora chiede proprio la corruzione della seconda versione). Foglio e zona sicura ok in tutte e tre. Revisori incoerenti sul Palazzo di Giustizia: meglio un altro soggetto per Prati il 14/1. 3 richieste di voce."
+ },
+ {
+  "quando": "2026-12-22 20:56 (Roma)",
+  "id": "il-quizzone-montesacro-7",
+  "pagina": "montesacro",
+  "giorno": "2027-01-14",
+  "esito": "fermo",
+  "voti": {
+   "contenuto": 7.0,
+   "reel": 7.0
+  },
+  "motivo": "in attesa del modello 2027. Giro del 22/12 alle 20:07: prese in carico 12 decisioni nuove di Riccardo (tutte «approva», 19:58), i 12 reel spostati da attesa/ al pacco nei loro giorni (ramo uscite, commit 5c95f72); restano in attesa/ Una è falsa Prati 6, Il Quizzone Ostia 5, Una è falsa Montesacro 4 e Centocelle 6, senza giorno. Poi Il Quizzone Montesacro 7 per gio 14/1 (scorta): il primo stemma del quartiere del 1925, ramo d'ulivo e motto «Pax», raddoppio sulle stelle dello stemma del 1926. Passato il cancello (foglio ok, zona sicura pulita, revisori 7 e 7, «coda»), ma la regola della revisione delle rubriche (OFFICINA, in cima, commit 2f8cc92 delle 20:40, spinta mentre il giro era già partito) vieta i reel nuovi dal 1/1 nel formato vecchio: non messo in coda né in attesa/. Registro «da modificare» (da rimontare nel modello 2027 con le stesse voci, già nel magazzino). Nessun buco fino al 31/12. 1 richiesta di voce. NON è uno scarto"
  }
 ]

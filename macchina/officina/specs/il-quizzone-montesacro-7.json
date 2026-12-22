@@ -1,0 +1,99 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-montesacro-7",
+ "pagina": "Montesacro",
+ "q": "Montesacro",
+ "apertura_sopra": "Siamo a",
+ "year": 1925,
+ "color": "#4F6B3A",
+ "puntata": "Puntata 7 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-montesacro-citta-giardino-villini.jpg",
+  "credit": "Foto Lalupa · CC BY-SA 3.0",
+  "pos": "30% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Simboli",
+  "Com'era",
+  "Strade",
+  "Sport",
+  "Parole",
+  "Mestieri",
+  "Primati",
+  "Cinema"
+ ],
+ "theme": 0,
+ "label": "1925 · Monte Sacro",
+ "question": "Il nuovo quartiere ha il suo primo stemma. Che cosa c'è disegnato?",
+ "options": [
+  "Una lupa",
+  "Un ramo d'ulivo",
+  "Un'aquila"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-montesacro-ramo-ulivo.jpg",
+  "credit": "Foto terri_bateman · CC0",
+  "pos": "55% 50%"
+ },
+ "reveal_cap": "<em>Un ramo d'ulivo</em>, con il motto «Pax»",
+ "chip": "Per Menenio Agrippa e la sua pace",
+ "rad_q": "Quante stelle nello stemma del 1926?",
+ "rad_hint": "<span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/chi-era-montesacro-monte-sacro-rome-from-ryanair-aircraft.jpg",
+  "credit": "Foto Luca Aless · CC BY-SA 3.0",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Monte Sacro (Roma)», paragrafo «Stemma» (delibere del 1925 e del 1926)<br>Immagini: Lalupa e Luca Aless (CC BY-SA 3.0), terri_bateman (CC0), da Wikimedia Commons",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Montesacro, millenovecentoventicinque. Una domanda che pochi indovinano.",
+  "a2": "Ed ecco a voi il Quizzone di Montesacro!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: simboli!",
+  "a5": "Il nuovo quartiere del Monte Sacro riceve il suo primo stemma. Che cosa c'è disegnato? Forse una lupa? Forse un ramo d'ulivo? Forse un'aquila? Cinque secondi!",
+  "a6": "Un ramo d'ulivo! Con il motto latino pax, cioè pace. Ricorda Menenio Agrippa, che secondo la leggenda proprio sul Monte Sacro riportò la pace tra plebei e patrizi. Ma l'anno dopo lo stemma cambia.",
+  "a7": "Raddoppi? Nel nuovo stemma c'è una montagna d'oro, con sopra una corona di stelle d'argento. Quante sono le stelle? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1925"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "con"
+  ],
+  "chip": [
+   "a6",
+   "ricorda"
+  ],
+  "rad_q": [
+   "a7",
+   "nel"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "voci": {
+  "a1": "/home/claude/lavoro-quiz/il-quizzone-montesacro-7/voci/il-quizzone-montesacro-7-a1.mp3",
+  "a2": "/home/claude/lavoro-quiz/il-quizzone-montesacro-7/voci/il-quizzone-montesacro-7-a2.mp3",
+  "a3": "/home/claude/lavoro-quiz/il-quizzone-montesacro-7/voci/il-quizzone-montesacro-7-a3.mp3",
+  "a4": "/home/claude/lavoro-quiz/il-quizzone-montesacro-7/voci/il-quizzone-montesacro-7-a4.mp3",
+  "a5": "/home/claude/lavoro-quiz/il-quizzone-montesacro-7/voci/il-quizzone-montesacro-7-a5.mp3",
+  "a6": "/home/claude/lavoro-quiz/il-quizzone-montesacro-7/voci/il-quizzone-montesacro-7-a6.mp3",
+  "a7": "/home/claude/lavoro-quiz/il-quizzone-montesacro-7/voci/il-quizzone-montesacro-7-a7.mp3"
+ }
+}
