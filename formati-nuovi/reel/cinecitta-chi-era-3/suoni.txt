@@ -1,0 +1,69 @@
+TB = A('è')-.32
+TC = A('appio',1)-.35
+TD = A('lui')-.42
+TE = A('vecchio')-.8
+TF = A('280')-.5
+TG = A('appio',2)-.35
+TH = A('secondo')-.35
+TI = A('tu,')-.45
+F = A('fermò')
+V = A('via',1)-.15
+B = A('cieco:')
+IR = A("l'ira")-.45
+PR = A('propone')-.15
+SP = A('discorso,',1)-.4
+NO = A('respingere')-.05
+Q = A('quel')-.3
+vento | TB-.2; TC-.2; TD-.2; TE-.2; TF-.2; TG-.2; TH-.2; TI-.2 | -8
+carta | A('uomo')-.05; A('solo')-.05; A('re.')-.05 | -9
+toc | A('uomo')+.1; A('cieco')+.1 | -12
+raggio | A('solo') | -18 | 1 | 1.2
+tonfo | A('discorso')+.5 | -9
+botto | F | -5
+toc | TB+.4 | -7
+tonfo | TB+.35 | -11
+blob1 | A('ma') | -9
+blob2 | A('chi') | -9
+blob3 | A('era') | -9
+tonfo | TC+.35 | -9
+carta | A('politico')-.05; A('iv')-.05; A('censore')-.05; A('312')-.05; A('figli')-.05 | -9
+scricchio | A('apre')-.05 | -8
+botto | A('apre')+.3 | -8
+nota2 | A('apre')+.35 | -11
+carta | A('primo')-.05; A("l'acqua")-.05 | -9
+formati-nuovi-sottacqua-bolle-01.mp3 | A('primo')-.1 | -14 | 1 | 2.9
+toc | [V+i*.05 for i in range(0,15,2)] | -12
+botto | V+.1 | -8
+tonfo | V+.5 | -11
+carta | A('vecchio')-.05; A('diventa')-.05 | -9
+vento | B-.15 | -5 | .8
+boato-01.wav | IR+.1 | -14 | 1 | 1.8
+botto | IR+.35; IR+.8; IR+1.25 | -5
+strappo2 | IR+.35; IR+.8; IR+1.25 | -11
+carta | IR+.05; A("l'ira")-.05 | -9
+botto | A('280') | -9
+tonfo | [TF+.35+i*.52 for i in range(9)] | -8
+carta | A('re',1)-.1 | -9
+blob1 | A('battuto')-.2; A('battuto')-.06; A('battuto')+.08 | -8
+vento | A('battuto')-.1 | -9
+carta | PR | -5
+nota3 | PR+.1 | -11
+carta | A('portare')-.05; A('senato',1)-.05 | -9
+toc | [TG+.3+i*.39 for i in range(6)] | -14
+vento | SP-.3 | -10
+nota2 | SP+.15 | -11
+carta | NO-.3 | -7
+botto | NO+.1 | -1
+battito | NO+.12 | -6
+carta | A('cicerone')-.05; A('primo',1)-.05; A('trascritto')-.05 | -9
+carta | Q; Q+.3 | -6 | .7
+penna-carta-01.wav | A('trascritto')-1.5; A('trascritto')-.6 | -10
+nota4 | A('conservato') | -10
+tonfo | TI+.35 | -11
+carta | A('tu,')-.05; A('chiederesti')-.05; A("l'appio")-.05 | -7
+blob1 | A('tu,') | -12
+blob2 | A('chiederesti') | -12
+botto | A("l'appio") | -11
+nota4 | Z('claudio?')+.12 | -11
+carta | Z('claudio?')+.09 | -8
+chi-era-folla-in-rivolta-01.mp3 | NO+.05 | -19 | 1 | 1.1
