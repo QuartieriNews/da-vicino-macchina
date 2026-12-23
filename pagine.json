@@ -1,0 +1,99 @@
+{
+ "nota": "Pagine «… da vicino» del pacco. Le sei con nuova=false ricevono le consegne con raccogli.py (righe già nel pacco); le pagine con nuova=true le riceve formati-nuovi/tools/calendario_pagine.py (un reel al giorno all'ora della pagina). Una pagina senza asset_id non ha ancora Facebook e Instagram: quando Riccardo la crea, si scrive qui l'asset_id di Business Suite e da lì entra nel flusso. Deciso da Riccardo il 23/12/2026, 23:51 («un unico flusso»).",
+ "pagine": {
+  "prati": {
+   "nome": "Prati",
+   "asset_id": "1537526532766844",
+   "ora": "18:30",
+   "nuova": false
+  },
+  "ostia": {
+   "nome": "Ostia",
+   "asset_id": "1513398131854110",
+   "ora": "18:35",
+   "nuova": false
+  },
+  "monteverde": {
+   "nome": "Monteverde",
+   "asset_id": "1566182336569266",
+   "ora": "18:40",
+   "nuova": false
+  },
+  "garbatella": {
+   "nome": "Garbatella",
+   "asset_id": "1455531090982668",
+   "ora": "18:45",
+   "nuova": false
+  },
+  "centocelle": {
+   "nome": "Centocelle",
+   "asset_id": "2416500298392574",
+   "ora": "18:50",
+   "nuova": false
+  },
+  "montesacro": {
+   "nome": "Montesacro",
+   "asset_id": "186985518337675",
+   "ora": "18:55",
+   "nuova": false
+  },
+  "pietralata": {
+   "nome": "Pietralata",
+   "asset_id": "1561220607071493",
+   "ora": "19:00",
+   "nuova": true,
+   "dal": "2026-12-24"
+  },
+  "torre-angela": {
+   "nome": "Torre Angela",
+   "asset_id": "1581091931746593",
+   "ora": "19:05",
+   "nuova": true,
+   "dal": "2026-12-24"
+  },
+  "trieste-salario": {
+   "nome": "Trieste-Salario",
+   "asset_id": "1438371762703164",
+   "ora": "19:10",
+   "nuova": true,
+   "dal": "2026-12-24"
+  },
+  "marconi": {
+   "nome": "Marconi",
+   "asset_id": "1576390455563010",
+   "ora": "19:15",
+   "nuova": true,
+   "dal": "2026-12-24"
+  },
+  "primavalle": {
+   "nome": "Primavalle",
+   "asset_id": "",
+   "ora": "19:20",
+   "nuova": true
+  },
+  "cinecitta": {
+   "nome": "Cinecittà",
+   "asset_id": "",
+   "ora": "19:25",
+   "nuova": true
+  },
+  "aurelio": {
+   "nome": "Aurelio",
+   "asset_id": "",
+   "ora": "19:30",
+   "nuova": true
+  },
+  "cassia": {
+   "nome": "Cassia",
+   "asset_id": "",
+   "ora": "19:35",
+   "nuova": true
+  },
+  "torrino": {
+   "nome": "Torrino",
+   "asset_id": "",
+   "ora": "19:40",
+   "nuova": true
+  }
+ }
+}
