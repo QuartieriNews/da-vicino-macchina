@@ -1,0 +1,17 @@
+{
+ "nome": "bocca-prova-ostia", "quartiere": "ostia", "lotto": "bocca-l1",
+ "giuramenti": [
+  {"mano": 1, "voce": "Ostia l'hanno bonificata quattrocentoventi braccianti, venuti da Ravenna. Giuro!", "lapide": ["OSTIA BONIFICATA DA|Ostia", "420 BRACCIANTI|quattrocentoventi", "DI RAVENNA|venuti"],
+   "domanda": "I braccianti di Ravenna?", "perche": "A fine Ottocento, li guidava Federico Bazzini.", "lapide_perche": ["A FINE OTTOCENTO|fine", "LI GUIDAVA|li", "FEDERICO BAZZINI|Federico"], "didascalia": "420 braccianti da Ravenna bonificano Ostia: vero, a fine Ottocento, guidati da Federico Bazzini."},
+  {"mano": 3, "voce": "Raffaello, in Vaticano, ha dipinto una battaglia combattuta a Ostia. Lo giuro!", "lapide": ["RAFFAELLO DIPINGE|Raffaello", "UNA BATTAGLIA|battaglia", "COMBATTUTA A OSTIA|combattuta"],
+   "domanda": "Raffaello?", "perche": "È la battaglia contro i Saraceni, dell'ottocentoquarantanove.", "lapide_perche": ["LA BATTAGLIA|la", "CONTRO I SARACENI|contro", "ANNO 849|dell'ottocentoquarantanove."], "didascalia": "Raffaello ha dipinto in Vaticano la battaglia di Ostia: vero, è quella dell'849 contro i Saraceni."},
+  {"mano": 2, "voce": "Ostia antica l'ha fondata Giulio Cesare. In persona. Lo giuro.", "lapide": ["OSTIA ANTICA|Ostia", "L’HA FONDATA|l'ha", "GIULIO CESARE|Giulio"],
+   "domanda": "Giulio Cesare… in persona?", "didascalia": "Ostia antica fondata da Giulio Cesare: falso. La tradizione dice il re Anco Marzio, nel settimo secolo avanti Cristo."}
+ ],
+ "falsa": 3, "indizio": "Cesare",
+ "smentita": [
+  {"voce": "La tradizione dice: il re Anco Marzio!", "lapide": ["LA TRADIZIONE DICE|La", "RE ANCO MARZIO|re"]},
+  {"voce": "Cesare arriva quasi seicento anni dopo!", "lapide": ["CESARE?|Cesare", "QUASI 600 ANNI DOPO|quasi"]}
+ ],
+ "fonti": "Wikipedia (Ostia, Ostia antica, Battaglia di Ostia)"
+}

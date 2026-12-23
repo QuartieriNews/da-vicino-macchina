@@ -1,7 +1,7 @@
-"""cut.py <nome> <velocita> [pausa_max=0.28]: una clip per riga del copione, pause interne accorciate, velocita' cambiata.
+"""cut.py <nome> <velocita> [pausa_max=0.28] [tono=1]: una clip per riga del copione, pause interne accorciate, velocita' cambiata.
 Scrive voci/<nome>/NN.wav e voci/<nome>/righe.json = [{testo,dur,parole:[[w,s,e]...]}]"""
 import sys, json, os, subprocess, shutil, numpy as np, soundfile as sf
-V="/home/claude/lab/voci"; nome=sys.argv[1]; vel=float(sys.argv[2]); PM=float(sys.argv[3]) if len(sys.argv)>3 else 0.28
+V="/home/claude/lab/voci"; nome=sys.argv[1]; vel=float(sys.argv[2]); PM=float(sys.argv[3]) if len(sys.argv)>3 else 0.28; TO=float(sys.argv[4]) if len(sys.argv)>4 else 1
 x,sr=sf.read(f"{V}/{nome}.wav"); W=json.load(open(f"{V}/{nome}.json"))
 h=int(sr*0.01); n=len(x)//h; e=np.sqrt(np.mean(x[:n*h].reshape(n,h)**2,axis=1)+1e-12); db=20*np.log10(e+1e-9)
 thr=max(-48,np.percentile(db,95)-34); q=db<thr
@@ -43,7 +43,7 @@ for k,ws in enumerate(L):
         return acc
     y=np.concatenate([x[int(u*sr):int(v*sr)] for u,v in keep]); f=int(0.008*sr); y=y.copy(); y[:f]*=np.linspace(0,1,f); y[-f:]*=np.linspace(1,0,f)
     t=f"{D}/tmp.wav"; sf.write(t,y,sr); o=f"{D}/{k:02d}.wav"
-    subprocess.run(["ffmpeg","-v","error","-y","-i",t,"-af",f"atempo={vel}",o],check=True); os.remove(t)
+    subprocess.run(["ffmpeg","-v","error","-y","-i",t,"-af",f"atempo={vel}" if TO==1 else f"rubberband=tempo={vel}:pitch={TO}:formant=shifted","-ar","48000",o],check=True); os.remove(t)
     out.append({"testo":testo[k],"dur":round(sf.info(o).duration,3),"parole":[[w["w"],round(mp(w["s"])/vel,3),round(mp(w["e"])/vel,3)] for w in ws]})
 json.dump(out,open(f"{D}/righe.json","w"),ensure_ascii=False,indent=0)
 print("##",nome,"totale",round(sum(r["dur"] for r in out),1))
