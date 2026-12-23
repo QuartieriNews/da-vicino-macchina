@@ -20,4 +20,5 @@ Pagine (asset_id): Prati 1537526532766844, Ostia 1513398131854110, Monteverde 15
 - `file_upload` legge solo file sotto `/home/claude`.
 - Gruppi di azioni nel browser sotto i 2 minuti e mezzo.
 - Lavorare in una scheda propria: Riccardo può usare le altre.
-- `__inBozze` è la riscrittura pulita della funzione usata il 23/12: la prima volta provarla su un post solo e guardare la lista.
+- `__inBozze` provata il 23/12 alle 19:25. La lista non si aggiorna da sola: dopo gli spostamenti ricaricare la pagina.
+- **Versione corretta di un reel già programmato** (stesso testo): prima i due post vecchi in bozze con `__inBozze(post, true)`, poi si carica la versione nuova; al contrario non si distinguono più.

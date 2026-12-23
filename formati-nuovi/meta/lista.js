@@ -31,20 +31,21 @@
     return [...g].map(([d, x]) => `${d}: nuovi ${x.nuovi}, vecchi ${x.vecchi}, bozze ${x.falliti}`).join('; ') + ` | senza didascalia: ${window.__posts.filter(p => p.vuoto).length}`;
   };
   window.__vecchi = () => window.__posts.filter(p => !p.nuovo && !p.fallito && window.__posts.some(q => q.nuovo && !q.fallito && q.data === p.data && q.dove === p.dove));
-  async function voce(nome){ for (let k = 0; k < 20; k++) { const v = [...document.querySelectorAll('[role="menuitem"]')].find(e => visibile(e) && e.innerText.trim().startsWith(nome)); if (v) return v; await attesa(150); } }
+  // «Manage post» è un role=button dentro il menu, le altre voci sono menuitem
+  async function voce(nome, giri = 20){ for (let k = 0; k < giri; k++) { const v = [...document.querySelectorAll('[role="menuitem"],[role="menu"] [role="button"]')].find(e => visibile(e) && e.innerText.trim() === nome); if (v) return v; await attesa(150); } }
   window.__inBozze = async function(post, forza = false){
     if (/Disegni: Quartieri News/.test(post.riga.innerText) && !forza) return 'FERMO: è un reel nuovo';
     post.riga.scrollIntoView({ block: 'center' }); await attesa(500);
-    post.riga.querySelector('[aria-haspopup="menu"]').click();
+    if (!await voce('Manage post', 1)) post.riga.querySelector('[aria-haspopup="menu"]').click();
     const gestisci = await voce('Manage post'); if (!gestisci) return 'FERMO: menu non aperto';
-    for (const t of ['pointerover', 'mouseover', 'mouseenter', 'mousemove']) gestisci.dispatchEvent(new MouseEvent(t, { bubbles: true }));
-    let bozze = await voce('Move to Drafts'); if (!bozze) { gestisci.click(); bozze = await voce('Move to Drafts'); } if (!bozze) return 'FERMO: «Move to Drafts» non trovato';
+    gestisci.click(); let bozze = await voce('Move to Drafts', 10);
+    if (!bozze) { gestisci.click(); bozze = await voce('Move to Drafts'); } if (!bozze) return 'FERMO: «Move to Drafts» non trovato';
     bozze.click();
-    const finestra = () => [...document.querySelectorAll('[role="dialog"]')].find(e => visibile(e) && /moved to drafts/i.test(e.innerText));
+    const finestra = () => [...document.querySelectorAll('[role="dialog"]')].find(e => visibile(e) && /will be moved to drafts/i.test(e.innerText));
     for (let k = 0; k < 20 && !finestra(); k++) await attesa(200);
-    if (!finestra()) return 'FERMO: nessuna finestra di conferma, guardare la pagina';
-    const si = [...finestra().querySelectorAll('[role="button"],button')].filter(b => !/cancel|close/i.test(b.innerText + (b.getAttribute('aria-label') || '')) && b.innerText.trim()).pop(); si.click();
-    for (let k = 0; k < 20 && finestra(); k++) await attesa(250);
+    const f = finestra(); if (!f) return 'FERMO: nessuna finestra di conferma, guardare la pagina';
+    const si = [...f.querySelectorAll('[role="button"],button')].find(b => b.innerText.trim() === 'Move to drafts'); if (!si) return 'FERMO: pulsante non trovato'; si.click();
+    for (let k = 0; k < 24 && finestra(); k++) await attesa(250);
     return finestra() ? 'FERMO: la finestra è ancora aperta' : `in bozze ${post.data} ${post.dove}`;
   };
 })();
