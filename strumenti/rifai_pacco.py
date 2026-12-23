@@ -32,6 +32,11 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.video, "-af", "loudnorm=I
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-maxrate", "2600k", "-bufsize", "5200k",
                 "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", tmp], check=True)
 os.replace(tmp, dst)
+if not a.risposta and r["rubrica"] == "Il Quizzone":
+    sp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "macchina", "officina", "specs", a.id + ".json")
+    if os.path.exists(sp):
+        a.risposta = json.load(open(sp)).get("rad_risposta")
+    assert a.risposta, f"{a.id}: manca la risposta del raddoppio (--risposta o rad_risposta nella scheda)"
 if a.risposta:
     d = r["didascalia"].rstrip()
     if "Risposta del raddoppio:" not in d:

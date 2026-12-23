@@ -13,11 +13,24 @@
   "pos": "40% 50%"
  },
  "line": "Una domanda che pochi indovinano.",
- "themes": ["Strade", "Ponti", "Ville", "Parole", "Tram", "Cinema", "Primati", "Piazze"],
+ "themes": [
+  "Strade",
+  "Ponti",
+  "Ville",
+  "Parole",
+  "Tram",
+  "Cinema",
+  "Primati",
+  "Piazze"
+ ],
  "theme": 6,
  "label": "1909 · Circonvallazione Gianicolense",
  "question": "Fra le circonvallazioni di Roma, questa ha un primato. Quale?",
- "options": ["È la più antica", "È l'unica senza alberi", "È l'unica senza tram"],
+ "options": [
+  "È la più antica",
+  "È l'unica senza alberi",
+  "È l'unica senza tram"
+ ],
  "correct": 0,
  "reveal": {
   "img": "immagini/scritto-qui-monteverde-monteverde-nuovo-circonvallazione-gianicolense-rome-italy.jpg",
@@ -45,12 +58,34 @@
   "a7": "Raddoppi? Sullo stesso asse c'è un ponte sul Tevere, ma il pezzo di strada per arrivarci non è mai stato fatto. Quale ponte? Rispondi nei commenti!"
  },
  "ancore": {
-  "anno": ["a1", "1909"],
-  "riga": ["a1", "una"],
-  "opzioni": ["a5", "forse"],
-  "foto": ["a6", "le"],
-  "chip": ["a6", "motivo"],
-  "rad_q": ["a7", "sullo"],
-  "rad_cta": ["a7", "rispondi"]
- }
+  "anno": [
+   "a1",
+   "1909"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "le"
+  ],
+  "chip": [
+   "a6",
+   "motivo"
+  ],
+  "rad_q": [
+   "a7",
+   "sullo"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ },
+ "rad_risposta": "ponte Testaccio."
 }

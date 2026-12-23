@@ -457,7 +457,7 @@ comps["tavolo"] = scene("tavolo", TD, f"""
 T_SEGUI = None
 if NUOVO:
     handle = spec.get("handle") or HANDLE.get(re.sub(r"[^a-z]", "", spec["pagina"].lower()), "@quartierinews")
-    T_SEGUI = round(S["rivelazione"][0] + 1.3, 3)
+    T_SEGUI = round(S["rivelazione"][0] + cues["titolo"] + 1.4, 3)     # dopo «La bugia era la …»
     comps["segui"] = scene("segui", 4.6, f"""
 #root .sg2{{position:absolute;left:66px;top:96px;display:flex;align-items:center;gap:20px;padding:14px 34px 16px 16px;border-radius:999px;background:#0A0E16EE;box-shadow:inset 0 0 0 3px #ffffff60,0 14px 40px #0009}}
 #root .sg2 i{{flex:none;width:84px;height:84px;border-radius:50%;background:{C};box-shadow:inset 0 0 0 5px #FBF6EC66;display:grid;place-items:center;font:700 58px/1 Inter, sans-serif;color:#FBF6EC;font-style:normal}}
