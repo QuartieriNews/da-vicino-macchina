@@ -135,7 +135,7 @@ def didascalia(S):
     q=QU[S["quartiere"]]; P=[p for b in S["blocchi"] for p in b["partite"]]; ig=[]; [ig.append(x) for p in P for x in p.get("ig",[]) if x not in ig]; ast=any("*" in p["ris"] for p in P)
     R=[f"La schedina del quartiere: i risultati delle squadre {({'garbatella':'della Garbatella'}).get(S['quartiere'],'di '+q[2] if not q[2].startswith('quartiere') else 'del '+q[2])}, weekend {S['data']}.",""]+[f"{p['casa']} - {p['ospite']} {p['ris']}" for p in P]
     if ast: R.append("* risultato da referto, in attesa del giudice sportivo")
-    return "\n".join(R+["","E la squadra tua, che ha fatto? Scrivilo nei commenti.",""]+([" ".join("@"+x.lstrip("@") for x in ig[:12]),""] if ig else [])+["Risultati: LND, Comitato regionale Lazio.","Disegni: Quartieri News.","","#"+re.sub(r"[^a-z]","",norm(q[0]))+"davicino #laschedina #calciodilettanti #roma"])
+    return "\n".join(R+["","E la squadra tua, che ha fatto? Scrivilo nei commenti.",""]+([" ".join("@"+x.lstrip("@") for x in ig[:20]),""] if ig else [])+["Risultati: LND, Comitato regionale Lazio.","Disegni: Quartieri News.","","#"+re.sub(r"[^a-z]","",norm(q[0]))+"davicino #laschedina #calciodilettanti #roma"])
 
 if __name__=="__main__":
     az=sys.argv[1]
