@@ -1,0 +1,79 @@
+carta 0.02 -10
+motore 0.05 -16 dur=2.6 fin=.1 fout=.4
+vip-ding-01 2.45,2.75 -10
+motore 3.7 -14 dur=1.2 fin=.1 fout=.4
+vento 4.6 -9
+tonfo 5.15 -9
+motore 5.0 -15 dur=1.6 fin=.1 fout=.4
+vip-ding-01 6.75 -11
+vip-ding-01 7.7,8.1 -12
+motore 7.6 -11 dur=2.4 fin=.3 fout=.4 rate=1.2
+blob1 8.2 -9
+tic 9.95:10.55:.09 -14 dur=.08
+botto 10.6 -11
+tonfo 11.95,12.05,12.13,12.22,12.3 -10
+blob3 12.15 -9
+scricchio 12.95 -9
+blob2 13.6 -9
+blob4 15.4 -8
+vento 17.8 -8 rate=.65
+esperimento-sassi-01 18.0 -13 dur=1.8 fin=.1 fout=.6
+blocco 19.1 -13
+motore 18.7 -13 dur=3.2 fin=.4 fout=.5 rate=.7
+blob1 19.75 -9
+blob3 20.65 -9
+carta 22.0 -4 rate=.8
+vento 22.0 -8
+blob2 22.45 -10
+blob4 23.1 -9
+nota2 23.3 -13
+vento 24.05 -10
+motore 24.3 -17 dur=3.2 fin=.2 fout=.4
+blob1 24.95 -9
+blob3 25.7 -8
+carta 27.65 -4 rate=.8
+vento 27.65 -8
+germoglio3 28.2 -9
+strappo2 28.6 -8
+motore 29.4 -15 dur=1.0 fin=.1 fout=.2
+tonfo 30.35 -9
+blob2 29.6 -9
+nota1 30.75 -11
+motore 31.4 -14 dur=1.4 fin=.1 fout=.4 rate=1.2
+vip-ding-01 32.3 -10
+germoglio2 32.4 -10
+germoglio5 32.85 -10
+motore 33.1 -15 dur=.9 fin=.1 fout=.3 rate=1.2
+carta 34.0 -4 rate=.8
+vento 34.0 -8
+blob4 34.2 -9
+esperimento-sassi-01 35.1 -15 dur=2.2 fin=.2 fout=.5
+scricchio 35.5,36.2 -14
+tonfo 36.5 -11
+strappo1 37.3 -8
+blob1 38.3 -9
+motore 39.6 -13 dur=1.9 fin=.2 fout=.4
+vip-ding-01 40.0,40.3 -10
+chi-era-folla-che-mormora-01 40.0 -17 dur=3.6 fin=.3 fout=.5
+raggio 41.6 -11 rate=1.4
+blob2 42.05 -9
+botto 42.75 -11
+carta 43.65 -4 rate=.8
+vento 43.65 -8
+blob3 43.95 -9
+blob1 45.9 -9
+scricchio 46.3 -12
+carta 47.3 -4 rate=.8
+vento 47.3 -8
+motore 47.5 -16 dur=.9 fin=.1 fout=.2
+strappo3 48.25 -9
+blob4 48.15 -9
+carta 49.1 -4 rate=.8
+vento 49.1 -8
+motore 49.3 -16 dur=4 fin=.2 fout=1
+blob2 50.2 -9
+blob3 50.7 -9
+vip-ding-01 51.25 -9
+blob4 51.3 -8
+blob1 51.5 -9
+nota3 51.85 -11
