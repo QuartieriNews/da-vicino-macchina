@@ -148,7 +148,7 @@ var VG=VIAGGIO.fai(Object.assign({DUR:DUR,tappe:[{T:0,su:1,z:0.95,f:function(t){
  {T:TAP[7],f:function(t){quadro(7,t)}},
  {T:TAP[8],su:1,z:0.95,f:function(t){quadro(8,t)}}]},{"strada": 900, "cols": [[0, "#c79a5c"], [0.25, "#8f6040"], [0.6, "#4f3a4a"], [1, "#23304a"]], "reperti": ["conchiglia", "lisca", "stivale", "moneta", "tubo"]}));
 function scena(t){VG(t);g=C.K.g;
- var su=0;var u=E.i(seg(t,P2-.3,P2));if(u<1){g.save();g.translate(0,-820*u);C.strip('Ostia, il lungomare',540,392,72,{r:-.015,bg:GI});C.lettere("VIA L'ASFALTO,",540,510,112,['#24618f',INK],{max:800,t:t,balla:1});C.lettere('ECCO LE DUNE?',540,640,134,[RO,'#24618f'],{max:920,t:t,balla:1});g.restore()}
+ var su=0;var u=E.i(seg(t,P2-.3,P2));if(u<1){g.save();g.translate(0,-820*u);C.strip('Ostia, il lungomare',540,392,72,{r:-.015,bg:GI});C.lettere("VIA L'ASFALTO,",540,538,110,['#24618f',INK],{max:800,t:t,balla:1});C.lettere('ECCO LE DUNE?',540,664,130,[RO,'#24618f'],{max:920,t:t,balla:1});g.restore()}
  et(t,'4 corsie di strada',tQu-.1,tFil-.2,{z:104,y:440,bg:GI});et(t,'e file di parcheggi',tFil-.05,P3+.05,{z:98,y:440,bg:CR});
  et(t,'da giugno',tGiu-.15,tCan-.15,{z:124,y:440,bg:RO,c:CR});et(t,'i primi cantieri',tCan-.1,tCP-.3,{z:104,y:440,bg:GI});
  et(t,'il Parco delle Dune',tPD-.1,tRid-.2,{z:98,y:440,bg:GI});et(t,'asfalto più che dimezzato',tRid-.05,tDue-.25,{z:74,y:440,bg:CR});et(t,'2000 piante nuove',tDue-.1,P5+.05,{z:100,y:440,bg:RO,c:CR});
