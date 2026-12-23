@@ -1,0 +1,68 @@
+perche-proiettore 0.0 -15 dur=2.0 fout=.4
+carta 0.05 -10
+vento 1.2 -8
+riser 1.85 -16 dur=.8
+tic 2.0,2.15,2.3,2.45 -11
+botto 2.62 -8
+tonfo 2.4 -8
+scricchio 3.6,4.2,4.8 -13
+vento 5.3 -9
+carta 5.65,5.77,5.9,6.0 -7
+tonfo 5.8 -9
+blob1 7.1,7.2 -9
+tonfo 8.45 -9
+scricchio 8.8,9.4,10.0 -10 1.6
+nota2 9.75 -9
+nota3 10.35 -9
+strappo2 11.2 -8 0.9
+tic 11.6,11.75,11.9,12.0 -11
+botto 12.12 -8
+blob2 13.85 -9
+vip-ding-01 14.95 -9
+vento 15.0,15.9 -9
+tonfo 16.0 -9
+vento 17.1 -8
+botto 17.57 -7
+nota4 17.7 -9
+perche-proiettore 17.95 -12 dur=2.9 fin=.1 fout=.3
+tic 18.3 -8
+blob1 19.0 -9
+nota2 19.85 -9
+strappo3 20.8 -8 0.9
+tonfo 21.35 -8
+vento 22.35 -7
+carta 22.7,22.85,23.0,23.2 -8
+blob3 22.9 -9
+vip-ding-02 24.9 -9
+strappo1 25.7 -8 0.9
+tonfo 26.0 -9
+perche-proiettore 26.0 -14 dur=2.2 fout=.4
+blob2 27.0 -9
+chi-era-applausi-all-opera-01 27.9 -13 dur=1.6 fin=.15 fout=.5
+botto 28.2 -7
+strappo4 29.1 -8 0.9
+tic 29.5,29.65,29.8,29.95 -11
+botto 30.2 -8
+scricchio 31.2 -8
+tonfo 31.75 -5
+blob3 32.0 -9
+tonfo 33.6 -8
+blob1 35.05 -9
+strappo2 35.8 -8 0.9
+motore 36.5 -11 dur=1.4 fin=.1 fout=.4
+tonfo 37.7,37.85 -9
+penna-carta1 38.4 -11
+blob2 39.1 -8
+blob1 42.2 -7
+nota3 42.4 -8
+nota4 42.55 -8
+strappo3 42.9 -8 0.9
+perche-proiettore 43.1 -14 dur=3.2 fout=.4
+blob2 44.6 -8
+blob3 45.4 -8
+strappo1 46.25 -8 0.9
+tonfo 46.5 -8
+blob1 46.75 -8
+blob2 46.95 -8
+blob3 47.35 -8
+nota2 48.0 -9
