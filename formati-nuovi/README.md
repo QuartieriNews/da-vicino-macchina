@@ -2,6 +2,20 @@
 
 Reel disegnati tutti dal codice con HyperFrames 0.10.15 (`HYPERFRAMES_NO_TELEMETRY=1`). Qui solo codice: voci, musiche, effetti e immagini stanno nel magazzino `da-vicino-materiali`.
 
+## Cominciare da zero in una chat nuova
+1. Collegare con `add_repo` (accesso push) `QuartieriNews/da-vicino-macchina` in `/home/claude/da-vicino-macchina` (ramo `main`, clone leggero `--filter=blob:none`: i video del repository pesano 5 GB) e `QuartieriNews/da-vicino-materiali` in `/home/claude/da-vicino-materiali` (`--filter=blob:none --sparse`).
+2. `bash /home/claude/da-vicino-macchina/formati-nuovi/ambiente.sh` prepara `/home/claude/lab` (provato da zero il 23/12: 10 secondi).
+3. `cd /home/claude/lab && python3 tools/prossimo.py <quartiere>` dice il prossimo reel della lista `piano/<quartiere>.csv`, con didascalia e note dei revisori.
+4. `tools/voce.sh <file voce> <nome> [puntata]` porta qui la voce e stampa le frasi numerate; poi `righe.py`, `tempi.py`, `mix.py`, `crea_sotto.sh` (o `crea.py`, `crea_libro.sh`), `scena.js`, `scatti.mjs`, `effetti.py`, `mix.py` di nuovo, `verifica_voce.py`, `ascolta.py`, `coda.sh`.
+5. Guardare `out/<nome>-foglio.jpg`, mandare `out/<nome>.mp4` a Riccardo, poi `python3 tools/consegna.py <nome> <quartiere> <id> <didascalia.txt> <variante> attesa|si|no`: mette video e scheda nel ramo `nuovo-<quartiere>`. Il ramo `uscite` lo scrive solo il laboratorio.
+
+Modelli da aprire prima di disegnare la prima scena (cartelle in `reel/`): Teatrino `2026-12-25-garbatella-lotto-24` e `2026-12-25-prati-stemma`; Sotto `2027-01-02-montesacro-nutrie`; libro pop-up `2026-12-24-ostia-il-compagno`; Lo strappo `2026-12-24-garbatella-una-e-falsa-3`.
+
+Burattini di `carta.js`: angolo 0 = braccio verso destra, 0,5 π = verso il basso, valori negativi = verso l'alto. A riposo `b1: PI*.6, b2: PI*.4`; braccia alzate `b1: -PI*.72, b2: -PI*.28`. `CARTA.ancora(w, n)` cerca parole che *cominciano* cosi': «per» trova anche «perché», «chi» anche «chiassosi».
+
+Didascalie: se nel reel nuovo non c'è più nessuna foto, togliere i crediti delle foto e la frase sulla licenza CC BY-SA; le fonti dei fatti restano.
+
+## Che cosa c'è
 - `kit/`: `lab.js` (curve, sottotitoli parola per parola), `carta.js` (teatrino di carta: burattini, palazzi, strisce strappate, lettere ritagliate, `CARTA.avvia`), `libro.js` (libro pop-up: apertura, volta pagina, copertina), `base.css`; `sotto.js` (viaggio unico in verticale: terra, stanze, gallerie, telecamera, anni che scorrono).
 - `tools/`: gli strumenti cercano tutto in `/home/claude/lab` (copiare qui dentro `kit`, `tools` e le cartelle di `reel`).
   - `crea.py <cartella> <QUARTIERE> <handle> <titolo>` pagina del reel; `crea_libro.sh` uguale, con `libro.js`

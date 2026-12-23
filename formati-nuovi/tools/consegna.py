@@ -1,0 +1,29 @@
+"""consegna.py <nome> <quartiere> <id> <didascalia.txt> <variante> [si|attesa|no] : consegna un reel finito al laboratorio.
+Mette <id>.mp4 e <id>.json nel ramo nuovo-<quartiere> (solo di questa chat) e fa il push. Per cambiare solo l'esito, rilanciarlo uguale con «si» o «no».
+variante: nuovo-teatrino, nuovo-popup, nuovo-sotto, nuovo-strappo, nuovo-boh. Esito «si» = approvato da Riccardo o formato gia' approvato."""
+import csv,json,os,re,subprocess,sys,datetime
+n,q,i,df,va=sys.argv[1:6]; es=sys.argv[6] if len(sys.argv)>6 else "attesa"; assert es in("si","attesa","no") and re.fullmatch(r"nuovo-[a-z]+",va)
+R="/home/claude/da-vicino-macchina"; D=f"/home/claude/consegna-{q}"; B=f"nuovo-{q}"; L=f"/home/claude/lab"
+def g(*a,ok=True): return subprocess.run(["git","-C",D,*a],check=ok,capture_output=True,text=True)
+rr={r["id"]:r for r in csv.DictReader(open(f"{R}/formati-nuovi/piano/{q}.csv",encoding="utf8"))}; assert i in rr,f"{i} non e' nella lista di {q}"
+c=open(df,encoding="utf8").read().strip()
+for vietata in ("IA da fonti","con l'IA","intelligenza artificiale","realizzati dal codice"," QN "): assert vietata not in c,f"didascalia: togliere «{vietata}»"
+assert "Disegni: Quartieri News." in c and "Scrivilo nei commenti" in c,"didascalia: mancano «Disegni: Quartieri News.» o «Scrivilo nei commenti»"
+if not os.path.isdir(D):
+    url=subprocess.run(["git","-C",R,"remote","get-url","origin"],capture_output=True,text=True).stdout.strip()
+    if subprocess.run(["git","-C",R,"ls-remote","--exit-code","--heads","origin",B],capture_output=True).returncode==0: subprocess.run(["git","clone","-q","--depth","1","--single-branch","--branch",B,url,D],check=True)
+    else: os.makedirs(D); g("init","-q","-b",B); g("remote","add","origin",url)
+    for k in("user.name","user.email"):
+        v=subprocess.run(["git","-C",R,"config",k],capture_output=True,text=True).stdout.strip()
+        if v: g("config",k,v)
+f=f"{D}/{i}.mp4"; src=f"{L}/out/{n}.mp4"
+if not os.path.exists(f) or os.path.getmtime(src)>os.path.getmtime(f):
+    subprocess.run(["ffmpeg","-v","error","-y","-i",src,"-i",f"{L}/{n}/assets/mix.wav","-map","0:v","-map","1:a","-c:v","libx264","-preset","veryfast","-crf","24","-maxrate","2600k","-bufsize","5200k","-pix_fmt","yuv420p","-c:a","aac","-b:a","128k","-ar","48000","-shortest","-movflags","+faststart",f],check=True)
+r=rr[i]; json.dump(dict(id=i,account=q,data=r.get("data",""),ora=r.get("ora",""),rubrica=r["rubrica"],titolo=r["titolo"],nome=n,variante=va,esito=es,quando=datetime.datetime.now().isoformat(timespec="minutes"),didascalia=c),open(f"{D}/{i}.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
+g("add","-A"); x=g("commit","-q","-m",f"{q}: {i} ({es})",ok=False)
+for _ in range(3):
+    p=g("push","-q","-u","origin",B,ok=False)
+    if p.returncode==0: break
+    g("pull","-q","--rebase","origin",B,ok=False)
+else: sys.exit("push non riuscito: "+p.stderr[-400:])
+print("CONSEGNATO",B,i,es,f"{os.path.getsize(f)/1e6:.1f} MB")
