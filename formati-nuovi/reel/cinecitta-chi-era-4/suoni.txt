@@ -1,0 +1,44 @@
+TB=6.72
+TC=11.35
+TD=21.4
+TF=35.72
+TG=40.1
+T2=A('proprio')-.22
+TFo=A('filippo')-.35
+TE=A('momento')-.35
+carta | .03 | -14
+rullo-01.wav | A('trenta')-.35 | -22 | 1 | 1.0
+botto | A('metri')+.2 | -14
+blob1 | A('nome')-.05 | -10
+blob2 | A('nome')+.17 | -10
+blob3 | A('nome')+.39 | -10
+carta | A('mestiere')-.05 | -8
+vento | TB-.22; TC-.22; TD-.22; TF-.22; TG-.22 | -8
+tonfo | TB+.45 | -14
+nota1 | A('chi') | -12
+tonfo | [A('duecento')-.05+i*.2+.2 for i in range(6)] | -9 | 1.15
+carta | A('famiglia')-.1; A('famiglia')+.05; A('famiglia')+.17 | -9
+germoglio3 | [A('sue')-.15+i*.07 for i in range(8)] | -14
+vento | T2; T2+.35 | -9
+botto | A('incrociano')-.05 | -10
+carta | A('claudio'); A('marcio') | -8
+nota2 | A('claudio') | -13
+nota3 | A('marcio') | -13
+carta | [A('mano')-.1+i*.47 for i in range(4)] | -7
+tonfo | TFo+.45 | -11
+vip-ding-01.mp3 | A('tesoriere'); A('tesoriere')+.25; A('tesoriere')+.6 | -16
+carta | A('filippo')-.05; A('tesoriere')-.05; A('seicento')-.05 | -9
+strappo3 | A('fiscale',3)-.16 | -7
+botto | A('fiscale',3)+.05 | -8
+nota4 | A('fiscale',3)+.05 | -12
+strappo1 | A('torre',3)-.08 | -10 | .8
+germoglio5 | [A('tenuta')-.05+i*.05 for i in range(12)] | -15
+carta | [A('cinque')-.35+i*.25 for i in range(5)] | -6
+blob2 | [A('cinque')-.15+i*.25 for i in range(5)] | -12
+botto | A('felice')-.05 | -8
+carta | A('sei',1); A('sotto'); A('fiscale',5) | -7
+blob1 | A('sei',1) | -12
+blob2 | A('sotto') | -12
+botto | A('fiscale',5) | -11
+nota4 | Z('fiscale',5)+.15 | -11
+carta | Z('fiscale',5)+.12 | -8
