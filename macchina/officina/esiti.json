@@ -520,5 +520,14 @@
    "reel": 7.0
   },
   "motivo": "in attesa del modello 2027. Giro del 22/12 alle 20:07: prese in carico 12 decisioni nuove di Riccardo (tutte «approva», 19:58), i 12 reel spostati da attesa/ al pacco nei loro giorni (ramo uscite, commit 5c95f72); restano in attesa/ Una è falsa Prati 6, Il Quizzone Ostia 5, Una è falsa Montesacro 4 e Centocelle 6, senza giorno. Poi Il Quizzone Montesacro 7 per gio 14/1 (scorta): il primo stemma del quartiere del 1925, ramo d'ulivo e motto «Pax», raddoppio sulle stelle dello stemma del 1926. Passato il cancello (foglio ok, zona sicura pulita, revisori 7 e 7, «coda»), ma la regola della revisione delle rubriche (OFFICINA, in cima, commit 2f8cc92 delle 20:40, spinta mentre il giro era già partito) vieta i reel nuovi dal 1/1 nel formato vecchio: non messo in coda né in attesa/. Registro «da modificare» (da rimontare nel modello 2027 con le stesse voci, già nel magazzino). Nessun buco fino al 31/12. 1 richiesta di voce. NON è uno scarto"
+ },
+ {
+  "quando": "2026-12-23 10:45 (Roma)",
+  "id": "il-quizzone-centocelle-5",
+  "pagina": "centocelle",
+  "giorno": "2026-12-29",
+  "esito": "fermo",
+  "voti": {},
+  "motivo": "fermo per limite: giro del 23/12 alle 10:07. Gemini ha risposto 429 con il limite giornaliero già esaurito alle 10:25 (azzerato alle 9; nel magazzino un «esperimento creativo del 23 dicembre» con 8 voci di un'altra chat). Limite non riprovato, nessuna voce prodotta, nessuna spesa. NON è uno scarto. Da riprendere al primo giro con il limite libero: Il Quizzone Centocelle 5 (formato 2027) per mar 29/12, casella di scorta rimasta vuota dopo che Una è falsa Centocelle 4 è passata al 26/12. Scheda pronta in officina/specs/il-quizzone-centocelle-5.json (Forte Prenestino: la Festa del non lavoro del 1° maggio 1986; raddoppio: i 15 forti di Roma), didascalia in officina/didascalie/, immagini nel magazzino. Basta: python3 quiz/produci.py officina/specs/il-quizzone-centocelle-5.json /home/claude/lavoro-quiz/il-quizzone-centocelle-5 (1 lettura)"
  }
 ]

@@ -1,0 +1,91 @@
+{
+ "tipo": "quizzone",
+ "id": "il-quizzone-centocelle-5",
+ "formato_2027": true,
+ "pagina": "Centocelle",
+ "q": "Centocelle",
+ "apertura_sopra": "Quartiere",
+ "year": 1986,
+ "color": "#6A4C8C",
+ "puntata": "Puntata 5 · tema a sorpresa",
+ "hook": {
+  "img": "immagini/quiz-centocelle-graffiti-04.jpg",
+  "credit": "Foto Nicholas Gemini · CC BY-SA 4.0",
+  "pos": "50% 50%"
+ },
+ "line": "Una domanda che pochi indovinano.",
+ "themes": [
+  "Piazze",
+  "Feste",
+  "Tram",
+  "Parchi",
+  "Parole",
+  "Primati",
+  "Cinema",
+  "Fiori"
+ ],
+ "theme": 1,
+ "label": "1986 · Forte Prenestino",
+ "question": "Il 1° maggio i ragazzi entrano nel Forte Prenestino abbandonato. Per quale festa?",
+ "options": [
+  "Festa del lavoro",
+  "Festa del non lavoro",
+  "Festa de noantri"
+ ],
+ "correct": 1,
+ "reveal": {
+  "img": "immagini/quiz-centocelle-forte-prenestino-androne.jpg",
+  "credit": "Foto Enviar a un amigo · CC BY 2.0",
+  "pos": "50% 50%"
+ },
+ "reveal_cap": "Nasce il centro sociale <em>Forte Prenestino</em>",
+ "chip": "Festa nel parco dal 1983",
+ "rad_q": "Quanti sono i forti intorno a Roma?",
+ "rad_hint": "<span id=\"rd-qm\">??</span>",
+ "rad": {
+  "img": "immagini/scritto-qui-pietralata-tiburtino-forte-tiburtina-caserma-albanese-ruffo-a-roma.jpg",
+  "credit": "Forte Tiburtina · Foto Carlo Dani · CC BY-SA 4.0",
+  "pos": "50% 50%"
+ },
+ "sources": "Fonti: Wikipedia, «Forte Prenestino», «Campo trincerato di Roma», «Centocelle»<br>Foto: Enviar a un amigo (CC BY 2.0), Carlo Dani (CC BY-SA 4.0)",
+ "music": "musica/vip-jazz-cool-01.mp3",
+ "voce": {
+  "a1": "Quartiere Centocelle, millenovecentottantasei. Una domanda che pochi indovinano.",
+  "a2": "Ecco il Quizzone di Centocelle!",
+  "a3": "Gira la ruota!",
+  "a4": "Tema di oggi: feste!",
+  "a5": "Primo maggio: i ragazzi del quartiere entrano nel Forte Prenestino, abbandonato da anni. Per quale festa? Forse per la festa del lavoro? Forse per la festa del non lavoro? Forse per la festa de noantri? Cinque secondi!",
+  "a6": "La festa del non lavoro! Proprio quel giorno la festa del parco accanto entra nel forte, e il forte rinasce come centro sociale. Si faceva lì dal millenovecentottantatré.",
+  "a7": "Raddoppi? Il Prenestino è uno dei forti costruiti intorno a Roma dal milleottocentosettantasette. Ma quanti sono in tutto? Rispondi nei commenti!"
+ },
+ "ancore": {
+  "anno": [
+   "a1",
+   "1986"
+  ],
+  "riga": [
+   "a1",
+   "una"
+  ],
+  "opzioni": [
+   "a5",
+   "forse"
+  ],
+  "foto": [
+   "a6",
+   "proprio"
+  ],
+  "chip": [
+   "a6",
+   "si"
+  ],
+  "rad_q": [
+   "a7",
+   "ma"
+  ],
+  "rad_cta": [
+   "a7",
+   "rispondi"
+  ]
+ }
+}

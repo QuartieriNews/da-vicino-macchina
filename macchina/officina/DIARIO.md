@@ -990,3 +990,23 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 4. **`hyperframes check` e l'indizio del raddoppio:** un testo dopo i «??» (per esempio «?? stelle») va nei caratteri grandi e copre il credito della foto. Solo cifre o «??».
 5. **Comandi oltre i 10 minuti:** `produci.py` dura circa 10 minuti; lanciarlo in sottofondo (`nohup … &`) e controllare il log.
 6. Restano senza giorno le 4 approvate in `attesa/` (dal 1/1 vanno rifatte nel formato nuovo, e Una è falsa è sospesa: decide la regia).
+
+## Giro del 23/12 alle 10:07 (10:10-10:47): Il Quizzone Centocelle 5 → fermo per limite di Gemini (29/12), da riprendere
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 10:10-10:16 | Cloni superficiali: il `fetch` del prompt oltre i 2 minuti (di nuovo). Rifatti con `git clone --filter=blob:none --single-branch --branch main` (pochi secondi), stessi HEAD (macchina 9fa90a7, magazzino e83899e). Segreti nei tre file, collegamenti `macchina` e `pubblica`, `davicino` copiato, `ambiente.sh` ok (TETTO_EUR 6,29). Clone sparso di `uscite` in `/home/claude/uscite`. Nessun `in-corso.json`. |
+| 2-3. Esiti e decisioni | 10:16-10:18 | Ultimi tre esiti: in coda, scartato, fermo (attesa del modello 2027): niente stop. 306 decisioni nella pagina-coda, tutte «letto»: nessuna nuova. OFFICINA: «MODELLO 2027 APPROVATO» (9:05), si torna a produrre solo nel formato 2027. |
+| 4. Buco | 10:18-10:21 | `piano_avanti.py`: 6 giorni nuovi, fino al 3/2. `piano_dal_pacco.py`: 126 allineate, 20 da guardare. Casella vuota più vicina: **mar 29/12, Centocelle, scorta** (nel Piano c'era Una è falsa Centocelle 4, che nel pacco è passata al 26/12: il 29/12 di Centocelle è rimasto senza post). Vicini 28/12 Chi era? Centocelle 7 e 30/12 Perché…? Centocelle 2. Una è falsa sospesa: **Il Quizzone**, formato 2027. Prossimi vuoti dopo: 2/1 Ostia (Dipinto qui ritirato), 3/1 tutte e sei (Dipinto qui ritirato). Lucchetto `5a87dd1`, tolto a fine giro. Temi esclusi (Centocelle 19/12-8/1 e quiz già fatti): Gordiani e Villa Gordiani, mausoleo di Elena, Panella, basket e aeroporto, Wright, Prenestina e Fortuna, Quarticciolo e Tor Tre Teste, vie pugliesi, vie dei fiori e dei botanici, Acqua Bullicante, ville del parco, trenino, Elisabetta, tram 19, metro C, mercato di piazza dei Mirti, Teofrasto, quartiere del 1961, San Felice, partigiani del 1944 (anche la medaglia d'oro del 2017, troppo vicina). |
+| 5. Soggetto e immagini | 10:21-10:44 | Wikipedia (API): «Centocelle», «Prenestino-Centocelle», «Forte Prenestino», «Campo trincerato di Roma». Domanda: il 1° maggio 1986 i ragazzi entrano nel Forte Prenestino abbandonato, per quale festa? (la Festa del non lavoro, nel parco accanto dal 1983); raddoppio: quanti sono i forti intorno a Roma (15, più 4 batterie, 1877-1891; risposta in fondo alla didascalia). Commons ha pochissimo sul forte (categoria con un androne da 1024 px e foto di concerti). Chiesti per sbaglio gli originali da `upload.wikimedia.org` (file piccoli): **429 con attesa di 600 s**, rispettata; poi miniatura standard da 960 px dell'androne (magazzino, `2e6f837`). Il Forte Casilina (960 px, la miniatura coincide con l'originale) di nuovo 600 s: lasciato, al suo posto il Forte Tiburtina già nel magazzino. |
+| 5. Voce | 10:25 | `quiz/voci.py`: **HTTP 429, limite giornaliero esaurito** alle 10:25 (azzerato alle 9). Nel magazzino c'è un commit «Esperimento creativo del 23 dicembre: 8 voci…» di un'altra chat. Non riprovato. |
+| 6-7 | — | Niente reel, niente revisori, niente spesa. |
+
+**Richieste di voce: 0** (1 rifiutata con il 429). Esito «fermo per limite»: non è uno scarto.
+
+### Da sistemare (giro del 23/12 alle 10:07)
+
+1. **Limite di Gemini finito alle 10:25:** i giri di oggi fino alle 9 di domani non possono fare voci. Chi riprende: `python3 quiz/produci.py officina/specs/il-quizzone-centocelle-5.json /home/claude/lavoro-quiz/il-quizzone-centocelle-5` (scheda già con `formato_2027`, didascalia in `officina/didascalie/`, 1 lettura).
+2. **Il prompt dice ancora `git checkout main && git reset --hard origin/main`** su cloni superficiali: il `fetch` va oltre i 2 minuti a ogni giro. Meglio scrivere nel prompt il clone `--filter=blob:none --single-branch` da capo.
+3. **Immagini piccole su Commons:** per un file largo 960 px o meno la «miniatura» è l'originale e `upload.wikimedia.org` chiede 600 s dopo pochi file. Scegliere file più grandi di 1920 px o chiedere 500/330 px.
+4. **Forte Prenestino:** pochissime foto libere del forte; se il revisore chiede un'immagine migliore per la risposta, serve una foto propria.
