@@ -10,13 +10,14 @@ H="mezzanotte una due tre quattro cinque sei sette otto nove dieci undici dodici
 def ora(s):
     h,m=map(int,s.split(":")); h=h if h<13 else h-12; return (("mezzogiorno" if h==12 else H[h])+" "+MI[m]).strip()
 maiu=lambda x:x[0].upper()+x[1:]
+sd=lambda p,a,b:'{'+p[a]+'|'+p[b]+'}' if p.get(b) and p[b]!=p[a] else p[a]   # nei sottotitoli il nome scritto, nella voce quello detto
 def battute(S):
     q=A["quartieri"][S["quartiere"]]; a=[x.replace("{Q}",q[1]).replace("{A}",q[2]) for x in A["aperture"][S["apertura"]]]; P=S["partite"]; n=len(P); gg=[p["giorno"].split()[0] for p in P]; uno=len(set(gg))==1
     cs={1:"ce sta 'na partita.",2:"ce so' du' partite.",3:"ce so' tre partite."}[n]; R=[("aho",a[0]),("n2",a[1]),("n4",a[3]),("campo",a[5]),("giorno",(gg[0].capitalize() if uno else "'Sto fine settimana")+", "+cs)]
     for i,p in enumerate(P):
         o=ora(p["ore"]); al=("A " if o.startswith("mezz") else "All'" if o.startswith("una") else "Alle "); d="" if uno or (i and gg[i]==gg[i-1]) else gg[i].capitalize()+", "
         t=(d+(al.lower() if d else "") if d else ("E "+al.lower() if i==n-1 and n>1 else "")); t=t+(o if t else o.capitalize()); mo=re.match(r"^(.*?)(\{?)$",t)
-        R.append((f"p{i+1}",t.replace(o if o in t else o.capitalize(),"{"+p["ore"]+"|"+(o if o in t else o.capitalize())+"}")+f". {p.get('casa_detta',p['casa'])}, {p.get('ospite_detto',p['ospite'])}. {maiu(p.get('via_detta',p['via']))}."))
+        R.append((f"p{i+1}",t.replace(o if o in t else o.capitalize(),"{"+p["ore"]+"|"+(o if o in t else o.capitalize())+"}")+f". {sd(p,'casa','casa_detta')}, {sd(p,'ospite','ospite_detto')}. {maiu(p.get('via_detta',p['via']))}."))
     c=A["chiusa"]["n1" if n==1 else "n"]; return a,R+[("fila",c[0]),("quale",c[1])]
 VK="cm-ragazzino"
 def frasi_k(): 
