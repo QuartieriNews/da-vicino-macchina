@@ -359,6 +359,8 @@ comps["sigla"] = scene("sigla", sg, """
 
 # 3 · domanda
 o = spec["options"]
+# Nel 2027 nessuno scrive la risposta del raddoppio nei commenti (Riccardo, 23/12): la risposta va in fondo alla didascalia.
+RIGA_RAD = "La risposta è in fondo alla didascalia" if NUOVO else "La risposta domani, nel primo commento"
 if NUOVO:   # regola dei nomi: per Prati «quartiere Prati» già nella prima scritta
     testata = "Il Quizzone di " + (("quartiere " + spec["q"]) if spec["q"].lower() == "prati" else spec["q"])
 else:
@@ -466,7 +468,7 @@ comps["raddoppio"] = scene("raddoppio", S["raddoppio"][1], """
     <p class="ctr rd-big" id="rd-big">Raddoppi?</p>
     <p class="ctr rd-q" id="rd-q">{esc(spec['rad_q'])}</p>
     <p class="ctr rd-year" id="rd-year">{spec['rad_hint']}</p>
-    <div class="rd-cta" id="rd-cta"><b>Scrivilo nei commenti</b><span>La risposta domani, nel primo commento</span></div>
+    <div class="rd-cta" id="rd-cta"><b>Scrivilo nei commenti</b><span>{RIGA_RAD}</span></div>
 """, f"""
       tl.fromTo("#rd-img", {{ scale: 1 }}, {{ scale: 1.12, duration: {r(S['raddoppio'][1])}, ease: "none" }}, 0);
       tl.fromTo("#rd-big", {{ opacity: 0, scale: 0.55 }}, {{ opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.7)" }}, 0);
@@ -475,6 +477,10 @@ comps["raddoppio"] = scene("raddoppio", S["raddoppio"][1], """
       for (let k = 0, t = {r(c_rq + 0.4)}; t < {r(S['raddoppio'][1])}; k++, t += 0.35) tl.set("#rd-qm", {{ opacity: k % 2 ? 0.25 : 1 }}, t);
       tl.fromTo("#rd-cta", {{ opacity: 0, y: 46 }}, {{ opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }}, {r(c_cta)});
 """)
+
+if NUOVO:   # nel 2027 sotto il riquadro ci sono i sottotitoli: riquadro e credito salgono
+    comps["raddoppio"] = (comps["raddoppio"].replace("top:1040px;padding:28px 26px 30px", "top:948px;padding:28px 26px 30px", 1)
+                          .replace("#root .rd-cr{top:1226px", "#root .rd-cr{top:1136px", 1))
 
 # 6 · fine, a colori
 comps["fine"] = scene("fine", S["fine"][1], f"""
@@ -579,6 +585,60 @@ comps["pellicola"] = scene("pellicola", TOTAL, """
       draw();
 """)
 
+# sottotitoli parola per parola (formato 2027; Riccardo, 23/12: «Sì, mettiamoli!»): una riga sopra la scrivania,
+# tra il tabellone e i 1248 px oltre i quali ci sono i pulsanti di Instagram; la parola detta in oro.
+SUB = False
+if NUOVO and spec.get("voce"):
+    from num2words import num2words
+    NUM = {num2words(n_, lang="it"): str(n_) for n_ in range(10, 2101)}
+    inizio = {e[1]: e[2] for e in AUD if e[0] == "voce"}
+    righe_sub = []
+    for seg in sorted(inizio, key=inizio.get):
+        testo, ps, k, fuori = spec["voce"][seg], W[seg], 0, []
+        for td in testo.split():
+            n_sub = len(tok(td))
+            if n_sub == 0:
+                if fuori:
+                    fuori[-1] = (fuori[-1][0] + td, fuori[-1][1], fuori[-1][2])
+                continue
+            if k + n_sub > len(ps) or ps[k][1] >= VD[seg]:
+                break
+            t0_, t1_ = ps[k][1], ps[k + n_sub - 1][2]
+            k += n_sub
+            m_ = re.match(r"^(\W*)(\w+)(\W*)$", td)
+            if m_ and m_.group(2).lower() in NUM:
+                td = m_.group(1) + NUM[m_.group(2).lower()] + m_.group(3)
+            fuori.append((td, inizio[seg] + t0_, inizio[seg] + t1_))
+        cur = []
+        for w_ in fuori:
+            if cur and len(" ".join(x[0] for x in cur + [w_])) > 26:
+                righe_sub.append(cur)
+                cur = []
+            cur.append(w_)
+            if w_[0][-1] in ".?!":
+                righe_sub.append(cur)
+                cur = []
+        if cur:
+            righe_sub.append(cur)
+    # mentre c'è il cartellino della risposta (rv-chip, stessa fascia) i sottotitoli tacciono: il cartellino dice già la frase
+    fine_riv = sum(S["rivelazione"])
+    righe_sub = [rg for rg in righe_sub if not (c_chip - 0.1 <= rg[0][1] < fine_riv)]
+    corpo, js_ = [], []
+    for i, rg in enumerate(righe_sub):
+        a_ = rg[0][1] - 0.05
+        b_ = min(rg[-1][2] + 0.6, righe_sub[i + 1][0][1] - 0.07) if i + 1 < len(righe_sub) else rg[-1][2] + 0.6
+        if a_ < c_chip - 0.1 < b_:
+            b_ = c_chip - 0.1
+        corpo.append(f'<p class="sl" id="sl{i}"><b>' + " ".join(f'<span id="sw{i}_{j}">{esc(w_[0])}</span>' for j, w_ in enumerate(rg)) + "</b></p>")
+        js_.append(f'tl.set("#sl{i}", {{ opacity: 1 }}, {r(max(0, a_))}); tl.set("#sl{i}", {{ opacity: 0 }}, {r(b_)});')
+        for j, w_ in enumerate(rg):
+            js_.append(f'tl.set("#sw{i}_{j}", {{ color: "#F2C14E" }}, {r(w_[1])}); tl.set("#sw{i}_{j}", {{ color: "#FBF6EC" }}, {r(w_[2])});')
+    comps["sottotitoli"] = scene("sottotitoli", TOTAL, """
+#root .sl{position:absolute;left:40px;right:130px;top:1160px;margin:0;text-align:center;opacity:0}
+#root .sl b{display:inline-block;padding:6px 18px 8px;border-radius:14px;background:#0A0E16D9;font:800 46px/1.2 Inter;color:#FBF6EC;white-space:nowrap}
+""", "\n".join("    " + c for c in corpo), "\n".join("      " + j for j in js_))
+    SUB = True
+
 T_SEGUI = None
 if NUOVO:
     del comps["hook"], comps["sigla"]
@@ -612,6 +672,9 @@ hosts += (f'      <div id="cornice" class="clip" data-composition-id="cornice" d
 if T_SEGUI is not None:
     hosts += (f'      <div id="segui" class="clip" data-composition-id="segui" data-composition-src="compositions/segui.html" '
               f'data-start="{T_SEGUI}" data-duration="4.6" data-track-index="30" data-track-kind="graphics" style="z-index:8"></div>\n')
+if SUB:
+    hosts += (f'      <div id="sottotitoli" class="clip" data-composition-id="sottotitoli" data-composition-src="compositions/sottotitoli.html" '
+              f'data-start="0" data-duration="{TOTAL}" data-track-index="31" data-track-kind="graphics" style="z-index:12"></div>\n')
 hosts += (f'      <div id="pellicola" class="clip" data-composition-id="pellicola" data-composition-src="compositions/pellicola.html" '
           f'data-start="0" data-duration="{TOTAL}" data-track-index="3" data-track-kind="graphics" style="z-index:10"></div>\n')
 audio, nfx = "", 0
