@@ -1,0 +1,17 @@
+{
+ "nome": "marziano-prova-calza", "quartiere": "ostia", "lotto": "marziano-l1", "citta": "ostia-borgo",
+ "titolo": ["A OSTIA CERCO", "CHI HA SVEGLIATO", "UNA CITTÀ"],
+ "cerca": "A Ostia sto cercando l'umano che ha svegliato una città.",
+ "luogo": {"voce": "Borgo di Ostia Antica, Sant'Ercolano. È qui.", "sopra": "BORGO DI OSTIA ANTICA", "nome": "SANT'ERCOLANO"},
+ "persona": {"nome": "Guido Calza", "mestiere": "Archeologo", "voce": "Nome: Guido Calza. Mestiere: archeologo."},
+ "scene": [
+  {"tipo": "numero", "voce": "Arriva agli scavi nel {1912|millenovecentododici}. Ispettore, a ventiquattro anni.", "numero": "1912", "righe": ["ISPETTORE DEGLI SCAVI", "A 24 ANNI"], "righe_su": "Ispettore"},
+  {"tipo": "rialza", "voce": "Con l'architetto Gismondi rialza i muri crollati, e ricostruisce il teatro.", "righe": ["CON ITALO GISMONDI", "RICOSTRUISCE"], "righe_su": "Gismondi"},
+  {"tipo": "numero", "voce": "Tra il {1938|millenovecentotrentotto} e il {1942|millenovecentoquarantadue} raddoppia la città riportata alla luce.", "numero": "×2", "chiave": "raddoppia", "righe": ["LA CITTÀ SCOPERTA", "1938-1942"], "righe_su": "città"},
+  {"tipo": "foglio", "voce": "Riposa qui. Sulla tomba volle tre parole: Ubi vixit, vivet. Dove visse, vivrà.", "data": "1946", "testo": ["UBI VIXIT", "VIVET"], "chiave": "Ubi"}
+ ],
+ "oggi": {"voce": "Il suo teatro è ancora in piedi. Umani di Ostia: ci andate ancora?", "foto": "vip-il-teatro-di-ostia-antica-01.jpg", "foto_su": "teatro", "domanda": ["CI ANDATE", "ANCORA?"], "domanda_su": "ci", "credito": "Marie-Lan Nguyen, CC BY 2.5"},
+ "didascalia": "Un marziano a Ostia cerca Guido Calza, l'archeologo che dal 1912 ha riportato alla luce Ostia antica. Dal 1924 dirige gli scavi, con Italo Gismondi ricostruisce il teatro, nel 1945 riapre il museo. Riposa a Sant'Ercolano.",
+ "domanda_finale": "Tu ci vai ancora agli scavi? Scrivilo nei commenti.",
+ "fonti": "Wikipedia (Guido Calza, Ostia antica)"
+}

@@ -1,0 +1,18 @@
+{
+ "nome": "marziano-prova-flaiano", "quartiere": "montesacro", "lotto": "marziano-l1", "citta": "montesacro-flaiano",
+ "titolo": ["MONTESACRO:", "CERCO CHI MI HA", "INVENTATO"],
+ "cerca": "Montesacro: cerco l'umano che mi ha inventato.",
+ "luogo": {"voce": "Via Montecristo, numero sei. È qui.", "sopra": "VIA", "nome": "MONTECRISTO", "sotto": "N. 6"},
+ "persona": {"nome": "Ennio Flaiano", "mestiere": "Scrittore", "voce": "Nome: Ennio Flaiano. Mestiere: scrittore."},
+ "scene": [
+  {"tipo": "arrivo", "mezzo": "treno", "voce": "Arriva a Roma nel {1922|millenovecentoventidue}, in treno.", "righe": ["ARRIVO A ROMA", "1922"]},
+  {"tipo": "numero", "voce": "È il primo umano a vincere il Premio Strega.", "numero": "1°", "chiave": "primo", "righe": ["PREMIO STREGA", "1947"], "righe_su": "Premio"},
+  {"tipo": "insegne", "voce": "Scrive film con Fellini: La strada, La dolce vita, {8½|Otto e mezzo}.", "insegne": ["La strada", "La dolce vita", "8½"], "su": ["strada", "dolce", "8½"]},
+  {"tipo": "viavai", "voce": "E Fellini viene spesso a trovarlo.", "chi": "FELLINI"},
+  {"tipo": "foglio", "voce": "Nel {1954|millenovecentocinquantaquattro} inventa me: un marziano a Roma.", "data": "1954", "testo": ["UN MARZIANO", "A ROMA"], "chiave": "marziano"},
+  {"tipo": "folla", "modo": "festa", "voce": "All'inizio tutti pazzi di me. Poi si abituano.", "poi": "Poi"}
+ ],
+ "oggi": {"voce": "Adesso c'è una targa per lui. Umani: la guardate ancora?", "foto": "vip-la-targa-per-flaiano-in-via-01.jpg", "foto_su": "targa", "domanda": ["LA GUARDATE", "ANCORA?"], "domanda_su": "la", "credito": "LABit, pubblico dominio"},
+ "didascalia": "Montesacro: un marziano cerca Ennio Flaiano, che lo inventò. In via Montecristo 6 c'è la sua targa.",
+ "fonti": "Wikipedia (Ennio Flaiano)"
+}
