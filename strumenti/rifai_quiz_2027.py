@@ -29,6 +29,9 @@ def uno(id_):
     voci = {}
     for k, v in (spec.get("voci") or {}).items():
         voci[k] = "voci/" + os.path.basename(v)
+    if not voci:   # schede più vecchie senza "voci": i nomi del magazzino sono <id>-a1…a7 (Quizzone) o <id>-b1…b9 (Una è falsa)
+        segs = [f"a{i}" for i in range(1, 8)] if spec.get("tipo") == "quizzone" else [f"b{i}" for i in range(1, 10)]
+        voci = {k: f"voci/{id_}-{k}.mp3" for k in segs}
     file_ = set(voci.values()); raccogli({k: v for k, v in spec.items() if k != "voci"}, file_)
     manca = [f for f in sorted(file_) if not os.path.exists(os.path.join(MAG, f))]
     if manca:
