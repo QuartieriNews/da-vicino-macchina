@@ -22,3 +22,5 @@ Pagine (asset_id): Prati 1537526532766844, Ostia 1513398131854110, Monteverde 15
 - Lavorare in una scheda propria: Riccardo può usare le altre.
 - `__inBozze` provata il 23/12 alle 19:25. La lista non si aggiorna da sola: dopo gli spostamenti ricaricare la pagina.
 - **Versione corretta di un reel già programmato** (stesso testo): prima i due post vecchi in bozze con `__inBozze(post, true)`, poi si carica la versione nuova; al contrario non si distinguono più.
+- **Versione nuova di un reel già su Meta**: `prepara_pubblica.py <fino-al> rifai=<id>` prepara solo quello, anche se è già segnato come programmato.
+- **Valutare il codice in una chiamata a parte**: `(0,eval)(sessionStorage.getItem('qnMot'))` funziona solo prima di un `await`; dopo, la pagina lo blocca. Quindi una chiamata salva il testo di `motore.js` in `sessionStorage`, la successiva lo valuta.
