@@ -33,7 +33,7 @@ Da mandare **dopo il sì di Riccardo ai primi due reel di ogni formato** (li fa 
 
 ## 3. Quando escono
 
-Sono un secondo reel del giorno, a pranzo: non si sposta niente di quello che è già programmato. Il weekend esce il giovedì, le partite il venerdì. Dove il pranzo del venerdì è già occupato escono la sera, o la mattina se c'è una partita lo stesso venerdì.
+Non si sposta niente di quello che è già programmato: sono reel in più. **Il weekend** esce il giovedì a pranzo. **Le partite** escono il venerdì: sulle sei pagine di prima la sera, agli orari decisi da Riccardo il 4/12, tranne dove il posto è occupato; sulle pagine nuove a pranzo, perché la sera hanno già il loro reel.
 
 | Pagina | Giovedì, il weekend | Venerdì 8/1 | 15/1 | 22/1 | 29/1 |
 |---|---|---|---|---|---|''')
