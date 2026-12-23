@@ -1,0 +1,50 @@
+TB=A('è',1)-.35
+TC=A('nove')-.5
+TS=A('16')-.45
+TK=A('ma')-.15
+TD=A('nel',1)-.22
+TE=A('due')-.35
+TM=A('sceglie')-.3
+TF=A('nel',2)-.45
+TI=A('25')-.5
+TG=A('voi')-.45
+carta | .03 | -14
+pallonata | .5; 2.4; 4.2 | -18
+botto | A('cinecittà',1)-.02 | -10
+vento | [q-.22 for q in (TB,TC,TD,TE,TF,TG)] | -8
+carta | A('lorenzo')-.05; A('pellegrini')-.05; A('scuola')-.05; A('figli')-.05; A('dipendenti')-.05 | -8
+tonfo | A('banca')-1.1 | -12
+nota1 | A('nove') | -12
+pallonata | TC+1.2; TC+2.6 | -18
+battito | TS+.2; TS+.8 | -3
+carta | A('16')-.05 | -9
+contagio | A('fermarsi') | -20 | 1 | 1.6
+battito | TK+.05; TK+.7 | -2
+nota4 | A('torna') | -9
+boato | TD+.1 | -18 | 1 | 3.6
+botto | A('2015') | -9
+carta | A('18')-.05; A('serie')-.05 | -8
+pallonata | A('esordisce')+.1 | -10
+motore | TE+.2 | -20 | 1.2 | 1.4
+carta | A('sassuolo'); A('10')-.05 | -8
+vip-ding-01.mp3 | A('10'); A('10')+.2; A('10')+.45 | -15
+vento | TM; TM+.25 | -9
+scricchio | TM+.5 | -15
+carta | A('bruno')-.05 | -8
+nota3 | A('bruno') | -12
+botto | A('2021')-.02 | -9
+carta | A('capitano',1)-.05 | -8
+boato | TI+.2 | -20 | 1 | 2.2
+carta | A('25')-.05; A('tirana')-.05 | -8
+riser | A('alza')-.9 | -14 | 1.6
+botto | A('alza')+.05 | -2
+boato | A('alza')+.05 | -13 | 1 | 4.0
+nota4 | A('alza')+.1 | -9
+boato | A('miglior') | -20 | 1 | 2.0
+carta | A('trofeo')-.2; A('miglior'); A('miglior')+.3; A('torneo') | -8
+carta | A("l'avete"); A('giocare'); A('ragazzino') | -7
+blob1 | A("l'avete") | -12
+blob2 | A('giocare') | -12
+botto | A('ragazzino') | -11
+nota4 | Z('ragazzino')+.15 | -11
+carta | Z('ragazzino')+.12 | -8
