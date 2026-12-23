@@ -837,18 +837,20 @@
  },
  "il-quizzone-montesacro-7": {
   "contenuto": 7.0,
-  "reel": 7,
-  "esito": "coda",
-  "motivi": [],
+  "reel": 6,
+  "esito": "modifica",
+  "motivi": [
+   "reel 6 sotto 6,5"
+  ],
   "nome": "regola non necessaria per questo account",
   "fatti_dubbi": [],
   "modifiche": [
-   "Rendere il raddoppio meno puramente numerico o dare un indizio sul perché del numero di stelle (sono 8, come le cime o i colli della simbologia locale)",
-   "A 06-11s snellire l'animazione della ruota e la sigla per far apparire la domanda entro i 12 secondi.",
-   "A 31s sostituire la foto generica del ramo d'olivo con l'immagine reale o una ricostruzione grafica del primo stemma del quartiere del 1925."
+   "Nel raddoppio, invece di limitarsi a chiedere quante sono le stelle, accenna a cosa simboleggiavano (le 8 stelle rappresentano i colli o le prime zone) per dare più sostanza al finale.",
+   "A 00:00-00:07 inserire un'immagine d'epoca o un'animazione grafica dentro lo schermo della TV invece di lasciarlo nero.",
+   "A 00:21 sostituire la foto generica dell'oliva con l'illustrazione o il documento dello stemma storico del 1925."
   ],
   "giudizio_contenuto": "Interessante",
-  "giudizio_reel": "Interessante",
+  "giudizio_reel": "Medio",
   "video": "lavoro/giro16/il-quizzone-montesacro-7.mp4"
  }
 }

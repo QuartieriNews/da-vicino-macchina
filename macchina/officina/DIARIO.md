@@ -1010,3 +1010,23 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 2. **Il prompt dice ancora `git checkout main && git reset --hard origin/main`** su cloni superficiali: il `fetch` va oltre i 2 minuti a ogni giro. Meglio scrivere nel prompt il clone `--filter=blob:none --single-branch` da capo.
 3. **Immagini piccole su Commons:** per un file largo 960 px o meno la «miniatura» è l'originale e `upload.wikimedia.org` chiede 600 s dopo pochi file. Scegliere file più grandi di 1920 px o chiedere 500/330 px.
 4. **Forte Prenestino:** pochissime foto libere del forte; se il revisore chiede un'immagine migliore per la risposta, serve una foto propria.
+
+## Giro del 23/12 alle 12:07 (12:10-12:55): Il Quizzone Montesacro 7 rimontato nel formato 2027 → scartato (reel 6)
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 12:10-12:18 | Cloni superficiali: il `fetch` del prompt oltre i 2 minuti (terza volta oggi). Rifatti con `git clone --filter=blob:none --single-branch --branch main` (stessi HEAD). Ambiente nuovo: segreti nei tre file, collegamenti `macchina` e `pubblica`, `davicino` copiato, `ambiente.sh` ok (TETTO_EUR 6,29). Clone sparso di `uscite` in `/home/claude/uscite`. |
+| 2-3. Esiti e decisioni | 12:18-12:20 | Ultimi esiti: scartato, fermo, fermo: niente stop. Nessuna decisione con `letto` diverso da vero. |
+| 4. Buco | 12:20-12:27 | `piano_avanti.py`: 0 giorni nuovi; `piano_dal_pacco.py`: 126 allineate, 20 da guardare. Il buco più vicino (mar 29/12 Centocelle, Il Quizzone Centocelle 5) e tutti gli altri vogliono una voce nuova, e **il limite di Gemini è finito alle 10:25** (non riprovato). Senza voce si può fare solo Il Quizzone Montesacro 7, fermo dal 22/12 «da rimontare nel modello 2027 con le stesse voci». Casella: **gio 14/1 Montesacro, scorta**, ancora vuota (vicini 13/1 Chi era?, 15/1 vuoto; 3/1 scartato perché accanto ai Quizzone dell'1/1 e del 4/1). Temi 4/1-24/1: nessuno stemma né Menenio Agrippa (il Quizzone del 12/1 è su piazza Sempione nel 1925: stesso anno, tema diverso). Lucchetto `fce77e8`, tolto a fine giro. |
+| 5. Produzione | 12:28-12:38 | `strumenti/rifai_quiz_2027.py il-quizzone-montesacro-7` (voci del magazzino, `--solo-tempi`): 46,3 s, domanda in scena a 0,05 s, −14 LUFS, 528 s. **0 richieste di voce.** Didascalia nuova in `officina/didascalie/` con la riga finale «Risposta del raddoppio: otto stelle…». |
+| 6. Cancello | 12:38-12:50 | Foglio guardato: testi leggibili; la riga verticale chiara è il graffio della «pellicola», voluto. `zona_sicura.py --solo-frasi`: pulito. Revisori: **contenuto 7, reel 6, «modifica»**: riquadro della domanda nero e vuoto da 0 a 7 s (finché la voce non legge le risposte), foto della risposta generica (un'oliva), raddoppio senza il significato delle stelle. **Scartato**. Registro: «da modificare». |
+| 7. Spese | 12:50 | Solo revisori, circa 0,01 € (`eur` di `spesa.json` ricorretto a mano a 5,80: `rivedi16.py` lo ricalcola senza le voci). Nessun materiale nuovo. |
+
+**Richieste di voce: 0.**
+
+### Da sistemare (giro del 23/12 alle 12:07)
+
+1. **Modello 2027 del Quizzone e revisori:** è il primo quiz nel formato nuovo passato da `rivedi16.py`, e il revisore del reel dà 6 per il riquadro della domanda vuoto nei primi secondi (la domanda c'è, le tre risposte entrano solo con la voce). Riguarda anche i Quizzone rifatti dalla regia per il pacco. Da guardare in `quiz/crea_hf.py` (domanda): per esempio la foto dell'apertura (`hook`) dentro il riquadro, o le risposte subito in scena.
+2. **Il Quizzone Montesacro 7:** per rifarlo servono una foto migliore per la risposta (lo stemma del 1925 non è su Commons) e una frase sul significato delle stelle (una voce nuova, `--rifai a7`).
+3. **Il prompt dice ancora `git checkout main && git reset --hard origin/main`** sui cloni superficiali: ogni giro perde 2 minuti e rifà i cloni.
+4. **Limite di Gemini:** finito alle 10:25 da un'altra chat; tutti i giri fino alle 9 del 24/12 restano senza voci. Il Quizzone Centocelle 5 (29/12) è pronto per il primo giro dopo le 9.
