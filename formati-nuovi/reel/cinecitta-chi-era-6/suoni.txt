@@ -1,0 +1,68 @@
+TB = A('è')-.3
+TC = A('publio')-.4
+TD = A('nel',1)-.4
+TE = A('varo',2)-.4
+TF = A('arminio',1)-.35
+TG = A('nel',2)-.4
+TH = A('tre',1)-.4
+TI = A('svetonio')-.45
+TN = A('incubo')-.5
+TL = A('tu,')-.7
+PE = A('perdere')-.1
+ST = A('fiducia')-.2
+MA = A('manda')-.1
+LE = A('leggi')-.1
+IS = A('istituzioni')-.1
+RE = A('reno')-.05
+EL = A("l'elba.")-.05
+AR = A('arminio,')-.3
+CO = A('comanda')-.25
+TR = A('tradisce.')-.25
+AT = A('attaccano.')-.45
+W0 = A('varo,')
+W1 = A('varo,',1)
+W2 = A('rendimi')
+vento | TB-.2; TC-.2; TD-.2; TE-.2; TF-.2; TG-.2; TH-.2; TI-.2; TN-.2; TL-.2 | -8
+carta | A('via')-.05; A('generale')-.05; PE; A('tre')-.1 | -9
+vento | PE+.05; PE+.41; PE+.77 | -9 | 1.2
+nota1 | PE+.35; PE+.71 | -11
+toc | TB+.4 | -7
+tonfo | TB+.35 | -11
+blob1 | A('ma') | -9
+blob2 | A('chi') | -9
+blob3 | A('era?') | -9
+carta | A('uomo')-.05; A('augusto.')-.1 | -9
+toc | [A('uomo')-.3+i*.16 for i in range(3)] | -12
+botto | ST+.18 | -7
+botto | A('7')-.03 | -8
+carta | TD+.1; A('germania,')-.1; LE; RE | -9
+toc | [MA+i*.17 for i in range(4)] | -12
+blob1 | A('germania,')-.05 | -10
+blob2 | LE+.02 | -10
+blob3 | IS+.02 | -10
+nota2 | RE+.02 | -11
+nota3 | EL+.02 | -11
+carta | A('fida')-.05; AR+.25; A('comanda')-.05; A('cavalleria')-.1 | -9
+botto | AR+.35 | -9
+toc | [CO+i*.13 for i in range(9)] | -10
+carta | A('arminio',1)-.05 | -9
+botto | TR+.08 | -2
+boato-01.wav | TR+.05 | -11 | 1 | 1.3
+vento | TR+.1 | -10 | 1.3
+tonfo | TR+1.0 | -8
+carta | A('settembre')-.1; A('foresta')-.1; A('teutoburgo,')-.1; AT+.05 | -9
+toc | [TG+.5+i*.24 for i in range(12)] | -14
+tonfo | AT; AT+.1; AT+.2; AT+.3 | -6
+botto | AT+.12 | -5
+tonfo | A('legioni',1)+.24; A('vengono')+.34; A('annientate.')+.39 | -4
+vento | A('legioni',1)-.1; A('vengono'); A('annientate.')+.05 | -12 | 1.2
+carta | A('tre',1)-.05; A('annientate.')-.1 | -9
+carta | A('svetonio')-.05; A('racconta')-.05 | -9
+strappo2 | TI+.5; TI+1.0; TI+1.5 | -20 | 1.4
+nota4 | TN+.6 | -13
+carta | A('incubo')-.05; A('augusto.',1)-.1; A('sonno')-.35 | -9
+botto | W0; W1; W2 | -5
+tonfo | A('legioni!') | -8
+blob1 | W2+.1; W2+.2; W2+.3 | -13
+carta | A('farti')-.1; A('qualcosa,')-.1; A('cosa')-.25 | -9
+blob4 | Z('sceglieresti?')+.12 | -9
