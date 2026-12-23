@@ -62,13 +62,13 @@ nuovo+="var TAP=(function(t){"+pre+"return["+",".join("0" if not x else f"({x})+
 glob={k:o[k] for k in("strada","cols","reperti","bordo","marciapiede","seme","talpa","scala") if k in o}
 nuovo+="var VG=VIAGGIO.fai(Object.assign({DUR:DUR,tappe:["+",\n ".join(q)+"]},"+json.dumps(glob,ensure_ascii=False)+"));\n"
 ri=o.get("rinvia",[])
-nuovo+="function scena(t){"+("CODA=[];VG(t);g=C.K.g;var cc=CODA;CODA=null;cc.forEach(function(q){q[0].apply(null,q[1])});" if ri else "VG(t);g=C.K.g;")+pre+coda+"}\n"
-if ri: nuovo+="var CODA=null;\n"
+nuovo+="function scena(t){"+("window.CODA=[];VG(t);g=C.K.g;var cc=window.CODA;window.CODA=null;cc.forEach(function(q){q[0].apply(null,q[1])});" if ri else "VG(t);g=C.K.g;")+pre+coda+"}\n"
+if ri: nuovo+="window.CODA=null;\n"
 s=s[:a]+nuovo+s[b:]
 og=[f for f in ri if "." in f]; ri=[f for f in ri if "." not in f]
-if og: s=s.replace("var CODA=null;\n","var CODA=null;["+",".join(f"[{f.rsplit('.',1)[0]},'{f.rsplit('.',1)[1]}']" for f in og)+"].forEach(function(q){var f=q[0][q[1]];q[0][q[1]]=function(){if(CODA)CODA.push([f,arguments]);else return f.apply(null,arguments)}});\n",1)
+if og: s=s.replace("window.CODA=null;\n","window.CODA=null;["+",".join(f"[{f.rsplit('.',1)[0]},'{f.rsplit('.',1)[1]}']" for f in og)+"].forEach(function(q){var f=q[0][q[1]];q[0][q[1]]=function(){if(window.CODA)window.CODA.push([f,arguments]);else return f.apply(null,arguments)}});\n",1)
 for f in ri:   # scritte disegnate dentro le scene: si rimandano a dopo, cosi' stanno sopra la stanza e non dentro
-    assert f"function {f}(" in s,f; s=s.replace(f"function {f}(",f"function {f}(){{if(CODA)CODA.push([{f}_,arguments]);else {f}_.apply(null,arguments)}}\nfunction {f}_(",1)
+    assert f"function {f}(" in s,f; s=s.replace(f"function {f}(",f"function {f}(){{if(window.CODA)window.CODA.push([{f}_,arguments]);else {f}_.apply(null,arguments)}}\nfunction {f}_(",1)
 # i passaggi a iride non servono piu'; gli zoom di uscita si fermano
 s=re.sub(r"function iride\(cx,cy,r,f\)\{","function iride(cx,cy,r,f){f();return;",s,count=1); s=re.sub(r"function zo\(cx,cy,z,f(,\w+)?\)\{",lambda m:f"function zo(cx,cy,z,f{m[1] or ''}){{z=Math.min(z,{o.get('zmax',1.45)});",s,1)
 s=re.sub(r"function cam\(x,y,z,f\)\{",f"function cam(x,y,z,f){{z=Math.min(z,{o.get('zmax',1.45)});",s,1)
