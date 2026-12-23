@@ -1,0 +1,61 @@
+TB = A('viene')-.3
+TC = A('poi')-.32
+TD = A('il')-.35
+TE = A('irrequieto')-.35
+TF = A('poi',1)-.35
+TG = A('alla')-.35
+TH = A('nel',2)-.35
+TI = A('diventa')-.35
+TJ = Z('italiana')+.12
+T2 = A('fa',1)-.25
+F = A('factory')-.35
+chi-era-mare-e-gabbiani-01.mp3 | 0 | -20 | 1 | 6.3
+vento | TB-.2; TC-.2; TD-.2; TE-.2; TF-.2; TG-.2; TH-.2; TI-.2; TJ-.2 | -8
+botto | A('1941') | -8
+carta | A('piena')-.05; A('famiglia')-.05; A('dalla')-.05 | -9
+boato-01.wav | A('piena')+.1 | -18 | 1 | 1.6
+tonfo | TB+.25 | -10
+carta | A('un',1)-.05; A('negli')-.05 | -9
+botto | A('cinecittà',1) | -10
+tonfo | TC+.3 | -10
+carta | A('caserma')-.05; A('trastevere')-.05 | -9
+vento | A('danno')-.35 | -9
+toc | A('via')+.3 | -8
+blob2 | A('30') | -8
+botto | A('quadraro') | -10
+tonfo | TD+.35 | -11
+carta | A('homs')-.12; A('1934')-.05 | -9
+botto | A('mario') | -8
+botto | A('schifano') | -5
+nota4 | A('schifano')+.05 | -10
+blob1 | A('irrequieto'); A('irrequieto')+.4 | -9
+blob3 | A('irrequieto')+.2; A('irrequieto')+.6 | -9
+carta | [A('lascia')+i*.12 for i in range(4)] | -9
+tonfo | T2+.2 | -8
+carta | A('commesso')-.05 | -9
+tonfo | A('museo')+.3; A('museo')+.44; A('museo')+.58 | -10
+carta | A('museo')-.05; A('villa')-.05; A('avvicina')-.05 | -9
+vetro-01.wav | A('reperti') | -20
+spray | A("all'arte")-.2 | -12 | 1 | .8
+botto | A("all'arte") | -8
+nota3 | A("all'arte")+.1 | -10
+tonfo | TG+.35 | -10
+carta | A('pittori')-.05; A('piazza')-.05; A('caffè')-.05 | -9
+blob1 | A('tano') | -9
+blob2 | A('franco') | -9
+tonfo | TH+.3 | -10
+botto | A('1962') | -9
+motore-01.wav | TH+.4 | -20 | 1 | 1.8
+carta | A('new')-.05; A('mostra')-.05; A('new',1)-.05; A('andy')-.05 | -9
+raggio | F | -16 | 1 | .9
+tonfo | F+.4 | -10
+spray | TI+.35; TI+.9; TI+1.45 | -13 | 1 | .5
+germoglio2 | [A('pop',1)+i*.05 for i in range(5)] | -13
+botto | A('italiana') | -8
+nota4 | A('italiana')+.05 | -10
+carta | TJ+.28; TJ+.53; TJ+.78 | -7
+blob1 | TJ+.3 | -11
+blob2 | TJ+.55 | -11
+botto | TJ+.8 | -9
+nota4 | A('rispondi') | -11
+carta | A('rispondi')-.04 | -8
