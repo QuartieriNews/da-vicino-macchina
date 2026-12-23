@@ -1,0 +1,71 @@
+{
+ "nome": "wk-12-31-prati",
+ "id": "weekend-prati-2026-12-31",
+ "quartiere": "prati",
+ "esce": "2026-12-31",
+ "apertura": "boh",
+ "voce": "wk-prati-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 16:30 e 18:30",
+   "ore": "16:30 e 18:30",
+   "titolo": "VIVALDI ALL'ARA PACIS",
+   "luogo": "Museo dell'Ara Pacis",
+   "indirizzo": "lungotevere in Augusta",
+   "frase": "violino e chitarra, dentro al museo",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, alle {16:30|quattro e mezza} e alle {18:30|sei e mezza}: Vivaldi all'Ara Pacis, di là dal ponte. Violino e chitarra, dentro al museo.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/i-solisti-dellaugusteo-vivaldi-per-violino-e-chitarra/",
+   "_nota": "",
+   "ancora": "Vivaldi",
+   "luogo_detto": "all'Ara Pacis",
+   "risposta": "Niente. Finché c'è posto, è gratis.",
+   "prezzo": "Gratis fino a esaurimento posti",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "mercatino",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "fino al 6 gennaio",
+   "titolo": "MERCATINO DI PIAZZA MAZZINI",
+   "luogo": "piazza Mazzini",
+   "indirizzo": "",
+   "frase": "casette di legno e regali fatti a mano",
+   "bollo": [
+    "INGRESSO",
+    "LIBERO"
+   ],
+   "voce": "Sabato e domenica, il mercatino di piazza Mazzini: casette di legno e cose fatte a mano. Per chi ha ancora una Befana da sistemare.",
+   "_fonte": "https://www.romatoday.it/eventi/mercatino-natale-piazza-mazzini-29-novembre-6-gennaio-2026.html",
+   "_nota": "orario di apertura (la fonte non lo dà)",
+   "ancora": "mercatino",
+   "luogo_detto": "piazza Mazzini",
+   "prezzo": "Ingresso libero"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "DOM 3 GEN",
+   "quando_didascalia": "domenica 3 gennaio",
+   "titolo": "CASTEL SANT'ANGELO",
+   "luogo": "Castel Sant'Angelo",
+   "indirizzo": "lungotevere Castello 50",
+   "frase": "prima domenica del mese: è gratis",
+   "bollo": [
+    "DOMENICA",
+    "GRATIS"
+   ],
+   "voce": "Domenica, Castel Sant'Angelo. È la prima del mese, e non si paga. Arrivate presto: la fila ci sarà.",
+   "_fonte": "https://blog.artsupp.com/musei-roma-gratis/",
+   "_nota": "orario di domenica 3 e prenotazione sul sito del museo",
+   "ancora": "Castel",
+   "luogo_detto": "Sant'Angelo",
+   "prezzo": "Gratis, prima domenica del mese"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, RomaToday, blog.artsupp.com"
+}

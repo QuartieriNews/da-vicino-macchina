@@ -1,0 +1,66 @@
+{
+ "nome": "wk-01-14-trieste-salario",
+ "id": "weekend-trieste-salario-2027-01-14",
+ "quartiere": "trieste-salario",
+ "esce": "2027-01-14",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-trieste-salario-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 11:15 e 15:00",
+   "ore": "11:15 e 15:00",
+   "titolo": "LA BELLA E LA BESTIA",
+   "luogo": "Teatro Tirso de Molina",
+   "indirizzo": "via Tirso 89",
+   "frase": "spettacolo per tutta la famiglia",
+   "bollo": [
+    "17 €"
+   ],
+   "voce": "Domenica, alle {11:15|undici e un quarto} e alle {15|tre}, al Teatro Tirso de Molina: La Bella e la Bestia. Per tutta la famiglia, bestie comprese.",
+   "_fonte": "https://www.teatrotirsodemolina.it/la-bella-e-la-bestia",
+   "_nota": "",
+   "ancora": "La Bella",
+   "luogo_detto": "al Teatro",
+   "prezzo": "17 €"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 10:30",
+   "ore": "10:30",
+   "titolo": "DANCE WELL",
+   "luogo": "Macro",
+   "indirizzo": "via Nizza 138",
+   "frase": "lezione di danza dentro al museo",
+   "bollo": [
+    "COMPRESO",
+    "NEL",
+    "BIGLIETTO"
+   ],
+   "voce": "Sempre domenica, alle {10:30|dieci e mezza}, al Macro: {Dance Well|dens uel}. Una lezione di danza aperta a tutti, in mezzo a una mostra.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/dance-well-0",
+   "_nota": "prenotazione a laboratoriodarte@palaexpo.it",
+   "ancora": "dens",
+   "luogo_detto": "al Macro",
+   "prezzo": "Compreso nel biglietto della mostra"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 e domenica 17 gennaio",
+   "titolo": "PICCOLE STORIE SENZA PAROLE",
+   "luogo": "Teatro Torlonia",
+   "indirizzo": "via Lazzaro Spallanzani 1a",
+   "frase": "un burattino che litiga con la mano",
+   "voce": "Sabato e domenica, al Teatro Torlonia: piccole storie senza parole. C'è un burattino che litiga con la mano che lo muove.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/petite-histoires-sans-paroles",
+   "_nota": "ORARI e prezzo su teatrodiroma.net (la fonte rimanda al sito). Titolo originale: Petite histoires sans paroles",
+   "ancora": "piccole storie",
+   "luogo_detto": "al Teatro Torlonia"
+  }
+ ],
+ "fonti": "teatrotirsodemolina.it, Turismo Roma"
+}

@@ -1,0 +1,51 @@
+{
+ "nome": "wk-01-14-aurelio",
+ "id": "weekend-aurelio-2027-01-14",
+ "quartiere": "aurelio",
+ "esce": "2027-01-14",
+ "apertura": "basta-che",
+ "voce": "wk-aurelio-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 20:30",
+   "ore": "20:30",
+   "titolo": "IO VERGINE, TU PESCI?",
+   "luogo": "Teatro Ghione",
+   "indirizzo": "via delle Fornaci 37",
+   "frase": "l'amore, segno per segno",
+   "bollo": [
+    "18 €"
+   ],
+   "voce": "Domenica, alle {20:30|otto e mezza}, al Teatro Ghione: Io Vergine, tu Pesci? Giuseppe Sorgi spiega l'amore segno per segno. Quello che non risponde è Acquario.",
+   "_fonte": "https://www.facebook.com/events/2145116529448196/",
+   "_nota": "la pagina segna via delle Fornaci 35, altre fonti 37",
+   "ancora": "Io Vergine",
+   "luogo_detto": "al Teatro",
+   "prezzo": "18 € più prevendita"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "fino a domenica 17 gennaio",
+   "titolo": "SCARLET",
+   "luogo": "blowart",
+   "indirizzo": "via dei Savorelli 34a",
+   "frase": "le porcellane di Emanuela Mastria",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "E in via dei Savorelli, fino a domenica: Scarlet, le porcellane di Emanuela Mastria.",
+   "_fonte": "https://www.romatoday.it/eventi/emanuela-mastria-scarlet-8-ottobre-17-gennaio-2026.html",
+   "_nota": "ORARI del weekend (la fonte dà solo le 18 dell’inaugurazione). Se la galleria è chiusa, togliere e cercare altro",
+   "ancora": "Scarlet",
+   "luogo_detto": "in via dei Savorelli",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  }
+ ],
+ "fonti": "pagine degli organizzatori, RomaToday"
+}

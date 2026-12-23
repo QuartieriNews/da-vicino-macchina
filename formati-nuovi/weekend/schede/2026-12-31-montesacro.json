@@ -1,0 +1,51 @@
+{
+ "nome": "wk-12-31-montesacro",
+ "id": "weekend-montesacro-2026-12-31",
+ "quartiere": "montesacro",
+ "esce": "2026-12-31",
+ "apertura": "ci-sto",
+ "voce": "wk-montesacro-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "bambini",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 11-18:30",
+   "ore": "11 – 18:30",
+   "titolo": "LA MAGIA DEL PRIMO DELL'ANNO",
+   "luogo": "piazza Sempione",
+   "indirizzo": "",
+   "frase": "circo, trampolieri e truccabimbi",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, dalle {11|undici} alle {18:30|sei e mezza}, a piazza Sempione: La magia del primo dell'anno. Circo, danza, trampolieri luminosi e truccabimbi.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/la-magia-del-primo-dellanno-2/",
+   "_nota": "",
+   "ancora": "La magia",
+   "luogo_detto": "piazza Sempione",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "sabato 2 alle 21, domenica 3 alle 18",
+   "titolo": "MEGLIO DI NIENTE",
+   "luogo": "Teatro 7 Off",
+   "indirizzo": "via Monte Senario 81a",
+   "frase": "sabato alle 21, domenica alle 18",
+   "bollo": [
+    "DA 20 €"
+   ],
+   "voce": "Sabato alle {21|nove} e domenica alle {18|sei}, al Teatro Sette Off: Meglio di niente, con i Carta Bianca. Il titolo sembra la vostra chat.",
+   "_fonte": "https://www.teatro7off.it/meglio-di-niente",
+   "_nota": "",
+   "ancora": "Meglio di niente",
+   "luogo_detto": "al Teatro",
+   "prezzo": "Intero da 25 €, ridotto da 20 €"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, teatro7off.it"
+}

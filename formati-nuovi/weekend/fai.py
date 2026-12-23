@@ -132,9 +132,9 @@ def monta(S):
 
 def didascalia(S):
     q=A["quartieri"][S["quartiere"]]; G=" ".join(e["quando"] for e in S["eventi"]); n=len(S["eventi"]); N={1:"una cosa",2:"due cose",3:"tre cose"}[n]
-    gg="sabato e domenica" if "SAB" in G and "DOM" in G else "sabato" if "SAB" in G else "domenica"
+    gg=[g for k,g in(("VEN","venerdì"),("SAB","sabato"),("DOM","domenica")) if k in G]; gg="da venerdì a domenica" if len(gg)==3 else " e ".join(gg)
     R=[f"Il weekend {q[1]}: {N} da fare {gg}, {S['date']}.",""]
-    for e in S["eventi"]: R.append(f"📍 {e['titolo_didascalia'] if e.get('titolo_didascalia') else e['titolo']}: {e['quando_didascalia']}, {e['luogo']} ({e['indirizzo']})"+(f". {e['prezzo']}" if e.get("prezzo") else "")+(f" {e['tag']}" if e.get("tag") else ""))
+    for e in S["eventi"]: R.append(f"📍 {e['titolo_didascalia'] if e.get('titolo_didascalia') else e['titolo']}: {e['quando_didascalia']}, {e['luogo']}"+(f" ({e['indirizzo']})" if e.get("indirizzo") else "")+(f". {e['prezzo']}" if e.get("prezzo") else "")+(f" {e['tag']}" if e.get("tag") else ""))
     R+=["","Tu dove vai? Scrivilo nei commenti.","",f"Fonti: {S['fonti']}. Orari e programmi possono cambiare: controlla prima di andare.","Disegni: Quartieri News.","","#"+re.sub(r"[^a-z]","",norm(q[0]))+"davicino #ilweekend #roma #eventiroma"]
     return "\n".join(R)
 

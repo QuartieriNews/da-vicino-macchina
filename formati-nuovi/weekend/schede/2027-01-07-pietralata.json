@@ -1,0 +1,42 @@
+{
+ "nome": "wk-01-07-pietralata",
+ "id": "weekend-pietralata-2027-01-07",
+ "quartiere": "pietralata",
+ "esce": "2027-01-07",
+ "apertura": "ci-sto",
+ "voce": "wk-pietralata-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 18:00",
+   "ore": "18:00",
+   "titolo": "MONK SOTTERRANEO",
+   "luogo": "Monk",
+   "indirizzo": "via Giuseppe Mirri 35",
+   "frase": "una domenica di musica italiana nuova",
+   "voce": "Domenica, dalle {18|sei}, al Monk: Monk Sotterraneo. Una fila di gruppi italiani nuovi, prima che li conoscano tutti. E non serve più la tessera.",
+   "_fonte": "https://www.facebook.com/events/1720303249426524/",
+   "_nota": "prezzo (monkroma.it)",
+   "ancora": "Monk Sotterraneo",
+   "luogo_detto": "al Monk"
+  },
+  {
+   "tipo": "sport",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 10-24",
+   "ore": "10 – 24",
+   "titolo": "PISTA DI GHIACCIO",
+   "luogo": "piazza Smart Area Rambla",
+   "indirizzo": "via delle Cave di Pietralata",
+   "frase": "ultimo weekend, fino a mezzanotte",
+   "voce": "Sabato e domenica, dalle {10|dieci} a mezzanotte, in via delle Cave di Pietralata: la pista di ghiaccio. È l'ultimo weekend, poi si scioglie.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/ice-park-piazza-smart-area-rambla",
+   "_nota": "prezzo",
+   "ancora": "pista",
+   "luogo_detto": "in via delle Cave"
+  }
+ ],
+ "fonti": "pagine degli organizzatori, Turismo Roma"
+}

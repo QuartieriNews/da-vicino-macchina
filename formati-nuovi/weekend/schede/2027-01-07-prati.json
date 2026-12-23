@@ -1,0 +1,67 @@
+{
+ "nome": "wk-01-07-prati",
+ "id": "weekend-prati-2027-01-07",
+ "quartiere": "prati",
+ "esce": "2027-01-07",
+ "apertura": "basta-che",
+ "voce": "wk-prati-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "mercatino",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 dalle 10 alle 22, domenica 10 dalle 10 alle 20",
+   "titolo": "BLACK MARKET",
+   "luogo": "PratiBus District",
+   "indirizzo": "viale Angelico 52",
+   "frase": "vintage al chilo: ultimi due giorni",
+   "bollo": [
+    "GRATIS CON",
+    "LA TESSERA",
+    "DIGITALE"
+   ],
+   "voce": "Black Market, al PratiBus di viale Angelico: vestiti vintage al chilo. Sabato fino alle {22|dieci di sera}, domenica fino alle {20|otto}. Poi chiude.",
+   "_fonte": "https://www.romatoday.it/eventi/black-market-pratibus-27-novembre-2026-10-gennaio-2027.html",
+   "_nota": "se la tessera digitale gratuita è ancora disponibile",
+   "ancora": "Black Market",
+   "luogo_detto": "al PratiBus",
+   "risposta": "Gratis, con la tessera digitale.",
+   "prezzo": "Gratis con la tessera digitale Black Market Club",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "sport",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 10-24",
+   "ore": "10 – 24",
+   "titolo": "PISTA DI GHIACCIO",
+   "luogo": "piazza Risorgimento",
+   "indirizzo": "",
+   "frase": "ultimo weekend, fino a mezzanotte",
+   "voce": "Ultimo weekend pure per la pista di ghiaccio di piazza Risorgimento. Sabato e domenica, dalle {10|dieci} a mezzanotte. Se cadete, dite che era voluto.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/ice-park-piazza-risorgimento",
+   "_nota": "prezzo del noleggio pattini",
+   "ancora": "pista",
+   "luogo_detto": "piazza Risorgimento"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "fino a domenica 10 gennaio",
+   "titolo": "IL PRESEPE DI SAN PIETRO",
+   "luogo": "piazza San Pietro",
+   "indirizzo": "",
+   "frase": "quest’anno arriva dall’Abruzzo",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "E fino a domenica c'è il presepe di piazza San Pietro. Quest'anno arriva dall'Abruzzo, con le case di terra e paglia dei contadini.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/presepe-di-piazza-san-pietro",
+   "_nota": "",
+   "ancora": "presepe",
+   "luogo_detto": "piazza San Pietro",
+   "prezzo": "Gratis"
+  }
+ ],
+ "fonti": "RomaToday, Turismo Roma"
+}

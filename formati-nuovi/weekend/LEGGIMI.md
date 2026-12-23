@@ -3,7 +3,7 @@
 La chat che non decide mai: i fumetti si ammucchiano, la pagina dice «Ci penso io» e propone 2 o 3 cose vere del sabato e della domenica. Tutto è guidato da una **scheda**: `scena.js` non si tocca.
 
 ## Fare un reel
-1. **Eventi** (vedi sotto) e scheda: copiare `schede/prova-garbatella.json` in `schede/<quartiere>-<sabato>.json`.
+1. **Eventi** (vedi sotto) e scheda. Per i weekend fino al 17 gennaio le schede sono già pronte: `schede/<giovedì di uscita>-<quartiere>.json`; si rileggono le fonti (`_fonte`), si risolve quello che manca (`_nota`) e si parte. Per le altre settimane: copiare `schede/prova-garbatella.json`.
 2. `python3 fai.py testo schede/<…>.json` scrive `voci/<voce>.txt`; poi `tts.py <voce> Vindemiatrix` (una richiesta a Gemini), `align.py`, `cut.py <voce> 1.0 0.28`, `verifica_voce.py`, `ascolta.py`.
 3. `python3 fai.py monta schede/<…>.json` prepara `/home/claude/lab/<nome>` (audio, fisica, pagina) e stampa la scaletta e il secondo buono per la copertina.
 4. `node tools/scatti.mjs <nome> out/<nome>-prova.jpg 0.2 5 …`, guardare, poi `tools/coda.sh <nome> <copertina>`.
@@ -29,7 +29,7 @@ Marta (Leda), Dario (Fenrir), Ilaria (Aoede) si registrano **una volta sola**: `
 ## La scheda, voce per voce
 - `voce` dell'evento: come si dice. `{19:30|sette e mezza}` = sullo schermo 19:30, a voce «sette e mezza». Numeri, ore e prezzi sempre così.
 - `tipo` sceglie le cose che cadono: `mercatino musica teatro libri sport cinema cibo natura mostra bambini befana festa`.
-- `quando` («SAB 9 GEN», «DOM 10 GEN», «SAB 9 + DOM 10 GEN»), `ore`, `titolo` (fino a due righe), `luogo`, `indirizzo`, `frase` (una riga), `bollo` (prezzo: una, due o tre righe corte).
+- `quando` («SAB 9 GEN», «DOM 10 GEN», «SAB 9 + DOM 10 GEN»), `ore`, `titolo` (fino a due righe), `luogo`, `indirizzo`, `frase` (una riga sola: massimo 38 caratteri), `bollo` (prezzo: una, due o tre righe corte).
 - `ancora` e `luogo_detto`: la parola detta che fa comparire titolo e luogo. `righe`: due appuntamenti nello stesso posto, al posto della frase.
 - `intermezzo` + `risposta`: un amico interrompe («Quanto costa?») e la pagina risponde. `prima`: un amico introduce l'evento («E domenica?»). `dopo` (della scheda): l'ultima battuta di Ilaria.
 

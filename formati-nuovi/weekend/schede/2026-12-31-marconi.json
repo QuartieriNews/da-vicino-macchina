@@ -1,0 +1,62 @@
+{
+ "nome": "wk-12-31-marconi",
+ "id": "weekend-marconi-2026-12-31",
+ "quartiere": "marconi",
+ "esce": "2026-12-31",
+ "apertura": "boh",
+ "voce": "wk-marconi-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 17:30-19:30",
+   "ore": "17:30 – 19:30",
+   "titolo": "DA MORRICONE AL POP",
+   "luogo": "Drugstore Museum",
+   "indirizzo": "via Portuense 317",
+   "frase": "coro e orchestra sulla necropoli",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, dalle {17:30|cinque e mezza}, al Drugstore Museum di via Portuense: da Morricone al pop, con un coro e un'orchestra. Lì sotto c'è una necropoli romana.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/tre-linguaggi-musicali-un-unico-viaggio-tra-cultura-memoria-ed-emozioni/",
+   "_nota": "",
+   "ancora": "da Morricone",
+   "luogo_detto": "al Drugstore",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "sabato 2 e domenica 3 gennaio, 17:00",
+   "ore": "17:00",
+   "titolo": "STORIE DI NATALE",
+   "luogo": "Teatro India",
+   "indirizzo": "lungotevere Vittorio Gassman 1",
+   "frase": "Gianni Rodari letto sotto l'albero",
+   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro India: Storie di Natale, con Gianni Rodari. C'è una Befana che non vola più: ha finito il carburante della scopa.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/storie-di-natale-4",
+   "_nota": "prezzo e orario (la fonte dà 17:00 dal 2 al 6 gennaio e in un altro punto 10:30: verificare su teatrodiroma.net)",
+   "ancora": "Storie di Natale",
+   "luogo_detto": "al Teatro India"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "fino al 9 gennaio",
+   "titolo": "ART IS LIGHT",
+   "luogo": "Gazometro",
+   "indirizzo": "via del Commercio 9",
+   "frase": "più di sessanta opere fatte di luce",
+   "voce": "E di là dal fiume, al Gazometro: Art is Light, più di sessanta opere fatte di luce, in mezzo alle vecchie torri. Fino al {9|nove} gennaio.",
+   "_fonte": "https://www.romatoday.it/eventi/art-is-light-gazometro-4-dicembre-2026-9-gennaio-2027.html",
+   "_nota": "ORARI e prezzo (la fonte non li dà)",
+   "ancora": "Art",
+   "luogo_detto": "al Gazometro"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday"
+}

@@ -1,0 +1,68 @@
+{
+ "nome": "wk-01-07-cassia",
+ "id": "weekend-cassia-2027-01-07",
+ "quartiere": "cassia",
+ "esce": "2027-01-07",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-cassia-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 alle 21, domenica 10 alle 17:30",
+   "titolo": "NATALE CON DELITTO",
+   "luogo": "Teatro Ciak",
+   "indirizzo": "via Cassia 692",
+   "frase": "sabato alle 21, domenica alle 17:30",
+   "voce": "Al Teatro Ciak, sulla Cassia: Natale con delitto. Sabato alle {21|nove}, domenica alle {17:30|cinque e mezza}. L'assassino lo trova il pubblico.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/teatro-stabile-del-giallo-natale-con-delitto",
+   "_nota": "prezzo (vivaticket)",
+   "ancora": "Natale con delitto",
+   "luogo_detto": "Al Teatro Ciak"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 alle 18, Pss Pss; domenica 10 alle 11, Good Vibrations",
+   "titolo": "AUDITORIUM",
+   "luogo": "viale Pietro de Coubertin 30",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "All'Auditorium. Sabato, alle {18|sei}, {Pss Pss|psss psss}: due clown che non dicono una parola. Domenica, alle {11|undici}, {Good Vibrations|gud vaibrèscions}: l'avventura del suono.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/pss-pss-0",
+   "_nota": "prezzi (auditorium.com)",
+   "ancora": "Auditorium",
+   "righe": [
+    [
+     "SAB 18:00",
+     "due clown",
+     "Pss Pss",
+     "Sabato"
+    ],
+    [
+     "DOM 11:00",
+     "i suoni del Novecento",
+     "Good Vibrations",
+     "Domenica"
+    ]
+   ]
+  },
+  {
+   "tipo": "bambini",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 10-21",
+   "ore": "10 – 21",
+   "titolo": "SUPER JUMP",
+   "luogo": "piazza Mancini",
+   "indirizzo": "",
+   "frase": "i gonfiabili giganti: ultimo weekend",
+   "voce": "Sabato e domenica, dalle {10|dieci} alle {21|nove di sera}, a piazza Mancini: {Super Jump|super giamp}, i gonfiabili giganti. Ultimo weekend, poi li sgonfiano.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/super-jump-circus-edition",
+   "_nota": "prezzo",
+   "ancora": "super",
+   "luogo_detto": "a piazza Mancini"
+  }
+ ],
+ "fonti": "Turismo Roma"
+}

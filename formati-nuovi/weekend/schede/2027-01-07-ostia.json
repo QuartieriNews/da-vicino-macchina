@@ -1,0 +1,52 @@
+{
+ "nome": "wk-01-07-ostia",
+ "id": "weekend-ostia-2027-01-07",
+ "quartiere": "ostia",
+ "esce": "2027-01-07",
+ "apertura": "ci-sto",
+ "voce": "wk-ostia-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 11:00",
+   "ore": "11:00",
+   "titolo": "AMOR",
+   "luogo": "Teatro Nino Manfredi",
+   "indirizzo": "via dei Pallottini 10",
+   "frase": "una ragazza sfida il campione",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Domenica, alle {11|undici}, al Teatro Nino Manfredi: Amor. Una ragazza che fa le pulizie e sfida il campione dell'arena. Per bambini, e per chi li porta.",
+   "_fonte": "https://www.teatroninomanfredi.it/spettacoli/803/per-bambini-e-ragazzi/AMOR",
+   "_nota": "",
+   "ancora": "Amor",
+   "luogo_detto": "al Teatro",
+   "prezzo": "12 €"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 17-20",
+   "ore": "17 – 20",
+   "titolo": "TEATRI MINUTI",
+   "luogo": "Teatro del Lido",
+   "indirizzo": "via delle Sirene 22",
+   "frase": "marionette: ultimi due giorni",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sabato e domenica, dalle {17|cinque} alle {20|otto}, al Teatro del Lido: Teatri Minuti. Teatrini di marionette con un minuto di musica ciascuno. Poi li smontano.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/teatri-minuti",
+   "_nota": "",
+   "ancora": "Teatri Minuti",
+   "luogo_detto": "al Teatro del Lido",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  }
+ ],
+ "fonti": "teatroninomanfredi.it, Turismo Roma"
+}

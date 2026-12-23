@@ -1,0 +1,66 @@
+{
+ "nome": "wk-01-14-monteverde",
+ "id": "weekend-monteverde-2027-01-14",
+ "quartiere": "monteverde",
+ "esce": "2027-01-14",
+ "apertura": "basta-che",
+ "voce": "wk-monteverde-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 e domenica 17 gennaio, 17:00",
+   "ore": "17:00",
+   "titolo": "IL PAESE DEI COLORI",
+   "luogo": "Teatro Verde",
+   "indirizzo": "circonvallazione Gianicolense 10",
+   "frase": "cinque regni e muri altissimi",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro Verde: Il paese dei colori. Cinque regni, muri altissimi, e un fulmine che ne rompe uno.",
+   "_fonte": "https://www.teatroverde.it/spettacolo/paese-dei-colori-pomeridiane/",
+   "_nota": "",
+   "ancora": "Il paese",
+   "luogo_detto": "al Teatro Verde",
+   "prezzo": "12 €"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 16:00",
+   "ore": "16:00",
+   "titolo": "ODISSEA",
+   "luogo": "Teatro Le Maschere",
+   "indirizzo": "via Aurelio Saliceti 1",
+   "frase": "Ulisse per le famiglie",
+   "voce": "Domenica, alle {16|quattro}, al Teatro Le Maschere: Odissea, per le famiglie. Dieci anni per tornare a casa, e voi vi lamentate dell'{8|otto}.",
+   "_fonte": "https://www.teatrolemaschere.it/",
+   "_nota": "prezzo; indirizzo sul sito",
+   "ancora": "Odissea",
+   "luogo_detto": "al Teatro Le Maschere"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 alle 19, domenica 17 alle 17",
+   "titolo": "METADIETRO",
+   "luogo": "Teatro Vascello",
+   "indirizzo": "via Giacinto Carini 78",
+   "frase": "Rezza e Mastrella: ultimo weekend",
+   "bollo": [
+    "25 €",
+    "STUDENTI",
+    "16 €"
+   ],
+   "voce": "E al Teatro Vascello, ultimo weekend di Metadietro, di Rezza e Mastrella. Sabato alle {19|sette}, domenica alle {17|cinque}.",
+   "_fonte": "https://www.romatoday.it/eventi/metadietro-flavia-mastrella-antonio-rezza-teatro-vascello-5-17-gennaio-2027.html",
+   "_nota": "",
+   "ancora": "Metadietro",
+   "luogo_detto": "al Teatro Vascello",
+   "prezzo": "25 €, over 65 20 €, studenti 16 €"
+  }
+ ],
+ "fonti": "teatroverde.it, teatrolemaschere.it, RomaToday"
+}

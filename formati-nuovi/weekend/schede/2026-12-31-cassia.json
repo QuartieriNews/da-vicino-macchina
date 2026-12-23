@@ -1,0 +1,66 @@
+{
+ "nome": "wk-12-31-cassia",
+ "id": "weekend-cassia-2026-12-31",
+ "quartiere": "cassia",
+ "esce": "2026-12-31",
+ "apertura": "ci-sto",
+ "voce": "wk-cassia-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "festa",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 12-16",
+   "ore": "12 – 16",
+   "titolo": "IL CAPODANNO È UN ACCOLLO",
+   "luogo": "Ponte Milvio",
+   "indirizzo": "",
+   "frase": "canzoni, poesia e romanesco, sul ponte",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, da {12|mezzogiorno} alle {16|quattro}, a Ponte Milvio: Il Capodanno è un accollo. Canzoni, poesia e romanesco. Il titolo l'avete scritto voi?",
+   "_fonte": "https://culture.roma.it/evento-capodarte/il-capodanno-e-un-accollo/",
+   "_nota": "",
+   "ancora": "Il Capodanno",
+   "luogo_detto": "a Ponte Milvio",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "natura",
+   "quando": "SAB 2 GEN",
+   "quando_didascalia": "sabato 2 gennaio, 10-15",
+   "ore": "10 – 15",
+   "titolo": "VEIO, L'ALTRA ROMA",
+   "luogo": "Isola Farnese",
+   "indirizzo": "",
+   "frase": "cascata, mulino e città etrusca",
+   "bollo": [
+    "17 €"
+   ],
+   "voce": "Sabato, dalle {10|dieci} alle {15|tre}, a Isola Farnese: un trekking a Veio. Una cascata, un vecchio mulino e la città etrusca. Senza alzarsi all'alba.",
+   "_fonte": "https://www.facebook.com/events/1647344920010439/",
+   "_nota": "posti e prenotazione",
+   "ancora": "trekking",
+   "luogo_detto": "a Isola Farnese",
+   "prezzo": "17 € con assicurazione"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "sabato 2 alle 20, domenica 3 alle 18",
+   "titolo": "TOMBOLÀ",
+   "luogo": "Auditorium",
+   "indirizzo": "viale Pietro de Coubertin 30",
+   "frase": "sabato alle 20, domenica alle 18",
+   "voce": "Sabato alle {20|otto} e domenica alle {18|sei}, all'Auditorium: Tombolà. Una tombola con i giocolieri e gli acrobati. Così l'ambo lo fate volando.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/tombol%C3%A0-3",
+   "_nota": "prezzo (la rassegna Ops! va da 12 a 23 €) e replica di domenica 3 alle 18",
+   "ancora": "Tombolà",
+   "luogo_detto": "all'Auditorium"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori, Turismo Roma"
+}

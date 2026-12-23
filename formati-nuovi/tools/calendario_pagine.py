@@ -32,6 +32,8 @@ assert json.dumps(U, ensure_ascii=False, indent=1) + fin == raw, "formato divers
 PAG = json.load(open("pagine.json", encoding="utf8"))["pagine"]
 PROG = json.load(open("programmazioni.json", encoding="utf8"))
 oggi = dt.date.today()
+import csv
+DATATI = {r["id"] for r in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "piano", "datati.csv"), encoding="utf8"))}  # Il weekend e Tutti al campo: hanno il loro giorno, li mette datati.py
 Q = sys.argv[1:] or [q for q, p in PAG.items() if p.get("nuova")]
 nuove = 0
 for q in Q:
@@ -52,14 +54,14 @@ for q in Q:
             c["_video"] = f[:-5] + ".mp4"
             C.append(c)
     gia = {r["id"] for r in U if r["account"] == q}
-    pronti = sorted([c for c in C if c.get("esito") == "si" and c["_video"] in T and c["id"] not in gia], key=lambda c: c.get("quando", ""))
+    pronti = sorted([c for c in C if c.get("esito") == "si" and c["_video"] in T and c["id"] not in gia and c["id"] not in DATATI], key=lambda c: c.get("quando", ""))
     righe = []
     # prima i reel già programmati a mano (con la loro data)
     for c in list(pronti):
         k = next((k for k in PROG if k.startswith(c["id"] + "|") and k.endswith("|" + q) and PROG[k].get("stato") == "programmato"), None)
         if k:
             righe.append((k.split("|")[1], c)); pronti.remove(c)
-    date = sorted([r["data"] for r in U if r["account"] == q] + [d for d, _ in righe])
+    date = sorted([r["data"] for r in U if r["account"] == q and r["id"] not in DATATI] + [d for d, _ in righe])
     giorno = max(dt.date.fromisoformat(date[-1]) + dt.timedelta(1) if date else dt.date.fromisoformat(p.get("dal", oggi.isoformat())),
                  dt.date.fromisoformat(p.get("dal", oggi.isoformat())), oggi + dt.timedelta(1))
     prima = next((RUBRICHE.get(c["rubrica"], c["rubrica"]) for d, c in sorted(righe, key=lambda x: x[0])[-1:]), None)

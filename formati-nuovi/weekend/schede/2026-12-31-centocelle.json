@@ -1,0 +1,71 @@
+{
+ "nome": "wk-12-31-centocelle",
+ "id": "weekend-centocelle-2026-12-31",
+ "quartiere": "centocelle",
+ "esce": "2026-12-31",
+ "apertura": "basta-che",
+ "voce": "wk-centocelle-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "bambini",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 10-18:30",
+   "ore": "10 – 18:30",
+   "titolo": "LA PIAZZA DEI SORRISI",
+   "luogo": "piazza Malatesta",
+   "indirizzo": "",
+   "frase": "musica, giochi e il Muro dei desideri",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, dalle {10|dieci} alle {18:30|sei e mezza}, a piazza Malatesta: La piazza dei sorrisi. Musica, laboratori, e un Muro dei desideri per i bambini.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/la-piazza-dei-sorrisi/",
+   "_nota": "",
+   "ancora": "La piazza dei sorrisi",
+   "luogo_detto": "piazza Malatesta",
+   "prezzo": "Gratis"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 19:00",
+   "ore": "19:00",
+   "titolo": "BOOM",
+   "luogo": "Teatro del Quarticciolo",
+   "indirizzo": "via Ostuni 8",
+   "frase": "un veglione tutto sbagliato",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sempre venerdì, alle {19|sette}, al Teatro del Quarticciolo: Boom. Un veglione al contrario, tutto sbagliato apposta.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/boom_istruzioni-per-farsi-brillare-2/",
+   "_nota": "",
+   "ancora": "Boom",
+   "luogo_detto": "al Teatro",
+   "risposta": "Gratis pure questo.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 2 GEN",
+   "quando_didascalia": "sabato 2 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "NOTTE ROCK ANNI 90",
+   "luogo": "Traffic",
+   "indirizzo": "via Prenestina 738",
+   "frase": "tributi a Nirvana, Red Hot e Rage",
+   "bollo": [
+    "10 €"
+   ],
+   "voce": "Sabato, alle {21|nove}, al Traffic di via Prenestina: notte rock anni {90|novanta}. Tre gruppi che rifanno Nirvana, Red Hot e Rage Against the Machine.",
+   "_fonte": "https://www.facebook.com/events/1672294707705148/",
+   "_nota": "",
+   "ancora": "notte rock",
+   "luogo_detto": "al Traffic",
+   "prezzo": "10 €"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori"
+}

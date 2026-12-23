@@ -1,0 +1,62 @@
+{
+ "nome": "wk-01-14-pietralata",
+ "id": "weekend-pietralata-2027-01-14",
+ "quartiere": "pietralata",
+ "esce": "2027-01-14",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-pietralata-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 20:00",
+   "ore": "20:00",
+   "titolo": "SAN LORENZO BLUES FESTIVAL",
+   "luogo": "Palazzo San Lorenzo",
+   "indirizzo": "piazza dei Sanniti 9a",
+   "frase": "quattro gruppi in una sera",
+   "bollo": [
+    "GRATIS",
+    "FINO",
+    "ALLE 21"
+   ],
+   "voce": "Sabato, alle {20|otto}, a piazza dei Sanniti: San Lorenzo Blues Festival, tredicesima edizione. Quattro gruppi in una sera.",
+   "_fonte": "https://www.facebook.com/events/1841791567145893/",
+   "_nota": "",
+   "ancora": "San Lorenzo Blues",
+   "luogo_detto": "a piazza dei Sanniti",
+   "risposta": "Gratis, se arrivate prima delle nove.",
+   "prezzo": "Gratis fino alle 21, poi 5 €",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 alle 22:30, Chinese American Bear; domenica 17 alle 21, Alessandro Cognigni",
+   "titolo": "MONK",
+   "luogo": "via Giuseppe Mirri 35",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "Al Monk. Sabato, {22:30|dieci e mezza}, {Chinese American Bear|ciainìs amèrican ber}: pop cinese, per la prima volta a Roma. Domenica, alle {21|nove}, Alessandro Cognigni, si ride.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/chinese-american-bear",
+   "_nota": "prezzi (monkroma.it)",
+   "ancora": "Al Monk",
+   "righe": [
+    [
+     "SAB 22:30",
+     "pop cinese",
+     "Chinese American Bear",
+     "Sabato"
+    ],
+    [
+     "DOM 21:00",
+     "si ride con",
+     "Alessandro Cognigni",
+     "Domenica"
+    ]
+   ]
+  }
+ ],
+ "fonti": "pagine degli organizzatori, Turismo Roma"
+}

@@ -1,0 +1,54 @@
+{
+ "nome": "wk-01-14-torre-angela",
+ "id": "weekend-torre-angela-2027-01-14",
+ "quartiere": "torre-angela",
+ "esce": "2027-01-14",
+ "apertura": "boh",
+ "voce": "wk-torre-angela-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 alle 21, Il mio amico Ayrton; domenica 17 alle 17, La figlia della fantasia",
+   "titolo": "TEATRO TOR BELLA MONACA",
+   "luogo": "via Bruno Cirino 5",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "Al Teatro Tor Bella Monaca. Sabato, alle {21|nove}, Il mio amico Ayrton: Senna, visto da un bambino di dieci anni. Domenica, alle {17|cinque}, La figlia della fantasia, dai tre anni.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/il-mio-amico-ayrton",
+   "_nota": "prezzi (teatriincomune.roma.it)",
+   "ancora": "Teatro Tor",
+   "righe": [
+    [
+     "SAB 21:00",
+     "Senna in",
+     "Il mio amico Ayrton",
+     "Sabato"
+    ],
+    [
+     "DOM 17:00",
+     "dai 3 anni",
+     "La figlia della fantasia",
+     "Domenica"
+    ]
+   ]
+  },
+  {
+   "tipo": "teatro",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 17:00",
+   "ore": "17:00",
+   "titolo": "GIRAFFE",
+   "luogo": "Teatro del Quarticciolo",
+   "indirizzo": "via Ostuni 8",
+   "frase": "la ragazza che partì per studiarle",
+   "voce": "E sempre domenica, alle {17|cinque}, al Quarticciolo: Giraffe. La storia vera di una ragazza che partì da sola per l'Africa a studiarle.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/giraffe-compagnia-teatroviola",
+   "_nota": "DI RISERVA: è anche nel reel di Centocelle. Cercare un evento in zona",
+   "ancora": "Giraffe",
+   "luogo_detto": "al Quarticciolo"
+  }
+ ],
+ "fonti": "Turismo Roma"
+}

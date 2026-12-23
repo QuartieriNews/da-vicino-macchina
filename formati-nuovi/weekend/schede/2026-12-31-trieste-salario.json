@@ -1,0 +1,67 @@
+{
+ "nome": "wk-12-31-trieste-salario",
+ "id": "weekend-trieste-salario-2026-12-31",
+ "quartiere": "trieste-salario",
+ "esce": "2026-12-31",
+ "apertura": "basta-che",
+ "voce": "wk-trieste-salario-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "libri",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 16-19",
+   "ore": "16 – 19",
+   "titolo": "TRA MUSICA E POESIA",
+   "luogo": "Biblioteca Alberto Manzi",
+   "indirizzo": "via della Lega Lombarda 83",
+   "frase": "orchestra barocca e gara di poesia",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, dalle {16|quattro} alle {19|sette}, alla Biblioteca Alberto Manzi: tra musica e poesia. Prima un'orchestra barocca, poi una gara di versi.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/tra-musica-e-poesia/",
+   "_nota": "",
+   "ancora": "tra musica",
+   "luogo_detto": "alla Biblioteca",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "sabato 2 e domenica 3 gennaio, 17:00",
+   "ore": "17:00",
+   "titolo": "LA MOSCA VERDOLINA",
+   "luogo": "Teatro Torlonia",
+   "indirizzo": "via Lazzaro Spallanzani 1a",
+   "frase": "un nonno, una lucina e mille problemi",
+   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro Torlonia: La mosca Verdolina. Un nonno che fa volare una lucina e risolve i problemi più complicati.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
+   "_nota": "prezzo (teatrodiroma.net)",
+   "ancora": "La mosca",
+   "luogo_detto": "al Teatro Torlonia"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "fino al 7 gennaio",
+   "titolo": "IL TERZO PARADISO",
+   "luogo": "piazza Mincio",
+   "indirizzo": "quartiere Coppedè",
+   "frase": "da un’idea di Pistoletto",
+   "bollo": [
+    "IN",
+    "STRADA"
+   ],
+   "voce": "E una passeggiata a piazza Mincio: tra i palazzi del Coppedè è arrivato il Terzo Paradiso, da un'idea di Michelangelo Pistoletto. Fino al {7|sette} gennaio.",
+   "_fonte": "https://www.romatoday.it/eventi/terzo-paradiso-coppede-11-dicembre-2026-7-gennaio-2027.html",
+   "_nota": "",
+   "ancora": "Terzo Paradiso",
+   "luogo_detto": "a piazza Mincio",
+   "prezzo": "In strada, gratis"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday"
+}

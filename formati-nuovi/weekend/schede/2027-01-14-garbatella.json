@@ -1,0 +1,53 @@
+{
+ "nome": "wk-01-14-garbatella",
+ "id": "weekend-garbatella-2027-01-14",
+ "quartiere": "garbatella",
+ "esce": "2027-01-14",
+ "apertura": "ci-sto",
+ "voce": "wk-garbatella-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "natura",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 9:30",
+   "ore": "9:30",
+   "titolo": "QUATTRO PARCHI A PIEDI",
+   "luogo": "si parte dalla metro Porta Furba",
+   "indirizzo": "",
+   "frase": "con le poesie di Roma e il pic nic",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Domenica, alle {9:30|nove e mezza}, si parte da Porta Furba: quattro parchi a piedi, fino all'Appia Antica, con le poesie di Roma e il pic nic. Dodici euro.",
+   "_fonte": "https://www.facebook.com/events/1599233005312687/",
+   "_nota": "percorso, tessera (13 € la prima volta) e prenotazione",
+   "ancora": "quattro parchi",
+   "luogo_detto": "Porta Furba",
+   "prezzo": "12 € più tessera"
+  },
+  {
+   "tipo": "musica",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 18:30",
+   "ore": "18:30",
+   "titolo": "UKULELE CIRCLE",
+   "luogo": "Circolo Arcobaleno",
+   "indirizzo": "via Pullino 1",
+   "frase": "si suona e si canta tutti insieme",
+   "bollo": [
+    "10 €",
+    "CON",
+    "SHOTTINO"
+   ],
+   "voce": "Alle {18:30|sei e mezza}, in via Pullino, al Circolo Arcobaleno: {Ukulele Circle|ukulèle sèrcol}. Si suona e si canta tutti insieme. Portate l'ukulele, se ce l'avete.",
+   "_fonte": "https://www.facebook.com/events/1936198704426244/",
+   "_nota": "tessera Arci",
+   "ancora": "ukulèle",
+   "luogo_detto": "in via Pullino",
+   "prezzo": "10 €",
+   "prima": "e-la-sera"
+  }
+ ],
+ "fonti": "pagine degli organizzatori"
+}

@@ -1,0 +1,41 @@
+{
+ "nome": "wk-01-14-torrino",
+ "id": "weekend-torrino-2027-01-14",
+ "quartiere": "torrino",
+ "esce": "2027-01-14",
+ "apertura": "ci-sto",
+ "voce": "wk-torrino-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "libri",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 12:00",
+   "ore": "12:00",
+   "titolo": "CHIARA FRANCINI",
+   "luogo": "via Mario Rigamonti 100",
+   "indirizzo": "",
+   "frase": "presenta «La ferita e la ferocia»",
+   "voce": "Sabato, a {12:00|mezzogiorno}, in via Rigamonti: Chiara Francini presenta il libro nuovo, La ferita e la ferocia. Prima dell'aperitivo, un po' di rabbia fa bene.",
+   "_fonte": "https://www.facebook.com/events/1009210951909139/",
+   "_nota": "nome del posto e se l’ingresso è libero",
+   "ancora": "Chiara Francini",
+   "luogo_detto": "in via Rigamonti"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "fino al 31 gennaio",
+   "titolo": "INTERFERENZE",
+   "luogo": "La Vaccheria",
+   "indirizzo": "via Giovanni L'Eltore 35",
+   "frase": "le strade con i nomi delle colonie",
+   "voce": "Sabato e domenica, alla Vaccheria: Interferenze. Foto di Isabella Balena sulle strade di Roma che portano nomi di guerre coloniali. Ci passate tutti i giorni.",
+   "_fonte": "https://www.facebook.com/events/991968263736624/",
+   "_nota": "ORARI del weekend e ingresso",
+   "ancora": "Interferenze",
+   "luogo_detto": "alla Vaccheria"
+  }
+ ],
+ "fonti": "pagine degli organizzatori"
+}

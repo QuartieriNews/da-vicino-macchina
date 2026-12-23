@@ -1,0 +1,48 @@
+{
+ "nome": "wk-01-07-torrino",
+ "id": "weekend-torrino-2027-01-07",
+ "quartiere": "torrino",
+ "esce": "2027-01-07",
+ "apertura": "basta-che",
+ "voce": "wk-torrino-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 21:30",
+   "ore": "21:30",
+   "titolo": "BOWIE 80",
+   "luogo": "Eur Music Fest",
+   "indirizzo": "via di Vigna Murata 70",
+   "frase": "la festa per David Bowie",
+   "bollo": [
+    "10 €"
+   ],
+   "voce": "Sabato, alle {21:30|nove e mezza}, in via di Vigna Murata: {Bowie 80|Boui ottanta}. David Bowie avrebbe compiuto ottant'anni, e gli fanno la festa.",
+   "_fonte": "https://www.romatoday.it/eventi/david-bowie-80-anni-tribute-eur-music-fest-9-gennaio-2027.html",
+   "_nota": "",
+   "ancora": "Boui",
+   "luogo_detto": "in via di Vigna",
+   "risposta": "Dieci euro.",
+   "prezzo": "10 €",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "bambini",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 16:00 e 18:30",
+   "ore": "16:00 e 18:30",
+   "titolo": "AQUA",
+   "luogo": "viale dell'Oceano Atlantico",
+   "indirizzo": "di fronte a Euroma2",
+   "frase": "il circo senza animali, dentro l’acqua",
+   "voce": "Sabato e domenica, alle {16|quattro} e alle {18:30|sei e mezza}, davanti a {Euroma2|Euroma due}: Aqua. Un circo senza animali, con una pista piena d'acqua.",
+   "_fonte": "https://www.romatoday.it/eventi/aqua-circo-eur-25-dicembre-2026-14-febbraio-2027.html",
+   "_nota": "prezzo",
+   "ancora": "Aqua",
+   "luogo_detto": "davanti"
+  }
+ ],
+ "fonti": "RomaToday"
+}

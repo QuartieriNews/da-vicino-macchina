@@ -1,0 +1,46 @@
+{
+ "nome": "wk-01-07-aurelio",
+ "id": "weekend-aurelio-2027-01-07",
+ "quartiere": "aurelio",
+ "esce": "2027-01-07",
+ "apertura": "boh",
+ "voce": "wk-aurelio-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "fino a domenica 10 gennaio",
+   "titolo": "ABRACADABRA",
+   "luogo": "Teatro Ghione",
+   "indirizzo": "via delle Fornaci 37",
+   "frase": "maghi dal mondo: ultimo weekend",
+   "voce": "Al Teatro Ghione, ultimo weekend di Abracadabra: maghi da tutto il mondo, nel nome di Houdini. Domenica spariscono pure loro.",
+   "_fonte": "https://www.romatoday.it/eventi/abracadabra-notte-miracoli-teatro-ghione-26-dicembre-10-gennaio-2027.html",
+   "_nota": "ORARI di sabato 9 e domenica 10, e prezzo. Se è già nel reel del 31/12, cambiare battuta",
+   "ancora": "Abracadabra",
+   "luogo_detto": "Al Teatro"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "fino a domenica 10 gennaio",
+   "titolo": "IL PRESEPE DI SAN PIETRO",
+   "luogo": "piazza San Pietro",
+   "indirizzo": "",
+   "frase": "arriva dall’Abruzzo: ultimi due giorni",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "E a piazza San Pietro, fino a domenica, il presepe: quest'anno arriva dall'Abruzzo, con le case di terra e paglia dei contadini.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/presepe-di-piazza-san-pietro",
+   "_nota": "DI RISERVA: cercare un evento nel quartiere (Biblioteca Cornelia, Auditorium Albergotti, Teatro Aurelio)",
+   "ancora": "presepe",
+   "luogo_detto": "a piazza San Pietro",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  }
+ ],
+ "fonti": "RomaToday, Turismo Roma"
+}

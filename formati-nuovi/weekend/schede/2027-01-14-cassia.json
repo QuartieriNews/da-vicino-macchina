@@ -1,0 +1,61 @@
+{
+ "nome": "wk-01-14-cassia",
+ "id": "weekend-cassia-2027-01-14",
+ "quartiere": "cassia",
+ "esce": "2027-01-14",
+ "apertura": "boh",
+ "voce": "wk-cassia-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 alle 20, Eugenio Bennato; domenica 17 alle 11, Galileo Galilei",
+   "titolo": "AUDITORIUM",
+   "luogo": "viale Pietro de Coubertin 30",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "All'Auditorium. Sabato, alle {20|otto}, Eugenio Bennato e la taranta. Domenica, alle {11|undici}, Lezioni di storia: Galileo e il libro che gli costò il processo.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/eugenio-bennato-4",
+   "_nota": "prezzo di Bennato; la lezione è a 14 €, studenti 5 €",
+   "ancora": "Auditorium",
+   "righe": [
+    [
+     "SAB 20:00",
+     "la taranta di",
+     "Eugenio Bennato",
+     "Sabato"
+    ],
+    [
+     "DOM 11:00",
+     "lezione su",
+     "Galileo Galilei",
+     "Domenica"
+    ]
+   ],
+   "prezzo": "Lezione 14 €, studenti 5 €"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 11-19",
+   "ore": "11 – 19",
+   "titolo": "IL MONDO DELLA MUSA",
+   "luogo": "Museo Crocetti",
+   "indirizzo": "via Cassia 492",
+   "frase": "ventuno sculture arrivate dal Giappone",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sabato, dalle {11|undici} alle {19|sette}, al Museo Crocetti, sulla Cassia: il mondo della Musa. Ventuno sculture del giapponese Sunao Ikegawa.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/sunao-ikegawa-%E2%80%93-il-mondo-della-musa",
+   "_nota": "numero civico del museo; la domenica è chiuso",
+   "ancora": "il mondo",
+   "luogo_detto": "al Museo Crocetti",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "intermezzo": "quanto-costa"
+  }
+ ],
+ "fonti": "Turismo Roma"
+}

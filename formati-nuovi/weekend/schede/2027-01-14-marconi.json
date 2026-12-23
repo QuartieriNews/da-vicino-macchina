@@ -1,0 +1,61 @@
+{
+ "nome": "wk-01-14-marconi",
+ "id": "weekend-marconi-2027-01-14",
+ "quartiere": "marconi",
+ "esce": "2027-01-14",
+ "apertura": "ci-sto",
+ "voce": "wk-marconi-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 alle 15 Una famiglia da incubo; alle 21 (e domenica 17 alle 17:30) L’ora solare",
+   "titolo": "TEATRO MARCONI",
+   "luogo": "viale Marconi 698e",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "Al Teatro Marconi. Sabato alle {15|tre}, Una famiglia da incubo, per i ragazzi. E alle {21|nove}, L'ora solare, una commedia: tre amici, un colpo, e l'ora che cambia. Si replica domenica.",
+   "_fonte": "https://www.teatromarconi.it/spettacoli/1108/stagione/LORA-SOLARE",
+   "_nota": "prezzo dello spettacolo delle 15; domenica L’ora solare è alle 17:30",
+   "ancora": "Teatro Marconi",
+   "righe": [
+    [
+     "SAB 15:00",
+     "per famiglie",
+     "Una famiglia da incubo",
+     "Sabato"
+    ],
+    [
+     "SAB 21:00",
+     "e domenica 17:30",
+     "L'ora solare",
+     "L'ora"
+    ]
+   ],
+   "prezzo": "L'ora solare 22 €, ridotto 17 €"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "BUON VECCHIO CHARLIE",
+   "luogo": "Boogie Club",
+   "indirizzo": "via Gaetano Astolfi 63",
+   "frase": "la band dei primi anni di Baglioni",
+   "bollo": [
+    "7 €"
+   ],
+   "voce": "Sempre sabato, alle {21|nove}, al Boogie Club: Buon vecchio Charlie. Nasce nel {1971|settantuno}, come band di Baglioni. E suona ancora.",
+   "_fonte": "https://www.facebook.com/events/1719843796331566/",
+   "_nota": "se serve la tessera",
+   "ancora": "Buon vecchio",
+   "luogo_detto": "al Boogie",
+   "risposta": "Sette euro.",
+   "prezzo": "7 €",
+   "intermezzo": "quanto-costa"
+  }
+ ],
+ "fonti": "teatromarconi.it, pagine degli organizzatori"
+}

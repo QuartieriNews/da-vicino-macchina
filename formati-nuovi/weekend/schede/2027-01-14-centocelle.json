@@ -1,0 +1,57 @@
+{
+ "nome": "wk-01-14-centocelle",
+ "id": "weekend-centocelle-2027-01-14",
+ "quartiere": "centocelle",
+ "esce": "2027-01-14",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-centocelle-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "mercatino",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 11:00",
+   "ore": "11:00",
+   "titolo": "IL BARATTO",
+   "luogo": "Casale",
+   "indirizzo": "viale della Primavera 319b",
+   "frase": "si scambia e non si paga",
+   "voce": "Sabato, dalle {11|undici}, in viale della Primavera: il baratto. Ogni terzo sabato del mese si scambia quello che a casa non serve più. Le persone no.",
+   "_fonte": "https://www.facebook.com/events/2476719619734781/",
+   "_nota": "nome del casale e orario di fine",
+   "ancora": "il baratto",
+   "luogo_detto": "in viale della Primavera"
+  },
+  {
+   "tipo": "libri",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, dalle 17:30",
+   "ore": "DALLE 17:30",
+   "titolo": "LA FILOSOFIA DELLA CAPRA",
+   "luogo": "CIP",
+   "indirizzo": "via delle Ciliegie 42",
+   "frase": "un libro suonato coi cucchiai",
+   "voce": "Sempre sabato, dalle {17:30|cinque e mezza}, in via delle Ciliegie: La filosofia della capra. Un libro suonato coi cucchiai. Prima c'è il laboratorio, dopo si mangia.",
+   "_fonte": "https://www.facebook.com/events/1713926763849432/",
+   "_nota": "prenotazione obbligatoria e prezzo dell’apericena",
+   "ancora": "La filosofia",
+   "luogo_detto": "in via delle Ciliegie"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 17:00",
+   "ore": "17:00",
+   "titolo": "GIRAFFE",
+   "luogo": "Teatro del Quarticciolo",
+   "indirizzo": "via Ostuni 8",
+   "frase": "la ragazza che partì per studiarle",
+   "voce": "Domenica, alle {17|cinque}, al Teatro del Quarticciolo: Giraffe. La storia vera di una ragazza che partì da sola per l'Africa a studiarle. Dagli otto anni.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/giraffe-compagnia-teatroviola",
+   "_nota": "prezzo",
+   "ancora": "Giraffe",
+   "luogo_detto": "al Teatro"
+  }
+ ],
+ "fonti": "pagine degli organizzatori, Turismo Roma"
+}

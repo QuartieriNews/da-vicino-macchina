@@ -1,0 +1,60 @@
+{
+ "nome": "wk-01-07-torre-angela",
+ "id": "weekend-torre-angela-2027-01-07",
+ "quartiere": "torre-angela",
+ "esce": "2027-01-07",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-torre-angela-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 alle 21, Elettra; domenica 10 alle 17, Un Natale a testa in giù",
+   "titolo": "TEATRO TOR BELLA MONACA",
+   "luogo": "via Bruno Cirino 5",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "Al Teatro Tor Bella Monaca. Sabato, alle {21|nove}, Elettra, una figlia che aspetta da sette anni. Domenica, alle {17|cinque}, Un Natale a testa in giù: due elfi, e troppi pacchi.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/un-natale-testa-giu",
+   "_nota": "prezzi (teatriincomune.roma.it)",
+   "ancora": "Teatro Tor",
+   "righe": [
+    [
+     "SAB 21:00",
+     "il dramma",
+     "Elettra",
+     "Sabato"
+    ],
+    [
+     "DOM 17:00",
+     "per bambini",
+     "Un Natale a testa in giù",
+     "Domenica"
+    ]
+   ]
+  },
+  {
+   "tipo": "mostra",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 10-19",
+   "ore": "10 – 19",
+   "titolo": "CAPITAL CARDS",
+   "luogo": "Fusolab",
+   "indirizzo": "viale della Bella Villa 94",
+   "frase": "figurine e carte da scambiare",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Domenica, dalle {10|dieci} alle {19|sette}, al Fusolab: {Capital Cards|càpital cards}. Carte e figurine da scambiare. Portate i doppioni.",
+   "_fonte": "https://www.romatoday.it/eventi/capital-cards-roma-10-gennaio-2027.html",
+   "_nota": "",
+   "ancora": "càpital",
+   "luogo_detto": "al Fusolab",
+   "risposta": "Niente. Pure il parcheggio.",
+   "prezzo": "Ingresso e parcheggio gratis",
+   "intermezzo": "quanto-costa"
+  }
+ ],
+ "fonti": "Turismo Roma, RomaToday"
+}

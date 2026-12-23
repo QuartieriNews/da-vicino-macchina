@@ -1,0 +1,51 @@
+{
+ "nome": "wk-01-14-montesacro",
+ "id": "weekend-montesacro-2027-01-14",
+ "quartiere": "montesacro",
+ "esce": "2027-01-14",
+ "apertura": "boh",
+ "voce": "wk-montesacro-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 alle 21, domenica 17 alle 17:30",
+   "titolo": "IL ROMPIBALLE",
+   "luogo": "Teatro degli Audaci",
+   "indirizzo": "via Giuseppe De Santis 29",
+   "frase": "sabato alle 21, domenica alle 17:30",
+   "bollo": [
+    "DA 18 €"
+   ],
+   "voce": "Al Teatro degli Audaci: Il rompiballe. Sabato alle {21|nove}, domenica alle {17:30|cinque e mezza}. Ne avete uno pure nella chat, lo sapete.",
+   "_fonte": "https://www.teatrodegliaudaci.it/2026/08/08/il-rompiballe/",
+   "_nota": "",
+   "ancora": "Il rompiballe",
+   "luogo_detto": "Al Teatro",
+   "prezzo": "Intero 22-24 €, ridotto 18 €"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "THIS ETERNAL DECAY",
+   "luogo": "Defrag",
+   "indirizzo": "via delle Isole Curzolane 75",
+   "frase": "festa per il disco nuovo, poi si balla",
+   "bollo": [
+    "10 €"
+   ],
+   "voce": "Sabato, dalle {21|nove}, al Defrag: i {This Eternal Decay|dis itèrnal dichèi} presentano il disco nuovo. Rock scuro, e dopo si balla.",
+   "_fonte": "https://www.facebook.com/events/2836881250029142/",
+   "_nota": "",
+   "ancora": "dis",
+   "luogo_detto": "al Defrag",
+   "risposta": "Dieci euro.",
+   "prezzo": "10 €",
+   "intermezzo": "quanto-costa"
+  }
+ ],
+ "fonti": "teatrodegliaudaci.it, pagine degli organizzatori"
+}

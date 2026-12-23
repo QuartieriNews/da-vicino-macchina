@@ -1,0 +1,52 @@
+{
+ "nome": "wk-12-31-pietralata",
+ "id": "weekend-pietralata-2026-12-31",
+ "quartiere": "pietralata",
+ "esce": "2026-12-31",
+ "apertura": "basta-che",
+ "voce": "wk-pietralata-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 16-20",
+   "ore": "16 – 20",
+   "titolo": "DINUOVO INSIEME",
+   "luogo": "Casale di Torraccia",
+   "indirizzo": "via Aldo Sandulli 100",
+   "frase": "band di zona e canzoni di Baglioni",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, dalle {16|quattro} alle {20|otto}, al Casale di Torraccia: {DiNuovo Insieme|Di nuovo insieme}. Le band di zona, e una che fa solo Baglioni.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/dinuovo-insieme/",
+   "_nota": "",
+   "ancora": "Di nuovo insieme",
+   "luogo_detto": "al Casale",
+   "risposta": "Niente. Finché c'è posto, è gratis.",
+   "prezzo": "Gratis fino a esaurimento posti",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "sabato 2 e domenica 3 gennaio, 10-18",
+   "ore": "10 – 18",
+   "titolo": "CALLAS E PASOLINI",
+   "luogo": "Casa Pasolini",
+   "indirizzo": "via Giovanni Tagliere 3",
+   "frase": "i costumi di Medea, a Rebibbia",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sabato e domenica, dalle {10|dieci} alle {18|sei}: Callas e Pasolini, i costumi di Medea. A Casa Pasolini, a Rebibbia. E pure qui non si paga.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/callas-e-pasolini-medea-il-mito",
+   "_nota": "",
+   "ancora": "Callas",
+   "luogo_detto": "A Casa Pasolini",
+   "prezzo": "Gratis"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma"
+}

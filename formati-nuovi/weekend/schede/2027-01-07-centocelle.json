@@ -1,0 +1,68 @@
+{
+ "nome": "wk-01-07-centocelle",
+ "id": "weekend-centocelle-2027-01-07",
+ "quartiere": "centocelle",
+ "esce": "2027-01-07",
+ "apertura": "ci-sto",
+ "voce": "wk-centocelle-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 16:30",
+   "ore": "16:30",
+   "titolo": "FIABE DELLE TERRE",
+   "luogo": "Centrale Preneste",
+   "indirizzo": "via Alberto da Giussano 58",
+   "frase": "teatro per famiglie, la domenica",
+   "bollo": [
+    "7 €",
+    "PER TUTTI"
+   ],
+   "voce": "Domenica, alle {16:30|quattro e mezza}, a Centrale Preneste: Fiabe delle terre. Teatro per famiglie.",
+   "_fonte": "https://centraleprenesteteatro.it/famiglie-a-teatro/",
+   "_nota": "",
+   "ancora": "Fiabe",
+   "luogo_detto": "a Centrale",
+   "risposta": "Sette euro, uguale per tutti.",
+   "prezzo": "7 € per tutti",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 alle 19:30, domenica 10 alle 17",
+   "titolo": "GLI SPOSI",
+   "luogo": "Teatro del Quarticciolo",
+   "indirizzo": "via Ostuni 8",
+   "frase": "sabato alle 19:30, domenica alle 17",
+   "voce": "Al Teatro del Quarticciolo: Gli sposi. Sabato, {19:30|sette e mezza}, e domenica alle {17|cinque}. Sono Nicolae ed Elena {Ceausescu|Ciausèscu}, e non è una commedia romantica.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/gli-sposi-frosini-timpano",
+   "_nota": "prezzo",
+   "ancora": "Gli sposi",
+   "luogo_detto": "Al Teatro"
+  },
+  {
+   "tipo": "musica",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 19:00",
+   "ore": "19:00",
+   "titolo": "ROARING TWENTIES",
+   "luogo": "La Locanda del Fornaio",
+   "indirizzo": "via Collatina Vecchia 65",
+   "frase": "swing, tip tap e orchestra anni Venti",
+   "bollo": [
+    "DA 13 €",
+    "CON DRINK"
+   ],
+   "voce": "E domenica, dalle {19|sette}, alla Locanda del Fornaio: {Roaring Twenties|roring tuèntis}, serata anni Venti. C'è pure la lezione di tip tap, gratis.",
+   "_fonte": "https://www.facebook.com/events/27328243620206034/",
+   "_nota": "prenotazione gradita: 371 1144891",
+   "ancora": "roring",
+   "luogo_detto": "alla Locanda",
+   "prezzo": "13 € con drink, 20 € con apericena"
+  }
+ ],
+ "fonti": "centraleprenesteteatro.it, Turismo Roma, pagine degli organizzatori"
+}

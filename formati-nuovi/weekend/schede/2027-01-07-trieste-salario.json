@@ -1,0 +1,67 @@
+{
+ "nome": "wk-01-07-trieste-salario",
+ "id": "weekend-trieste-salario-2027-01-07",
+ "quartiere": "trieste-salario",
+ "esce": "2027-01-07",
+ "apertura": "ci-sto",
+ "voce": "wk-trieste-salario-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 11:15 e 15:00",
+   "ore": "11:15 e 15:00",
+   "titolo": "LA FABBRICA DI CIOCCOLATO",
+   "luogo": "Teatro Tirso de Molina",
+   "indirizzo": "via Tirso 89",
+   "frase": "una tavoletta ai primi 20 bambini",
+   "bollo": [
+    "18,50 €"
+   ],
+   "voce": "Domenica, alle {11:15|undici e un quarto} e alle {15|tre}, al Teatro Tirso de Molina: La fabbrica di cioccolato. Ai primi venti bambini danno una tavoletta.",
+   "_fonte": "https://www.teatrotirsodemolina.it/la-fabbrica-di-cioccolato",
+   "_nota": "",
+   "ancora": "La fabbrica",
+   "luogo_detto": "al Teatro",
+   "prezzo": "18,50 €"
+  },
+  {
+   "tipo": "sport",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 20:00",
+   "ore": "20:00",
+   "titolo": "VIRTUS ROMA – ROSETO",
+   "luogo": "PalaTiziano",
+   "indirizzo": "piazza Apollodoro 10",
+   "frase": "basket di Serie B, al Flaminio",
+   "voce": "Sabato, alle {20|otto}, al PalaTiziano: basket. Virtus Roma contro Roseto. Il divano può aspettare.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/virtus-roma-gvm-liofilchem-roseto",
+   "_nota": "orario soggetto a variazioni; prezzo (virtusroma1960.it)",
+   "ancora": "Virtus",
+   "luogo_detto": "al PalaTiziano"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 21:30",
+   "ore": "21:30",
+   "titolo": "SWING THAT BOOGIE",
+   "luogo": "Tangofficina",
+   "indirizzo": "via Cupa 5",
+   "frase": "si balla lo swing",
+   "bollo": [
+    "15 €",
+    "CON DRINK"
+   ],
+   "voce": "Alle {21:30|nove e mezza}, in via Cupa: {Swing that Boogie|suing dat bughi}. Si balla lo swing, e una consumazione è compresa.",
+   "_fonte": "https://www.facebook.com/events/2429696381191106/",
+   "_nota": "",
+   "ancora": "suing",
+   "luogo_detto": "in via Cupa",
+   "prezzo": "15 € con consumazione",
+   "prima": "e-la-sera"
+  }
+ ],
+ "fonti": "teatrotirsodemolina.it, Turismo Roma, pagine degli organizzatori"
+}

@@ -1,0 +1,59 @@
+{
+ "nome": "wk-01-14-ostia",
+ "id": "weekend-ostia-2027-01-14",
+ "quartiere": "ostia",
+ "esce": "2027-01-14",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-ostia-270114",
+ "date": "16 e 17 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "DOM 17 GEN",
+   "quando_didascalia": "domenica 17 gennaio, 11:00",
+   "ore": "11:00",
+   "titolo": "STANOTTE AL MUSEO",
+   "luogo": "Teatro Nino Manfredi",
+   "indirizzo": "via dei Pallottini 10",
+   "frase": "le statue che si svegliano",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Domenica, alle {11|undici}, al Teatro Nino Manfredi: Stanotte al museo. Un custode di notte, e le statue che si svegliano. Musical per bambini.",
+   "_fonte": "https://www.teatroninomanfredi.it/spettacoli/786/per-bambini-e-ragazzi/STANOTTE-AL-MUSEO",
+   "_nota": "",
+   "ancora": "Stanotte",
+   "luogo_detto": "al Teatro",
+   "prezzo": "12 €"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 alle 19, Giovanni Bellucci; domenica 17 alle 17, Lido Love Meetings",
+   "titolo": "TEATRO DEL LIDO",
+   "luogo": "via delle Sirene 22",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "Al Teatro del Lido. Sabato, alle {19|sette}, Giovanni Bellucci al pianoforte. Domenica, alle {17|cinque}, apre Lido Love Meetings: una mostra sull'amore, gratis.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/giovanni-bellucci-concerto-0",
+   "_nota": "prezzo del concerto",
+   "ancora": "Teatro del Lido",
+   "righe": [
+    [
+     "SAB 19:00",
+     "al pianoforte",
+     "Giovanni Bellucci",
+     "Sabato"
+    ],
+    [
+     "DOM 17:00",
+     "mostra, gratis",
+     "Lido Love Meetings",
+     "Domenica"
+    ]
+   ],
+   "prezzo": "Mostra gratis"
+  }
+ ],
+ "fonti": "teatroninomanfredi.it, Turismo Roma"
+}

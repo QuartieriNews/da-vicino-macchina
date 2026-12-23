@@ -1,0 +1,66 @@
+{
+ "nome": "wk-01-07-montesacro",
+ "id": "weekend-montesacro-2027-01-07",
+ "quartiere": "montesacro",
+ "esce": "2027-01-07",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-montesacro-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 16:30",
+   "ore": "16:30",
+   "titolo": "GLI ARISTOGATTI",
+   "luogo": "Teatro degli Audaci",
+   "indirizzo": "via Giuseppe De Santis 29",
+   "frase": "teatro per bambini e famiglie",
+   "bollo": [
+    "10 €"
+   ],
+   "voce": "Sabato, alle {16:30|quattro e mezza}, al Teatro degli Audaci: Gli Aristogatti. Dieci euro a testa, grandi e piccoli uguali.",
+   "_fonte": "https://www.teatrodegliaudaci.it/2026/08/08/gli-aristogatti/",
+   "_nota": "",
+   "ancora": "Gli Aristogatti",
+   "luogo_detto": "al Teatro",
+   "prezzo": "10 €"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "FABIO LIONE",
+   "luogo": "Defrag",
+   "indirizzo": "via delle Isole Curzolane 75",
+   "frase": "power metal: cavalcate e ritornelli",
+   "bollo": [
+    "20 €"
+   ],
+   "voce": "Alle {21|nove}, al Defrag: Fabio Lione e i suoi amici. Power metal, cioè cavalcate veloci e ritornelli da cantare a squarciagola.",
+   "_fonte": "https://www.facebook.com/events/2249335072507495/",
+   "_nota": "",
+   "ancora": "Fabio Lione",
+   "luogo_detto": "al Defrag",
+   "prezzo": "20 €",
+   "prima": "e-la-sera"
+  },
+  {
+   "tipo": "sport",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 10-21",
+   "ore": "10 – 21",
+   "titolo": "PISTA DI PATTINAGGIO",
+   "luogo": "Porta di Roma",
+   "indirizzo": "via Alberto Lionello 201",
+   "frase": "sul ghiaccio fino a fine mese",
+   "voce": "Sabato e domenica, dalle {10|dieci} alle {21|nove di sera}, a Porta di Roma: la pista di pattinaggio. Il ghiaccio resta fino a fine mese, le scuse no.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/pista-di-pattinaggio-alla-galleria-commerciale-porta-di-roma",
+   "_nota": "prezzo",
+   "ancora": "pista",
+   "luogo_detto": "a Porta di Roma"
+  }
+ ],
+ "fonti": "teatrodegliaudaci.it, pagine degli organizzatori, Turismo Roma"
+}

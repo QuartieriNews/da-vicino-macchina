@@ -1,0 +1,71 @@
+{
+ "nome": "wk-01-07-monteverde",
+ "id": "weekend-monteverde-2027-01-07",
+ "quartiere": "monteverde",
+ "esce": "2027-01-07",
+ "apertura": "boh",
+ "voce": "wk-monteverde-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 17:00",
+   "ore": "17:00",
+   "titolo": "I VESTITI NUOVI DELL'IMPERATORE",
+   "luogo": "Teatro Verde",
+   "indirizzo": "circonvallazione Gianicolense 10",
+   "frase": "con la musica dal vivo, dai 5 anni",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro Verde: I vestiti nuovi dell'imperatore, con la musica dal vivo. Dai cinque ai centocinque anni.",
+   "_fonte": "https://www.teatroverde.it/spettacolo/i-vestiti-nuovi-dell-imperatore/",
+   "_nota": "",
+   "ancora": "I vestiti",
+   "luogo_detto": "al Teatro Verde",
+   "prezzo": "12 €"
+  },
+  {
+   "tipo": "bambini",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 11:30",
+   "ore": "11:30",
+   "titolo": "C.A.B.A.R.È.",
+   "luogo": "Teatro Villa Pamphilj",
+   "indirizzo": "via di San Pancrazio 10",
+   "frase": "giocolieri, comici e imprevisti",
+   "bollo": [
+    "ADULTI 8 €",
+    "BAMBINI 5 €"
+   ],
+   "voce": "Domenica, alle {11:30|undici e mezza}, al Teatro Villa Pamphilj: {C.A.B.A.R.È.|cabarè}. Giocolieri, comici, e un presentatore eccentrico.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/cabar%C3%A8",
+   "_nota": "",
+   "ancora": "cabarè",
+   "luogo_detto": "al Teatro",
+   "prezzo": "Adulti 8 €, bambini 5 €; prenotazioni 06 5814176"
+  },
+  {
+   "tipo": "sport",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 9:30",
+   "ore": "9:30",
+   "titolo": "SI CAMMINA IN CUFFIA",
+   "luogo": "Villa Pamphilj",
+   "indirizzo": "largo 3 Giugno 1849",
+   "frase": "un’ora a tempo di musica",
+   "bollo": [
+    "10 €",
+    "+ IVA"
+   ],
+   "voce": "Sempre domenica, alle {9:30|nove e mezza}, a Villa Pamphilj: si cammina in cuffia, a tempo di musica. Da fuori sembrate matti, da dentro no.",
+   "_fonte": "https://www.facebook.com/events/1158230569876997/",
+   "_nota": "iscrizione obbligatoria su walkzone.online, posti limitati",
+   "ancora": "si cammina",
+   "luogo_detto": "a Villa Pamphilj",
+   "prezzo": "10 € + iva, con iscrizione"
+  }
+ ],
+ "fonti": "teatroverde.it, Turismo Roma, pagine degli organizzatori"
+}

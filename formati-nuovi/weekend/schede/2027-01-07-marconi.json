@@ -1,0 +1,68 @@
+{
+ "nome": "wk-01-07-marconi",
+ "id": "weekend-marconi-2027-01-07",
+ "quartiere": "marconi",
+ "esce": "2027-01-07",
+ "apertura": "basta-che",
+ "voce": "wk-marconi-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 15:00",
+   "ore": "15:00",
+   "titolo": "LA BELLA E LA BESTIA",
+   "luogo": "Teatro Marconi",
+   "indirizzo": "viale Marconi 698e",
+   "frase": "teatro per famiglie, il sabato",
+   "voce": "Sabato, alle {15|tre}, al Teatro Marconi: La Bella e la Bestia. Per le famiglie, a due passi da casa.",
+   "_fonte": "https://www.teatromarconi.it/spettacoli/1099/per-bambini-e-ragazzi/LA-BELLA-E-LA-BESTIA",
+   "_nota": "prezzo; confermare le 15",
+   "ancora": "La Bella",
+   "luogo_detto": "al Teatro"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "MUDDY & RAY",
+   "luogo": "Boogie Club",
+   "indirizzo": "via Gaetano Astolfi 63",
+   "frase": "Muddy Waters e Ray Charles, dal vivo",
+   "bollo": [
+    "7 €"
+   ],
+   "voce": "Alle {21|nove}, al Boogie Club: {Muddy e Ray|maddi e rei}. Muddy Waters e Ray Charles, due vite in una sera di blues.",
+   "_fonte": "https://www.facebook.com/events/1965316847781073/",
+   "_nota": "se serve la tessera",
+   "ancora": "maddi",
+   "luogo_detto": "al Boogie",
+   "prezzo": "7 €",
+   "prima": "e-la-sera"
+  },
+  {
+   "tipo": "bambini",
+   "quando": "DOM 10 GEN",
+   "quando_didascalia": "domenica 10 gennaio, 17:00",
+   "ore": "17:00",
+   "titolo": "PIMPA, IL MUSICAL A POIS",
+   "luogo": "Spazio Rossellini",
+   "indirizzo": "via della Vasca Navale 58",
+   "frase": "la cagnolina di Altan compie 50 anni",
+   "bollo": [
+    "14 €",
+    "RIDOTTO",
+    "12 €"
+   ],
+   "voce": "Domenica, alle {17|cinque}, allo Spazio Rossellini: Pimpa, il musical a pois. Compie cinquant'anni, e balla ancora meglio di noi.",
+   "_fonte": "https://www.romatoday.it/eventi/pimpa-musical-pois-10-gennaio-2027.html",
+   "_nota": "",
+   "ancora": "Pimpa",
+   "luogo_detto": "allo Spazio",
+   "prezzo": "14 €, ridotto 12 €"
+  }
+ ],
+ "fonti": "teatromarconi.it, pagine degli organizzatori, RomaToday"
+}

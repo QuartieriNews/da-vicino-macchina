@@ -1,0 +1,72 @@
+{
+ "nome": "wk-01-07-garbatella",
+ "id": "weekend-garbatella-2027-01-07",
+ "quartiere": "garbatella",
+ "esce": "2027-01-07",
+ "apertura": "basta-che",
+ "voce": "wk-garbatella-270107",
+ "date": "9 e 10 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 alle 19:30, Velotti e Salvia; domenica 10 alle 18, Lorenzo Tucci",
+   "titolo": "CASA DEL JAZZ",
+   "luogo": "viale di Porta Ardeatina 55",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "Casa del Jazz. Sabato, {19:30|sette e mezza}, i due sassofoni di Luca Velotti e Piercarlo Salvia. Domenica, alle {18|sei}, il trio di Lorenzo Tucci.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/lorenzo-tucci-touch-trio",
+   "_nota": "prezzi (ticketone)",
+   "ancora": "Casa",
+   "righe": [
+    [
+     "SAB 19:30",
+     "due sassofoni",
+     "Velotti e Salvia",
+     "Sabato"
+    ],
+    [
+     "DOM 18:00",
+     "il trio di",
+     "Lorenzo Tucci",
+     "Domenica"
+    ]
+   ]
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 9 + DOM 10 GEN",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 9-19",
+   "ore": "9 – 19",
+   "titolo": "ECCE HOMO",
+   "luogo": "Centrale Montemartini",
+   "indirizzo": "via Ostiense 106",
+   "frase": "i quadri di Renzo Vespignani",
+   "voce": "Sabato e domenica, dalle {9|nove} alle {19|sette}, alla Centrale Montemartini: Ecce Homo. I quadri di Renzo Vespignani, tra le statue e i motori.",
+   "_fonte": "https://www.romatoday.it/eventi/ecce-homo-renzo-vespignani-centrale-montemartini-15-dicembre-2-maggio-2027.html",
+   "_nota": "prezzo del biglietto unico",
+   "ancora": "Ecce Homo",
+   "luogo_detto": "alla Centrale"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, ultimo giorno",
+   "titolo": "ART IS LIGHT",
+   "luogo": "Gazometro",
+   "indirizzo": "via del Commercio 9",
+   "frase": "opere di luce: ultimo giorno",
+   "bollo": [
+    "ULTIMO",
+    "GIORNO"
+   ],
+   "voce": "E sabato è l'ultimo giorno di Art is Light, al Gazometro: più di sessanta opere fatte di luce. Poi spengono.",
+   "_fonte": "https://www.romatoday.it/eventi/art-is-light-gazometro-4-dicembre-2026-9-gennaio-2027.html",
+   "_nota": "ORARI e prezzo (la fonte non li dà)",
+   "ancora": "Art",
+   "luogo_detto": "al Gazometro"
+  }
+ ],
+ "fonti": "Turismo Roma, RomaToday"
+}

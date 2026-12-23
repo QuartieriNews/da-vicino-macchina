@@ -1,0 +1,54 @@
+{
+ "nome": "wk-12-31-primavalle",
+ "id": "weekend-primavalle-2026-12-31",
+ "quartiere": "primavalle",
+ "esce": "2026-12-31",
+ "apertura": "ci-sto",
+ "voce": "wk-primavalle-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 17:30-20:30",
+   "ore": "17:30 – 20:30",
+   "titolo": "ROCK E JAZZ",
+   "luogo": "Santa Maria della Pietà",
+   "indirizzo": "sala Basaglia, padiglione 26",
+   "frase": "una band metal e una big band",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, dalle {17:30|cinque e mezza} alle {20:30|otto e mezza}, a Santa Maria della Pietà: rock e jazz nella stessa sala. Una band metal e una big band. Si balla.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/capodarte-a-santa-maria-della-pieta/",
+   "_nota": "",
+   "ancora": "rock",
+   "luogo_detto": "a Santa Maria",
+   "risposta": "Niente. Finché c'è posto, è gratis.",
+   "prezzo": "Gratis fino a esaurimento posti",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "natura",
+   "quando": "DOM 3 GEN",
+   "quando_didascalia": "domenica 3 gennaio, 10:00",
+   "ore": "10:00",
+   "titolo": "A PIEDI SU MONTE MARIO",
+   "luogo": "Riserva di Monte Mario",
+   "indirizzo": "ritrovo dopo la prenotazione",
+   "frase": "boschi, ville e tutta Roma sotto",
+   "bollo": [
+    "16 €",
+    "RAGAZZI",
+    "10 €"
+   ],
+   "voce": "Domenica, alle {10|dieci}, a piedi su Monte Mario, con la guida: boschi, ville dell'Ottocento e tutta Roma sotto. Si prenota entro sabato alle {18|sei}.",
+   "_fonte": "https://www.facebook.com/events/1121495037399897/",
+   "_nota": "posti ancora liberi; prenotazione al 375 539 2318",
+   "ancora": "a piedi",
+   "luogo_detto": "Monte Mario",
+   "prezzo": "16 €, ragazzi sotto i 14 anni 10 €"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori"
+}

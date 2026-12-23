@@ -1,0 +1,67 @@
+{
+ "nome": "wk-12-31-garbatella",
+ "id": "weekend-garbatella-2026-12-31",
+ "quartiere": "garbatella",
+ "esce": "2026-12-31",
+ "apertura": "boh",
+ "voce": "wk-garbatella-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 15:30 e 17:30",
+   "ore": "15:30 e 17:30",
+   "titolo": "WALZER ALLA MONTEMARTINI",
+   "luogo": "Centrale Montemartini",
+   "indirizzo": "via Ostiense 106",
+   "frase": "walzer e canti d'amore tra le statue",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, alle {15:30|tre e mezza} e alle {17:30|cinque e mezza}: walzer e canti d'amore alla Centrale Montemartini. Tra le statue e i motori.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/ensemble-aura-serenate-divertimenti-walzer-e-canti-damore/",
+   "_nota": "",
+   "ancora": "walzer",
+   "luogo_detto": "alla Centrale",
+   "risposta": "Niente. Finché c'è posto, è gratis.",
+   "prezzo": "Gratis fino a esaurimento posti",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 2 GEN",
+   "quando_didascalia": "sabato 2 gennaio, 19:30",
+   "ore": "19:30",
+   "titolo": "I CAROSONI",
+   "luogo": "Casa del Jazz",
+   "indirizzo": "viale di Porta Ardeatina 55",
+   "frase": "le canzoni di Renato Carosone",
+   "voce": "Sabato, alle {19:30|sette e mezza}, alla Casa del Jazz: I Carosoni. Sei musicisti che rifanno Renato Carosone. Stare fermi sarà difficile.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/i-carosoni-%E2%80%93-swing-italiano",
+   "_nota": "prezzo del biglietto",
+   "ancora": "I Carosoni",
+   "luogo_detto": "alla Casa del Jazz"
+  },
+  {
+   "tipo": "natura",
+   "quando": "DOM 3 GEN",
+   "quando_didascalia": "domenica 3 gennaio",
+   "titolo": "CECILIA METELLA",
+   "luogo": "Appia Antica",
+   "indirizzo": "via Appia Antica 161",
+   "frase": "la torre rotonda, vista da dentro",
+   "bollo": [
+    "DOMENICA",
+    "GRATIS"
+   ],
+   "voce": "Domenica, sull'Appia Antica, si entra gratis da Cecilia Metella: la torre rotonda che vedete sempre da fuori. È la prima domenica del mese.",
+   "_fonte": "https://bellezzediroma.it/musei-gratis-roma-date/#cecilia-metella",
+   "_nota": "orario di domenica 3 sul sito del Parco dell'Appia Antica",
+   "ancora": "Cecilia Metella",
+   "luogo_detto": "sull'Appia Antica",
+   "prezzo": "Gratis, prima domenica del mese"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, bellezzediroma.it"
+}

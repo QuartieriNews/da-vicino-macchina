@@ -1,0 +1,78 @@
+{
+ "nome": "wk-12-31-ostia",
+ "id": "weekend-ostia-2026-12-31",
+ "quartiere": "ostia",
+ "esce": "2026-12-31",
+ "apertura": "basta-che",
+ "voce": "wk-ostia-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "bambini",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 14-18:30",
+   "ore": "14 – 18:30",
+   "titolo": "IL PRIMO APPLAUSO DELL'ANNO",
+   "luogo": "piazza San Leonardo",
+   "indirizzo": "da Porto Maurizio, Acilia",
+   "frase": "giocolieri, clown e l'Uomo Pallone",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì si va ad Acilia, dalle {14|due} alle {18:30|sei e mezza}: Il primo applauso dell'anno. Giocolieri, marionette, trampolieri, e il numero dell'Uomo Pallone.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/il-primo-applauso-dellanno/",
+   "_nota": "controllare sulla mappa la piazza (San Leonardo da Porto Maurizio, zona Acilia)",
+   "ancora": "primo applauso",
+   "luogo_detto": "Giocolieri",
+   "prezzo": "Gratis"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 2 + DOM 3 GEN",
+   "quando_didascalia": "sabato 2 dalle 17 alle 20, Teatri Minuti; domenica 3 alle 17:30, Officina Prometeo",
+   "titolo": "TEATRO DEL LIDO",
+   "luogo": "via delle Sirene 22",
+   "indirizzo": "",
+   "frase": "",
+   "voce": "Al Teatro del Lido. Sabato, dalle {17|cinque} alle {20|otto}, i Teatri Minuti: teatrini di marionette con un minuto di musica ciascuno. Domenica, alle {17:30|cinque e mezza}, Officina Prometeo, dai cinque anni in su.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/officina-prometeo-2",
+   "_nota": "prezzo di Officina Prometeo (Teatri Minuti è gratis)",
+   "ancora": "Teatro del Lido",
+   "righe": [
+    [
+     "SAB 17-20",
+     "ingresso libero",
+     "Teatri Minuti",
+     "Sabato"
+    ],
+    [
+     "DOM 17:30",
+     "marionette, 5+",
+     "Officina Prometeo",
+     "Domenica"
+    ]
+   ],
+   "prezzo": "Teatri Minuti gratis"
+  },
+  {
+   "tipo": "mostra",
+   "quando": "DOM 3 GEN",
+   "quando_didascalia": "domenica 3 gennaio",
+   "titolo": "SCAVI DI OSTIA ANTICA",
+   "luogo": "Parco archeologico",
+   "indirizzo": "viale dei Romagnoli 717",
+   "frase": "prima domenica del mese: è gratis",
+   "bollo": [
+    "DOMENICA",
+    "GRATIS"
+   ],
+   "voce": "E domenica gli scavi di Ostia Antica: è la prima del mese, e non si paga. Mettetevi le scarpe comode.",
+   "_fonte": "https://bellezzediroma.it/musei-gratis-roma-date/",
+   "_nota": "orario di domenica 3 e indirizzo della biglietteria sul sito del Parco",
+   "ancora": "scavi",
+   "luogo_detto": "Ostia Antica",
+   "prezzo": "Gratis, prima domenica del mese"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, bellezzediroma.it"
+}

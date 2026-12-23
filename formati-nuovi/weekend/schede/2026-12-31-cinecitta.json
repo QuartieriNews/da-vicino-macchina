@@ -1,0 +1,63 @@
+{
+ "nome": "wk-12-31-cinecitta",
+ "id": "weekend-cinecitta-2026-12-31",
+ "quartiere": "cinecitta",
+ "esce": "2026-12-31",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-cinecitta-261231",
+ "date": "1, 2 e 3 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 17:00",
+   "ore": "17:00",
+   "titolo": "SI RIDE A VILLA LAZZARONI",
+   "luogo": "Villa Lazzaroni",
+   "indirizzo": "via Appia Nuova 522",
+   "frase": "vizi e virtù degli italiani",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, alle {17|cinque}, si ride a Villa Lazzaroni: un'ora e mezza sui vizi degli italiani. Secondo me parla di questa chat.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/municipio-in-scena/",
+   "_nota": "",
+   "ancora": "si ride",
+   "luogo_detto": "a Villa Lazzaroni",
+   "risposta": "Niente. Finché c'è posto, è gratis.",
+   "prezzo": "Gratis fino a esaurimento posti",
+   "intermezzo": "quanto-costa"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 2 GEN",
+   "quando_didascalia": "sabato 2 gennaio, 21:30",
+   "ore": "21:30",
+   "titolo": "GRAFFIO ITALIANO",
+   "luogo": "Kill Joy",
+   "indirizzo": "via Appia Nuova 1228",
+   "frase": "da Celentano a Nannini, si canta tutti",
+   "voce": "Sabato, alle {21:30|nove e mezza}, al Kill Joy: Graffio Italiano. Celentano, Battisti, Nannini: le sapete tutte, pure se dite di no.",
+   "_fonte": "https://www.facebook.com/events/1185823853906610/",
+   "_nota": "ingresso o consumazione",
+   "ancora": "Graffio",
+   "luogo_detto": "al Kill Joy"
+  },
+  {
+   "tipo": "teatro",
+   "quando": "DOM 3 GEN",
+   "quando_didascalia": "domenica 3 gennaio, 18:00",
+   "ore": "18:00",
+   "titolo": "UN NATALE DA FAVOLA",
+   "luogo": "Nuovo Teatro Orione",
+   "indirizzo": "via Tortona 7",
+   "frase": "orchestra e musiche dei cartoni",
+   "voce": "Domenica, alle {18|sei}, al Teatro Orione: Un Natale da favola. Orchestra, coro, e le musiche dei cartoni animati.",
+   "_fonte": "https://www.turismoroma.it/it/eventi/un-natale-da-favola",
+   "_nota": "prezzo (vivaticket)",
+   "ancora": "Un Natale",
+   "luogo_detto": "al Teatro Orione"
+  }
+ ],
+ "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori, Turismo Roma"
+}

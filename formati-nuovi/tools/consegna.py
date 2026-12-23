@@ -5,7 +5,7 @@ import csv,json,os,re,subprocess,sys,datetime
 n,q,i,df,va=sys.argv[1:6]; es=sys.argv[6] if len(sys.argv)>6 else "attesa"; assert es in("si","attesa","no") and re.fullmatch(r"nuovo-[a-z]+",va)
 R="/home/claude/da-vicino-macchina"; D=f"/home/claude/consegna-{q}"; B=f"nuovo-{q}"; L=f"/home/claude/lab"
 def g(*a,ok=True): return subprocess.run(["git","-C",D,*a],check=ok,capture_output=True,text=True)
-rr={r["id"]:r for r in csv.DictReader(open(f"{R}/formati-nuovi/piano/{q}.csv",encoding="utf8"))}; assert i in rr,f"{i} non e' nella lista di {q}"
+rr={r["id"]:r for r in csv.DictReader(open(f"{R}/formati-nuovi/piano/{q}.csv",encoding="utf8"))}; rr.update({r["id"]:r for r in csv.DictReader(open(f"{R}/formati-nuovi/piano/datati.csv",encoding="utf8")) if r["quartiere"]==q}); assert i in rr,f"{i} non e' nella lista di {q}"
 c=open(df,encoding="utf8").read().strip()
 for vietata in ("IA da fonti","con l'IA","intelligenza artificiale","realizzati dal codice"," QN "): assert vietata not in c,f"didascalia: togliere «{vietata}»"
 assert "Disegni: Quartieri News." in c and "Scrivilo nei commenti" in c,"didascalia: mancano «Disegni: Quartieri News.» o «Scrivilo nei commenti»"
