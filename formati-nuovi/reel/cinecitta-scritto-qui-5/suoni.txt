@@ -1,0 +1,56 @@
+P2 = A('ma')-.5
+PR = A('produttore')-.35
+GI = A('si')-.1
+AI = A("l'aiuto")-.35
+P3 = A('intanto')-.45
+AP = A('protagonista')-.1
+DO = A('dove')-.3
+P4 = A('questa')-.45
+T5 = A('tu,')-.4
+CS = A('castel')-.35
+carta | .03 | -14
+botto | A('1939') | -12
+perche-proiettore.mp3 | 0 | -26 | 1 | 3.2
+vento | A('nel')-.05 | -13
+germoglio2 | CS; CS+.12 | -11
+tonfo | CS+.35 | -9
+carta | A('castel')-.05; A('miniatura')-.15; A('piscina')-.15; A('tevere')-.15 | -9
+tuffo-01.wav | A('piscina')-.2 | -12
+scricchio | A('gru')-.1 | -12
+tonfo | A('gru')+.15; A('carrelli')+.15; A('poltrone')+.2; A('poltrone')+.34 | -10
+blob1 | A('gru') | -11
+blob2 | A('carrelli') | -11
+blob3 | A('poltrone') | -11
+toc | A('tutto') | -5
+raggio | A('tutto') | -17 | 1 | 1.0
+nota4 | A('tutto')+.05 | -12
+carta | P2; P3 | -5 | .75
+vento | P2+.05; P3+.05 | -10
+tonfo | P2+.5; P3+.5 | -13
+carta | A('regista')-.05; A('non')-.05 | -9
+tic | [A('regista')-.1+i*.42 for i in range(7)] | -8
+toc | [PR+.1+i*.24 for i in range(6)] | -11
+carta | A('produttore')-.05; A('perde')-.05 | -9
+carta | GI | -8
+toc | A('gira')+.1 | 2
+botto | A('gira')+.1 | -4
+vento | AI | -11
+tonfo | AI+.3 | -9
+carta | A("l'aiuto")-.05; A('suo')-.05 | -9
+toc | [P3+.4+i*.3 for i in range(4)] | -13
+scricchio | AP-.05 | -5 | .8
+vento | AP+.1 | -12
+nota1 | A('non',1) | -11
+carta | A('protagonista')-.02; A('non',1)-.05; DO+.15 | -9
+contagio-01.wav | DO+.05 | -19
+nota2 | DO+.3 | -12
+vento | P4-.22 | -7
+tonfo | P4+.45 | -8
+carta | A('mistero')-.05; A('augusto')-.05; A('augusto')+.1 | -9
+vento | T5-.05 | -8
+carta | A('cinecittà',2); A('hai'); A('girare',1) | -7
+blob1 | A('cinecittà',2) | -12
+blob2 | A('hai') | -12
+botto | A('girare',1) | -11
+nota4 | Z('film')+.15 | -11
+carta | Z('film')+.12 | -8
