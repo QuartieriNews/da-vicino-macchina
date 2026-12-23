@@ -77,7 +77,7 @@ function pittore(t){var sv=t>=R2-.05&&t<DUR-.6,sp=sv?B.kli:B.omb,la=(t>C1&&t<TQ)
 function scena(t){g.fillStyle='#3a6a5a';g.fillRect(0,0,1080,1920);var z=key([[0,1],[C1-.8,1.03,'sine'],[C1+.3,1,'io'],[TQ,1.02,'sine'],[R1-.1,1.05,'sine'],[R1+.3,1,'o'],[TF-.2,1.04,'sine'],[TF+.5,1,'io'],[DUR,1]],t);T.zo(540,860,z,function(){studio(t);cornice(t);quadro(t);gatto(170,1830,1.05,t);pittore(t)});
  if(t>R1&&t<R1+2.2)for(var i=0;i<60;i++){var R=L.rng(i+4),v=t-R1,x=540+(R()-.5)*1100,y=300+R()*300+v*(300+R()*500);g.save();g.translate(x+Math.sin(v*4+i)*20,y);g.rotate(v*5+i);g.fillStyle=['#f0c95a','#d79a26','#f8e08a'][i%3];g.fillRect(-11,-11*Math.abs(Math.cos(v*6+i)),22,22*Math.abs(Math.cos(v*6+i)));g.restore()}
  conto(t);
- var su=E.i(seg(t,C1-.3,C1));if(su<1){g.save();g.translate(0,-620*su);C.strip('Un quadro di Centocelle',540,390,64,{r:-.014,bg:GI});C.lettere('CHI L’HA DIPINTO?',540,508,96,[RO,BL,'#8a3a72',VE],{max:880,t:t,balla:1});g.restore()}
+ var su=E.i(seg(t,C1-.3,C1));if(su<1){g.save();g.translate(0,-620*su);C.strip('Un quadro di Centocelle',540,390,64,{r:-.014,bg:GI});C.lettere('CHI   L’HA   DIPINTO?',540,508,96,[RO,BL,'#8a3a72',VE],{max:920,t:t,balla:1});g.restore()}
  indizio(t,1,'il posto','cinque archi di mattoni',C1,C2,84);indizio(t,2,'il pittore','figlio di un orafo',C2,C3,100);indizio(t,3,'il posto','un frate in facciata',C3,C4,98,1212);indizio(t,4,'il pittore','lavorava a Vienna',C4,TQ,100);
  C.strip('hai indovinato?',540,440,124,{a:seg(t,TQ,TQ+.22)*(1-seg(t,R1-.25,R1-.08)),r:-.012,bg:GI});
  due(t,'San Felice da Cantalice','a Centocelle, 1934-1935',R1,R2,80,78);due(t,'alla maniera di Klimt','Gustav Klimt, 1862-1918',R2,R3,96,72,{b1:'#8a3a72'});due(t,'quel frate è San Felice','dipinto da Rodolfo Villani',R3,TF-.15,84,74,{b1:VE});
