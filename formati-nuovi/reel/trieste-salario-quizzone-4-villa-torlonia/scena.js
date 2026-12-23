@@ -98,7 +98,7 @@ function mille(x,y,s,r){g.save();g.translate(x,y);g.rotate(r||0);g.scale(s,s);bo
 function regalo(x,y,s){g.save();g.translate(x,y);g.scale(s,s);box(-130,-90,260,220,'#e2574c',12,6);box(-150,-134,300,62,'#d03a34',11,6);g.fillStyle=GG;g.fillRect(-24,-134,48,264);[-1,1].forEach(function(d){sag('M0 -134 C'+(d*30)+' -220 '+(d*140)+' -230 '+(d*120)+' -170 C'+(d*108)+' -138 '+(d*40)+' -130 0 -134 Z',GG,10)});cerchio(0,-138,22,GG,8);g.restore()}
 var CA=[carta('#2f6f8a','#3a7d98',"UNA LIRA","L'ANNO",function(){lira(480,290,190)}),carta('#5a7a3a','#688a46','MILLE LIRE','AL MESE',function(){mille(360,250,.95,-.18);mille(600,240,.95,.14);mille(480,350,1.0,-.03)}),carta('#7a3a6a','#88457a','NIENTE,','È UN REGALO',function(){regalo(480,340,1.25)})];
 /* ---- dentro la carta giusta ---- */
-function dentro(t){var p1=E.io(seg(t,tP2-.35,tP2+.2)),p2=E.io(seg(t,tLa-.35,tLa+.2)),i;
+function dentro(t){T4=t;var p1=E.io(seg(t,tP2-.35,tP2+.2)),p2=E.io(seg(t,tLa-.35,tLa+.2)),i;
  if(p1<1)S_(function(){g.translate(-p1*970,0);g.beginPath();g.rect(0,0,970,740);g.clip();M.raggi(g,480,420,20,'#2f6f8a','#3a7d98');
   var ca=E.i(seg(t,tR+.35,tR+.95)),re=t>tR+.95?Math.abs(Math.sin((t-tR-.95)*7))*70*Math.exp(-(t-tR-.95)*3):0;lira(480,lerp(-200,400,ca)-re,176,t<tR+.95?(t-tR)*9:0);
   // le due mani: l'affitto simbolico
@@ -114,13 +114,15 @@ function dentro(t){var p1=E.io(seg(t,tP2-.35,tP2+.2)),p2=E.io(seg(t,tLa-.35,tLa+
   var an=Math.round(lerp(1925,1943,E.io(seg(t,tLa+.1,t43+.05)))),fi=t>t43+.05,bo=fi?1+.16*Math.exp(-(t-t43-.05)*7):1;S_(function(){g.translate(480,176);g.scale(bo,bo);g.rotate(-.015);g.fillStyle=fi?RR:'#fff6e0';g.fillRect(-250,-92,500,168);te(g,String(an),0,52,150,'Bow',fi?CC:NE,{w:400})});sca('fino a luglio',tLug-.15,480,300,70,'Fel',CC,{st:'italic ',bg:NE,w:380,r:.012})})}
 /* ---- il raddoppio: sotto il parco ---- */
 function mRad(x){M.raggi(x,480,200,20,'#24508a','#2f5f9c');te(x,'RADDOPPIO!',480,150,124,'Bow',GG,{w:700,sy:1.02});suG(x,function(){C.striscia(-60,1040,300,500,'#5a3a2c',C.ondina(230,10,1),{om:.12});C.striscia(-60,1040,296,34,'#7aa95a',C.ondina(230,10,1),{om:0});var R=L.rng(7);for(var i=0;i<60;i++){g.fillStyle=R()<.5?'rgba(255,220,170,.16)':'rgba(20,6,10,.25)';g.beginPath();g.ellipse(R()*960,350+R()*270,6+R()*16,4+R()*8,0,0,TAU);g.fill()}});x.fillStyle=GG;x.fillRect(0,622,960,130)}
-function sRad(t){palma(96,308,.30,t,0);palma(236,308,.26,t,2);palma(700,308,.26,t,1);casino(480,304,.34,{});
+function sRad(t){T4=t;palma(96,308,.30,t,0);palma(236,308,.26,t,2);palma(700,308,.26,t,1);casino(480,304,.34,{});
  // la galleria
  var a=E.o(seg(t,tSot-.1,tSco));if(a>0)S_(function(){g.beginPath();g.rect(0,320,960*a,302);g.clip();sag('M-30 392 C200 376 700 380 990 392 L990 640 L-30 640 Z','#c99a62',12);for(var r=0;r<2;r++)for(var i=0;i<6;i++){box(40+i*160,410+r*98,118,66,'#5a3322',6,10);g.fillStyle='#e9d3a6';if((i+r)%2)g.fillRect(48+i*160,418+r*98,102,50)}g.fillStyle='#a87a48';g.fillRect(0,600,960,30)});
  var b=E.o(seg(t,tSco-.4,tSco+.4));if(b>0){var gr=g.createRadialGradient(430,470,10,430,470,250);gr.addColorStop(0,'rgba(255,224,140,'+(.75+.08*Math.sin(t*15))*b+')');gr.addColorStop(1,'rgba(255,200,100,0)');g.fillStyle=gr;g.fillRect(150,330,560,292);C.attore(B.ope,lerp(-120,330,b),618,270,{passo:b<1?t*9:undefined,b1:PI*.62,b2:-.5,l:180,mano:function(G,m1,m2){G.save();G.translate(m2[0],m2[1]);linea('#2a1712',8,function(G){G.moveTo(0,0);G.lineTo(0,26)},5);box(-24,26,48,62,'#ffe58a',9,8);G.fillStyle='#2a1712';G.fillRect(-28,20,56,12);G.fillRect(-28,84,56,10);G.restore()}})}
  var k=E.back(seg(t,tDi-.08,tDi+.2));if(k>0)te(g,'?',700,560,230*k,'Bow',RR,{bordo:BO,lb:20,r:Math.sin(t*4)*.06});
  sca('1919',t19-.1,780,232,96,'Bow',CC,{bg:RR,w:190,r:.03});te(g,t<tDi-.05?'SOTTO IL PARCO, UN CIMITERO ANTICO':'DI CHI ERA?',480,t<tDi-.05?704:710,t<tDi-.05?70:92,'Alf',NE,{w:t<tDi-.05?870:520})}
 function gufetto(x,X,Y){g.save();g.translate(X,Y);g.scale(.62,.62);civetta(0,0,1,{t:.1});g.restore()}
+/* mentre si parla della famiglia Mussolini il pubblico sta fermo, con le braccia basse: non deve sembrare che festeggi */
+var T4=0,at1=C.attore;C.attore=function(S,x,y,h,o){if(B.le&&B.le.indexOf(S)>=0&&T4>tLa-.3&&T4<tRad-.05){y=1846;o={b1:PI*.63,b2:PI*.37,l:140,r:Math.sin(T4*1.7+x)*.012}}return at1(S,x,y,h,o)};
 QUIZ.quizzone({DUR:DUR,TT:[tEd-.40,tIl-.52],tQ:tQ,tO:[tO1,tO2,tO3],giusta:0,tCO:tCin+.72,tR:tR,tRad:tRad,tCTA:tRis,TN:DUR-1.2,domanda:"QUANTO D'AFFITTO?",segui:tEd+.2,uccello:civetta,
  manif:[QZ.prima('1925','#f3c26a','#f7cf82','una domanda per chi','passa dalla Nomentana'),QUIZ.mQuiz('#7a3a5a','#884668',function(){obelisco(110,760,.9);obelisco(850,760,.9);palma(260,770,.6,0,0);palma(710,770,.6,0,1)}),mDom,mRad],sopra:[null,null,sDom,sRad],
  carte:CA,retro:[null,mNo(),mNo()],dentro:dentro,terra:['#6a8a4a','#4f6f38'],
