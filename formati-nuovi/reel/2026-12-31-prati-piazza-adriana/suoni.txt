@@ -1,0 +1,74 @@
+carta 0.02 -10
+vento 0.4,0.8,1.3,1.75,2.1 -12 rate=1.2
+tonfo 0.85,1.25,1.75,2.2,2.55 -9
+scricchio 0.9,1.8 -12
+vento 2.2 -9
+blob1 3.1 -9
+germoglio3 3.2 -11
+blob3 4.5 -9
+tonfo 5.35 -9
+blob2 6.9 -8
+nota2 7.0 -12
+carta 7.75 -4 rate=.8
+vento 7.75 -8
+botto 8.0 -11
+blob4 8.65 -9
+battito 9.95,10.45,10.95 -10
+blob1 10.4 -9
+carta 11.55 -4 rate=.8
+vento 11.55 -8
+scricchio 12.2,12.7,13.3,13.9,14.5,15.1 -13
+tonfo 12.9 -7
+esperimento-sassi-01 12.85 -13 dur=1.2 fout=.4
+tonfo 14.2 -7
+esperimento-sassi-01 14.2 -14 dur=1.2 fout=.4
+blob3 14.85 -9
+tonfo 16.3 -8
+blob2 16.45 -9
+germoglio5 17.3 -10
+blob4 17.3 -9
+raggio 19.0 -11
+blob1 19.9 -8
+perche-zoccoli 21.4 -13 dur=3.6 fin=.2 fout=.4
+carta 21.1 -4 rate=.8
+vento 21.1 -8
+blob3 21.7 -9
+blob2 23.6 -9
+blob4 24.2 -9
+raggio 25.15 -9 rate=1.3
+nota4 25.2 -11
+perche-zoccoli 25.2 -14 dur=3.8 fin=.2 fout=.5
+blob1 27.7 -8
+blob3 28.85 -8
+nota1 28.9 -11
+carta 29.95 -4 rate=.8
+vento 29.95 -8 rate=.7
+tic 30.3:31.7:.1 -14 dur=.08
+botto 31.85 -10
+chi-era-tumulto-citta-medievale-01 32.1 -15 dur=3.4 fin=.3 fout=.8
+chi-era-rullo-di-tamburo-01 32.1 -14 dur=2 fin=.1 fout=.5
+strappo2 32.4 -8
+blob2 34.95 -9
+scricchio 36.6,36.75,36.9,37.1,37.3 -8
+esperimento-sassi-01 36.5 -9 dur=2 fout=.5
+strappo1 36.6 -8
+vento 38.9,39.2,39.6,40.1 -10 rate=1.2
+tonfo 39.5,39.75,40.05,40.3,40.6,40.8,41.0 -8
+chi-era-folla-in-rivolta-01 38.9 -14 dur=2.5 fin=.3 fout=.5
+blob3 39.85 -9
+carta 41.25 -4 rate=.8
+vento 41.25 -8
+esperimento-rondini-01 41.5 -18 dur=3.6 fin=.3 fout=.6
+germoglio1 41.7 -11
+germoglio4 42.0 -11
+germoglio6 42.4 -11
+blob1 42.35 -9
+blob4 43.8 -8
+blob2 44.2 -9
+carta 45.05 -4 rate=.8
+vento 45.05 -8
+vento 46.3 -9
+tonfo 46.73 -6
+vip-ding-01 46.8 -8
+blob3 48.3 -8
+blob1 48.85 -9
