@@ -1,0 +1,112 @@
+{
+ "id": "montesacro-4",
+ "pagina": "Montesacro",
+ "account": "@montesacrodavicino",
+ "testata": "QUARTIERE MONTESACRO",
+ "copertina": [
+  "CHI C’È",
+  "QUI SOTTO"
+ ],
+ "apertura": "Quartiere Montesacro! Sotto questo manifesto c'è un nome.",
+ "indizi": [
+  {
+   "posto": "D",
+   "voce": "Primo strappo: ha ventidue anni e una promessa da fare.",
+   "scritte": [
+    "22",
+    "ANNI",
+    "E UNA PROMESSA"
+   ]
+  },
+  {
+   "posto": "A",
+   "voce": "Secondo: agosto milleottocentocinque. Sale qui, sul Monte Sacro.",
+   "scritte": [
+    "MONTE",
+    "SACRO",
+    "agosto 1805"
+   ]
+  },
+  {
+   "posto": "B",
+   "voce": "Terzo: viene da Caracas.",
+   "scritte": [
+    "DA CARACAS"
+   ]
+  },
+  {
+   "posto": "E",
+   "voce": "Quarto: giura di liberare la sua terra dalla Spagna.",
+   "scritte": [
+    "GIURA DI LIBERARE",
+    "LA SUA TERRA"
+   ]
+  },
+  {
+   "posto": "C",
+   "voce": "Ultimo strappo: un Paese intero porterà il suo nome.",
+   "scritte": [
+    "UN PAESE PORTERÀ",
+    "IL SUO NOME"
+   ],
+   "icona": "bandiera",
+   "quante": 1
+  }
+ ],
+ "nome": {
+  "sopra": "SIMÓN",
+  "parola": "BOLÍVAR",
+  "voce": "Simón Bolívar!",
+  "ancora": "bolivar",
+  "vietate": [
+   "Bolívar",
+   "Bolivia",
+   "Simón"
+  ]
+ },
+ "raddoppio": {
+  "voce": "E sotto Bolívar… c'è un altro manifesto. Quel giuramento lo fa in un giorno di festa. Quale? Se lo sai, raddoppi.",
+  "ancora": "quale",
+  "titolo": "MONTE SACRO",
+  "sotto": "Roma, agosto",
+  "grande": "1805",
+  "frase": "giura in un giorno di festa:",
+  "ornamento": "stella",
+  "domanda": "in quale giorno di festa giurò?",
+  "risposta": "Ferragosto, il 15 agosto 1805."
+ },
+ "cifre": {
+  "ventidue": "22",
+  "milleottocentocinque.": "1805."
+ },
+ "glossario": "Montesacro, Monte Sacro, Caracas, Simón Bolívar",
+ "immagine": {
+  "file": "chi-era-montesacro-roma-ponte-nomentano-202109231154.jpg",
+  "ritaglio": [
+   0.12,
+   0.0,
+   1.0,
+   0.62
+  ],
+  "credito": "il ponte Nomentano, ai piedi del Monte Sacro, foto Lolli 6207 (CC BY-SA 4.0), da Wikimedia Commons"
+ },
+ "colori": {
+  "foglio": "#b9e24a",
+  "cerchio": "#5b2d8f",
+  "rosso": "#e2432b",
+  "scuro": "#33206b",
+  "chiaro": "#c6a6f2",
+  "caldo": "#ffb52e",
+  "muro": [
+   "#4a3a86",
+   "#41327a",
+   "#524192",
+   "#463780"
+  ],
+  "velo": "rgba(48,34,96,.52)",
+  "terza": "#e2432b"
+ },
+ "seme": 7,
+ "didascalia": "Il Quizzone di Montesacro: sotto questo manifesto c'è un nome. Cinque strappi, cinque indizi: parti da 100 punti e ne perdi 20 a strappo.",
+ "fonti": "Wikipedia, «Monte Sacro (Roma)» e «Simón Bolívar»; Wikipedia in spagnolo, «Juramento del Monte Sacro»"
+}

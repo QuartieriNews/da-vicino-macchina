@@ -1,0 +1,111 @@
+{
+ "id": "centocelle-1",
+ "pagina": "Centocelle",
+ "account": "@centocelledavicino",
+ "testata": "QUARTIERE CENTOCELLE",
+ "copertina": [
+  "CHI C’È",
+  "QUI SOTTO"
+ ],
+ "apertura": "Quartiere Centocelle! Sotto questo manifesto c'è un nome.",
+ "indizi": [
+  {
+   "posto": "C",
+   "voce": "Primo strappo: arriva dall'America.",
+   "scritte": [
+    "ARRIVA",
+    "DALL’AMERICA"
+   ],
+   "icona": "stella",
+   "quante": 4
+  },
+  {
+   "posto": "D",
+   "voce": "Secondo: è il quindici aprile millenovecentonove.",
+   "scritte": [
+    "15",
+    "APRILE",
+    "1909"
+   ]
+  },
+  {
+   "posto": "A",
+   "voce": "Terzo: siamo qui, al campo di Centocelle, il primo aeroporto d'Italia.",
+   "scritte": [
+    "CAMPO DI",
+    "CENTOCELLE",
+    "primo aeroporto d’Italia"
+   ]
+  },
+  {
+   "posto": "E",
+   "voce": "Quarto: sei giorni dopo, porta a bordo il re d'Italia.",
+   "scritte": [
+    "SEI GIORNI DOPO, A BORDO",
+    "IL RE D’ITALIA"
+   ]
+  },
+  {
+   "posto": "B",
+   "voce": "Ultimo strappo: con il fratello, ha fatto volare il primo aereo a motore.",
+   "scritte": [
+    "LUI E SUO FRATELLO"
+   ]
+  }
+ ],
+ "nome": {
+  "sopra": "WILBUR",
+  "parola": "WRIGHT",
+  "voce": "Wilbur Wright!",
+  "ancora": "w",
+  "vietate": [
+   "Wright",
+   "Wilbur"
+  ]
+ },
+ "raddoppio": {
+  "voce": "E sotto Wright… c'è un altro manifesto. Qui a Centocelle insegna a volare al primo pilota italiano. Chi è? Se lo sai, raddoppi.",
+  "ancora": "chi",
+  "titolo": "SCUOLA DI VOLO",
+  "sotto": "Roma, campo di Centocelle",
+  "grande": "1909",
+  "frase": "il primo pilota italiano è",
+  "ornamento": "stella",
+  "domanda": "chi fu il primo pilota italiano, allievo di Wright a Centocelle?",
+  "risposta": "Mario Calderara."
+ },
+ "cifre": {
+  "quindici": "15",
+  "millenovecentonove.": "1909."
+ },
+ "glossario": "Centocelle, Wilbur Wright",
+ "immagine": {
+  "file": "chi-era-centocelle-parco-di-centocelle-aeroporto.jpg",
+  "ritaglio": [
+   0.34,
+   0.12,
+   0.68,
+   1.0
+  ],
+  "credito": "la pista dell'ex aeroporto di Centocelle, foto Geosergio (CC BY-SA 4.0), da Wikimedia Commons"
+ },
+ "colori": {
+  "foglio": "#ff8cc6",
+  "cerchio": "#1f56c9",
+  "rosso": "#e0342b",
+  "scuro": "#16306f",
+  "chiaro": "#8ed8ef",
+  "caldo": "#ffd23a",
+  "muro": [
+   "#2a4f9a",
+   "#24468b",
+   "#2f58a8",
+   "#264a90"
+  ],
+  "velo": "rgba(18,42,92,.52)",
+  "terza": "#e0342b"
+ },
+ "seme": 9,
+ "didascalia": "Il Quizzone di Centocelle: sotto questo manifesto c'è un nome. Cinque strappi, cinque indizi: parti da 100 punti e ne perdi 20 a strappo.",
+ "fonti": "Wikipedia, «Aeroporto di Roma-Centocelle»"
+}

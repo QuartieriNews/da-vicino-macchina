@@ -1,0 +1,116 @@
+{
+ "id": "garbatella-5",
+ "pagina": "Garbatella",
+ "account": "@garbatelladavicino",
+ "testata": "QUARTIERE GARBATELLA",
+ "copertina": [
+  "CHI C’È",
+  "QUI SOTTO"
+ ],
+ "apertura": "Quartiere Garbatella! Sotto questo manifesto c'è un nome.",
+ "indizi": [
+  {
+   "posto": "D",
+   "voce": "Primo strappo: è stato eletto quarantotto giorni fa.",
+   "scritte": [
+    "48",
+    "GIORNI FA",
+    "ERA ELETTO"
+   ]
+  },
+  {
+   "posto": "A",
+   "voce": "Secondo: tre dicembre millenovecentosettantotto, arriva qui, in piazza Damiano Sauli.",
+   "scritte": [
+    "PIAZZA",
+    "SAULI",
+    "3 dicembre 1978"
+   ]
+  },
+  {
+   "posto": "C",
+   "voce": "Terzo: al quartiere lo lega un ricordo personale.",
+   "scritte": [
+    "AL QUARTIERE",
+    "LO LEGA UN RICORDO"
+   ],
+   "icona": "cuore",
+   "quante": 1
+  },
+  {
+   "posto": "E",
+   "voce": "Quarto: è la prima parrocchia di Roma che visita.",
+   "scritte": [
+    "LA PRIMA PARROCCHIA",
+    "CHE VISITA A ROMA"
+   ]
+  },
+  {
+   "posto": "B",
+   "voce": "Ultimo strappo: viene dalla Polonia.",
+   "scritte": [
+    "DALLA POLONIA"
+   ]
+  }
+ ],
+ "nome": {
+  "sopra": "GIOVANNI",
+  "parola": "PAOLO II",
+  "voce": "Giovanni Paolo Secondo!",
+  "ancora": "giovanni",
+  "vietate": [
+   "papa",
+   "Wojty",
+   "Giovanni",
+   "Paolo"
+  ]
+ },
+ "raddoppio": {
+  "voce": "E sotto il papa… c'è un altro manifesto. Millenovecentotrentatré: nasce la parrocchia. Chi è l'architetto della chiesa? Se lo sai, raddoppi.",
+  "ancora": "chi",
+  "titolo": "S. FRANCESCO SAVERIO",
+  "sotto": "Garbatella, piazza Damiano Sauli",
+  "grande": "1933",
+  "frase": "architetto della chiesa:",
+  "ornamento": "stella",
+  "domanda": "chi è l'architetto della chiesa di San Francesco Saverio?",
+  "risposta": "Alberto Calza Bini."
+ },
+ "cifre": {
+  "quarantotto": "48",
+  "tre": "3",
+  "millenovecentosettantotto,": "1978,",
+  "Millenovecentotrentatré:": "1933:",
+  "Secondo!": "II!"
+ },
+ "glossario": "Garbatella, piazza Damiano Sauli, Giovanni Paolo Secondo",
+ "immagine": {
+  "file": "quiz-garbatella-san-francesco-saverio-cupola.jpg",
+  "ritaglio": [
+   0.46,
+   0.0,
+   1.0,
+   0.84
+  ],
+  "credito": "San Francesco Saverio alla Garbatella, foto Anthony M. (CC BY 2.0), da Wikimedia Commons"
+ },
+ "colori": {
+  "foglio": "#ff8f3a",
+  "cerchio": "#1d3f8f",
+  "rosso": "#d8322f",
+  "scuro": "#14306e",
+  "chiaro": "#8fd0c0",
+  "caldo": "#ffc93a",
+  "muro": [
+   "#2f6a4d",
+   "#285c43",
+   "#357656",
+   "#2b6348"
+  ],
+  "velo": "rgba(22,62,44,.52)",
+  "terza": "#d8322f"
+ },
+ "seme": 5,
+ "didascalia": "Il Quizzone della Garbatella: sotto questo manifesto c'è un nome. Cinque strappi, cinque indizi: parti da 100 punti e ne perdi 20 a strappo.",
+ "fonti": "Wikipedia, «Chiesa di San Francesco Saverio alla Garbatella» e «Papa Giovanni Paolo II»"
+}

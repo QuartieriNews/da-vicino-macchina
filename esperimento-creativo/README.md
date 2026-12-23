@@ -5,7 +5,8 @@ entra nel pacco, nell'officina o nei modelli 2027. Vive solo sul ramo `esperimen
 
 | Cartella | Rubrica | Idea | Ripetibile? |
 |---|---|---|---|
-| `quizzone-strappo` | Il Quizzone | manifesto a strappi, 100 punti che scendono | sì, da portare a scheda dati |
+| `quizzone-strappo` | Il Quizzone | manifesto a strappi, 100 punti che scendono | sì, vedi `quizzone-strappo-modello` |
+| `quizzone-strappo-modello` | Il Quizzone | lo stesso reel, guidato da una scheda dati | sì, provato su 4 quartieri |
 | `weekend-pila-dei-boh` | Il weekend | la chat che non decide mai, con la fisica dei fumetti | sì, già guidata da `dati.json` |
 | `vip-marziano` | I VIP del quartiere | il marziano di Flaiano sopra il quartiere in 3D | sì, con un kit di scene |
 | `perche-sotto` | Perché…? | si scende tra le radici dei platani | no, pezzo speciale |

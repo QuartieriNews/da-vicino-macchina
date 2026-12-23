@@ -66,7 +66,7 @@ def lufs(p):
     e=subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",p,"-af","ebur128=peak=true","-f","null","-"],capture_output=True,text=True).stderr; e=e[e.rfind("Summary:"):]
     return float(re.search(r"I:\s+(-?[\d.]+)",e).group(1)),float(re.search(r"Peak:\s+(-?[\d.]+)",e).group(1))
 i,p=lufs(f"{D}/assets/pre.wav"); T=S.get("target",-14.5)
-subprocess.run(["ffmpeg","-v","error","-y","-i",f"{D}/assets/pre.wav","-af",f"volume={T-i}dB,alimiter=limit=0.83:level=false:attack=3:release=60","-ar","48000",f"{D}/assets/mix.wav"],check=True); os.remove(f"{D}/assets/pre.wav")
+subprocess.run(["ffmpeg","-v","error","-y","-i",f"{D}/assets/pre.wav","-af",f"volume={T-i}dB,aresample=192000,alimiter=limit=0.82:level=false:attack=3:release=60,aresample=48000","-ar","48000",f"{D}/assets/mix.wav"],check=True); os.remove(f"{D}/assets/pre.wav")
 print("mix",lufs(f"{D}/assets/mix.wav"),"durata",S["dur"])
 par.sort(key=lambda w:w[1]); open(f"{D}/assets/parole.js","w").write("window.PAROLE="+json.dumps(par,ensure_ascii=False)+";")
 for k,v in enumerate(S["voce"]): 

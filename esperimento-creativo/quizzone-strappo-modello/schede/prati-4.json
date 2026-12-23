@@ -1,0 +1,15 @@
+{"id":"prati-4","pagina":"Prati","account":"@pratidavicino","testata":"QUARTIERE PRATI","copertina":["CHI C’È","QUI SOTTO"],
+"apertura":"Quartiere Prati! Sotto questo manifesto c'è un nome.",
+"indizi":[
+{"posto":"C","voce":"Primo strappo: sono in quattro.","scritte":["SONO IN","QUATTRO"],"icona":"microfono","quante":4},
+{"posto":"A","voce":"Secondo: suonano qui, al Teatro Adriano, piazza Cavour.","scritte":["TEATRO","ADRIANO","piazza Cavour"]},
+{"posto":"D","voce":"Terzo: ventisette e ventotto giugno millenovecentosessantacinque.","scritte":["27·28","GIUGNO","1965"]},
+{"posto":"E","voce":"Quarto: è la loro unica serie di concerti in Italia.","scritte":["UNICA SERIE DI CONCERTI","IN ITALIA"]},
+{"posto":"B","voce":"Ultimo strappo: vengono da Liverpool.","scritte":["DA LIVERPOOL"]}],
+"nome":{"parola":"BEATLES","voce":"I Beatles!","ancora":"beatles"},
+"raddoppio":{"voce":"E sotto i Beatles… c'è un altro manifesto. Milleottocentonovantotto: il teatro apre, con un'opera lirica. Quale? Se la sai, raddoppi.","ancora":"quale","titolo":"TEATRO ADRIANO","sotto":"Roma, piazza Cavour","grande":"1898","frase":"il teatro apre con l’opera","ornamento":"cetra","domanda":"con quale opera lirica apre il teatro, nel 1898?","risposta":"La Gioconda di Amilcare Ponchielli."},
+"cifre":{"ventisette":"27","ventotto":"28","millenovecentosessantacinque.":"1965.","Milleottocentonovantotto:":"1898:"},
+"immagine":{"file":"quiz-ov-p4-adriano.jpg","ritaglio":[0.2598,0.4323,0.4551,0.737],"credito":"il Teatro Adriano, foto altotemi (CC BY-SA 2.0), da Flickr"},
+"colori":{"foglio":"#ffd21f"},
+"didascalia":"Il Quizzone del quartiere Prati: sotto questo manifesto c'è un nome. Cinque strappi, cinque indizi: parti da 100 punti e ne perdi 20 a strappo.",
+"fonti":"Wikipedia, «Teatro Adriano»"}
