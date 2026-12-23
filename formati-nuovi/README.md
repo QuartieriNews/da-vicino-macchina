@@ -54,3 +54,11 @@ Tra una data e l'altra servono pause vere: circa 0,7-0,8 s prima della frase con
 - `tools/crea_quizzone.sh <cartella> <QUARTIERE> <handle> <titolo>`: monta la pagina.
 - `tools/effetti_quiz.py` e `tools/effetti_falsa.py`: mettono da soli i suoni nei tempi giusti.
 - Le scritte dentro i fogli strappati vanno a y 120 o più in basso: più in alto le mangia il bordo strappato.
+
+### Da Teatrino a Sotto (Perché…?)
+Riccardo vuole la rubrica Perché…? solo in «Sotto» (23/12). Un reel già fatto a scene si converte tenendo voce, tempi e disegni:
+- `kit/viaggio.js` (`VIAGGIO.fai`): strada con il tombino → galleria → stanze → di nuovo strada; talpa, verme, reperti.
+- `tools/riprendi_voce.py` (reel con `voce.json` e voce in un solo mp3) oppure `tools/recupera_voce.py <reel> <nome> <puntata> <video finito> "<frasi>"` (ritaglia la voce dal magazzino e la confronta con il video finito): preparano la cartella del lab.
+- `tools/materiali.py <cartella>`: scarica dal magazzino musiche ed effetti che mancano.
+- la funzione `scena(t)` deve essere una fila di `if(t…){…}` seguita da `var su=`; poi `tools/converti_viaggio.py <vecchia> <nuova> '{"strada":900,"z0":0.95,"rinvia":["s"]}'` (`rinvia`: le funzioni che scrivono le strisce dentro le scene, così restano sopra la stanza) e `tools/crea_viaggio.sh`.
+- `tools/chiudi_sotto.sh <nome> <quartiere> <id> <cartella reel>`: consegna con la didascalia del pacco e salva il codice.
