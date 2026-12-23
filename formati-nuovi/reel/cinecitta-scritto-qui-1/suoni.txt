@@ -1,0 +1,43 @@
+P2=A('nel')-.42
+P3=A('intanto')-.42
+P4=A('questa')-.45
+T5=A('e',4)-.3
+NN=A('nando')-.35
+TO=A('giorno')-.3
+carta | .03 | -14
+botto | A('1937') | -13
+carta | A('1937')-.05; A('quasi')-.05 | -9
+vento | A('filomena')-.35 | -12
+tonfo | A('filomena')-.05 | -14
+raggio | A('sogna')-.3 | -18 | 1 | 1.0
+nota2 | A('sogna')+.1 | -13
+nota4 | A("l'attrice") | -11
+carta | P2; P3 | -5 | .75
+vento | P2+.05; P3+.05 | -10
+tonfo | P2+.5; P3+.5 | -13
+carta | A('solo')-.05; A('biglietto')-.05; A('ogni')-.15 | -9
+vento | A('può')+.15 | -9
+strappo2 | A('permettere')-.05 | -9
+blob1 | A('cerca')-.2; A('cerca')+.7 | -9
+blob2 | A('cerca')+.25; A('cerca')+1.15 | -9
+vento | A('stanno')-.2 | -11
+germoglio2 | A('stanno')-.1; A('stanno')+.02; A('stanno')+.14 | -12
+tonfo | A('stanno')+.2; A('stanno')+.4 | -10
+botto | A('costruendo')+.3 | -10
+scricchio | A('costruendo')-.05 | -12
+carta | A('cinecittà',1)-.05; A('cinecittà',1)+.3 | -9
+toc | TO+.1 | -7
+carta | [A("un'occasione")+i*.1 for i in range(4)] | -9
+vento | A('fare',1) | -9
+nota3 | A('fare',1)+.25 | -11
+botto | A('comparsa') | -4
+vento | P4-.22 | -7
+tonfo | P4+.45 | -8
+carta | A('ragazza')-.05; A('silvia')-.05; A('silvia')+.1 | -9
+vento | T5-.05 | -8
+carta | A('cinecittà',3); A('hai'); A('comparsa',1) | -7
+blob1 | A('cinecittà',3) | -12
+blob2 | A('hai') | -12
+botto | A('comparsa',1) | -11
+nota4 | Z('comparsa',1)+.15 | -11
+carta | Z('comparsa',1)+.12 | -8
