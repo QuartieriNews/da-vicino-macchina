@@ -105,7 +105,7 @@ return R})();
 (function(){
 var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,A=C.ancora,PI=Math.PI,TAU=PI*2,DUR=46.6,g,S=STR,W=S.W,H=S.H,T_=S.testo,Q={},NE='#141014',GI='#ffd21f',RO='#e2332b',CR='#f7ecd2',BO='#7a2230',TE='#1f7f86',VI='#5a378c',MR='#eee9dc',MS='#c9c1ae';
 var t28=A('1928,'),tPo=A('pochi'),tEd=A('ed'),tQz=A('quizzone'),tGi=A('gira'),tTe=A('tema'),tFo=A('fontane.'),tPi=A('piazza'),tQi=A('quiriti.'),tAl=A('al'),tAr=A('arriva'),tNu=A('nuova,'),tMo=A('molti'),tSc=A('scandalo.'),tPe=A('perché?'),F1=A('forse'),F2=A('forse',1),F3=A('forse',2),tCo=A('costa'),tSn=A('statue'),tRu=A('rumore?'),tCi=A('cinque'),tLe=A('statue',1)-.2,tNd=A('nude!'),tQt=A('quattro'),tVe=A('veli'),tVa=A('vasca'),tSco=A('scolpite'),tSel=A('attilio'),tOg=A('oggi',1),tCa=A('cariatidi.'),tRa=A('raddoppi?'),tTeo=A('teoria,'),tQ2=A('quiriti',1),tAb=A('abitanti'),tSa=A('sabini.'),tQu=A('quale?'),tRi=A('rispondi'),tCm=A('commenti.');
-var CO0=tCi+1.05,COd=(tLe-.1-CO0)/5;
+var CO0=PAROLE.filter(function(w){return w[0]==="secondi."})[0][2]+.62,COd=(tLe-.1-CO0)/5;
 /* ---- pezzi ---- */
 function acqua(x,x0,y0,x1,y1,t,n,w,c){for(var i=0;i<n;i++){var u=((t*1.5+i/n)%1),X=lerp(x0,x1,u),Y=y0+(y1-y0)*u*u-Math.sin(u*PI)*26;x.fillStyle=c||'#d8f2f8';x.beginPath();x.ellipse(X,Y,w*(.7+.3*Math.sin(i*3)),w*1.6,Math.atan2(y1-y0,(x1-x0)||.01)-PI/2,0,TAU);x.fill()}}
 function vasca(x,X,Y,rw,h,c1,c2){x.fillStyle=c2||MS;x.beginPath();x.moveTo(X-rw,Y);x.quadraticCurveTo(X-rw*.8,Y+h,X,Y+h);x.quadraticCurveTo(X+rw*.8,Y+h,X+rw,Y);x.fill();x.fillStyle=c1||MR;x.beginPath();x.ellipse(X,Y,rw,rw*.10+10,0,0,TAU);x.fill();x.fillStyle='#7fc4d4';x.beginPath();x.ellipse(X,Y-2,rw*.9,rw*.10,0,0,TAU);x.fill()}
