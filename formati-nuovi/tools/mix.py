@@ -39,6 +39,17 @@ for v in S["voce"]:
         s=butter(2,[250,3600],btype="band",fs=SR,output="sos"); x=0.62*x+0.30*sosfilt(s,ring,axis=0)+0.28*d
         ir=np.random.default_rng(3).normal(size=int(0.5*SR))*np.exp(-np.arange(int(0.5*SR))/SR*9); ir/=np.sqrt((ir**2).sum())
         wet=np.stack([fftconvolve(x[:,0],ir)[:len(x)+int(.4*SR)],fftconvolve(x[:,1],np.roll(ir,211))[:len(x)+int(.4*SR)]],1); y=np.zeros_like(wet); y[:len(x)]=x; x=(y+0.12*wet).astype(np.float32)
+    if v.get("fx")=="caverna":   # voce dentro una grotta di pietra: ottava sotto appena percepita, coda corta
+        n=int(1.1*SR); q=np.random.default_rng(9); wet=[]
+        for c in (0,1):
+            ir=q.normal(size=n)*np.exp(-np.arange(n)/SR*6.5); ir=sosfilt(butter(2,2600,fs=SR,output="sos"),ir); ir/=np.sqrt((ir**2).sum()); wet.append(fftconvolve(x[:,c],ir)[:len(x)+int(.7*SR)])
+        lo=sosfilt(butter(2,[70,190],btype="band",fs=SR,output="sos"),x,axis=0); y=np.zeros((len(x)+int(.7*SR),2)); y[:len(x)]=x+.55*lo; k=int(.019*SR); y[k:k+len(x)]+=.16*x; x=(y+.17*np.stack(wet,1)).astype(np.float32)
+    if v.get("fx")=="cortile":   # voce che sale da un cortile: un rimbalzo sui muri e una coda corta
+        n=int(.7*SR); q=np.random.default_rng(5); ir=q.normal(size=n)*np.exp(-np.arange(n)/SR*8); ir=sosfilt(butter(2,[300,4200],btype="band",fs=SR,output="sos"),ir); ir/=np.sqrt((ir**2).sum()); L0=len(x)+int(.5*SR)
+        y=np.zeros((L0,2)); y[:len(x)]=.86*x; k=int(.085*SR); y[k:k+len(x)]+=.18*x[:,::-1]; x=(y+.20*np.stack([fftconvolve(x[:,c],np.roll(ir,c*173))[:L0] for c in (0,1)],1)).astype(np.float32)
+    if v.get("fx")=="radiolina":   # radiocronaca da una radio a transistor: solo medie, un po' di saturazione, un filo di fruscio
+        q=np.random.default_rng(3); m=x.mean(axis=1); m=sosfilt(butter(4,[430,3300],btype="band",fs=SR,output="sos"),m); m=m/(np.abs(m).max()+1e-6); m=np.tanh(m*2.6)*.62; m=m+.55*sosfilt(butter(2,[1300,2100],btype="band",fs=SR,output="sos"),m)
+        n=q.normal(size=len(m)); n=sosfilt(butter(2,[900,5200],btype="band",fs=SR,output="sos"),n)*.010; pk=np.abs(x).max(); y=(m+n); y=y/np.abs(y).max()*pk*.92; x=np.stack([y,y],1).astype(np.float32)
     if v.get("fx")=="vocale":
         s=butter(2,[180,6500],btype="band",fs=SR,output="sos"); x=sosfilt(s,x,axis=0)
     if not v.get("muta"): add(voce,x.astype(np.float32),v["t"])

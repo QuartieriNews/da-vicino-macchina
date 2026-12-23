@@ -1,6 +1,6 @@
 """consegna.py <nome> <quartiere> <id> <didascalia.txt> <variante> [si|attesa|no] : consegna un reel finito al laboratorio.
 Mette <id>.mp4 e <id>.json nel ramo nuovo-<quartiere> (solo di questa chat) e fa il push. Per cambiare solo l'esito, rilanciarlo uguale con «si» o «no».
-variante: nuovo-teatrino, nuovo-popup, nuovo-sotto, nuovo-strappo, nuovo-boh. Esito «si» = approvato da Riccardo o formato gia' approvato."""
+variante: nuovo-teatrino, nuovo-popup, nuovo-sotto, nuovo-strappo, nuovo-boh (Il weekend), nuovo-buco (Tutti al campo), nuovo-zitti (La schedina), nuovo-bocca (Una e' falsa), nuovo-marziano (VIP). Esito «si» = approvato da Riccardo o formato gia' approvato."""
 import csv,json,os,re,subprocess,sys,datetime
 n,q,i,df,va=sys.argv[1:6]; es=sys.argv[6] if len(sys.argv)>6 else "attesa"; assert es in("si","attesa","no") and re.fullmatch(r"nuovo-[a-z]+",va)
 R="/home/claude/da-vicino-macchina"; D=f"/home/claude/consegna-{q}"; B=f"nuovo-{q}"; L=f"/home/claude/lab"

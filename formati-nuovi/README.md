@@ -27,6 +27,7 @@ Didascalie: se nel reel nuovo non c'è più nessuna foto, togliere i crediti del
 - `reel/`: una cartella per reel (`mix.json`, `scena.js`; per le nutrie `nutria.js` + `src.js`, da unire in `scena.js`).
 - `voci/`: tempi delle righe di voce.
 - `weekend/`: Il weekend, formato «La pila dei boh», guidato da una scheda (leggere `weekend/LEGGIMI.md`).
+- `calcio-campo/`: Tutti al campo, formato «Ve la buco!», guidato da una scheda (`calcio-campo/LEGGIMI.md`).
 - `meta/`: caricamento su Facebook e Instagram (solo il laboratorio).
 
 ## Audio: la voce sta davanti (richiesta di Riccardo, 23/12)

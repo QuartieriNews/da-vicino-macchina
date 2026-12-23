@@ -1,0 +1,16 @@
+{
+ "_": "Le quattro scenette di «Ve la buco!». n = Nannina (nonna, Gemini Live voce Sulafat), k = Mirko (ragazzino, Zephyr). {Q} soggetto («Centocelle»), {A} luogo («a Centocelle»). «|» va a capo nel fumetto. Le battute sono sempre sei, nello stesso ordine: urlo, rimprovero, scusa, minaccia, domanda, «Ar campo!».",
+ "quartieri": {"prati": ["PRATI", "Er quartiere Prati", "Ner quartiere Prati", "pratidavicino", "de Prati"], "ostia": ["OSTIA", "Ostia", "A Ostia", "ostiadavicino", "de Ostia"], "monteverde": ["MONTEVERDE", "Monteverde", "A Monteverde", "monteverde.davicino", "de Monteverde"], "garbatella": ["GARBATELLA", "'A Garbatella", "Aa Garbatella", "garbatelladavicino", "d'aa Garbatella"], "centocelle": ["CENTOCELLE", "Centocelle", "A Centocelle", "centocelledavicino", "de Centocelle"], "montesacro": ["MONTESACRO", "Montesacro", "A Montesacro", "montesacrodavicino", "de Montesacro"]},
+ "aperture": {
+  "stadio": ["Ahó!", "{Q}|nun è 'no stadio!", "Scusi, signo'!", "'A prossima vorta,|v'a buco!", "E 'ndo giocamo?", "Ar campo!"],
+  "sugo": ["Ahó!", "{A} er pallone|nun se magna!", "Ce 'o ridà?", "Sì. Domenica,|ner sugo!", "E 'ndo giocamo?", "Ar campo!"],
+  "riposino": ["Ahó!", "{A}, a quest'ora,|se dorme!", "Noi no, signo'!", "Mo' scenno|e v'addormo io!", "E 'ndo annamo?", "Ar campo!"],
+  "terzo-vetro": ["Ahó!", "{A} è er terzo vetro|in un mese!", "È stato er vento!", "Er vento|cor nummero dieci?", "E 'ndo annamo?", "Ar campo!"]
+ },
+ "chiusa": {"k": "E lei ce viene?", "n": ["Io? Sto 'n prima fila!", "E te, a quale vai?"], "n1": ["Io? Sto 'n prima fila!", "E te, ce vai?"]},
+ "personaggio": {
+  "n": "Tu sei Nannina, 75 anni, romana {DE} da sette generazioni. Parli SOLO romanesco vero, quello che se parla ar mercato: strascicato, bocca mezza chiusa, parole attaccate, finali mangiate, raddoppi (\"a ccasa\", \"e tte\"), \"c\" dolce che diventa \"sc\" (\"Centoscelle\", \"diesci\"), \"r\" scempia. È la lingua tua da quanno sei nata: nun stai a recità, nun stai a imità nessuno. Voce roca de chi ha fumato tutta la vita.\nSituazione: stai affacciata ar terzo piano, 'n pallone t'ha appena rotto er vetro. Sei incazzata ma te viene da ride.\nQuando te do le battute, le dici così come so' scritte, una dietro l'altra, senza aggiungere gnente prima né dopo.",
+  "k": "Tu sei Mirko, dieci anni, romano. Parli SOLO romanesco vero, come i regazzini che giocano a pallone in cortile: svelto, parole attaccate, finali mangiate. È la lingua tua: nun stai a recità, nun stai a imità nessuno. Voce de regazzino, acuta, col fiatone.\nSituazione: col pallone hai appena rotto er vetro de 'na signora anziana ar terzo piano, e je parli da sotto, dar cortile, strillanno.\nQuando te do le battute, le dici così come so' scritte, una dietro l'altra, senza aggiungere gnente prima né dopo."
+ },
+ "stile": {"n": "Di' ste battute, strillanno daa finestra. Fa' 'na pausa de un secondo tra 'na riga e l'altra. I nomi delle squadre e delle vie dilli chiari e svelti, come 'na tifosa che sa er calendario a memoria.", "k": "Di' ste battute, strillanno dar cortile. Fa' 'na pausa de un secondo tra 'na riga e l'altra."}
+}
