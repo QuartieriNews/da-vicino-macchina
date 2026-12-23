@@ -171,7 +171,7 @@ var VG=VIAGGIO.fai(Object.assign({DUR:DUR,tappe:[{T:0,su:1,z:0.95,f:function(t){
  {T:TAP[7],f:function(t){quadro(7,t)}},
  {T:TAP[8],su:1,z:0.95,f:function(t){quadro(8,t)}}]},{"strada": 900, "cols": [[0, "#c79a5c"], [0.25, "#8f6040"], [0.6, "#4f3a4a"], [1, "#23304a"]], "reperti": ["conchiglia", "lisca", "anfora", "moneta", "chiave"]}));
 function scena(t){VG(t);g=C.K.g;
- var su=0;var u=E.i(seg(t,tSia-.5,tSia-.1));if(u<1){g.save();g.translate(0,-820*u);C.strip('Ostia, la città dei pini',540,392,68,{r:-.015,bg:GI});C.lettere('PERCHÉ LI',540,520,128,[RO,'#24618f'],{max:660,t:t,balla:1});C.lettere('TAGLIANO?',540,660,150,['#24618f',RO],{max:860,t:t,balla:1});g.restore()}
+ var su=0;var u=E.i(seg(t,tSia-.5,tSia-.1));if(u<1){g.save();g.translate(0,-820*u);C.strip('Ostia, la città dei pini',540,392,68,{r:-.015,bg:GI});C.lettere('PERCHÉ LI',540,548,124,[RO,'#24618f'],{max:660,t:t,balla:1});C.lettere('TAGLIANO?',540,684,146,['#24618f',RO],{max:860,t:t,balla:1});g.restore()}
  et(t,'la città dei pini',tSia+.15,tSem-.15,{z:104,y:440,bg:GI});et(t,'resta un ceppo',tRes+.05,P2+.05,{z:108,y:440,bg:RO,c:CR});
  et(t,'sud-est di Roma',tSud-.1,tNor-.3,{z:100,y:430,bg:CR});et(t,'dal Nord America',tNor-.15,tCoc-.3,{z:100,y:430,bg:GI});
  et(t,'4 millimetri',tQua-.15,tGu-.15,{z:120,y:440,bg:RO,c:CR});et(t,'come una tartaruga',tGu+.1,tSuc-.2,{z:92,y:440,bg:CR});et(t,'succhia la linfa',tSuc-.05,P4+.05,{z:104,y:440,bg:GI});
