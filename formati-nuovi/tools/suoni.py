@@ -9,7 +9,9 @@ def hp(x,a,o=2): return sosfilt(butter(o,a,btype="high",fs=SR,output="sos"),x)
 def put(x,s,y):
     m=min(len(y),len(x)-s)
     if m>0: x[s:s+m]+=y[:m]
-def W(n,x): x=x/np.abs(x).max()*.9; sf.write(f"{O}/{n}.wav",np.stack([x,x],1) if x.ndim==1 else x,SR)
+def W(n,x):
+    # nomi come nel magazzino e in effetti.py: tonfo -> tonfo-01, blob0 -> blob-01, blob1 -> blob-02 …
+    b=n.rstrip("0123456789"); n=f"{b}-{(int(n[len(b):])+1 if n!=b else 1):02d}"; x=x/np.abs(x).max()*.9; sf.write(f"{O}/{n}.wav",np.stack([x,x],1) if x.ndim==1 else x,SR)
 def rev(x,d=1.2,k=5,mix=.35):
     n=int(d*SR); out=[]
     for s in (1,2):

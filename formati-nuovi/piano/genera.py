@@ -8,7 +8,10 @@ STOP=set("via viale piazza largo lungomare di del della delle dei da de la le il
 def eta(f):
     m=re.search(r"rev(\d+)",f); r=int(m[1]) if m else 0
     v=re.search(r"-v(\d)\.",f); return (r+100 if r else 0) + (50 if re.search(r"-p\d+\.",f) else 0) + (int(v[1])*10 if v else 5) - (60 if "galleria" in f else 0)
+# voci corrette a mano (il nome del file non bastava)
+GIUSTE={"scritto-qui-garbatella-02-ras-tafari-e-il-fiore-reciso":"scritto-qui-garbatella-02-ras-tafari-e-il-fiore-reciso-vindemiatrix.mp3","chi-era-aurelio-3":"chi-era-aurelio-pio-v-v3.mp3"}
 def voce(rub,acc,idd,tit):
+    if idd in GIUSTE: return GIUSTE[idd]
     a=n(acc).replace("-","-?")
     if "perche" in idd: c=[f for f in voci if f.startswith("perche-"+idd.replace("perche-","")) and "chiusura" not in f and "-b" not in f.split(".")[0][-3:]]
     elif idd.startswith("vip"): k=idd[4:]; c=[f for f in voci if f.startswith("vip-"+k)]

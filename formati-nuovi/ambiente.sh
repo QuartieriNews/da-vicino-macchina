@@ -9,6 +9,7 @@ cd $L/tools; [ -d node_modules/puppeteer-core ] || npm install --silent --no-aud
 mkdir -p $L/kit/font $L/kit/assets; for f in abril-fatface-latin-400-normal alfa-slab-one-latin-400-normal bowlby-one-latin-400-normal bricolage-grotesque-latin-800-normal im-fell-double-pica-latin-400-italic im-fell-double-pica-latin-400-normal instrument-serif-latin-400-italic oswald-latin-700-normal passion-one-latin-900-normal ultra-latin-400-normal; do
   cp "$(ls node_modules/@fontsource/*/files/$f.woff2 | head -1)" $L/kit/font/; done; ln -sfn ../font $L/kit/assets/font
 [ -f $L/kit/sfx/tonfo-01.wav ] || python3 $L/tools/suoni.py >/dev/null
+for x in tonfo-01 blob-01 blob-04 nota-04 strappo-04 vento-01; do [ -f $L/kit/sfx/$x.wav ] || echo "MANCA il suono $x: rilanciare python3 $L/tools/suoni.py"; done
 git -C $M sparse-checkout list >/dev/null 2>&1 && git -C $M sparse-checkout add --skip-checks musica 2>/dev/null || true
 HYPERFRAMES_NO_TELEMETRY=1 npx -y hyperframes@0.10.15 --version >/dev/null 2>&1 || echo "MANCA hyperframes"
 echo "PRONTO: kit $(ls $L/kit | wc -l), font $(ls $L/kit/font | wc -l), suoni $(ls $L/kit/sfx | wc -l), musiche $(ls $M/musica/*.mp3 2>/dev/null | wc -l)"
