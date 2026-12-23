@@ -69,3 +69,22 @@ d=t(1.6); x=np.sin(2*np.pi*np.cumsum(95*np.exp(-d*5)+36)/SR)*np.exp(-d*3.2)+.5*b
 d=t(.5); W("vibra",(sawtooth(2*np.pi*155*d)*((np.sin(2*np.pi*2*d*2)>-.2)*1.0))*.5*np.minimum(1,(0.5-d)/.05)*np.minimum(1,d/.01)); 
 d=t(.5); x=bp(R.normal(size=len(d)),300,5200)*np.exp(-((d-.2)/.09)**2); W("vento",x)
 print(sorted(os.listdir(O)))
+# --- la Bocca della Verita'
+# morso di pietra: colpo grave + schiocco di pietra + polvere
+d=t(1.3); x=1.0*np.sin(2*np.pi*np.cumsum(95*np.exp(-d*16)+36)/SR)*np.exp(-d*6.5)+.9*bp(R.normal(size=len(d)),900,3200)*np.exp(-d*55)+.55*bp(R.normal(size=len(d)),2600,8000)*np.exp(-d*90)+.35*lp(R.normal(size=len(d)),420)*np.exp(-d*10)
+for f,k,g in((412,24,.30),(655,30,.22),(1130,42,.16)): x+=g*np.sin(2*np.pi*f*d)*np.exp(-d*k)
+W("morso",rev(np.tanh(x*1.6),1.3,5,.22))
+# pietra che sfrega
+d=t(1.2); g=np.clip(np.interp(d,np.arange(0,1.3,.018),R.uniform(0,1,73)),0,1)**2; x=(lp(R.normal(size=len(d)),900)*1.2+.5*bp(R.normal(size=len(d)),900,2800))*(.25+g)*np.minimum(1,d/.05)*np.exp(-np.clip(d-.7,0,9)*5); W("sfrega",rev(x,1.0,6,.18))
+# sassolini
+x=np.zeros(int(1.6*SR))
+for i in range(46):
+    s=int((R.uniform(0,1)**1.6)*1.25*SR); q=t(.05); put(x,s,R.uniform(.2,1)*np.sin(2*np.pi*R.uniform(1400,4200)*q)*np.exp(-q*R.uniform(90,190)))
+W("sassi",rev(x,1.0,6,.25))
+# brace: gli occhi che si accendono
+d=t(1.1); x=(np.sin(2*np.pi*(58+6*np.sin(2*np.pi*5*d))*d)+.4*np.sin(2*np.pi*174*d)*(.6+.4*np.sin(2*np.pi*11*d))+.35*bp(R.normal(size=len(d)),500,2500))*np.minimum(1,d/.06)*np.exp(-d*3.2); W("brace",rev(x,1.0,5,.3))
+# rullo di tamburo
+d=t(3.0); x=np.zeros(len(d)); s=0
+while s<2.9:
+    q=t(.18); put(x,int(s*SR),(.35+.65*s/2.9)*R.uniform(.8,1)*(np.sin(2*np.pi*np.cumsum(120*np.exp(-q*22)+72)/SR)*np.exp(-q*24)+.5*bp(R.normal(size=len(q)),900,5200)*np.exp(-q*48))); s+=.062
+W("rullo",rev(x,.8,7,.15))

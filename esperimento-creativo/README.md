@@ -1,12 +1,13 @@
 # Esperimento creativo, 23 dicembre 2026
 
-Cinque reel già usciti rifatti in forma libera, solo per confronto. **Non è produzione**: niente di questa cartella
+Sei reel già usciti rifatti in forma libera, solo per confronto. **Non è produzione**: niente di questa cartella
 entra nel pacco, nell'officina o nei modelli 2027. Vive solo sul ramo `esperimento-creativo-dic26`.
 
 | Cartella | Rubrica | Idea | Ripetibile? |
 |---|---|---|---|
 | `quizzone-strappo` | Il Quizzone | manifesto a strappi, 100 punti che scendono | sì, vedi `quizzone-strappo-modello` |
 | `quizzone-strappo-modello` | Il Quizzone | lo stesso reel, guidato da una scheda dati | sì, provato su 4 quartieri |
+| `falsa-bocca` | Una è falsa | la Bocca della Verità morde chi mente | sì, da portare a scheda dati |
 | `weekend-pila-dei-boh` | Il weekend | la chat che non decide mai, con la fisica dei fumetti | sì, già guidata da `dati.json` |
 | `vip-marziano` | I VIP del quartiere | il marziano di Flaiano sopra il quartiere in 3D | sì, con un kit di scene |
 | `perche-sotto` | Perché…? | si scende tra le radici dei platani | no, pezzo speciale |

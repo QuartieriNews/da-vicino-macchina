@@ -39,6 +39,11 @@ for v in S["voce"]:
         s=butter(2,[250,3600],btype="band",fs=SR,output="sos"); x=0.62*x+0.30*sosfilt(s,ring,axis=0)+0.28*d
         ir=np.random.default_rng(3).normal(size=int(0.5*SR))*np.exp(-np.arange(int(0.5*SR))/SR*9); ir/=np.sqrt((ir**2).sum())
         wet=np.stack([fftconvolve(x[:,0],ir)[:len(x)+int(.4*SR)],fftconvolve(x[:,1],np.roll(ir,211))[:len(x)+int(.4*SR)]],1); y=np.zeros_like(wet); y[:len(x)]=x; x=(y+0.12*wet).astype(np.float32)
+    if v.get("fx")=="caverna":   # voce dentro una grotta di pietra: ottava sotto appena percepita, coda corta
+        n=int(1.1*SR); q=np.random.default_rng(9); wet=[]
+        for c in (0,1):
+            ir=q.normal(size=n)*np.exp(-np.arange(n)/SR*6.5); ir=sosfilt(butter(2,2600,fs=SR,output="sos"),ir); ir/=np.sqrt((ir**2).sum()); wet.append(fftconvolve(x[:,c],ir)[:len(x)+int(.7*SR)])
+        lo=sosfilt(butter(2,[70,190],btype="band",fs=SR,output="sos"),x,axis=0); y=np.zeros((len(x)+int(.7*SR),2)); y[:len(x)]=x+.55*lo; k=int(.019*SR); y[k:k+len(x)]+=.16*x; x=(y+.17*np.stack(wet,1)).astype(np.float32)
     if v.get("fx")=="vocale":
         s=butter(2,[180,6500],btype="band",fs=SR,output="sos"); x=sosfilt(s,x,axis=0)
     if not v.get("muta"): add(voce,x.astype(np.float32),v["t"])
