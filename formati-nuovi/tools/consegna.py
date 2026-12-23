@@ -12,7 +12,7 @@ assert "Disegni: Quartieri News." in c and "Scrivilo nei commenti" in c,"didasca
 if not os.path.isdir(D):
     url=subprocess.run(["git","-C",R,"remote","get-url","origin"],capture_output=True,text=True).stdout.strip()
     if subprocess.run(["git","-C",R,"ls-remote","--exit-code","--heads","origin",B],capture_output=True).returncode==0: subprocess.run(["git","clone","-q","--depth","1","--single-branch","--branch",B,url,D],check=True)
-    else: os.makedirs(D); g("init","-q","-b",B); g("remote","add","origin",url)
+    else: os.makedirs(D); g("init","-q","-b",B); g("remote","add","origin",url); g("config","remote.origin.fetch",f"+refs/heads/{B}:refs/remotes/origin/{B}")
     for k in("user.name","user.email"):
         v=subprocess.run(["git","-C",R,"config",k],capture_output=True,text=True).stdout.strip()
         if v: g("config",k,v)
