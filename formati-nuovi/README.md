@@ -9,7 +9,7 @@ Reel disegnati tutti dal codice con HyperFrames 0.10.15 (`HYPERFRAMES_NO_TELEMET
 4. `tools/voce.sh <file voce> <nome> [puntata]` porta qui la voce e stampa le frasi numerate; poi `righe.py`, `tempi.py`, `mix.py`, `crea_sotto.sh` (o `crea.py`, `crea_libro.sh`), `scena.js`, `scatti.mjs`, `effetti.py`, `mix.py` di nuovo, `verifica_voce.py`, `ascolta.py`, `coda.sh`.
 5. Guardare `out/<nome>-foglio.jpg`, mandare `out/<nome>.mp4` a Riccardo, poi `python3 tools/consegna.py <nome> <quartiere> <id> <didascalia.txt> <variante> attesa|si|no`: mette video e scheda nel ramo `nuovo-<quartiere>`. Il ramo `uscite` lo scrive solo il laboratorio.
 
-Modelli da aprire prima di disegnare la prima scena (cartelle in `reel/`): Teatrino `2026-12-25-garbatella-lotto-24` e `2026-12-25-prati-stemma`; Sotto `2027-01-02-montesacro-nutrie`; libro pop-up `2026-12-24-ostia-il-compagno`; Lo strappo `2026-12-24-garbatella-una-e-falsa-3`.
+Modelli da aprire prima di disegnare la prima scena (cartelle in `reel/`): Teatrino `2026-12-25-garbatella-lotto-24` e `2026-12-25-prati-stemma`; Sotto `2026-12-25-montesacro-acqua-sacra` e `2027-01-02-montesacro-nutrie`; libro pop-up `2026-12-24-ostia-il-compagno`; Lo strappo `2026-12-24-garbatella-una-e-falsa-3`.
 
 Burattini di `carta.js`: angolo 0 = braccio verso destra, 0,5 π = verso il basso, valori negativi = verso l'alto. A riposo `b1: PI*.6, b2: PI*.4`; braccia alzate `b1: -PI*.72, b2: -PI*.28`. `CARTA.ancora(w, n)` cerca parole che *cominciano* cosi': «per» trova anche «perché», «chi» anche «chiassosi».
 
