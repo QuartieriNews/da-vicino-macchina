@@ -1,0 +1,59 @@
+TB = A('è')-.3
+TC = A('un',1)-.35
+TD = A('nel',1)-.4
+TE = A('rifugiano')-.5
+TF = A('loro')-.4
+TG = A('solo')-.4
+TH = A('spartaco',1)-.35
+TV = A('moltissimi')-.35
+TI = A('quella')-.35
+TJ = A('ci',1)-.4
+K = A('schiavo')
+TR = A('tremare')-.05
+VE = A('venduto')-.3
+F = A('fugge')-.15
+AT = A('sconfiggono')-.35
+ES = A('diventano')-.15
+NV = A('nove')-.55
+CR = A('crasso')-.15
+vento | TB-.2; TC-.2; TD-.2; TE-.2; TF-.2; TG-.2; TH-.2; TV-.2; TI-.2; TJ-.2 | -8
+carta | A('un')-.05; A('roma:')-.05 | -9
+strappo1 | K-.02 | -8
+toc | K+.02; K+.1; K+.7; K+.82; K+.95 | -9
+boato-01.wav | TR | -9 | 1 | 1.5
+tonfo | TR+.05; TR+.5 | -7
+toc | TB+.4 | -7
+tonfo | TB+.35 | -11
+blob1 | A('ma') | -9
+blob2 | A('chi') | -9
+blob3 | A('era?') | -9
+carta | A('guerriero')-.05; A('tracia,')-.05 | -9
+botto | A('catturato') | -7
+vento | VE | -10
+botto | A('gladiatori')+.1 | -4
+carta | VE+.45; A('gladiatori')-.1 | -10
+botto | A('73') | -8
+carta | F+.12; A('coltelli')-.1; A('presi') | -9
+toc | [F+.1+i*.19 for i in range(24)] | -15
+vento | F; F+.85; F+1.7 | -12 | 1.3
+tonfo | TE+.2 | -10
+carta | A('vesuvio,')-.05 | -9
+toc | [TE+1.0+i*.17 for i in range(6)] | -15
+tonfo | AT+.45; AT+.6; AT+.78 | -7
+carta | A('sconfiggono')-.05; A('truppe')-.05 | -9
+vento | AT+.6; AT+.9 | -12 | 1.3
+blob1 | A('schiavi,') | -10
+blob2 | A('pastori') | -10
+blob3 | A('contadini') | -10
+tonfo | ES+.2; ES+.35; ES+.5; ES+.65 | -10
+carta | A('esercito')-.05; A('batte')-.05 | -9
+tic | [NV+i*.085 for i in range(9)] | -10
+botto | A('nove')+.12 | -4
+botto | A('71') | -8
+tonfo | CR+.1; CR+.35; CR+.45; CR+.55 | -8
+botto | A('ferma.')-.05 | -6
+tonfo | TH+.35 | -8
+carta | A('spartaco',1)-.05; A('battaglia,')-.05; A('lungo')-.05; A('capua',1)-.1 | -10
+toc | [TI+.15+i*.12 for i in range(3)] | -12
+carta | A('appia',1)-.1; A('meno')-.05; A('ci',1)-.05; A('camminare,')-.1; A('domenica?')-.05 | -9
+blob4 | Z('domenica?')+.12 | -9
