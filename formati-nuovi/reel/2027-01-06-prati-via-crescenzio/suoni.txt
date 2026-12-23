@@ -1,0 +1,90 @@
+carta 0.02 -10
+tonfo 0.25 -9
+chi-era-folla-che-mormora-01 0.1 -17 dur=4.2 fin=.2 fout=.4
+raggio 3.1 -11
+vento 4.3 -9
+chi-era-rullo-di-tamburo-01 4.4 -14 dur=2 fin=.1 fout=.5
+vento 4.6,4.85,5.1,5.4,5.7,6.1 -14 rate=1.5
+blob1 4.85 -9
+tonfo 7.05 -9
+blob2 8.75 -8
+nota2 8.85 -12
+carta 9.51 -4 rate=.8
+vento 9.51 -8
+blob3 9.85 -9
+tonfo 10.8,10.9,11.0,11.1 -13
+blob1 11.1 -9
+blob4 12.35 -9
+carta 13.55 -4 rate=.8
+vento 13.55 -8
+raggio 14.5 -11
+blob2 14.55 -9
+blob3 15.65 -9
+scricchio 14.2,15.1,16.0 -15
+vento 17.1 -10
+vip-ding-02 17.4 -11
+carta 18.05 -4 rate=.8
+vento 18.05 -8
+blob1 18.75 -8
+chi-era-folla-che-mormora-01 18.4 -14 dur=3.6 fin=.2 fout=.5
+raggio 18.8 -11
+blob4 20.75 -9
+carta 22.5 -4 rate=.8
+vento 22.5 -8
+riser 23.0 -15
+blob2 23.2 -9
+nota4 23.7 -11
+perche-zoccoli 24.3 -10 dur=1.2 fout=.3
+blob3 24.55 -9
+botto 25.85 -11
+blob1 26.1 -8
+scricchio 27.1,27.4 -11
+blob4 27.65 -8
+carta 28.66 -4 rate=.8
+vento 28.66 -8
+tic 28.8:29.65:.1 -14 dur=.08
+botto 29.75 -10
+chi-era-cavallo-al-galoppo-02 28.7 -11 dur=2.6 fin=.1 fout=.5
+chi-era-rullo-di-tamburo-01 29.8 -14 dur=1.9 fin=.1 fout=.4
+blob2 31.0 -9
+carta 31.8 -4 rate=.8
+vento 31.8 -8
+blob3 32.25 -9
+vento 32.5,32.75,33.0 -11 rate=1.3
+chi-era-portone-di-castello-02 34.0 -5 dur=1.6 fout=.5
+tonfo 34.35 -4
+blob1 33.95 -9
+carta 35.82 -4 rate=.8
+vento 35.82 -8
+chi-era-battaglia-nella-nebbia-01 35.9 -13 dur=3.2 fin=.2 fout=.6
+vento 36.0,36.3,36.7,37.0,37.4 -14 rate=1.5
+tonfo 36.8,37.7 -8
+blob4 36.4 -9
+blob2 37.85 -9
+scricchio 38.0,38.3,38.6 -9
+esperimento-sassi-01 38.6 -9 dur=1.2 fout=.4
+tonfo 38.85 -6
+blob3 38.8 -9
+carta 39.35 -4 rate=.8
+vento 39.35 -8
+battito 39.6,40.2,40.8 -8
+blob1 40.1 -9
+vento 41.1 -8 rate=.6
+esperimento-rullo-01 41.0 -16 dur=.9 fout=.2
+tonfo 42.25 -9
+vento 41.95 -7 rate=.7
+vento 42.85 -9
+blob2 43.0 -10
+vento 43.9 -10 rate=.7
+tic 44.0,44.2,44.4,44.6,44.8 -10
+blob3 44.4 -9
+blob4 45.5 -9
+blob1 45.55,45.85 -11
+carta 46.74 -4 rate=.8
+vento 46.74 -8
+esperimento-rondini-01 46.9 -19 dur=5 fin=.3 fout=1
+germoglio3 48.2 -10
+blob2 48.7 -9
+blob3 49.9 -8
+blob4 50.75 -9
+nota1 50.8 -12
