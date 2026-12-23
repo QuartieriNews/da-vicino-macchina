@@ -541,5 +541,14 @@
    "reel": 6
   },
   "motivo": "giro del 23/12 alle 12:07: limite di Gemini ancora esaurito (finito alle 10:25, si azzera alle 9 di domani), quindi niente voci nuove: rimontato nel modello 2027 Il Quizzone Montesacro 7 (primo stemma del quartiere, 1925, ramo d'ulivo e motto «Pax»; raddoppio sulle stelle dello stemma del 1926) con le voci già nel magazzino, per gio 14/1 (scorta, ancora vuota). Foglio ok, zona sicura pulita. Revisori: contenuto 7, reel 6, «modifica» (reel sotto 6,5): il riquadro della domanda resta vuoto e nero per i primi 7 s (finché le risposte non entrano con la voce), la foto della risposta è un'oliva generica; il contenuto chiede di dire che cosa simboleggiano le stelle. È il primo quiz nel formato 2027 passato dai revisori: il riquadro vuoto è del modello, non della puntata. 0 richieste di voce. Il Quizzone Centocelle 5 (29/12) resta da fare al primo giro dopo le 9 del 24/12"
+ },
+ {
+  "quando": "2026-12-23 14:26 (Roma)",
+  "id": "il-quizzone-centocelle-5",
+  "pagina": "centocelle",
+  "giorno": "2026-12-29",
+  "esito": "fermo",
+  "voti": {},
+  "motivo": "fermo per limite: giro del 23/12 alle 14:07. Nessuna decisione nuova nella pagina-coda; Piano allungato (0 giorni nuovi, 126 allineate, 20 da guardare). Casella più vicina ancora vuota: mar 29/12 Centocelle, scorta (Il Quizzone Centocelle 5, scheda pronta, formato 2027). quiz/produci.py: Gemini TTS ha risposto 429 (limite giornaliero, esaurito dalle 10:25, si azzera alle 9 del 24/12). Non riprovato, nessuna voce, nessuna spesa. NON è uno scarto. Tutti gli altri buchi vogliono voci nuove: i giri fino alle 8:07 del 24/12 non possono produrre; il primo giro dopo le 9 riprende Il Quizzone Centocelle 5."
  }
 ]

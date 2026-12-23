@@ -1030,3 +1030,20 @@ Alle 14:19, rifacendo il pull per il commit, è arrivato il commit `3acdc23` del
 2. **Il Quizzone Montesacro 7:** per rifarlo servono una foto migliore per la risposta (lo stemma del 1925 non è su Commons) e una frase sul significato delle stelle (una voce nuova, `--rifai a7`).
 3. **Il prompt dice ancora `git checkout main && git reset --hard origin/main`** sui cloni superficiali: ogni giro perde 2 minuti e rifà i cloni.
 4. **Limite di Gemini:** finito alle 10:25 da un'altra chat; tutti i giri fino alle 9 del 24/12 restano senza voci. Il Quizzone Centocelle 5 (29/12) è pronto per il primo giro dopo le 9.
+
+## Giro del 23/12 alle 14:07 (14:10-14:28): Il Quizzone Centocelle 5 → fermo per limite di Gemini (29/12)
+
+| Passo | Ora | Che cosa |
+|---|---|---|
+| 1. Ambiente | 14:10-14:22 | Il `fetch` del prompt oltre i 2 minuti (quarta volta oggi, cloni superficiali). Macchina rifatta con `git clone --filter=blob:none --single-branch --branch main` (pochi secondi, HEAD f1ad1d1). Per il magazzino lo stesso clone ha passato i 4 GB del checkout e si è fermato: tenuto il vecchio clone, che era già sul commit di `origin/main` (9c4f480, controllato con `git ls-remote`), con `git checkout -B main` e `origin/main` riallineato a mano. Ambiente nuovo: segreti nei tre file, collegamenti `macchina` e `pubblica`, `davicino` copiato, `ambiente.sh` ok (TETTO_EUR 6,30). Clone sparso di `uscite`. Nessun `in-corso.json`. |
+| 2-3. Esiti e decisioni | 14:22 | Ultimi esiti: fermo, fermo, scartato: niente stop. Nessuna decisione nuova (le più recenti, del 22/12 alle 19:58, già «letto»). |
+| 4. Buco | 14:22-14:24 | `piano_avanti.py`: 0 giorni nuovi; `piano_dal_pacco.py`: 126 allineate, 20 da guardare. Casella vuota più vicina: **mar 29/12 Centocelle, scorta** (vicini 28/12 Chi era?, 30/12 Perché…?), Il Quizzone Centocelle 5, scheda pronta dal giro delle 10:07. Lucchetto `8f18e04`, tolto a fine giro. |
+| 5. Voce | 14:25 | `quiz/produci.py`: **HTTP 429** dal primo passo (`voci.py`), limite giornaliero ancora esaurito. Non riprovato. |
+| 6-7 | — | Niente reel, niente revisori, niente spesa, niente materiali. |
+
+**Richieste di voce: 0** (1 rifiutata con il 429). Esito «fermo per limite»: non è uno scarto.
+
+### Da sistemare (giro del 23/12 alle 14:07)
+
+1. **Limite di Gemini:** finito alle 10:25 da altre chat. I giri dalle 16:07 alle 8:07 non possono fare voci: tutti i buchi vicini (29/12 Centocelle, 2/1 Ostia, 3/1 cinque pagine, 7/1 Prati…) vogliono una lettura nuova. Conviene sospendere quei giri o accettare che chiudano «fermo per limite». Il giro delle 10:07 del 24/12 riprende Il Quizzone Centocelle 5.
+2. **Prompt del turno:** il `git checkout main && git reset --hard origin/main` sui cloni superficiali va ancora oltre i 2 minuti. Per il magazzino (4 GB) il clone nuovo non basta: meglio `git ls-remote` e, se il commit coincide, solo `git checkout -B main`; altrimenti `git fetch --depth 1 origin main` con `timeout`.
