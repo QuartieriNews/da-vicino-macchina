@@ -1,0 +1,23 @@
+# Mettere i reel nuovi su Facebook e Instagram (solo il laboratorio)
+
+Business Suite, Edge del PC PERSONALE, con Claude in Chrome. Circa 45 secondi a reel. Mai «Boost», «Publish now», «Share».
+Permesso di Riccardo (23/12, 15:48): ogni reel con esito «si» si carica senza chiedere, a gruppi, ogni tanto.
+
+1. Dentro il ramo `uscite`: `git pull --rebase`, poi `python3 prepara_pubblica.py [fino-al] [id da lasciare fuori…]`. Fa i pezzi da 3,5 MB in `/home/claude/pubblica/sc/<MM-GG_HHMM_pagina>/` con `cap.json`.
+2. Aprire una scheda propria sul compositore: `latest/reels_composer/?asset_id=<pagina>&business_id=1502604111970311`, aspettare 7 s, valutare `compositore.js` (la prima volta incollandolo; poi tenerlo in `sessionStorage`, che dura finché la scheda è aperta) e `motore.js`.
+3. `file_upload` di `cap.json` + `part_00`, poi degli altri pezzi, sul campo «qn chunk» (massimo 3,8 MB a chiamata).
+4. `await __carica()`, `await __data()`, `await __programma()`: ognuna si ferma da sola («STOP», «DIVERSO», «NON PROGRAMMATO») se pagina, pezzi, didascalia, data o ora non tornano.
+5. Lista: `latest/posts/scheduled_posts?asset_id=…`, valutare `lista.js`: `await __elenco()`, `__riassunto()`, `__vecchi()`, `await __inBozze(post)`. I post vecchi si spostano in bozze solo dopo che il nuovo è programmato.
+6. `python3 segna_nuovi.py <data> id:pagina:HH:MM …` dentro `uscite`, poi commit e push: così il turno automatico non carica doppioni.
+
+Pagine (asset_id): Prati 1537526532766844, Ostia 1513398131854110, Monteverde 1566182336569266, Garbatella 1455531090982668, Centocelle 2416500298392574, Montesacro 186985518337675.
+
+## Lezioni
+- **Didascalia**: dopo averla incollata serve `blur()`, se no si vede ma non viene salvata (28 reel il 23/12, tutti riparati). Alla fine `__riassunto()` deve dire «senza didascalia: 0».
+- **Correggere la didascalia di un reel già programmato su Facebook** («Edit Post»): togliere indirizzi e domini, se no nasce l'anteprima di un link.
+- **«Leave site?»**: il compositore ha dati non salvati; premere «Cancel» e «Discard changes».
+- I post spostati in bozze restano in lista come «Failed to publish»: è normale.
+- `file_upload` legge solo file sotto `/home/claude`.
+- Gruppi di azioni nel browser sotto i 2 minuti e mezzo.
+- Lavorare in una scheda propria: Riccardo può usare le altre.
+- `__inBozze` è la riscrittura pulita della funzione usata il 23/12: la prima volta provarla su un post solo e guardare la lista.
