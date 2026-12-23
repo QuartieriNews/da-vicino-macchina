@@ -2,12 +2,14 @@
 
 Reel disegnati tutti dal codice con HyperFrames 0.10.15 (`HYPERFRAMES_NO_TELEMETRY=1`). Qui solo codice: voci, musiche, effetti e immagini stanno nel magazzino `da-vicino-materiali`.
 
-- `kit/`: `lab.js` (curve, sottotitoli parola per parola), `carta.js` (teatrino di carta: burattini, palazzi, strisce strappate, lettere ritagliate, `CARTA.avvia`), `libro.js` (libro pop-up: apertura, volta pagina, copertina), `base.css`.
+- `kit/`: `lab.js` (curve, sottotitoli parola per parola), `carta.js` (teatrino di carta: burattini, palazzi, strisce strappate, lettere ritagliate, `CARTA.avvia`), `libro.js` (libro pop-up: apertura, volta pagina, copertina), `base.css`; `sotto.js` (viaggio unico in verticale: terra, stanze, gallerie, telecamera, anni che scorrono).
 - `tools/`: gli strumenti cercano tutto in `/home/claude/lab` (copiare qui dentro `kit`, `tools` e le cartelle di `reel`).
   - `crea.py <cartella> <QUARTIERE> <handle> <titolo>` pagina del reel; `crea_libro.sh` uguale, con `libro.js`
   - `voci_unite.py dividi <mp3 del magazzino> <nome>` rimette le righe di voce in `voci/<nome>/`
   - `mix.py <cartella>` audio e tempi delle parole; `rimonta.sh <nome>` rimette l'audio su un video già fatto senza rifare le immagini
   - `scatti.mjs` fotogrammi di prova, `coda.sh <nome> <secondo copertina>` render e controllo, uno alla volta
+  - `frasi.py`, `righe.py`, `tempi.py`: dalle puntate di Perché…? alle righe di voce scelte e messe in fila; `effetti.py` i suoni; `crea_sotto.sh` la pagina; `allarga.py` cambia le pause e sposta con loro scene ed effetti
+  - `prepara_giorno.py`, `pacco.py`: versione per il pacco, pezzi per il caricamento e riga di `uscite.json`
 - `reel/`: una cartella per reel (`mix.json`, `scena.js`; per le nutrie `nutria.js` + `src.js`, da unire in `scena.js`).
 - `voci/`: tempi delle righe di voce.
 
@@ -16,3 +18,6 @@ Reel disegnati tutti dal codice con HyperFrames 0.10.15 (`HYPERFRAMES_NO_TELEMET
 
 ## Font
 Pacchetti npm `@fontsource` (Abril Fatface, IM Fell Double Pica, Oswald, Instrument Serif, Alfa Slab One, Ultra, Passion One, Bowlby One, Bricolage Grotesque), file `.woff2` in `kit/font/`.
+
+## Ritmo (richiesta di Riccardo, 23/12, 12:19)
+Tra una data e l'altra servono pause vere: circa 0,7-0,8 s prima della frase con l'anno nuovo, passaggio della telecamera di almeno 1 s, l'anno d'arrivo fermo sullo schermo per circa 1 s.

@@ -46,7 +46,7 @@ for v in S["voce"]:
 import re,tempfile
 def lufs(p):
     e=subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",p,"-af","ebur128=peak=true","-f","null","-"],capture_output=True,text=True).stderr; e=e[e.rfind("Summary:"):]
-    return float(re.search(r"I:\s+(-?[\d.]+)",e).group(1)),float(re.search(r"Peak:\s+(-?[\d.]+)",e).group(1))
+    a,b=re.search(r"I:\s+(-?[\d.]+)",e),re.search(r"Peak:\s+(-?[\d.]+)",e); return (float(a.group(1)) if a else -70.0),(float(b.group(1)) if b else -90.0)
 def lu(x,m=None):
     x=x if m is None else x[m]; f=tempfile.mktemp(suffix=".wav"); sf.write(f,x*4,SR,subtype="FLOAT"); r=lufs(f)[0]; os.remove(f); return r-12.04
 # la voce davanti a tutto: pulita dai bassi inutili e resa regolare
