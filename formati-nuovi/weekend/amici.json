@@ -1,0 +1,66 @@
+{
+ "_": "Le quattro aperture di «La pila dei boh». [chi, testo]: «|» va a capo nel fumetto, {q} è il quartiere. Le voci degli amici si registrano una volta sola e si riusano: python3 fai.py amici. In «finale» un testo può riempire più fumetti: «//» li separa.",
+ "quartieri": {
+  "prati": ["PRATI", "nel quartiere Prati", "quartiere Prati", "pratidavicino"],
+  "ostia": ["OSTIA", "a Ostia", "Ostia", "ostiadavicino"],
+  "monteverde": ["MONTEVERDE", "a Monteverde", "Monteverde", "monteverde.davicino"],
+  "garbatella": ["GARBATELLA", "alla Garbatella", "Garbatella", "garbatelladavicino"],
+  "centocelle": ["CENTOCELLE", "a Centocelle", "Centocelle", "centocelledavicino"],
+  "montesacro": ["MONTESACRO", "a Montesacro", "Montesacro", "montesacrodavicino"],
+  "primavalle": ["PRIMAVALLE", "a Primavalle", "Primavalle", ""],
+  "marconi": ["MARCONI", "nel quartiere Marconi", "quartiere Marconi", ""],
+  "pietralata": ["PIETRALATA", "a Pietralata", "Pietralata", ""],
+  "cinecitta": ["CINECITTÀ", "nel quartiere Cinecittà", "quartiere Cinecittà", ""],
+  "torre-angela": ["TORRE ANGELA", "a Torre Angela", "Torre Angela", ""],
+  "aurelio": ["AURELIO", "nel quartiere Aurelio", "quartiere Aurelio", ""],
+  "trieste-salario": ["TRIESTE-SALARIO", "nel quartiere Trieste-Salario", "Trieste-Salario", ""],
+  "cassia": ["CASSIA", "nel quartiere Cassia", "quartiere Cassia", ""],
+  "torrino": ["TORRINO", "nel quartiere Torrino", "quartiere Torrino", ""]
+ },
+ "aperture": {
+  "boh": {
+   "chat": [["marta", "Regà, sabato|{q}|che famo?"], ["dario", "Boh."], ["ilaria", "Per me|è uguale."], ["marta", "No, decidete|voi!"], ["dario", "Decidete voi."], ["ilaria", "Boh."], ["dario", "Boh."], ["ilaria", "Come volete."], ["dario", "Boh."]],
+   "pioggia": ["Boh.", "Boh.", "Boh.", "Boh.", "Decidete voi.", "È uguale.", "Come volete.", "Mah.", "Idem.", "Fate voi.", "Poi vediamo.", "Boh?"],
+   "contatore": ["DECISIONI", "DECISIONE"],
+   "fila": ["Boh.", "Mah.", "Boh.", "Idem.", "Boh."],
+   "finale": [["marta", "Abbiamo|deciso. // In venti secondi!"], ["dario", "Boh."]],
+   "manda": ["Mandalo", "al gruppo", "che non decide", "mai."]
+  },
+  "basta-che": {
+   "chat": [["dario", "Idee per|il weekend|{q}?"], ["ilaria", "Basta che non|è lontano."], ["marta", "Basta che non|è presto."], ["dario", "Basta che|si mangia."], ["ilaria", "Basta che|non piove."], ["marta", "E quindi?"], ["dario", "E quindi boh."], ["ilaria", "Basta che|decidete voi."]],
+   "pioggia": ["Basta che.", "Basta che c'è il parcheggio.", "Basta che si sta seduti.", "Basta che si torna presto.", "Basta che non fa freddo.", "Basta che si mangia.", "Basta che è gratis.", "Basta."],
+   "contatore": ["DECISIONI", "DECISIONE"],
+   "fila": ["Basta che", "Basta che", "Basta che", "Basta."],
+   "finale": [["marta", "Allora|si va? // Tutti d'accordo?"], ["dario", "Basta che|guidi tu."]],
+   "manda": ["Mandalo", "a chi dice", "sempre:", "basta che."]
+  },
+  "ci-sto": {
+   "chat": [["ilaria", "Sabato|{q}|si fa qualcosa?"], ["dario", "Io ci sto."], ["marta", "Io pure."], ["ilaria", "Ci sto|anch'io."], ["marta", "Sì, ma|a fare che?"], ["dario", "Boh."], ["ilaria", "Però|ci sto."], ["dario", "Pure io."]],
+   "pioggia": ["Ci sto.", "Ci sto!", "Ci sto pure io.", "Ci sono.", "Presente.", "Io pure.", "A fare che?", "Contatemi.", "Ci sto."],
+   "contatore": ["IDEE", "IDEE CHIARE"],
+   "fila": ["Ci sto.", "Pure io.", "Ci sto!", "Ci sono."],
+   "finale": [["marta", "Fatto!|Allora // chi viene?"], ["dario", "Vi faccio|sapere."]],
+   "manda": ["Mandalo", "a chi dice: ci sto.", "E poi", "sparisce."]
+  },
+  "ti-dico-dopo": {
+   "chat": [["marta", "Chi viene|sabato|{q}?"], ["dario", "Ti dico|dopo."], ["ilaria", "Pure io|ti dico dopo."], ["marta", "Dopo|quando?"], ["dario", "Dopo."], ["ilaria", "Dopo dopo."], ["marta", "Ma dopo|è domenica!"], ["dario", "Eh. Dopo."]],
+   "pioggia": ["Dopo.", "Dopo dopo.", "Ti dico.", "Ti scrivo.", "Scusa, vedo ora.", "Domani ti dico.", "Sto guidando.", "Dopo.", "Poi vediamo."],
+   "contatore": ["RISPOSTE", "RISPOSTA"],
+   "fila": ["Dopo.", "Ti dico.", "Dopo.", "Poi vediamo."],
+   "finale": [["marta", "Allora|è deciso! // Venite tutti?"], ["dario", "Ti dico|dopo."]],
+   "manda": ["Mandalo", "a quello che dice", "sempre: ti dico", "dopo."]
+  }
+ },
+ "intermezzi": {
+  "quanto-costa": ["dario", "Quanto costa?"], "si-mangia": ["dario", "E si mangia?"], "e-la-sera": ["marta", "E la sera?"], "e-domenica": ["marta", "E domenica?"], "e-coi-bambini": ["marta", "E coi bambini?"],
+  "ci-sto": ["ilaria", "Bello,|ci sto!"], "mi-piace": ["ilaria", "Questa|mi piace."], "jazz": ["ilaria", "Jazz?|Ci sto!"]
+ },
+ "voci": {"marta": "Leda", "dario": "Fenrir", "ilaria": "Aoede", "pagina": "Vindemiatrix"},
+ "stile": {
+  "amici": "# AUDIO PROFILE: a thirty-year-old from Rome sending very short voice notes in a group chat with friends.\n## DIRECTOR'S NOTES\nStyle: totally natural, real friends, slight Roman cadence, funny because it is true. Leave a clear one-second silence between one voice note and the next. Not acted, not a commercial.\n",
+  "marta": "Marta is the one who organises: hopeful when she asks, exasperated when nobody decides, triumphant when it is done.",
+  "dario": "Dario is lazy and slouched on the sofa: every short answer is different, resigned and comic.",
+  "ilaria": "Ilaria is sweet and evasive, never decides; when something interests her she lights up.",
+  "pagina": "# AUDIO PROFILE: the reliable friend who always knows what is going on in the neighbourhood. A warm Roman woman.\n## DIRECTOR'S NOTES\nStyle: calm, confident, a bit of a hero entrance on \"Ci penso io.\", then quick, clear, useful, smiling. Never a commercial. Leave a clear one-second silence between one voice note and the next. The last line is complicit and amused.\nAccent: native Italian, light Roman warmth.\nPace: brisk and clear."
+ }
+}

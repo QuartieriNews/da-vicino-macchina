@@ -26,6 +26,8 @@ Didascalie: se nel reel nuovo non c'è più nessuna foto, togliere i crediti del
   - `prepara_giorno.py`, `pacco.py`: versione per il pacco, pezzi per il caricamento e riga di `uscite.json`
 - `reel/`: una cartella per reel (`mix.json`, `scena.js`; per le nutrie `nutria.js` + `src.js`, da unire in `scena.js`).
 - `voci/`: tempi delle righe di voce.
+- `weekend/`: Il weekend, formato «La pila dei boh», guidato da una scheda (leggere `weekend/LEGGIMI.md`).
+- `meta/`: caricamento su Facebook e Instagram (solo il laboratorio).
 
 ## Audio: la voce sta davanti (richiesta di Riccardo, 23/12)
 `mix.py` misura e stampa: musica sotto la voce a circa -21 LU dalla voce, nelle pause vere a circa -13, effetti sotto la voce almeno -17, **tutto il sottofondo almeno 17-18 LU sotto la voce**. Volume finale -14,5 LUFS. Nella ricodifica per il pacco non usare `loudnorm` in un solo passaggio: rialza la musica nelle pause.

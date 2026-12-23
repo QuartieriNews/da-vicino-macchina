@@ -1,0 +1,8 @@
+{"nome":"wk-prova-garbatella","quartiere":"garbatella","apertura":"boh","prima_frase":"Regà, sabato che famo?","voce":"wk-pagina","date":"12 e 13 dicembre","dopo":"jazz",
+ "saluto":"Ciao. Sono Garbatella da vicino. Ci penso io.","manda_voce":"Mandalo al gruppo che non decide mai.",
+ "eventi":[
+  {"tipo":"mercatino","quando":"SAB 12 + DOM 13 DIC","quando_didascalia":"sabato 12 e domenica 13 dicembre, 10-20","ore":"10 – 20","titolo":"GIFTLANDino","ancora":"GiftLandìno","luogo":"Opificio ItaliaCamp","luogo_detto":"all'Opificio","indirizzo":"via Luigi Pierantoni 2","frase":"regali originali e sostenibili","bollo":["INGRESSO:","LO DECIDI","TU"],
+   "voce":"Sabato e domenica, dalle {10|dieci} alle {20|venti}: {GIFTLANDino|GiftLandìno}, all'Opificio ItaliaCamp. Regali di Natale originali e sostenibili.","intermezzo":"quanto-costa","risposta":"L'ingresso? Lo decidi tu."},
+  {"tipo":"musica","prima":"e-la-sera","quando":"SAB 12 + DOM 13 DIC","quando_didascalia":"sabato 12 alle 19:30 e domenica 13 alle 18","titolo":"CASA DEL JAZZ","ancora":"Casa","luogo":"viale di Porta Ardeatina 55","indirizzo":"","righe":[["SAB 19:30","la voce di","Martha Deribe","Sabato"],["DOM 18:00","il trio di","Cesare Mangiocavallo","Domenica"]],
+   "voce":"Casa del Jazz. Sabato, {19:30|sette e mezza}, la voce di Martha {Deribe|Derìbe}. Domenica, alle {18|sei}, il trio di Cesare Mangiocavallo."}],
+ "fonti":"prova"}
