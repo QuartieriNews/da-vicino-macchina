@@ -1,0 +1,10 @@
+@font-face{font-family:Abr;src:url(assets/font/abril-fatface-latin-400-normal.woff2)}
+@font-face{font-family:Fel;src:url(assets/font/im-fell-double-pica-latin-400-normal.woff2)}
+@font-face{font-family:Fel;src:url(assets/font/im-fell-double-pica-latin-400-italic.woff2);font-style:italic}
+@font-face{font-family:Osw;src:url(assets/font/oswald-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Ser;src:url(assets/font/instrument-serif-latin-400-italic.woff2);font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1a2c}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}#c{position:absolute;inset:0}.ab{position:absolute}
+#cap{left:50%;top:1096px;width:700px;height:144px;display:flex;flex-wrap:wrap;align-content:flex-end;justify-content:center;text-align:center;font:400 62px/1.02 Fel;letter-spacing:-.5px;color:#2a1a2c;transform-origin:50% 100%}
+#cap .w{display:inline-block;background:#fbf1da;padding:1px 11px 9px;margin:0 -1px 0;box-shadow:0 6px 0 #0005}#cap .w.cur{color:#d42a1e}
+.font{position:absolute;opacity:.01;font-size:4px}

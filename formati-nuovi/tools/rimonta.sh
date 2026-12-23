@@ -1,0 +1,3 @@
+#!/bin/bash
+# rimonta.sh <nome>... : rimette l'audio nuovo (assets/mix.wav) sul video gia' renderizzato, senza rifare le immagini
+cd /home/claude/lab; for n in "$@"; do python3 tools/mix.py $n | sed -n 1p; for v in "$n:192k" "$n-p:112k"; do f=out/${v%%:*}.mp4; ffmpeg -v error -y -i $f -i $n/assets/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a ${v##*:} -ar 48000 -shortest -movflags +faststart out/tmp-$n.mp4 && mv out/tmp-$n.mp4 $f; done; ffprobe -v error -show_entries stream=codec_type,duration -of csv=p=0 out/$n.mp4 | tr '\n' ' '; ffmpeg -hide_banner -nostats -i out/$n.mp4 -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:" | tail -2 | tr '\n' ' '; echo; done

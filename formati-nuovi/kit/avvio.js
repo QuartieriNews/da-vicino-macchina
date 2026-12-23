@@ -1,0 +1,8 @@
+// Avvio comune: parole, didascalie, invito a seguire, linea del tempo. Va in fondo a carta.js.
+CARTA.avvia=function(DUR,prepara,scena,o){o=o||{};var L=LAB,C=CARTA,cv=document.getElementById('c'),G=cv.getContext('2d'),pronto=false,s={t:0};G.imageSmoothingQuality='high';C.K.g=G;
+ var W=PAROLE.filter(function(w){return !(o.muti&&o.muti(w))}).map(function(w){return[(o.scrivi&&o.scrivi[w[0]])||w[0],w[1],w[2]]}),cap=L.didascalie(document.getElementById('cap'),W,{max:o.max||22}),br=document.getElementById('brand'),se=document.getElementById('segui');
+ function paint(t){if(!pronto)return;t=L.clamp(t,0,DUR-.0001);G.setTransform(1,0,0,1,0,0);G.globalAlpha=1;scena(t,G);C.grana();cap(t);if(o.segui){var a=L.seg(t,o.segui,o.segui+.35)*(1-L.seg(t,o.segui+3.0,o.segui+3.3));se.style.opacity=a>0?1:0;se.style.transform='translateX(-50%) scale('+(a<=0?.01:a<1?L.E.back(a):1)+')';br.style.opacity=a>0?0:1}if(o.dopo)o.dopo(t)}
+ window.PAINT=paint;var tl=gsap.timeline({paused:true,onUpdate:function(){paint(s.t)}});tl.to(s,{t:DUR,duration:DUR,ease:'none'},0);window.__timelines=window.__timelines||{};window.__timelines.main=tl;
+ var IM=[].slice.call(document.querySelectorAll('#imgs img'));function vai(){if(IM.some(function(i){return !i.complete||!i.naturalWidth}))return setTimeout(vai,30);var I={};IM.forEach(function(i){I[i.getAttribute('src').split('/').pop().replace(/\.\w+$/,'')]=i});prepara(I);pronto=true;paint(s.t)}
+ Promise.all(['40px Abr','italic 40px Fel','40px Fel','700 40px Osw','italic 40px Ser'].map(function(f){return document.fonts.load(f,'Aè1?')})).then(vai,vai)};
+CARTA.ancora=function(w,n){n=n||0;for(var i=0;i<PAROLE.length;i++)if(PAROLE[i][0].toLowerCase().indexOf(w)===0&&n--===0)return PAROLE[i][1];throw new Error('ancora '+w)};
