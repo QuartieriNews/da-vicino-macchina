@@ -1,0 +1,59 @@
+tDi = A('dietro')-.25
+P2 = A('un')-.45
+tMa = A('si')-.3
+tAm = A('diventano')-.15
+P3 = A('tavolino,')-.75
+P4 = A('giorno,')-.8
+AR = A('arrivano')-.2
+FT = A('vespa')+.35
+tHo = A('hollywood')
+P5 = A('questa')-.45
+T5 = A('tu,')-.4
+SC = A('scrive,')-.2
+carta | .03 | -14
+botto | A('cinecittà')+.1 | -12
+scricchio | .5 | -16 | 1.2
+carta | A('bancone')-.15; A('sempre')-.1 | -9
+tonfo | tDi+.2 | -11
+nota2 | A('giovanni.') | -11
+carta | P2; P3; P4 | -5 | .75
+vento | P2+.05; P3+.05; P4+.05 | -10
+tonfo | P2+.5; P3+.5; P4+.5 | -12
+toc | [A('ragazzo')-.35+i*.18 for i in range(4)] | -11
+carta | A('cerca')-.1; A('come')-.1; A('lavoro')-.2 | -9
+vento | tMa-.15 | -11
+carta | A('marcello')-.05; A('mastroianni.')-.05 | -9
+botto | A('mastroianni.')-.03 | -8
+toc | [tMa+.4+i*.17 for i in range(4)] | -12
+nota3 | tAm+.2 | -10
+nota4 | tAm+.4 | -11
+carta | A('diventano')-.05 | -9
+blob1 | tAm+.6 | -12
+blob2 | tAm+.95 | -12
+botto | A('mezzo')-.1; A('frastuono,')+.15 | -8
+blob3 | A('frastuono,')-.25 | -8
+toc | [P3+.4+i*.15 for i in range(12)] | -14
+carta | A('mezzo')-.1; A('federico')-.05; A('scrive,')-.05 | -9
+tic | [SC+i*.105 for i in range(27)] | -8
+nota1 | SC+1.05; SC+2.1 | -13
+carta | A('durante')-.1 | -9
+toc | A('romane,')+.1 | 2
+botto | A('romane,')+.1 | -5
+vibra | AR | -13 | 1 | 1.1
+vento | AR+.05 | -8
+tonfo | FT | -8
+blob4 | A('gregory')-.05 | -9
+blob3 | A('audrey')-.05 | -9
+carta | A('gregory')-.05; A('audrey')-.1; A('hollywood')-.05; A('passo')-.15 | -9
+raggio | tHo-.05 | -18 | 1 | 1.0
+tic | [tHo+.1+i*.17 for i in range(11)] | -13
+tuffo-01.wav | A('tevere,')-.2 | -13
+vento | P5-.22 | -7
+tonfo | P5+.45 | -8
+carta | A('bar',2)-.05; A('walter')-.05; A('walter')+.1 | -9
+vento | T5-.05 | -8
+carta | A('cinecittà',2)-.1; A('quale')-.1; A('hai')-.1 | -7
+blob1 | A('cinecittà',2) | -12
+blob2 | A('quale') | -12
+botto | A('hai') | -11
+nota4 | Z('incontrato?')+.15 | -11
