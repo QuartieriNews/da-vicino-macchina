@@ -7,15 +7,15 @@
   "garbatella": ["GARBATELLA", "alla Garbatella", "Garbatella", "garbatelladavicino"],
   "centocelle": ["CENTOCELLE", "a Centocelle", "Centocelle", "centocelledavicino"],
   "montesacro": ["MONTESACRO", "a Montesacro", "Montesacro", "montesacrodavicino"],
-  "primavalle": ["PRIMAVALLE", "a Primavalle", "Primavalle", ""],
-  "marconi": ["MARCONI", "nel quartiere Marconi", "quartiere Marconi", ""],
-  "pietralata": ["PIETRALATA", "a Pietralata", "Pietralata", ""],
-  "cinecitta": ["CINECITTÀ", "nel quartiere Cinecittà", "quartiere Cinecittà", ""],
-  "torre-angela": ["TORRE ANGELA", "a Torre Angela", "Torre Angela", ""],
-  "aurelio": ["AURELIO", "nel quartiere Aurelio", "quartiere Aurelio", ""],
-  "trieste-salario": ["TRIESTE-SALARIO", "nel quartiere Trieste-Salario", "Trieste-Salario", ""],
-  "cassia": ["CASSIA", "nel quartiere Cassia", "quartiere Cassia", ""],
-  "torrino": ["TORRINO", "nel quartiere Torrino", "quartiere Torrino", ""]
+  "primavalle": ["PRIMAVALLE", "a Primavalle", "Primavalle", "primavalledavicino"],
+  "marconi": ["MARCONI", "nel quartiere Marconi", "quartiere Marconi", "marconidavicino"],
+  "pietralata": ["PIETRALATA", "a Pietralata", "Pietralata", "pietralatadavicino"],
+  "cinecitta": ["CINECITTÀ", "nel quartiere Cinecittà", "quartiere Cinecittà", "cinecittadavicino"],
+  "torre-angela": ["TORRE ANGELA", "a Torre Angela", "Torre Angela", "torreangeladavicino"],
+  "aurelio": ["AURELIO", "nel quartiere Aurelio", "quartiere Aurelio", "aureliodavicino"],
+  "trieste-salario": ["TRIESTE-SALARIO", "nel quartiere Trieste-Salario", "Trieste-Salario", "triestesalariodavicino"],
+  "cassia": ["CASSIA", "nel quartiere Cassia", "quartiere Cassia", "cassiadavicino"],
+  "torrino": ["TORRINO", "nel quartiere Torrino", "quartiere Torrino", "torrinodavicino"]
  },
  "aperture": {
   "boh": {

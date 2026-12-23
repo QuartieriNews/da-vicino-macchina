@@ -1,6 +1,15 @@
 {
  "_": "Le quattro scenette di «Ve la buco!». n = Nannina (nonna, Gemini Live voce Sulafat), k = Mirko (ragazzino, Zephyr). {Q} soggetto («Centocelle»), {A} luogo («a Centocelle»). «|» va a capo nel fumetto. Le battute sono sempre sei, nello stesso ordine: urlo, rimprovero, scusa, minaccia, domanda, «Ar campo!».",
- "quartieri": {"prati": ["PRATI", "Er quartiere Prati", "Ner quartiere Prati", "pratidavicino", "de Prati"], "ostia": ["OSTIA", "Ostia", "A Ostia", "ostiadavicino", "de Ostia"], "monteverde": ["MONTEVERDE", "Monteverde", "A Monteverde", "monteverde.davicino", "de Monteverde"], "garbatella": ["GARBATELLA", "'A Garbatella", "Aa Garbatella", "garbatelladavicino", "d'aa Garbatella"], "centocelle": ["CENTOCELLE", "Centocelle", "A Centocelle", "centocelledavicino", "de Centocelle"], "montesacro": ["MONTESACRO", "Montesacro", "A Montesacro", "montesacrodavicino", "de Montesacro"]},
+ "quartieri": {"prati": ["PRATI", "Er quartiere Prati", "Ner quartiere Prati", "pratidavicino", "de Prati"], "ostia": ["OSTIA", "Ostia", "A Ostia", "ostiadavicino", "de Ostia"], "monteverde": ["MONTEVERDE", "Monteverde", "A Monteverde", "monteverde.davicino", "de Monteverde"], "garbatella": ["GARBATELLA", "'A Garbatella", "Aa Garbatella", "garbatelladavicino", "d'aa Garbatella"], "centocelle": ["CENTOCELLE", "Centocelle", "A Centocelle", "centocelledavicino", "de Centocelle"], "montesacro": ["MONTESACRO", "Montesacro", "A Montesacro", "montesacrodavicino", "de Montesacro"],
+  "primavalle": ["PRIMAVALLE", "Primavalle", "A Primavalle", "primavalledavicino", "de Primavalle"],
+  "marconi": ["MARCONI", "Er quartiere Marconi", "Ner quartiere Marconi", "marconidavicino", "de Marconi"],
+  "pietralata": ["PIETRALATA", "Pietralata", "A Pietralata", "pietralatadavicino", "de Pietralata"],
+  "cinecitta": ["CINECITTÀ", "Cinecittà", "A Cinecittà", "cinecittadavicino", "de Cinecittà"],
+  "aurelio": ["AURELIO", "Er quartiere Aurelio", "Ner quartiere Aurelio", "aureliodavicino", "d'Aurelio"],
+  "cassia": ["CASSIA", "Er quartiere Cassia", "Ner quartiere Cassia", "cassiadavicino", "d'aa Cassia"],
+  "torrino": ["TORRINO", "Er Torrino", "Ar Torrino", "torrinodavicino", "der Torrino"],
+  "torre-angela": ["TORRE ANGELA", "Tore Angela", "A Tore Angela", "torreangeladavicino", "de Tore Angela"],
+  "trieste-salario": ["TRIESTE-SALARIO", "Trieste-Salario", "A Trieste-Salario", "triestesalariodavicino", "de Trieste-Salario"]},
  "aperture": {
   "stadio": ["Ahó!", "{Q}|nun è 'no stadio!", "Scusi, signo'!", "'A prossima vorta,|v'a buco!", "E 'ndo giocamo?", "Ar campo!"],
   "sugo": ["Ahó!", "{A} er pallone|nun se magna!", "Ce 'o ridà?", "Sì. Domenica,|ner sugo!", "E 'ndo giocamo?", "Ar campo!"],

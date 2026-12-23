@@ -1814,5 +1814,53 @@
 "road": "Largo Domus De Maria",
 "display": "Largo Domus De Maria, Ponte Galeria, Municipio Roma XI, Roma, Roma Capitale, Lazio, 00126, Italia",
 "via": "nominatim2"
+},
+"VIA ERCOLE MARELLI 23, ROMA (RM)": {
+"lat": "41.8597301",
+"lon": "12.6446462",
+"quarter": null,
+"suburb": "Municipio Roma VI",
+"road": "Via Ercole Marelli",
+"display": "Via Ercole Marelli, Villaggio Breda, Municipio Roma VI, Villaggio Breda, Roma, Roma Capitale, Lazio, 00133, Italia"
+},
+"VIA FORNACI TOR DI QUINTO 64, ROMA (RM)": {
+"lat": "41.9361612",
+"lon": "12.4813806",
+"quarter": null,
+"suburb": "Tor di Quinto",
+"road": "Via Fornaci di Tor di Quinto",
+"display": "Via Fornaci di Tor di Quinto, Tor di Quinto, Municipio Roma XV, Roma, Roma Capitale, Lazio, 00191, Italia"
+},
+"VIA GIOVANNI AMENDUNI 15, ROMA (RM)": {
+"lat": "41.7264871",
+"lon": "12.2981889",
+"quarter": null,
+"suburb": "Lido di Ostia Levante",
+"road": "Via Giovanni Amenduni",
+"display": "Via Giovanni Amenduni, Lido di Ostia Levante, Municipio Roma X, Lido di Ostia, Roma, Roma Capitale, Lazio, 00122, Italia"
+},
+"VIA GUSSAGO SNC, ROMA (RM)": {
+"lat": "41.9978327",
+"lon": "12.4874993",
+"quarter": "Labaro",
+"suburb": "Municipio Roma XV",
+"road": "Via Gussago",
+"display": "Via Gussago, Labaro, Municipio Roma XV, Casale Prima Porta, Roma, Roma Capitale, Lazio, 00188, Italia"
+},
+"VIA SELINUNTE 87, ROMA (RM)": {
+"lat": "41.8564709",
+"lon": "12.5507704",
+"quarter": "Quadraro",
+"suburb": "Municipio Roma VII",
+"road": "Via Selinunte",
+"display": "Via Selinunte, Quadraro, Municipio Roma VII, Roma, Roma Capitale, Lazio, 00174, Italia"
+},
+"VIA VERRIO FLACCO, 41, ROMA (RM)": {
+"lat": "41.8932015",
+"lon": "12.5431052",
+"quarter": null,
+"suburb": "Municipio Roma V",
+"road": "Via Verrio Flacco",
+"display": "Via Verrio Flacco, Municipio Roma V, Roma, Roma Capitale, Lazio, 00177, Italia"
 }
 }

@@ -117,6 +117,7 @@ def canonico(chiavi):
 # ------------------------------------------------------------------ municipio del campo
 # indirizzi che il geocoder non mette in un municipio (o mette fuori Roma): correzioni a mano
 MANUALI = {
+    'VIA TENUTA DI TORRENOVA 90, ROMA (RM)': ('VI', 'Torrenova'),
     'VIA DI SANTA CORNELIA 238, ROMA (RM)': ('XV', 'Prima Porta'),
     "VIA SANT'ALESSANDRO 354, ROMA (RM)": ('IV', 'Settecamini'),
     'VIA ZAGARISE 26, ROMA (RM)': ('VII', 'Casal Morena'),
