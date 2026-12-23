@@ -483,8 +483,8 @@ if NUOVO:   # nel 2027 sotto il riquadro ci sono i sottotitoli: riquadro e credi
                           .replace("#root .rd-cr{top:1226px", "#root .rd-cr{top:1130px", 1))
     # testata più lunga («Il Quizzone di quartiere Prati») più anno e luogo: la riga si allarga a tutta la larghezza
     # e, se ancora non ci sta, i due testi si rimpiccioliscono insieme (Bebas: circa 22 px a lettera a 54 px, 15,4 a 40 px)
-    largo = 22.1 * len(testata) + 15.4 * len(spec["label"]) + 22
-    f_ = min(1.0, 960 / largo)
+    largo = 24.0 * len(testata) + 17.0 * len(spec["label"]) + 24     # misurato su Monteverde 5 (23/12)
+    f_ = min(1.0, 930 / largo)
     comps["domanda"] = (comps["domanda"]
                         .replace("#root .dm-head{position:absolute;left:100px;right:150px;", "#root .dm-head{position:absolute;left:66px;right:40px;", 1)
                         .replace('font:400 54px/1 "Bebas Neue";letter-spacing:.06em;white-space:nowrap}', f'font:400 {54 * f_:.1f}px/1 "Bebas Neue";letter-spacing:.06em;white-space:nowrap}}', 1)
@@ -629,14 +629,19 @@ if NUOVO and spec.get("voce"):
         if cur:
             righe_sub.append(cur)
     # mentre c'è il cartellino della risposta (rv-chip, stessa fascia) i sottotitoli tacciono: il cartellino dice già la frase
+    # (c_chip è relativo alla scena della rivelazione: qui serve il tempo assoluto)
+    chip_abs = S["rivelazione"][0] + c_chip
     fine_riv = sum(S["rivelazione"])
-    righe_sub = [rg for rg in righe_sub if not (c_chip - 0.1 <= rg[0][1] < fine_riv)]
+    righe_sub = [rg for rg in righe_sub if not (chip_abs - 0.1 <= rg[0][1] < fine_riv)]
     corpo, js_ = [], []
+    b_prima = -1.0
     for i, rg in enumerate(righe_sub):
-        a_ = rg[0][1] - 0.05
+        a_ = max(rg[0][1] - 0.05, b_prima + 0.02)
         b_ = min(rg[-1][2] + 0.6, righe_sub[i + 1][0][1] - 0.07) if i + 1 < len(righe_sub) else rg[-1][2] + 0.6
-        if a_ < c_chip - 0.1 < b_:
-            b_ = c_chip - 0.1
+        b_ = max(b_, rg[-1][2], a_ + 0.25)      # una riga resta almeno fino alla fine della sua ultima parola
+        if a_ < chip_abs - 0.1 < b_:
+            b_ = max(a_ + 0.25, chip_abs - 0.1)
+        b_prima = b_
         corpo.append(f'<p class="sl" id="sl{i}"><b>' + " ".join(f'<span id="sw{i}_{j}">{esc(w_[0])}</span>' for j, w_ in enumerate(rg)) + "</b></p>")
         js_.append(f'tl.set("#sl{i}", {{ opacity: 1 }}, {r(max(0, a_))}); tl.set("#sl{i}", {{ opacity: 0 }}, {r(b_)});')
         for j, w_ in enumerate(rg):

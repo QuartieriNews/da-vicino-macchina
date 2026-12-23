@@ -77,13 +77,24 @@ def gruppi(W):
 
 
 def tempi_coda(mp3, testo, glossario):
+    """Tempi delle parole della coda. Se con il glossario Whisper sente solo un pezzo (successo il 23/12 su
+    Montesacro n.5: 3 parole su 19), riprova senza glossario e tiene il risultato con più parole sentite."""
+    r1 = _tempi_coda(mp3, testo, glossario)
+    if len(r1[1].split()) >= 0.8 * len(testo.split()):
+        return r1
+    print("  Whisper ha sentito poco con il glossario: riprovo senza")
+    r2 = _tempi_coda(mp3, testo, "", prompt=False)
+    return r2 if len(r2[1].split()) > len(r1[1].split()) else r1
+
+
+def _tempi_coda(mp3, testo, glossario, prompt=True):
     from faster_whisper import WhisperModel
     m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 2)
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
                          capture_output=True, check=True).stdout
     audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
     segs, _ = m.transcribe(audio, language="it", word_timestamps=True, vad_filter=False, beam_size=5,
-                           initial_prompt=(glossario + " " + testo).strip())
+                           initial_prompt=(glossario + " " + testo).strip() if prompt else None)
     ww = []
     for s in segs:
         for w in s.words:

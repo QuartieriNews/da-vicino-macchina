@@ -604,6 +604,34 @@ tl.fromTo("#fs", { opacity: 0 }, { opacity: 1, duration: 0.35 }, 0.2);
 """)
 sfx("whoosh2", FINE, -14)
 
+# Formato 2027 (revisione delle rubriche, approvata da Riccardo il 23/12): invito a seguire la pagina tra 8 e 13 s,
+# in alto sopra l'etichetta, mai insieme al cartellino del nome. Si accende con VIP_2027=1 o "formato_2027" nella scheda.
+NUOVO = bool(spec.get("formato_2027")) or os.environ.get("VIP_2027") == "1"
+T_SEGUI = None
+if NUOVO:
+    HANDLE = {"prati": "@pratidavicino", "triestesalario": "@triestesalariodavicino", "montesacro": "@montesacrodavicino",
+              "pietralata": "@pietralatadavicino", "centocelle": "@centocelledavicino", "torreangela": "@torreangeladavicino",
+              "cinecitta": "@cinecittadavicino", "garbatella": "@garbatelladavicino", "torrino": "@torrinodavicino",
+              "ostia": "@ostiadavicino", "marconi": "@marconidavicino", "monteverde": "@monteverde.davicino",
+              "aurelio": "@aureliodavicino", "primavalle": "@primavalledavicino", "cassia": "@cassiadavicino"}
+    import unicodedata
+    chiave = re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", spec["pagina"].lower()).encode("ascii", "ignore").decode())
+    handle = spec.get("handle") or HANDLE.get(chiave, "@quartierinews")
+    occupato = [(nc_t - 0.3, nc_t + 4.0)] if nc_t is not None else []
+    T_SEGUI = next((t / 2 for t in range(16, 27) if all(not (a_ < t / 2 + 4.6 and t / 2 < b_) for a_, b_ in occupato)), 8.5)
+    comps["segui"] = scene("segui", 4.6, f"""
+#root .sg2{{position:absolute;left:66px;top:96px;display:flex;align-items:center;gap:20px;padding:14px 34px 16px 16px;border-radius:999px;background:#0A0E16EE;box-shadow:inset 0 0 0 3px #ffffff60,0 14px 40px #0009}}
+#root .sg2 i{{flex:none;width:84px;height:84px;border-radius:50%;background:{spec['color']};box-shadow:inset 0 0 0 5px #FBF6EC66;display:grid;place-items:center;font:700 58px/1 Inter;color:#FBF6EC;font-style:normal}}
+#root .sg2 b{{display:block;font:800 40px/1.1 Inter;color:#FBF6EC;white-space:nowrap}}
+#root .sg2 span{{display:block;margin-top:6px;font:italic 400 36px/1.1 "Instrument Serif";color:#F2C14E;white-space:nowrap}}
+""", f"""
+    <div class="sg2" id="sg2"><i>+</i><div><b>Segui {esc(handle)}</b><span>le persone del tuo quartiere</span></div></div>
+""", """
+      tl.fromTo("#sg2", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0);
+      tl.to("#sg2", { opacity: 0, duration: 0.3 }, 4.3);
+""")
+    sfx("ding", T_SEGUI, -16)
+
 for k, html in comps.items():
     open(f"{HF}/compositions/{k}.html", "w").write(html)
 
@@ -619,6 +647,9 @@ hosts += (f'      <div id="sottotitoli" class="clip" data-composition-id="sottot
           f'data-start="0" data-duration="{FINE}" data-track-index="4" data-track-kind="graphics" style="z-index:70"></div>\n'
           f'      <div id="fine" class="clip" data-composition-id="fine" data-composition-src="compositions/fine.html" '
           f'data-start="{FINE}" data-duration="{EC}" data-track-index="5" data-track-kind="graphics" style="z-index:80"></div>\n')
+if T_SEGUI is not None:
+    hosts += (f'      <div id="segui" class="clip" data-composition-id="segui" data-composition-src="compositions/segui.html" '
+              f'data-start="{T_SEGUI}" data-duration="4.6" data-track-index="6" data-track-kind="graphics" style="z-index:75"></div>\n')
 vg = min(3.98, db(-16 - lufs(f"{A}/audio/voce.mp3")))
 audio = f'      <audio id="voce" class="clip" src="assets/audio/voce.mp3" data-start="{VOFF}" data-duration="{min(VDUR, TOTAL - VOFF):.3f}" data-track-index="10" data-volume="{vg:.3f}"></audio>\n'
 SFXV = {k: min(3.98, db(-3 - peak(f"{A}/audio/{f}"))) for k, f in SFX.items()}
