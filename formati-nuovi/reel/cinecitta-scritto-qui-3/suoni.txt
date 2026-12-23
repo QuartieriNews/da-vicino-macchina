@@ -1,0 +1,51 @@
+tGi = A('giovanni')-.3
+tUr = A('urbana.')-.35
+P2 = A('davanti')-.5
+tNo = A('non')-.2
+tIn = A("l'ingresso")-.2
+P3 = A('suo')-.5
+tGa = A('garzone')-.3
+tFr = A('lì')-.4
+tPa = A('prima')-.5
+tCh = A('chi')-.3
+P4 = A('questa')-.45
+T5 = A('tu,')-.4
+carta | .03 | -14
+botto | A('cinecittà')+.1 | -13
+tic | [.4+i*.21 for i in range(44)] | -19
+carta | A('via')-.1; A('febbraio')-.1; A('giovanni')-.05; A('sedici')-.1; tUr | -9
+tonfo | A('via')+.25 | -10
+nota2 | A('giovanni') | -12
+carta | P2; P3 | -5 | .75
+vento | P2+.05; P3+.05 | -10
+tonfo | P2+.5; P3+.5 | -12
+botto | A('cinecittà',1)-.03 | -8
+carta | A('nuovi,')-.1; A('finiti.')-.25 | -9
+germoglio2 | tNo; tNo+.12 | -11
+toc | [tNo+.35+i*.28 for i in range(6)] | -10
+scricchio | tIn+.05 | -8 | .8
+carta | A("l'ingresso")-.05; A('intimidisce.')-.15 | -9
+boato-01.wav | tIn+.3 | -17 | 1 | 1.2
+carta | A('lavoro')-.15; A('garzone')-.05; A('bar')-.05 | -9
+scricchio | tGa | -6 | 1.3
+tonfo | tGa+.62 | -8
+blob2 | tGa+.66 | -10
+vento | tFr-.4 | -12
+blob3 | tFr+.15 | -11
+carta | A('responsabile,')-.05; A('franco')-.15; A('prima')-.1; A('dietro')-.1 | -9
+toc | [tPa+.1+i*.2 for i in range(6)] | -12
+raggio | A('bancone.')-.15 | -19 | 1 | .9
+nota4 | A('bancone.')-.1 | -11
+blob1 | tCh+.12 | -9
+blob2 | tCh+.34 | -9
+blob3 | tCh+.56 | -9
+carta | A('chi')-.05; A("dall'altra")-.05 | -9
+vento | P4-.22 | -7
+tonfo | P4+.45 | -8
+carta | A('bar',1)-.05; A('walter')-.05; A('walter')+.1 | -9
+vento | T5-.05 | -8
+carta | A('ricordi')-.05; A('primo')-.25; A('lavoro?')-.15 | -7
+blob1 | A('ricordi') | -12
+blob2 | A('primo')-.2 | -12
+botto | A('lavoro?')-.1 | -11
+nota4 | Z('lavoro?')+.15 | -11
