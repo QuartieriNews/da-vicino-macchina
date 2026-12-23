@@ -47,3 +47,10 @@ Pacchetti npm `@fontsource` (Abril Fatface, IM Fell Double Pica, Oswald, Instrum
 
 ## Ritmo (richiesta di Riccardo, 23/12, 12:19)
 Tra una data e l'altra servono pause vere: circa 0,7-0,8 s prima della frase con l'anno nuovo, passaggio della telecamera di almeno 1 s, l'anno d'arrivo fermo sullo schermo per circa 1 s.
+
+### Quizzone e «Una è falsa» con un solo file (23/12 sera)
+- `tools/copione.sh <nome>`: riallinea la voce al testo esatto di `voci/<nome>.txt` e stampa le frasi numerate.
+- `kit/quizzone.js` + `kit/stile-strappo.css`: motore dei manifesti strappati. `QUIZ.quizzone({...})` per il Quizzone, `QUIZ.falsa({...})` per «Una è falsa» (le opzioni sono nel commento sopra ogni funzione). Nella scena restano solo i disegni: due esempi completi in `reel/aurelio-09-quizzone-1` e `reel/aurelio-11-una-e-falsa-3`.
+- `tools/crea_quizzone.sh <cartella> <QUARTIERE> <handle> <titolo>`: monta la pagina.
+- `tools/effetti_quiz.py` e `tools/effetti_falsa.py`: mettono da soli i suoni nei tempi giusti.
+- Le scritte dentro i fogli strappati vanno a y 120 o più in basso: più in alto le mangia il bordo strappato.

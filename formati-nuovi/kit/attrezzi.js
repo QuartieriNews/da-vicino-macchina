@@ -3,6 +3,7 @@
 window.AT=(function(){var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,TAU=Math.PI*2,PI=Math.PI,g,TT=0;
 var CR='#fbf1da',INK='#1c1016',GI='#f3b73b',BO='#fdf6e6',RO='#d42a1e',VE='#2f7a45',BL='#24365e',ROSSI=['#c4532f','#b5472a','#d0643a','#a83f26','#c95a38'];
 function tempo(t){g=C.K.g;TT=t}
+function usa(x){g=x}
 function cerchio(x,y,rx,ry,r){var p=new Path2D();p.ellipse(x,y,rx,ry===undefined?rx:ry,r||0,0,TAU);return p}
 function rr(x,y,w,h,r){var p=new Path2D();p.roundRect(x,y,w,h,r||0);return p}
 function poli(a){var p=new Path2D();for(var i=0;i<a.length;i+=2)p.lineTo(a[i],a[i+1]);p.closePath();return p}
@@ -61,5 +62,5 @@ function mondo(cx,f){g.save();g.translate(540-cx,0);f();g.restore()}
 // chiusura con la domanda: righe [testo,secondo,misura,sfondo]
 function chiedi(R,y,fine){var Y=y||400,pr=0;R.forEach(function(r,i){var m=r[2]||84;if(i)Y+=(pr+m)*.61;pr=m;C.strip(r[0],540,Y,r[2]||84,{a:seg(TT,r[1]-.1,r[1]+.14),r:i%2?.012:-.018,bg:r[3]});});Y+=(pr+60)*.61+10;C.strip('Scrivilo nei commenti',540,Y,60,{a:seg(TT,fine,fine+.24),bg:INK,c:CR,r:-.008})}
 function schermo(z,cx,cy,f){g.save();g.translate(cx,cy);g.scale(z,z);g.translate(-cx,-cy);f();g.restore()}
-return {tempo:tempo,CR:CR,INK:INK,GI:GI,BO:BO,RO:RO,VE:VE,BL:BL,ROSSI:ROSSI,cerchio:cerchio,rr:rr,poli:poli,forma:forma,pieno:pieno,linea:linea,scritta:scritta,pop:pop,via:via,pp:pp,con:con,et:et,lett:lett,titolo:titolo,coriandoli:coriandoli,foglio:foglio,occhiali:occhiali,baffi:baffi,pinoGrande:pinoGrande,quercia:quercia,salice:salice,cupola:cupola,casetta:casetta,cancello:cancello,mattone:mattone,muro:muro,bar:bar,tavolo:tavolo,tazza:tazza,ciminiera:ciminiera,fornace:fornace,cava:cava,ragno:ragno,auto:auto,fiamma:fiamma,piccione:piccione,piccone:piccone,domanda:domanda,mondo:mondo,chiedi:chiedi,schermo:schermo};
+return {tempo:tempo,usa:usa,CR:CR,INK:INK,GI:GI,BO:BO,RO:RO,VE:VE,BL:BL,ROSSI:ROSSI,cerchio:cerchio,rr:rr,poli:poli,forma:forma,pieno:pieno,linea:linea,scritta:scritta,pop:pop,via:via,pp:pp,con:con,et:et,lett:lett,titolo:titolo,coriandoli:coriandoli,foglio:foglio,occhiali:occhiali,baffi:baffi,pinoGrande:pinoGrande,quercia:quercia,salice:salice,cupola:cupola,casetta:casetta,cancello:cancello,mattone:mattone,muro:muro,bar:bar,tavolo:tavolo,tazza:tazza,ciminiera:ciminiera,fornace:fornace,cava:cava,ragno:ragno,auto:auto,fiamma:fiamma,piccione:piccione,piccone:piccone,domanda:domanda,mondo:mondo,chiedi:chiedi,schermo:schermo};
 })();
