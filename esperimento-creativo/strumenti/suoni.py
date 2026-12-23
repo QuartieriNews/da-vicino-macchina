@@ -88,3 +88,22 @@ d=t(3.0); x=np.zeros(len(d)); s=0
 while s<2.9:
     q=t(.18); put(x,int(s*SR),(.35+.65*s/2.9)*R.uniform(.8,1)*(np.sin(2*np.pi*np.cumsum(120*np.exp(-q*22)+72)/SR)*np.exp(-q*24)+.5*bp(R.normal(size=len(q)),900,5200)*np.exp(-q*48))); s+=.062
 W("rullo",rev(x,.8,7,.15))
+# --- il vetro della nonna
+d=t(1.9); x=.9*np.sin(2*np.pi*np.cumsum(150*np.exp(-d*26)+48)/SR)*np.exp(-d*13)+.9*bp(R.normal(size=len(d)),1800,9000)*np.exp(-d*30)
+for i in range(120):
+    s=int((R.uniform(0,1)**2.4)*1.1*SR); q=t(R.uniform(.05,.34)); f=R.uniform(2100,9800); put(x,s,R.uniform(.05,.30)*np.exp(-s/SR*1.8)*np.sin(2*np.pi*f*q+R.uniform(0,6))*np.exp(-q*R.uniform(14,46)))
+W("vetro",rev(x,.9,7,.18))
+# pallonata
+d=t(.5); W("pallonata",rev(np.sin(2*np.pi*np.cumsum(170*np.exp(-d*30)+82)/SR)*np.exp(-d*15)+.5*bp(R.normal(size=len(d)),500,2600)*np.exp(-d*60),.6,9,.15))
+# gomma che scivola sul vetro
+d=t(.8); f=620+260*np.sin(2*np.pi*2.1*d)-240*d; x=np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*(.5+.5*(np.sin(2*np.pi*31*d)>.1)); W("gomma",bp(x,700,3600)*np.sin(np.pi*d/.8)**.6)
+# manata sul vetro e scotch
+d=t(.4); W("manata",rev(.8*lp(R.normal(size=len(d)),1500)*np.exp(-d*46)+.5*bp(R.normal(size=len(d)),1500,5000)*np.exp(-d*80)+.5*np.sin(2*np.pi*120*d)*np.exp(-d*26),.5,10,.12))
+d=t(.42); g=np.interp(d,np.arange(0,.45,.006),R.uniform(.2,1,75)); W("scotch",bp(R.normal(size=len(d)),2400,9500)*g*np.minimum(1,d/.02)*np.where(d<.32,1,np.exp(-(d-.32)*60)))
+# boato di tribuna
+d=t(2.6); e=np.minimum(1,d/.35)*np.exp(-np.clip(d-.9,0,9)*1.7); x=(bp(R.normal(size=len(d)),380,1500)+.5*bp(R.normal(size=len(d)),1500,3800))*(.8+.2*np.sin(2*np.pi*4.2*d)); W("boato",rev(x*e,1.4,4,.3))
+# rondini
+x=np.zeros(int(3.2*SR))
+for i in range(9):
+    q=t(R.uniform(.08,.2)); f0=R.uniform(4200,6400); put(x,int(R.uniform(0,2.9)*SR),R.uniform(.3,1)*np.sin(2*np.pi*np.cumsum(f0+900*np.sin(2*np.pi*R.uniform(14,26)*q))/SR)*np.sin(np.pi*q/q[-1]))
+W("rondini",rev(x,1.4,4,.5))

@@ -44,6 +44,9 @@ for v in S["voce"]:
         for c in (0,1):
             ir=q.normal(size=n)*np.exp(-np.arange(n)/SR*6.5); ir=sosfilt(butter(2,2600,fs=SR,output="sos"),ir); ir/=np.sqrt((ir**2).sum()); wet.append(fftconvolve(x[:,c],ir)[:len(x)+int(.7*SR)])
         lo=sosfilt(butter(2,[70,190],btype="band",fs=SR,output="sos"),x,axis=0); y=np.zeros((len(x)+int(.7*SR),2)); y[:len(x)]=x+.55*lo; k=int(.019*SR); y[k:k+len(x)]+=.16*x; x=(y+.17*np.stack(wet,1)).astype(np.float32)
+    if v.get("fx")=="cortile":   # voce che sale da un cortile: un rimbalzo sui muri e una coda corta
+        n=int(.7*SR); q=np.random.default_rng(5); ir=q.normal(size=n)*np.exp(-np.arange(n)/SR*8); ir=sosfilt(butter(2,[300,4200],btype="band",fs=SR,output="sos"),ir); ir/=np.sqrt((ir**2).sum()); L0=len(x)+int(.5*SR)
+        y=np.zeros((L0,2)); y[:len(x)]=.86*x; k=int(.085*SR); y[k:k+len(x)]+=.18*x[:,::-1]; x=(y+.20*np.stack([fftconvolve(x[:,c],np.roll(ir,c*173))[:L0] for c in (0,1)],1)).astype(np.float32)
     if v.get("fx")=="vocale":
         s=butter(2,[180,6500],btype="band",fs=SR,output="sos"); x=sosfilt(s,x,axis=0)
     if not v.get("muta"): add(voce,x.astype(np.float32),v["t"])
