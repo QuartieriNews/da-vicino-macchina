@@ -125,6 +125,12 @@ def main(mpath):
         via = f"{m['street']['kind']} {m['street']['name']}"
         righe = [r for r in csv.DictReader(open(f"{MAG}/voci/catalogo-chi-era.csv", encoding="utf-8"))
                  if re.sub(r"\s+", " ", r.get("puntata") or r.get("soggetto") or "").lower().startswith(f"{m['account']} · {via}".lower())]
+        if not righe:   # righe più nuove: «Prati · Chi era? Prati 10, viale Giulio Cesare» → si cerca dal nome del file
+            pagina = re.sub(r"_\d+\w*$", "", m.get("slug", "")).replace("_", "-")
+            sv = unicodedata.normalize("NFD", via.lower())
+            sv = re.sub(r"[^a-z0-9]+", "-", "".join(c for c in sv if unicodedata.category(c) != "Mn")).strip("-")
+            righe = [r for r in csv.DictReader(open(f"{MAG}/voci/catalogo-chi-era.csv", encoding="utf-8"))
+                     if pagina and re.fullmatch(rf"chi-era-{re.escape(pagina)}-{re.escape(sv)}(-v\d+)?\.mp3", r["file"])]
         if not righe:
             raise SystemExit(f"voce non trovata nel catalogo per «{m['account']} · {via}»")
         r = sorted(righe, key=lambda r: (r.get("data", ""), r["file"]))[-1]
