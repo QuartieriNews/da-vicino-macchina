@@ -48,6 +48,8 @@ function gatto(x,y,s,t,o){var g=K.g;o=o||{};var c=o.c||'#e58a3a',c2=o.c2||'#c26a
 function topo(x,y,s,t,o){var g=K.g;o=o||{};var c='#b9b4c8';g.save();g.translate(x,y);g.scale(o.mir?-s:s,s);linea('#e8a0a8',9,function(G){G.moveTo(-60,-14);G.bezierCurveTo(-130,-10,-130,-70,-170,-50+Math.sin(t*5)*12)},8);sag('M-76 0 C-90 -110 30 -120 70 -40 L104 -22 C110 -10 100 0 84 0 Z',c,14);cerchio(6,-104,34,c,8);cerchio(6,-104,20,'#f0b8c0',0);g.save();g.translate(50,-52);g.scale(1,T.batte(t,2));cerchio(0,0,9,INK,0);g.restore();cerchio(108,-20,10,'#e05a6a',4);linea(INK,3,function(G){G.moveTo(92,-14);G.lineTo(120,4);G.moveTo(90,-22);G.lineTo(126,-36)});g.restore()}
 function formica(x,y,s,t){var g=K.g;g.save();g.translate(x,y);g.scale(s,s);linea(INK,6,function(G){[-26,0,26].forEach(function(z,i){var w=Math.sin(t*16+i*2)*8;G.moveTo(z*.6,-22);G.lineTo(z+w,-2);G.moveTo(z*.6,-22);G.lineTo(z-w,2)});G.moveTo(44,-44);G.lineTo(66,-70);G.moveTo(50,-40);G.lineTo(80,-58)},5);cerchio(-34,-28,22,'#5a2a22',5);cerchio(2,-26,15,'#6b3428',5);cerchio(38,-34,18,'#5a2a22',5);cerchio(45,-38,5,'#fff',0);g.restore()}
 return{elefante:elefante,giraffa:giraffa,leone:leone,gatto:gatto,topo:topo,formica:formica}})();
+// anni Venti: mai un braccio solo alzato (sembrerebbe un saluto romano). Se ne sale uno, sale anche l'altro; chi ha qualcosa in mano (mano) resta com'e'
+(function(){var at0=CARTA.attore,PI=Math.PI;CARTA.attore=function(S,x,y,h,o){o=o||{};var u1=o.b1<-.25||o.b1>PI+.25,u2=o.b2<-.25&&o.b2>-PI;if(!o.mano&&u1!==u2){o=Object.assign({},o);if(u2)o.b1=-PI-o.b2;else o.b2=PI-(o.b1<0?o.b1+2*PI:o.b1)}return at0(S,x,y,h,o)}})();
 // attrezzi comuni ai Quizzone di Trieste-Salario (Lo strappo, motore kit/quizzone.js)
 var QZ=(function(){var L=LAB,E=L.E,seg=L.seg,clamp=L.clamp,lerp=L.lerp,C=CARTA,K=C.K,P=C.P,T=TS,Q=QUIZ,M=Q.M,te=Q.testo,TAU=Math.PI*2,PI=Math.PI,NE=Q.NE,GG=Q.GG,RR=Q.RR,CC=Q.CC,BO='#fdf6e6';
 // primo foglio: i quartieri, l'anno, a chi e' rivolta la domanda
@@ -93,7 +95,7 @@ var CA=[carta('#24508a','#2f5f9c','QUARTIERE','SAVOIA',function(){scudo(480,330,
 /* ---- dentro la carta giusta ---- */
 function dentro(t){var p1=E.io(seg(t,tLo-.4,tLo+.15)),i;
  if(p1<1)S_(function(){g.translate(-p1*970,0);g.beginPath();g.rect(0,0,970,740);g.clip();M.raggi(g,480,420,18,'#8cc8dc','#9dd2e2');C.striscia(-60,1040,420,400,'#8fbf6a',C.ondina(220,20,1),{om:.12});[[70,.62],[900,.6]].forEach(function(q,j){AT.pinoGrande(q[0],540,q[1],j)});QZ.villa(480,520,1.02,{});C.striscia(-60,1040,540,400,'#7aa95a',C.ondina(200,8,2),{om:.12});g.fillStyle='#ecd9ae';g.beginPath();g.moveTo(440,548);g.lineTo(520,548);g.lineTo(700,760);g.lineTo(260,760);g.fill();
-  var kr=E.back(seg(t,tRes-.1,tRes+.25));if(kr>0)C.attore(B.re,250,712,350*kr,{b1:PI*.62,b2:-PI*.34+Math.sin(t*7)*.12,l:170});
+  var kr=E.back(seg(t,tRes-.1,tRes+.25));if(kr>0)C.attore(B.re,250,712,350*kr,{b1:PI*.62,b2:PI*.38+Math.sin(t*3)*.05,l:170});
   if(t<tIl+.1){var z=1-E.i(seg(t,tIl-.25,tIl+.1));S_(function(){g.translate(480,330);g.scale(z,z);scudo(0,20,1.25)})}
   sca('QUARTIERE SAVOIA',tR+.1,480,118,100,'Bow',GG,{bg:NE,w:800,r:-.015,b:tRes-.1});sca('la casa del re, qui accanto',tRes-.05,480,112,74,'Fel',CC,{st:'italic ',bg:RR,w:730,r:-.012,b:tOg-.1});
   // il cartello della villa si gira
