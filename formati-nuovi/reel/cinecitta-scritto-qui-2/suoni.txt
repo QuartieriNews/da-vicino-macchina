@@ -1,0 +1,53 @@
+tC = A('campo')
+tQ = A('quattro')
+P2 = A('ines')-.45
+P3 = A('simone',1)-.5
+P4 = A('nasce')-.75
+P5 = A('questa')-.45
+T5 = A('e',3)-.3
+tT = A('tempesta')
+carta | .03 | -14
+botto | A('1947') | -13
+vento | A('negli')-.1 | -14
+carta | A('studi')-.05; A('cinema')-.05; tC-.05; A('profughi')+.2; tQ-.05 | -9
+germoglio2 | tC-.25; tC-.1 | -12
+vento | tQ-.45 | -12
+blob1 | tQ-.1; tQ+.14 | -11
+blob2 | tQ+.02; tQ+.26 | -11
+carta | P2; P3; P4 | -5 | .75
+vento | P2+.05; P3+.05; P4+.05 | -10
+tonfo | P2+.5; P3+.5; P4+.5 | -13
+blob1 | A('ines') | -9
+blob2 | A('bambina') | -9
+blob3 | A('ermete') | -9
+blob1 | A('simone') | -9 | 1.2
+vento | A('ines',1)-.45 | -12
+tonfo | A('ines',1)-.1 | -12
+nota1 | A('genitori') | -13
+vento | A('bambina',1)-.35 | -12
+carta | A('non')-.05 | -9
+tic | [A('parla')-.05+i*.16 for i in range(3)] | -9
+carta | A('simone',1)-.05; A('porta')-.05 | -9
+vento | tT-.4 | -5
+chi-era-nave-a-vela-nel-mare-grosso-02.mp3 | tT-.2 | -12 | 1 | 3.2
+botto | tT+.18; tT+1.03 | -5
+strappo2 | tT+.15; tT+1.0 | -10
+carta | A('la')-.08; A('shakespeare')-.1 | -9
+blob2 | A('convince')-.05; A('convince')+.07; A('convince')+.19 | -10
+nota3 | A('altri')-.1 | -11
+botto | A('scena') | -9
+raggio | A('nasce')-.05 | -14 | 1 | 1.2
+vento | A('nasce')-.05 | -8
+nota4 | A('compagnia') | -8
+chi-era-applausi-all-opera-01.mp3 | A('compagnia')+.15 | -13 | 1 | 1.5
+carta | A('può')-.05; A('ridare')-.05 | -9
+vento | P5-.22 | -7
+tonfo | P5+.45 | -8
+carta | A('la',1)-.05; A('altea')-.05; A('altea')+.1 | -9
+vento | T5-.05 | -8
+carta | A('cinecittà',2); A('sei'); A('palcoscenico') | -7
+blob1 | A('cinecittà',2) | -12
+blob2 | A('sei') | -12
+botto | A('palcoscenico') | -11
+nota4 | Z('palcoscenico')+.15 | -11
+carta | Z('palcoscenico')+.12 | -8
