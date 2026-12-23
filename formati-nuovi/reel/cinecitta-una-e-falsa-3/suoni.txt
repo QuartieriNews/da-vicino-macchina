@@ -1,0 +1,58 @@
+TT = [A('uno.')-.28,A('due.')-.32,A('tre.')-.32]
+TB = A('quale')-.42
+CO = [A('secondi')+.62+i*.88 for i in range(4)]
+V2 = A('vero.')-.1
+V3 = A('vero.',1)-.1
+FA = A('falso')-.08
+CI = A("l'avevi")
+TN = 43.85
+buchi = [[CO[0]-.1,V2-.1,-9],[FA-.55,FA,-18]]
+perche-proiettore.mp3 | 0.0 | -24 | 1 | 3.6
+toc | .12; [q+.05 for q in TT]; TB+.1; CO; V2+.1; V3+.1; FA+.06; CI; TN+.75 | -7
+carta | .05 | -14
+strappo1 | TT[0]-.02 | 0 | .8
+strappo4 | TT[0]+.12 | -3 | .85
+strappo2 | TT[1]-.02 | 0 | .8
+strappo3 | TT[1]+.12 | -3 | .85
+strappo3 | TT[2]-.02 | 0 | .8
+strappo2 | TT[2]+.12 | -3 | .85
+tonfo | [q+.5 for q in TT] | -10
+nota1 | TT[0]+.35 | -12
+nota2 | TT[1]+.35 | -12
+nota3 | TT[2]+.35 | -12
+blocco | A('quadrata')-.1 | -14
+raggio | A('larga')-.05 | -20 | 1 | .9
+botto | A('40')+.3 | -14
+brace | A('scaldarsi')-.1 | -16
+carta | A('bruciarono')-.05 | -8
+vento | A('bruciarono')+.1 | -14
+vento | TB | -8
+carta | TB+.3; TB+.4 | -7
+botto | TB+.35 | -9
+tic | CO | -2
+battito | [q+.03 for q in CO] | -6
+riser | CO[3]-.75 | -10
+strappo1 | V2 | -1
+nota3 | V2+.23 | -8
+strappo2 | V3 | -1
+nota4 | V3+.23 | -8
+strappo4 | FA | 1 | .85
+strappo3 | FA+.07 | -3
+botto | FA+.12 | -2
+vento | FA+.42 | -10
+penna-carta-01.wav | A('nel')-.05 | -20
+tonfo | A('terreni')-.1 | -10
+carta | A('guatralis')-.05 | -8
+nota2 | A('guatralis') | -14
+tic | [A('storpiato')+.1+i*.105 for i in range(8)] | -9 | .8
+blob2 | A('storpiato')+1.0 | -12
+nota4 | A('quadraro',1) | -12
+vento | CI-.42 | -10
+botto | CI | -9
+botto | A('scrivi') | -12
+blob1 | A('scrivi')+.15 | -9
+blob2 | A('scrivi')+.31 | -9
+blob3 | A('scrivi')+.47 | -9
+carta | A('numero')-.05 | -9
+carta | TN+.02 | -5 | .7
+vento | TN+.04 | -13
