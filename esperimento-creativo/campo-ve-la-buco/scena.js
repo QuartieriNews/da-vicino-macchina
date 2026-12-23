@@ -94,7 +94,7 @@ function foglio(q,t,i){var t0=T[q.k];if(t<t0-.26)return;var h=E.o(seg(t,t0-.26,t
 function mano(im,x,y,u,r){var s=u/360,i=IM[im];g.save();g.translate(x,y);g.rotate(r||0);g.scale(s,s);g.save();g.shadowColor='rgba(36,8,60,.45)';g.shadowBlur=24;g.shadowOffsetX=16;g.shadowOffsetY=18;g.drawImage(i,-367,-547);g.restore();if(im==='mano'){var P=Math.round(.99*360),H=i.naturalHeight;for(var k=1;k<4;k++)g.drawImage(i,0,H-P,655,P,-367,-547+H-3+(k-1)*(P-1),655,P)}g.restore()}
 function mani(t){
   // pugno col ferro da calza
-  var a=T.buco-.12,b=T.ndo-.10;if(t>a&&t<b+.3){var h=E.back(seg(t,a,a+.3))*(1-E.i(seg(t,b,b+.25))),w=Math.sin(t*15)*.05+Math.sin(t*4)*.05,pu=T.buco+PA.buco[3][1],st=t>pu?Math.exp(-(t-pu)*4)*Math.abs(Math.sin((t-pu)*16))*-130:0;g.save();g.translate(620,lerp(2500,1330,h)+st);g.rotate(.10+w);var u=330;
+  var a=T.buco-.12,b=T.ndo-.10;if(t>a&&t<b+.3){var h=E.back(seg(t,a,a+.3))*(1-E.i(seg(t,b,b+.25))),w=Math.sin(t*15)*.05+Math.sin(t*4)*.05,pu=T.buco+PA.buco[3][1],st=t>pu?Math.exp(-(t-pu)*4)*Math.abs(Math.sin((t-pu)*16))*-130:0;g.save();g.translate(620,lerp(2500,1425,h)+st);g.rotate(.10+w);var u=330;
       g.save();g.translate(-.33*u,-.30*u);g.rotate(-.05);g.beginPath();g.moveTo(0,40);g.lineTo(0,-560);riga(IN,24);g.beginPath();g.moveTo(0,40);g.lineTo(0,-548);riga('#dfe6f0',12);poly([[-12,-552],[12,-552],[0,-620]]);g.fillStyle='#dfe6f0';g.fill();riga(IN,6);g.restore();mano('pugno',0,0,u,0);g.save();g.translate(-.335*u,.62*u);g.restore();g.restore()}
   // «ar campo!»: la mano che caccia via
   a=T.arcampo-.10;b=T.domenica+DU.domenica-.25;if(t>a&&t<b+.3){h=E.back(seg(t,a,a+.26))*(1-E.i(seg(t,b,b+.25)));mano('mano',760,lerp(2700,1690,h),300,.34+Math.sin(t*9)*.10*(t<T.domenica+.3?1:.35))}
@@ -106,7 +106,7 @@ function urlo(R,x,y,w,h,t0,t1,c,r,sz,coda){return function(t){if(t<t0||t>t1+.16)
 var URLI=[urlo([['AHÓ!',250,88,RO]],540,560,300,150,T.aho-.02,T.stadio-.02,RO,-.06),
  urlo([['CENTOCELLE',150,-34,GI],['NUN È ’NO STADIO!',118,104]],540,590,420,190,T.stadio,T.scusi+.05,IN,-.03),
  urlo([['SCUSI, SIGNO’!',84,28]],420,1060,235,70,T.scusi+.02,T.buco+.10,IN,.03,0,[30,130,150]),
- urlo([['LA PROSSIMA VORTA',96,-40],['VE LA BUCO!',170,112,RO]],530,520,430,185,T.buco+.05,T.ndo-.10,IN,.02),
+ urlo([['’A PROSSIMA VORTA',96,-40],['V’A BUCO!',190,112,RO]],530,520,430,185,T.buco+.05,T.ndo-.10,IN,.02),
  urlo([['E ’NDO GIOCAMO?',92,30]],440,1050,265,76,T.ndo+.02,T.arcampo-.06,IN,-.03,0,[30,150,160])];
 function titolo(t){var a=T.arcampo+.02,b=T.f1-.18;if(t<a||t>b+.2)return;var e=E.i(seg(t,b,b+.18)),R=[['TUTTI',270,470],['AL CAMPO',250,720]];g.save();g.translate(540,0);g.translate(0,-e*1300);R.forEach(function(q,i){var p=E.back(seg(t,a+i*.10,a+i*.10+.2)),u=t-a;if(p<=0)return;g.save();g.translate(0,q[2]);g.rotate(-.035);g.scale(p*(1+.012*Math.sin(u*8+i)),p);var s=q[1];g.font=s+'px Ban';g.textAlign='center';g.letterSpacing='4px';var m=g.measureText(q[0]).width;if(m>900){s*=900/m;g.font=s+'px Ban'}g.lineJoin='round';g.strokeStyle=IN;g.lineWidth=46;g.strokeText(q[0],0,0);g.fillStyle=IN;g.fillText(q[0],10,16);g.strokeStyle='#fff';g.lineWidth=20;g.strokeText(q[0],0,0);g.fillStyle=i?GI:RO;g.fillText(q[0],0,0);g.restore()});
   var p=E.back(seg(t,T.domenica,T.domenica+.22));if(p>0){g.save();g.translate(0,870);g.rotate(-.035);g.scale(p,p);g.font='800 62px Bri';g.letterSpacing='-1.5px';g.textAlign='center';var w=g.measureText('domenica 13 dicembre').width;rr(-w/2-38,-62,w+76,92,46);g.fillStyle=IN;g.fill();g.fillStyle='#fff';g.fillText('domenica 13 dicembre',0,6);g.restore()}

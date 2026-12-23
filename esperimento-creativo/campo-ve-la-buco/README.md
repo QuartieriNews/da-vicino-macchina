@@ -9,3 +9,10 @@ Una pallonata spacca il vetro della nonna; lei ripara il vetro con tre foglietti
 
 Per farne un modello: `FO` e i testi in una scheda presa dai dati del calcio (`calcio/`), il caso con 1 o 2 partite (Prati),
 e 4-5 scenette d'apertura da alternare, perché la stessa battuta ogni venerdì stanca.
+
+## Le voci romane
+
+Il romanesco letto dai modelli TTS «sembra un italiano che fa il dialetto». Tra cinque prove è stato scelto un modello Live (audio nativo):
+`strumenti/live.py gemini-3.8-live Sulafat uscita.wav testi/campo-n.personaggio testi/campo-n.stile` (nonna) e `Zephyr` con i file `campo-k` (ragazzino).
+Il personaggio e la battuta vanno scritti **in romanesco**, come si pronuncia («'A prossima vorta v'a buco!»), non in italiano con l'ordine «parla romano».
+Il modello può cambiare le parole: dopo ogni lettura si trascrive frase per frase e si confronta. Si fanno 2-3 letture e si tiene la più fluida.

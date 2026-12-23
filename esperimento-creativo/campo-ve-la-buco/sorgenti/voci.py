@@ -1,10 +1,10 @@
 """voci.py: taglia le voci della nonna e del ragazzino, calcola la scaletta di «Tutti al campo», scrive mix.json e assets/tempi.js"""
 import subprocess, json, os, soundfile as sf, numpy as np
 V="/home/claude/lab/voci"; D=f"{V}/campo"; R7="/home/claude/lab/r7"; os.makedirs(D,exist_ok=True); al={n:json.load(open(f"{V}/campo-{n}.json")) for n in("n","k")}
-C=[("aho","n",[(0,.50)],"Ahó!",1.0,1),("stadio","n",[(.95,2.90)],"Centocelle nun è 'no stadio!",1.10,1),("buco","n",[(3.32,6.12)],"La prossima vorta, ve la buco!",1.16,1),("arcampo","n",[(6.34,7.28)],"Ar campo!",1.0,1),("domenica","n",[(7.98,9.82)],"Domenica, so' tre partite.",1.14,1),
- ("p1","n",[(10.24,11.18),(11.50,15.38)],"Undici e mezza. Casal Barriera, Villa Adriana. Via Felice de Andreis.",1.20,1),("p2","n",[(15.72,16.64),(16.88,18.62),(18.78,20.78)],"Due e mezza. Magnitudo, Villalba. Via di Centocelle, cento.",1.20,1),("p3","n",[(20.98,24.74)],"E alle tre. Spes Mundial, Lanuvio. Via Galatea.",1.14,1),
- ("fila","n",[(25.28,26.84)],"Io? Sto in prima fila!",1.08,1),("quale","n",[(27.14,28.6)],"E te, a quale vai?",1.04,1),
- ("scusi","k",[(0,.82)],"Scusi, signo'!",1.05,1.16),("ndo","k",[(1.22,2.28)],"E 'ndo giocamo?",1.05,1.16),("lei","k",[(3.56,4.42)],"E lei ce viene?",1.0,1.16)]
+C=[("aho","n",[(0,.75)],"Ahó!",1.08,1),("stadio","n",[(.76,3.16)],"Centocelle nun è 'no stadio!",1.12,1),("buco","n",[(3.72,5.86)],"'A prossima vorta, v'a buco!",1.08,1),("arcampo","n",[(6.45,7.50)],"Ar campo!",1.05,1),("domenica","n",[(7.96,10.22)],"Domenica, ce so' tre partite.",1.15,1),
+ ("p1","n",[(10.64,14.22),(14.46,16.66)],"Undici e mezza. Casal Barriera, Villa Adriana. Via Felice de Andreis.",1.22,1),("p2","n",[(17.18,19.97),(20.24,22.60)],"Due e mezza. Magnitudo, Villalba. Via di Centocelle, cento.",1.22,1),("p3","n",[(22.97,23.86),(24.18,25.78),(25.95,26.82),(27.04,28.38)],"E alle tre. Spes Mundial, Lanuvio. Via Galatea.",1.19,1),
+ ("fila","n",[(28.99,29.56),(29.69,31.06)],"Io? Sto 'n prima fila!",1.10,1),("quale","n",[(31.48,32.08),(32.32,33.32)],"E te, a quale vai?",1.10,1),
+ ("scusi","k",[(0,.94)],"Scusi, signo'!",1.0,1.10),("ndo","k",[(1.46,2.42)],"E 'ndo giocamo?",1.0,1.10),("lei","k",[(2.92,3.84)],"E lei ce viene?",1.0,1.10)]
 righe=[];du={};pa={}
 for k,(n,s,tr,txt,tp,to) in enumerate(C):
     x,sr=sf.read(f"{V}/campo-{s}.wav"); y=[]
