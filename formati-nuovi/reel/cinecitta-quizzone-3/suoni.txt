@@ -1,0 +1,62 @@
+T1 = A('sotto')-.3
+T2 = A('un',1)-.3
+TB = A('scuola',1)-.62
+OP = [A('scuola',1)-.05, A('scuola',2)-.05, A('scuola',3)-.05]
+CO = [A('secondi')+.55+i*.86 for i in range(5)]
+R = A('scuola',4)-.08
+S7 = A('725',1)
+D = A("l'aprì")-.25
+LI = A('lì')-.25
+RA = A('raddoppi')-.15
+TN = 41.05
+buchi = [[CO[0]-.1,R-.1,-8],[R-.5,R,-14]]
+carta | .05 | -14
+botto | A('1969') | -8
+carta | A('una')-.05 | -8
+strappo1 | T1-.02 | 0 | .8
+strappo4 | T1+.12 | -3 | .85
+strappo2 | T2-.02 | 0 | .8
+strappo3 | T2+.12 | -3 | .85
+tonfo | T1+.5; T2+.5; D+.5; LI+.5 | -10
+nota1 | A('vivono') | -14
+nota2 | A('vivono')+.24 | -14
+nota3 | A('vivono')+.48 | -14
+carta | A('centinaia')-.05 | -8
+penna-carta-01.wav | A('una',1)-.1; A('loro')-.1 | -16
+botto | A('come') | -11
+vento | TB-.15 | -8
+carta | OP | -5
+tonfo | [q+.12 for q in OP] | -8
+blob1 | OP[0]+.15 | -10
+blob2 | OP[1]+.15 | -10
+blob3 | OP[2]+.15 | -10
+tic | CO | -2
+battito | [q+.03 for q in CO] | -6
+riser | CO[4]-.75 | -10
+strappo2 | R+.05 | -1
+strappo4 | R+.23 | -2 | .9
+vento | S7-.3 | -8
+botto | S7+.05 | -2
+nota4 | S7+.08 | -7
+nota3 | S7+.08 | -9
+strappo1 | D-.02 | 0 | .85
+strappo3 | D+.12 | -3 | .85
+carta | A('don')-.05; A('sardelli')-.05 | -9
+blob1 | A('dentro') | -11
+strappo2 | LI-.02 | 0 | .85
+strappo4 | LI+.12 | -3 | .85
+carta | A('famiglie',1)-.05; A('sud')-.3 | -9
+raggio | A('anni')+.1 | -20 | 1 | .9
+blob2 | A('primi') | -11
+strappo1 | RA-.02 | 1 | .8
+strappo4 | RA+.1 | -2 | .85
+botto | RA+.14 | -4
+tonfo | [A('725',2)+i*.16 for i in range(3)] | -5
+nota1 | A('725',2) | -11
+nota2 | A('725',2)+.16 | -11
+nota3 | A('725',2)+.32 | -11
+vento | A('perché')-.25 | -11
+blob3 | A('numero') | -8
+botto | A('rispondi') | -10
+carta | TN+.02 | -5 | .7
+vento | TN+.04 | -13
