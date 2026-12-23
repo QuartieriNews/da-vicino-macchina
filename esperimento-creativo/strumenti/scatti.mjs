@@ -1,0 +1,7 @@
+// scatti.mjs <cartella> <uscita.jpg> t1 t2 ... : fotogrammi di prova con Chrome, senza HyperFrames
+import {createRequire} from 'module';const require=createRequire('/home/claude/lab/tools/');const p=require('puppeteer-core');import fs from 'fs';import path from 'path';import {execFileSync} from 'child_process';
+const [dir,out,...T]=process.argv.slice(2);const b=await p.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--allow-file-access-from-files','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--force-device-scale-factor=1'],headless:'new',protocolTimeout:600000});
+const pg=await b.newPage();await pg.setViewport({width:1080,height:1920});pg.on('console',m=>console.log('console',m.text()));pg.on('pageerror',e=>console.log('ERRORE',e.message));
+await pg.goto('file://'+path.resolve(dir)+'/index.html');await pg.evaluate(()=>document.fonts.ready);await new Promise(r=>setTimeout(r,500));
+fs.mkdirSync('/tmp/sc',{recursive:true});const F=[];let i=0;for(const t of T){const t0=Date.now();await pg.evaluate(t=>{const l=window.__timelines.main;l.seek(+t,false);if(window.PAINT)window.PAINT(+t)},t);const f=`/tmp/sc/${process.pid}-${String(i++).padStart(3,'0')}.jpg`;await pg.screenshot({path:f,type:'jpeg',quality:88});F.push(f);if(i<4)console.log('t',t,Date.now()-t0,'ms')}await b.close();
+const n=F.length,c=Math.min(n,n>8?6:4);execFileSync('montage',[...F,'-tile',c+'x','-geometry',(n>8?'330x587':'480x854')+'+6+6','-background','#222',out]);F.forEach(f=>fs.unlinkSync(f));
