@@ -48,6 +48,8 @@ function gatto(x,y,s,t,o){var g=K.g;o=o||{};var c=o.c||'#e58a3a',c2=o.c2||'#c26a
 function topo(x,y,s,t,o){var g=K.g;o=o||{};var c='#b9b4c8';g.save();g.translate(x,y);g.scale(o.mir?-s:s,s);linea('#e8a0a8',9,function(G){G.moveTo(-60,-14);G.bezierCurveTo(-130,-10,-130,-70,-170,-50+Math.sin(t*5)*12)},8);sag('M-76 0 C-90 -110 30 -120 70 -40 L104 -22 C110 -10 100 0 84 0 Z',c,14);cerchio(6,-104,34,c,8);cerchio(6,-104,20,'#f0b8c0',0);g.save();g.translate(50,-52);g.scale(1,T.batte(t,2));cerchio(0,0,9,INK,0);g.restore();cerchio(108,-20,10,'#e05a6a',4);linea(INK,3,function(G){G.moveTo(92,-14);G.lineTo(120,4);G.moveTo(90,-22);G.lineTo(126,-36)});g.restore()}
 function formica(x,y,s,t){var g=K.g;g.save();g.translate(x,y);g.scale(s,s);linea(INK,6,function(G){[-26,0,26].forEach(function(z,i){var w=Math.sin(t*16+i*2)*8;G.moveTo(z*.6,-22);G.lineTo(z+w,-2);G.moveTo(z*.6,-22);G.lineTo(z-w,2)});G.moveTo(44,-44);G.lineTo(66,-70);G.moveTo(50,-40);G.lineTo(80,-58)},5);cerchio(-34,-28,22,'#5a2a22',5);cerchio(2,-26,15,'#6b3428',5);cerchio(38,-34,18,'#5a2a22',5);cerchio(45,-38,5,'#fff',0);g.restore()}
 return{elefante:elefante,giraffa:giraffa,leone:leone,gatto:gatto,topo:topo,formica:formica}})();
+// anni Venti: mai un braccio solo alzato (sembrerebbe un saluto romano). Se ne sale uno, sale anche l'altro; chi ha qualcosa in mano (mano) resta com'e'
+(function(){var at0=CARTA.attore,PI=Math.PI;CARTA.attore=function(S,x,y,h,o){o=o||{};var u1=o.b1<-.25||o.b1>PI+.25,u2=o.b2<-.25&&o.b2>-PI;if(!o.mano&&u1!==u2){o=Object.assign({},o);if(u2)o.b1=-PI-o.b2;else o.b2=PI-(o.b1<0?o.b1+2*PI:o.b1)}return at0(S,x,y,h,o)}})();
 // attrezzi comuni ai Quizzone di Trieste-Salario (Lo strappo, motore kit/quizzone.js)
 var QZ=(function(){var L=LAB,E=L.E,seg=L.seg,clamp=L.clamp,lerp=L.lerp,C=CARTA,K=C.K,P=C.P,T=TS,Q=QUIZ,M=Q.M,te=Q.testo,TAU=Math.PI*2,PI=Math.PI,NE=Q.NE,GG=Q.GG,RR=Q.RR,CC=Q.CC,BO='#fdf6e6';
 // primo foglio: i quartieri, l'anno, a chi e' rivolta la domanda
@@ -100,7 +102,7 @@ function dentro(t){var p1=E.io(seg(t,tP2-.35,tP2+.2)),p2=E.io(seg(t,tLa-.35,tLa+
  if(p1<1)S_(function(){g.translate(-p1*970,0);g.beginPath();g.rect(0,0,970,740);g.clip();M.raggi(g,480,420,20,'#2f6f8a','#3a7d98');
   var ca=E.i(seg(t,tR+.35,tR+.95)),re=t>tR+.95?Math.abs(Math.sin((t-tR-.95)*7))*70*Math.exp(-(t-tR-.95)*3):0;lira(480,lerp(-200,400,ca)-re,176,t<tR+.95?(t-tR)*9:0);
   // le due mani: l'affitto simbolico
-  C.attore(B.pri,170,770,470,{b1:PI*.62,b2:-.30+Math.sin(t*4)*.05,l:200});C.attore(B.mu,800,776,480,{b1:PI+.30-Math.sin(t*4)*.05,b2:PI*.38,l:200});
+  C.attore(B.pri,170,770,470,{b1:PI*.62+Math.sin(t*4)*.05,b2:PI*.38-Math.sin(t*4)*.05,l:180});C.attore(B.mu,800,776,480,{b1:PI*.62,b2:PI*.38,l:170});
   sca("UNA LIRA L'ANNO!",tR+.12,480,140,110,'Bow',GG,{bg:NE,w:800,r:-.015});sca('un affitto simbolico',tUn-.05,480,644,82,'Fel',CC,{st:'italic ',bg:RR,w:640,r:.012})});
  if(p1>0&&p2<1)S_(function(){g.translate((1-p1)*970-p2*970,0);g.beginPath();g.rect(-5,0,975,740);g.clip();M.raggi(g,480,330,18,'#8a6ab0','#9a7abc');C.striscia(-60,1040,500,400,'#5f8a4a',C.ondina(230,14,1),{om:.12});AT.pinoGrande(60,590,.60,0);casina(520,610,1.12,t,t>tCiv-.1);C.striscia(-60,1040,610,400,'#4f7a40',C.ondina(200,7,2),{om:.12});
   var x=lerp(-160,250,E.o(seg(t,tP2,tCas-.1)));C.attore(B.pri,x,716,380,{passo:t<tCas-.1?t*9:undefined,b1:PI*.62,b2:PI*.38,l:170});g.save();g.translate(x+92,712);linea(NE,8,function(G){G.arc(0,-92,20,PI,TAU)},0);box(-56,-90,112,86,'#a8743a',8,8);g.restore();
