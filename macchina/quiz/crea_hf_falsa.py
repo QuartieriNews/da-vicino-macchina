@@ -20,6 +20,14 @@ GSAP = os.environ.get("GSAP_JS", os.path.expanduser("~/.cache/davicino/gsap.min.
 spec = json.load(open(sys.argv[1]))
 HF = sys.argv[2]
 W = {k.rsplit("-", 1)[-1]: v for k, v in json.load(open(spec["parole"])).items()}   # b1 ... b9
+# Formato 2027 (revisione delle rubriche, approvata da Riccardo il 23/12): dopo la bugia svelata compare l'invito a
+# seguire la pagina. I sottotitoli non servono: ogni frase detta è già scritta a schermo (carte, lista, verdetti).
+NUOVO = bool(spec.get("formato_2027")) or os.environ.get("QUIZ_2027") == "1"
+HANDLE = {"prati": "@pratidavicino", "triestesalario": "@triestesalariodavicino", "montesacro": "@montesacrodavicino",
+          "pietralata": "@pietralatadavicino", "centocelle": "@centocelledavicino", "torreangela": "@torreangeladavicino",
+          "cinecitta": "@cinecittadavicino", "garbatella": "@garbatelladavicino", "torrino": "@torrinodavicino",
+          "ostia": "@ostiadavicino", "marconi": "@marconidavicino", "monteverde": "@monteverde.davicino",
+          "aurelio": "@aureliodavicino", "primavalle": "@primavalledavicino", "cassia": "@cassiadavicino"}
 A = f"{HF}/assets"
 for d in ("img", "audio", "fonts"):
     os.makedirs(f"{A}/{d}", exist_ok=True)
@@ -446,6 +454,22 @@ comps["tavolo"] = scene("tavolo", TD, f"""
       tl.set(".tv-front", {{ scaleX: 0 }}, 0);
 {flip_js}""")
 
+T_SEGUI = None
+if NUOVO:
+    handle = spec.get("handle") or HANDLE.get(re.sub(r"[^a-z]", "", spec["pagina"].lower()), "@quartierinews")
+    T_SEGUI = round(S["rivelazione"][0] + 1.3, 3)
+    comps["segui"] = scene("segui", 4.6, f"""
+#root .sg2{{position:absolute;left:66px;top:96px;display:flex;align-items:center;gap:20px;padding:14px 34px 16px 16px;border-radius:999px;background:#0A0E16EE;box-shadow:inset 0 0 0 3px #ffffff60,0 14px 40px #0009}}
+#root .sg2 i{{flex:none;width:84px;height:84px;border-radius:50%;background:{C};box-shadow:inset 0 0 0 5px #FBF6EC66;display:grid;place-items:center;font:700 58px/1 Inter, sans-serif;color:#FBF6EC;font-style:normal}}
+#root .sg2 b{{display:block;font:800 40px/1.1 Inter, sans-serif;color:#FBF6EC;white-space:nowrap}}
+#root .sg2 span{{display:block;margin-top:6px;font:italic 400 36px/1.1 "Instrument Serif";color:#F2C14E;white-space:nowrap}}
+""", f"""
+    <div class="sg2" id="sg2"><i>+</i><div><b>Segui {esc(handle)}</b><span>il tuo quartiere, una storia al giorno</span></div></div>
+""", """
+      tl.fromTo("#sg2", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 0);
+      tl.to("#sg2", { opacity: 0, duration: 0.3 }, 4.3);
+""")
+    sfx("ding", T_SEGUI, -14)
 for k, html in comps.items():
     open(f"{HF}/compositions/{k}.html", "w").write(html)
 
@@ -456,6 +480,9 @@ for k in ["apertura", "carta1", "carta2", "carta3", "scegli", "rivelazione", "us
     a, d = S[k]
     hosts += (f'      <div id="{k}" class="clip" data-composition-id="{k}" data-composition-src="compositions/{k}.html" '
               f'data-start="{a}" data-duration="{d}" data-track-index="2" data-track-kind="graphics" style="z-index:2"></div>\n')
+if T_SEGUI is not None:
+    hosts += (f'      <div id="segui" class="clip" data-composition-id="segui" data-composition-src="compositions/segui.html" '
+              f'data-start="{T_SEGUI}" data-duration="4.6" data-track-index="30" data-track-kind="graphics" style="z-index:8"></div>\n')
 audio, nfx, lanes_fx = "", 0, []
 for e in sorted(AUD, key=lambda e: e[2]):
     if e[0] == "voce":

@@ -480,7 +480,15 @@ comps["raddoppio"] = scene("raddoppio", S["raddoppio"][1], """
 
 if NUOVO:   # nel 2027 sotto il riquadro ci sono i sottotitoli: riquadro e credito salgono
     comps["raddoppio"] = (comps["raddoppio"].replace("top:1040px;padding:28px 26px 30px", "top:948px;padding:28px 26px 30px", 1)
-                          .replace("#root .rd-cr{top:1226px", "#root .rd-cr{top:1136px", 1))
+                          .replace("#root .rd-cr{top:1226px", "#root .rd-cr{top:1130px", 1))
+    # testata più lunga («Il Quizzone di quartiere Prati») più anno e luogo: la riga si allarga a tutta la larghezza
+    # e, se ancora non ci sta, i due testi si rimpiccioliscono insieme (Bebas: circa 22 px a lettera a 54 px, 15,4 a 40 px)
+    largo = 22.1 * len(testata) + 15.4 * len(spec["label"]) + 22
+    f_ = min(1.0, 960 / largo)
+    comps["domanda"] = (comps["domanda"]
+                        .replace("#root .dm-head{position:absolute;left:100px;right:150px;", "#root .dm-head{position:absolute;left:66px;right:40px;", 1)
+                        .replace('font:400 54px/1 "Bebas Neue";letter-spacing:.06em;white-space:nowrap}', f'font:400 {54 * f_:.1f}px/1 "Bebas Neue";letter-spacing:.06em;white-space:nowrap}}', 1)
+                        .replace('#root .dm-label{font:400 40px/1 "Bebas Neue"', f'#root .dm-label{{font:400 {40 * f_:.1f}px/1 "Bebas Neue"', 1))
 
 # 6 · fine, a colori
 comps["fine"] = scene("fine", S["fine"][1], f"""
@@ -634,7 +642,7 @@ if NUOVO and spec.get("voce"):
         for j, w_ in enumerate(rg):
             js_.append(f'tl.set("#sw{i}_{j}", {{ color: "#F2C14E" }}, {r(w_[1])}); tl.set("#sw{i}_{j}", {{ color: "#FBF6EC" }}, {r(w_[2])});')
     comps["sottotitoli"] = scene("sottotitoli", TOTAL, """
-#root .sl{position:absolute;left:40px;right:130px;top:1160px;margin:0;text-align:center;opacity:0}
+#root .sl{position:absolute;left:40px;right:130px;top:1172px;margin:0;text-align:center;opacity:0}
 #root .sl b{display:inline-block;padding:6px 18px 8px;border-radius:14px;background:#0A0E16D9;font:800 46px/1.2 Inter;color:#FBF6EC;white-space:nowrap}
 """, "\n".join("    " + c for c in corpo), "\n".join("      " + j for j in js_))
     SUB = True
