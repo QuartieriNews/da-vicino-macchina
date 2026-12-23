@@ -14,6 +14,8 @@ import argparse, datetime, json, os, subprocess
 ap = argparse.ArgumentParser()
 ap.add_argument("id"); ap.add_argument("video")
 ap.add_argument("--risposta"); ap.add_argument("--variante")
+ap.add_argument("--cta", help="Perché…? chiusura B: la richiesta finale, al posto di «Quale vuoi scoprire? Scrivilo nei commenti.» in didascalia")
+ap.add_argument("--solo-didascalia", action="store_true", help="non tocca il video, aggiorna solo la riga")
 ap.add_argument("--uscite", default="/home/claude/uscite")
 a = ap.parse_args()
 
@@ -24,14 +26,20 @@ assert len(hit) == 1, f"{a.id}: {len(hit)} righe dal 1/1"
 r = hit[0]
 assert r["formato"] == "reel", r["formato"]
 dst = os.path.join(a.uscite, r["file"])
-if not os.path.exists(dst):
+if not a.solo_didascalia and not os.path.exists(dst):
     subprocess.run(["git", "-C", a.uscite, "sparse-checkout", "add", "/" + r["file"]], check=True)
 tmp = dst + ".tmp.mp4"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.video, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000",
+if not a.solo_didascalia:
+  subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.video, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000",
                 "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1",
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-maxrate", "2600k", "-bufsize", "5200k",
                 "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", tmp], check=True)
-os.replace(tmp, dst)
+if not a.solo_didascalia:
+    os.replace(tmp, dst)
+if a.cta:
+    vecchia = "Quale vuoi scoprire? Scrivilo nei commenti."
+    if vecchia in r["didascalia"]:
+        r["didascalia"] = r["didascalia"].replace(vecchia, a.cta.strip(), 1)
 if not a.risposta and r["rubrica"] == "Il Quizzone":
     sp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "macchina", "officina", "specs", a.id + ".json")
     if os.path.exists(sp):
@@ -45,5 +53,5 @@ if a.variante:
     r["variante"] = a.variante
 r["rifatto_2027"] = datetime.date.today().isoformat()
 open(U, "w").write(json.dumps(rows, indent=1, ensure_ascii=False))
-print(json.dumps({"id": a.id, "data": r["data"], "file": r["file"], "MB": round(os.path.getsize(dst) / 1e6, 1),
+print(json.dumps({"id": a.id, "data": r["data"], "file": r["file"], "MB": round(os.path.getsize(dst) / 1e6, 1) if os.path.exists(dst) else None,
                   "variante": r.get("variante"), "risposta": bool(a.risposta)}, ensure_ascii=False))
