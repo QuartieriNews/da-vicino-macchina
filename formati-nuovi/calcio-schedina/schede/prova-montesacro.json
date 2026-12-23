@@ -1,0 +1,199 @@
+{
+ "nome": "la-schedina-montesacro-2026-11-27",
+ "quartiere": "montesacro",
+ "apertura": "bucatini",
+ "voce": "sc-radio-montesacro-1127",
+ "data": "27-30 novembre",
+ "finale": 0,
+ "blocchi": [
+  {
+   "radio": "#Futbol Montesacro, {2-1|due a uno}!",
+   "partite": [
+    {
+     "casa": "Hermada",
+     "ospite": "Futbol Montesacro",
+     "ris": "1-2",
+     "segno": "2",
+     "chi": "o",
+     "ig": [
+      "futbolmontesacro"
+     ]
+    }
+   ],
+   "reazione": {
+    "chi": "o",
+    "testo": "Che t'avevo detto?",
+    "urlo": [
+     "CHE T’AVEVO",
+     "*DETTO?"
+    ]
+   }
+  },
+  {
+   "radio": "#Bertoni, {1-0|uno a zero}. #Atletico Nomentano, {2-1|due a uno}!",
+   "partite": [
+    {
+     "casa": "Santa Lucia",
+     "ospite": "Bertoni",
+     "ris": "0-1",
+     "segno": "2",
+     "chi": "o",
+     "ig": []
+    },
+    {
+     "casa": "Civitellese",
+     "ospite": "Atletico Nomentano",
+     "ris": "1-2",
+     "segno": "2",
+     "chi": "o",
+     "ig": []
+    }
+   ],
+   "reazione": {
+    "chi": "o",
+    "testo": "Daje!",
+    "urlo": [
+     "*DAJE!"
+    ]
+   }
+  },
+  {
+   "radio": "#Futbol Talenti, {3-0|tre a zero}. #La Sbofarda, {3-0|tre a zero}!",
+   "partite": [
+    {
+     "casa": "Liberi Nantes",
+     "ospite": "Futbol Talenti",
+     "ris": "0-3*",
+     "segno": "2",
+     "chi": "o",
+     "ig": []
+    },
+    {
+     "casa": "La Sbofarda",
+     "ospite": "Pineto United",
+     "ris": "3-0",
+     "segno": "1",
+     "chi": "c",
+     "ig": []
+    }
+   ],
+   "reazione": {
+    "chi": "n",
+    "testo": "'A Sbofarda? E ch'è, 'n dorce?",
+    "urlo": [
+     "*’A SBOFARDA?",
+     "E CH’È, ’N DORCE?"
+    ],
+    "gag": "maritozzo",
+    "riga": 1
+   }
+  },
+  {
+   "radio": "Derby! #Gorilla, Cinquestellesport: {2-2|due a due}!",
+   "partite": [
+    {
+     "casa": "Gorilla",
+     "ospite": "Cinquestellesport",
+     "ris": "2-2",
+     "segno": "X",
+     "chi": "co",
+     "ig": []
+    }
+   ],
+   "reazione": {
+    "chi": "n",
+    "testo": "Er Gorilla? E 'ndo sta?",
+    "urlo": [
+     "*ER GORILLA?",
+     "E ’NDO STA?"
+    ],
+    "gag": "indica",
+    "riga": 0
+   }
+  },
+  {
+   "radio": "Pari: #Fidene, {1-1|uno a uno}. Calcio femminile: #Ledesma Academy, {2-2|due a due}!",
+   "partite": [
+    {
+     "casa": "Fidene",
+     "ospite": "Grifone",
+     "ris": "1-1",
+     "segno": "X",
+     "chi": "c",
+     "ig": [
+      "asd.fidene"
+     ]
+    },
+    {
+     "casa": "Villalba",
+     "ospite": "Ledesma Academy",
+     "ris": "2-2",
+     "segno": "X",
+     "chi": "o",
+     "ig": []
+    }
+   ],
+   "reazione": {
+    "chi": "n",
+    "testo": "Brave, 'e regazze!",
+    "urlo": [
+     "BRAVE,",
+     "*’E REGAZZE!"
+    ]
+   }
+  },
+  {
+   "radio": "Perdono #Salaria, #Tirreno Sansa, #Eventi Futsal, #T-Calcio e #Gesù Operaio.",
+   "partite": [
+    {
+     "casa": "Salaria",
+     "ospite": "Real San Basilio",
+     "ris": "0-2",
+     "segno": "2",
+     "chi": "c",
+     "ig": []
+    },
+    {
+     "casa": "Albula",
+     "ospite": "Tirreno Sansa",
+     "ris": "1-0",
+     "segno": "1",
+     "chi": "o",
+     "ig": []
+    },
+    {
+     "casa": "Eventi Futsal",
+     "ospite": "Santa Severa",
+     "ris": "5-6",
+     "segno": "2",
+     "chi": "c",
+     "ig": []
+    },
+    {
+     "casa": "Real Mattei",
+     "ospite": "T-Calcio",
+     "ris": "7-1",
+     "segno": "1",
+     "chi": "o",
+     "ig": []
+    },
+    {
+     "casa": "Italian Kick Off",
+     "ospite": "Gesù Operaio",
+     "ris": "4-1",
+     "segno": "1",
+     "chi": "o",
+     "ig": []
+    }
+   ],
+   "reazione": {
+    "chi": "o",
+    "testo": "'A prossima se rifanno!",
+    "urlo": [
+     "’A PROSSIMA",
+     "*SE RIFANNO!"
+    ]
+   }
+  }
+ ]
+}

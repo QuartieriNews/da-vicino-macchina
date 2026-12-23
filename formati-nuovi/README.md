@@ -28,6 +28,9 @@ Didascalie: se nel reel nuovo non c'è più nessuna foto, togliere i crediti del
 - `voci/`: tempi delle righe di voce.
 - `weekend/`: Il weekend, formato «La pila dei boh», guidato da una scheda (leggere `weekend/LEGGIMI.md`).
 - `calcio-campo/`: Tutti al campo, formato «Ve la buco!», guidato da una scheda (`calcio-campo/LEGGIMI.md`).
+- `calcio-schedina/`: La schedina del quartiere, formato «Zitti tutti!»; la scheda esce già pronta dai risultati (`calcio-schedina/LEGGIMI.md`).
+- `falsa-bocca/`: Una è falsa, formato «La Bocca della Verità», guidato da una scheda (`falsa-bocca/LEGGIMI.md`).
+- `vip-marziano/`: I VIP del quartiere, formato «Il rapporto del marziano», guidato da una scheda (`vip-marziano/LEGGIMI.md`).
 - `meta/`: caricamento su Facebook e Instagram (solo il laboratorio).
 
 ## Audio: la voce sta davanti (richiesta di Riccardo, 23/12)

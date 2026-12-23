@@ -1,0 +1,39 @@
+{
+ "aperture": {
+  "rigatoni": {"zitti": "Zitti tutti!", "nonna": "Ma se fredda 'a pasta!", "urlo": ["MA SE FREDDA", "*’A PASTA!"], "piatto": "rigatoni", "quadri": "#de364c"},
+  "bucatini": {"zitti": "Fermi tutti!", "nonna": "E l'amatriciana chi s'a magna?", "urlo": ["*E L’AMATRICIANA", "CHI S’A MAGNA?"], "piatto": "bucatini", "quadri": "#2f7fd0"},
+  "gnocchi": {"zitti": "Silenzio!", "nonna": "Se scocceno 'i gnocchi!", "urlo": ["SE SCOCCENO", "*’I GNOCCHI!"], "piatto": "gnocchi", "quadri": "#2f9d62"},
+  "carbonara": {"zitti": "Aho, 'a radio!", "nonna": "'A carbonara nun aspetta!", "urlo": ["*’A CARBONARA", "NUN ASPETTA!"], "piatto": "carbonara", "quadri": "#e58a1f"}
+ },
+ "parla": "Parla {Q}!",
+ "vinte": [["o", "Daje!", ["*DAJE!"]], ["o", "Che t'avevo detto?", ["CHE T’AVEVO", "*DETTO?"]], ["o", "Semo forti!", ["*SEMO FORTI!"]], ["n", "E magnate, no?", ["*E MAGNATE, NO?"]], ["n", "Abbassa 'sta radio!", ["ABBASSA", "*’STA RADIO!"]]],
+ "pari": [["o", "Mbè, 'n punto è 'n punto.", ["*’N PUNTO", "È ’N PUNTO."]], ["n", "E chi ha vinto?", ["*E CHI HA VINTO?"]], ["n", "Pari? E allora magnamo!", ["PARI? E ALLORA", "*MAGNAMO!"]]],
+ "derby": [["n", "'N derby? E ch'è, se magna?", ["*’N DERBY?", "E CH’È, SE MAGNA?"]], ["o", "Er derby è er derby!", ["ER DERBY", "*È ER DERBY!"]]],
+ "donne": [["n", "Brave, 'e regazze!", ["BRAVE,", "*’E REGAZZE!"]]],
+ "perse": [["o", "'A prossima se rifanno!", ["’A PROSSIMA", "*SE RIFANNO!"]], ["o", "Vabbè, dai. Se rifanno.", ["VABBÈ, DAI.", "*SE RIFANNO."]]],
+ "conta": {"2": "Du' vittorie!", "3": "Tre vittorie!", "4": "Quattro vittorie!", "5": "Cinque vittorie!", "6": "Sei vittorie!", "7": "Sette vittorie!"},
+ "gol": {"7": "Sette gol!", "8": "Otto gol!", "9": "Nove gol!", "10": "Dieci gol!", "11": "Undici gol!", "12": "Dodici gol!", "13": "Tredici gol!", "14": "Quattordici gol!"},
+ "squadre": {
+  "gorilla": ["Er Gorilla? E 'ndo sta?", ["*ER GORILLA?", "E ’NDO STA?"], "indica"],
+  "sbofarda": ["'A Sbofarda? E ch'è, 'n dorce?", ["*’A SBOFARDA?", "E CH’È, ’N DORCE?"], "maritozzo"],
+  "t calcio": ["Er tè? Mo' metto 'a moka!", ["*ER TÈ?", "MO’ METTO ’A MOKA!"], ""],
+  "pescatori": ["Er pescatore? Ha portato 'e vongole?", ["*ER PESCATORE?", "HA PORTATO ’E VONGOLE?"], "indica"],
+  "palocco": ["Er palo? Chi ha preso er palo?", ["*ER PALO?", "CHI HA PRESO ER PALO?"], "indica"],
+  "longarina": ["'A Longarina? E quant'è longa?", ["*’A LONGARINA?", "E QUANT’È LONGA?"], "indica"],
+  "ostiantica": ["Antica? Chi, io?", ["*ANTICA?", "CHI, IO?"], ""],
+  "dragoncello": ["Er drago? 'Ndo sta er drago?", ["*ER DRAGO?", "’NDO STA ER DRAGO?"], "indica"],
+  "testaccio": ["Testaccio? 'A trippa è pe' sabbato!", ["*TESTACCIO?", "’A TRIPPA È PE’ SABBATO!"], ""],
+  "montedoro": ["D'oro? E 'ndo sta 'st'oro?", ["*D’ORO?", "E ’NDO STA ’ST’ORO?"], "indica"],
+  "alisei": ["Er vento? Chiudi 'a finestra!", ["*ER VENTO?", "CHIUDI ’A FINESTRA!"], ""],
+  "lupi": ["'I lupi? Chiudi 'a porta!", ["*’I LUPI?", "CHIUDI ’A PORTA!"], ""],
+  "ulivi": ["L'ulive? Stanno 'n frigo!", ["*L’ULIVE?", "STANNO ’N FRIGO!"], ""],
+  "libero sport": ["Libbero? Te piacerebbe!", ["*LIBBERO?", "TE PIACEREBBE!"], ""],
+  "real100celle": ["Cento? Hanno fatto cento gol?", ["*CENTO?", "HANNO FATTO CENTO GOL?"], "indica"],
+  "aeterna": ["Eterna, come 'sta partita!", ["*ETERNA,", "COME ’STA PARTITA!"], ""],
+  "garbatella 1920": ["Der venti? È più vecchia de me!", ["*DER VENTI?", "È PIÙ VECCHIA DE ME!"], ""],
+  "gordiani": ["Er Gordiani? È fijo de chi?", ["*ER GORDIANI?", "È FIJO DE CHI?"], "indica"]
+ },
+ "squadra": "E 'a squadra tua, ch'ha fatto?",
+ "magna": [["Allora, se magna?", ["*ALLORA, SE MAGNA?"]], ["Mo' è 'n ghiacciolo!", ["*MO’ È ’N GHIACCIOLO!"]]],
+ "attenzione": "Attenzione!"
+}
