@@ -1,7 +1,7 @@
 """raccogli.py [quartiere ...] : (solo laboratorio) porta nel pacco le consegne con esito «si» dei rami nuovo-<quartiere>.
 Da lanciare dentro il clone del ramo uscite; poi commit e push a mano. Tocca solo le righe di uscite.json con lo stesso id e lo stesso account. SECCO=1 dice solo che cosa farebbe."""
 import json,os,subprocess,sys,datetime
-Q=sys.argv[1:] or "prati ostia monteverde garbatella centocelle montesacro".split(); secco=os.environ.get("SECCO")
+Q=sys.argv[1:] or (list(json.load(open("pagine.json",encoding="utf8"))["pagine"]) if os.path.exists("pagine.json") else "prati ostia monteverde garbatella centocelle montesacro".split()); secco=os.environ.get("SECCO")  # dal 23/12 anche le pagine nuove (pagine.json)
 def g(*a,**k): return subprocess.run(["git",*a],capture_output=True,check=True,**k).stdout
 raw=open("uscite.json",encoding="utf8").read(); U=json.loads(raw); fin="\n" if raw.endswith("\n") else ""; assert json.dumps(U,ensure_ascii=False,indent=1)+fin==raw,"formato diverso"; n=0
 for q in Q:

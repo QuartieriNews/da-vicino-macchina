@@ -33,6 +33,12 @@ Didascalie: se nel reel nuovo non c'è più nessuna foto, togliere i crediti del
 - `vip-marziano/`: I VIP del quartiere, formato «Il rapporto del marziano», guidato da una scheda (`vip-marziano/LEGGIMI.md`).
 - `meta/`: caricamento su Facebook e Instagram (solo il laboratorio).
 
+## Un unico flusso per tutte le pagine (dal 23/12 sera)
+Le pagine del pacco stanno in `pagine.json` nel ramo `uscite` (asset_id e ora di ognuna). Le consegne delle sei pagine di prima entrano con `tools/raccogli.py`, che sostituisce il video di una riga già nel pacco; quelle delle **pagine nuove** con `tools/calendario_pagine.py`, che dà a ogni reel nuovo il primo giorno libero della sua pagina (un reel al giorno all'ora della pagina, rubriche alternate) e non scarica i video. Tutti e due si lanciano dentro il clone di `uscite` (`SECCO=1` per la sola lista), poi commit e push. Dal pacco il turno «Programmazione Business Suite» (13:47 e 21:47) programma su Facebook e Instagram i 10 giorni successivi. Una pagina nuova entra quando in `pagine.json` c'è il suo asset_id.
+
+## Qualità
+`tools/misura_stile.py <video>`: movimento, fermi e volume contro i video di riferimento di Riccardo (magazzino, cartella `riferimenti/`). Regole nel documento di progetto `claude/laboratorio-formati-nuovi.md`, sezione 9.
+
 ## Audio: la voce sta davanti (richiesta di Riccardo, 23/12)
 `mix.py` misura e stampa: musica sotto la voce a circa -21 LU dalla voce, nelle pause vere a circa -13, effetti sotto la voce almeno -17, **tutto il sottofondo almeno 17-18 LU sotto la voce**. Volume finale -14,5 LUFS. Nella ricodifica per il pacco non usare `loudnorm` in un solo passaggio: rialza la musica nelle pause.
 
