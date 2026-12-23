@@ -1,0 +1,68 @@
+TB = A('è')-.3
+TC = A('siamo')-.4
+G1 = A('guerriero')-.35
+TD = A('si',1)-.3
+TE = A('tradizione')-.45
+TK = A('corvo.',1)+.35
+TF = A('quel')-.75
+TG = A("l'anno")-.35
+TH = A('valerio',2)-.35
+TI = A('tu,')-.7
+U = A('uccello:')
+CI = A('racconta')-.1
+AT = A("l'aiuto")-.25
+K = A('corvo.',2)
+vento | TB-.2; TC-.2; TF-.2; TG-.2; TH-.2; TI-.2 | -8
+carta | A('via')-.05; A('deve')-.05; U-.1 | -9
+vento | U-.1; U+.2; U+.45 | -11 | 1.3
+toc | TB+.4 | -7
+tonfo | TB+.35 | -11
+vento | TB+.9 | -13 | 1.3
+blob1 | A('ma',1) | -9
+blob2 | A('chi') | -9
+blob3 | A('era') | -9
+botto | A('349') | -9
+carta | A('contro')-.05 | -9
+tonfo | A('roma')-.1; A('roma')+.12; A('roma')+.34; A('contro')+.1; A('contro')+.32; A('contro')+.54 | -9
+botto | A('roma') | -9
+botto | A('galli') | -9
+boato-01.wav | G1 | -10 | 1 | 1.6
+botto | G1+.35 | -2
+tonfo | A('gigantesco')+.1; A('sfida')+.1 | -4
+carta | A('gigantesco')-.15; A('sfida')-.05 | -9
+raggio | G1+.5 | -20 | 1 | .9
+toc | [TD+.1+i*.14 for i in range(6)] | -13
+carta | A('giovane')-.05; A('tribuno')-.05 | -9
+botto | A('marco',1) | -7
+nota2 | A('valerio',1) | -11
+carta | A('tradizione')-.05; AT-.05 | -9
+vento | CI; CI+.25 | -7 | 1.3
+nota3 | CI+.55 | -10
+vento | AT-.12; AT+.2; AT+.5; AT+.8 | -6 | 1.3
+strappo2 | AT+.3; AT+.75 | -10
+vento | TK | -8
+tonfo | TK+.48 | 1
+botto | TK+.48 | -1
+carta | A('quel')-.05 | -9
+botto | K | -4
+nota4 | K+.05 | -9
+chi-era-applausi-all-opera-01.mp3 | TF+.3 | -17 | 1 | 2.0
+carta | A('23')-.2 | -9
+botto | A('console',1) | -7
+nota3 | A('console',1)+.05 | -11
+carta | A('sei')-.05; A('due',1)-.05 | -9
+blob1 | [A('sei')+.05+i*.18 for i in range(3)] | -11
+blob2 | [A('sei')+.14+i*.18 for i in range(3)] | -11
+carta | A('ritira')-.05; A('campagna')-.05 | -9
+rondini-01.wav | TH+.2 | -20 | 1 | 3.5
+tonfo | [TH+.8+i*1.208 for i in range(5)] | -12
+germoglio2 | A('coltivando')-.8; A('coltivando')-.5; A('coltivando')-.2; A('coltivando')+.1 | -13
+tic | [A('100')-.4+i*.09 for i in range(8)] | -12
+botto | A('100')+.35 | -7
+carta | A('via',2); A('marco',2); A('li'); A('corvi')-.05 | -7
+blob1 | A('marco',2) | -12
+blob2 | A('li') | -12
+botto | A('corvi')-.05 | -10
+nota4 | Z('corvi')+.12 | -11
+carta | Z('corvi')+.09 | -8
+vento | A('corvi')-.4; A('corvi') | -13 | 1.3
