@@ -10,23 +10,18 @@
   {
    "tipo": "mostra",
    "quando": "SAB 16 GEN",
-   "quando_didascalia": "sabato 16 gennaio, 18:00",
+   "quando_didascalia": "sabato 16 gennaio, 18:00 (la mostra resta fino al 23)",
    "ore": "18:00",
    "titolo": "DAJE SWAMY",
    "luogo": "Graffiti",
    "indirizzo": "via Latina 515",
    "frase": "una mostra di foto per dare una mano",
-   "bollo": [
-    "GRATIS"
-   ],
    "voce": "Sabato, alle {18|sei}, in via Latina: apre Daje Swamy, una mostra di fotografie fatta per dare una mano.",
    "_fonte": "https://www.facebook.com/events/2288933302058684/",
-   "_nota": "ingresso libero: confermare. Non raccontare la storia clinica della persona",
+   "_nota": "ingresso libero non confermato il 24/12: tolto GRATIS. Non raccontare la storia clinica della persona",
    "ancora": "Daje",
    "luogo_detto": "in via Latina",
-   "risposta": "Si entra e si guarda. Poi decidete voi.",
-   "prezzo": "Mostra solidale",
-   "intermezzo": "quanto-costa"
+   "prezzo": "Mostra solidale"
   },
   {
    "tipo": "musica",
@@ -39,7 +34,7 @@
    "frase": "Bon Jovi, Kiss e molta lacca",
    "voce": "Alle {21:30|nove e mezza}, al Kill Joy: hair metal anni {80|ottanta}. Bon Jovi, Kiss, Aerosmith, e tantissima lacca.",
    "_fonte": "https://www.facebook.com/events/1459963903877522/",
-   "_nota": "ingresso",
+   "_nota": "ingresso non trovato il 24/12, non dichiarato",
    "ancora": "metal",
    "luogo_detto": "al Kill Joy",
    "prima": "e-la-sera",
@@ -56,19 +51,21 @@
    "frase": "a piedi fino a Villa dei Quintili",
    "bollo": [
     "15 €",
-    "+ 10 €",
-    "LA VILLA"
+    "+ VILLA"
    ],
    "voce": "Domenica, alle {9:15|nove e un quarto}, dalla Caffarella: a piedi sull'Appia fino alla villa dei Quintili. Commodo la voleva così tanto che li fece ammazzare.",
    "_fonte": "https://www.facebook.com/events/3757402097752169/",
-   "_nota": "prenotazione e biglietto (10 € intero)",
+   "_nota": "biglietto della villa: 8 € intero sul sito del Parco Archeologico (letto il 23/12), non 10 €",
    "ancora": "sull'Appia",
    "luogo_detto": "dalla Caffarella",
-   "prezzo": "15 € più 10 € di biglietto",
+   "prezzo": "15 € più il biglietto della villa (8 € intero), con prenotazione",
    "foto": "il-weekend-ninfeo-caffarella.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.5
+   "foto_y": 0.5,
+   "intermezzo": "quanto-costa",
+   "risposta": "Quindici euro, più il biglietto della villa."
   }
  ],
- "fonti": "pagine degli organizzatori"
+ "fonti": "pagine degli organizzatori, Parco Archeologico dell'Appia Antica",
+ "pronta": "2026-12-24 01:48"
 }
