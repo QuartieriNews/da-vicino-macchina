@@ -39,15 +39,16 @@
    "frase": "le canzoni di Renato Carosone",
    "voce": "Sabato, alle {19:30|sette e mezza}, alla Casa del Jazz: I Carosoni. Sei musicisti che rifanno Renato Carosone. Stare fermi sarà difficile.",
    "_fonte": "https://www.turismoroma.it/it/eventi/i-carosoni-%E2%80%93-swing-italiano",
-   "_nota": "prezzo del biglietto",
+   "_nota": "",
    "ancora": "I Carosoni",
    "luogo_detto": "alla Casa del Jazz",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "20 €"
   },
   {
    "tipo": "natura",
    "quando": "DOM 3 GEN",
-   "quando_didascalia": "domenica 3 gennaio",
+   "quando_didascalia": "domenica 3 gennaio, 9-16:30 (ultimo ingresso alle 16)",
    "titolo": "CECILIA METELLA",
    "luogo": "Appia Antica",
    "indirizzo": "via Appia Antica 161",
@@ -56,16 +57,18 @@
     "DOMENICA",
     "GRATIS"
    ],
-   "voce": "Domenica, sull'Appia Antica, si entra gratis da Cecilia Metella: la torre rotonda che vedete sempre da fuori. È la prima domenica del mese.",
-   "_fonte": "https://bellezzediroma.it/musei-gratis-roma-date/#cecilia-metella",
-   "_nota": "orario di domenica 3 sul sito del Parco dell'Appia Antica",
+   "voce": "Domenica, dalle {9|nove} alle {16:30|quattro e mezza}, sull'Appia Antica, si entra gratis da Cecilia Metella: la torre rotonda che vedete sempre da fuori. È la prima domenica del mese.",
+   "_fonte": "https://www.parcoarcheologicoappiaantica.it/in-evidenza/aperture-straordinarie-delle-festivita-natalizie/",
+   "_nota": "",
    "ancora": "Cecilia Metella",
    "luogo_detto": "sull'Appia Antica",
    "prezzo": "Gratis, prima domenica del mese",
    "foto": "dipinto-qui-garbatella-mausoleo-di-cecilia-metella.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.25
+   "foto_y": 0.25,
+   "ore": "9 – 16:30"
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, bellezzediroma.it"
+ "fonti": "Roma Capodarte, Turismo Roma, Parco archeologico dell'Appia Antica",
+ "pronta": "2026-12-24 01:48"
 }
