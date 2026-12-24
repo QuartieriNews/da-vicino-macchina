@@ -26,5 +26,5 @@ che disegna su canvas in funzione del tempo. I programmi in `strumenti/` cercano
    gratuiti di Fontsource citati nei `@font-face` di `index.html`.
 3. File generati: `node gen_roots.js` (radici), `python3 taglia.py` e `strati.py` (ritagli), `python3 citta.py`
    (edifici da un estratto OpenStreetMap, licenza ODbL: il credito è nel video), `node sim.cjs` (caduta dei fumetti).
-4. `strumenti/mix.py <cartella>` monta l'audio e scrive i tempi delle parole; `strumenti/scatti.mjs` fa i fogli di prova;
+4. `strumenti/mix2.py <cartella>` (voce davanti; `mix.py` è la versione vecchia) monta l'audio e scrive i tempi delle parole; `strumenti/scatti.mjs` fa i fogli di prova;
    `strumenti/render.sh <cartella> <nome>` fa il render (da 3 a 7 minuti a reel).

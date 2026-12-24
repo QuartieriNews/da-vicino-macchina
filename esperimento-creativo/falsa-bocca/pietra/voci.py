@@ -1,43 +1,45 @@
 """voci.py: taglia le letture della Bocca e delle tre mani in clip (voci/bocca/NN.wav + righe.json), calcola la scaletta, scrive mix.json e assets/tempi.js"""
 import subprocess, json, os, soundfile as sf, numpy as np
 V="/home/claude/lab/voci"; D=f"{V}/bocca"; R6="/home/claude/lab/r6"; os.makedirs(D,exist_ok=True)
-al={n:json.load(open(f"{V}/bocca-{n}.json")) for n in("b","h1","h2","h3")}
-# (nome, sorgente, [(da,a)...], testo, tempo, tono)
-C=[("centocelle","b",[(0,1.40)],"Centocelle!",1.16,.94),("giurano","b",[(2.30,3.78)],"In tre giurano.",1.28,.94),("mente","b",[(4.70,6.02)],"Uno mente.",1.22,.94),
- ("mordo","b",[(6.86,8.05),(8.40,10.10)],"E al bugiardo, mordo la mano.",1.32,.94),("mmh","b",[(11.10,11.86)],"Mmh.",1.1,.92),("mmmh","b",[(12.98,13.74)],"Mmmh…",.95,.90),
- ("chi","b",[(14.75,16.36)],"Chi perde la mano?",1.24,.94),("tre","b",[(17.25,17.92)],"Tre.",1.1,.94),("due","b",[(18.70,19.42)],"Due.",1.1,.94),("uno","b",[(20.26,20.88)],"Uno.",1.1,.94),
- ("cento","b",[(23.18,24.14)],"Cento stanze?",1.2,.94),("vero1","b",[(24.68,25.14)],"Vero.",1.0,.94),("cellae","b",[(25.68,29.86)],"Centum Cellae: forse, una villa romana enorme.",1.36,.94),
- ("fellini","b",[(30.65,31.28)],"Fellini?",1.1,.94),("vero2","b",[(31.88,32.35)],"Vero.",1.0,.94),("esterno","b",[(33.14,35.33)],"L'esterno di una casa del film, è qui.",1.28,.94),
- ("papi","b",[(36.15,37.98)],"I papi, contro i Saraceni?",1.12,.94),("forte","b",[(38.50,41.86)],"Il forte è del 1884!",1.28,.94),("mille","b",[(42.22,45.06)],"I Saraceni erano passati mille anni prima!",1.28,.94),
- ("sapevo","b",[(45.80,46.76)],"Io lo sapevo già.",1.12,.94),("occhi","b",[(47.36,48.93)],"Riguarda i miei occhi.",1.12,.94),
- ("h1","h1",[(0,3.50)],"Centocelle, in latino, vuol dire: cento stanze. Giuro!",1.10,1),("h2","h2",[(0,2.80),(3.08,4.94),(5.40,5.92)],"Il Forte Prenestino l'hanno costruito i papi. Per difendersi dai Saraceni. Lo giuro.",1.15,1),
- ("ahi","h2",[(7.18,10.18)],"Aaaah! La mano! La mano!",1.12,1.04),("h3","h3",[(1.62 if 0 else .96,6.12),(6.44,7.39)],"Fellini, a Tor de' Schiavi, ci ha girato una scena de La dolce vita. Lo giuro!",1.20,1)]
+# (nome, sorgente, [(da,a)...] = suoni veri misurati sui silenzi della lettura 3.1 del 24/12, testo, durata voluta in s, tono)
+C=[("centocelle","b",[(.17,1.86)],"Centocelle!",1.32,.94),("giurano","b",[(2.78,4.36)],"In tre giurano.",1.26,.94),("mente","b",[(5.24,6.75)],"Uno mente.",1.18,.94),
+ ("mordo","b",[(7.77,9.15),(9.77,11.14)],"E al bugiardo, mordo la mano.",2.35,.94),("mmh","b",[(12.01,12.57)],"Mmh.",.62,.92),("mmmh","b",[(13.98,15.48)],"Mmmh…",.95,.90),
+ ("chi","b",[(16.65,17.94)],"Chi perde la mano?",1.22,.94),("tre","b",[(19.11,19.47)],"Tre.",.46,.94),("due","b",[(20.76,21.46)],"Due.",.62,.94),("uno","b",[(22.63,23.30)],"Uno.",.60,.94),
+ ("cento","b",[(24.11,25.27)],"Cento stanze?",1.02,.94),("vero1","b",[(26.25,27.06)],"Vero.",.70,.94),("cellae","b",[(27.74,28.98),(29.64,30.28),(30.54,32.55)],"Centum Cellae: forse, una villa romana enorme.",3.30,.94),
+ ("fellini","b",[(33.29,33.91)],"Fellini?",.62,.94),("vero2","b",[(34.90,35.59)],"Vero.",.62,.94),("esterno","b",[(36.23,38.20),(38.49,38.96)],"L'esterno di una casa del film, è qui.",2.10,.94),
+ ("papi","b",[(39.75,40.32),(40.79,41.91)],"I papi, contro i Saraceni?",1.62,.94),("forte","b",[(43.05,46.28)],"Il forte è del 1884!",2.70,.94),("mille","b",[(46.70,49.53)],"I Saraceni erano passati mille anni prima!",2.35,.94),
+ ("sapevo","b",[(50.21,50.76),(51.19,52.31)],"Io lo sapevo già.",1.45,.94),("occhi","b",[(53.29,55.19)],"Riguarda i miei occhi.",1.62,.94),
+ ("h1","h1",[(.38,2.88),(3.16,4.07),(4.53,4.92)],"Centocelle, in latino, vuol dire: cento stanze. Giuro!",3.45,1),("h2","h2",[(.26,3.60),(3.90,6.11),(6.51,7.05)],"Il Forte Prenestino l'hanno costruito i papi. Per difendersi dai Saraceni. Lo giuro.",5.05,1),
+ ("ahi","h2",[(7.85,10.34)],"Aaaah! La mano! La mano!",2.35,1.04),("h3","h3",[(.26,4.87),(5.03,5.89)],"Fellini, a Tor de' Schiavi, ci ha girato una scena de La dolce vita. Lo giuro!",4.75,1)]
+PRE,POST,GIU=.035,.075,.11   # aria prima e dopo ogni suono, pausa tra i pezzi: mai tagliare dentro una parola
+from faster_whisper import WhisperModel
+import difflib,re,unicodedata
+WM=WhisperModel("medium",device="cpu",compute_type="int8",cpu_threads=2)
+NO=lambda s:re.sub(r"[^a-z0-9]","","".join(c for c in unicodedata.normalize("NFD",s.lower()) if unicodedata.category(c)!="Mn"))
+def parole(f,txt,d):
+    """tempi parola per parola della clip finita; dove la trascrizione non coincide si divide lo spazio in proporzione alle lettere"""
+    x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-af","adelay=250,apad=pad_dur=0.6","-ac","1","-ar","16000","-f","s16le","-"],capture_output=True,check=True).stdout,np.int16).astype(np.float32)/32768
+    g,_=WM.transcribe(x,language="it",word_timestamps=True,beam_size=5,condition_on_previous_text=False,initial_prompt=txt); H=[(NO(w.word),w.start-.25,w.end-.25) for q in g for w in q.words]; ws=txt.split(); A=[NO(w) for w in ws]; T=[None]*len(ws)
+    for tag,i1,i2,j1,j2 in difflib.SequenceMatcher(None,A,[h[0] for h in H],autojunk=False).get_opcodes():
+        if tag=="equal":
+            for k in range(i2-i1): T[i1+k]=(H[j1+k][1],H[j1+k][2])
+    i=0
+    while i<len(T):
+        if T[i] is None:
+            j=i
+            while j<len(T) and T[j] is None: j+=1
+            a=T[i-1][1] if i else .03; b=T[j][0] if j<len(T) else d-.05; L=[max(1,len(A[k])) for k in range(i,j)]; c=a; b=max(b,a+.05*(j-i))
+            for k in range(i,j): e=c+(b-a)*L[k-i]/sum(L); T[k]=(c,e); c=e
+            i=j
+        else: i+=1
+    ok=sum(t is not None for t in T); return [[w,round(max(0,min(d,a)),3),round(max(.02,min(d,b)),3)] for w,(a,b) in zip(ws,T)]," ".join(h[0] for h in H)
 righe=[]; du={}; pa={}
-for k,(n,s,tr,txt,tp,to) in enumerate(C):
+for k,(n,s,tr,txt,vd,to) in enumerate(C):
     x,sr=sf.read(f"{V}/bocca-{s}.wav"); y=[]
     for a,b in tr:
-        q=x[int(a*sr):int(b*sr)].copy(); f=int(.008*sr); q[:f]*=np.linspace(0,1,f); q[-f*3:]*=np.linspace(1,0,f*3); y+=[q,np.zeros(int(.09*sr))]
-    y=np.concatenate(y[:-1]); sf.write("/tmp/q.wav",y,sr); subprocess.run(["ffmpeg","-v","error","-y","-i","/tmp/q.wav","-af",f"rubberband=tempo={tp}:pitch={to}:formant=shifted","-ar","48000",f"{D}/{k:02d}.wav"],check=True)
-    d=sf.info(f"{D}/{k:02d}.wav").duration
-    def mp(t):
-        acc=0
-        for a,b in tr:
-            if t<=a: return acc/tp
-            if t<=b: return (acc+t-a)/tp
-            acc+=b-a+.09
-        return (acc-.09)/tp
-    ws=txt.split(); P=[]
-    if n in("cellae","forte","mille","esterno","papi","h1","h2","h3","occhi","sapevo","mordo","chi"):
-        S=[w for w in al[s] if any(a-.3<=(w["s"]+w["e"])/2<=b+.3 for a,b in tr)]
-        if n=="cellae": S=[dict(w="Centum",s=25.71,e=26.35),dict(w="Cellae:",s=26.35,e=27.05)]+[w for w in S if w["s"]>27.3]
-        if n=="mordo": S=S[:6]
-        if n=="chi":
-            c=[14.79,15.05,15.55,15.72,16.33]; S=[dict(s=c[i],e=c[i+1]) for i in range(4)]
-        if len(S)!=len(ws): print("!!",n,len(S),len(ws),[w.get('w') for w in S])
-        P=[[w,round(mp(S[i]["s"]),3),round(mp(S[i]["e"]),3)] for i,w in enumerate(ws)] if len(S)==len(ws) else []
-    if not P:
-        L=[len(w)+1 for w in ws]; c=0
-        for w,l in zip(ws,L): P.append([w,round(c/sum(L)*d,3),round((c+l)/sum(L)*d,3)]); c+=l
+        q=x[int(max(0,a-PRE)*sr):int((b+POST)*sr)].copy(); f=int(.008*sr); q[:f]*=np.linspace(0,1,f); q[-f*6:]*=np.linspace(1,0,f*6); y+=[q,np.zeros(int((GIU-.05)*sr))]
+    y=np.concatenate(y[:-1]); tp=min(1.36,max(1.0,len(y)/sr/vd)); sf.write("/tmp/q.wav",y,sr); subprocess.run(["ffmpeg","-v","error","-y","-i","/tmp/q.wav","-af",f"rubberband=tempo={tp}:pitch={to}:formant=shifted","-ar","48000",f"{D}/{k:02d}.wav"],check=True)
+    d=sf.info(f"{D}/{k:02d}.wav").duration; P,sent=parole(f"{D}/{k:02d}.wav",txt,d); print(f"{k:2d} {n:10s} {d:.2f}s x{tp:.2f} | {sent}")
     righe.append(dict(testo=txt,dur=round(d,3),parole=P)); du[n]=d; pa[n]=P
 json.dump(righe,open(f"{D}/righe.json","w"),ensure_ascii=False,indent=1); I={c[0]:k for k,c in enumerate(C)}
 # ---- scaletta

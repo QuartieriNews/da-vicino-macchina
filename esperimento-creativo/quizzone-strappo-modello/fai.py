@@ -54,7 +54,7 @@ def retino(src,dst,crop,scuro="#1b2c56"):
     y,x=np.mgrid[0:g.shape[0],0:g.shape[1]].astype(np.float32); p=8.5; q=np.pi/4; s=(np.cos((x*np.cos(q)+y*np.sin(q))*2*np.pi/p)+np.cos((-x*np.sin(q)+y*np.cos(q))*2*np.pi/p))/4+.5
     m=cv2.GaussianBlur(np.clip((g-s*.92-.02)*9+.5,0,1),(0,0),.7); al=((1-m)*255).astype(np.uint8); R,G,Bb=[int(scuro[i:i+2],16) for i in (1,3,5)]; cv2.imwrite(dst,np.dstack([np.full_like(al,Bb),np.full_like(al,G),np.full_like(al,R),al]))
 def monta():
-    shutil.rmtree(B,ignore_errors=True); shutil.copytree(f"{Q}/modello",B); T,M=tempi(); json.dump(M,open(f"{B}/mix.json","w"),ensure_ascii=False,indent=1); sh("python3",f"{L}/tools/mix.py",B)
+    shutil.rmtree(B,ignore_errors=True); shutil.copytree(f"{Q}/modello",B); T,M=tempi(); json.dump(M,open(f"{B}/mix.json","w"),ensure_ascii=False,indent=1); sh("python3",f"{L}/tools/mix2.py",B)
     I=S["immagine"]; retino(f"{MAG}/immagini/{I['file']}",f"{B}/assets/luogo.png",I.get("ritaglio",[0,0,1,1]),S["colori"].get("scuro","#1b2c56"))
     D=dict(t=T,testata=S["testata"],copertina=S["copertina"],colori=S["colori"],nome=S["nome"],raddoppio={k:v for k,v in S["raddoppio"].items() if k!="risposta"},ordine=[i["posto"] for i in S["indizi"]],posti={i["posto"]:(dict(righe=i["scritte"],icona=i.get("icona"),quante=i.get("quante")) if i["posto"]=="C" else i["scritte"]) for i in S["indizi"]},cifre=S.get("cifre",{}),seme=S.get("seme",2))
     open(f"{B}/assets/scheda.js","w").write("window.SCHEDA="+json.dumps(D,ensure_ascii=False)+";")
