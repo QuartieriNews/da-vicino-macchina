@@ -28,6 +28,13 @@ PAGINE = [  # ordine e orari come nel registro delle programmazioni (3/12)
     ("centocelle", "Centocelle", "#6A4C8C", "18:50"),
     ("montesacro", "Montesacro", "#4F6B3A", "18:55"),
 ]
+# pagine nuove (dal 24/12, «un unico flusso»): nome e colore del kit degli account; compaiono quando hanno post nel pacco
+NUOVE = {
+    "pietralata": ("Pietralata", "#A1462F"), "torre-angela": ("Torre Angela", "#A05520"),
+    "trieste-salario": ("Trieste-Salario", "#2F5D8A"), "marconi": ("Marconi", "#7E5A2E"),
+    "primavalle": ("Primavalle", "#9C3F5E"), "cinecitta": ("Cinecittà", "#23434F"), "aurelio": ("Aurelio", "#7F6219"),
+    "cassia": ("Cassia", "#4B4F7A"), "torrino": ("Torrino", "#3B7366"),
+}
 RUBRICHE = {
     "chi-era": "Chi era?", "dipinto-qui": "Dipinto qui", "scritto-qui": "Scritto qui", "vip": "I VIP del quartiere",
     "quiz-quizzone": "Il Quizzone", "quiz-una-e-falsa": "Una è falsa", "il-weekend": "Il weekend",
@@ -120,7 +127,9 @@ def main():
     for u in uscite:  # account nuovi (gennaio): compaiono da soli
         if u["account"] not in note:
             note.add(u["account"])
-            pagine.append((u["account"], u["account"].replace("-", " ").title(), "#555555", u.get("ora", "18:30")))
+            nome, col = NUOVE.get(u["account"], (u["account"].replace("-", " ").title(), "#555555"))
+            pagine.append((u["account"], nome, col, u.get("ora", "18:30")))
+    pagine = pagine[:len(PAGINE)] + sorted(pagine[len(PAGINE):], key=lambda p: p[3])  # le nuove in ordine di ora
 
     # 18/12: dall'8/1 i giorni del calcio hanno due uscite per pagina; la seconda è la casella del Piano con "seconda": true
     seconde_id = {}
