@@ -16,8 +16,8 @@
    "indirizzo": "",
    "frase": "",
    "voce": "Al Teatro Tor Bella Monaca. Sabato, alle {21|nove}, Il mio amico Ayrton: Senna, visto da un bambino di dieci anni. Domenica, alle {17|cinque}, La figlia della fantasia, dai tre anni.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/il-mio-amico-ayrton",
-   "_nota": "prezzi (teatriincomune.roma.it)",
+   "_fonte": "https://teatriincomune.roma.it/events/il-mio-amico-ayroton/",
+   "_nota": "",
    "ancora": "Teatro Tor",
    "righe": [
     [
@@ -32,27 +32,34 @@
      "La figlia della fantasia",
      "Domenica"
     ]
-   ]
+   ],
+   "prezzo": "Intero 13 €, over 65 11 €, under 26 9 €",
+   "_fonte_prezzo": "https://teatriincomune.roma.it/teatro-tor-bella-monaca/info-e-biglietti/"
   },
   {
-   "tipo": "teatro",
+   "tipo": "musica",
    "quando": "DOM 17 GEN",
-   "quando_didascalia": "domenica 17 gennaio, 17:00",
-   "ore": "17:00",
-   "titolo": "GIRAFFE",
-   "luogo": "Teatro del Quarticciolo",
-   "indirizzo": "via Ostuni 8",
-   "frase": "la ragazza che partì per studiarle",
-   "voce": "E sempre domenica, alle {17|cinque}, al Quarticciolo: Giraffe. La storia vera di una ragazza che partì da sola per l'Africa a studiarle.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/giraffe-compagnia-teatroviola",
-   "_nota": "DI RISERVA: è anche nel reel di Centocelle. Cercare un evento in zona",
-   "ancora": "Giraffe",
-   "luogo_detto": "al Quarticciolo",
-   "prima": "e-coi-bambini",
-   "foto": "il-weekend-teatro-quarticciolo-03.jpg",
-   "foto_x": 0.5,
-   "foto_y": 0.35
+   "quando_didascalia": "domenica 17 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "IL PIANTO DEL CENTAURO",
+   "titolo_didascalia": "ANTONIO REZZA, IL PIANTO DEL CENTAURO",
+   "luogo": "Fusolab",
+   "indirizzo": "viale della Bella Villa 94",
+   "frase": "un disco di sola voce, senza parole",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Domenica, alle {21|nove}, al Fusolab: Antonio Rezza presenta Il pianto del centauro. Un disco intero fatto solo con la voce. Di parole, nessuna.",
+   "_fonte": "https://altrntv.it/",
+   "_nota": "",
+   "ancora": "Il pianto",
+   "luogo_detto": "al Fusolab",
+   "prima": "e-la-sera",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. Però si prenota.",
+   "prezzo": "Ingresso libero con prenotazione su DICE"
   }
  ],
- "fonti": "Turismo Roma"
+ "fonti": "teatriincomune.roma.it, Turismo Roma, altrntv.it",
+ "pronta": "2026-12-24 01:48"
 }
