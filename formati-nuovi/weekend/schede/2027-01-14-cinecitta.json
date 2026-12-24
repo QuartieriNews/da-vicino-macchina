@@ -42,7 +42,8 @@
    "_nota": "ingresso",
    "ancora": "metal",
    "luogo_detto": "al Kill Joy",
-   "prima": "e-la-sera"
+   "prima": "e-la-sera",
+   "solo_didascalia": true
   },
   {
    "tipo": "natura",
@@ -63,7 +64,10 @@
    "_nota": "prenotazione e biglietto (10 € intero)",
    "ancora": "sull'Appia",
    "luogo_detto": "dalla Caffarella",
-   "prezzo": "15 € più 10 € di biglietto"
+   "prezzo": "15 € più 10 € di biglietto",
+   "foto": "il-weekend-ninfeo-caffarella.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.5
   }
  ],
  "fonti": "pagine degli organizzatori"

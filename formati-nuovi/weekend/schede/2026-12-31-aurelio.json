@@ -41,7 +41,10 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/presepe-dei-netturbini-presepe-permanente",
    "_nota": "se serve la prenotazione (amaroma.it) e se il 2 e 3 è aperto con questi orari",
    "ancora": "presepe",
-   "luogo_detto": "in via dei Cavalleggeri"
+   "luogo_detto": "in via dei Cavalleggeri",
+   "foto": "il-weekend-presepe-dei-netturbini.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.5
   },
   {
    "tipo": "teatro",
@@ -55,7 +58,8 @@
    "_fonte": "https://www.romatoday.it/eventi/abracadabra-notte-miracoli-teatro-ghione-26-dicembre-10-gennaio-2027.html",
    "_nota": "ORARI di sabato 2 e domenica 3, e prezzo (la fonte non li dà)",
    "ancora": "Abracadabra",
-   "luogo_detto": "Al Teatro Ghione"
+   "luogo_detto": "Al Teatro Ghione",
+   "solo_didascalia": true
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday"

@@ -41,7 +41,8 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/i-carosoni-%E2%80%93-swing-italiano",
    "_nota": "prezzo del biglietto",
    "ancora": "I Carosoni",
-   "luogo_detto": "alla Casa del Jazz"
+   "luogo_detto": "alla Casa del Jazz",
+   "solo_didascalia": true
   },
   {
    "tipo": "natura",
@@ -60,7 +61,10 @@
    "_nota": "orario di domenica 3 sul sito del Parco dell'Appia Antica",
    "ancora": "Cecilia Metella",
    "luogo_detto": "sull'Appia Antica",
-   "prezzo": "Gratis, prima domenica del mese"
+   "prezzo": "Gratis, prima domenica del mese",
+   "foto": "dipinto-qui-garbatella-mausoleo-di-cecilia-metella.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.25
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, bellezzediroma.it"

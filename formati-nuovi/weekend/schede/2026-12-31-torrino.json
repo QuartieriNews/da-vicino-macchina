@@ -44,7 +44,8 @@
    "_nota": "ORARI del 2 e 3 gennaio (la fonte non li dà)",
    "ancora": "Eùr",
    "luogo_detto": "al Palazzo",
-   "prezzo": "Gratis"
+   "prezzo": "Gratis",
+   "solo_didascalia": true
   },
   {
    "tipo": "bambini",
@@ -59,7 +60,10 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/girotondo-tra-i-pianeti-6",
    "_nota": "prezzo e posti (prevendita sul sito del Planetario)",
    "ancora": "Girotondo",
-   "luogo_detto": "al Planetario"
+   "luogo_detto": "al Planetario",
+   "foto": "il-weekend-museo-civilta-romana-planetario.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.55
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma"

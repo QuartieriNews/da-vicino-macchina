@@ -3,13 +3,14 @@
 La chat che non decide mai: i fumetti si ammucchiano, la pagina dice «Ci penso io» e propone 2 o 3 cose vere del sabato e della domenica. Tutto è guidato da una **scheda**: `scena.js` non si tocca.
 
 ## Fare un reel
-1. **Eventi** (vedi sotto) e scheda. Per i weekend fino al 17 gennaio le schede sono già pronte: `schede/<giovedì di uscita>-<quartiere>.json`; si rileggono le fonti (`_fonte`), si risolve quello che manca (`_nota`) e si parte. Per le altre settimane: copiare `schede/prova-garbatella.json`.
-2. `python3 fai.py testo schede/<…>.json` scrive `voci/<voce>.txt`; poi `tts.py <voce> Vindemiatrix` (una richiesta a Gemini), `align.py`, `cut.py <voce> 1.0 0.28`, `verifica_voce.py`, `ascolta.py`.
-3. `python3 fai.py monta schede/<…>.json` prepara `/home/claude/lab/<nome>` (audio, fisica, pagina) e stampa la scaletta e il secondo buono per la copertina.
-4. `node tools/scatti.mjs <nome> out/<nome>-prova.jpg 0.2 5 …`, guardare, poi `tools/coda.sh <nome> <copertina>`.
-5. `python3 fai.py didascalia schede/<…>.json > didascalia.txt`, poi `tools/consegna.py <nome> <quartiere> <id> didascalia.txt nuovo-boh attesa`.
+Tutti i passi stanno in `tools/kit_scheda.py` (dal lab, `cd /home/claude/lab`):
+1. `python3 tools/kit_scheda.py lista <quartiere>`: le schede e a che punto sono. Per i weekend fino al 17 gennaio ci sono già (`schede/<giovedì di uscita>-<quartiere>.json`); per gli altri si copia `schede/prova-garbatella.json`.
+2. Si rileggono le fonti (`_fonte`), si risolve la `_nota` e la si svuota. Poi `kit_scheda.py controlla <scheda>`.
+3. `kit_scheda.py prova <scheda>`: monta senza voce e fa il foglio. Si guarda **accanto a quello del reel di prova** (il programma dice dov'è).
+4. `kit_scheda.py pronta <scheda>`: la manda su `main`, pronta per la voce. **La voce la registra il laboratorio.**
+5. Quando la voce c'è: `kit_scheda.py video <scheda>` (voci, montaggio, foglio, render, controllo di qualità).
+6. `python3 fai.py didascalia <scheda> > didascalia.txt`, poi `tools/consegna.py <nome> <quartiere> <id> didascalia.txt nuovo-boh attesa`. **Se il reel non è come la prova, `consegna.py` lo rifiuta** e dice perché.
 
-**Provare prima di registrare:** `PROVA=1 python3 fai.py monta …` usa voci mute con tempi stimati.
 
 Se l'ambiente è stato preparato prima del 23/12 sera, rilanciare `ambiente.sh` (servono `matter-js` e il carattere Bricolage 600).
 
@@ -31,6 +32,7 @@ Marta (Leda), Dario (Fenrir), Ilaria (Aoede) si registrano **una volta sola**: `
 - `tipo` sceglie le cose che cadono: `mercatino musica teatro libri sport cinema cibo natura mostra bambini befana festa`.
 - `quando` («SAB 9 GEN», «DOM 10 GEN», «SAB 9 + DOM 10 GEN»), `ore`, `titolo` (fino a due righe), `luogo`, `indirizzo`, `frase` (una riga sola: massimo 38 caratteri), `bollo` (prezzo: una, due o tre righe corte).
 - `ancora` e `luogo_detto`: la parola detta che fa comparire titolo e luogo. `righe`: due appuntamenti nello stesso posto, al posto della frase.
+- `foto` (con `foto_x`, `foto_y` da 0 a 1 per l'inquadratura e `foto_z` per ingrandire): **una foto del luogo per reel, come nella prova.** Un file del magazzino, cartella `immagini`, con la sua riga di catalogo: il credito va da solo nel video e in didascalia. Solo il posto vero dell'evento, mai uno simile. Le 30 trovate finora sono in `eventi/foto.json`.
 - `intermezzo` + `risposta`: un amico interrompe («Quanto costa?») e la pagina risponde. `prima`: un amico introduce l'evento («E domenica?»). `dopo` (della scheda): l'ultima battuta di Ilaria.
 
 ## Gli eventi: regole

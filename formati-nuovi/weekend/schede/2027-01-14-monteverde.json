@@ -24,7 +24,9 @@
    "_nota": "",
    "ancora": "Il paese",
    "luogo_detto": "al Teatro Verde",
-   "prezzo": "12 €"
+   "prezzo": "12 €",
+   "intermezzo": "quanto-costa",
+   "risposta": "{12|Dodici} euro."
   },
   {
    "tipo": "teatro",
@@ -39,7 +41,8 @@
    "_fonte": "https://www.teatrolemaschere.it/",
    "_nota": "prezzo; indirizzo sul sito",
    "ancora": "Odissea",
-   "luogo_detto": "al Teatro Le Maschere"
+   "luogo_detto": "al Teatro Le Maschere",
+   "solo_didascalia": true
   },
   {
    "tipo": "teatro",
@@ -59,7 +62,8 @@
    "_nota": "",
    "ancora": "Metadietro",
    "luogo_detto": "al Teatro Vascello",
-   "prezzo": "25 €, over 65 20 €, studenti 16 €"
+   "prezzo": "25 €, over 65 20 €, studenti 16 €",
+   "prima": "e-la-sera"
   }
  ],
  "fonti": "teatroverde.it, teatrolemaschere.it, RomaToday"

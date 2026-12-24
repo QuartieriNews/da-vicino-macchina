@@ -24,7 +24,8 @@
    "_nota": "",
    "ancora": "La piazza dei sorrisi",
    "luogo_detto": "piazza Malatesta",
-   "prezzo": "Gratis"
+   "prezzo": "Gratis",
+   "solo_didascalia": true
   },
   {
    "tipo": "teatro",
@@ -38,14 +39,17 @@
    "bollo": [
     "GRATIS"
    ],
-   "voce": "Sempre venerdì, alle {19|sette}, al Teatro del Quarticciolo: Boom. Un veglione al contrario, tutto sbagliato apposta.",
+   "voce": "Venerdì, alle {19|sette}, al Teatro del Quarticciolo: Boom. Un veglione al contrario, tutto sbagliato apposta.",
    "_fonte": "https://culture.roma.it/evento-capodarte/boom_istruzioni-per-farsi-brillare-2/",
    "_nota": "",
    "ancora": "Boom",
    "luogo_detto": "al Teatro",
    "risposta": "Gratis pure questo.",
    "prezzo": "Gratis",
-   "intermezzo": "quanto-costa"
+   "intermezzo": "quanto-costa",
+   "foto": "il-weekend-teatro-quarticciolo-01.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.45
   },
   {
    "tipo": "musica",

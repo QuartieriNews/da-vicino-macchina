@@ -24,7 +24,8 @@
    "_nota": "controllare sulla mappa la piazza (San Leonardo da Porto Maurizio, zona Acilia)",
    "ancora": "primo applauso",
    "luogo_detto": "Giocolieri",
-   "prezzo": "Gratis"
+   "prezzo": "Gratis",
+   "solo_didascalia": true
   },
   {
    "tipo": "teatro",
@@ -66,12 +67,17 @@
     "DOMENICA",
     "GRATIS"
    ],
-   "voce": "E domenica gli scavi di Ostia Antica: è la prima del mese, e non si paga. Mettetevi le scarpe comode.",
+   "voce": "E domenica gli scavi di Ostia Antica. Mettetevi le scarpe comode.",
    "_fonte": "https://bellezzediroma.it/musei-gratis-roma-date/",
    "_nota": "orario di domenica 3 e indirizzo della biglietteria sul sito del Parco",
    "ancora": "scavi",
    "luogo_detto": "Ostia Antica",
-   "prezzo": "Gratis, prima domenica del mese"
+   "prezzo": "Gratis, prima domenica del mese",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. È la prima domenica del mese.",
+   "foto": "vip-il-teatro-di-ostia-antica-01.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.6
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, bellezzediroma.it"

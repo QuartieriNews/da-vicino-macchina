@@ -32,7 +32,10 @@
      "Lorenzo Tucci",
      "Domenica"
     ]
-   ]
+   ],
+   "foto": "il-weekend-casa-del-jazz-ingresso.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.5
   },
   {
    "tipo": "mostra",
@@ -65,8 +68,10 @@
    "_fonte": "https://www.romatoday.it/eventi/art-is-light-gazometro-4-dicembre-2026-9-gennaio-2027.html",
    "_nota": "ORARI e prezzo (la fonte non li dà)",
    "ancora": "Art",
-   "luogo_detto": "al Gazometro"
+   "luogo_detto": "al Gazometro",
+   "solo_didascalia": true
   }
  ],
- "fonti": "Turismo Roma, RomaToday"
+ "fonti": "Turismo Roma, RomaToday",
+ "dopo": "ci-sto"
 }

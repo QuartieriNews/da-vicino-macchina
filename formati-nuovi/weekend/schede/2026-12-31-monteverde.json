@@ -26,7 +26,10 @@
    "luogo_detto": "al Teatro",
    "risposta": "Niente, ma si prenota.",
    "prezzo": "Gratis, prenotazione obbligatoria: 06 5814176",
-   "intermezzo": "quanto-costa"
+   "intermezzo": "quanto-costa",
+   "foto": "il-weekend-villino-corsini-villa-pamphilj.jpg",
+   "foto_x": 0.6,
+   "foto_y": 0.7
   },
   {
    "tipo": "festa",
@@ -45,7 +48,8 @@
    "_nota": "",
    "ancora": "La piazza di tutti",
    "luogo_detto": "largo Ravizza",
-   "prezzo": "Gratis"
+   "prezzo": "Gratis",
+   "solo_didascalia": true
   },
   {
    "tipo": "teatro",

@@ -33,7 +33,11 @@
      "Domenica"
     ]
    ],
-   "prezzo": "Lezione 14 €, studenti 5 €"
+   "prezzo": "Lezione 14 €, studenti 5 €",
+   "foto": "il-weekend-auditorium-parco-della-musica.jpg",
+   "foto_x": 0.42,
+   "foto_y": 0.64,
+   "foto_z": 2.4
   },
   {
    "tipo": "mostra",
@@ -43,7 +47,7 @@
    "titolo": "IL MONDO DELLA MUSA",
    "luogo": "Museo Crocetti",
    "indirizzo": "via Cassia 492",
-   "frase": "ventuno sculture arrivate dal Giappone",
+   "frase": "ventuno sculture dal Giappone",
    "bollo": [
     "GRATIS"
    ],

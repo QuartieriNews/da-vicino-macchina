@@ -41,7 +41,8 @@
    "_fonte": "https://www.facebook.com/events/4254297534867605/",
    "_nota": "se serve registrarsi (rdnstreetmarket.it) e che cosa si vende",
    "ancora": "Street Stock",
-   "luogo_detto": "in via delle Rondini"
+   "luogo_detto": "in via delle Rondini",
+   "solo_didascalia": true
   },
   {
    "tipo": "bambini",
@@ -61,7 +62,11 @@
    "_nota": "",
    "ancora": "castello di Babbo",
    "luogo_detto": "al Castello di Lunghezza",
-   "prezzo": "Adulti 16 €, bambini 14 €"
+   "prezzo": "Adulti 16 €, bambini 14 €",
+   "foto": "il-weekend-castello-di-lunghezza.jpg",
+   "foto_x": 0.6,
+   "foto_y": 0.1,
+   "foto_z": 1.25
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori, fantasticocastellodibabbonatale.it"

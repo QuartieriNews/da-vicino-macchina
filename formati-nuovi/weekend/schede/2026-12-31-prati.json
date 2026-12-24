@@ -45,7 +45,8 @@
    "_nota": "orario di apertura (la fonte non lo dà)",
    "ancora": "mercatino",
    "luogo_detto": "piazza Mazzini",
-   "prezzo": "Ingresso libero"
+   "prezzo": "Ingresso libero",
+   "solo_didascalia": true
   },
   {
    "tipo": "mostra",
@@ -64,7 +65,10 @@
    "_nota": "orario di domenica 3 e prenotazione sul sito del museo",
    "ancora": "Castel",
    "luogo_detto": "Sant'Angelo",
-   "prezzo": "Gratis, prima domenica del mese"
+   "prezzo": "Gratis, prima domenica del mese",
+   "foto": "chi-era-prati-castel-sant-angelo-at-dusk-rome-italy.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.35
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, RomaToday, blog.artsupp.com"

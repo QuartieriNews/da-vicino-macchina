@@ -24,7 +24,9 @@
    "_nota": "",
    "ancora": "La fabbrica",
    "luogo_detto": "al Teatro",
-   "prezzo": "18,50 €"
+   "prezzo": "18,50 €",
+   "intermezzo": "quanto-costa",
+   "risposta": "{18,50|Diciotto e cinquanta}."
   },
   {
    "tipo": "sport",
@@ -39,7 +41,11 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/virtus-roma-gvm-liofilchem-roseto",
    "_nota": "orario soggetto a variazioni; prezzo (virtusroma1960.it)",
    "ancora": "Virtus",
-   "luogo_detto": "al PalaTiziano"
+   "luogo_detto": "al PalaTiziano",
+   "prima": "e-la-sera",
+   "foto": "il-weekend-palazzetto-dello-sport.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.6
   },
   {
    "tipo": "musica",
@@ -60,7 +66,8 @@
    "ancora": "suing",
    "luogo_detto": "in via Cupa",
    "prezzo": "15 € con consumazione",
-   "prima": "e-la-sera"
+   "prima": "e-la-sera",
+   "solo_didascalia": true
   }
  ],
  "fonti": "teatrotirsodemolina.it, Turismo Roma, pagine degli organizzatori"

@@ -42,7 +42,8 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/ice-park-piazza-risorgimento",
    "_nota": "prezzo del noleggio pattini",
    "ancora": "pista",
-   "luogo_detto": "piazza Risorgimento"
+   "luogo_detto": "piazza Risorgimento",
+   "solo_didascalia": true
   },
   {
    "tipo": "mostra",
@@ -60,7 +61,10 @@
    "_nota": "",
    "ancora": "presepe",
    "luogo_detto": "piazza San Pietro",
-   "prezzo": "Gratis"
+   "prezzo": "Gratis",
+   "foto": "vip-piazza-san-pietro-01.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.75
   }
  ],
  "fonti": "RomaToday, Turismo Roma"

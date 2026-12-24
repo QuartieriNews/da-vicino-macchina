@@ -41,7 +41,8 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/storie-di-natale-4",
    "_nota": "prezzo e orario (la fonte dà 17:00 dal 2 al 6 gennaio e in un altro punto 10:30: verificare su teatrodiroma.net)",
    "ancora": "Storie di Natale",
-   "luogo_detto": "al Teatro India"
+   "luogo_detto": "al Teatro India",
+   "solo_didascalia": true
   },
   {
    "tipo": "mostra",
@@ -55,7 +56,10 @@
    "_fonte": "https://www.romatoday.it/eventi/art-is-light-gazometro-4-dicembre-2026-9-gennaio-2027.html",
    "_nota": "ORARI e prezzo (la fonte non li dà)",
    "ancora": "Art",
-   "luogo_detto": "al Gazometro"
+   "luogo_detto": "al Gazometro",
+   "foto": "dipinto-qui-marconi-gazometro.jpg",
+   "foto_x": 0.4,
+   "foto_y": 0.6
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday"

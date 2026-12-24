@@ -5,5 +5,6 @@
 - `controlla_schede.py`: controlla le schede (parole che fanno comparire titolo e luogo, numeri senza pronuncia, frasi troppo lunghe).
 - `unifica.py`, `scarica_fb.py`, `capodarte.py`, `geocodifica.py`, `foglio.py`: raccolta, doppioni, quartiere, voto e foglio per Riccardo. Lavorano in `/home/claude/calendari` del laboratorio.
 - `datati.py`: riscrive `../../piano/datati.csv`, cioè giorno e ora di ogni reel del weekend e delle partite.
+- `foto.json` e `foto.py`: la foto del luogo di ogni reel. `foto.py` va rilanciato dopo `scelti.py`, che riscrive le schede senza foto.
 
 Una chat che cambia un evento cambia **solo la sua scheda**, non questi file.

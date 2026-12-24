@@ -26,6 +26,30 @@ def frasi_amici():
     return F
 
 VN=""
+MA="/home/claude/da-vicino-materiali"; _M={}
+def magazzino(f):
+    """un file del magazzino com'e' adesso su GitHub, anche se il clone locale e' vecchio o leggero"""
+    if "ref" not in _M:
+        subprocess.run(["git","-C",MA,"fetch","-q","origin","main"],capture_output=True)
+        _M["ref"]=next((x for x in("origin/main","FETCH_HEAD","HEAD") if subprocess.run(["git","-C",MA,"rev-parse","-q","--verify",x],capture_output=True).returncode==0),"HEAD")
+    return subprocess.run(["git","-C",MA,"show",f"{_M['ref']}:{f}"],capture_output=True).stdout
+def scheda_foto(f):
+    """riga di catalogo di una foto del magazzino"""
+    import csv,io
+    for c in("il-weekend","dipinto-qui","chi-era","scritto-qui","vip","quiz","esperimento"):
+        for r in csv.DictReader(io.StringIO(magazzino(f"immagini/catalogo-{c}.csv").decode("utf8"))):
+            if r.get("file")==f: return r
+    raise SystemExit(f"MANCA nel magazzino la riga di catalogo della foto {f}")
+def credito(f):
+    r=scheda_foto(f); a=re.sub(r" from .*| - http.*","",r["autore"]); a=re.sub(r"https?://\S+|\s+"," ",re.sub(r"\(.*?\)|^user:","",a,flags=re.I)).strip(" ,;-"); a=a if len(a)<34 else a[:32].rsplit(" ",1)[0]; l=r["licenza"].strip()
+    return f"{a}, "+("pubblico dominio" if re.search("public domain|pubblico dominio",l,re.I) else l)
+def foto(f,D):
+    d=f"{D}/assets/img/{f}"
+    if not os.path.exists(d):
+        b=magazzino(f"immagini/{f}")
+        if not b: raise SystemExit(f"MANCA nel magazzino la foto {f}")
+        import io; from PIL import Image,ImageOps
+        m=ImageOps.exif_transpose(Image.open(io.BytesIO(b))).convert("RGB"); m.thumbnail((2000,2000)); m.save(d,quality=92)
 class Voci:
     """trova una riga di voce dal testo; se la stessa frase e' stata letta piu' volte le usa a turno"""
     def __init__(s): s.r={}; s.usate={}
@@ -89,7 +113,8 @@ def monta(S):
         fin=max(f+.45,da+5.4); nx=S["eventi"][i+1] if i+1<N else None
         if nx and nx.get("prima"): f2,p=ami(nx["prima"],fin-.15,540,1130,-.03,1.05,.12); fin=max(fin,f2+.05); p["a"]=round(fin+.1,3)
         if not nx and S.get("dopo"): f2,p=ami(S["dopo"],fin-.1,560,1120,-.04,1.05,.3); fin=f2+.35; p["a"]=round(fin,3)
-        E["W1"]=(690 if e.get("indirizzo") else 740) if e.get("righe") else 760 if len(e["titolo"])>17 else 806
+        E["W1"]=(776 if e.get("indirizzo") else 824)-(84 if len(e["titolo"])>17 else 0) if e.get("righe") else 812 if len(e["titolo"])>17 else 866
+        if e.get("foto"): E["credito"]=credito(e["foto"]); foto(e["foto"],D)
         E["t"]["a"]=round(fin,3); E["bg"]=BG[i%len(BG)]; EV.append(E); t=fin
         sfx+=[dict(f="tuffo-01.wav",t=round(da-.03,3),g=-9),dict(f="botto-01.wav",t=E["t"]["titolo"],g=-10),dict(f="nota-01.wav",t=round(da+.5,3),g=-14)]+[dict(f="tonfo-01.wav",t=round(da+.55+j*.14,3),g=-13,rate=round(1.5-j*.045,2)) for j in range(9)]
     # --- finale
@@ -115,7 +140,7 @@ def monta(S):
     seg0=EV[-1]["t"]["da"]+.6 if N>1 else EV[0]["t"]["da"]+1
     piano=dict(dur=DUR,q=q[0],nome=q[2],handle=S.get("handle") or q[3],conta=a["contatore"],fila=a["fila"],chat=chat,pioggia=dict(da=pio["da"],a=pio["a"]),punti=round(tT,3),ciao=round(sal[0][1]-.05,3),sono=round(sono-.05,3),ci=round(ci,3),eventi=EV,pop=pop,dec=round(tDec,3),fin=fin,ven=round(tV,3),manda=righe,loop=round(tLoop,3),did=did,segui=[round(seg0,3),round(seg0+3.2,3)] if (S.get("handle") or q[3]) else None)
     open(f"{D}/assets/piano.js","w").write("window.PIANO="+json.dumps(piano,ensure_ascii=False)+";")
-    json.dump(dict(seme=int(hashlib.md5(n.encode()).hexdigest()[:6],16)%997,boom=ci,pavimento=1560,chat=chat,pioggia=pio,eventi=[dict(tipo=e["tipo"],da=round(e["t"]["da"]+.12,3),a=round(e["t"]["a"]+.4,3),n=e.get("n",16),scala=.9,box=dict(x0=110,x1=970,y1=e["W1"])) for e in EV]),open(f"{D}/dati.json","w"),ensure_ascii=False)
+    json.dump(dict(seme=int(hashlib.md5(n.encode()).hexdigest()[:6],16)%997,boom=ci,pavimento=1560,chat=chat,pioggia=pio,eventi=[dict(tipo=e["tipo"],da=round(e["t"]["da"]+.12,3),a=round(e["t"]["a"]+.4,3),n=e.get("n",16),scala=1.0,box=dict(x0=110,x1=970,y1=e["W1"])) for e in EV]),open(f"{D}/dati.json","w"),ensure_ascii=False)
     MU=["vip-funk-gioioso-01.mp3","vip-swing-giocoso-01.mp3","vip-pop-giocoso-01.mp3","vip-swing-giocoso-02.mp3","vip-funk-scherzoso-01.mp3"]; m2=S.get("musica") or MU[int(hashlib.md5(n.encode()).hexdigest(),16)%len(MU)]; t1=EV[0]["t"]["da"]
     json.dump(dict(dur=DUR,target=-14.5,fine=.1,voce=mix,musica=[dict(f="vip-basso-giocoso-03.mp3",t=0,a=round(t1+.1,2),g=-5,da=.65,fin=.02,fout=.15),dict(f=m2,t=round(t1,2),g=-3,da=S.get("musica_da",0),fin=.05,fout=.4)],sfx=sorted(sfx,key=lambda s:s["t"]),musica_buchi=[[round(tT+.1,2),round(ci,2),-12],[round(tP-.12,2),round(righe[0][1]-.05,2),-26]]),open(f"{D}/mix.json","w"),ensure_ascii=False,indent=1)
     for f in glob.glob(f"{L}/kit/font/*.woff2"):
@@ -135,7 +160,8 @@ def didascalia(S):
     gg=[g for k,g in(("VEN","venerdì"),("SAB","sabato"),("DOM","domenica")) if k in G]; gg="da venerdì a domenica" if len(gg)==3 else " e ".join(gg)
     R=[f"Il weekend {q[1]}: {N} da fare {gg}, {S['date']}.",""]
     for e in S["eventi"]: R.append(f"📍 {e['titolo_didascalia'] if e.get('titolo_didascalia') else e['titolo']}: {e['quando_didascalia']}, {e['luogo']}"+(f" ({e['indirizzo']})" if e.get("indirizzo") else "")+(f". {e['prezzo']}" if e.get("prezzo") else "")+(f" {e['tag']}" if e.get("tag") else ""))
-    R+=["","Tu dove vai? Scrivilo nei commenti.","",f"Fonti: {S['fonti']}. Orari e programmi possono cambiare: controlla prima di andare.","Disegni: Quartieri News.","","#"+re.sub(r"[^a-z]","",norm(q[0]))+"davicino #ilweekend #roma #eventiroma"]
+    cr=[credito(e["foto"]) for e in S["eventi"] if e.get("foto")]
+    R+=["","Tu dove vai? Scrivilo nei commenti.","",f"Fonti: {S['fonti']}. Orari e programmi possono cambiare: controlla prima di andare.",*(["Foto: "+"; ".join(cr)+", via Wikimedia Commons."+(" Video con licenza CC BY-SA." if any("BY-SA" in c for c in cr) else "")] if cr else []),"Disegni: Quartieri News.","","#"+re.sub(r"[^a-z]","",norm(q[0]))+"davicino #ilweekend #roma #eventiroma"]
     return "\n".join(R)
 
 if __name__=="__main__":
@@ -145,6 +171,7 @@ if __name__=="__main__":
             open(f"{V}/wk-{c}.txt","w").write("\n\n".join(F)+"\n"); open(f"{V}/wk-{c}.stile","w").write(A["stile"]["amici"]+A["stile"][c]); print(c,A["voci"][c],len(F),"frasi,",sum(len(f.split()) for f in F),"parole")
     else:
         S=json.load(open(sys.argv[2],encoding="utf8"))
+        if az!="didascalia": S["eventi"]=[e for e in S["eventi"] if not e.get("solo_didascalia")]
         if az=="testo":
             R=[detto(t) for _,t in pagina_righe(S)]; open(f"{V}/{S['voce']}.txt","w").write("\n\n".join(R)+"\n"); open(f"{V}/{S['voce']}.stile","w").write(A["stile"]["pagina"]); print("\n".join(R)); print(f"-> tts.py {S['voce']} {A['voci']['pagina']}; align.py {S['voce']}; cut.py {S['voce']} 1.0 0.28; verifica_voce.py {S['voce']}")
         elif az=="monta": monta(S)

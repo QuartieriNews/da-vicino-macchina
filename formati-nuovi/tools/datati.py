@@ -10,6 +10,8 @@ def g(*a,**k): return subprocess.run(["git",*a],capture_output=True,check=True,*
 raw=open("uscite.json",encoding="utf8").read(); U=json.loads(raw); fin="\n" if raw.endswith("\n") else ""; assert json.dumps(U,ensure_ascii=False,indent=1)+fin==raw,"formato diverso"
 PAG=json.loads(g("show","HEAD:pagine.json",text=True))["pagine"]; R=list(csv.DictReader(open(f"{QUI}/../piano/datati.csv",encoding="utf8"))); oggi=dt.date.today().isoformat(); n=0; manca=[]
 NOMI={"il-weekend":"Il weekend","tutti-al-campo":"Tutti al campo"}; gia={(r["account"],r["id"]) for r in U}; occ={(r["account"],r["data"],r.get("ora")):r["id"] for r in U}; T={}
+# formati gia' approvati da Riccardo: le loro consegne in «attesa» valgono come «si» (le chat consegnano sempre in attesa)
+APPR=[x.split("#")[0].strip() for x in open(f"{QUI}/../piano/formati-approvati.txt",encoding="utf8") if x.split("#")[0].strip()]
 for r in R:
     q=r["quartiere"]
     if sys.argv[1:] and q not in sys.argv[1:] or (q,r["id"]) in gia: continue
@@ -19,7 +21,7 @@ for r in R:
     v,j=r["id"]+".mp4",r["id"]+".json"
     if j not in T[q] or v not in T[q]: manca.append((r["data"],q,r["rubrica"])); continue
     c=json.loads(g("show",f"origin/nuovo-{q}:{j}",text=True))
-    if c["esito"]!="si": print("aspetta il si':",r["data"],q,r["id"]); continue
+    if c["esito"]!="si" and not (c["esito"]=="attesa" and c.get("variante") in APPR): print("aspetta il si':",r["data"],q,r["id"]); continue
     if r["data"]<oggi: print("SCADUTO, non entra:",r["data"],q,r["id"]); continue
     if not PAG.get(q,{}).get("asset_id"): print("la pagina non c'e' ancora:",q,r["id"]); continue
     if (q,r["data"],r["ora"]) in occ: print("ORARIO OCCUPATO da",occ[(q,r["data"],r["ora"])],":",r["data"],r["ora"],q,r["id"]); continue

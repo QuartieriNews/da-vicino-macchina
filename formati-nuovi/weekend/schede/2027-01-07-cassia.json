@@ -46,7 +46,12 @@
      "Good Vibrations",
      "Domenica"
     ]
-   ]
+   ],
+   "prima": "e-coi-bambini",
+   "foto": "il-weekend-auditorium-parco-della-musica.jpg",
+   "foto_x": 0.42,
+   "foto_y": 0.64,
+   "foto_z": 2.4
   },
   {
    "tipo": "bambini",
@@ -61,7 +66,8 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/super-jump-circus-edition",
    "_nota": "prezzo",
    "ancora": "super",
-   "luogo_detto": "a piazza Mancini"
+   "luogo_detto": "a piazza Mancini",
+   "solo_didascalia": true
   }
  ],
  "fonti": "Turismo Roma"

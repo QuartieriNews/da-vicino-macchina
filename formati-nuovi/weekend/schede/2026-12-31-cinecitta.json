@@ -41,7 +41,8 @@
    "_fonte": "https://www.facebook.com/events/1185823853906610/",
    "_nota": "ingresso o consumazione",
    "ancora": "Graffio",
-   "luogo_detto": "al Kill Joy"
+   "luogo_detto": "al Kill Joy",
+   "solo_didascalia": true
   },
   {
    "tipo": "teatro",
@@ -56,7 +57,10 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/un-natale-da-favola",
    "_nota": "prezzo (vivaticket)",
    "ancora": "Un Natale",
-   "luogo_detto": "al Teatro Orione"
+   "luogo_detto": "al Teatro Orione",
+   "foto": "il-weekend-nuovo-teatro-orione.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.35
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori, Turismo Roma"

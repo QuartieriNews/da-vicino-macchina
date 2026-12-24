@@ -15,7 +15,7 @@
    "titolo": "IL CAPODANNO È UN ACCOLLO",
    "luogo": "Ponte Milvio",
    "indirizzo": "",
-   "frase": "canzoni, poesia e romanesco, sul ponte",
+   "frase": "canzoni e poesia in romanesco",
    "bollo": [
     "GRATIS"
    ],
@@ -26,7 +26,10 @@
    "luogo_detto": "a Ponte Milvio",
    "risposta": "Niente. È gratis.",
    "prezzo": "Gratis",
-   "intermezzo": "quanto-costa"
+   "intermezzo": "quanto-costa",
+   "foto": "vip-ponte-milvio-01.jpg",
+   "foto_x": 0.2,
+   "foto_y": 0.45
   },
   {
    "tipo": "natura",
@@ -45,7 +48,8 @@
    "_nota": "posti e prenotazione",
    "ancora": "trekking",
    "luogo_detto": "a Isola Farnese",
-   "prezzo": "17 € con assicurazione"
+   "prezzo": "17 € con assicurazione",
+   "solo_didascalia": true
   },
   {
    "tipo": "teatro",

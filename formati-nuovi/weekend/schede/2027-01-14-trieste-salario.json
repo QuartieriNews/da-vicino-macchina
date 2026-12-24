@@ -24,7 +24,9 @@
    "_nota": "",
    "ancora": "La Bella",
    "luogo_detto": "al Teatro",
-   "prezzo": "17 €"
+   "prezzo": "17 €",
+   "intermezzo": "quanto-costa",
+   "risposta": "{17|Diciassette} euro."
   },
   {
    "tipo": "mostra",
@@ -45,7 +47,10 @@
    "_nota": "prenotazione a laboratoriodarte@palaexpo.it",
    "ancora": "dens",
    "luogo_detto": "al Macro",
-   "prezzo": "Compreso nel biglietto della mostra"
+   "prezzo": "Compreso nel biglietto della mostra",
+   "foto": "il-weekend-macro-via-nizza.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.35
   },
   {
    "tipo": "teatro",
@@ -59,7 +64,8 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/petite-histoires-sans-paroles",
    "_nota": "ORARI e prezzo su teatrodiroma.net (la fonte rimanda al sito). Titolo originale: Petite histoires sans paroles",
    "ancora": "piccole storie",
-   "luogo_detto": "al Teatro Torlonia"
+   "luogo_detto": "al Teatro Torlonia",
+   "solo_didascalia": true
   }
  ],
  "fonti": "teatrotirsodemolina.it, Turismo Roma"

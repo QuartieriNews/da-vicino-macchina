@@ -24,7 +24,9 @@
    "_nota": "",
    "ancora": "I vestiti",
    "luogo_detto": "al Teatro Verde",
-   "prezzo": "12 €"
+   "prezzo": "12 €",
+   "intermezzo": "quanto-costa",
+   "risposta": "{12|Dodici} euro."
   },
   {
    "tipo": "bambini",
@@ -44,7 +46,8 @@
    "_nota": "",
    "ancora": "cabarè",
    "luogo_detto": "al Teatro",
-   "prezzo": "Adulti 8 €, bambini 5 €; prenotazioni 06 5814176"
+   "prezzo": "Adulti 8 €, bambini 5 €; prenotazioni 06 5814176",
+   "solo_didascalia": true
   },
   {
    "tipo": "sport",
@@ -59,12 +62,15 @@
     "10 €",
     "+ IVA"
    ],
-   "voce": "Sempre domenica, alle {9:30|nove e mezza}, a Villa Pamphilj: si cammina in cuffia, a tempo di musica. Da fuori sembrate matti, da dentro no.",
+   "voce": "Domenica, alle {9:30|nove e mezza}, a Villa Pamphilj: si cammina in cuffia, a tempo di musica. Da fuori sembrate matti, da dentro no.",
    "_fonte": "https://www.facebook.com/events/1158230569876997/",
    "_nota": "iscrizione obbligatoria su walkzone.online, posti limitati",
    "ancora": "si cammina",
    "luogo_detto": "a Villa Pamphilj",
-   "prezzo": "10 € + iva, con iscrizione"
+   "prezzo": "10 € + iva, con iscrizione",
+   "foto": "dipinto-qui-monteverde-casino-del-bel-respiro.jpg",
+   "foto_x": 0.3,
+   "foto_y": 0.25
   }
  ],
  "fonti": "teatroverde.it, Turismo Roma, pagine degli organizzatori"

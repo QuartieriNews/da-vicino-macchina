@@ -24,7 +24,8 @@
    "_nota": "",
    "ancora": "Gli Aristogatti",
    "luogo_detto": "al Teatro",
-   "prezzo": "10 €"
+   "prezzo": "10 €",
+   "solo_didascalia": true
   },
   {
    "tipo": "musica",
@@ -38,13 +39,14 @@
    "bollo": [
     "20 €"
    ],
-   "voce": "Alle {21|nove}, al Defrag: Fabio Lione e i suoi amici. Power metal, cioè cavalcate veloci e ritornelli da cantare a squarciagola.",
+   "voce": "Sabato, alle {21|nove}, al Defrag: Fabio Lione e i suoi amici. Power metal, cioè cavalcate veloci e ritornelli da cantare a squarciagola.",
    "_fonte": "https://www.facebook.com/events/2249335072507495/",
    "_nota": "",
    "ancora": "Fabio Lione",
    "luogo_detto": "al Defrag",
    "prezzo": "20 €",
-   "prima": "e-la-sera"
+   "intermezzo": "quanto-costa",
+   "risposta": "{20|Venti} euro."
   },
   {
    "tipo": "sport",
@@ -59,7 +61,11 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/pista-di-pattinaggio-alla-galleria-commerciale-porta-di-roma",
    "_nota": "prezzo",
    "ancora": "pista",
-   "luogo_detto": "a Porta di Roma"
+   "luogo_detto": "a Porta di Roma",
+   "prima": "e-coi-bambini",
+   "foto": "il-weekend-porta-di-roma.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.5
   }
  ],
  "fonti": "teatrodegliaudaci.it, pagine degli organizzatori, Turismo Roma"

@@ -20,7 +20,8 @@
    "_fonte": "https://www.teatromarconi.it/spettacoli/1099/per-bambini-e-ragazzi/LA-BELLA-E-LA-BESTIA",
    "_nota": "prezzo; confermare le 15",
    "ancora": "La Bella",
-   "luogo_detto": "al Teatro"
+   "luogo_detto": "al Teatro",
+   "solo_didascalia": true
   },
   {
    "tipo": "musica",
@@ -34,13 +35,14 @@
    "bollo": [
     "7 €"
    ],
-   "voce": "Alle {21|nove}, al Boogie Club: {Muddy e Ray|maddi e rei}. Muddy Waters e Ray Charles, due vite in una sera di blues.",
+   "voce": "Sabato, alle {21|nove}, al Boogie Club: {Muddy e Ray|maddi e rei}. Muddy Waters e Ray Charles, due vite in una sera di blues.",
    "_fonte": "https://www.facebook.com/events/1965316847781073/",
    "_nota": "se serve la tessera",
    "ancora": "maddi",
    "luogo_detto": "al Boogie",
    "prezzo": "7 €",
-   "prima": "e-la-sera"
+   "intermezzo": "quanto-costa",
+   "risposta": "{7|Sette} euro."
   },
   {
    "tipo": "bambini",
@@ -61,7 +63,8 @@
    "_nota": "",
    "ancora": "Pimpa",
    "luogo_detto": "allo Spazio",
-   "prezzo": "14 €, ridotto 12 €"
+   "prezzo": "14 €, ridotto 12 €",
+   "prima": "e-domenica"
   }
  ],
  "fonti": "teatromarconi.it, pagine degli organizzatori, RomaToday"

@@ -41,7 +41,10 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/gli-sposi-frosini-timpano",
    "_nota": "prezzo",
    "ancora": "Gli sposi",
-   "luogo_detto": "Al Teatro"
+   "luogo_detto": "Al Teatro",
+   "foto": "il-weekend-teatro-quarticciolo-03.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.35
   },
   {
    "tipo": "musica",
@@ -61,7 +64,8 @@
    "_nota": "prenotazione gradita: 371 1144891",
    "ancora": "roring",
    "luogo_detto": "alla Locanda",
-   "prezzo": "13 € con drink, 20 € con apericena"
+   "prezzo": "13 € con drink, 20 € con apericena",
+   "solo_didascalia": true
   }
  ],
  "fonti": "centraleprenesteteatro.it, Turismo Roma, pagine degli organizzatori"

@@ -35,7 +35,8 @@
    "_fonte": "https://www.facebook.com/events/1713926763849432/",
    "_nota": "prenotazione obbligatoria e prezzo dell’apericena",
    "ancora": "La filosofia",
-   "luogo_detto": "in via delle Ciliegie"
+   "luogo_detto": "in via delle Ciliegie",
+   "solo_didascalia": true
   },
   {
    "tipo": "teatro",
@@ -50,7 +51,11 @@
    "_fonte": "https://www.turismoroma.it/it/eventi/giraffe-compagnia-teatroviola",
    "_nota": "prezzo",
    "ancora": "Giraffe",
-   "luogo_detto": "al Teatro"
+   "luogo_detto": "al Teatro",
+   "prima": "e-domenica",
+   "foto": "il-weekend-teatro-quarticciolo-01.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.45
   }
  ],
  "fonti": "pagine degli organizzatori, Turismo Roma"
