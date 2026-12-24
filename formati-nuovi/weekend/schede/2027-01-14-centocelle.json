@@ -10,33 +10,34 @@
   {
    "tipo": "mercatino",
    "quando": "SAB 16 GEN",
-   "quando_didascalia": "sabato 16 gennaio, 11:00",
-   "ore": "11:00",
+   "quando_didascalia": "sabato 16 gennaio, 11-14",
+   "ore": "11 – 14",
    "titolo": "IL BARATTO",
-   "luogo": "Casale",
+   "luogo": "Casale Falchetti",
    "indirizzo": "viale della Primavera 319b",
    "frase": "si scambia e non si paga",
-   "voce": "Sabato, dalle {11|undici}, in viale della Primavera: il baratto. Ogni terzo sabato del mese si scambia quello che a casa non serve più. Le persone no.",
+   "voce": "Sabato, dalle {11|undici} alle {14|due}, in viale della Primavera: il baratto. Ogni terzo sabato del mese si scambia quello che a casa non serve più. Le persone no.",
    "_fonte": "https://www.facebook.com/events/2476719619734781/",
-   "_nota": "nome del casale e orario di fine",
+   "_nota": "",
    "ancora": "il baratto",
    "luogo_detto": "in viale della Primavera"
   },
   {
    "tipo": "libri",
    "quando": "SAB 16 GEN",
-   "quando_didascalia": "sabato 16 gennaio, dalle 17:30",
+   "quando_didascalia": "sabato 16 gennaio, laboratorio di cucchiai alle 17:30, apericena alle 19:30, libro suonato alle 21",
    "ore": "DALLE 17:30",
    "titolo": "LA FILOSOFIA DELLA CAPRA",
    "luogo": "CIP",
    "indirizzo": "via delle Ciliegie 42",
-   "frase": "un libro suonato coi cucchiai",
-   "voce": "Sempre sabato, dalle {17:30|cinque e mezza}, in via delle Ciliegie: La filosofia della capra. Un libro suonato coi cucchiai. Prima c'è il laboratorio, dopo si mangia.",
+   "frase": "un libro raccontato e suonato",
+   "voce": "Sempre sabato, dalle {17:30|cinque e mezza}, in via delle Ciliegie: La filosofia della capra. Prima un laboratorio di cucchiai, poi si mangia, poi il libro raccontato e suonato.",
    "_fonte": "https://www.facebook.com/events/1713926763849432/",
-   "_nota": "prenotazione obbligatoria e prezzo dell’apericena",
+   "_nota": "",
    "ancora": "La filosofia",
    "luogo_detto": "in via delle Ciliegie",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "Prenotazione obbligatoria: 389 484 6322"
   },
   {
    "tipo": "teatro",
@@ -47,16 +48,22 @@
    "luogo": "Teatro del Quarticciolo",
    "indirizzo": "via Ostuni 8",
    "frase": "la ragazza che partì per studiarle",
+   "bollo": [
+    "ADULTI 12 €",
+    "BAMBINI 8 €"
+   ],
    "voce": "Domenica, alle {17|cinque}, al Teatro del Quarticciolo: Giraffe. La storia vera di una ragazza che partì da sola per l'Africa a studiarle. Dagli otto anni.",
    "_fonte": "https://www.turismoroma.it/it/eventi/giraffe-compagnia-teatroviola",
-   "_nota": "prezzo",
+   "_nota": "",
    "ancora": "Giraffe",
    "luogo_detto": "al Teatro",
    "prima": "e-domenica",
    "foto": "il-weekend-teatro-quarticciolo-01.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.45
+   "foto_y": 0.45,
+   "prezzo": "Adulti 12 €, bambini 8 €"
   }
  ],
- "fonti": "pagine degli organizzatori, Turismo Roma"
+ "fonti": "pagine degli organizzatori, Turismo Roma",
+ "pronta": "2026-12-24 01:53"
 }
