@@ -17,27 +17,33 @@
    "frase": "sabato alle 21, domenica alle 17:30",
    "voce": "Al Teatro Ciak, sulla Cassia: Natale con delitto. Sabato alle {21|nove}, domenica alle {17:30|cinque e mezza}. L'assassino lo trova il pubblico.",
    "_fonte": "https://www.turismoroma.it/it/eventi/teatro-stabile-del-giallo-natale-con-delitto",
-   "_nota": "prezzo (vivaticket)",
+   "_nota": "",
    "ancora": "Natale con delitto",
-   "luogo_detto": "Al Teatro Ciak"
+   "luogo_detto": "Al Teatro Ciak",
+   "prezzo": "30 €, ridotto 25 € (under 20 e over 65)",
+   "bollo": [
+    "30 €"
+   ],
+   "intermezzo": "quanto-costa",
+   "risposta": "{30|Trenta} euro. Nonna ne paga {25|venticinque}."
   },
   {
    "tipo": "musica",
    "quando": "SAB 9 + DOM 10 GEN",
-   "quando_didascalia": "sabato 9 alle 18, Pss Pss; domenica 10 alle 11, Good Vibrations",
+   "quando_didascalia": "sabato 9 alle 18, l’Eroica di Beethoven; domenica 10 alle 11, Good Vibrations",
    "titolo": "AUDITORIUM",
    "luogo": "viale Pietro de Coubertin 30",
    "indirizzo": "",
    "frase": "",
-   "voce": "All'Auditorium. Sabato, alle {18|sei}, {Pss Pss|psss psss}: due clown che non dicono una parola. Domenica, alle {11|undici}, {Good Vibrations|gud vaibrèscions}: l'avventura del suono.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/pss-pss-0",
-   "_nota": "prezzi (auditorium.com)",
+   "voce": "All'Auditorium. Sabato, alle {18|sei}, l'Eroica di Beethoven. Domenica, alle {11|undici}, {Good Vibrations|gud vaibrèscions}: dal microfono alla chitarra elettrica.",
+   "_fonte": "https://santacecilia.it/en/concerto/riccardo-minasi-beethoven-eroica/",
+   "_nota": "",
    "ancora": "Auditorium",
    "righe": [
     [
      "SAB 18:00",
-     "due clown",
-     "Pss Pss",
+     "l’«Eroica» di",
+     "Beethoven",
      "Sabato"
     ],
     [
@@ -47,28 +53,30 @@
      "Domenica"
     ]
    ],
-   "prima": "e-coi-bambini",
    "foto": "il-weekend-auditorium-parco-della-musica.jpg",
    "foto_x": 0.42,
    "foto_y": 0.64,
-   "foto_z": 2.4
+   "foto_z": 2.4,
+   "prezzo": "Good Vibrations 10 €"
   },
   {
    "tipo": "bambini",
    "quando": "SAB 9 + DOM 10 GEN",
-   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 10-21",
-   "ore": "10 – 21",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 10-20",
+   "ore": "10 – 20",
    "titolo": "SUPER JUMP",
    "luogo": "piazza Mancini",
-   "indirizzo": "",
+   "indirizzo": "via Martino Longhi 3",
    "frase": "i gonfiabili giganti: ultimo weekend",
-   "voce": "Sabato e domenica, dalle {10|dieci} alle {21|nove di sera}, a piazza Mancini: {Super Jump|super giamp}, i gonfiabili giganti. Ultimo weekend, poi li sgonfiano.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/super-jump-circus-edition",
-   "_nota": "prezzo",
+   "voce": "Sabato e domenica, dalle {10|dieci} alle {20|otto di sera}, a piazza Mancini: {Super Jump|super giamp}, i gonfiabili giganti. Ultimo weekend, poi li sgonfiano.",
+   "_fonte": "https://super-jump.world",
+   "_nota": "",
    "ancora": "super",
    "luogo_detto": "a piazza Mancini",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "15 €"
   }
  ],
- "fonti": "Turismo Roma"
+ "fonti": "Turismo Roma, Teatro Ciak, Accademia di Santa Cecilia, Auditorium Parco della Musica, SuperJump",
+ "pronta": "2026-12-24 08:00"
 }
