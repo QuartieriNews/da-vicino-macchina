@@ -12,7 +12,7 @@
    "quando": "VEN 1 GEN",
    "quando_didascalia": "venerdì 1 gennaio, 17:30-19:30",
    "ore": "17:30 – 19:30",
-   "titolo": "DA MORRICONE AL POP",
+   "titolo": "DA MORRICONE AL POP",
    "luogo": "Drugstore Museum",
    "indirizzo": "via Portuense 317",
    "frase": "coro e orchestra sulla necropoli",
@@ -25,7 +25,7 @@
    "ancora": "da Morricone",
    "luogo_detto": "al Drugstore",
    "risposta": "Niente. È gratis.",
-   "prezzo": "Gratis",
+   "prezzo": "Gratis fino a esaurimento posti",
    "intermezzo": "quanto-costa"
   },
   {
@@ -39,28 +39,35 @@
    "frase": "Gianni Rodari letto sotto l'albero",
    "voce": "Sabato e domenica, alle {17|cinque}, al Teatro India: Storie di Natale, con Gianni Rodari. C'è una Befana che non vola più: ha finito il carburante della scopa.",
    "_fonte": "https://www.turismoroma.it/it/eventi/storie-di-natale-4",
-   "_nota": "prezzo e orario (la fonte dà 17:00 dal 2 al 6 gennaio e in un altro punto 10:30: verificare su teatrodiroma.net)",
+   "_nota": "",
    "ancora": "Storie di Natale",
    "luogo_detto": "al Teatro India",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "22 €, ridotto 18 €"
   },
   {
    "tipo": "mostra",
    "quando": "SAB 2 + DOM 3 GEN",
-   "quando_didascalia": "fino al 9 gennaio",
+   "quando_didascalia": "sabato 2 e domenica 3 gennaio, 17-24 (ultimo ingresso alle 23), ultimo giorno il 9 gennaio",
    "titolo": "ART IS LIGHT",
    "luogo": "Gazometro",
    "indirizzo": "via del Commercio 9",
    "frase": "più di sessanta opere fatte di luce",
-   "voce": "E di là dal fiume, al Gazometro: Art is Light, più di sessanta opere fatte di luce, in mezzo alle vecchie torri. Fino al {9|nove} gennaio.",
+   "voce": "E di là dal fiume, al Gazometro, dalle {17|cinque} a mezzanotte: Art is Light, più di sessanta opere fatte di luce, in mezzo alle vecchie torri. Fino al {9|nove} gennaio.",
    "_fonte": "https://www.romatoday.it/eventi/art-is-light-gazometro-4-dicembre-2026-9-gennaio-2027.html",
-   "_nota": "ORARI e prezzo (la fonte non li dà)",
+   "_nota": "",
    "ancora": "Art",
    "luogo_detto": "al Gazometro",
    "foto": "dipinto-qui-marconi-gazometro.jpg",
    "foto_x": 0.4,
-   "foto_y": 0.6
+   "foto_y": 0.6,
+   "ore": "17 – 24",
+   "bollo": [
+    "22 €"
+   ],
+   "prezzo": "22 €, ridotto 16 €, più prevendita"
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday"
+ "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday",
+ "pronta": "2026-12-24 01:48"
 }
