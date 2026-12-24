@@ -10,24 +10,26 @@
   {
    "tipo": "mercatino",
    "quando": "SAB 9 + DOM 10 GEN",
-   "quando_didascalia": "sabato 9 dalle 10 alle 22, domenica 10 dalle 10 alle 20",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 10-20",
    "titolo": "BLACK MARKET",
    "luogo": "PratiBus District",
    "indirizzo": "viale Angelico 52",
    "frase": "vintage al chilo: ultimi due giorni",
    "bollo": [
-    "GRATIS CON",
-    "LA TESSERA",
-    "DIGITALE"
+    "TESSERA",
+    "10 €",
+    "PROMO 5 €"
    ],
-   "voce": "Black Market, al PratiBus di viale Angelico: vestiti vintage al chilo. Sabato fino alle {22|dieci di sera}, domenica fino alle {20|otto}. Poi chiude.",
-   "_fonte": "https://www.romatoday.it/eventi/black-market-pratibus-27-novembre-2026-10-gennaio-2027.html",
-   "_nota": "se la tessera digitale gratuita è ancora disponibile",
+   "voce": "Black Market, al PratiBus di viale Angelico: vestiti vintage al chilo. Sabato e domenica, dalle {10|dieci} di mattina alle {20|otto di sera}. Poi chiude.",
+   "_fonte": "https://black-market.it/",
+   "_nota": "",
    "ancora": "Black Market",
    "luogo_detto": "al PratiBus",
-   "risposta": "Gratis, con la tessera digitale.",
-   "prezzo": "Gratis con la tessera digitale Black Market Club",
-   "intermezzo": "quanto-costa"
+   "risposta": "La tessera, {10|dieci} euro. In promozione, {5|cinque}.",
+   "prezzo": "Tessera d'ingresso 10 €, in promozione 5 € alla cassa; gratis sotto i 12 anni",
+   "intermezzo": "quanto-costa",
+   "ore": "10 – 20",
+   "_controllo": "24/12: il sito ufficiale dice tutti i giorni 10-20, anche il sabato, e tessera a pagamento (RomaToday: sabato fino alle 22 e tessera gratuita)"
   },
   {
    "tipo": "sport",
@@ -40,16 +42,18 @@
    "frase": "ultimo weekend, fino a mezzanotte",
    "voce": "Ultimo weekend pure per la pista di ghiaccio di piazza Risorgimento. Sabato e domenica, dalle {10|dieci} a mezzanotte. Se cadete, dite che era voluto.",
    "_fonte": "https://www.turismoroma.it/it/eventi/ice-park-piazza-risorgimento",
-   "_nota": "prezzo del noleggio pattini",
+   "_nota": "",
    "ancora": "pista",
    "luogo_detto": "piazza Risorgimento",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "12 €, pattini compresi, un’ora di pista",
+   "_controllo": "24/12: prezzo e orari da iceparkweb.it"
   },
   {
    "tipo": "mostra",
    "quando": "SAB 9 + DOM 10 GEN",
    "quando_didascalia": "fino a domenica 10 gennaio",
-   "titolo": "IL PRESEPE DI SAN PIETRO",
+   "titolo": "IL PRESEPE DI SAN PIETRO",
    "luogo": "piazza San Pietro",
    "indirizzo": "",
    "frase": "quest’anno arriva dall’Abruzzo",
@@ -64,8 +68,10 @@
    "prezzo": "Gratis",
    "foto": "vip-piazza-san-pietro-01.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.75
+   "foto_y": 0.75,
+   "_controllo": "24/12: fino al 10 gennaio, da Vatican News"
   }
  ],
- "fonti": "RomaToday, Turismo Roma"
+ "fonti": "black-market.it, iceparkweb.it, Vatican News, Turismo Roma",
+ "pronta": "2026-12-24 08:03"
 }
