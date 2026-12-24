@@ -29,23 +29,24 @@
    "risposta": "{18,50|Diciotto e cinquanta}."
   },
   {
-   "tipo": "sport",
+   "tipo": "festa",
    "quando": "SAB 9 GEN",
-   "quando_didascalia": "sabato 9 gennaio, 20:00",
-   "ore": "20:00",
+   "quando_didascalia": "sabato 9 gennaio, 21:00",
+   "ore": "21:00",
    "titolo": "VIRTUS ROMA – ROSETO",
    "luogo": "PalaTiziano",
    "indirizzo": "piazza Apollodoro 10",
    "frase": "basket di Serie B, al Flaminio",
-   "voce": "Sabato, alle {20|otto}, al PalaTiziano: basket. Virtus Roma contro Roseto. Il divano può aspettare.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/virtus-roma-gvm-liofilchem-roseto",
-   "_nota": "orario soggetto a variazioni; prezzo (virtusroma1960.it)",
+   "voce": "Sabato, alle {21|nove}, al PalaTiziano: basket. Virtus Roma contro Roseto. Il divano può aspettare.",
+   "_fonte": "https://www.legapallacanestro.com/serie-b/virtus-roma-gvm",
+   "_nota": "",
    "ancora": "Virtus",
    "luogo_detto": "al PalaTiziano",
    "prima": "e-la-sera",
    "foto": "il-weekend-palazzetto-dello-sport.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.6
+   "foto_y": 0.6,
+   "prezzo": "Biglietti su virtusroma1960.it"
   },
   {
    "tipo": "musica",
@@ -70,5 +71,6 @@
    "solo_didascalia": true
   }
  ],
- "fonti": "teatrotirsodemolina.it, Turismo Roma, pagine degli organizzatori"
+ "fonti": "teatrotirsodemolina.it, legapallacanestro.com, Turismo Roma, pagine degli organizzatori",
+ "pronta": "2026-12-24 01:57"
 }
