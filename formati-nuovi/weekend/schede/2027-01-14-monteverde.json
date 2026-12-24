@@ -35,14 +35,15 @@
    "ore": "16:00",
    "titolo": "ODISSEA",
    "luogo": "Teatro Le Maschere",
-   "indirizzo": "via Aurelio Saliceti 1",
-   "frase": "Ulisse per le famiglie",
+   "indirizzo": "via Aurelio Saliceti 1/3",
+   "frase": "Ulisse per le famiglie, dagli 8 anni",
    "voce": "Domenica, alle {16|quattro}, al Teatro Le Maschere: Odissea, per le famiglie. Dieci anni per tornare a casa, e voi vi lamentate dell'{8|otto}.",
-   "_fonte": "https://www.teatrolemaschere.it/",
-   "_nota": "prezzo; indirizzo sul sito",
+   "_fonte": "https://www.teatrolemaschere.it/spettacoli/odissea-6/",
+   "_nota": "",
    "ancora": "Odissea",
    "luogo_detto": "al Teatro Le Maschere",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "12 € al botteghino, 10 € online"
   },
   {
    "tipo": "teatro",
@@ -58,7 +59,7 @@
     "16 €"
    ],
    "voce": "E al Teatro Vascello, ultimo weekend di Metadietro, di Rezza e Mastrella. Sabato alle {19|sette}, domenica alle {17|cinque}.",
-   "_fonte": "https://www.romatoday.it/eventi/metadietro-flavia-mastrella-antonio-rezza-teatro-vascello-5-17-gennaio-2027.html",
+   "_fonte": "https://www.teatrovascello.it/2026/06/07/metadietro-2",
    "_nota": "",
    "ancora": "Metadietro",
    "luogo_detto": "al Teatro Vascello",
@@ -66,5 +67,6 @@
    "prima": "e-la-sera"
   }
  ],
- "fonti": "teatroverde.it, teatrolemaschere.it, RomaToday"
+ "fonti": "teatroverde.it, teatrolemaschere.it, teatrovascello.it, RomaToday",
+ "pronta": "2026-12-24 08:01"
 }
