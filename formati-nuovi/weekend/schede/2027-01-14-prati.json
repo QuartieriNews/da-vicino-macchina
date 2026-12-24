@@ -17,32 +17,35 @@
    "frase": "sabato 17:30 e 21, domenica 17:30",
    "voce": "Al Teatro Manzoni, ultimo weekend di È tornato Carosello, con Michela Andreozzi. Sabato, {17:30|cinque e mezza} e {21|nove}. Domenica, {17:30|cinque e mezza}. E dopo Carosello, a letto.",
    "_fonte": "https://www.romatoday.it/eventi/e-tornato-carosello-michela-andreozzi-teatro-manzoni.html",
-   "_nota": "prezzo",
+   "_nota": "",
    "ancora": "È tornato",
-   "luogo_detto": "Al Teatro"
+   "luogo_detto": "Al Teatro",
+   "_controllo": "24/12: date e orari da bigliettoveloce.it (biglietteria) e dal comunicato; il prezzo non è pubblicato: si vede solo comprando",
+   "prezzo": "Biglietti: 06 3223634"
   },
   {
    "tipo": "bambini",
-   "quando": "DOM 17 GEN",
-   "quando_didascalia": "domenica 17 gennaio, 15:00",
-   "ore": "15:00",
+   "quando": "SAB 16 + DOM 17 GEN",
+   "quando_didascalia": "sabato 16 dalle 10 alle 21, domenica 17 dalle 10 alle 20 (la biglietteria chiude due ore prima)",
    "titolo": "LUNA P'ART",
    "luogo": "Museo del Genio",
    "indirizzo": "lungotevere della Vittoria 31",
-   "frase": "la mostra luna park, dai 5 anni",
+   "frase": "sabato 10-21, domenica 10-20",
    "bollo": [
     "DA 17 €",
     "BAMBINI",
     "DA 11,50 €"
    ],
-   "voce": "Domenica, alle {15|tre}, al Museo del Genio: {Luna P'Art|Luna Part}, la mostra fatta come un luna park. Visita per bambini dai cinque anni in su.",
-   "_fonte": "https://www.facebook.com/events/2115416776012873/",
-   "_nota": "costo della visita guidata e prenotazione (gruppobaobart@gmail.com)",
+   "voce": "Al Museo del Genio c'è {Luna P'Art|Luna Part}: la mostra fatta come un luna park, con gli scivoli. Sabato dalle {10|dieci} alle {21|nove di sera}, domenica fino alle {20|otto}.",
+   "_fonte": "https://lunapartexhibition.com/en/",
+   "_nota": "",
    "ancora": "Luna",
-   "luogo_detto": "al Museo",
+   "luogo_detto": "Al Museo",
    "prezzo": "Mostra da 17 €, bambini 4-12 anni da 11,50 €",
-   "prima": "e-coi-bambini"
+   "prima": "e-coi-bambini",
+   "_controllo": "24/12: tolta la visita guidata di un gruppo privato (costo introvabile); al suo posto la mostra stessa, orari dal sito ufficiale, prezzi da Fever"
   }
  ],
- "fonti": "RomaToday, pagine degli organizzatori"
+ "fonti": "Teatro Manzoni, RomaToday, lunapartexhibition.com, Fever",
+ "pronta": "2026-12-24 08:03"
 }
