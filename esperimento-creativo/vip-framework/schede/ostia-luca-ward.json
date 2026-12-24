@@ -1,0 +1,405 @@
+{
+ "formato": "prima",
+ "id": "ostia-luca-ward",
+ "quartiere": "Ostia",
+ "handle": "@ostiadavicino",
+ "persona": "Luca Ward",
+ "gesto": "nastro",
+ "musica": {
+  "f": "vip-funk-gioioso-01.mp3",
+  "da": 0
+ },
+ "voce": {
+  "nome": "Umbriel",
+  "vel": 1.12,
+  "stile": "A riddle told to a friend: tease in the first lines, a smile in the middle, a real chill when the name arrives. Never imitate any actor."
+ },
+ "filtro": {
+  "fatto_noto": "la sua voce la conoscono tutti: Il gladiatore, Matrix, Pulp Fiction",
+  "legame": "nato e cresciuto a Ostia, bagnino sulla spiaggia (Movieplayer, Canale 10, RomaToday)",
+  "foto_persona": "su Wikimedia Commons, CC BY-SA 4.0: la mette Riccardo nella cartella Drive"
+ },
+ "volto": "ward",
+ "foto": {
+  "colosseo": {
+   "file": "vip-il-colosseo-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Stefano Lovato, CC BY 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Colosseo_all%27alba_(27758451671).jpg",
+   "licenza": "CC BY 2.0",
+   "c": [
+    0.6,
+    0.4
+   ]
+  },
+  "cabina": {
+   "file": "vip-cabina-telefonica-di-notte-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Wolfmann, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Telephone_booth_(Riks_telefonboks_telefonkiosk_telefonautomat_kulturminne)_by_the_railway_station_in_T%C3%B8nsberg,_Norway_(T%C3%B8nsberg_stasjon,_togstasjon)._By_night_(natt)_2019-03-20_DSC09834.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.42,
+    0.5
+   ]
+  },
+  "panino": {
+   "file": "vip-un-hamburger-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Lyndadelz, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Hamburger_on_a_plate.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.58,
+    0.58
+   ]
+  },
+  "litorale": {
+   "file": "vip-il-litorale-di-ostia-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Laci30, CC BY 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Lungomare_Duca_degli_Abruzzi,_84,_00121_Roma_RM,_Italy_-_panoramio.jpg",
+   "licenza": "CC BY 3.0",
+   "c": [
+    0.72,
+    0.6
+   ]
+  },
+  "spiaggia": {
+   "file": "vip-la-spiaggia-del-lido-di-ostia-01.jpg",
+   "tono": "caldo",
+   "credito": "foto: Marek Mróz, CC BY 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:2019-06_Lido_di_Ostia_(3).jpg",
+   "licenza": "CC BY 4.0",
+   "c": [
+    0.35,
+    0.5
+   ]
+  },
+  "benzina": {
+   "file": "vip-un-distributore-anni-settanta-01.jpg",
+   "tono": "caldo",
+   "credito": "foto: Guido Fisogni, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Castelfranco_Emilia.jpg",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.55,
+    0.62
+   ]
+  },
+  "camion": {
+   "file": "vip-un-camion-fiat-682-01.jpg",
+   "tono": "caldo",
+   "credito": "foto: Tiesse, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Fiat_682_N4.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.62,
+    0.5
+   ]
+  },
+  "popolo": {
+   "file": "vip-piazza-del-popolo-obelisco-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Wolfgang Moroder, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo_Obelisco_Flaminio_a_Roma.jpg",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.62,
+    0.45
+   ]
+  },
+  "margutta": {
+   "file": "vip-via-margutta-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Philosofia, CC BY 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Roma,_Via_Margutta_(15775384000).jpg",
+   "licenza": "CC BY 2.0",
+   "c": [
+    0.45,
+    0.5
+   ]
+  },
+  "microfono": {
+   "file": "vip-un-microfono-da-studio-02.jpg",
+   "tono": "bn",
+   "credito": "foto: Josephenus P. Riley, CC BY 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:EMI_RM-1B_microphone_(1930s),_Abbey_Road_Studios.jpg",
+   "licenza": "CC BY 2.0",
+   "c": [
+    0.27,
+    0.55
+   ],
+   "taglio": [
+    0.02,
+    0,
+    0.55,
+    1
+   ]
+  },
+  "gonfiabili": {
+   "file": "vip-spiaggia-di-ostia-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Alessandro Zangrilli, Public domain",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ostia_-_Marchand_ambulant_de_jouets_gonflables.jpg",
+   "licenza": "Public domain",
+   "c": [
+    0.4,
+    0.5
+   ]
+  },
+  "ward": {
+   "file": "",
+   "tono": "colore",
+   "credito": "foto: SonoGrazy, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Luca_Ward_-_2025.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.5,
+    0.4
+   ],
+   "manca": true
+  }
+ },
+ "scene": [
+  {
+   "tipo": "indizi",
+   "dice": "Era nel Gladiatore. Era in Matrix. Era in Pulp Fiction.",
+   "sotto": "ed è cresciuto a Ostia",
+   "lista": [
+    {
+     "foto": "colosseo",
+     "c": [
+      0.6,
+      0.4
+     ],
+     "testo": [
+      "ERA NEL",
+      "GLADIATORE"
+     ]
+    },
+    {
+     "foto": "cabina",
+     "c": [
+      0.4,
+      0.45
+     ],
+     "testo": [
+      "ERA IN",
+      "MATRIX"
+     ],
+     "quando": "Era#2"
+    },
+    {
+     "foto": "panino",
+     "c": [
+      0.58,
+      0.58,
+      1.25
+     ],
+     "testo": [
+      "ERA IN",
+      "PULP FICTION"
+     ],
+     "quando": "Era#3"
+    }
+   ]
+  },
+  {
+   "tipo": "mistero",
+   "dice": "Eppure non l'hai mai visto.",
+   "sfondo": "cabina",
+   "grande": [
+    "NON L'HAI",
+    "MAI VISTO"
+   ],
+   "grande_quando": "non"
+  },
+  {
+   "tipo": "quartiere",
+   "dice": "E non sai che è cresciuto a Ostia.",
+   "foto": "litorale",
+   "da": [
+    0.66,
+    0.45,
+    1.08
+   ],
+   "a": [
+    0.76,
+    0.62,
+    1.42
+   ]
+  },
+  {
+   "tipo": "ricordo",
+   "entra": "riavvolgi",
+   "attesa": 0.62,
+   "dice": "Prima di essere famoso, faceva il bagnino. Proprio qui.",
+   "lista": [
+    {
+     "foto": "spiaggia",
+     "c": [
+      0.3,
+      0.6
+     ],
+     "scritta": "il bagnino"
+    }
+   ]
+  },
+  {
+   "tipo": "ricordo",
+   "dice": "Poi fa il benzinaio. Poi sale su un camion.",
+   "sfondo": "spiaggia",
+   "lista": [
+    {
+     "foto": "benzina",
+     "c": [
+      0.55,
+      0.7,
+      1.15
+     ],
+     "scritta": "il benzinaio"
+    },
+    {
+     "foto": "camion",
+     "c": [
+      0.62,
+      0.5
+     ],
+     "scritta": "il camionista",
+     "quando": "poi#2"
+    }
+   ]
+  },
+  {
+   "tipo": "incontro",
+   "dice": "Un giorno torna da un viaggio e passa per piazza del Popolo. Un signore lo ferma: vieni a lavorare con me?",
+   "foto": "popolo",
+   "da": [
+    0.6,
+    0.45,
+    1.02
+   ],
+   "a": [
+    0.66,
+    0.45,
+    1.14
+   ],
+   "etichetta": "piazza del Popolo",
+   "etichetta_quando": "piazza",
+   "fumetto": [
+    "VIENI A LAVORARE",
+    "CON ME?"
+   ],
+   "fumetto_quando": "vieni"
+  },
+  {
+   "tipo": "foto",
+   "dice": "Quel signore era la voce italiana di Sean Connery.",
+   "foto": "margutta",
+   "da": [
+    0.45,
+    0.5,
+    1.03
+   ],
+   "a": [
+    0.45,
+    0.5,
+    1.16
+   ],
+   "buio": [
+    0.62,
+    0.62
+   ],
+   "grande": [
+    "LA VOCE DI",
+    "SEAN CONNERY"
+   ],
+   "grande_quando": "voce",
+   "etichetta": "via Margutta",
+   "etichetta_quando": 0.1,
+   "gy": 590
+  },
+  {
+   "tipo": "voce",
+   "dice": "Lo porta davanti a un microfono. E lui non lo lascia più.",
+   "foto": "microfono",
+   "da": [
+    0.4,
+    0.5,
+    1.03
+   ],
+   "a": [
+    0.4,
+    0.5,
+    1.18
+   ],
+   "grande": "NON LO LASCIA PIÙ",
+   "grande_quando": "non"
+  },
+  {
+   "tipo": "domanda",
+   "quando": "arrivato",
+   "sfondo": "microfono"
+  },
+  {
+   "tipo": "invito"
+  },
+  {
+   "tipo": "nome",
+   "dice": "Luca Ward. La voce del Gladiatore.",
+   "righe": [
+    "LUCA",
+    "WARD"
+   ],
+   "ny": 1010,
+   "attesa": 1.0
+  },
+  {
+   "tipo": "frase",
+   "dice": "Che ancora oggi, quando si arrabbia, dice: state attenti, che io so' de Ostia.",
+   "righe": [
+    "IO SO'",
+    "DE OSTIA"
+   ],
+   "righe_quando": [
+    "io",
+    "de"
+   ],
+   "credito": "Luca Ward a RomaToday",
+   "sottotitoli": true
+  },
+  {
+   "tipo": "appello",
+   "dice": "Chi di voi se lo ricorda in spiaggia?",
+   "foto": "gonfiabili",
+   "c": [
+    0.42,
+    0.5
+   ],
+   "grande": [
+    "CHI SE LO",
+    "RICORDA?"
+   ],
+   "grande_quando": "ricorda",
+   "casella": "Io me lo ricordo…",
+   "casella_quando": "spiaggia",
+   "pausa": 1.5
+  }
+ ],
+ "fonti": [
+  "Forbes Italia (il camion, l'incontro con Pino Locchi)",
+  "Canale 10 e Wikipedia (bagnino a Ostia)",
+  "RomaToday, «La Roma di Luca Ward»",
+  "Movieplayer"
+ ],
+ "didascalia": "Era nel Gladiatore, in Matrix e in Pulp Fiction. Eppure non l'hai mai visto: era la voce.\n\nPrima di essere famoso Luca Ward faceva il bagnino a Ostia, dove è nato e cresciuto. Poi il facchino, il benzinaio, il camionista. Finché un giorno, in piazza del Popolo, incontra Pino Locchi, la voce italiana di Sean Connery, che lo porta in uno studio di doppiaggio.\n\nChi di voi se lo ricorda in spiaggia? Scrivetelo qui sotto.",
+ "hashtag": [
+  "#Ostia",
+  "#LucaWard",
+  "#IlGladiatore",
+  "#Doppiaggio",
+  "#Roma"
+ ],
+ "colore": "#ff6a3c"
+}

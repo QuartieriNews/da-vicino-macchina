@@ -1,0 +1,696 @@
+{
+ "id": "montesacro-ennio-flaiano",
+ "quartiere": "Montesacro",
+ "handle": "@montesacrodavicino",
+ "persona": "Ennio Flaiano",
+ "gesto": "flash",
+ "musica": {
+  "f": "vip-pop-cool-01.mp3",
+  "da": 0
+ },
+ "voce": {
+  "nome": "Umbriel",
+  "vel": 1.12,
+  "stile": "The brand-new word is Paparazzo: say it clearly, with delight."
+ },
+ "filtro": {
+  "fatto_noto": "«Paparazzi» si dice in tutto il mondo: lo capisce anche chi non conosce Flaiano",
+  "legame": "casa in via Montecristo 6, con la targa del Comune (foto della targa su Wikimedia)",
+  "foto_persona": "ritratto con la pipa, pubblico dominio in Italia"
+ },
+ "volto": "pipa",
+ "nastro_foto": [
+  "costume",
+  "catanzaro",
+  "notte"
+ ],
+ "foto": {
+  "ny": {
+   "file": "esperimento-fotografi-new-york.jpg",
+   "tono": "bn",
+   "credito": "foto: Rangliker, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PhotographersInBryantPark.JPG",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.62,
+    0.66
+   ]
+  },
+  "lon": {
+   "file": "esperimento-fotografi-londra.jpg",
+   "tono": "bn",
+   "credito": "foto: Justinc, CC BY-SA 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Paparazzi_ICA_Decemeber_2005_1.jpg",
+   "licenza": "CC BY-SA 2.0",
+   "c": [
+    0.6,
+    0.5
+   ],
+   "gamma": 0.55
+  },
+  "tri": {
+   "file": "esperimento-fotografi-tribeca.jpg",
+   "tono": "bn",
+   "credito": "foto: David Shankbone, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Paparazzi_by_David_Shankbone.jpg",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.6,
+    0.55
+   ]
+  },
+  "aereo": {
+   "file": "esperimento-montesacro-aereo.jpg",
+   "tono": "colore",
+   "credito": "foto: Luca Aless, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Monte_Sacro_(Rome)_from_Ryanair_aircraft.jpg",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.5,
+    0.6
+   ],
+   "satura": 1.25
+  },
+  "notte": {
+   "file": "vip-via-veneto-di-notte-01.jpg",
+   "tono": "bn",
+   "credito": "via Veneto di notte, foto: Markos90, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Roma_-_Colonna,_Ludovisi_-_Via_Vittorio_Veneto.jpg",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.5,
+    0.6
+   ],
+   "gamma": 0.85
+  },
+  "costume": {
+   "file": "esperimento-costume-dolce-vita.jpg",
+   "tono": "bn",
+   "credito": "Un costume del film, Cinecittà. Foto: Sonse, CC BY 2.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Anita_Ekberg's_Costume_from_La_Dolce_Vita,_Cinecittà_Studios_(31871154167).jpg",
+   "licenza": "CC BY 2.0",
+   "c": [
+    0.5,
+    0.4
+   ],
+   "gamma": 0.95
+  },
+  "catanzaro": {
+   "file": "esperimento-catanzaro-piazza-cavour-1900.jpg",
+   "tono": "bn",
+   "credito": "Catanzaro, piazza Cavour, xilografia del 1900",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Catanzaro_fontana_in_piazza_Cavour.jpg",
+   "licenza": "Public domain",
+   "c": [
+    0.47,
+    0.5
+   ]
+  },
+  "veneto": {
+   "file": "esperimento-via-veneto-1960.jpg",
+   "tono": "bn",
+   "credito": "via Veneto nel 1960, foto di Paolo Monti, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_-_BEIC_6364044.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.55,
+    0.6
+   ],
+   "taglio": [
+    6,
+    8,
+    948,
+    992
+   ],
+   "gamma": 1.05
+  },
+  "rollei": {
+   "file": "vip-una-rolleiflex-01.jpg",
+   "tono": "sagoma",
+   "credito": "Rolleiflex, foto: Eusebius, CC BY 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Rolleiflex_Baby_de_face.jpg",
+   "licenza": "CC BY 3.0"
+  },
+  "g_mondo": {
+   "file": "esperimento-dolce-vita-washington-1961.jpg",
+   "tono": "carta",
+   "credito": "Pubblicità del film a Washington, 7 luglio 1961",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Town_Theater_Ad_-_7_July_1961,_NW,_Washington,_D.C.png",
+   "licenza": "Public domain",
+   "taglio": [
+    6,
+    24,
+    1274,
+    116
+   ],
+   "fuori": 1
+  },
+  "g_ny": {
+   "file": "esperimento-dolce-vita-washington-1961.jpg",
+   "tono": "carta",
+   "credito": "Pubblicità del film a Washington, 7 luglio 1961",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Town_Theater_Ad_-_7_July_1961,_NW,_Washington,_D.C.png",
+   "licenza": "Public domain",
+   "taglio": [
+    26,
+    186,
+    372,
+    412
+   ],
+   "fuori": 1
+  },
+  "g_paris": {
+   "file": "esperimento-dolce-vita-washington-1961.jpg",
+   "tono": "carta",
+   "credito": "Pubblicità del film a Washington, 7 luglio 1961",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Town_Theater_Ad_-_7_July_1961,_NW,_Washington,_D.C.png",
+   "licenza": "Public domain",
+   "taglio": [
+    26,
+    508,
+    252,
+    726
+   ],
+   "fuori": 1
+  },
+  "g_london": {
+   "file": "esperimento-dolce-vita-washington-1961.jpg",
+   "tono": "carta",
+   "credito": "Pubblicità del film a Washington, 7 luglio 1961",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Town_Theater_Ad_-_7_July_1961,_NW,_Washington,_D.C.png",
+   "licenza": "Public domain",
+   "taglio": [
+    34,
+    874,
+    392,
+    1100
+   ],
+   "fuori": 1
+  },
+  "pipa": {
+   "file": "vip-montesacro-ennio-flaiano-pipa.jpg",
+   "tono": "bn",
+   "credito": "Ennio Flaiano, autore sconosciuto, pubblico dominio in Italia",
+   "fonte": "cartella Drive di Riccardo «Da vicino · foto VIP» (vip-montesacro-ennio-flaiano.jpg), da Wikipedia in italiano",
+   "licenza": "pubblico dominio in Italia",
+   "c": [
+    0.5,
+    0.35
+   ]
+  },
+  "aniene": {
+   "file": "esperimento-corso-sempione.jpg",
+   "tono": "colore",
+   "credito": "foto: indeciso42, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:ANIENESEMPIONE13102021_072A.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.7,
+    0.5
+   ],
+   "satura": 1.15
+  },
+  "giardino": {
+   "file": "quiz-montesacro-citta-giardino-villini.jpg",
+   "tono": "colore",
+   "credito": "foto: Lalupa, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Q16_Montesacro_-_città_Giardino_2988.JPG",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.4,
+    0.4
+   ],
+   "satura": 1.1
+  },
+  "sempione": {
+   "file": "esperimento-piazza-sempione-panorama.jpg",
+   "tono": "colore",
+   "credito": "foto: Lalupa, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Montesacro_-_piazza_Sempione_1150072-3-4.JPG",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.8,
+    0.5
+   ],
+   "satura": 1.2
+  },
+  "targa": {
+   "file": "vip-la-targa-per-flaiano-in-via-01.jpg",
+   "tono": "colore",
+   "credito": "Targa di via Montecristo, foto: LABit, pubblico dominio",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Targa_mc.jpg",
+   "licenza": "Public domain",
+   "c": [
+    0.5,
+    0.5
+   ],
+   "satura": 1.05
+  },
+  "trio": {
+   "file": "esperimento-flaiano-fellini-ekberg-1960.jpg",
+   "tono": "bn",
+   "credito": "Flaiano, Fellini e Anita Ekberg, 1960. Pubblico dominio",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Flaiano_Fellini_Ekberg_1960.jpg",
+   "licenza": "Public domain",
+   "c": [
+    0.3,
+    0.4
+   ]
+  },
+  "firma": {
+   "file": "vip-tempo-di-uccidere-con-dedica-di-01.jpg",
+   "tono": "colore",
+   "credito": "La sua firma su «Tempo di uccidere», coll. F. Samaritani, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ennio_Flaiano-Tempo_di_uccidere-dedica-coll._Fausta_Samaritani.png",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.7,
+    0.35
+   ],
+   "taglio": [
+    588,
+    826,
+    1250,
+    1072
+   ]
+  },
+  "chiesa": {
+   "file": "dipinto-qui-montesacro-santi-angeli-custodi.jpg",
+   "tono": "colore",
+   "credito": "Santi Angeli Custodi, foto: Albarubescens, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Roma_-_Chiesa_dei_Santi_Angeli_Custodi_-_2023-09-30_18-59-35_001.JPG",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.62,
+    0.45
+   ],
+   "satura": 1.1
+  }
+ },
+ "scene": [
+  {
+   "tipo": "gancio",
+   "dice": "Paparazzi.",
+   "grande": "PAPARAZZI",
+   "sotto": "c'entra Montesacro",
+   "foto": "ny",
+   "c": [
+    0.62,
+    0.7
+   ],
+   "lampi": [
+    [
+     330,
+     1130
+    ],
+    [
+     560,
+     850
+    ],
+    [
+     770,
+     1330
+    ],
+    [
+     960,
+     930
+    ],
+    [
+     150,
+     1010
+    ]
+   ]
+  },
+  {
+   "tipo": "foto",
+   "dice": "Si dice così in inglese,",
+   "taglio_su": "inglese",
+   "foto": "ny",
+   "da": [
+    0.3,
+    0.7,
+    1.16
+   ],
+   "a": [
+    0.3,
+    0.7,
+    1.22
+   ],
+   "buio": [
+    0.6,
+    0.5
+   ],
+   "grande": "PAPARAZZI",
+   "gy": 500,
+   "gmax": 300,
+   "grande_quando": 0,
+   "etichetta": "in inglese",
+   "stella": [
+    250,
+    1080
+   ]
+  },
+  {
+   "tipo": "foto",
+   "dice": "+in russo,",
+   "taglio_su": "russo",
+   "foto": "lon",
+   "da": [
+    0.55,
+    0.55,
+    1.16
+   ],
+   "a": [
+    0.55,
+    0.55,
+    1.22
+   ],
+   "buio": [
+    0.6,
+    0.5
+   ],
+   "grande": "ПАПАРАЦЦИ",
+   "gf": "Jp",
+   "gy": 500,
+   "gmax": 300,
+   "grande_quando": 0,
+   "etichetta": "in russo",
+   "stella": [
+    820,
+    760
+   ]
+  },
+  {
+   "tipo": "foto",
+   "dice": "+in giapponese.",
+   "taglio_su": "giapponese",
+   "pausa": 0.26,
+   "foto": "tri",
+   "da": [
+    0.63,
+    0.6,
+    1.16
+   ],
+   "a": [
+    0.63,
+    0.6,
+    1.24
+   ],
+   "buio": [
+    0.6,
+    0.5
+   ],
+   "grande": "パパラッチ",
+   "gf": "Jp",
+   "gy": 500,
+   "gmax": 300,
+   "grande_quando": 0,
+   "etichetta": "in giapponese",
+   "stella": [
+    330,
+    980
+   ]
+  },
+  {
+   "tipo": "quartiere",
+   "dice": "E questa parola l'ha scelta uno che abitava a Montesacro.",
+   "foto": "aereo",
+   "da": [
+    0.42,
+    0.62,
+    1.04
+   ],
+   "a": [
+    0.42,
+    0.62,
+    1.46
+   ]
+  },
+  {
+   "tipo": "foto",
+   "entra": "pellicola",
+   "dice": "È il millenovecentocinquantotto. Si scrive un film su via Veneto.",
+   "pausa": 0.24,
+   "foto": "veneto",
+   "da": [
+    0.3,
+    0.6,
+    1.02
+   ],
+   "a": [
+    0.76,
+    0.6,
+    1.09
+   ],
+   "buio": [
+    0.66,
+    0.66
+   ],
+   "grande": "1958",
+   "gy": 500,
+   "gw": 820,
+   "grande_quando": "millenovecentocinquantotto",
+   "etichetta": "via Veneto",
+   "etichetta_quando": "via",
+   "ex": 130,
+   "ey": 770,
+   "sottotitoli_da": "Si"
+  },
+  {
+   "tipo": "oggetto",
+   "dice": "C'è un fotografo che dà la caccia ai divi. Ma non ha un nome.",
+   "pausa": 0.34,
+   "foto": "rollei",
+   "sfondo": "notte",
+   "nastro": {
+    "testo": "NOME:",
+    "segno": "?",
+    "quando": "Ma"
+   }
+  },
+  {
+   "tipo": "pagine",
+   "dice": "Allora lo sceneggiatore apre un libro, a caso.|È il viaggio di un inglese in Calabria.",
+   "ferma": "libro",
+   "titolo": [
+    [
+     "BY THE",
+     78
+    ],
+    [
+     "IONIAN SEA",
+     122
+    ]
+   ],
+   "sottotitolo": "Notes of a Ramble in Southern Italy",
+   "di": "by",
+   "autore": "George Gissing",
+   "anno": 1901,
+   "nota": {
+    "testo": "a caso",
+    "quando": "caso"
+   },
+   "cerchio_quando": "inglese"
+  },
+  {
+   "tipo": "foto",
+   "dice": "+E c'è un albergatore, a Catanzaro.",
+   "pausa": 0.3,
+   "foto": "catanzaro",
+   "da": [
+    0.47,
+    0.5,
+    1.02
+   ],
+   "a": [
+    0.47,
+    0.5,
+    1.14
+   ],
+   "buio": [
+    0.55,
+    0.62
+   ],
+   "grande": "CATANZARO",
+   "gy": 440,
+   "gw": 960
+  },
+  {
+   "tipo": "documento",
+   "dice": "Si chiama Paparazzo.",
+   "testo": "Assuring all and sundry that he would do his utmost to maintain a high standard of culinary excellence, the proprietor ended by begging his honourable clients that they would bestow their kind favours on the restaurant of the house; and therewith signed himself—\nCoriolano Paparazzo.",
+   "evidenzia": "Coriolano Paparazzo",
+   "cerchia": "Paparazzo",
+   "credito": "George Gissing, «By the Ionian Sea», 1901"
+  },
+  {
+   "tipo": "titolo",
+   "dice": "Il film è La dolce vita.",
+   "foto": "costume",
+   "da": [
+    0.5,
+    0.42,
+    1.03
+   ],
+   "a": [
+    0.5,
+    0.42,
+    1.13
+   ],
+   "righe": [
+    "LA",
+    "DOLCE",
+    "VITA"
+   ]
+  },
+  {
+   "tipo": "ritagli",
+   "dice": "+E quel cognome fa il giro del mondo.",
+   "sfondo": "ny",
+   "sc": [
+    0.62,
+    0.7
+   ],
+   "striscia": "g_mondo",
+   "pezzi": [
+    [
+     "g_ny",
+     300,
+     545,
+     -0.06,
+     0.97
+    ],
+    [
+     "g_paris",
+     815,
+     585,
+     0.05,
+     0.78
+    ],
+    [
+     "g_london",
+     480,
+     935,
+     -0.025,
+     1.04
+    ]
+   ]
+  },
+  {
+   "tipo": "domanda",
+   "dice": "E chi era, quello sceneggiatore?",
+   "quando": "chi"
+  },
+  {
+   "tipo": "invito"
+  },
+  {
+   "tipo": "strade",
+   "dice": "Abitava qui:",
+   "grande": "ABITAVA QUI",
+   "vie": [
+    [
+     "aniene",
+     "corso Sempione",
+     0.72,
+     0.48
+    ],
+    [
+     "giardino",
+     "Città Giardino",
+     0.42,
+     0.33
+    ],
+    [
+     "sempione",
+     "piazza Sempione",
+     0.72,
+     0.62
+    ]
+   ],
+   "credito": "foto: indeciso42 e Lalupa, CC BY-SA"
+  },
+  {
+   "tipo": "luogo",
+   "dice": "+via Montecristo, numero sei.",
+   "foto": "targa",
+   "via": "via Montecristo",
+   "civico": "6",
+   "nascondi": [
+    292,
+    366,
+    982,
+    464
+   ]
+  },
+  {
+   "tipo": "nome",
+   "dice": "Ennio Flaiano.",
+   "righe": [
+    "ENNIO",
+    "FLAIANO"
+   ]
+  },
+  {
+   "tipo": "insieme",
+   "dice": "Con Fellini ha scritto anche La strada e Otto e mezzo.",
+   "foto": "trio",
+   "cerchio": [
+    0.175,
+    0.3,
+    0.14
+   ],
+   "chi": "lui",
+   "targhette": [
+    [
+     "LA STRADA",
+     "La"
+    ],
+    [
+     "OTTO E MEZZO",
+     "Otto"
+    ]
+   ]
+  },
+  {
+   "tipo": "premio",
+   "dice": "+E ha vinto il primo Premio Strega della storia.",
+   "carta": "firma",
+   "parole_grandi": [
+    "PRIMO",
+    "PREMIO",
+    "STREGA"
+   ]
+  },
+  {
+   "tipo": "richiamo",
+   "dice": "Quindi, quando senti dire paparazzi, dillo pure:"
+  },
+  {
+   "tipo": "orgoglio",
+   "dice": "è roba di Montesacro.",
+   "foto": "chiesa",
+   "c": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "tipo": "provino"
+  }
+ ],
+ "fonti": [
+  "G. Gissing, «By the Ionian Sea» (1901), cap. XII-XIII",
+  "E. Flaiano, «La solitudine del satiro» («Fogli di via Veneto», giugno 1958)",
+  "premiostrega.it, albo d'oro (1947)"
+ ],
+ "didascalia": "«Paparazzi» si dice così in mezzo mondo. E quella parola l'ha scelta uno che abitava a Montesacro.\n\nLo raccontò Ennio Flaiano, sceneggiatore de La dolce vita: cercava un nome per il fotografo del film, aprì un libro a caso e trovò un albergatore di Catanzaro, Coriolano Paparazzo.\n\nTu lo sapevi? Mandalo a un vicino che non lo sa.",
+ "hashtag": [
+  "#Montesacro",
+  "#EnnioFlaiano",
+  "#LaDolceVita",
+  "#Roma"
+ ],
+ "approvato": "riccardo",
+ "stacchi": false
+}

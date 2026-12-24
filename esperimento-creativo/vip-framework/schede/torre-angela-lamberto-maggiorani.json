@@ -1,0 +1,395 @@
+{
+ "id": "torre-angela-lamberto-maggiorani",
+ "quartiere": "Torre Angela",
+ "zona": "Torre Gaia",
+ "handle": "@torreangeladavicino",
+ "persona": "Lamberto Maggiorani",
+ "gesto": "ciak",
+ "musica": {
+  "f": "vip-swing-giocoso-02.mp3",
+  "da": 0
+ },
+ "voce": {
+  "nome": "Umbriel",
+  "vel": 1.12,
+  "stile": "This one is a small fairy tale with a wink: a child was wanted, the father got the part. Enjoy the twist, never sad."
+ },
+ "filtro": {
+  "fatto_noto": "«Ladri di biciclette» lo conoscono tutti, anche chi non l'ha visto",
+  "legame": "abitava in una casetta ai margini del Villaggio Breda, a Torre Gaia (U. Casiraghi, l'Unità)",
+  "foto_persona": "tre foto nella cartella di Riccardo, due sono fotogrammi del film"
+ },
+ "volto": "ritratto",
+ "nastro_foto": [
+  "bici",
+  "tornio"
+ ],
+ "foto": {
+  "bici": {
+   "file": "vip-una-vecchia-bicicletta-01.jpg",
+   "tono": "bn",
+   "credito": "foto: Macieklew, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Old_bicycleML.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.62,
+    0.5
+   ]
+  },
+  "scena": {
+   "file": "vip-torre-angela-lamberto-maggiorani-scena-1948.jpg",
+   "tono": "bn",
+   "credito": "una scena del film, foto: Touring Club Italiano, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Photo_Gino_Saltamerenda,_Lamberto_Maggiorani_and_other_actors_in_a_scene_fromLadri_di_biciclette,_a_1948_film_directed_by_Vittorio_De_Sica._1948_-_Touring_Club_Italiano_04_1379.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.35,
+    0.5
+   ],
+   "taglio": [
+    0.012,
+    0.012,
+    0.99,
+    0.985
+   ]
+  },
+  "gaia": {
+   "file": "vip-torre-gaia-la-stazione-della-metro-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Livioandronico2013, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Station_of_Line_C_Metro_in_Rome_Torre_Gaia.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.2,
+    0.5
+   ],
+   "taglio": [
+    0.24,
+    0,
+    1,
+    0.755
+   ]
+  },
+  "celoni79": {
+   "file": "vip-grotte-celoni-1979-01.jpg",
+   "tono": "colore",
+   "credito": "foto: Smiley.toerist, CC BY-SA 3.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Grotte_Celoni_1979.jpg",
+   "licenza": "CC BY-SA 3.0",
+   "c": [
+    0.72,
+    0.5
+   ]
+  },
+  "celoni": {
+   "file": "dipinto-qui-torre-angela-stazione-grotte-celoni.jpg",
+   "tono": "colore",
+   "credito": "foto: Livioandronico2013, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Station_of_Line_C_Metro_in_Rome_Grotte_Celoni.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.62,
+    0.5
+   ]
+  },
+  "radio": {
+   "file": "vip-una-radio-anni-quaranta-01.jpg",
+   "tono": "sagoma",
+   "credito": "radio, Museo Scienza e Tecnologia Milano, CC BY-SA 4.0",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Radioricevitore_a_valvole,_portatile_-_Museo_scienza_tecnologia_Milano_D1154.jpg",
+   "licenza": "CC BY-SA 4.0",
+   "c": [
+    0.5,
+    0.5
+   ]
+  },
+  "tornio": {
+   "file": "vip-un-tornio-01.jpg",
+   "tono": "bn",
+   "credito": "un tornio, foto: Fritz Henle, pubblico dominio",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Turret-lathe_workers_8d36007v.jpg",
+   "licenza": "Public domain",
+   "c": [
+    0.5,
+    0.7
+   ],
+   "taglio": [
+    0.1,
+    0.4,
+    0.9,
+    0.88
+   ]
+  },
+  "ritratto": {
+   "file": "vip-torre-angela-lamberto-maggiorani-ritratto.jpg",
+   "tono": "bn",
+   "credito": "dal film «Ladri di biciclette», pubblico dominio in Italia",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ladri_di_biciclette_(1948)_Lamberto_Maggiorani_(4).png",
+   "licenza": "pubblico dominio in Italia (fotogramma di oltre 20 anni)",
+   "c": [
+    0.42,
+    0.35
+   ]
+  },
+  "cappello": {
+   "file": "vip-torre-angela-lamberto-maggiorani-berretto.jpg",
+   "tono": "bn",
+   "credito": "dal film «Ladri di biciclette», pubblico dominio in Italia",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Ladri_di_biciclette_(1948)_Lamberto_Maggiorani.png",
+   "licenza": "pubblico dominio in Italia (fotogramma di oltre 20 anni)",
+   "c": [
+    0.53,
+    0.35
+   ]
+  }
+ },
+ "scene": [
+  {
+   "tipo": "gancio",
+   "dice": "Ladri di biciclette.",
+   "grande": [
+    "LADRI DI",
+    "BICICLETTE"
+   ],
+   "sotto": "c'entra Torre Gaia",
+   "foto": "bici",
+   "c": [
+    0.62,
+    0.5
+   ]
+  },
+  {
+   "tipo": "foto",
+   "dice": "Un film che ha vinto l'Oscar.",
+   "foto": "scena",
+   "da": [
+    0.4,
+    0.5,
+    1.0
+   ],
+   "a": [
+    0.37,
+    0.5,
+    1.07
+   ],
+   "buio": [
+    0.62,
+    0.55
+   ],
+   "grande": "OSCAR",
+   "gy": 930,
+   "gw": 900,
+   "grande_quando": "Oscar"
+  },
+  {
+   "tipo": "quartiere",
+   "dice": "E il protagonista abitava a Torre Gaia.",
+   "foto": "gaia",
+   "da": [
+    0.16,
+    0.5,
+    1.02
+   ],
+   "a": [
+    0.24,
+    0.5,
+    1.34
+   ]
+  },
+  {
+   "tipo": "oggetto",
+   "entra": "pellicola",
+   "dice": "Tutto comincia con un annuncio alla radio: si cerca un bambino, per un film.",
+   "foto": "radio",
+   "sfondo": "scena",
+   "sfoca": 1,
+   "scala": 1.12,
+   "scatti": [
+    0,
+    0.9,
+    1.9,
+    2.9
+   ],
+   "nastro": {
+    "testo": "CERCASI BAMBINO",
+    "quando": "cerca"
+   }
+  },
+  {
+   "tipo": "istantanea",
+   "dice": "Una mamma porta suo figlio. Ma De Sica vede la foto del marito.",
+   "sfondo": "scena",
+   "sc": [
+    0.3,
+    0.5
+   ],
+   "cerchio_quando": "foto",
+   "nota": {
+    "testo": "e questo?",
+    "quando": "foto+0.2",
+    "x": 690,
+    "y": 330
+   }
+  },
+  {
+   "tipo": "foto",
+   "dice": "Che non è un attore: lavora al tornio, in fabbrica.",
+   "foto": "tornio",
+   "da": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "a": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "buio": [
+    0.62,
+    0.55
+   ],
+   "grande": "OPERAIO",
+   "gy": 480,
+   "grande_quando": "tornio"
+  },
+  {
+   "tipo": "foto",
+   "dice": "Il figlio torna a casa. La parte va al papà!",
+   "foto": "scena",
+   "da": [
+    0.1,
+    0.45,
+    1.04
+   ],
+   "a": [
+    0.12,
+    0.42,
+    1.16
+   ],
+   "buio": [
+    0.66,
+    0.55
+   ],
+   "grande": [
+    "LA PARTE",
+    "AL PAPÀ"
+   ],
+   "grande_quando": "La",
+   "forte": 0.5,
+   "gy": 800
+  },
+  {
+   "tipo": "istantanea",
+   "dice": "La sua faccia fa il giro del mondo. Il nome, lo sanno in pochi.",
+   "sfondo": "bici",
+   "sc": [
+    0.6,
+    0.5
+   ],
+   "fuoco": 6,
+   "scritta": "nome: ?"
+  },
+  {
+   "tipo": "domanda",
+   "quando": "chi"
+  },
+  {
+   "tipo": "invito"
+  },
+  {
+   "tipo": "strade",
+   "dice": "Abitava qui, al Villaggio Breda.",
+   "grande": "ABITAVA QUI",
+   "vie": [
+    [
+     "celoni79",
+     "Grotte Celoni, com'era",
+     0.7,
+     0.42
+    ],
+    [
+     "celoni",
+     "Grotte Celoni, oggi",
+     0.66,
+     0.5
+    ],
+    [
+     "gaia",
+     "Torre Gaia",
+     0.2,
+     0.45
+    ]
+   ],
+   "credito": "foto: Smiley.toerist e Livioandronico2013, CC BY-SA"
+  },
+  {
+   "tipo": "nome",
+   "dice": "Lamberto Maggiorani.",
+   "righe": [
+    "LAMBERTO",
+    "MAGGIORANI"
+   ],
+   "ny": 1095
+  },
+  {
+   "tipo": "insieme",
+   "dice": "Finito il film, torna a lavorare in fabbrica.",
+   "foto": "scena",
+   "cerchio": [
+    0.675,
+    0.255,
+    0.125
+   ],
+   "chi": "lui",
+   "targhette": [
+    [
+     "TORNA IN FABBRICA",
+     "torna"
+    ]
+   ]
+  },
+  {
+   "tipo": "premio",
+   "dice": "+E porta il film al villaggio, per aiutare i compagni senza lavoro.",
+   "foto": "cappello",
+   "c": [
+    0.53,
+    0.36
+   ],
+   "parole_grandi": [
+    "PER",
+    "I",
+    "COMPAGNI"
+   ]
+  },
+  {
+   "tipo": "richiamo",
+   "dice": "Quindi, quando senti dire Ladri di biciclette, dillo pure:"
+  },
+  {
+   "tipo": "orgoglio",
+   "dice": "è roba di Torre Gaia.",
+   "foto": "celoni79",
+   "c": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "tipo": "provino"
+  }
+ ],
+ "fonti": [
+  "U. Casiraghi su l'Unità, nell'Edizione nazionale delle opere di Cesare Zavattini",
+  "TIME, «The Stolen Bicycle»",
+  "Wikipedia, «Villaggio Breda»"
+ ],
+ "didascalia": "Per «Ladri di biciclette» cercavano un bambino. Hanno preso il papà.\n\nUna mamma porta il figlio da Vittorio De Sica. Lui vede la foto del marito, che lavora al tornio alla Breda, e sceglie lui: Lamberto Maggiorani, che abitava al Villaggio Breda, a Torre Gaia.\n\nFinito il film torna in fabbrica. E con il parroco organizza due proiezioni per aiutare i compagni rimasti senza lavoro.\n\nChi di voi ha un nonno che lavorava alla Breda? Raccontatelo qui sotto.",
+ "hashtag": [
+  "#TorreGaia",
+  "#VillaggioBreda",
+  "#LadriDiBiciclette",
+  "#Roma"
+ ]
+}
