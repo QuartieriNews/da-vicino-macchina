@@ -37,14 +37,18 @@
    "luogo": "Teatro del Quarticciolo",
    "indirizzo": "via Ostuni 8",
    "frase": "sabato alle 19:30, domenica alle 17",
+   "bollo": [
+    "15 €"
+   ],
    "voce": "Al Teatro del Quarticciolo: Gli sposi. Sabato, {19:30|sette e mezza}, e domenica alle {17|cinque}. Sono Nicolae ed Elena {Ceausescu|Ciausèscu}, e non è una commedia romantica.",
    "_fonte": "https://www.turismoroma.it/it/eventi/gli-sposi-frosini-timpano",
-   "_nota": "prezzo",
+   "_nota": "",
    "ancora": "Gli sposi",
    "luogo_detto": "Al Teatro",
    "foto": "il-weekend-teatro-quarticciolo-03.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.35
+   "foto_y": 0.35,
+   "prezzo": "15 €, ridotto 12 €"
   },
   {
    "tipo": "musica",
@@ -61,12 +65,13 @@
    ],
    "voce": "E domenica, dalle {19|sette}, alla Locanda del Fornaio: {Roaring Twenties|roring tuèntis}, serata anni Venti. C'è pure la lezione di tip tap, gratis.",
    "_fonte": "https://www.facebook.com/events/27328243620206034/",
-   "_nota": "prenotazione gradita: 371 1144891",
+   "_nota": "",
    "ancora": "roring",
    "luogo_detto": "alla Locanda",
-   "prezzo": "13 € con drink, 20 € con apericena",
+   "prezzo": "13 € con drink, 20 € con apericena; prenotazioni 371 1144891",
    "solo_didascalia": true
   }
  ],
- "fonti": "centraleprenesteteatro.it, Turismo Roma, pagine degli organizzatori"
+ "fonti": "centraleprenesteteatro.it, Turismo Roma, pagine degli organizzatori",
+ "pronta": "2026-12-24 01:53"
 }
