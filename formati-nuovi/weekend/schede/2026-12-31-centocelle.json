@@ -5,7 +5,7 @@
  "esce": "2026-12-31",
  "apertura": "basta-che",
  "voce": "wk-centocelle-261231",
- "date": "1, 2 e 3 gennaio",
+ "date": "1 e 2 gennaio",
  "eventi": [
   {
    "tipo": "bambini",
@@ -45,7 +45,7 @@
    "ancora": "Boom",
    "luogo_detto": "al Teatro",
    "risposta": "Gratis pure questo.",
-   "prezzo": "Gratis",
+   "prezzo": "Gratis fino a esaurimento posti",
    "intermezzo": "quanto-costa",
    "foto": "il-weekend-teatro-quarticciolo-01.jpg",
    "foto_x": 0.5,
@@ -71,5 +71,6 @@
    "prezzo": "10 €"
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori"
+ "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori",
+ "pronta": "2026-12-24 01:53"
 }
