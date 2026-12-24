@@ -19,7 +19,7 @@
    "bollo": [
     "GRATIS"
    ],
-   "voce": "Venerdì, alle {19|sette}, all'Auditorium Albergotti: Ridere, in ordine alfabetico. Roberto Ciufoli, dalla A alla Zeta, senza virgole.",
+   "voce": "Venerdì, alle {19|sette}, all'Auditorium Albergotti: Ridere, in ordine alfabetico. Roberto Ciufoli, dalla A alla Zeta.",
    "_fonte": "https://culture.roma.it/evento-capodarte/ridere-in-ordine-alfabetico/",
    "_nota": "",
    "ancora": "Ridere",
@@ -37,30 +37,37 @@
    "luogo": "via dei Cavalleggeri 5",
    "indirizzo": "",
    "frase": "fatto dagli spazzini, dal 1972",
-   "voce": "Sabato e domenica, in via dei Cavalleggeri, il presepe dei netturbini. L'hanno cominciato gli spazzini nel {1972|millenovecentosettantadue}. Dentro c'è pure una pietra lunare.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/presepe-dei-netturbini-presepe-permanente",
-   "_nota": "se serve la prenotazione (amaroma.it) e se il 2 e 3 è aperto con questi orari",
+   "voce": "Sabato e domenica, in via dei Cavalleggeri, il presepe dei netturbini. L'hanno cominciato gli spazzini nel {1972|millenovecentosettantadue}. Dentro c'è pure una pietra lunare. Si prenota sul sito dell'Ama.",
+   "_fonte": "https://www.amaroma.it/ ; https://www.turismoroma.it/it/eventi/presepe-dei-netturbini-presepe-permanente",
+   "_nota": "",
    "ancora": "presepe",
    "luogo_detto": "in via dei Cavalleggeri",
    "foto": "il-weekend-presepe-dei-netturbini.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.5
+   "foto_y": 0.5,
+   "bollo": [
+    "SI",
+    "PRENOTA"
+   ],
+   "prezzo": "Prenotazione sul sito di AMA, amaroma.it"
   },
   {
    "tipo": "teatro",
    "quando": "SAB 2 + DOM 3 GEN",
-   "quando_didascalia": "fino al 10 gennaio",
+   "quando_didascalia": "sabato 2 alle 16:30 e alle 20:30, domenica 3 alle 16:30",
    "titolo": "ABRACADABRA",
    "luogo": "Teatro Ghione",
    "indirizzo": "via delle Fornaci 37",
    "frase": "maghi da tutto il mondo",
    "voce": "Al Teatro Ghione, Abracadabra: maghi da tutto il mondo, a cento anni dalla morte di Houdini. Se uno della chat sparisce, sapete dov'è.",
-   "_fonte": "https://www.romatoday.it/eventi/abracadabra-notte-miracoli-teatro-ghione-26-dicembre-10-gennaio-2027.html",
-   "_nota": "ORARI di sabato 2 e domenica 3, e prezzo (la fonte non li dà)",
+   "_fonte": "https://www.teatroghione.it/ ; https://www.romatoday.it/eventi/abracadabra-notte-miracoli-teatro-ghione-26-dicembre-10-gennaio-2027.html",
+   "_nota": "",
    "ancora": "Abracadabra",
    "luogo_detto": "Al Teatro Ghione",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "Da 29 €"
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday"
+ "fonti": "Roma Capodarte, Roma Capitale, AMA, Turismo Roma, Teatro Ghione",
+ "pronta": "2026-12-24 01:52"
 }
