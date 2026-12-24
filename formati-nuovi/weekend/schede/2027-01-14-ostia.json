@@ -31,14 +31,14 @@
   {
    "tipo": "musica",
    "quando": "SAB 16 + DOM 17 GEN",
-   "quando_didascalia": "sabato 16 alle 19, Giovanni Bellucci; domenica 17 alle 17, Lido Love Meetings",
+   "quando_didascalia": "sabato 16 alle 19, Giovanni Bellucci in concerto; domenica 17 alle 17, inaugurazione di Lido Love Meetings",
    "titolo": "TEATRO DEL LIDO",
    "luogo": "via delle Sirene 22",
    "indirizzo": "",
    "frase": "",
-   "voce": "Al Teatro del Lido. Sabato, alle {19|sette}, Giovanni Bellucci al pianoforte. Domenica, alle {17|cinque}, apre Lido Love Meetings: una mostra sull'amore, gratis.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/giovanni-bellucci-concerto-0",
-   "_nota": "prezzo del concerto",
+   "voce": "Al Teatro del Lido. Sabato, alle {19|sette}, Giovanni Bellucci al pianoforte. Domenica, alle {17|cinque}, si inaugura Lido Love Meetings: una mostra sull'amore, gratis.",
+   "_fonte": "https://teatriincomune.roma.it/events/giovanni-bellucci-in-concerto/",
+   "_nota": "",
    "ancora": "Teatro del Lido",
    "righe": [
     [
@@ -54,8 +54,9 @@
      "Domenica"
     ]
    ],
-   "prezzo": "Mostra gratis"
+   "prezzo": "Mostra gratis, concerto con biglietto"
   }
  ],
- "fonti": "teatroninomanfredi.it, Turismo Roma"
+ "fonti": "teatroninomanfredi.it, Teatri in Comune, Turismo Roma",
+ "pronta": "2026-12-24 01:45"
 }
