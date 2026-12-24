@@ -33,6 +33,14 @@ def magazzino(f):
         subprocess.run(["git","-C",MA,"fetch","-q","origin","main"],capture_output=True)
         _M["ref"]=next((x for x in("origin/main","FETCH_HEAD","HEAD") if subprocess.run(["git","-C",MA,"rev-parse","-q","--verify",x],capture_output=True).returncode==0),"HEAD")
     return subprocess.run(["git","-C",MA,"show",f"{_M['ref']}:{f}"],capture_output=True).stdout
+def locale(f):
+    """percorso di un file del magazzino: il clone leggero di una chat nuova non lo ha, allora lo scarica una volta sola"""
+    p=f"{L}/magazzino/{f}"
+    if not os.path.exists(p):
+        b=magazzino(f)
+        if not b: raise SystemExit(f"MANCA nel magazzino: {f}")
+        os.makedirs(os.path.dirname(p),exist_ok=True); open(p,"wb").write(b)
+    return p
 def scheda_foto(f):
     """riga di catalogo di una foto del magazzino"""
     import csv,io

@@ -3,8 +3,19 @@ mix.json: {"dur":s,"voce":[{"n":nome,"r":riga,"t":inizio,"w":[da,a] facolt.,"g":
 import sys, json, os, subprocess, numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 SR=48000; V="/home/claude/lab/voci"; MAG="/home/claude/da-vicino-materiali"; D=sys.argv[1]; S=json.load(open(f"{D}/mix.json")); N=int(S["dur"]*SR)
+def magazzino(f):
+    """musica o effetto: dal clone, oppure (chat nuova con il clone leggero) scaricato una volta sola in lab/magazzino"""
+    for k in("effetti","musica"):
+        if os.path.exists(f"{MAG}/{k}/{f}"): return f"{MAG}/{k}/{f}"
+    for k in("effetti","musica"):
+        p=f"/home/claude/lab/magazzino/{k}/{f}"
+        if os.path.exists(p): return p
+        for ref in("origin/main","HEAD"):
+            b=subprocess.run(["git","-C",MAG,"show",f"{ref}:{k}/{f}"],capture_output=True).stdout
+            if b: os.makedirs(os.path.dirname(p),exist_ok=True); open(p,"wb").write(b); return p
+    sys.exit(f"MANCA nel magazzino il suono {f}")
 def load(f,rate=1.0,ch=2):
-    f=f if os.path.isabs(f) else (f"{D}/sfx/{f}" if os.path.exists(f"{D}/sfx/{f}") else f"/home/claude/lab/kit/sfx/{f}" if os.path.exists(f"/home/claude/lab/kit/sfx/{f}") else next(p for p in (f"{MAG}/effetti/{f}",f"{MAG}/musica/{f}") if os.path.exists(p)))
+    f=f if os.path.isabs(f) else (f"{D}/sfx/{f}" if os.path.exists(f"{D}/sfx/{f}") else f"/home/claude/lab/kit/sfx/{f}" if os.path.exists(f"/home/claude/lab/kit/sfx/{f}") else magazzino(f))
     af=["-af",f"asetrate={int(SR*rate)},aresample={SR}"] if rate!=1 else []
     r=subprocess.run(["ffmpeg","-v","error","-i",f,"-ar",str(SR)]+(["-af",f"aresample={SR},asetrate={int(SR*rate)},aresample={SR}"] if rate!=1 else [])+["-ac","2","-f","f32le","-"],capture_output=True,check=True).stdout
     return np.frombuffer(r,np.float32).reshape(-1,2).copy()

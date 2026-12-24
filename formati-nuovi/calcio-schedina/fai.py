@@ -121,7 +121,7 @@ def monta(S):
     json.dump(dict(dur=DUR,target=-14.5,fine=.03,voce=mix,musica=[dict(f=S.get("musica","vip-swing-giocoso-01.mp3"),t=round(T["parla"]+.35,3),g=0,da=S.get("musica_da",.2),fin=.05,fout=.08)],sfx=sorted(fx,key=lambda s:s["t"])),open(f"{D}/mix.json","w"),ensure_ascii=False,indent=1)
     for f in glob.glob(f"{L}/kit/font/*.woff2"):
         if re.search("bangers|permanent|caveat|bricolage|oswald|instrument",f): shutil.copy(f,f"{D}/assets/font/")
-    shutil.copy("/home/claude/da-vicino-macchina/perche/kit/gsap.min.js",f"{D}/assets/"); shutil.copy(f"{L}/kit/lab.js",f"{D}/assets/"); shutil.copy(f"{Q}/modello/scena.js",f"{D}/scena.js"); shutil.copy(sys.argv[2],f"{D}/scheda.json"); [shutil.copy(f"{MA}/immagini/esperimento-{c}-pugno.webp",f"{D}/assets/img/{c}.webp") for c in("nonno","nonna")]
+    shutil.copy("/home/claude/da-vicino-macchina/perche/kit/gsap.min.js",f"{D}/assets/"); shutil.copy(f"{L}/kit/lab.js",f"{D}/assets/"); shutil.copy(f"{Q}/modello/scena.js",f"{D}/scena.js"); shutil.copy(sys.argv[2],f"{D}/scheda.json"); [shutil.copy(W.locale(f"immagini/esperimento-{c}-pugno.webp"),f"{D}/assets/img/{c}.webp") for c in("nonno","nonna")]
     if not os.path.exists(f"{D}/assets/grana.png"):
         from PIL import Image
         Image.fromarray(np.clip(np.random.default_rng(3).normal(200,34,(960,540)),0,255).astype("uint8")).resize((1080,1920)).convert("RGB").save(f"{D}/assets/grana.png")

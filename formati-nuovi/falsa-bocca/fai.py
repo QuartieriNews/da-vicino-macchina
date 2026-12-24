@@ -96,10 +96,11 @@ def monta(S):
     json.dump(dict(dur=DUR,target=-14.5,duck=-6,fine=.06,voce=mix,musica=[dict(f="vip-noir-suspense-01.mp3",t=0,a=M,g=-4,da=1.0,fin=.02,fout=.05),dict(f=S.get("musica","vip-basso-giocoso-02.mp3"),t=round(T["fuori"]-.02,3),g=-4,da=S.get("musica_da",.3),fin=.02,fout=.2)],musica_buchi=[[round(T["tre"]-.1,3),round(T["uno"]+.75,3),-9],[P["qf"][-1][2],M,-30]],sfx=sorted(fx,key=lambda s:s["t"])),open(f"{D}/mix.json","w"),ensure_ascii=False,indent=1)
     # --- file della pagina
     im=""
-    for f in sorted(glob.glob(f"{MA}/immagini/esperimento-bocca-*.webp")):
+    W.magazzino("x"); IM_=[x for x in subprocess.run(["git","-C",MA,"ls-tree","-r","--name-only",W._M["ref"],"immagini"],capture_output=True,text=True).stdout.split("\n") if re.search(r"/esperimento-bocca-.*\.webp$",x)]
+    for f in sorted(IM_):
         k=os.path.basename(f)[18:-5]; 
         if k[0]=="m" and k not in {f"m{z}" for z in MN}|{f"m{MN[F-1]}g"}: continue
-        shutil.copy(f,f"{D}/assets/img/{k}.webp"); im+=f'<img data-n="{k.replace("-","_")}" src="assets/img/{k}.webp">'
+        shutil.copy(W.locale(f),f"{D}/assets/img/{k}.webp"); im+=f'<img data-n="{k.replace("-","_")}" src="assets/img/{k}.webp">'
     for f in glob.glob(f"{L}/kit/font/*.woff2"):
         if re.search("cinzel|bowlby|bricolage|oswald|instrument",f): shutil.copy(f,f"{D}/assets/font/")
     if not glob.glob(f"{D}/assets/font/cinzel*"): raise SystemExit("manca il carattere Cinzel: rilanciare ambiente.sh")
