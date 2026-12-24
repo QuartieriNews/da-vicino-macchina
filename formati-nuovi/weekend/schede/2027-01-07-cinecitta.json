@@ -9,30 +9,18 @@
  "eventi": [
   {
    "tipo": "musica",
-   "quando": "SAB 9 + DOM 10 GEN",
-   "quando_didascalia": "sabato 9 alle 21:30, Bim Bum Band; domenica 10 alle 20, Perla Music",
-   "titolo": "KILL JOY",
-   "luogo": "via Appia Nuova 1228",
-   "indirizzo": "",
-   "frase": "",
-   "voce": "Al Kill Joy, sull'Appia Nuova. Sabato, {21:30|nove e mezza}, la Bim Bum Band e tutte le sigle dei cartoni. Domenica, alle {20|otto}, si canta per comprare un defibrillatore a una scuola.",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 21:30",
+   "ore": "21:30",
+   "titolo": "BIM BUM BAND",
+   "luogo": "Kill Joy",
+   "indirizzo": "via Appia Nuova 1228",
+   "frase": "tutte le sigle dei cartoni",
+   "voce": "Sabato, alle {21:30|nove e mezza}, al Kill Joy, sull'Appia Nuova: la Bim Bum Band e le sigle dei cartoni. Le sapete ancora tutte, pure se dite di no.",
    "_fonte": "https://www.facebook.com/events/1604302964802118/",
-   "_nota": "ingresso del sabato; la domenica è a offerta libera",
-   "ancora": "Kill Joy",
-   "righe": [
-    [
-     "SAB 21:30",
-     "le sigle con la",
-     "Bim Bum Band",
-     "Sabato"
-    ],
-    [
-     "DOM 20:00",
-     "per un defibrillatore",
-     "Perla Music",
-     "Domenica"
-    ]
-   ]
+   "_nota": "tolta la serata di domenica (Perla Music): la sua pagina, facebook.com/events/4547870792140500, dà come posto via del Trullo 242 e non il Kill Joy. Prezzo del sabato non trovato, non dichiarato",
+   "ancora": "Bim Bum",
+   "luogo_detto": "al Kill Joy"
   },
   {
    "tipo": "teatro",
@@ -45,11 +33,12 @@
    "frase": "sei donne, sei storie",
    "voce": "Domenica, alle {18|sei}, al Teatro Albertino: Brave ragazze. Sei donne, sei storie. A dicembre l'hanno fatto tre sere, e lo rifanno.",
    "_fonte": "https://www.facebook.com/events/929049453631392/",
-   "_nota": "prezzo (si paga al botteghino, prenotazione 347 1077621)",
+   "_nota": "prezzo non trovato il 24/12, non dichiarato (si paga al botteghino, prenotazione 347 1077621)",
    "ancora": "Brave",
    "luogo_detto": "al Teatro Albertino"
   }
  ],
  "fonti": "pagine degli organizzatori",
- "dopo": "mi-piace"
+ "dopo": "mi-piace",
+ "pronta": "2026-12-24 01:47"
 }
