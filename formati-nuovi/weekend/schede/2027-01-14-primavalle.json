@@ -8,47 +8,72 @@
  "date": "16 e 17 gennaio",
  "eventi": [
   {
-   "tipo": "bambini",
-   "quando": "DOM 17 GEN",
-   "quando_didascalia": "domenica 17 gennaio, 15:00",
-   "ore": "15:00",
-   "titolo": "LUNA P'ART",
-   "luogo": "Museo del Genio",
-   "indirizzo": "lungotevere della Vittoria 31",
-   "frase": "la mostra luna park, dai 5 anni",
+   "tipo": "natura",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 9:00",
+   "ore": "9:00",
+   "titolo": "IL PINETO A PIEDI",
+   "luogo": "Parco del Pineto",
+   "indirizzo": "viale della Pineta Sacchetti 78",
+   "frase": "vecchie cave, fornaci e picchi verdi",
    "bollo": [
-    "DA 17 €",
-    "BAMBINI",
-    "DA 11,50 €"
+    "GRATIS",
+    "SI PRENOTA"
    ],
-   "voce": "Domenica, alle {15|tre}, al Museo del Genio: {Luna P'Art|Luna Part}, la mostra fatta come un luna park. Visita per bambini dai cinque anni in su.",
-   "_fonte": "https://www.facebook.com/events/2115416776012873/",
-   "_nota": "DI RISERVA: è fuori quartiere e c’è anche nel reel di Prati. Cercare altro",
-   "ancora": "Luna",
-   "luogo_detto": "al Museo",
-   "prezzo": "Mostra da 17 €, bambini 4-12 anni da 11,50 €"
+   "voce": "Sabato, alle {9|nove}, il Pineto a piedi, con i guardiaparco: due ore tra le vecchie cave e le fornaci. Si parte da viale della Pineta Sacchetti.",
+   "ancora": "il Pineto",
+   "luogo_detto": "con i guardiaparco",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. Ma si prenota sul sito di RomaNatura.",
+   "prezzo": "Gratis, prenotazione obbligatoria su eventiromanatura.it",
+   "foto": "chi-era-primavalle-pinetoregionalpark1.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.42,
+   "_fonte": "https://eventiromanatura.it/",
+   "_nota": ""
   },
   {
    "tipo": "mostra",
-   "quando": "SAB 16 + DOM 17 GEN",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 9-17 (si entra fino alle 16)",
+   "ore": "9 – 17",
+   "titolo": "MUSEO DELLA MENTE",
+   "titolo_didascalia": "MUSEO LABORATORIO DELLA MENTE",
+   "luogo": "Santa Maria della Pietà",
+   "indirizzo": "padiglione 6",
+   "frase": "la storia del vecchio manicomio",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Poi, fino alle {17|cinque}, il Museo della Mente, a Santa Maria della Pietà. Racconta la storia del vecchio manicomio. È tutto rinnovato, e si entra gratis.",
+   "ancora": "il Museo",
+   "luogo_detto": "a Santa Maria",
+   "prezzo": "Gratis",
+   "_fonte": "https://www.aslroma1.it/museo-laboratorio-della-mente",
+   "_nota": ""
+  },
+  {
+   "tipo": "mostra",
+   "quando": "DOM 17 GEN",
    "quando_didascalia": "sabato 16 dalle 10 alle 23:30, domenica 17 dalle 10 alle 21:30",
    "titolo": "AMAZING WONDERS",
    "luogo": "Forte Trionfale",
    "indirizzo": "via Trionfale 7400",
-   "frase": "più di trenta stanze di luci e robot",
+   "frase": "oltre 30 installazioni, luci e robot",
    "bollo": [
-    "DA 20 €"
+    "19 €",
+    "DOPO LE 18",
+    "23 €"
    ],
-   "voce": "Sabato e domenica, dalle {10|dieci}, al Forte Trionfale: {Amazing Wonders|amèisin uònders}. Più di trenta installazioni di luci, laser e robot.",
-   "_fonte": "https://amazingwonders.it",
-   "_nota": "DI RISERVA: è già nel reel del 7/1. Cercare eventi a Primavalle, Torrevecchia, Santa Maria della Pietà",
+   "voce": "Sabato e domenica, dalle {10|dieci}, al Forte Trionfale: {Amazing Wonders|amèisin uònders}. Più di trenta installazioni di luci, laser e robot, dentro a una fortezza.",
+   "_fonte": "https://amazingwonders.it/visita/",
+   "_nota": "",
    "ancora": "amèisin",
    "luogo_detto": "al Forte",
-   "prezzo": "Da 20 €",
-   "foto": "il-weekend-forte-trionfale.jpg",
-   "foto_x": 0.5,
-   "foto_y": 0.5
+   "prezzo": "19 € (ridotto 17 €), dopo le 18 23 € (ridotto 19 €); gratis fino a 6 anni",
+   "solo_didascalia": true
   }
  ],
- "fonti": "pagine degli organizzatori, amazingwonders.it"
+ "fonti": "RomaNatura, ASL Roma 1, amazingwonders.it",
+ "pronta": "2026-12-24 01:49"
 }
