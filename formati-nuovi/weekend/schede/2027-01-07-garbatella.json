@@ -17,7 +17,7 @@
    "frase": "",
    "voce": "Casa del Jazz. Sabato, {19:30|sette e mezza}, i due sassofoni di Luca Velotti e Piercarlo Salvia. Domenica, alle {18|sei}, il trio di Lorenzo Tucci.",
    "_fonte": "https://www.turismoroma.it/it/eventi/lorenzo-tucci-touch-trio",
-   "_nota": "prezzi (ticketone)",
+   "_nota": "",
    "ancora": "Casa",
    "righe": [
     [
@@ -35,27 +35,33 @@
    ],
    "foto": "il-weekend-casa-del-jazz-ingresso.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.5
+   "foto_y": 0.5,
+   "prezzo": "15 € a concerto"
   },
   {
    "tipo": "mostra",
    "quando": "SAB 9 + DOM 10 GEN",
-   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 9-19",
+   "quando_didascalia": "sabato 9 e domenica 10 gennaio, 9-19 (ultimo ingresso alle 18)",
    "ore": "9 – 19",
    "titolo": "ECCE HOMO",
    "luogo": "Centrale Montemartini",
    "indirizzo": "via Ostiense 106",
    "frase": "i quadri di Renzo Vespignani",
-   "voce": "Sabato e domenica, dalle {9|nove} alle {19|sette}, alla Centrale Montemartini: Ecce Homo. I quadri di Renzo Vespignani, tra le statue e i motori.",
-   "_fonte": "https://www.romatoday.it/eventi/ecce-homo-renzo-vespignani-centrale-montemartini-15-dicembre-2-maggio-2027.html",
-   "_nota": "prezzo del biglietto unico",
+   "voce": "Sabato e domenica, dalle {9|nove} alle {19|sette}, alla Centrale Montemartini: Ecce Homo. I quadri di Renzo Vespignani, tra le statue e i motori. Per i residenti è gratis.",
+   "_fonte": "https://www.centralemontemartini.org/mostra-evento/ecce-homo-renzo-vespignani",
+   "_nota": "",
    "ancora": "Ecce Homo",
-   "luogo_detto": "alla Centrale"
+   "luogo_detto": "alla Centrale",
+   "bollo": [
+    "RESIDENTI",
+    "GRATIS"
+   ],
+   "prezzo": "Gratis per i residenti a Roma e nella città metropolitana; per gli altri museo e mostra 14,50 €, ridotto 10 €"
   },
   {
    "tipo": "mostra",
    "quando": "SAB 9 GEN",
-   "quando_didascalia": "sabato 9 gennaio, ultimo giorno",
+   "quando_didascalia": "sabato 9 gennaio, ultimo giorno, 17-24 (ultimo ingresso alle 23)",
    "titolo": "ART IS LIGHT",
    "luogo": "Gazometro",
    "indirizzo": "via del Commercio 9",
@@ -65,13 +71,16 @@
     "GIORNO"
    ],
    "voce": "E sabato è l'ultimo giorno di Art is Light, al Gazometro: più di sessanta opere fatte di luce. Poi spengono.",
-   "_fonte": "https://www.romatoday.it/eventi/art-is-light-gazometro-4-dicembre-2026-9-gennaio-2027.html",
-   "_nota": "ORARI e prezzo (la fonte non li dà)",
+   "_fonte": "https://www.romeing.it/art-is-light-gazometro-rome-ostiense/",
+   "_nota": "",
    "ancora": "Art",
    "luogo_detto": "al Gazometro",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "ore": "17 – 24",
+   "prezzo": "22 €, ridotto 16 €"
   }
  ],
- "fonti": "Turismo Roma, RomaToday",
- "dopo": "ci-sto"
+ "fonti": "Casa del Jazz, Centrale Montemartini, Turismo Roma, Romeing",
+ "dopo": "ci-sto",
+ "pronta": "2026-12-24 01:48"
 }
