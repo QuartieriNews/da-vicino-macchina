@@ -18,12 +18,14 @@ if not os.path.isdir(D):
         if v: g("config",k,v)
 f=f"{D}/{i}.mp4"; src=f"{L}/out/{n}.mp4"
 KIT=va in("nuovo-boh","nuovo-buco")
+prov=os.path.exists(f"{L}/{n}/voce-provvisoria")   # lo scrive kit_scheda.py video: la voce vera deve ancora arrivare
+if prov and es=="si": es="attesa"; print("voce provvisoria: consegnato con «attesa»")
 if KIT and es!="no":   # reel fatti da una scheda: passano solo se sono come il reel di prova (soglie in kit_scheda.py)
     sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import kit_scheda; E=kit_scheda.qualita(n,va)
     if E: sys.exit("NON CONSEGNATO, da correggere:\n- "+"\n- ".join(E))
 if not os.path.exists(f) or os.path.getmtime(src)>os.path.getmtime(f):
     subprocess.run(["ffmpeg","-v","error","-y","-i",src,"-i",f"{L}/{n}/assets/mix.wav","-map","0:v","-map","1:a",*(["-c:v","copy"] if KIT else ["-c:v","libx264","-preset","veryfast","-crf","24","-maxrate","2600k","-bufsize","5200k","-pix_fmt","yuv420p"]),"-c:a","aac","-b:a","128k","-ar","48000","-shortest","-movflags","+faststart",f],check=True)
-r=rr[i]; json.dump(dict(id=i,account=q,data=r.get("data",""),ora=r.get("ora",""),rubrica=r["rubrica"],titolo=r["titolo"],nome=n,variante=va,esito=es,quando=datetime.datetime.now().isoformat(timespec="minutes"),didascalia=c),open(f"{D}/{i}.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
+r=rr[i]; json.dump(dict(id=i,account=q,data=r.get("data",""),ora=r.get("ora",""),rubrica=r["rubrica"],titolo=r["titolo"],nome=n,variante=va,esito=es,**(dict(voce_provvisoria=True) if prov else {}),quando=datetime.datetime.now().isoformat(timespec="minutes"),didascalia=c),open(f"{D}/{i}.json","w",encoding="utf8"),ensure_ascii=False,indent=1)
 g("add","-A"); x=g("commit","-q","-m",f"{q}: {i} ({es})",ok=False)
 for _ in range(3):
     p=g("push","-q","-u","origin",B,ok=False)

@@ -19,6 +19,8 @@ def scrivi(p,S): open(p,"w",encoding="utf8").write(json.dumps(S,ensure_ascii=Fal
 def schede(q=None): return sorted(p for k in KIT.values() for p in glob.glob(f"{Q}/{k['dir']}/schede/20*.json") if not q or leggi(p)["quartiere"]==q)
 def fai(p,az,**env): return run(py,f"{Q}/{KIT[kit(p)]['dir']}/fai.py",az,p,cwd=L,env={**os.environ,**env},capture_output=True,text=True)
 def voce_c_e(v): return os.path.exists(f"{Q}/voci/{v}.json")
+EL="formati-nuovi/piano/voci-provvisorie.txt"   # voci di prova (programma gratuito) in attesa di quella vera: i loro reel non entrano mai nel pacco
+def provvisorie(): f=f"{R}/{EL}"; return set(open(f,encoding="utf8").read().split()) if os.path.exists(f) else set()
 
 def controlla(p):
     """errori della scheda che si vedono prima della voce"""
@@ -84,7 +86,7 @@ def prendi(p):
         b=run("git","-C",M,"show",f"origin/main:voci/kit-{v}.mp3",capture_output=True).stdout
         if not b: man.append(v); continue
         t=f"/tmp/kit-{v}.mp3"; open(t,"wb").write(b); run(py,f"{Q}/tools/voci_unite.py","dividi",t,v,check=True)
-    if man and kit(p)=="campo": sys.exit("VOCI DELLE PARTITE FERME (dal 24/12): il laboratorio non riesce a collegarsi al servizio della voce romana. Non riprovare ogni ora: saltare le partite, fare i weekend e rimettersi UN promemoria per il 28 dicembre alle 12:00.")
+    if man and kit(p)=="campo": sys.exit("La voce di questa partita non c'e' ancora (il laboratorio la sta mettendo, anche provvisoria): passare alla scheda dopo e riprovare tra un'ora. "+", ".join(man))
     if man: sys.exit("MANCANO ancora queste voci (le registra il laboratorio dalle 9): "+", ".join(man))
     print("voci pronte:",S["voce"])
 
@@ -96,6 +98,9 @@ def video(p):
     t0=time.time(); run("bash","tools/coda.sh",n,cop,cwd=L); o=f"{L}/out/{n}.mp4"
     if not os.path.exists(o) or os.path.getmtime(o)<t0: sys.exit(f"render non riuscito: leggere out/{n}.log (il render si aspetta dentro il turno, fino a 10 minuti: non lasciarlo in fondo)")
     E=qualita(n,KIT[kit(p)]["var"]); print("QUALITA': si puo' consegnare" if not E else "DA CORREGGERE:\n- "+"\n- ".join(E))
+    pv=f"{L}/{n}/voce-provvisoria"; prov=set(KIT[kit(p)]["fisse"]+[S["voce"]])&provvisorie()
+    if prov: open(pv,"w").write(" ".join(prov)); print("VOCE PROVVISORIA: si consegna con «attesa»; non entra nel pacco finche' non arriva la voce vera e si rifa' «video»")
+    elif os.path.exists(pv): os.remove(pv)
 
 # misure del reel di prova del 23/12: weekend movimento 5,7, cambi 36, fermo 11; campo 1,1, 19, 21
 SOGLIE={"nuovo-boh":dict(mov=4.5,cambi=27,fermo=12,da=28,a=52,dir="weekend"),"nuovo-buco":dict(mov=.9,cambi=14,fermo=25,da=18,a=42,dir="calcio-campo")}
@@ -119,7 +124,8 @@ def lotto(k,quando="",*qq):
     K=KIT[k]; F=[p for p in schede() if kit(p)==k and quando in os.path.basename(p) and (not qq or leggi(p)["quartiere"] in qq)]; fatte=[]
     for p in F:
         S=leggi(p); v=S["voce"]
-        if voce_c_e(v) or not S.get("pronta"): print("salto",S["id"],"(già registrata)" if voce_c_e(v) else "(non pronta)"); continue
+        vera=voce_c_e(v) and v not in provvisorie()
+        if vera or not S.get("pronta"): print("salto",S["id"],"(già registrata)" if vera else "(non pronta)"); continue
         if os.environ.get("SECCO"): print("da registrare:",S["id"]); continue
         r=fai(p,"testo"); assert r.returncode==0,r.stderr[-800:]
         c=[py,"tools/tts.py",v,"Vindemiatrix"] if k=="weekend" else [py,"tools/live.py","gemini-3.8-live","Sulafat",f"voci/{v}.wav",f"voci/{v}.personaggio",f"voci/{v}.stile"]
@@ -129,18 +135,21 @@ def lotto(k,quando="",*qq):
     if fatte: run(py,"tools/verifica_voce.py",*fatte,cwd=L); run(py,"tools/ascolta.py",*fatte,cwd=L); print("controllare, poi: kit_scheda.py carica",*fatte); print("e scrivere il costo in claude/spese-strumenti.md (token in voci/spesa.tsv o stampati qui sopra)")
 
 def carica(*vv):
+    """carica <voce> … = voci vere (escono dall'elenco delle provvisorie); carica provvisorie <voce> … = voci di prova"""
+    pr=vv[0]=="provvisorie"; vv=[v for v in vv if v!="provvisorie"]
     run("git","-C",M,"sparse-checkout","add","--skip-checks","voci/catalogo-kit.csv"); os.makedirs(f"{M}/voci",exist_ok=True); run("git","-C",M,"pull","-q","--rebase","--autostash"); cat=f"{M}/voci/catalogo-kit.csv"; new=not os.path.exists(cat)
     righe=[] if new else list(csv.DictReader(open(cat,encoding="utf8"))); add=["voci/catalogo-kit.csv"]
     for v in vv:
-        f=f"kit-{v}.mp3"; run(py,f"{Q}/tools/voci_unite.py","unisci",f"{M}/voci/{f}",v,check=True); righe=[r for r in righe if r["file"]!=f]; w=v.startswith("wk"); righe.append(dict(file=f,rubrica="Il weekend" if w else "Tutti al campo",puntata=v,voce={"wk-marta":"Leda","wk-dario":"Fenrir","wk-ilaria":"Aoede","cm-ragazzino":"Zephyr"}.get(v,"Vindemiatrix" if w else "Sulafat"),modello="gemini-3.1-flash-tts-preview" if w else "gemini-3.8-live",data=time.strftime("%Y-%m-%d"))); add.append(f"voci/{f}")
+        f=f"kit-{v}.mp3"; run(py,f"{Q}/tools/voci_unite.py","unisci",f"{M}/voci/{f}",v,check=True); righe=[r for r in righe if r["file"]!=f]; w=v.startswith("wk"); righe.append(dict(file=f,rubrica="Il weekend" if w else "Tutti al campo",puntata=v,voce={"wk-marta":"Leda","wk-dario":"Fenrir","wk-ilaria":"Aoede","cm-ragazzino":"Zephyr"}.get(v,"Vindemiatrix" if w else "Sulafat"),modello="kokoro if_sara, PROVVISORIA" if pr else "gemini-3.1-flash-tts-preview" if w else "gemini-3.8-live",data=time.strftime("%Y-%m-%d"))); add.append(f"voci/{f}")
     with open(cat,"w",encoding="utf8",newline="") as h: x=csv.DictWriter(h,["file","rubrica","puntata","voce","modello","data"]); x.writeheader(); x.writerows(righe)
-    for D,files,msg in((M,add,"voci dei kit: "),(R,[f"formati-nuovi/voci/{v}.json" for v in vv],"tempi delle voci: ")):
+    e=provvisorie(); e=e|set(vv) if pr else e-set(vv); open(f"{R}/{EL}","w",encoding="utf8").write("".join(x+"\n" for x in sorted(e)))
+    for D,files,msg in((M,add,"voci dei kit: "),(R,[f"formati-nuovi/voci/{v}.json" for v in vv]+[EL],"tempi delle voci: ")):
         run("git","-C",D,"add","--sparse",*files,check=True); run("git","-C",D,"commit","-q","-m",msg+", ".join(vv)[:150]); run("git","-C",D,"pull","-q","--rebase","--autostash"); assert run("git","-C",D,"push","-q").returncode==0,"push non riuscito in "+D
     print("CARICATE",len(vv),"voci")
 
 def lista(q):
     for p in schede(q):
-        S=leggi(p); fatto=os.path.exists(f"{L}/out/{S['nome']}.mp4"); print(S["esce"],"|",S["id"],"|","GIA' CONSEGNATO "+S["consegnato"] if S.get("consegnato") else "voce pronta" if voce_c_e(S["voce"]) else "aspetta la voce" if S.get("pronta") else "scheda da controllare","| video fatto" if fatto else "|",os.path.relpath(p,R))
+        S=leggi(p); fatto=os.path.exists(f"{L}/out/{S['nome']}.mp4"); print(S["esce"],"|",S["id"],"|","GIA' CONSEGNATO "+S["consegnato"] if S.get("consegnato") else "voce PROVVISORIA, si puo' fare il video" if S["voce"] in provvisorie() and voce_c_e(S["voce"]) else "voce pronta" if voce_c_e(S["voce"]) else "aspetta la voce" if S.get("pronta") else "scheda da controllare","| video fatto" if fatto else "|",os.path.relpath(p,R))
 
 if __name__=="__main__":
     a=sys.argv[1:]
