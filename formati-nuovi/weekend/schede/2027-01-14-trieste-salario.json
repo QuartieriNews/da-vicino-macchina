@@ -43,11 +43,11 @@
     "BIGLIETTO"
    ],
    "voce": "Sempre domenica, alle {10:30|dieci e mezza}, al Macro: {Dance Well|dens uel}. Una lezione di danza aperta a tutti, in mezzo a una mostra.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/dance-well-0",
-   "_nota": "prenotazione a laboratoriodarte@palaexpo.it",
+   "_fonte": "https://www.museomacro.it/evento/dance-well-002",
+   "_nota": "",
    "ancora": "dens",
    "luogo_detto": "al Macro",
-   "prezzo": "Compreso nel biglietto della mostra",
+   "prezzo": "Compreso nel biglietto della mostra, si prenota a laboratoriodarte@palaexpo.it",
    "foto": "il-weekend-macro-via-nizza.jpg",
    "foto_x": 0.5,
    "foto_y": 0.35
@@ -55,18 +55,21 @@
   {
    "tipo": "teatro",
    "quando": "SAB 16 + DOM 17 GEN",
-   "quando_didascalia": "sabato 16 e domenica 17 gennaio",
+   "quando_didascalia": "sabato 16 e domenica 17 gennaio, 17:00",
    "titolo": "PICCOLE STORIE SENZA PAROLE",
    "luogo": "Teatro Torlonia",
    "indirizzo": "via Lazzaro Spallanzani 1a",
    "frase": "un burattino che litiga con la mano",
-   "voce": "Sabato e domenica, al Teatro Torlonia: piccole storie senza parole. C'è un burattino che litiga con la mano che lo muove.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/petite-histoires-sans-paroles",
-   "_nota": "ORARI e prezzo su teatrodiroma.net (la fonte rimanda al sito). Titolo originale: Petite histoires sans paroles",
+   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro Torlonia: piccole storie senza parole. C'è un burattino che litiga con la mano che lo muove.",
+   "_fonte": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/petites-histoires-sans-paroles-2/",
+   "_nota": "",
    "ancora": "piccole storie",
    "luogo_detto": "al Teatro Torlonia",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "ore": "17:00",
+   "prezzo": "10 €, ridotto 7 €. Dai 5 anni"
   }
  ],
- "fonti": "teatrotirsodemolina.it, Turismo Roma"
+ "fonti": "teatrotirsodemolina.it, teatrodiroma.net, museomacro.it, Turismo Roma",
+ "pronta": "2026-12-24 01:57"
 }
