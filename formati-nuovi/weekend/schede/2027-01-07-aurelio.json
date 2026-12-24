@@ -10,16 +10,55 @@
   {
    "tipo": "teatro",
    "quando": "SAB 9 + DOM 10 GEN",
-   "quando_didascalia": "fino a domenica 10 gennaio",
+   "quando_didascalia": "sabato 9 alle 16:30 e alle 20:30, domenica 10 alle 16:30",
    "titolo": "ABRACADABRA",
    "luogo": "Teatro Ghione",
    "indirizzo": "via delle Fornaci 37",
    "frase": "maghi dal mondo: ultimo weekend",
-   "voce": "Al Teatro Ghione, ultimo weekend di Abracadabra: maghi da tutto il mondo, nel nome di Houdini. Domenica spariscono pure loro.",
-   "_fonte": "https://www.romatoday.it/eventi/abracadabra-notte-miracoli-teatro-ghione-26-dicembre-10-gennaio-2027.html",
-   "_nota": "ORARI di sabato 9 e domenica 10, e prezzo. Se è già nel reel del 31/12, cambiare battuta",
+   "voce": "Al Teatro Ghione, ultimo weekend di Abracadabra: maghi da tutto il mondo. Sabato alle {16:30|quattro e mezza} e alle {20:30|otto e mezza}, domenica solo alle {16:30|quattro e mezza}. Poi spariscono pure loro.",
+   "_fonte": "https://www.teatroghione.it/ ; https://www.romatoday.it/eventi/abracadabra-notte-miracoli-teatro-ghione-26-dicembre-10-gennaio-2027.html",
+   "_nota": "",
    "ancora": "Abracadabra",
-   "luogo_detto": "Al Teatro"
+   "luogo_detto": "Al Teatro",
+   "bollo": [
+    "DA",
+    "29 €"
+   ],
+   "prezzo": "Da 29 €",
+   "righe": [
+    [
+     "SAB 9",
+     "pomeriggio e sera",
+     "16:30 e 20:30",
+     "Sabato"
+    ],
+    [
+     "DOM 10",
+     "ultimo spettacolo",
+     "16:30",
+     "domenica"
+    ]
+   ]
+  },
+  {
+   "tipo": "bambini",
+   "prima": "e-coi-bambini",
+   "quando": "SAB 9 GEN",
+   "quando_didascalia": "sabato 9 gennaio, 11:00",
+   "ore": "11:00",
+   "titolo": "L'INCANTO",
+   "luogo": "Teatro Aurelio",
+   "indirizzo": "largo San Pio V 4",
+   "frase": "spettacolo di magia per famiglie",
+   "bollo": [
+    "10 €"
+   ],
+   "voce": "Sabato mattina, alle {11|undici}, al Teatro Aurelio: L'Incanto, uno spettacolo di magia per le famiglie. Biglietto unico, {10|dieci} euro: niente trucchi.",
+   "_fonte": "pagina del Teatro Aurelio, stagione «Il sabato dei bambini»: https://www.findglocal.com/IT/Rome/144556318946301/Teatro-Aurelio",
+   "_nota": "",
+   "ancora": "L'Incanto",
+   "luogo_detto": "al Teatro",
+   "prezzo": "Biglietto unico 10 €"
   },
   {
    "tipo": "mostra",
@@ -34,16 +73,13 @@
    ],
    "voce": "E a piazza San Pietro, fino a domenica, il presepe: quest'anno arriva dall'Abruzzo, con le case di terra e paglia dei contadini.",
    "_fonte": "https://www.turismoroma.it/it/eventi/presepe-di-piazza-san-pietro",
-   "_nota": "DI RISERVA: cercare un evento nel quartiere (Biblioteca Cornelia, Auditorium Albergotti, Teatro Aurelio)",
+   "_nota": "",
    "ancora": "presepe",
    "luogo_detto": "a piazza San Pietro",
-   "risposta": "Niente. È gratis.",
    "prezzo": "Gratis",
-   "intermezzo": "quanto-costa",
-   "foto": "vip-piazza-san-pietro-01.jpg",
-   "foto_x": 0.5,
-   "foto_y": 0.75
+   "solo_didascalia": true
   }
  ],
- "fonti": "RomaToday, Turismo Roma"
+ "fonti": "Teatro Ghione, Teatro Aurelio, Turismo Roma",
+ "pronta": "2026-12-24 01:52"
 }
