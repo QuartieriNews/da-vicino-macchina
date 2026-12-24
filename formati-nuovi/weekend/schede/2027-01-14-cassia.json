@@ -16,8 +16,8 @@
    "indirizzo": "",
    "frase": "",
    "voce": "All'Auditorium. Sabato, alle {20|otto}, Eugenio Bennato e la taranta. Domenica, alle {11|undici}, Lezioni di storia: Galileo e il libro che gli costò il processo.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/eugenio-bennato-4",
-   "_nota": "prezzo di Bennato; la lezione è a 14 €, studenti 5 €",
+   "_fonte": "https://www.auditorium.com/it/event/eugenio-bennato-5/",
+   "_nota": "",
    "ancora": "Auditorium",
    "righe": [
     [
@@ -33,7 +33,7 @@
      "Domenica"
     ]
    ],
-   "prezzo": "Lezione 14 €, studenti 5 €",
+   "prezzo": "Bennato da 25 €; lezione 14 €, studenti under 30 5 €",
    "foto": "il-weekend-auditorium-parco-della-musica.jpg",
    "foto_x": 0.42,
    "foto_y": 0.64,
@@ -42,18 +42,18 @@
   {
    "tipo": "mostra",
    "quando": "SAB 16 GEN",
-   "quando_didascalia": "sabato 16 gennaio, 11-19",
+   "quando_didascalia": "sabato 16 gennaio, 11-19 (la mostra resta fino al 23, domenica chiuso)",
    "ore": "11 – 19",
    "titolo": "IL MONDO DELLA MUSA",
    "luogo": "Museo Crocetti",
    "indirizzo": "via Cassia 492",
-   "frase": "ventuno sculture dal Giappone",
+   "frase": "ventuno opere dal Giappone",
    "bollo": [
     "GRATIS"
    ],
-   "voce": "Sabato, dalle {11|undici} alle {19|sette}, al Museo Crocetti, sulla Cassia: il mondo della Musa. Ventuno sculture del giapponese Sunao Ikegawa.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/sunao-ikegawa-%E2%80%93-il-mondo-della-musa",
-   "_nota": "numero civico del museo; la domenica è chiuso",
+   "voce": "Sabato, dalle {11|undici} alle {19|sette}, al Museo Crocetti, sulla Cassia: il mondo della Musa. Ventuno opere dello scultore giapponese Sunao Ikegawa.",
+   "_fonte": "https://www.museocrocetti.it/",
+   "_nota": "",
    "ancora": "il mondo",
    "luogo_detto": "al Museo Crocetti",
    "risposta": "Niente. È gratis.",
@@ -61,5 +61,6 @@
    "intermezzo": "quanto-costa"
   }
  ],
- "fonti": "Turismo Roma"
+ "fonti": "Turismo Roma, Auditorium Parco della Musica, Editori Laterza, Museo Crocetti",
+ "pronta": "2026-12-24 08:00"
 }
