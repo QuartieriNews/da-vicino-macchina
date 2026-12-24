@@ -12,19 +12,21 @@
    "quando": "DOM 17 GEN",
    "quando_didascalia": "domenica 17 gennaio, 9:30",
    "ore": "9:30",
-   "titolo": "QUATTRO PARCHI A PIEDI",
+   "titolo": "QUATTRO PARCHI",
    "luogo": "si parte dalla metro Porta Furba",
    "indirizzo": "",
-   "frase": "con le poesie di Roma e il pic nic",
+   "frase": "a piedi, con le poesie di Roma",
    "bollo": [
-    "12 €"
+    "QUOTA",
+    "12 €",
+    "+ TESSERA"
    ],
-   "voce": "Domenica, alle {9:30|nove e mezza}, si parte da Porta Furba: quattro parchi a piedi, fino all'Appia Antica, con le poesie di Roma e il pic nic. Dodici euro.",
-   "_fonte": "https://www.facebook.com/events/1599233005312687/",
-   "_nota": "percorso, tessera (13 € la prima volta) e prenotazione",
+   "voce": "Domenica, alle {9:30|nove e mezza}, si parte da Porta Furba: quattro parchi a piedi, dagli Acquedotti alla Caffarella, con le poesie di Roma. {12 euro|Dodici euro}, più la tessera.",
+   "_fonte": "https://www.romatoday.it/eventi/librotrekking-urbano-4-parchi-pic-nic-vegano-17-gennaio-2026.html",
+   "_nota": "",
    "ancora": "quattro parchi",
    "luogo_detto": "Porta Furba",
-   "prezzo": "12 € più tessera",
+   "prezzo": "Si arriva verso le 16:30 alla metro Colli Albani. 12 € più la tessera dell'associazione (13 € la prima volta, 8 € il rinnovo), si prenota su librotrekking.com, pic nic vegano facoltativo",
    "foto": "dipinto-qui-cinecitta-porta-furba.jpg",
    "foto_x": 0.5,
    "foto_y": 0.5
@@ -39,18 +41,39 @@
    "indirizzo": "via Pullino 1",
    "frase": "si suona e si canta tutti insieme",
    "bollo": [
+    "SOCI ARCI",
     "10 €",
-    "CON",
-    "SHOTTINO"
+    "E SHOTTINO"
    ],
    "voce": "Alle {18:30|sei e mezza}, in via Pullino, al Circolo Arcobaleno: {Ukulele Circle|ukulèle sèrcol}. Si suona e si canta tutti insieme. Portate l'ukulele, se ce l'avete.",
    "_fonte": "https://www.facebook.com/events/1936198704426244/",
-   "_nota": "tessera Arci",
+   "_nota": "",
    "ancora": "ukulèle",
    "luogo_detto": "in via Pullino",
-   "prezzo": "10 €",
+   "prezzo": "10 € con tessera Arci, shottino compreso",
    "prima": "e-la-sera"
+  },
+  {
+   "tipo": "bambini",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 15:00",
+   "ore": "15:00",
+   "titolo": "UNA FAMIGLIA DA INCUBO",
+   "luogo": "Teatro Marconi",
+   "indirizzo": "viale Marconi 698/e",
+   "frase": "teatro per bambini e ragazzi",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Sabato, alle {15|tre}, al Teatro Marconi: Una famiglia da incubo. Teatro per bambini e ragazzi, ma ci può andare tutta la famiglia.",
+   "_fonte": "https://www.teatromarconi.it/spettacoli/1100/per-bambini-e-ragazzi/UNA-FAMIGLIA-DA-INCUBO",
+   "_nota": "",
+   "ancora": "incubo",
+   "luogo_detto": "al Teatro Marconi",
+   "prezzo": "12 €",
+   "solo_didascalia": true
   }
  ],
- "fonti": "pagine degli organizzatori"
+ "fonti": "RomaToday, Teatro Marconi, pagine degli organizzatori",
+ "pronta": "2026-12-24 01:48"
 }
