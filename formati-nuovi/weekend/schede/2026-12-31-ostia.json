@@ -21,7 +21,7 @@
    ],
    "voce": "Venerdì si va ad Acilia, dalle {14|due} alle {18:30|sei e mezza}: Il primo applauso dell'anno. Giocolieri, marionette, trampolieri, e il numero dell'Uomo Pallone.",
    "_fonte": "https://culture.roma.it/evento-capodarte/il-primo-applauso-dellanno/",
-   "_nota": "controllare sulla mappa la piazza (San Leonardo da Porto Maurizio, zona Acilia)",
+   "_nota": "",
    "ancora": "primo applauso",
    "luogo_detto": "Giocolieri",
    "prezzo": "Gratis",
@@ -36,8 +36,8 @@
    "indirizzo": "",
    "frase": "",
    "voce": "Al Teatro del Lido. Sabato, dalle {17|cinque} alle {20|otto}, i Teatri Minuti: teatrini di marionette con un minuto di musica ciascuno. Domenica, alle {17:30|cinque e mezza}, Officina Prometeo, dai cinque anni in su.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/officina-prometeo-2",
-   "_nota": "prezzo di Officina Prometeo (Teatri Minuti è gratis)",
+   "_fonte": "https://teatriincomune.roma.it/events/officina-prometeo-2/",
+   "_nota": "",
    "ancora": "Teatro del Lido",
    "righe": [
     [
@@ -53,12 +53,12 @@
      "Domenica"
     ]
    ],
-   "prezzo": "Teatri Minuti gratis"
+   "prezzo": "Teatri Minuti gratis, Officina Prometeo con biglietto"
   },
   {
    "tipo": "mostra",
    "quando": "DOM 3 GEN",
-   "quando_didascalia": "domenica 3 gennaio",
+   "quando_didascalia": "domenica 3 gennaio, 8:30-16:30, ultimo ingresso 15:30",
    "titolo": "SCAVI DI OSTIA ANTICA",
    "luogo": "Parco archeologico",
    "indirizzo": "viale dei Romagnoli 717",
@@ -67,18 +67,20 @@
     "DOMENICA",
     "GRATIS"
    ],
-   "voce": "E domenica gli scavi di Ostia Antica. Mettetevi le scarpe comode.",
-   "_fonte": "https://bellezzediroma.it/musei-gratis-roma-date/",
-   "_nota": "orario di domenica 3 e indirizzo della biglietteria sul sito del Parco",
+   "voce": "E sempre domenica, gli scavi di Ostia Antica, dalle {8:30|otto e mezza} alle {16:30|quattro e mezza}. Mettetevi le scarpe comode.",
+   "_fonte": "https://ostiaantica.cultura.gov.it/info-visita/scavi-di-ostia-e-museo-ostiense/",
+   "_nota": "",
    "ancora": "scavi",
    "luogo_detto": "Ostia Antica",
-   "prezzo": "Gratis, prima domenica del mese",
+   "prezzo": "Gratis, prima domenica del mese, senza prenotazione. Il Museo Ostiense quel giorno è chiuso",
    "intermezzo": "quanto-costa",
    "risposta": "Niente. È la prima domenica del mese.",
    "foto": "vip-il-teatro-di-ostia-antica-01.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.6
+   "foto_y": 0.6,
+   "ore": "8:30 – 16:30"
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, bellezzediroma.it"
+ "fonti": "Roma Capodarte, Teatri in Comune, Turismo Roma, Parco archeologico di Ostia antica",
+ "pronta": "2026-12-24 01:45"
 }
