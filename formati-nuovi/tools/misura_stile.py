@@ -65,18 +65,19 @@ def voce(f):
     return dict(voce_sopra_bassi=round(float(np.median(rr)), 1) if rr else None)
 
 
-for f in sys.argv[1:]:
-    r = dict(video=f)
-    r.update(movimento(f)); r.update(volume(f)); r.update(voce(f))
-    note = []
-    if r["movimento"] < OBIETTIVO["movimento"]:
-        note.append(f"movimento {r['movimento']} sotto {OBIETTIVO['movimento']}: telecamera e burattini più vivi")
-    if r["cambi"] < OBIETTIVO["cambi"]:
-        note.append(f"cambi grandi {r['cambi']}% sotto {OBIETTIVO['cambi']}%: più passaggi di scena e spostamenti")
-    if r["fermo"] > OBIETTIVO["fermo"] or r["fermo_piu_lungo_s"] > 1.5:
-        note.append(f"fermo {r['fermo']}% (tratto più lungo {r['fermo_piu_lungo_s']} s): nessun fotogramma fermo oltre 1,5 s")
-    if abs(r["lufs"] + 14.5) > 0.5:
-        note.append(f"volume {r['lufs']} LUFS: va a -14,5")
-    r["esito"] = "ok" if not note else "da migliorare"
-    r["note"] = note
-    print(json.dumps(r, ensure_ascii=False, indent=1))
+if __name__ == "__main__":
+    for f in sys.argv[1:]:
+        r = dict(video=f)
+        r.update(movimento(f)); r.update(volume(f)); r.update(voce(f))
+        note = []
+        if r["movimento"] < OBIETTIVO["movimento"]:
+            note.append(f"movimento {r['movimento']} sotto {OBIETTIVO['movimento']}: telecamera e burattini più vivi")
+        if r["cambi"] < OBIETTIVO["cambi"]:
+            note.append(f"cambi grandi {r['cambi']}% sotto {OBIETTIVO['cambi']}%: più passaggi di scena e spostamenti")
+        if r["fermo"] > OBIETTIVO["fermo"] or r["fermo_piu_lungo_s"] > 1.5:
+            note.append(f"fermo {r['fermo']}% (tratto più lungo {r['fermo_piu_lungo_s']} s): nessun fotogramma fermo oltre 1,5 s")
+        if abs(r["lufs"] + 14.5) > 0.5:
+            note.append(f"volume {r['lufs']} LUFS: va a -14,5")
+        r["esito"] = "ok" if not note else "da migliorare"
+        r["note"] = note
+        print(json.dumps(r, ensure_ascii=False, indent=1))
