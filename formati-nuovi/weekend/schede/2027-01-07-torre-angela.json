@@ -16,8 +16,8 @@
    "indirizzo": "",
    "frase": "",
    "voce": "Al Teatro Tor Bella Monaca. Sabato, alle {21|nove}, Elettra, una figlia che aspetta da sette anni. Domenica, alle {17|cinque}, Un Natale a testa in giù: due elfi, e troppi pacchi.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/un-natale-testa-giu",
-   "_nota": "prezzi (teatriincomune.roma.it)",
+   "_fonte": "https://teatriincomune.roma.it/events/un-natale-a-testa-in-giu/",
+   "_nota": "",
    "ancora": "Teatro Tor",
    "righe": [
     [
@@ -32,7 +32,9 @@
      "Un Natale a testa in giù",
      "Domenica"
     ]
-   ]
+   ],
+   "prezzo": "Intero 13 €, over 65 11 €, under 26 9 €",
+   "_fonte_prezzo": "https://teatriincomune.roma.it/teatro-tor-bella-monaca/info-e-biglietti/"
   },
   {
    "tipo": "mostra",
@@ -56,5 +58,6 @@
    "intermezzo": "quanto-costa"
   }
  ],
- "fonti": "Turismo Roma, RomaToday"
+ "fonti": "teatriincomune.roma.it, Turismo Roma, RomaToday",
+ "pronta": "2026-12-24 01:48"
 }
