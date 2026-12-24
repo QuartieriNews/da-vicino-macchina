@@ -93,6 +93,7 @@ def prendi(p):
 
 def video(p):
     if leggi(p).get("consegnato"): sys.exit("GIA' CONSEGNATO "+leggi(p)["consegnato"])
+    if kit(p)=="campo" and leggi(p)["voce"] in provvisorie(): sys.exit("La voce di questa partita e' ancora quella provvisoria, con le scenette vecchie: si aspetta la voce vera del laboratorio")
     prendi(p); S=leggi(p); n=S["nome"]; r=fai(p,"monta"); 
     if r.returncode: sys.exit(r.stdout[-600:]+r.stderr[-1500:])
     u=r.stdout.strip().splitlines()[-1]; print(u); d=float(re.search(r": ([\d.]+) s",u)[1]); cop=re.search(r"copertina(?: consigliata)? ([\d.]+)",u)[1]; foglio(n,d,f"out/{n}-prova.jpg"); riferimento(p)
@@ -151,7 +152,7 @@ def carica(*vv):
 
 def lista(q):
     for p in schede(q):
-        S=leggi(p); fatto=os.path.exists(f"{L}/out/{S['nome']}.mp4"); print(S["esce"],"|",S["id"],"|","GIA' CONSEGNATO "+S["consegnato"] if S.get("consegnato") else "voce PROVVISORIA, si puo' fare il video" if S["voce"] in provvisorie() and voce_c_e(S["voce"]) else "voce pronta" if voce_c_e(S["voce"]) else "aspetta la voce" if S.get("pronta") else "scheda da controllare","| video fatto" if fatto else "|",os.path.relpath(p,R))
+        S=leggi(p); fatto=os.path.exists(f"{L}/out/{S['nome']}.mp4"); print(S["esce"],"|",S["id"],"|","GIA' CONSEGNATO "+S["consegnato"] if S.get("consegnato") else "aspetta la voce vera (la registra il laboratorio quando esce il programma ufficiale)" if S["voce"] in provvisorie() else "voce pronta" if voce_c_e(S["voce"]) else "aspetta la voce" if S.get("pronta") else "scheda da controllare","| video fatto" if fatto else "|",os.path.relpath(p,R))
 
 if __name__=="__main__":
     a=sys.argv[1:]
