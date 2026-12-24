@@ -5,7 +5,7 @@
  "esce": "2026-12-31",
  "apertura": "ci-sto",
  "voce": "wk-torre-angela-261231",
- "date": "1, 2 e 3 gennaio",
+ "date": "1 e 3 gennaio",
  "eventi": [
   {
    "tipo": "musica",
@@ -29,19 +29,24 @@
    "intermezzo": "quanto-costa"
   },
   {
-   "tipo": "mercatino",
-   "quando": "SAB 2 + DOM 3 GEN",
-   "quando_didascalia": "sabato 2 e domenica 3 gennaio, 10-22",
-   "ore": "10 – 22",
-   "titolo": "STREET STOCK MARKET",
-   "luogo": "via delle Rondini 7",
-   "indirizzo": "",
-   "frase": "prima apertura del 2027",
-   "voce": "Sabato e domenica, dalle {10|dieci} alle {22|dieci di sera}, in via delle Rondini: lo Street Stock Market. È la prima apertura dell'anno.",
-   "_fonte": "https://www.facebook.com/events/4254297534867605/",
-   "_nota": "se serve registrarsi (rdnstreetmarket.it) e che cosa si vende",
-   "ancora": "Street Stock",
-   "luogo_detto": "in via delle Rondini",
+   "tipo": "teatro",
+   "quando": "VEN 1 GEN",
+   "quando_didascalia": "venerdì 1 gennaio, 18:00",
+   "ore": "18:00",
+   "titolo": "DEI RE E DEGLI IMPERATORI DI ROMA",
+   "titolo_didascalia": "RENATO NICOLINI, DEI RE E DEGLI IMPERATORI DI ROMA",
+   "luogo": "Teatro Tor Bella Monaca",
+   "indirizzo": "via Bruno Cirino 5",
+   "frase": "Agrippina, Poppea e Nerone",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Venerdì, alle {18|sei}, al Teatro Tor Bella Monaca: Dei re e degli imperatori di Roma. Agrippina, Poppea e Nerone, fra teatro, musica e video.",
+   "_fonte": "https://culture.roma.it/evento-capodarte/renato-nicolini-dei-re-e-degli-imperatori-di-roma-lavanguardia-della-prima-storica-estate-romana/",
+   "_nota": "",
+   "ancora": "Dei re",
+   "luogo_detto": "al Teatro",
+   "prezzo": "Gratis fino a esaurimento posti",
    "solo_didascalia": true
   },
   {
@@ -58,16 +63,17 @@
     "BAMBINI 14 €"
    ],
    "voce": "Domenica, dalle {9|nove}, al Castello di Lunghezza: il castello di Babbo Natale, con le stanze segrete. Dopo resta aperto solo per la Befana.",
-   "_fonte": "https://www.fantasticocastellodibabbonatale.it",
+   "_fonte": "https://oooh.events/evento/il-fantastico-castello-di-babbo-natale-3-gennaio-2027-biglietti/",
    "_nota": "",
    "ancora": "castello di Babbo",
    "luogo_detto": "al Castello di Lunghezza",
-   "prezzo": "Adulti 16 €, bambini 14 €",
+   "prezzo": "Adulti 16 €, bambini da 2 a 11 anni 14 €. Biglietteria fino alle 16:30",
    "foto": "il-weekend-castello-di-lunghezza.jpg",
    "foto_x": 0.6,
    "foto_y": 0.1,
    "foto_z": 1.25
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori, fantasticocastellodibabbonatale.it"
+ "fonti": "Roma Capodarte, Roma Capitale, fantasticocastellodibabbonatale.it",
+ "pronta": "2026-12-24 01:48"
 }
