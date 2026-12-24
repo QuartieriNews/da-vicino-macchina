@@ -143,5 +143,6 @@ def lista(q):
 if __name__=="__main__":
     a=sys.argv[1:]
     if not a or a[0] not in("lista","prova","pronta","prendi","video","lotto","carica","controlla"): sys.exit(__doc__)
+    a=[os.path.abspath(x) if x.endswith('.json') else x for x in a]
     r=globals()[a[0]](*a[1:]); 
     if a[0]=="controlla": print("a posto" if not r else "- "+"\n- ".join(r))
