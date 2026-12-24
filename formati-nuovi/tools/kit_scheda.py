@@ -84,6 +84,7 @@ def prendi(p):
         b=run("git","-C",M,"show",f"origin/main:voci/kit-{v}.mp3",capture_output=True).stdout
         if not b: man.append(v); continue
         t=f"/tmp/kit-{v}.mp3"; open(t,"wb").write(b); run(py,f"{Q}/tools/voci_unite.py","dividi",t,v,check=True)
+    if man and kit(p)=="campo": sys.exit("VOCI DELLE PARTITE FERME (dal 24/12): il laboratorio non riesce a collegarsi al servizio della voce romana. Non riprovare ogni ora: saltare le partite, fare i weekend e rimettersi UN promemoria per il 28 dicembre alle 12:00.")
     if man: sys.exit("MANCANO ancora queste voci (le registra il laboratorio dalle 9): "+", ".join(man))
     print("voci pronte:",S["voce"])
 
