@@ -32,17 +32,24 @@
    "tipo": "bambini",
    "quando": "SAB 9 + DOM 10 GEN",
    "quando_didascalia": "sabato 9 e domenica 10 gennaio, 16:00 e 18:30",
-   "ore": "16:00 e 18:30",
+   "ore": "16 e 18:30",
    "titolo": "AQUA",
    "luogo": "viale dell'Oceano Atlantico",
    "indirizzo": "di fronte a Euroma2",
    "frase": "il circo senza animali, dentro l’acqua",
    "voce": "Sabato e domenica, alle {16|quattro} e alle {18:30|sei e mezza}, davanti a {Euroma2|Euroma due}: Aqua. Un circo senza animali, con una pista piena d'acqua.",
    "_fonte": "https://www.romatoday.it/eventi/aqua-circo-eur-25-dicembre-2026-14-febbraio-2027.html",
-   "_nota": "prezzo",
+   "_nota": "",
    "ancora": "Aqua",
-   "luogo_detto": "davanti"
+   "luogo_detto": "davanti",
+   "_fonte2": "https://www.passionecirco.eu/2026/12/circo-natale-roma-2026.html",
+   "bollo": [
+    "da 20 €",
+    "bimbi 15 €"
+   ],
+   "prezzo": "Da 20 €, bambini da 2 a 10 anni da 15 €; online spesso costa meno"
   }
  ],
- "fonti": "RomaToday"
+ "fonti": "RomaToday, Passione Circo",
+ "pronta": "2026-12-24 01:46"
 }
