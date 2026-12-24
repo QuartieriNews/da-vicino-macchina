@@ -14,22 +14,24 @@
    "titolo": "AMAZING WONDERS",
    "luogo": "Forte Trionfale",
    "indirizzo": "via Trionfale 7400",
-   "frase": "più di trenta stanze di luci e robot",
+   "frase": "oltre 30 installazioni, luci e robot",
    "bollo": [
-    "DA 20 €"
+    "19 €",
+    "DOPO LE 18",
+    "23 €"
    ],
    "voce": "Sabato e domenica, dalle {10|dieci}, al Forte Trionfale: {Amazing Wonders|amèisin uònders}. Più di trenta installazioni di luci, laser e robot, dentro a una fortezza.",
-   "_fonte": "https://amazingwonders.it",
-   "_nota": "prezzo sul sito (RomaToday dà da 20 €)",
+   "_fonte": "https://amazingwonders.it/visita/",
+   "_nota": "",
    "ancora": "amèisin",
    "luogo_detto": "al Forte",
-   "prezzo": "Da 20 €",
+   "prezzo": "19 € (ridotto 17 €), dopo le 18 23 € (ridotto 19 €); gratis fino a 6 anni",
    "foto": "il-weekend-forte-trionfale.jpg",
    "foto_x": 0.5,
    "foto_y": 0.5
   },
   {
-   "tipo": "sport",
+   "tipo": "festa",
    "quando": "SAB 9 + DOM 10 GEN",
    "quando_didascalia": "sabato 9 e domenica 10 gennaio, 10-24",
    "ore": "10 – 24",
@@ -39,10 +41,11 @@
    "frase": "a quattro fermate da Cornelia",
    "voce": "E con la metro, a Ottaviano: la pista di ghiaccio di piazza Risorgimento. Aperta fino a mezzanotte, ma è l'ultimo weekend.",
    "_fonte": "https://www.turismoroma.it/it/eventi/ice-park-piazza-risorgimento",
-   "_nota": "DI RISERVA: è fuori quartiere. Se la chat trova un evento a Primavalle, Torrevecchia o Monte Mario, sostituirla",
+   "_nota": "",
    "ancora": "pista",
    "luogo_detto": "a Ottaviano"
   }
  ],
- "fonti": "amazingwonders.it, Turismo Roma"
+ "fonti": "amazingwonders.it, Turismo Roma",
+ "pronta": "2026-12-24 01:49"
 }
