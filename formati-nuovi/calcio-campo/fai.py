@@ -18,7 +18,7 @@ def battute(S):
     cs={1:"ce sta 'na partita.",2:"ce so' du' partite.",3:"ce so' tre partite."}[n]; R=[("aho",a[0]),("n2",a[1]),("n4",a[3]),("campo",a[5]),("giorno",(gg[0].capitalize() if uno else "'Sto fine settimana")+", "+cs)]
     for i,p in enumerate(P):
         o=ora(p["ore"]); al=("A " if o.startswith("mezz") else "All'" if o.startswith("una") else "Alle "); d="" if uno or (i and gg[i]==gg[i-1]) else gg[i].capitalize()+", "
-        t=(d+(al.lower() if d else "") if d else ("E "+al.lower() if i==n-1 and n>1 else "")); t=t+(o if t else o.capitalize()); mo=re.match(r"^(.*?)(\{?)$",t)
+        st=i and gg[i]==gg[i-1] and p["ore"]==P[i-1]["ore"]; t=(d+(al.lower() if d else "") if d else (("E sempre " if i==n-1 else "Sempre ")+al.lower() if st else "E "+al.lower() if i==n-1 and n>1 else "")); t=t+(o if t else o.capitalize()); mo=re.match(r"^(.*?)(\{?)$",t)
         R.append((f"p{i+1}",t.replace(o if o in t else o.capitalize(),"{"+p["ore"]+"|"+(o if o in t else o.capitalize())+"}")+f". {sd(p,'casa','casa_detta')}, {sd(p,'ospite','ospite_detto')}. {maiu(p.get('via_detta',p['via']))}."))
     c=A["chiusa"]["n1" if n==1 else "n"]; return a,R+[("fila",c[0]),("quale",c[1])]
 VK="cm-ragazzino"

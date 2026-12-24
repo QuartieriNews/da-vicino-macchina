@@ -122,6 +122,7 @@ def qualita(n,var):
     return E
 
 def lotto(k,quando="",*qq):
+    if k=="campo": run(py,f"{Q}/tools/campo_voci.py","partite",quando,*qq,check=True); print("controllare con verifica_voce.py e ascolta_bene.py, poi: kit_scheda.py carica …; il costo va in claude/spese-strumenti.md"); return
     K=KIT[k]; F=[p for p in schede() if kit(p)==k and quando in os.path.basename(p) and (not qq or leggi(p)["quartiere"] in qq)]; fatte=[]
     for p in F:
         S=leggi(p); v=S["voce"]
