@@ -22,7 +22,7 @@
     "ALLE 21"
    ],
    "voce": "Sabato, alle {20|otto}, a piazza dei Sanniti: San Lorenzo Blues Festival, tredicesima edizione. Quattro gruppi in una sera.",
-   "_fonte": "https://www.facebook.com/events/1841791567145893/",
+   "_fonte": "https://www.romatoday.it/eventi/san-lorenzo-blues-festival-16-gennaio-2027.html",
    "_nota": "",
    "ancora": "San Lorenzo Blues",
    "luogo_detto": "a piazza dei Sanniti",
@@ -31,32 +31,46 @@
    "intermezzo": "quanto-costa"
   },
   {
-   "tipo": "musica",
+   "tipo": "mostra",
    "quando": "SAB 16 + DOM 17 GEN",
-   "quando_didascalia": "sabato 16 alle 22:30, Chinese American Bear; domenica 17 alle 21, Alessandro Cognigni",
-   "titolo": "MONK",
-   "luogo": "via Giuseppe Mirri 35",
-   "indirizzo": "",
-   "frase": "",
-   "voce": "Al Monk. Sabato, {22:30|dieci e mezza}, {Chinese American Bear|ciainìs amèrican ber}: pop cinese, per la prima volta a Roma. Domenica, alle {21|nove}, Alessandro Cognigni, si ride.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/chinese-american-bear",
-   "_nota": "prezzi (monkroma.it)",
-   "ancora": "Al Monk",
-   "righe": [
-    [
-     "SAB 22:30",
-     "pop cinese",
-     "Chinese American Bear",
-     "Sabato"
-    ],
-    [
-     "DOM 21:00",
-     "si ride con",
-     "Alessandro Cognigni",
-     "Domenica"
-    ]
-   ]
+   "quando_didascalia": "sabato 16 e domenica 17 gennaio, 15-19:30",
+   "ore": "15 – 19:30",
+   "titolo": "PROXIMITY",
+   "luogo": "Fondazione D'ARC",
+   "indirizzo": "via dei Cluniacensi 128",
+   "frase": "Roma e il cinema in bianco e nero",
+   "bollo": [
+    "10 €"
+   ],
+   "voce": "Domenica, ma pure sabato, dalle {15|tre} alle {19:30|sette e mezza}, alla Fondazione {D'ARC|Darc}: Proximity. Roma, il cinema e i souvenir in bianco e nero, tutti ad acquerello. {10|Dieci} euro.",
+   "_fonte": "https://www.fondazionedarc.it/visita/",
+   "_nota": "",
+   "ancora": "Proximity",
+   "luogo_detto": "alla Fondazione",
+   "prima": "e-domenica",
+   "prezzo": "10 €, ridotto 7 €, ragazzi 13-18 anni 5 €, gratis fino a 12 anni"
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 19:00",
+   "ore": "19:00",
+   "titolo": "CHINESE AMERICAN BEAR",
+   "luogo": "Monk",
+   "indirizzo": "via Giuseppe Mirri 35",
+   "frase": "pop cinese, per la prima volta a Roma",
+   "bollo": [
+    "20 €"
+   ],
+   "voce": "Sabato, alle {19|sette}, al Monk: {Chinese American Bear|ciainìs amèrican ber}. Pop cinese, per la prima volta a Roma. {20|Venti} euro.",
+   "_fonte": "https://www.monkroma.it/programma/",
+   "_nota": "",
+   "ancora": "ciainìs",
+   "luogo_detto": "al Monk",
+   "prezzo": "20 € al botteghino",
+   "solo_didascalia": true
   }
  ],
- "fonti": "pagine degli organizzatori, Turismo Roma"
+ "fonti": "RomaToday, pagine degli organizzatori, Turismo Roma",
+ "pronta": "2026-12-24 01:47"
 }
