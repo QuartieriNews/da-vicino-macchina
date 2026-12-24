@@ -8,44 +8,50 @@
  "date": "16 e 17 gennaio",
  "eventi": [
   {
+   "tipo": "natura",
+   "quando": "SAB 16 GEN",
+   "quando_didascalia": "sabato 16 gennaio, 9:00",
+   "ore": "9:00",
+   "titolo": "PASSEGGIATA AL PINETO",
+   "luogo": "Parco del Pineto",
+   "indirizzo": "viale della Pineta Sacchetti 78",
+   "frase": "con i Guardiaparco, due ore a piedi",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sabato, alle {9|nove}. Sì, è presto. Passeggiata con i Guardiaparco al Parco del Pineto, dove c'erano le cave e le fornaci.",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. È gratis, ma si prenota.",
+   "prezzo": "Gratis, prenotazione obbligatoria su eventiromanatura.it. Ritrovo al Casale Giannotto, due ore circa, percorso di media difficoltà",
+   "foto": "dipinto-qui-aurelio-parco-del-pineto.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.5,
+   "_fonte": "https://eventiromanatura.it/ ; https://romanatura.roma.it/eventi-di-romanatura/",
+   "_nota": "",
+   "ancora": "Passeggiata",
+   "luogo_detto": "al Parco"
+  },
+  {
    "tipo": "teatro",
    "quando": "DOM 17 GEN",
-   "quando_didascalia": "domenica 17 gennaio, 20:30",
-   "ore": "20:30",
+   "quando_didascalia": "domenica 17 gennaio, 21:00",
+   "ore": "21:00",
    "titolo": "IO VERGINE, TU PESCI?",
    "luogo": "Teatro Ghione",
    "indirizzo": "via delle Fornaci 37",
    "frase": "l'amore, segno per segno",
    "bollo": [
-    "18 €"
+    "21 €"
    ],
-   "voce": "Domenica, alle {20:30|otto e mezza}, al Teatro Ghione: Io Vergine, tu Pesci? Giuseppe Sorgi spiega l'amore segno per segno. Quello che non risponde è Acquario.",
-   "_fonte": "https://www.facebook.com/events/2145116529448196/",
-   "_nota": "la pagina segna via delle Fornaci 35, altre fonti 37",
+   "voce": "Domenica, alle {21|nove di sera}, al Teatro Ghione: Io Vergine, tu Pesci? Giuseppe Sorgi spiega l'amore segno per segno. Quello che non risponde è Acquario.",
+   "_fonte": "https://www.teatroghione.it/ ; https://www.facebook.com/events/2145116529448196/",
+   "_nota": "",
    "ancora": "Io Vergine",
    "luogo_detto": "al Teatro",
-   "prezzo": "18 € più prevendita"
-  },
-  {
-   "tipo": "mostra",
-   "quando": "SAB 16 + DOM 17 GEN",
-   "quando_didascalia": "fino a domenica 17 gennaio",
-   "titolo": "SCARLET",
-   "luogo": "blowart",
-   "indirizzo": "via dei Savorelli 34a",
-   "frase": "le porcellane di Emanuela Mastria",
-   "bollo": [
-    "GRATIS"
-   ],
-   "voce": "E in via dei Savorelli, fino a domenica: Scarlet, le porcellane di Emanuela Mastria.",
-   "_fonte": "https://www.romatoday.it/eventi/emanuela-mastria-scarlet-8-ottobre-17-gennaio-2026.html",
-   "_nota": "ORARI del weekend (la fonte dà solo le 18 dell’inaugurazione). Se la galleria è chiusa, togliere e cercare altro",
-   "ancora": "Scarlet",
-   "luogo_detto": "in via dei Savorelli",
-   "risposta": "Niente. È gratis.",
-   "prezzo": "Gratis",
-   "intermezzo": "quanto-costa"
+   "prezzo": "21 €",
+   "prima": "e-domenica"
   }
  ],
- "fonti": "pagine degli organizzatori, RomaToday"
+ "fonti": "RomaNatura, Teatro Ghione",
+ "pronta": "2026-12-24 01:52"
 }
