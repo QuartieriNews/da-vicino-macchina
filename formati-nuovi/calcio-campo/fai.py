@@ -11,6 +11,7 @@ H="mezzanotte una due tre quattro cinque sei sette otto nove dieci undici dodici
 def ora(s):
     h,m=map(int,s.split(":")); h=h if h<13 else h-12; return (("mezzogiorno" if h==12 else H[h])+" "+MI[m]).strip()
 maiu=lambda x:x[0].upper()+x[1:]
+scritto=lambda s:re.sub(r"\{([^|{}]*)\|[^{}]*\}",r"\1",s)   # {scritto|detto}: sullo schermo
 sd=lambda p,a,b:'{'+p[a]+'|'+p[b]+'}' if p.get(b) and p[b]!=p[a] else p[a]   # nei sottotitoli il nome scritto, nella voce quello detto
 def battute(S):
     q=A["quartieri"][S["quartiere"]]; a=[x.replace("{Q}",q[1]).replace("{A}",q[2]) for x in A["aperture"][S["apertura"]]]; P=S["partite"]; n=len(P); gg=[p["giorno"].split()[0] for p in P]; uno=len(set(gg))==1
@@ -22,15 +23,15 @@ def battute(S):
     c=A["chiusa"]["n1" if n==1 else "n"]; return a,R+[("fila",c[0]),("quale",c[1])]
 VK="cm-ragazzino"
 MUS=[("vip-pianoforte-giocoso-01.mp3",1.07),("vip-swing-giocoso-02.mp3",.35),("vip-swing-giocoso-01.mp3",.53),("vip-mandolino-giocoso-01.mp3",1.70),("vip-jazz-giocoso-01.mp3",1.09)]   # si alternano fra quartieri e settimane; il secondo numero e' l'attacco
-# Le battute fisse di Nannina si registrano UNA volta e si riusano sempre: quelle uguali per tutti (cm-nonna) e le quattro frasi iniziali col nome di ogni quartiere (cm-nonna-<scenetta>).
+# Le battute fisse di Nannina si registrano UNA volta e si riusano sempre: quelle uguali per tutti (cm-nonna) e «<quartiere> nun e' 'no stadio!» (cm-nonna-stadio).
 # Ogni settimana resta da registrare solo «chi gioca, a che ora, dove». Finche' le fisse non ci sono, la voce della settimana le contiene tutte come prima.
-BANCA=["cm-nonna"]+["cm-nonna-"+k for k in A["aperture"]]
+BANCA=["cm-nonna","cm-nonna-stadio"]
 def frasi_n(v):
     if v=="cm-nonna":
-        F=["Ahó!"]+[a[3] for a in A["aperture"].values()]+["Ar campo!"]+[g+", "+c for g in("Venerdì","Sabato","Domenica","'Sto fine settimana") for c in("ce sta 'na partita.","ce so' du' partite.","ce so' tre partite.") if not(g[0]=="'" and "sta" in c)]
+        F=["Ahó!",A["aperture"]["stadio"][3],"Ar campo!"]+[g+", "+c for g in("Venerdì","Sabato","Domenica","'Sto fine settimana") for c in("ce sta 'na partita.","ce so' du' partite.","ce so' tre partite.") if not(g[0]=="'" and "sta" in c)]
         for c in("n1","n"): F+=[x for x in A["chiusa"][c] if x not in F]
         return F
-    a=A["aperture"][v[len("cm-nonna-"):]][1]; return [a.replace("{Q}",q[1]).replace("{A}",q[2]) for q in A["quartieri"].values()]
+    a=A["aperture"]["stadio"][1]; return [a.replace("{Q}",q[1]).replace("{A}",q[2]) for q in A["quartieri"].values()]
 def banca(): return [b for b in BANCA if os.path.exists(f"{Q}/../voci/{b}.json")]
 def frasi_k(): 
     F=[]; [F.append(x) for a in A["aperture"].values() for x in(a[2],a[4]) if x not in F]; return F+[A["chiusa"]["k"]]
@@ -55,10 +56,11 @@ def monta(S):
     co={**CO[S["quartiere"]],**S.get("cortile",{})}; sett=(dt.date.fromisoformat(S["esce"])-dt.date(2027,1,8)).days//7 if S.get("esce") else 0   # il cortile e' del quartiere; ogni settimana cambiano cielo, lato, inquadratura, vetro e fogli
     w=sett%4; co.update(sp=co["sp"]^(w%2),zo=[1,1.12,1.3,1.2][w],zx=[0,34,-46,60][w],cx=[co["cx"],1080-co["cx"],co["cx"]-60,1140-co["cx"]][w],cy=co["cy"]+[0,-50,40,-20][w],seme=co["seme"]+sett*3,sca=co["sca"]*[1,-1,1,-1][w] or [0,40,-40,34][w],carte=co["carte"][w%3:]+co["carte"][:w%3])
     mu,mda=(S["musica"],S.get("musica_da",0)) if S.get("musica") else MUS[(list(CO).index(S["quartiere"])+sett)%len(MUS)]
-    piano=dict(dur=DUR,q=q[0],handle=q[3],T=T,ult_n4=PA["n4"][-1][1],fine={k:v[-1][2] for k,v in PA.items()},conta=PA["giorno"][min(1,len(PA["giorno"])-1)][1],urli=dict(aho=a[0],n2=a[1],k1=a[2],n4=a[3],k2=a[4]),data=S["data"],etichetta=("1 partita" if N==1 else f"{N} partite")+(" "+S["categoria"] if S.get("categoria") else " in casa"),partite=pp,did=did,cortile={k:v for k,v in co.items() if k!="cielo"},cielo=S.get("cielo",(co["cielo"]+sett)%4))
+    ago="n2" if S["apertura"]=="buco" else "n4"   # dove dice «v'a buco!»: li' esce il ferro da calza
+    piano=dict(dur=DUR,q=q[0],handle=q[3],T=T,ago=ago,ult=PA[ago][-1][1],fine={k:v[-1][2] for k,v in PA.items()},conta=PA["giorno"][min(1,len(PA["giorno"])-1)][1],urli={k:scritto(x) for k,x in zip(("aho","n2","k1","n4","k2"),a)},data=S["data"],etichetta=("1 partita" if N==1 else f"{N} partite")+(" "+S["categoria"] if S.get("categoria") else " in casa"),partite=pp,did=did,cortile={k:v for k,v in co.items() if k!="cielo"},cielo=S.get("cielo",(co["cielo"]+sett)%4))
     open(f"{D}/assets/piano.js","w").write("window.PIANO="+json.dumps(piano,ensure_ascii=False)+";")
     e=lambda f,t,g,**k:dict(f=f if f.endswith("wav") else f"esperimento-{f}-01.mp3",t=round(max(0,t),3),g=g,**k)
-    fx=[e("vetro",.03,1),e("pallonata",.03,0),e("gomma",.62,-13),e("sassi",.4,-15),e("rondini",1.5,-17),e("blob-03.wav",.12,-12),e("vento-01.wav",T["n4"]-.1,-13,dur=.5),e("nota-03.wav",PA["n4"][-1][1],-14,rate=1.5),e("vento-01.wav",T["campo"]-.08,-11,dur=.5),e("botto-01.wav",T["campo"]+.05,-4),e("tonfo-01.wav",T["campo"]+.05,-6),e("boato",T["campo"]+.05,-13)]
+    fx=[e("vetro",.03,1),e("pallonata",.03,0),e("gomma",.62,-13),e("sassi",.4,-15),e("rondini",1.5,-17),e("blob-03.wav",.12,-12),e("vento-01.wav",T[ago]-.1,-13,dur=.5),e("nota-03.wav",PA[ago][-1][1],-14,rate=1.5),e("vento-01.wav",T["campo"]-.08,-11,dur=.5),e("botto-01.wav",T["campo"]+.05,-4),e("tonfo-01.wav",T["campo"]+.05,-6),e("boato",T["campo"]+.05,-13)]
     for i in range(N): f=T[f"f{i+1}"]; fx+=[e("carta-01.wav",f-.16,-9,rate=1.1),e("manata",f,0),e("scotch",f+.22,-12),e("botto-01.wav",f+.01,-12)]
     fx+=[e("boato",T["fila"]+.45,-9),e("blob-01.wav",T["fila"]+.35,-8)]+[e("tic-01.wav",T["quale"]+.15+i*.22,-9,rate=.8+.15*i) for i in range(N)]+[e("vento-01.wav",T["palla"]-.12,-3,dur=.55,rate=.9),e("riser-01.wav",T["palla"]-.5,-13,da=.7,dur=.85)]
     json.dump(dict(dur=DUR,target=-14.5,fine=.03,voce=mix,musica=[dict(f=mu,t=T["campo"]+.02,g=-3,da=mda,fin=.02,fout=.06)],musica_buchi=[[T["palla"]-.02,DUR,-14]],sfx=sorted(fx,key=lambda s:s["t"])),open(f"{D}/mix.json","w"),ensure_ascii=False,indent=1)

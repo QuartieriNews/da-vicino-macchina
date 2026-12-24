@@ -20,7 +20,7 @@ def schede(q=None): return sorted(p for k in KIT.values() for p in glob.glob(f"{
 def fai(p,az,**env): return run(py,f"{Q}/{KIT[kit(p)]['dir']}/fai.py",az,p,cwd=L,env={**os.environ,**env},capture_output=True,text=True)
 def voce_c_e(v): return os.path.exists(f"{Q}/voci/{v}.json")
 EL="formati-nuovi/piano/voci-provvisorie.txt"   # voci di prova (programma gratuito) in attesa di quella vera: i loro reel non entrano mai nel pacco
-def voci_di(p,S): return KIT[kit(p)]["fisse"]+[b for b in(["cm-nonna","cm-nonna-"+S["apertura"]] if kit(p)=="campo" else []) if voce_c_e(b)]+[S["voce"]]   # le battute fisse di Nannina, quando ci sono
+def voci_di(p,S): return KIT[kit(p)]["fisse"]+[b for b in(["cm-nonna","cm-nonna-stadio"] if kit(p)=="campo" else []) if voce_c_e(b)]+[S["voce"]]   # le battute fisse di Nannina, quando ci sono
 def provvisorie(): f=f"{R}/{EL}"; return set(open(f,encoding="utf8").read().split()) if os.path.exists(f) else set()
 
 def controlla(p):
@@ -129,7 +129,7 @@ def lotto(k,quando="",*qq):
         if vera or not S.get("pronta"): print("salto",S["id"],"(già registrata)" if vera else "(non pronta)"); continue
         if os.environ.get("SECCO"): print("da registrare:",S["id"]); continue
         r=fai(p,"testo"); assert r.returncode==0,r.stderr[-800:]
-        c=[py,"tools/tts.py",v,"Vindemiatrix"] if k=="weekend" else [py,"tools/live.py","gemini-3.8-live","Sulafat",f"voci/{v}.wav",f"voci/{v}.personaggio",f"voci/{v}.stile"]
+        c=[py,"tools/tts.py",v,"Vindemiatrix" if k=="weekend" else "Sulafat"]
         x=run(*c,cwd=L,capture_output=True,text=True); print(x.stdout[-400:].strip())
         if x.returncode or not os.path.exists(f"{V}/{v}.wav"): sys.exit(f"voce non riuscita, mi fermo: {S['id']}\n{x.stdout[-600:]}{x.stderr[-400:]}")
         run(py,"tools/align.py",v,cwd=L,check=True,stdout=subprocess.DEVNULL); run(py,"tools/cut.py",v,*K["taglio"],cwd=L,check=True,stdout=subprocess.DEVNULL); fatte.append(v)
@@ -141,7 +141,7 @@ def carica(*vv):
     run("git","-C",M,"sparse-checkout","add","--skip-checks","voci/catalogo-kit.csv"); os.makedirs(f"{M}/voci",exist_ok=True); run("git","-C",M,"pull","-q","--rebase","--autostash"); cat=f"{M}/voci/catalogo-kit.csv"; new=not os.path.exists(cat)
     righe=[] if new else list(csv.DictReader(open(cat,encoding="utf8"))); add=["voci/catalogo-kit.csv"]
     for v in vv:
-        f=f"kit-{v}.mp3"; run(py,f"{Q}/tools/voci_unite.py","unisci",f"{M}/voci/{f}",v,check=True); righe=[r for r in righe if r["file"]!=f]; w=v.startswith("wk"); righe.append(dict(file=f,rubrica="Il weekend" if w else "Tutti al campo",puntata=v,voce={"wk-marta":"Leda","wk-dario":"Fenrir","wk-ilaria":"Aoede","cm-ragazzino":"Zephyr"}.get(v,"Vindemiatrix" if w else "Sulafat"),modello="kokoro if_sara, PROVVISORIA" if pr else "gemini-3.1-flash-tts-preview" if w else "gemini-3.8-live",data=time.strftime("%Y-%m-%d"))); add.append(f"voci/{f}")
+        f=f"kit-{v}.mp3"; run(py,f"{Q}/tools/voci_unite.py","unisci",f"{M}/voci/{f}",v,check=True); righe=[r for r in righe if r["file"]!=f]; w=v.startswith("wk"); righe.append(dict(file=f,rubrica="Il weekend" if w else "Tutti al campo",puntata=v,voce={"wk-marta":"Leda","wk-dario":"Fenrir","wk-ilaria":"Aoede","cm-ragazzino":"Zephyr"}.get(v,"Vindemiatrix" if w else "Sulafat"),modello="kokoro if_sara, PROVVISORIA" if pr else os.environ.get("MODELLO","gemini-3.1-flash-tts-preview"),data=time.strftime("%Y-%m-%d"))); add.append(f"voci/{f}")
     with open(cat,"w",encoding="utf8",newline="") as h: x=csv.DictWriter(h,["file","rubrica","puntata","voce","modello","data"]); x.writeheader(); x.writerows(righe)
     e=provvisorie(); e=e|set(vv) if pr else e-set(vv); open(f"{R}/{EL}","w",encoding="utf8").write("".join(x+"\n" for x in sorted(e)))
     for D,files,msg in((M,add,"voci dei kit: "),(R,[f"formati-nuovi/voci/{v}.json" for v in vv]+[EL],"tempi delle voci: ")):
