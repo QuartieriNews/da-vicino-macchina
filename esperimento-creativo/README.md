@@ -7,6 +7,7 @@ entra nel pacco, nell'officina o nei modelli 2027. Vive solo sul ramo `esperimen
 |---|---|---|---|
 | `quizzone-strappo` | Il Quizzone | manifesto a strappi, 100 punti che scendono | sì, vedi `quizzone-strappo-modello` |
 | `quizzone-strappo-modello` | Il Quizzone | lo stesso reel, guidato da una scheda dati | sì, provato su 4 quartieri |
+| `vip-celo-manca` | I VIP | l'album di figurine del quartiere (sostituisce il marziano) | sì, da portare a scheda dati |
 | `falsa-bocca` | Una è falsa | la Bocca della Verità morde chi mente | sì, da portare a scheda dati |
 | `campo-ve-la-buco` | Tutti al campo | la pallonata nel vetro della nonna, tre foglietti con le partite | sì, con più aperture |
 | `schedina-zitti-tutti` | La schedina del quartiere | il pranzo della domenica, il nonno scrive i risultati sulla tovaglia | sì, se arrivano i risultati |
