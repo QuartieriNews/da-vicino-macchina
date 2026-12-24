@@ -17,3 +17,10 @@ Si registra una volta sola (`python3 fai.py ragazzino`, voce **Zephyr**), poi `a
 
 ## Il romanesco
 Si scrive come si pronuncia, mai in italiano con l'ordine «parla romano». Le voci romane dei modelli TTS sono state bocciate da Riccardo (23/12): solo Live.
+
+## Quattro frasi iniziali per tutti, un cortile per ogni quartiere (Riccardo, 24/12, 12:02)
+
+- **Frasi:** bastano le quattro scenette di `aperture.json`, uguali in tutti i quartieri; cambia solo il nome del quartiere. Ruotano di settimana in settimana e nello stesso venerdì le usano al massimo quattro pagine. Non se ne scrivono altre.
+- **Doppioni:** misurati con `tools/simili.py` (PDQ, l'algoritmo pubblicato da Meta). Con lo stesso cortile per tutti, due quartieri avevano fino al 68% di fotogrammi quasi uguali, anche con frasi diverse. Per questo ogni quartiere ha il suo cortile (`cortili.json`: palazzo, colori, lato, finestra, tende, gatto, vaso), e ogni settimana cambiano cielo, inquadratura, vetro rotto e colore dei fogli. La musica ruota fra cinque brani del magazzino. Dopo: 0% fra tutte le coppie dell'8/1 e fra le settimane della stessa pagina.
+- Tutto si sceglie da solo da quartiere e data: **nella scheda non si scrive niente**. Un quartiere nuovo vuole la sua riga in `cortili.json`, poi si rimisura: `python3 tools/simili.py <cartelle montate o video>`.
+- **Voce:** le battute fisse di Nannina si registrano una volta sola (`fai.py fisse`: 20 uguali per tutti e 60 con il nome del quartiere). Poi ogni settimana si registrano solo le partite, due o tre righe a quartiere. Prima si caricano le fisse, poi si lancia `lotto campo`.

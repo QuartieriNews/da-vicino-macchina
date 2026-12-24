@@ -1,0 +1,5 @@
+// fotogrammi.mjs <cartella montata> <cartella di uscita> t1 t2 ... : un jpg per ogni tempo (senza render), per simili.py
+import {createRequire} from 'module';const require=createRequire('/home/claude/lab/tools/');const p=require('puppeteer-core');import path from 'path';
+const [dir,out,...T]=process.argv.slice(2);const b=await p.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--allow-file-access-from-files','--force-device-scale-factor=1'],headless:'new',protocolTimeout:600000});
+const pg=await b.newPage();await pg.setViewport({width:1080,height:1920});pg.on('pageerror',e=>console.log('ERRORE',e.message));await pg.goto('file://'+path.resolve(dir)+'/index.html');await pg.evaluate(()=>document.fonts.ready);await new Promise(r=>setTimeout(r,600));
+let i=0;for(const t of T){await pg.evaluate(t=>{window.__timelines.main.seek(+t,false);if(window.PAINT)window.PAINT(+t)},t);await pg.screenshot({path:`${out}/${String(i++).padStart(3,'0')}.jpg`,type:'jpeg',quality:85})}await b.close();

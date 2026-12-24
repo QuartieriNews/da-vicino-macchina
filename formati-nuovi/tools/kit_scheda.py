@@ -20,6 +20,7 @@ def schede(q=None): return sorted(p for k in KIT.values() for p in glob.glob(f"{
 def fai(p,az,**env): return run(py,f"{Q}/{KIT[kit(p)]['dir']}/fai.py",az,p,cwd=L,env={**os.environ,**env},capture_output=True,text=True)
 def voce_c_e(v): return os.path.exists(f"{Q}/voci/{v}.json")
 EL="formati-nuovi/piano/voci-provvisorie.txt"   # voci di prova (programma gratuito) in attesa di quella vera: i loro reel non entrano mai nel pacco
+def voci_di(p,S): return KIT[kit(p)]["fisse"]+[b for b in(["cm-nonna","cm-nonna-"+S["apertura"]] if kit(p)=="campo" else []) if voce_c_e(b)]+[S["voce"]]   # le battute fisse di Nannina, quando ci sono
 def provvisorie(): f=f"{R}/{EL}"; return set(open(f,encoding="utf8").read().split()) if os.path.exists(f) else set()
 
 def controlla(p):
@@ -80,7 +81,7 @@ def pronta(p):
 
 def prendi(p):
     S=leggi(p); run("git","-C",R,"pull","-q","--rebase","--autostash"); run("git","-C",M,"fetch","-q","origin","main"); man=[]
-    for v in KIT[kit(p)]["fisse"]+[S["voce"]]:
+    for v in voci_di(p,S):
         if not voce_c_e(v): man.append(v); continue
         if os.path.exists(f"{V}/{v}/righe.json") and os.path.getmtime(f"{V}/{v}/righe.json")>=os.path.getmtime(f"{Q}/voci/{v}.json"): continue
         b=run("git","-C",M,"show",f"origin/main:voci/kit-{v}.mp3",capture_output=True).stdout
@@ -98,7 +99,7 @@ def video(p):
     t0=time.time(); run("bash","tools/coda.sh",n,cop,cwd=L); o=f"{L}/out/{n}.mp4"
     if not os.path.exists(o) or os.path.getmtime(o)<t0: sys.exit(f"render non riuscito: leggere out/{n}.log (il render si aspetta dentro il turno, fino a 10 minuti: non lasciarlo in fondo)")
     E=qualita(n,KIT[kit(p)]["var"]); print("QUALITA': si puo' consegnare" if not E else "DA CORREGGERE:\n- "+"\n- ".join(E))
-    pv=f"{L}/{n}/voce-provvisoria"; prov=set(KIT[kit(p)]["fisse"]+[S["voce"]])&provvisorie()
+    pv=f"{L}/{n}/voce-provvisoria"; prov=set(voci_di(p,S))&provvisorie()
     if prov: open(pv,"w").write(" ".join(prov)); print("VOCE PROVVISORIA: si consegna con «attesa»; non entra nel pacco finche' non arriva la voce vera e si rifa' «video»")
     elif os.path.exists(pv): os.remove(pv)
 

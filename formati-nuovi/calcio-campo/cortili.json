@@ -1,0 +1,18 @@
+{
+ "_": "Il cortile di ogni quartiere: sempre lo stesso, diverso da tutti gli altri. tipo 0 persiane, 1 palazzina coi balconi, 2 archi e tegole, 3 case basse coi pini; pal = colori (0-5); sp = specchiato; tende 0 pizzo, 1 quadretti, 2 rosse a righe, 3 mantovana; infisso 0 bianco, 1 legno, 2 verde, 3 blu; gatto 0 rosso, 1 grigio, 2 nero, 3 bianco; vaso 0 geranio, 1 cactus, 2 basilico; cielo = quello della prima settimana, poi ne cambia uno a settimana (0 tramonto, 1 giorno, 2 viola, 3 sera). Prima di cambiarlo: tools/simili.py.",
+ "centocelle": {"tipo": 0, "pal": 0, "sp": 0, "tende": 0, "infisso": 0, "gatto": 0, "vaso": 0, "cx": 560, "cy": 740, "seme": 17, "carte": "qrg", "sca": 0, "cielo": 0},
+ "prati": {"tipo": 0, "pal": 2, "sp": 1, "tende": 1, "infisso": 1, "gatto": 2, "vaso": 2, "cx": 500, "cy": 760, "seme": 23, "carte": "arg", "sca": 44, "cielo": 1},
+ "ostia": {"tipo": 1, "pal": 4, "sp": 0, "tende": 3, "infisso": 0, "gatto": 1, "vaso": 1, "cx": 600, "cy": 700, "seme": 31, "carte": "rgq", "sca": -40, "cielo": 0},
+ "monteverde": {"tipo": 2, "pal": 5, "sp": 1, "tende": 0, "infisso": 2, "gatto": 0, "vaso": 0, "cx": 520, "cy": 800, "seme": 43, "carte": "vqg", "sca": 30, "cielo": 2},
+ "garbatella": {"tipo": 3, "pal": 1, "sp": 0, "tende": 1, "infisso": 0, "gatto": 1, "vaso": 0, "cx": 610, "cy": 780, "seme": 29, "carte": "gqr", "sca": -46, "cielo": 3},
+ "montesacro": {"tipo": 3, "pal": 2, "sp": 1, "tende": 2, "infisso": 2, "gatto": 3, "vaso": 2, "cx": 470, "cy": 720, "seme": 61, "carte": "rvq", "sca": 40, "cielo": 1},
+ "primavalle": {"tipo": 1, "pal": 1, "sp": 1, "tende": 0, "infisso": 1, "gatto": 2, "vaso": 0, "cx": 590, "cy": 790, "seme": 37, "carte": "qga", "sca": -34, "cielo": 2},
+ "marconi": {"tipo": 1, "pal": 0, "sp": 0, "tende": 2, "infisso": 3, "gatto": 3, "vaso": 2, "cx": 510, "cy": 700, "seme": 53, "carte": "agr", "sca": 46, "cielo": 3},
+ "pietralata": {"tipo": 0, "pal": 1, "sp": 0, "tende": 3, "infisso": 2, "gatto": 3, "vaso": 1, "cx": 480, "cy": 780, "seme": 71, "carte": "gaq", "sca": -44, "cielo": 2},
+ "cinecitta": {"tipo": 1, "pal": 2, "sp": 1, "tende": 3, "infisso": 2, "gatto": 0, "vaso": 1, "cx": 620, "cy": 720, "seme": 47, "carte": "vrg", "sca": 36, "cielo": 1},
+ "aurelio": {"tipo": 2, "pal": 3, "sp": 0, "tende": 1, "infisso": 1, "gatto": 2, "vaso": 1, "cx": 560, "cy": 680, "seme": 83, "carte": "qgv", "sca": -30, "cielo": 3},
+ "cassia": {"tipo": 3, "pal": 5, "sp": 0, "tende": 3, "infisso": 3, "gatto": 0, "vaso": 2, "cx": 500, "cy": 800, "seme": 59, "carte": "arq", "sca": 48, "cielo": 0},
+ "torrino": {"tipo": 1, "pal": 3, "sp": 1, "tende": 1, "infisso": 0, "gatto": 1, "vaso": 0, "cx": 580, "cy": 740, "seme": 67, "carte": "grv", "sca": -48, "cielo": 3},
+ "torre-angela": {"tipo": 0, "pal": 4, "sp": 1, "tende": 2, "infisso": 0, "gatto": 0, "vaso": 0, "cx": 610, "cy": 710, "seme": 89, "carte": "qva", "sca": 32, "cielo": 3},
+ "trieste-salario": {"tipo": 2, "pal": 1, "sp": 1, "tende": 2, "infisso": 3, "gatto": 1, "vaso": 1, "cx": 490, "cy": 750, "seme": 97, "carte": "rag", "sca": -38, "cielo": 0}
+}
