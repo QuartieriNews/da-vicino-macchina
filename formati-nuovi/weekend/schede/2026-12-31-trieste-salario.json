@@ -38,11 +38,12 @@
    "indirizzo": "via Lazzaro Spallanzani 1a",
    "frase": "un nonno, una lucina e mille problemi",
    "voce": "Sabato e domenica, alle {17|cinque}, al Teatro Torlonia: La mosca Verdolina. Un nonno che fa volare una lucina e risolve i problemi più complicati.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/la-mosca-verdolina",
-   "_nota": "prezzo (teatrodiroma.net)",
+   "_fonte": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/la-mosca-verdolina/",
+   "_nota": "",
    "ancora": "La mosca",
    "luogo_detto": "al Teatro Torlonia",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "10 €, ridotto 7 €. Dai 5 anni"
   },
   {
    "tipo": "mostra",
@@ -67,5 +68,6 @@
    "foto_y": 0.35
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday"
+ "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday, teatrodiroma.net",
+ "pronta": "2026-12-24 01:57"
 }
