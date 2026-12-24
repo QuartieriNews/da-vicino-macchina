@@ -18,16 +18,17 @@
    "frase": "teatro per famiglie, il sabato",
    "voce": "Sabato, alle {15|tre}, al Teatro Marconi: La Bella e la Bestia. Per le famiglie, a due passi da casa.",
    "_fonte": "https://www.teatromarconi.it/spettacoli/1099/per-bambini-e-ragazzi/LA-BELLA-E-LA-BESTIA",
-   "_nota": "prezzo; confermare le 15",
+   "_nota": "",
    "ancora": "La Bella",
    "luogo_detto": "al Teatro",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "prezzo": "12 €"
   },
   {
    "tipo": "musica",
    "quando": "SAB 9 GEN",
-   "quando_didascalia": "sabato 9 gennaio, 21:00",
-   "ore": "21:00",
+   "quando_didascalia": "sabato 9 gennaio, 21:30 (il locale apre alle 20)",
+   "ore": "21:30",
    "titolo": "MUDDY & RAY",
    "luogo": "Boogie Club",
    "indirizzo": "via Gaetano Astolfi 63",
@@ -35,9 +36,9 @@
    "bollo": [
     "7 €"
    ],
-   "voce": "Sabato, alle {21|nove}, al Boogie Club: {Muddy e Ray|maddi e rei}. Muddy Waters e Ray Charles, due vite in una sera di blues.",
+   "voce": "Sabato, alle {21:30|nove e mezza}, al Boogie Club: {Muddy e Ray|maddi e rei}. Muddy Waters e Ray Charles, due vite in una sera di blues.",
    "_fonte": "https://www.facebook.com/events/1965316847781073/",
-   "_nota": "se serve la tessera",
+   "_nota": "",
    "ancora": "maddi",
    "luogo_detto": "al Boogie",
    "prezzo": "7 €",
@@ -67,5 +68,6 @@
    "prima": "e-domenica"
   }
  ],
- "fonti": "teatromarconi.it, pagine degli organizzatori, RomaToday"
+ "fonti": "teatromarconi.it, pagine degli organizzatori, RomaToday",
+ "pronta": "2026-12-24 01:48"
 }
