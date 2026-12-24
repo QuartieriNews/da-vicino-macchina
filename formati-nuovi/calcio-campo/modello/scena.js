@@ -61,7 +61,7 @@ var FON=null;function cortile(){var c=mk(1200,2040),old=g;g=c.getContext('2d');g
   // terra del cortile e porta di gesso
   poly([[-60,1560],[236,1240],[844,1240],[1140,1560],[1140,1980],[-60,1980]]);g.fillStyle=PA.t;g.fill();riga(IN,6);poly([[-60,1560],[236,1240],[520,1240],[250,1980],[-60,1980]]);ombra(.30);
   g.save();g.strokeStyle='rgba(255,250,235,.95)';g.lineWidth=9;g.lineJoin='round';g.setLineDash([26,5]);g.strokeRect(392,1100,296,140);g.setLineDash([]);g.lineWidth=2.5;g.beginPath();for(i=1;i<10;i++){g.moveTo(392+i*30,1102);g.lineTo(392+i*30,1238)}for(i=1;i<5;i++){g.moveTo(394,1100+i*28);g.lineTo(686,1100+i*28)}g.stroke();g.lineWidth=7;g.beginPath();g.moveTo(330,1300);g.lineTo(750,1300);g.moveTo(330,1300);g.lineTo(300,1330);g.moveTo(750,1300);g.lineTo(780,1330);g.stroke();g.restore();
-  if(SERA){g.save();g.globalCompositeOperation='multiply';g.fillStyle='rgba(74,58,160,.62)';g.fillRect(-60,560,1200,1480);g.restore();g.save();g.globalCompositeOperation='screen';g.fillStyle='rgba(255,190,90,.10)';ell(540,1300,520,240);g.fill();g.restore()}
+  if(SERA){g.save();g.globalCompositeOperation='multiply';var ge=g.createLinearGradient(0,120,0,820);ge.addColorStop(0,'rgba(92,76,184,0)');ge.addColorStop(1,'rgba(92,76,184,.55)');g.fillStyle=ge;g.fillRect(-60,120,1200,1920);g.restore();g.save();g.globalCompositeOperation='screen';ge=g.createRadialGradient(540,1280,20,540,1280,560);ge.addColorStop(0,'rgba(255,190,90,.22)');ge.addColorStop(1,'rgba(255,190,90,0)');g.fillStyle=ge;g.fillRect(-60,700,1200,1160);g.restore()}
   // panni: fili
   g=old;return c}
 var PAN=[[262,662,'#fff'],[330,676,'#e2495b'],[404,684,'#ffcf3f'],[486,688,'#fff'],[570,688,'#4aa3d8'],[652,682,'#fff'],[728,672,'#ee7a63'],[794,662,'#7fc58f']];
@@ -142,9 +142,12 @@ function titolo(t){var a=T.campo+.02,b=T.f1-.18;if(t<a||t>b+.2)return;var e=E.i(
   p=E.back(seg(t,P.conta,P.conta+.22));if(p>0){g.save();g.translate(0,1076);g.rotate(-.035);g.scale(p,p);g.font='800 56px Bri';g.letterSpacing='-1px';g.textAlign='center';w=g.measureText(P.etichetta).width;rr(-w/2-34,-56,w+68,84,42);g.fillStyle='#fffdf5';g.fill();riga(IN,6);g.fillStyle=IN;g.fillText(P.etichetta,0,6);g.restore()}g.restore()}
 
 /* ================= tutto insieme ================= */
+/* di sera: due fili di lampadine che dondolano e si accendono a turno */
+function lucine(t){[[-40,330,1120,360,150],[-40,900,1120,820,120]].forEach(function(f,n){var o=Math.sin(t*1.3+n)*16,B=function(u){var v=1-u,mx=(f[0]+f[2])/2,my=(f[1]+f[3])/2+f[4]+o;return[v*v*f[0]+2*u*v*mx+u*u*f[2],v*v*f[1]+2*u*v*my+u*u*f[3]]};g.beginPath();for(var k=0;k<=24;k++){var q=B(k/24);k?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1])}riga(IN,4);
+  for(k=1;k<14;k++){q=B(k/14);var a=(Math.floor(t*2.6)+k+n)%3,c=['#ffd23f','#ff6b6b','#7fe0c0','#ffa94d'][(k+n)%4];if(a){g.save();g.globalAlpha=a===1?.42:.2;ell(q[0],q[1]+20,54,54);g.fillStyle=c;g.fill();g.restore()}ell(q[0],q[1]+18,14,19);g.fillStyle=a?c:'#6a5a90';g.fill();riga(IN,4)}})}
 var MA=[['#e2495b','#4aa3d8','#7fc58f'],['#ffcf3f','#7fc58f','#e2495b'],['#fff6e0','#e2495b','#4aa3d8'],['#4aa3d8','#ffcf3f','#b98ad9']][C.pal?C.seme%4:0];
 function ZX(x){return 540+((SP?1080-x:x)-540)*C.zo+C.zx*(SP?-1:1)}function ZY(y){return 1300+(y-1300)*C.zo}
-function scena(t){g.save();if(SP){g.translate(1080,0);g.scale(-1,1)}g.translate(540+C.zx,1300);g.scale(C.zo,C.zo);g.translate(-540,-1300);g.drawImage(FON,-60,-60);panni(t);var su=t>T.campo+.3&&t<T.f1+.2||t>T.fila+.3&&t<T.palla;ragazzo(330,1410,1.0,MA[0],'#5a2b1c',t,0,su||t>T.k1&&t<FI.k1);ragazzo(560,1360,.86,MA[1],'#2a1840',t,1.4,su||t>T.k2&&t<FI.k2);ragazzo(742,1430,1.05,MA[2],'#c9772e',t,2.6,su);
+function scena(t){g.save();if(SP){g.translate(1080,0);g.scale(-1,1)}var sg_=1+.022*Math.sin(t*.62+1);g.translate(540+C.zx+13*Math.sin(t*.83),1300+7*Math.sin(t*1.07));g.scale(C.zo*sg_,C.zo*sg_);g.translate(-540,-1300);g.drawImage(FON,-60,-60);panni(t);if(SERA)lucine(t);var su=t>T.campo+.3&&t<T.f1+.2||t>T.fila+.3&&t<T.palla;ragazzo(330,1410,1.0,MA[0],'#5a2b1c',t,0,su||t>T.k1&&t<FI.k1);ragazzo(560,1360,.86,MA[1],'#2a1840',t,1.4,su||t>T.k2&&t<FI.k2);ragazzo(742,1430,1.05,MA[2],'#c9772e',t,2.6,su);
   // rondini
   g.beginPath();for(var i=0;i<5;i++){var x=(t*70+i*230)%1300-100,y=330+Math.sin(t*1.3+i*2)*60+i*22,f=Math.sin(t*14+i)*8;g.moveTo(x-22,y-f);g.quadraticCurveTo(x-6,y-4,x,y+4);g.quadraticCurveTo(x+6,y-4,x+22,y-f)}riga(IN,5);
   // la palla torna giu' nel cortile e rimbalza coi ragazzini
