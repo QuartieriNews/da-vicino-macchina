@@ -24,28 +24,31 @@
    "_nota": "",
    "ancora": "L'effimero",
    "luogo_detto": "alla Vaccheria",
-   "risposta": "Niente. È gratis.",
-   "prezzo": "Gratis",
-   "intermezzo": "quanto-costa"
+   "prezzo": "Gratis con prenotazione su Eventbrite: 99 posti, quasi finiti",
+   "solo_didascalia": true,
+   "_fonte2": "https://www.eventbrite.it/e/biglietti-leffimero-in-jazz-50-anni-di-estate-romana-2007209635051"
   },
   {
    "tipo": "mostra",
    "quando": "SAB 2 + DOM 3 GEN",
-   "quando_didascalia": "fino al 7 febbraio",
+   "quando_didascalia": "sabato 2 e domenica 3 gennaio, 10-17 (la mostra resta fino al 7 febbraio)",
    "titolo": "EUR, 90 ANNI",
    "luogo": "Palazzo Uffici dell'Eur",
-   "indirizzo": "via Ciro il Grande 16",
+   "indirizzo": "piazzale Konrad Adenauer 8",
    "frase": "foto e filmati del quartiere che nasce",
    "bollo": [
     "GRATIS"
    ],
-   "voce": "Sabato e domenica, al Palazzo Uffici: {Eur, 90 anni|Eùr, novant'anni}. Foto, disegni e filmati del quartiere mentre lo costruivano. Gratis pure questa.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/eur-%E2%80%93-una-storia-lunga-90-anni",
-   "_nota": "ORARI del 2 e 3 gennaio (la fonte non li dà)",
+   "voce": "Sabato e domenica, dalle {10|dieci} alle {17|cinque}, al Palazzo Uffici: {Eur, 90 anni|Eùr, novant'anni}. Foto, disegni e filmati del quartiere mentre lo costruivano.",
+   "_fonte": "https://www.eurspa.it/eventi/eur-una-storia-lunga-90-anni/",
+   "_nota": "",
    "ancora": "Eùr",
    "luogo_detto": "al Palazzo",
-   "prezzo": "Gratis",
-   "solo_didascalia": true
+   "prezzo": "Gratis, ultimo ingresso alle 16",
+   "ore": "10 – 17",
+   "_fonte2": "https://www.turismoroma.it/it/eventi/eur-%E2%80%93-una-storia-lunga-90-anni",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. È gratis."
   },
   {
    "tipo": "bambini",
@@ -57,14 +60,20 @@
    "indirizzo": "piazza Giovanni Agnelli 10",
    "frase": "il sistema solare per bambini",
    "voce": "Domenica, a {12:00|mezzogiorno}, al Planetario: Girotondo tra i pianeti. Un giro del sistema solare, per bambini e genitori.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/girotondo-tra-i-pianeti-6",
-   "_nota": "prezzo e posti (prevendita sul sito del Planetario)",
+   "_fonte": "https://www.planetarioroma.it/it/mostra-evento/girotondo-tra-i-pianeti-33",
+   "_nota": "",
    "ancora": "Girotondo",
    "luogo_detto": "al Planetario",
    "foto": "il-weekend-museo-civilta-romana-planetario.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.55
+   "foto_y": 0.55,
+   "_fonte2": "https://museiincomuneroma.vivaticket.it/it/event/girotondo-tra-i-pianeti-per-bambini/290055",
+   "bollo": [
+    "da 6,50 €"
+   ],
+   "prezzo": "Intero da 8,50 €, ridotto da 6,50 €"
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma"
+ "fonti": "Roma Capodarte, Eur Spa, Planetario di Roma, Turismo Roma",
+ "pronta": "2026-12-24 01:46"
 }
