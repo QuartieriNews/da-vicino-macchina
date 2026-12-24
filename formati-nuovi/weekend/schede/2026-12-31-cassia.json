@@ -15,7 +15,7 @@
    "titolo": "IL CAPODANNO È UN ACCOLLO",
    "luogo": "Ponte Milvio",
    "indirizzo": "",
-   "frase": "canzoni e poesia in romanesco",
+   "frase": "canzoni, poesia e romanesco",
    "bollo": [
     "GRATIS"
    ],
@@ -44,11 +44,11 @@
     "17 €"
    ],
    "voce": "Sabato, dalle {10|dieci} alle {15|tre}, a Isola Farnese: un trekking a Veio. Una cascata, un vecchio mulino e la città etrusca. Senza alzarsi all'alba.",
-   "_fonte": "https://www.facebook.com/events/1647344920010439/",
-   "_nota": "posti e prenotazione",
+   "_fonte": "https://trekkingroma.it/event/parco-di-veio-laltra-roma/",
+   "_nota": "",
    "ancora": "trekking",
    "luogo_detto": "a Isola Farnese",
-   "prezzo": "17 € con assicurazione",
+   "prezzo": "17 € con assicurazione, su prenotazione (trekkingroma.it)",
    "solo_didascalia": true
   },
   {
@@ -60,11 +60,16 @@
    "indirizzo": "viale Pietro de Coubertin 30",
    "frase": "sabato alle 20, domenica alle 18",
    "voce": "Sabato alle {20|otto} e domenica alle {18|sei}, all'Auditorium: Tombolà. Una tombola con i giocolieri e gli acrobati. Così l'ambo lo fate volando.",
-   "_fonte": "https://www.turismoroma.it/it/eventi/tombol%C3%A0-3",
-   "_nota": "prezzo (la rassegna Ops! va da 12 a 23 €) e replica di domenica 3 alle 18",
+   "_fonte": "https://www.auditorium.com/it/event/tombola-4/",
+   "_nota": "",
    "ancora": "Tombolà",
-   "luogo_detto": "all'Auditorium"
+   "luogo_detto": "all'Auditorium",
+   "prezzo": "Da 23 €, ridotto 15 €",
+   "bollo": [
+    "23 €"
+   ]
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori, Turismo Roma"
+ "fonti": "Roma Capodarte, Roma Capitale, Auditorium Parco della Musica, Trekking Roma",
+ "pronta": "2026-12-24 08:00"
 }
