@@ -12,7 +12,7 @@
    "quando": "VEN 1 GEN",
    "quando_didascalia": "venerdì 1 gennaio, 16:30 e 18:30",
    "ore": "16:30 e 18:30",
-   "titolo": "VIVALDI ALL'ARA PACIS",
+   "titolo": "VIVALDI ALL'ARA PACIS",
    "luogo": "Museo dell'Ara Pacis",
    "indirizzo": "lungotevere in Augusta",
    "frase": "violino e chitarra, dentro al museo",
@@ -26,12 +26,13 @@
    "luogo_detto": "all'Ara Pacis",
    "risposta": "Niente. Finché c'è posto, è gratis.",
    "prezzo": "Gratis fino a esaurimento posti",
-   "intermezzo": "quanto-costa"
+   "intermezzo": "quanto-costa",
+   "_controllo": "24/12: orari confermati da RomaToday e dal comunicato di Roma Capodarte"
   },
   {
    "tipo": "mercatino",
    "quando": "SAB 2 + DOM 3 GEN",
-   "quando_didascalia": "fino al 6 gennaio",
+   "quando_didascalia": "fino al 6 gennaio, di massima 9-19:30",
    "titolo": "MERCATINO DI PIAZZA MAZZINI",
    "luogo": "piazza Mazzini",
    "indirizzo": "",
@@ -42,16 +43,17 @@
    ],
    "voce": "Sabato e domenica, il mercatino di piazza Mazzini: casette di legno e cose fatte a mano. Per chi ha ancora una Befana da sistemare.",
    "_fonte": "https://www.romatoday.it/eventi/mercatino-natale-piazza-mazzini-29-novembre-6-gennaio-2026.html",
-   "_nota": "orario di apertura (la fonte non lo dà)",
+   "_nota": "",
    "ancora": "mercatino",
    "luogo_detto": "piazza Mazzini",
    "prezzo": "Ingresso libero",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "_controllo": "24/12: orario da romeing.it (9-19:30); il bando del Municipio I dà un orario più largo (8-21)"
   },
   {
    "tipo": "mostra",
    "quando": "DOM 3 GEN",
-   "quando_didascalia": "domenica 3 gennaio",
+   "quando_didascalia": "domenica 3 gennaio, 9-19:30 (ultimo ingresso 18:30), senza prenotazione",
    "titolo": "CASTEL SANT'ANGELO",
    "luogo": "Castel Sant'Angelo",
    "indirizzo": "lungotevere Castello 50",
@@ -61,15 +63,18 @@
     "GRATIS"
    ],
    "voce": "Domenica, Castel Sant'Angelo. È la prima del mese, e non si paga. Arrivate presto: la fila ci sarà.",
-   "_fonte": "https://blog.artsupp.com/musei-roma-gratis/",
-   "_nota": "orario di domenica 3 e prenotazione sul sito del museo",
+   "_fonte": "https://cultura.gov.it/luogo/castel-santangelo",
+   "_nota": "",
    "ancora": "Castel",
    "luogo_detto": "Sant'Angelo",
    "prezzo": "Gratis, prima domenica del mese",
    "foto": "chi-era-prati-castel-sant-angelo-at-dusk-rome-italy.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.35
+   "foto_y": 0.35,
+   "ore": "9 – 19:30",
+   "_controllo": "24/12: orari e domenica gratuita da cultura.gov.it e 060608; biglietto gratuito in cassa, niente prenotazione"
   }
  ],
- "fonti": "Roma Capodarte, Roma Capitale, RomaToday, blog.artsupp.com"
+ "fonti": "Roma Capodarte, Roma Capitale, Ministero della Cultura, RomaToday, Romeing",
+ "pronta": "2026-12-24 08:03"
 }
