@@ -52,7 +52,7 @@
   {
    "tipo": "sport",
    "quando": "DOM 10 GEN",
-   "quando_didascalia": "domenica 10 gennaio, 9:30",
+   "quando_didascalia": "domenica 10 gennaio, ritrovo alle 9:30, partenza alle 10",
    "ore": "9:30",
    "titolo": "SI CAMMINA IN CUFFIA",
    "luogo": "Villa Pamphilj",
@@ -63,15 +63,16 @@
     "+ IVA"
    ],
    "voce": "Domenica, alle {9:30|nove e mezza}, a Villa Pamphilj: si cammina in cuffia, a tempo di musica. Da fuori sembrate matti, da dentro no.",
-   "_fonte": "https://www.facebook.com/events/1158230569876997/",
-   "_nota": "iscrizione obbligatoria su walkzone.online, posti limitati",
+   "_fonte": "https://www.walkzone.online/event-details/walkzone-roma-101",
+   "_nota": "",
    "ancora": "si cammina",
    "luogo_detto": "a Villa Pamphilj",
-   "prezzo": "10 € + iva, con iscrizione",
+   "prezzo": "10 € + iva e commissione (12,51 € in tutto), iscrizione su walkzone.online",
    "foto": "dipinto-qui-monteverde-casino-del-bel-respiro.jpg",
    "foto_x": 0.3,
    "foto_y": 0.25
   }
  ],
- "fonti": "teatroverde.it, Turismo Roma, pagine degli organizzatori"
+ "fonti": "teatroverde.it, Turismo Roma, walkzone.online",
+ "pronta": "2026-12-24 08:01"
 }
