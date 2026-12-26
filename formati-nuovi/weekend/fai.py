@@ -159,6 +159,7 @@ def monta(S):
         Image.fromarray(np.clip(np.random.default_rng(3).normal(200,34,(960,540)),0,255).astype("uint8")).resize((1080,1920)).convert("RGB").save(f"{D}/assets/grana.png")
     h=open(f"{Q}/modello/index.html",encoding="utf8").read()
     for k,v in dict(DUR=DUR,QUARTIERE=q[0],HANDLE=piano["handle"],TITOLO=f"Il weekend · {q[2]}").items(): h=h.replace("%"+k+"%",str(v))
+    if S["quartiere"]=="cassia": h=h.replace("le storie del quartiere, ogni giorno","le storie dei quartieri, ogni giorno")   # Cassia non e' un quartiere (Riccardo, 26/12)
     open(f"{D}/index.html","w",encoding="utf8").write(h)
     subprocess.run([sys.executable,f"{L}/tools/mix.py",D],check=True); subprocess.run(["node",f"{Q}/modello/sim.cjs",D],check=True)
     print(f"{n}: {DUR} s; saluto {sal[0][1]:.1f}; "+"; ".join(f"evento {i+1} {e['t']['da']:.1f}-{e['t']['a']:.1f}" for i,e in enumerate(EV))+f"; finale {tDec:.1f}; copertina consigliata {EV[0]['t']['a']-.6:.1f}")

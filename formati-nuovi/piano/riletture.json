@@ -1,0 +1,449 @@
+{
+ "cassia-vibio-mariano": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Via Vibio Mariano",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, via Vibio Mariano."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-la-conquista-di-roma": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · La conquista di Roma",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia: Ponte Milvio, 1885."
+  },
+  "togli": [
+   1
+  ],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-villa-di-livia": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Villa di Livia",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, a Prima Porta, c'è la via di una villa nata da una gallina bianca caduta dal cielo."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-quella-notte-a-saxa-rubra": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Quella notte a Saxa Rubra",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia: Saxa Rubra."
+  },
+  "togli": [
+   1
+  ],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-via-veientana": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Via Veientana",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, a Grottarossa, c'è la strada di una città etrusca, presa passando sottoterra."
+  },
+  "togli": [
+   1
+  ],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-alberto-burri": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Alberto Burri",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, il più grande artista di via di Grottarossa prima era un medico."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-ponte-milvio": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Piazzale di Ponte Milvio",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, a Ponte Milvio, c'è il ponte dove Cicerone trovò le prove di una congiura."
+  },
+  "togli": [
+   1
+  ],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-il-fu-mattia-pascal": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Il fu Mattia Pascal",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia: via Flaminia, vicino a Ponte Milvio."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-una-e-falsa-3": {
+  "voce": "Vindemiatrix",
+  "stile": "falsa",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Una è falsa 3",
+  "righe": {
+   "0": "Tre cose sui quartieri lungo la Cassia:"
+  },
+  "togli": [],
+  "scena": [
+   [
+    "'QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ]
+  ]
+ },
+ "cassia-gian-burrasca": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Gian Burrasca",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia: Ponte Molle, 29 dicembre."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-quizzone-1": {
+  "voce": "Umbriel",
+  "stile": "quizzone",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Il Quizzone 1",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, 1990."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "'DEL QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ],
+   [
+    "'QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ]
+  ]
+ },
+ "cassia-via-fausta": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Via Fausta",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, a Labaro, c'è la via di un'imperatrice."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-quizzone-2": {
+  "voce": "Umbriel",
+  "stile": "quizzone",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Il Quizzone 2",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, 1863."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "'DEL QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ],
+   [
+    "'QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ]
+  ]
+ },
+ "cassia-via-flaminia": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Via Flaminia",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, a Ponte Milvio, passa la strada di un console morto nella nebbia, contro Annibale:",
+   "4": "Gaio Flaminio, un politico romano del terzo secolo avanti Cristo, l'uomo del popolo contro il Senato.",
+   "5": "Nel 220 avanti Cristo, da censore, avvia la strada che porta il suo nome:",
+   "7": "Nel 217 avanti Cristo"
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-quizzone-3": {
+  "voce": "Umbriel",
+  "stile": "quizzone",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Il Quizzone 3",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, 396 avanti Cristo."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "'DEL QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ],
+   [
+    "'QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ]
+  ]
+ },
+ "cassia-il-compagno": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Il compagno",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, prima della guerra."
+  },
+  "togli": [
+   1
+  ],
+  "scena": [
+   [
+    "C.strip('Quartiere Cassia',540,392,80,",
+    "C.strip('Nei quartieri lungo la Cassia',540,392,62,"
+   ]
+  ]
+ },
+ "cassia-quizzone-4": {
+  "voce": "Umbriel",
+  "stile": "quizzone",
+  "quartiere": "CASSIA",
+  "handle": "cassiadavicino",
+  "titolo": "Cassia · Il Quizzone 4",
+  "righe": {
+   "0": "Nei quartieri lungo la Cassia, 1537."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "'DEL QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ],
+   [
+    "'QUARTIERE CASSIA'",
+    "'LUNGO LA CASSIA'"
+   ]
+  ]
+ },
+ "aurelio-02-roma-zola": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Roma, di Zola",
+  "righe": {
+   "0": "Nel quartiere Aurelio, Valle Aurelia, 1894."
+  },
+  "togli": [
+   1
+  ],
+  "scena": []
+ },
+ "aurelio-05-pio-xi": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Piazza Pio XI",
+  "righe": {
+   "0": "Nel quartiere Aurelio c'è la piazza di un papa che da giovane scalò il Monte Rosa dalla parete est, alta 2400 metri:",
+   "10": "Dice che l'alpinismo non è roba da scavezzacolli, ma questione di prudenza e di coraggio."
+  },
+  "togli": [
+   1
+  ],
+  "scena": []
+ },
+ "aurelio-04-filobus-75": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Il filobus numero 75",
+  "righe": {
+   "0": "Nel quartiere Aurelio: Aurelia Antica."
+  },
+  "togli": [
+   1
+  ],
+  "scena": []
+ },
+ "aurelio-08-stablum": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Emanuele Stablum",
+  "righe": {
+   "0": "Nel quartiere Aurelio, 16 ottobre 1943."
+  },
+  "togli": [
+   1
+  ],
+  "scena": []
+ },
+ "aurelio-03-il-compagno": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Il compagno",
+  "righe": {
+   "0": "Nel quartiere Aurelio, sull'Aurelia, prima della guerra, c'è un'officina dove riparano i copertoni, a buon prezzo."
+  },
+  "togli": [
+   1
+  ],
+  "scena": []
+ },
+ "aurelio-06-porta-cavalleggeri": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Porta Cavalleggeri",
+  "righe": {
+   "0": "Nel quartiere Aurelio c'è la via di una porta, e di un assalto nella nebbia."
+  },
+  "togli": [
+   1
+  ],
+  "scena": []
+ },
+ "aurelio-07-vero-o-falso": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Lo stradone, vero o falso",
+  "righe": {
+   "0": "Nel quartiere Aurelio, Valle Aurelia, lo Stradone."
+  },
+  "togli": [
+   1
+  ],
+  "scena": []
+ },
+ "aurelio-09-quizzone-1": {
+  "voce": "Umbriel",
+  "stile": "quizzone",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Il Quizzone 1",
+  "righe": {},
+  "togli": [],
+  "scena": []
+ },
+ "aurelio-10-quizzone-3": {
+  "voce": "Umbriel",
+  "stile": "quizzone",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Il Quizzone 3",
+  "righe": {},
+  "togli": [],
+  "scena": []
+ },
+ "aurelio-11-una-e-falsa-3": {
+  "voce": "Vindemiatrix",
+  "stile": "falsa",
+  "quartiere": "AURELIO",
+  "handle": "aureliodavicino",
+  "titolo": "Aurelio · Una è falsa 3",
+  "righe": {},
+  "togli": [],
+  "scena": []
+ }
+}

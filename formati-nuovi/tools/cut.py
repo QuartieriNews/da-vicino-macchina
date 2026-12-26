@@ -17,7 +17,7 @@ R=sorted({w["r"] for w in W}); L=[[w for w in W if w["r"]==r] for r in R]
 bound=[0.0]
 for a,b in zip(L,L[1:]):
     t0,t1=a[-1]["e"]-0.25,b[0]["s"]+0.25
-    c=[s for s in sil if s[1]>t0 and s[0]<t1]
+    c=[s for s in sil if s[1]>t0 and s[0]<t1 and s[0]>bound[-1]+.05]   # mai la stessa pausa per due righe (righe di una parola sola: «Uno.»)
     s=max(c,key=lambda s:min(s[1],t1+.6)-max(s[0],t0-.6)) if c else (a[-1]["e"],b[0]["s"])
     bound.append((s[0]+s[1])/2)
 bound.append(len(x)/sr)

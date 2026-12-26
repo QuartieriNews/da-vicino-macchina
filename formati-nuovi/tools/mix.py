@@ -109,7 +109,7 @@ os.makedirs(f"{D}/assets",exist_ok=True); sf.write(f"{D}/assets/pre.wav",y,SR)
 i,p=lufs(f"{D}/assets/pre.wav"); T=S.get("target",-14.5)
 subprocess.run(["ffmpeg","-v","error","-y","-i",f"{D}/assets/pre.wav","-af",f"volume={T-i}dB,alimiter=limit={S.get("limite",0.83)}:level=false:attack=3:release=60","-ar","48000",f"{D}/assets/mix.wav"],check=True); os.remove(f"{D}/assets/pre.wav")
 print("mix",lufs(f"{D}/assets/mix.wav"),"durata",S["dur"])
-par.sort(key=lambda w:w[1]); open(f"{D}/assets/parole.js","w").write("window.PAROLE="+json.dumps(par,ensure_ascii=False)+";")
+par.sort(key=lambda w:w[1]); open(f"{D}/assets/parole.js","w").write("window.PAROLE="+json.dumps(par,ensure_ascii=False)+";" if "apre" not in S else "window.PAROLE="+json.dumps(S["apre"]["vecchie"],ensure_ascii=False)+";window.APRE="+json.dumps({"dur":S["dur"],"tabella":S["apre"]["tabella"],"nuove":par},ensure_ascii=False)+";")
 for k,v in enumerate(S["voce"]): 
     ws=[w for w in par if w[3]==v["n"]]
 print(" ".join(f"{w[0]}@{w[1]:.2f}" for w in par)) if "-v" in sys.argv else None

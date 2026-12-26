@@ -1,0 +1,357 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calendario da vicino</title>
+<meta name="claude:search" content="Tabellone delle uscite delle pagine social «da vicino»: una riga per giorno e una colonna per pagina, con lo stato di ogni post (programmato, nel pacco, da approvare, vuoto). Toccando una casella si apre la scheda del post, con il video in bassa qualità e il testo. Si consulta dal telefono, con filtri per pagina e per stato. Simile a un palinsesto di redazione.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: redazione, pratico, da consultare al volo dal telefono
+   IDEA: il tabellone del palinsesto appeso in redazione, una riga per giorno, una colonna per pagina
+   PICTURE: la griglia stessa, con il colore di ogni stato e la testata colorata di ogni pagina
+   COLOUR and TYPE: pietra, nero, mattone per ciò che chiede un'azione; Schibsted Grotesk
+   LAYOUT: testata con i conti, filtri, tabellone; sotto i 760px un giorno per scheda */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#efebe5);--soft:light-dark(#6b655d,#a69f95);--line:light-dark(#d3cec6,#38332e);--brick:#c8371e;
+--prog:light-dark(#1f7a4d,#5fc08f);--progb:light-dark(#e2f1e8,#183427);--usc:light-dark(#8a857d,#8a857d);--uscb:light-dark(#eeece8,#26231f);--pac:light-dark(#2a5fb0,#7ea7ec);--pacb:light-dark(#e3ebf8,#1a2740);--app:light-dark(#9a6a0a,#e0b048);--appb:light-dark(#f6ecd4,#33280f);--mod:light-dark(#c8371e,#f07a63);--modb:light-dark(#f9e2dc,#3a1d17);--dap:light-dark(#b85a12,#f0a060);--dapb:light-dark(#fbebdc,#36230f);--err:light-dark(#8b1e1e,#ff8a8a);--errb:light-dark(#f6d9d9,#3d1515);--prev:light-dark(#5e6b78,#a9b6c4);--prevb:light-dark(#f3f4f5,#1f2328)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{padding:clamp(22px,3.5vw,44px) max(4vw,16px) 18px;max-width:1320px;margin:0 auto}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.05;margin:0 0 6px;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px}
+.conti{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.conto{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px 11px;text-align:left;cursor:pointer;min-height:44px;border-left:6px solid var(--c)}
+.conto b{display:block;font-size:28px;line-height:1.1;font-weight:800}
+.conto span{font-size:13px;color:var(--soft)}
+.conto[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px}
+.conto:focus-visible,.chip:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
+</style>
+<header class="top">
+  <h1>Calendario da vicino</h1>
+  <p class="sub" id="sub">Carico il calendario…</p>
+  <div class="conti" id="conti"></div>
+</header>
+
+<style>
+.filtri{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px) 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:9px 14px;min-height:44px;cursor:pointer;font-size:15px;display:inline-flex;gap:8px;align-items:center}
+.chip i{width:12px;height:12px;border-radius:3px;background:var(--c);display:inline-block}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.passato{margin-left:auto}
+</style>
+<nav class="filtri" id="filtri" aria-label="Filtri"></nav>
+
+<style>
+.tab{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px) 40px}
+.sett{margin:18px 0 6px;font-weight:700;font-size:15px;color:var(--soft)}
+.griglia{display:grid;grid-template-columns:118px repeat(var(--n),minmax(0,1fr));gap:4px}
+.testa{position:sticky;top:0;z-index:2;background:var(--bg);padding:6px 0 4px}
+.testa .pg{background:var(--pc);color:#fbf6ec;border-radius:8px 8px 0 0;padding:8px 10px;font-weight:700;font-size:15px}
+.testa .pg small{display:block;font-weight:500;opacity:.8;font-size:13px}
+.giorno{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-weight:700;line-height:1.2}
+.giorno small{display:block;font-weight:500;color:var(--soft);font-size:13px}
+.giorno.oggi{border:2px solid var(--brick)}
+.cella{background:var(--b);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:8px;padding:7px 9px 8px;font-size:14px;line-height:1.3;cursor:pointer;text-align:left;min-height:64px;display:flex;flex-direction:column;gap:2px}
+.cella:focus-visible{outline:2px solid var(--brick);outline-offset:1px}
+.cella .st{font-size:12px;font-weight:700;color:var(--c)}
+.cella .ru{font-weight:700}
+.cella .ti{color:var(--soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cella .me{font-size:12px;color:var(--soft);white-space:nowrap}
+.cella.vuoto{background:repeating-linear-gradient(135deg,transparent 0 7px,light-dark(#00000009,#ffffff0d) 7px 14px),var(--panel);border-left-color:var(--line)}
+.cella.vuoto .st{color:var(--soft)}
+.cella.previsto{border-style:dashed;border-left-style:solid}
+.cella.previsto .ru{font-weight:600}
+.cella.spenta{opacity:.28}
+.passati .riga-passata{opacity:.62}
+.nota{margin-top:3px;font-size:13px;color:var(--ink);background:light-dark(#ffffffa0,#00000030);border-radius:6px;padding:5px 7px}
+.alt{font-size:12px;font-weight:700;color:var(--pac)}
+.avv{font-size:12px;font-weight:700;color:var(--ink);background:light-dark(#fff3c4,#3a3112);border-radius:5px;padding:3px 6px;margin-top:2px}
+.sec{font-size:12px;font-weight:700;color:var(--ink);background:var(--b);border-left:4px solid var(--c);border-radius:4px;padding:3px 6px;margin-top:3px}
+@media(max-width:760px){
+ .griglia{grid-template-columns:1fr}
+ .testa{display:none}
+ .giorno{margin-top:10px;border-radius:8px 8px 0 0}
+ .cella{min-height:0;display:grid;grid-template-columns:96px 1fr;column-gap:10px}
+ .cella .qp{grid-row:span 4;font-weight:700;color:var(--ink);font-size:14px}
+}
+@media(min-width:761px){.cella .qp{display:none}}
+.vuota{padding:30px;text-align:center;color:var(--soft)}
+</style>
+<main class="tab" id="tab"><p class="vuota">Carico il calendario…</p></main>
+
+<style>
+.scheda{border:0;padding:0;margin:auto;width:min(980px,calc(100vw - 32px));max-height:calc(100dvh - 32px);border-radius:14px;background:var(--panel);color:var(--ink);overflow:hidden;box-shadow:0 24px 80px #0007}
+.scheda[open]{display:flex;flex-direction:column}
+.scheda::backdrop{background:#0009}
+.scheda .capo{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 18px;background:var(--pc);color:#fbf6ec}
+.scheda .capo h2{flex:1;margin:0;font-size:18px;line-height:1.2;font-weight:800}
+.scheda .capo h2 small{display:block;font-weight:500;font-size:14px;opacity:.88}
+.scheda .capo button{border:1px solid #ffffff66;background:#00000026;color:inherit;border-radius:999px;min-width:44px;min-height:44px;padding:0 14px;font-size:15px;font-weight:700;cursor:pointer}
+.scheda button:focus-visible,.scheda a:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
+.scheda .capo button:disabled{opacity:.35;cursor:default}
+.scheda .corpo{overflow-y:auto;flex:1;padding:16px 18px 20px;overscroll-behavior:contain}
+.post{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}
+.post+.post{margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+.post video,.post .senza{width:100%;aspect-ratio:9/16;max-height:calc(100dvh - 150px);background:#111;border-radius:10px;display:block}
+.post .senza{display:grid;place-items:center;padding:24px;text-align:center;color:var(--soft);background:var(--bg);aspect-ratio:auto;min-height:180px;font-size:15px}
+.post h3{margin:6px 0 2px;font-size:22px;line-height:1.15;font-weight:800}
+.post .eti{display:inline-block;font-size:13px;font-weight:700;color:var(--c);background:var(--b);border-left:5px solid var(--c);border-radius:6px;padding:4px 9px}
+.post .quando{color:var(--soft);font-size:15px;margin:0 0 12px}
+.post .dida{white-space:pre-line;font-size:15px;line-height:1.5;overflow-wrap:anywhere;margin:0 0 14px}
+.post .extra{color:var(--soft);font-size:14px;margin:0 0 8px;overflow-wrap:anywhere}
+.post a{color:var(--pac);font-size:14px;display:inline-block;padding:10px 0}
+@media(max-width:760px){
+ .scheda{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;margin:0}
+ .scheda .corpo{padding:12px 14px 28px}
+ .scheda .capo{padding:8px 10px 8px 14px;gap:6px}
+ .scheda .capo h2{font-size:16px}.scheda .capo h2 small{font-size:13px}
+ .post{grid-template-columns:1fr;gap:12px}
+ .post video{width:auto;height:min(64dvh,calc((100vw - 28px)*16/9));max-width:100%;max-height:none;margin:0 auto}
+}
+</style>
+<dialog class="scheda" id="scheda" aria-labelledby="schedaTitolo">
+  <div class="capo"><h2 id="schedaTitolo"></h2>
+    <button id="prima" aria-label="Post precedente">‹</button><button id="dopo" aria-label="Post successivo">›</button><button id="chiudi">Chiudi</button></div>
+  <div class="corpo" id="schedaCorpo"></div>
+</dialog>
+
+<style>
+.piede{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px) 48px;color:var(--soft);font-size:14px}
+.piede h2{font-size:17px;color:var(--ink);margin:0 0 6px}
+.piede dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0 0 14px}
+.piede dt{font-weight:700;color:var(--ink);display:flex;gap:8px;align-items:center}
+.piede dt i{width:12px;height:12px;border-radius:3px;background:var(--c)}
+</style>
+<footer class="piede">
+  <h2>Che cosa vuol dire ogni colore</h2>
+  <dl id="legenda"></dl>
+  <p id="fonti"></p>
+</footer>
+
+<script>
+{
+const STATI = {
+  programmato:{t:"Programmato",d:"Già in Business Suite: esce da solo.",c:"--prog",b:"--progb"},
+  pronto:{t:"Nel pacco",d:"Approvato e pronto: il turno lo programma nelle 72 ore prima dell'uscita.",c:"--pac",b:"--pacb"},
+  approvato:{t:"Approvato, non nel pacco",d:"L'hai approvato, ma la chat della macchina non l'ha ancora messo nel pacco.",c:"--app",b:"--appb"},
+  da_modificare:{t:"Da modificare",d:"Hai chiesto una modifica: torna in coda quando è rifatto.",c:"--mod",b:"--modb"},
+  da_approvare:{t:"Da approvare",d:"Nel Piano, aspetta la tua decisione nella coda.",c:"--dap",b:"--dapb"},
+  bocciato:{t:"Bocciato",d:"Va sostituito con altro.",c:"--err",b:"--errb"},
+  errore:{t:"Errore",d:"Il turno ha provato a programmarlo e non ci è riuscito.",c:"--err",b:"--errb"},
+  uscito:{t:"Uscito",d:"Giorno passato.",c:"--usc",b:"--uscb"},
+  previsto:{t:"Da produrre",d:"Previsto dalla settimana tipo: il contenuto non è ancora fatto né in coda.",c:"--prev",b:"--prevb"},
+  vuoto:{t:"Vuoto",d:"Niente previsto per quel giorno.",c:"--line",b:"--panel"}
+};
+const ORDINE = ["programmato","pronto","approvato","da_modificare","da_approvare","bocciato","errore","previsto","vuoto"];
+const GG = ["dom","lun","mar","mer","gio","ven","sab"], MESI = ["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
+const $ = s => document.querySelector(s);
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const giornoDi = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const oggiLocale = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); };
+const salva = (k,v) => { try { localStorage.setItem("cal-"+k, JSON.stringify(v)); } catch(e) {} };
+const leggi = (k,d) => { try { const v = localStorage.getItem("cal-"+k); return v == null ? d : JSON.parse(v); } catch(e) { return d; } };
+let video = {}, sequenza = [], dati = null, filtroPagina = leggi("pagina", "tutte"), filtroStato = null, mostraPassati = leggi("passati", false), aperta = null;
+
+function colori(node, st){ const s = STATI[st] || STATI.vuoto; node.style.setProperty("--c", `var(${s.c})`); node.style.setProperty("--b", `var(${s.b})`); }
+
+function conti(){
+  const box = $("#conti"); box.textContent = "";
+  const c = dati.conta_da_oggi || {};
+  for (const st of ORDINE){
+    if (!c[st] && st !== "vuoto") continue;
+    const b = el("button","conto"); colori(b, st); b.setAttribute("aria-pressed", String(filtroStato === st));
+    b.append(el("b", null, String(c[st] || 0)), el("span", null, STATI[st].t + (st === "vuoto" && dati.fine ? " (fino al " + Number(dati.fine.slice(8)) + "/" + Number(dati.fine.slice(5, 7)) + ")" : "")));
+    b.onclick = () => { filtroStato = filtroStato === st ? null : st; disegna(); };
+    box.append(b);
+  }
+}
+
+function filtri(){
+  const nav = $("#filtri"); nav.textContent = "";
+  const tutte = el("button","chip","Tutte le pagine"); tutte.setAttribute("aria-pressed", String(filtroPagina === "tutte"));
+  tutte.onclick = () => { filtroPagina = "tutte"; salva("pagina", filtroPagina); disegna(); }; nav.append(tutte);
+  for (const p of dati.pagine){
+    const b = el("button","chip"); const i = el("i"); i.style.setProperty("--c", p.colore); b.append(i, document.createTextNode(p.nome));
+    b.setAttribute("aria-pressed", String(filtroPagina === p.id));
+    b.onclick = () => { filtroPagina = p.id; salva("pagina", filtroPagina); disegna(); }; nav.append(b);
+  }
+  const pas = el("button","chip passato", mostraPassati ? "Nascondi i giorni passati" : "Mostra i giorni passati");
+  pas.setAttribute("aria-pressed", String(mostraPassati));
+  pas.onclick = () => { mostraPassati = !mostraPassati; salva("passati", mostraPassati); disegna(); }; nav.append(pas);
+}
+
+function cella(g, p, c, passato){
+  const st = passato && c.stato === "programmato" ? "uscito" : c.stato;
+  const b = el("button","cella" + (st === "vuoto" || st === "previsto" ? " " + st : "")); colori(b, st);
+  b.setAttribute("aria-haspopup", "dialog");
+  if (c.id || c.seconda) sequenza.push({g, p, c, passato, spenta: !!filtroStato && filtroStato !== c.stato && !(c.seconda && c.seconda.stato === filtroStato)});
+  b.append(el("span","qp", p.nome), el("span","st", STATI[st] ? STATI[st].t : st));
+  if (c.rubrica) b.append(el("span","ru", c.rubrica));
+  if (c.titolo) b.append(el("span","ti", c.titolo));
+  const meta = [c.ora, c.formato].filter(Boolean).join(" · ");
+  if (meta) b.append(el("span","me", meta));
+  if (c.alternativa) b.append(el("span","alt", "C'è un'alternativa: " + c.alternativa));
+  if (c.avviso) b.append(el("span","avv", c.avviso));
+  const s2 = c.seconda;
+  if (s2){
+    const st2 = passato && s2.stato === "programmato" ? "uscito" : s2.stato;
+    const x = el("span","sec"); colori(x, st2);
+    x.textContent = "+ " + [s2.ora, s2.rubrica, STATI[st2] ? STATI[st2].t : st2].filter(Boolean).join(" · ") + (s2.titolo ? ": " + s2.titolo : "");
+    b.append(x);
+  }
+  if (filtroStato && filtroStato !== c.stato && !(s2 && s2.stato === filtroStato)) b.classList.add("spenta");
+  b.onclick = () => apri({g, p, c, passato});
+  return b;
+}
+
+const GGL = ["domenica","lunedì","martedì","mercoledì","giovedì","venerdì","sabato"], MESIL = ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+
+function post(x, passato, data, pagina){
+  const st = passato && x.stato === "programmato" ? "uscito" : x.stato, S = STATI[st] || STATI.vuoto;
+  const v = x.id ? ((video[pagina] || {})[data + "|" + x.id] || {}) : {};
+  const box = el("article","post"), testi = el("div"); colori(box, st);
+  if (typeof v.v === "string" && /^(\/_blob\/|v\/)[\w.-]+$/.test(v.v)){
+    const f = el("video"); f.controls = true; f.playsInline = true; f.preload = "metadata"; f.src = v.v;
+    f.onerror = () => { const n = el("div","senza","Il video non si carica. Riprova tra poco."); f.replaceWith(n); };
+    box.append(f);
+  } else box.append(el("div","senza", st === "previsto" || st === "vuoto" ? "Il video non c'è ancora: è da produrre." : x.formato === "carosello" ? "È un carosello di immagini: qui non c'è un video." : v.f ? "L'anteprima di questo video non è ancora pronta." : "Il video non è ancora nel pacco."));
+  testi.append(el("span","eti", S.t), el("h3", null, x.rubrica || "Niente previsto"));
+  testi.append(el("p","quando", [x.ora ? "ore " + x.ora : "", x.formato].filter(Boolean).join(" · ")));
+  if (v.t || x.titolo) testi.append(el("p","dida", v.t || x.titolo));
+  if (x.avviso) testi.append(el("p","avv", x.avviso));
+  if (x.nota) testi.append(el("p","extra","Nota: " + x.nota));
+  testi.append(el("p","extra", S.d));
+  if (x.id) testi.append(el("p","extra","Codice: " + x.id));
+  if (v.f && x.formato !== "carosello"){ const a = el("a", null, "Scarica il video originale"); a.href = "https://github.com/QuartieriNews/da-vicino-macchina/raw/uscite/" + v.f.split("/").map(encodeURIComponent).join("/"); a.target = "_blank"; a.rel = "noopener"; testi.append(a); }
+  box.append(testi); return box;
+}
+
+function apri(q){
+  aperta = q; const d = giornoDi(q.g.data), box = $("#scheda"), corpo = $("#schedaCorpo"); ferma();
+  box.style.setProperty("--pc", q.p.colore);
+  const h = $("#schedaTitolo"); h.textContent = q.p.nome; h.append(el("small", null, `${GGL[d.getDay()]} ${d.getDate()} ${MESIL[d.getMonth()]}`));
+  corpo.textContent = ""; corpo.append(post(q.c, q.passato, q.g.data, q.p.id)); if (q.c.seconda) corpo.append(post(q.c.seconda, q.passato, q.g.data, q.p.id));
+  corpo.scrollTop = 0;
+  const i = posto(); $("#prima").disabled = !vicino(i, -1); $("#dopo").disabled = !vicino(i, 1);
+  if (!box.open) box.showModal();
+  const f = corpo.querySelector("video"); if (f) f.play().catch(() => {});
+}
+const posto = () => sequenza.findIndex(z => z.g.data === aperta.g.data && z.p.id === aperta.p.id);
+function vicino(i, passo){ if (i < 0) return null; for (let k = i + passo; k >= 0 && k < sequenza.length; k += passo) if (!sequenza[k].spenta) return sequenza[k]; return null; }
+function vai(passo){ const z = vicino(posto(), passo); if (z) apri(z); }
+function ferma(){ for (const f of document.querySelectorAll("#scheda video")) { f.pause(); f.removeAttribute("src"); f.load(); } }
+$("#prima").onclick = () => vai(-1); $("#dopo").onclick = () => vai(1); $("#chiudi").onclick = () => $("#scheda").close();
+$("#scheda").addEventListener("close", () => { ferma(); $("#schedaCorpo").textContent = ""; });
+$("#scheda").addEventListener("click", e => { if (e.target === $("#scheda")) $("#scheda").close(); });
+$("#scheda").addEventListener("keydown", e => { if (e.target.tagName === "VIDEO") return; if (e.key === "ArrowLeft") vai(-1); if (e.key === "ArrowRight") vai(1); });
+
+function disegna(){
+  conti(); filtri();
+  const tab = $("#tab"); tab.textContent = ""; sequenza = [];
+  const pagine = dati.pagine.filter(p => filtroPagina === "tutte" || p.id === filtroPagina);
+  const oggi = oggiLocale();
+  let settimana = null, griglia = null;
+  for (const g of dati.giorni){
+    const d = giornoDi(g.data), passato = d < oggi;
+    if (passato && !mostraPassati) continue;
+    if (filtroStato && !pagine.some(p => { const c = g.celle[p.id] || {}; return c.stato === filtroStato || (c.seconda && c.seconda.stato === filtroStato); })) continue;
+    const lun = new Date(d); lun.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+    const k = lun.toDateString();
+    if (k !== settimana){
+      settimana = k;
+      const dom = new Date(lun); dom.setDate(lun.getDate() + 6);
+      tab.append(el("h2","sett", `Settimana dal ${lun.getDate()} ${MESI[lun.getMonth()]} al ${dom.getDate()} ${MESI[dom.getMonth()]}`));
+      griglia = el("div","griglia"); griglia.style.setProperty("--n", pagine.length);
+      const t0 = el("div","testa"); griglia.append(t0);
+      for (const p of pagine){ const t = el("div","testa"), h = el("div","pg", p.nome); h.style.setProperty("--pc", p.colore); h.append(el("small", null, "ore " + p.ora)); t.append(h); griglia.append(t); }
+      tab.append(griglia);
+    }
+    const gi = el("div","giorno" + (d.getTime() === oggi.getTime() ? " oggi" : ""), `${GG[d.getDay()]} ${d.getDate()}`);
+    gi.append(el("small", null, d.getTime() === oggi.getTime() ? "oggi" : MESI[d.getMonth()]));
+    if (passato) gi.classList.add("riga-passata");
+    griglia.append(gi);
+    for (const p of pagine){ const c = cella(g, p, g.celle[p.id] || {stato:"vuoto"}, passato); if (passato) c.classList.add("riga-passata"); griglia.append(c); }
+  }
+  if (!tab.childElementCount) tab.append(el("p","vuota","Nessun giorno con questo filtro."));
+  tab.classList.toggle("passati", mostraPassati);
+}
+
+function legenda(){
+  const dl = $("#legenda");
+  for (const st of [...ORDINE, "uscito"]){ const dt = el("dt"), i = el("i"); colori(i, st); dt.append(i, document.createTextNode(STATI[st].t)); dl.append(dt, el("dd", null, STATI[st].d)); }
+}
+
+function mostra(fonte){
+  const [d, h] = (dati.aggiornato || "").split("T");
+  const dd = d ? giornoDi(d) : null;
+  let testo = `${dati.pagine.length} pagine · aggiornato ${dd ? GG[dd.getDay()] + " " + dd.getDate() + " " + MESI[dd.getMonth()] : ""} alle ${h || "?"} · si aggiorna alle 8, alle 14, alle 18 e alle 22. I numeri contano da oggi in poi: tocca un riquadro per vedere solo quello stato, una casella per vedere il video e il testo del post.`;
+  if (d && h) {
+    const [hh, mm] = h.split(":").map(Number);
+    const quando = giornoDi(d); quando.setHours(hh || 0, mm || 0);
+    const ore = (Date.now() - quando.getTime()) / 36e5;
+    if (ore > 7) testo = `Attenzione: l'ultimo aggiornamento è di ${Math.round(ore)} ore fa, il turno che aggiorna il calendario potrebbe essersi fermato. ` + testo;
+  }
+  if (esito && esito.esito && esito.esito !== "ok") testo += ` Ultimo giro del turno: ${esito.esito}${esito.passo ? " al passo " + esito.passo : ""}${esito.nota ? " (" + esito.nota + ")" : ""}.`;
+  $("#sub").textContent = testo;
+  $("#fonti").textContent = "Fonti: " + (dati.fonti || "") + (fonte ? " · dati letti " + fonte + "." : "");
+  disegna();
+}
+
+let esito = null;
+
+async function daDatabase(){
+  const db = await claude.use("db");
+  if (!db) return null;
+  const snap = await db.collection("calendario").get();
+  let meta = null; const giorni = [];
+  for (const doc of snap.docs) {
+    const x = doc.data();
+    if (x && x.tipo === "meta") meta = x;
+    else if (x && x.tipo === "mese" && Array.isArray(x.giorni)) giorni.push(...x.giorni);
+  }
+  try { const e = await db.doc("turno/ultimo").get(); if (e.exists) esito = e.data(); } catch (er) {}
+  try { const vs = await db.collection("video").get(); for (const doc of vs.docs) { const x = doc.data(); if (x && x.post) video[x.pagina || doc.id] = x.post; } } catch (er) {}
+  if (!meta || !giorni.length) return null;
+  giorni.sort((a, b) => a.data < b.data ? -1 : a.data > b.data ? 1 : 0);
+  return {...meta, giorni};
+}
+
+async function carica(){
+  legenda();
+  const timer = setTimeout(() => { if (!dati) $("#sub").textContent = "Il calendario non risponde: ricarica la pagina tra poco."; }, 10000);
+  try {
+    const r = await fetch("calendario.json?v=" + Date.now(), {cache:"no-store"});
+    if (!r.ok) throw new Error(r.status);
+    dati = await r.json();
+    clearTimeout(timer);
+    mostra("dal file della pagina");
+  } catch (e) {
+    if (!dati) $("#sub").textContent = "Carico il calendario dal database…";
+  }
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const nuovi = await daDatabase();
+    clearTimeout(timer);
+    if (nuovi && (!dati || (nuovi.aggiornato || "") >= (dati.aggiornato || ""))) { dati = nuovi; mostra("dal database"); }
+    else if (dati) mostra("dal file della pagina");
+    else { $("#sub").textContent = "Non riesco a leggere il calendario. Ricarica la pagina."; $("#tab").textContent = ""; }
+  } catch (e) {
+    if (!dati) { $("#sub").textContent = "Non riesco a leggere il calendario. Ricarica la pagina."; $("#tab").textContent = ""; }
+  }
+}
+carica();
+}
+</script>
+</body>
+</html>
+
+</body></html>
