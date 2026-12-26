@@ -23,7 +23,7 @@ reel:
   modello_voce: gemini-3.1-flash-tts-preview
   musica: ""                  # etichetta del catalogo musica del magazzino (si riusa)
   struttura:                  # obbligatorio. I momenti del reel, in ordine, con i tempi
-    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "nome del quartiere insieme a un elemento che coinvolge: domanda, fatto curioso o strano, persona nota, sfida, tema forte. Obbligatorio (Riccardo, 26/12/2026)"}
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "nome del quartiere insieme a un elemento che coinvolge: domanda, fatto curioso o strano, persona nota, sfida, tema forte. Quasi obbligatorio: si salta solo se storpia la rubrica (Riccardo, 26/12/2026)"}
     # Nome del quartiere in apertura: si usa il campo «apertura» di dati/account.yaml
     # (per Prati, Trieste e Salario, Cinecittà, Torrino, Marconi, Aurelio, Cassia: «quartiere …»; poi basta il nome).
     - {momento: "", da_s: 0, a_s: 0, cosa: ""}

@@ -15,13 +15,23 @@ Burattini di `carta.js`: angolo 0 = braccio verso destra, 0,5 π = verso il bass
 
 Didascalie: se nel reel nuovo non c'è più nessuna foto, togliere i crediti delle foto e la frase sulla licenza CC BY-SA; le fonti dei fatti restano.
 
-## I primi secondi devono coinvolgere (obbligatorio, Riccardo, 26/12/2026)
-Vale per ogni reel di ogni rubrica. Nei primi secondi, **a voce e nella prima schermata**, ci deve essere almeno un elemento che coinvolge: una domanda, un fatto curioso o strano, una persona nota, una sfida, oppure il tema, quando è il tema che interessa. Nome del quartiere, data e indirizzo ci possono essere, ma da soli non bastano.
+## I primi 5 secondi devono coinvolgere (quasi obbligatorio, Riccardo, 26/12/2026)
+Vale per tutte le rubriche, **ma non deve storpiarle**: se una rubrica o una singola storia non si presta a un inizio forte, resta com'è. Nei primi 5 secondi, **a voce e nella prima schermata**, ci deve essere almeno un elemento che coinvolge: una domanda, un fatto curioso o strano, una persona nota, una sfida, oppure il tema, quando è il tema che interessa. Nome del quartiere, data e indirizzo ci possono essere, ma da soli non bastano.
 
-- **Misura (di Claude, non ancora decisa da Riccardo):** l'elemento è già detto entro 3-4 secondi.
-- **No:** «Corviale, edificio 2, scala A, interno 12…» (il drago arriva a 11 secondi). **Sì:** «A Corviale, in un appartamento, abita un drago.»
-- **Per rubrica:** Perché…? parte dalla domanda, senza «Siamo a…»; Chi era? mette il fatto strano nella prima frase; I VIP dicono subito il nome, se è noto, altrimenti l'episodio; Scritto qui parte dalla cosa strana dell'episodio, luogo e data dopo; Il Quizzone ha la domanda a schermo dal primo secondo, senza sigla, ruota e tema; Una è falsa parte dalla sfida; Il weekend e Tutti al campo dalla battuta.
-- **Prima di consegnare** si scrive in una riga qual è l'elemento e a che secondo arriva. Se non si riesce a scriverlo, l'apertura si rifà.
+| Rubrica | Si presta? | L'inizio | Che cosa non si tocca |
+|---|---|---|---|
+| Perché…? | sì | la domanda, senza «Siamo a…» davanti | la risposta non sta nella prima frase |
+| Chi era? | sì | il fatto strano nella prima frase | via o piazza, targa, «Ma chi era?» |
+| I VIP | sì | il nome, se è noto; altrimenti l'episodio | il legame con il quartiere; le storie dolorose si aprono con misura |
+| Il Quizzone | sì | la domanda, a voce e a schermo; sigla, ruota e tema via | anno, manifesti che si strappano, A B C, raddoppio |
+| Una è falsa | sì | la sfida, com'è oggi | — |
+| Dipinto qui | sì, a schermo (non ha voce) | la domanda e il quadro che nasce | il ritmo lento |
+| Il weekend, Tutti al campo | sì | la battuta, com'è oggi | il formato approvato |
+| Scritto qui | **dipende dalla storia** | la cosa strana dell'episodio, poi luogo e data | titolo e autore solo alla fine; le pagine d'atmosfera restano lente, con il titolo forte a schermo |
+
+**Prima di consegnare** si scrive in una riga qual è l'elemento e a che secondo arriva, oppure perché la storia non si presta.
+
+Elenco dei reel con l'inizio debole, uno per uno: `piano/aperture-deboli.csv`.
 
 ## Che cosa c'è
 - `kit/`: `lab.js` (curve, sottotitoli parola per parola), `carta.js` (teatrino di carta: burattini, palazzi, strisce strappate, lettere ritagliate, `CARTA.avvia`), `libro.js` (libro pop-up: apertura, volta pagina, copertina), `base.css`; `sotto.js` (viaggio unico in verticale: terra, stanze, gallerie, telecamera, anni che scorrono).
