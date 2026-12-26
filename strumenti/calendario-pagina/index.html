@@ -51,9 +51,9 @@ h1{font-size:clamp(30px,4.6vw,46px);line-height:1.05;margin:0 0 6px;font-weight:
 <nav class="filtri" id="filtri" aria-label="Filtri"></nav>
 
 <style>
-.tab{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px) 40px}
+.tab{max-width:1640px;margin:0 auto;padding:0 16px 40px}
 .sett{margin:18px 0 6px;font-weight:700;font-size:15px;color:var(--soft)}
-.griglia{display:grid;grid-template-columns:118px repeat(var(--n),minmax(0,1fr));gap:4px}
+.griglia{display:grid;grid-template-columns:72px repeat(var(--n),minmax(0,1fr));gap:4px}
 .testa{position:sticky;top:0;z-index:2;background:var(--bg);padding:6px 0 4px}
 .testa .pg{background:var(--pc);color:#fbf6ec;border-radius:8px 8px 0 0;padding:8px 10px;font-weight:700;font-size:15px}
 .testa .pg small{display:block;font-weight:500;opacity:.8;font-size:13px}
@@ -83,7 +83,16 @@ h1{font-size:clamp(30px,4.6vw,46px);line-height:1.05;margin:0 0 6px;font-weight:
  .cella{min-height:0;display:grid;grid-template-columns:96px 1fr;column-gap:10px}
  .cella .qp{grid-row:span 4;font-weight:700;color:var(--ink);font-size:14px}
 }
-@media(min-width:761px){.cella .qp{display:none}}
+@media(min-width:761px){
+ .cella .qp{display:none}
+ .cella{padding:7px 5px 8px 6px;border-left-width:4px;overflow-wrap:anywhere}
+ .testa .pg{padding:8px 7px;font-size:14px;line-height:1.2;overflow-wrap:anywhere}
+ .giorno{padding:8px 7px}
+ .testa{display:flex}.testa .pg{flex:1}
+ .sec{padding:0 4px;margin-top:5px;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+ .cella .me{white-space:normal}
+}
+@media(min-width:761px) and (max-width:1240px){.cella{font-size:12.5px}.cella{padding-left:4px;padding-right:3px}.cella .st,.cella .me,.sec,.alt,.avv{font-size:10.5px}.griglia{grid-template-columns:58px repeat(var(--n),minmax(0,1fr));gap:3px}.cella .st{letter-spacing:-.045em}.testa .pg{letter-spacing:-.03em;font-size:12px;padding:7px 4px}.testa .pg small{font-size:11px}}
 .vuota{padding:30px;text-align:center;color:var(--soft)}
 </style>
 <main class="tab" id="tab"><p class="vuota">Carico il calendario…</p></main>
@@ -141,7 +150,7 @@ h1{font-size:clamp(30px,4.6vw,46px);line-height:1.05;margin:0 0 6px;font-weight:
 {
 const STATI = {
   programmato:{t:"Programmato",d:"Già in Business Suite: esce da solo.",c:"--prog",b:"--progb"},
-  pronto:{t:"Nel pacco",d:"Approvato e pronto: il turno lo programma nelle 72 ore prima dell'uscita.",c:"--pac",b:"--pacb"},
+  pronto:{t:"Nel pacco",d:"Approvato e pronto: il turno lo programma nei giorni prima dell'uscita.",c:"--pac",b:"--pacb"},
   approvato:{t:"Approvato, non nel pacco",d:"L'hai approvato, ma la chat della macchina non l'ha ancora messo nel pacco.",c:"--app",b:"--appb"},
   da_modificare:{t:"Da modificare",d:"Hai chiesto una modifica: torna in coda quando è rifatto.",c:"--mod",b:"--modb"},
   da_approvare:{t:"Da approvare",d:"Nel Piano, aspetta la tua decisione nella coda.",c:"--dap",b:"--dapb"},

@@ -10,7 +10,10 @@
   python3 strumenti/anteprime.py documenti <clone uscite> <cartella>   scrive <cartella>/db/<pagina>.json, un documento per pagina
                                                            da mettere nella collezione «video» del database della pagina
 
-Il registro e' <cartella>/registro.json: {sha del file nel pacco: indirizzo dell'anteprima}.
+Attenzione (26/12): una versione della pagina tiene al massimo 256 MB di file, e con 138 anteprime siamo a 229: le nuove
+vanno caricate con upload_asset (lotto + caricati). Per fare posto si tolgono con publish_files/remove i v/<sha12>.mp4 dei giorni passati.
+
+Il registro e' <cartella>/registro.json: {sha del file nel pacco: indirizzo dell'anteprima}; copia nel repository: strumenti/calendario-pagina/anteprime.json.
 La chiave e' lo sha di git: se nel pacco arriva una versione nuova dello stesso reel, l'anteprima si rifa' da sola."""
 import json, os, subprocess, sys, urllib.parse, datetime
 RAW = "https://raw.githubusercontent.com/QuartieriNews/da-vicino-macchina/uscite/"
