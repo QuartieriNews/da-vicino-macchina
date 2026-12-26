@@ -110,6 +110,6 @@ if passo in("tutti","monta"):
     M["apre"]={"vecchie":[w for r in old for w in r],"tabella":[[round(a,3),round(b,3)] for a,b in A],"dur":dur}; json.dump(M,open(f"{D}/mix.json","w"),ensure_ascii=False)
     sh="crea_quizzone.sh" if P["stile"]!="racconto" else ("crea_viaggio.sh" if "VIAGGIO" in open(f"{D}/scena.js").read() else "crea_carta.sh")
     subprocess.run([f"{L}/tools/{sh}",n,P["quartiere"],P["handle"],P["titolo"]],cwd=L,check=True)
-    if P["quartiere"]=="CASSIA":   # Cassia non e' un quartiere (Riccardo, 26/12)
+    if P["quartiere"] in("CASSIA","EUR TORRINO","ROMA NORD","ACILIA"):   # piu' quartieri insieme (Riccardo, 26/12)
         h=open(f"{D}/index.html",encoding="utf8").read(); h=h.replace("le storie del quartiere, ogni giorno","le storie dei quartieri, ogni giorno"); open(f"{D}/index.html","w",encoding="utf8").write(h)
     run("tools/mix.py",n); print("montato",n,M0["dur"],"->",dur)

@@ -445,5 +445,474 @@
   "righe": {},
   "togli": [],
   "scena": []
+ },
+ "torrino-chi-era-andrea-corsini": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Chi era? · Via Sant'Andrea Corsini",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino c'è la via di un ragazzaccio fiorentino diventato santo."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Nel quartiere Torrino',540,404,72,",
+    "C.strip('Nei quartieri Eur e Torrino',540,404,58,"
+   ],
+   [
+    "e(t,'Quartiere Torrino',540,404,72,",
+    "e(t,'Quartieri Eur e Torrino',540,404,58,"
+   ]
+  ],
+  "detto": [
+   [
+    "1301",
+    "milletrecentouno"
+   ],
+   [
+    "1349",
+    "milletrecentoquarantanove"
+   ],
+   [
+    "1374",
+    "milletrecentosettantaquattro"
+   ]
+  ]
+ },
+ "torrino-chi-era-battista-spagnoli": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Chi era? · Viale Beato Battista Spagnoli",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino c'è un viale per un poeta citato da Shakespeare, ma molti pensarono a Virgilio."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Nel quartiere Torrino',540,404,72,",
+    "C.strip('Nei quartieri Eur e Torrino',540,404,58,"
+   ],
+   [
+    "e(t,'Quartiere Torrino',540,404,72,",
+    "e(t,'Quartieri Eur e Torrino',540,404,58,"
+   ]
+  ],
+  "detto": [
+   [
+    "1448",
+    "millequattrocentoquarantotto"
+   ],
+   [
+    "1513",
+    "millecinquecentotredici"
+   ]
+  ]
+ },
+ "torrino-chi-era-enrico-mattei": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Chi era? · Piazzale Enrico Mattei",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino c'è il piazzale dell'uomo che scelse come simbolo un cane a sei zampe."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('A due passi dal quartiere Torrino',540,404,58,",
+    "C.strip('Nei quartieri Eur e Torrino',540,404,58,"
+   ]
+  ],
+  "detto": [
+   [
+    "1952",
+    "millenovecentocinquantadue"
+   ],
+   [
+    "1959",
+    "millenovecentocinquantanove"
+   ],
+   [
+    "1962",
+    "millenovecentosessantadue"
+   ],
+   [
+    "85 metri",
+    "ottantacinque metri"
+   ],
+   [
+    "Per 50 anni",
+    "Per cinquant'anni"
+   ]
+  ]
+ },
+ "torrino-chi-era-guglielmo-marconi": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Chi era? · Piazza Guglielmo Marconi",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino c'è la piazza di un uomo che da Roma accese il Cristo di Rio de Janeiro."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip(\"All'EUR, a due passi dal quartiere Torrino\",540,402,49,",
+    "C.strip('Nei quartieri Eur e Torrino',540,402,58,"
+   ]
+  ],
+  "detto": [
+   [
+    "1959",
+    "millenovecentocinquantanove"
+   ],
+   [
+    "1874",
+    "milleottocentosettantaquattro"
+   ],
+   [
+    "1931",
+    "millenovecentotrentuno"
+   ],
+   [
+    "1937",
+    "millenovecentotrentasette"
+   ],
+   [
+    "Il 12 ottobre",
+    "Il dodici ottobre"
+   ]
+  ]
+ },
+ "torrino-la-vendetta-di-oreste": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Scritto qui · La vendetta di Oreste",
+  "righe": {
+   "0": "A due passi dai quartieri Eur e Torrino, Villaggio Giuliano Dalmata."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('A due passi dal quartiere Torrino',540,392,56,",
+    "C.strip('A due passi dai quartieri Eur e Torrino',540,392,48,"
+   ]
+  ],
+  "detto": [
+   [
+    "1954",
+    "millenovecentocinquantaquattro"
+   ]
+  ]
+ },
+ "torrino-lavoretti": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Scritto qui · Lavoretti",
+  "righe": {
+   "0": "Accanto ai quartieri Eur e Torrino, Laurentino 38."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Accanto al quartiere Torrino',540,404,64,",
+    "C.strip('Accanto ai quartieri Eur e Torrino',540,404,52,"
+   ],
+   [
+    "e(t,'Accanto al quartiere Torrino',540,404,56,",
+    "e(t,'Accanto ai quartieri Eur e Torrino',540,404,50,"
+   ]
+  ],
+  "detto": [
+   [
+    "Laurentino 38",
+    "Laurentino trentotto"
+   ],
+   [
+    "Boosta",
+    "Busta"
+   ]
+  ]
+ },
+ "torrino-nel-nero-degli-abissi": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Scritto qui · Nel nero degli abissi",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino, il laghetto."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('A due passi dal quartiere Torrino',540,392,56,",
+    "C.strip('Nei quartieri Eur e Torrino',540,392,58,"
+   ]
+  ],
+  "detto": []
+ },
+ "torrino-scritto-qui-arrivederci-roma": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Scritto qui · Arrivederci, Roma",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino, Flaminia esce dall'ufficio di corsa."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Accanto al quartiere Torrino',540,404,64,",
+    "C.strip('Nei quartieri Eur e Torrino',540,404,58,"
+   ]
+  ],
+  "detto": [
+   [
+    "4 euro",
+    "quattro euro"
+   ]
+  ]
+ },
+ "torrino-un-giorno-ti-diro-tutto": {
+  "voce": "Vindemiatrix",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Scritto qui · Un giorno ti dirò tutto",
+  "righe": {
+   "0": "Accanto ai quartieri Eur e Torrino, Laurentino 38."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Accanto al quartiere Torrino',540,404,64,",
+    "C.strip('Accanto ai quartieri Eur e Torrino',540,404,52,"
+   ],
+   [
+    "e(t,'Accanto al quartiere Torrino',540,404,56,",
+    "e(t,'Accanto ai quartieri Eur e Torrino',540,404,50,"
+   ]
+  ],
+  "detto": [
+   [
+    "Laurentino 38",
+    "Laurentino trentotto"
+   ]
+  ]
+ },
+ "torrino-una-e-falsa-1": {
+  "voce": "Vindemiatrix",
+  "stile": "falsa",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Una è falsa · 1",
+  "righe": {
+   "0": "Tre cose sui quartieri Eur e Torrino.",
+   "2": "Uno. L'Eur è stato costruito per le Olimpiadi del 1960."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "testo(x,'QUARTIERE TORRINO',W/2,118,120,",
+    "testo(x,'EUR E TORRINO',W/2,118,120,"
+   ]
+  ],
+  "detto": [
+   [
+    "1960",
+    "millenovecentosessanta"
+   ],
+   [
+    "1942",
+    "millenovecentoquarantadue"
+   ],
+   [
+    "54 archi",
+    "cinquantaquattro archi"
+   ]
+  ]
+ },
+ "torrino-una-e-falsa-2": {
+  "voce": "Vindemiatrix",
+  "stile": "falsa",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Una è falsa · 2",
+  "righe": {
+   "0": "Tre cose sui quartieri Eur e Torrino."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "testo(x,'QUARTIERE TORRINO',W/2,118,120,",
+    "testo(x,'EUR E TORRINO',W/2,118,120,"
+   ]
+  ],
+  "detto": [
+   [
+    "6.000",
+    "seimila"
+   ]
+  ]
+ },
+ "torrino-vip-davide-di-veroli": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · I VIP del quartiere · Davide Di Veroli",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino, Mostacciano."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('A due passi dal quartiere Torrino',540,404,58,",
+    "C.strip('Nei quartieri Eur e Torrino',540,404,58,"
+   ]
+  ],
+  "detto": [
+   [
+    "2018",
+    "duemiladiciotto"
+   ],
+   [
+    "2023",
+    "duemilaventitré"
+   ],
+   [
+    "2026",
+    "duemilaventisei"
+   ]
+  ]
+ },
+ "torrino-vip-gabriele-pizzurro": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · I VIP del quartiere · Gabriele Pizzurro",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino, Teatro del Torrino."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Nel quartiere Torrino',540,404,72,",
+    "C.strip('Nei quartieri Eur e Torrino',540,404,58,"
+   ]
+  ],
+  "detto": [
+   [
+    "2018",
+    "duemiladiciotto"
+   ],
+   [
+    "2023",
+    "duemilaventitré"
+   ],
+   [
+    "2004",
+    "duemilaquattro"
+   ],
+   [
+    "Lumière",
+    "Lumiér"
+   ]
+  ]
+ },
+ "torrino-vip-pedro-manfredini": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · I VIP del quartiere · Pedro Manfredini",
+  "righe": {
+   "0": "A due passi dai quartieri Eur e Torrino, a Spinaceto, ha seguito una scuola calcio un grande centravanti della Roma."
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('A due passi dal quartiere Torrino',540,404,58,",
+    "C.strip('A due passi dai quartieri Eur e Torrino',540,404,48,"
+   ]
+  ],
+  "detto": [
+   [
+    "1959",
+    "millenovecentocinquantanove"
+   ],
+   [
+    "1935",
+    "millenovecentotrentacinque"
+   ],
+   [
+    "1963",
+    "millenovecentosessantatré"
+   ],
+   [
+    "1961",
+    "millenovecentosessantuno"
+   ],
+   [
+    "2019",
+    "duemiladiciannove"
+   ],
+   [
+    "104 gol",
+    "centoquattro gol"
+   ],
+   [
+    "164 partite",
+    "centosessantaquattro partite"
+   ],
+   [
+    "83 anni",
+    "ottantatré anni"
+   ],
+   [
+    "Maipú",
+    "Maipù"
+   ]
+  ]
+ },
+ "torrino-vip-quartiere-dei-fumetti": {
+  "voce": "Umbriel",
+  "stile": "racconto",
+  "quartiere": "EUR TORRINO",
+  "handle": "eurtorrinodavicino",
+  "titolo": "Eur Torrino · Il quartiere dei fumetti",
+  "righe": {
+   "0": "Nei quartieri Eur e Torrino, a Mezzocammino, le scuole prendono i nomi dei personaggi:"
+  },
+  "togli": [],
+  "scena": [
+   [
+    "C.strip('Quartiere Torrino',540,404,72,",
+    "C.strip('Quartieri Eur e Torrino',540,404,60,"
+   ]
+  ],
+  "detto": [
+   [
+    "2002",
+    "duemiladue"
+   ],
+   [
+    "7 scuole, 10 parchi",
+    "sette scuole, dieci parchi"
+   ]
+  ]
  }
 }
