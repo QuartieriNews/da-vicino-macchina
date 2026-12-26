@@ -22,4 +22,9 @@ C.rondine=function(x,y,s,rot,bat,mir){var g=K.g;g.save();g.translate(x,y);g.rota
  g.save();g.translate(0,-6);g.scale(1,b);pez(P('M34 -6 C30 -70 -20 -140 -120 -176 C-90 -120 -70 -50 -34 2 Z'),'#16204a');g.restore();
  pez(P('M-70 14 C-40 -22 40 -34 84 -20 C104 -14 112 -4 134 2 C112 10 104 20 84 26 C36 40 -30 34 -70 14 Z'),'#24306a');g.fillStyle='#fbf1da';g.beginPath();g.moveTo(-50,18);g.quadraticCurveTo(10,42,78,24);g.quadraticCurveTo(20,16,-50,18);g.fill();g.fillStyle='#c2413a';g.beginPath();g.ellipse(92,12,20,12,.1,0,TAU);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(92,-6,6,0,TAU);g.fill();g.fillStyle='#120c1c';g.beginPath();g.arc(94,-6,3.6,0,TAU);g.fill();
  g.save();g.translate(6,-4);g.scale(1,-b*.9);pez(P('M34 -6 C30 -70 -20 -140 -110 -170 C-86 -116 -64 -50 -34 2 Z'),'#1f2a5c');g.restore();g.restore()};
+// scene del Teatrino dentro il libro pop-up (26/12): F = funzioni di scena, T = tempi di passaggio. Il cielo e i fondali stanno in piedi sulla piega (y 1330), da li' in giu' ci sono le pagine;
+// le strisce di terra sotto la piega spariscono (C.libera=1 per disegnarle lo stesso, per esempio l'acqua); a ogni passaggio la scena si chiude, la pagina gira, la nuova si alza
+C.nelLibro=function(t,F,T,o){o=o||{};var g=K.g,i=0,tv=o.tavolo||'#4a2a3a';while(i<T.length&&t>=T[i])i++;g.fillStyle=tv;g.fillRect(0,0,1080,1920);C.pagine(1330,{tavolo:tv});var k=C.apertura(t,i?T[i-1]:-1,i<T.length?T[i]:1e6,.5,.24),r0=C.raggi,s0=C.striscia;
+ function su(f){return function(x0,x1,y){if(!C.libera&&f===s0&&y>=1330)return;if(C.libera)return f.apply(null,arguments);g.save();g.beginPath();g.rect(-700,-900,2480,2232);g.clip();f.apply(null,arguments);g.restore()}}
+ C.raggi=su(r0);C.striscia=su(s0);try{C.inpiedi(k,1330,function(){F[i](t)})}finally{C.raggi=r0;C.striscia=s0;C.libera=0}T.forEach(function(x){C.volta(t,x-.34,.62)})};
 })();
