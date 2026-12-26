@@ -92,9 +92,21 @@
    "dal": "2026-12-26"
   },
   "torrino": {
-   "nome": "Torrino",
+   "nome": "Eur Torrino",
    "asset_id": "",
    "ora": "19:40",
+   "nuova": true
+  },
+  "acilia": {
+   "nome": "Acilia",
+   "asset_id": "",
+   "ora": "19:45",
+   "nuova": true
+  },
+  "roma-nord": {
+   "nome": "Roma Nord",
+   "asset_id": "",
+   "ora": "19:50",
    "nuova": true
   }
  }
