@@ -46,3 +46,14 @@ function uccelli(n,x,y,t,c){for(var i=0;i<n;i++){var X=x+i*74+Math.sin(t+i)*12,Y
 /* cinepresa sul treppiede */
 function cinepresa(x,y,k,t){con(x,y,{k:k},function(){linea([0,-250,-80,0],BO,26);linea([0,-250,80,0],BO,26);linea([0,-250,0,-10],BO,26);linea([0,-250,-80,0],'#6a4a30',14);linea([0,-250,80,0],'#6a4a30',14);linea([0,-250,0,-10],'#6a4a30',14);forma(rr(-110,-370,200,124,10),'#2a2a34',12);forma(poli([90,-340,150,-366,150,-250,90,-276]),'#3a3a48',9);[-60,40].forEach(function(X,i){con(X,-420,{r:t*3},function(){forma(cerchio(0,0,58),'#3a3a48',10,0);for(var j=0;j<4;j++)pieno(cerchio(Math.cos(j*PI/2)*32,Math.sin(j*PI/2)*32,11),'#fbf1da')})})})}
 return{cavallo:cavallo,arto:arto,ruota:ruota,calesse:calesse,cipresso:cipresso,osteria:osteria,brocca:brocca,lettera:lettera,serpente:serpente,drago:drago,fuoco:fuoco,portico:portico,treno:treno,binario:binario,ponte:ponte,lampione:lampione,lucchetto:lucchetto,chiave:chiave,libro:libro,uccelli:uccelli,cinepresa:cinepresa}})();
+/* Teatrino con la telecamera viva (regole 9.1 del laboratorio, 26/12): F = scene, T = tempi di passaggio. Ogni quadro si avvicina o si allontana piano; tra un quadro e l'altro pannelli di carta che scorrono o strappi, al posto della dissolvenza */
+(function(){var L=LAB,E=L.E,seg=L.seg,clamp=L.clamp,lerp=L.lerp,C=CARTA,BO='#fdf6e6';
+C.teatro=function(t,F,T,DUR,o){o=o||{};var g=C.K.g,d=.27,i=0;if(window.EV)T.forEach(function(x){EV.v[x.toFixed(2)]=1});
+ function quadro(j,tt){var a=j?T[j-1]:0,b=j<T.length?T[j]:DUR,p=clamp((tt-a)/Math.max(.5,b-a)),q=.35*p+.65*E.sine(p),z=(j%2?1.036-.036*q:1+.036*q)+.006,s=j%4<2?1:-1;g.save();g.translate(540,700);g.scale(z,z);g.rotate(Math.sin(tt*.55+j)*.0035);g.translate(-540+s*lerp(-6,6,q),-700+Math.sin(tt*.8+j)*3);F[j](tt);g.restore()}
+ while(i<T.length&&t>=T[i]+d)i++;if(i>=T.length||t<=T[i]-d)return quadro(i,t);
+ var u=E.io(seg(t,T[i]-d,T[i]+d)),m=(i+(o.modo||0))%4,A=function(){quadro(i,Math.min(t,T[i]+d))},B=function(){quadro(i+1,Math.max(t,T[i]+.003))};
+ function pannello(f,x,y,bordo){g.save();g.translate(x,y);if(bordo){g.fillStyle='rgba(28,10,30,.30)';g.fillRect(-70,-70,1220,2060);g.fillStyle=BO;g.fillRect(-26,-26,1132,1972)}g.beginPath();g.rect(0,0,1080,1920);g.clip();f();g.restore()}
+ if(m===0){pannello(A,-u*420,0);pannello(B,(1-u)*1150,0,1)}else if(m===2){pannello(A,u*420,0);pannello(B,-(1-u)*1150,0,1)}
+ else{var R=L.rng(Math.round(T[i]*10)),giu=m===1,pos=lerp(-60,2010,u),P=[],n=26,k;for(k=0;k<=n;k++){var h=pos+(R()-.5)*60+(k/n-.5)*170;P.push([1080*k/n,giu?h:1920-h])}
+  var forma=function(e){var w=new Path2D();P.forEach(function(q,k){w[k?'lineTo':'moveTo'](q[0]+(k?k===n?60:0:-60),q[1]+(giu?e:-e))});if(giu){w.lineTo(1200,-500);w.lineTo(-120,-500)}else{w.lineTo(1200,2500);w.lineTo(-120,2500)}w.closePath();return w};A();g.save();g.fillStyle='rgba(28,10,30,.34)';g.fill(forma(46));g.fillStyle=BO;g.fill(forma(24));g.clip(forma(0));B();g.restore()}};
+})();

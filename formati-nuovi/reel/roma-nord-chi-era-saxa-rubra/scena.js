@@ -63,6 +63,6 @@ function prepara(){g=C.K.g;tempo(0);var ps=C.persona,ant={tipo:'tunica',c1:'#c23
  var fu={tipo:'veste',c1:'#f3e6cc',c2:'#8a5aa0',c3:'#e8c46a',hair:'lunghi',cap:'#5a2a1c',pelle:0};B.ful=ps(fu);B.fulP=ps(Object.assign({},fu,{occhi:'giu',bocca:'giu'}));B.fulG=ps(Object.assign({},fu,{occhi:'gioia',bocca:'ride'}));
  B.cic=ps({tipo:'tunica',c1:'#fffaf0',c2:'#f0e6d0',c3:'#8a2a5a',hair:'tonsura',cap:'#b8b0a4',pelle:0,bocca:'giu',sop:-1});B.pub=[ps({tipo:'tunica',c1:'#7fa8b8',c2:'#5a8494',c3:'#e8dcc0',hair:'corti',cap:'#2a1a16',pelle:1}),ps({tipo:'veste',c1:'#d98a4a',c2:'#b5652f',c3:'#fbf1da',hair:'velo',cap:'#c9713a',pelle:0}),ps({tipo:'tunica',c1:'#8fae6a',c2:'#6a8a4a',c3:'#fbf1da',hair:'ricci',cap:'#5a3a24',pelle:2})];
  B.roma=[['#4a4678','#2a2a55',250,420],['#54406a','#2a2445',210,520],['#3f4a78','#1f2450',290,360]].map(function(q,i){return C.palazzo({w:q[2],h:q[3],c:q[0],tetto:q[1],n:3,piani:3,luce:function(a,b){return(a*2+b+i)%4===0},pers:'rgba(20,10,40,.3)',fin:'#1c1a34',fascia:'rgba(200,190,220,.18)'})})}
-function scena(t){TT=t;tempo(t);if(t<P2)s1(t);else if(t<P3)s2(t);else if(t<P4)s3(t);else if(t<P5)s4(t);else if(t<P6)s5(t);else if(t<P7)s6(t);else s7(t);[P2,P3,P4,P5,P6,P7].forEach(function(T){velo(t,T)});S.anello(t,DUR)}
+function scena(t){TT=t;tempo(t);C.teatro(t,[s1,s2,s3,s4,s5,s6,s7],[P2,P3,P4,P5,P6,P7],DUR);S.anello(t,DUR)}
 C.avvia(DUR,function(){prepara();S.scatto(scena)},scena,{segui:tFla+.1,max:21});
 })();

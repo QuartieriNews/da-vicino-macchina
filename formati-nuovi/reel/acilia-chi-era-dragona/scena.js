@@ -51,6 +51,6 @@ function prepara(){g=C.K.g;tempo(0);var ps=C.persona,tiara=function(x){x.fillSty
  B.con=ps({tipo:'tunica',c1:'#8a6a4a',c2:'#6f5238',c3:'#4a3424',hair:'corti',cap:'#3a241c',pelle:1,bocca:'o'});B.don=ps({tipo:'veste',c1:'#7a8a5a',c2:'#5f7044',c3:'#e8dcc0',hair:'velo',cap:'#e8dcc0',pelle:0,bocca:'o'});B.rag=ps({tipo:'tunica',c1:'#c9713a',c2:'#a8532a',c3:'#5a3a24',hair:'frangia',cap:'#8a5a34',pelle:0,bocca:'o'});
  B.no1=ps({tipo:'talare',c1:'#2a2433',c2:'#5a4a5a',c3:'#1c1826',hair:'tonsura',cap:'#4a3a30',pelle:0});B.no2=ps({tipo:'giacca',c1:'#7a2a4a',c2:'#4a1f34',c3:'#fbf1da',crav:0,hair:'lunghi',cap:'#5a3a24',pelle:0});B.no3=ps({tipo:'giacca',c1:'#2f5a7a',c2:'#1f3a54',c3:'#fbf1da',crav:'#e8c46a',hair:'ricci',cap:'#d8d0c4',pelle:0});B.no4=ps({tipo:'giacca',c1:'#5a4636',c2:'#3a3024',c3:'#fbf1da',crav:RO,hair:'corti',cap:'#3a241c',hat:'feltro',pelle:1});
  B.cors=ps({tipo:'giacca',c1:'#5a4636',c2:'#3a3024',c3:'#fbf1da',crav:RO,hair:'corti',cap:'#3a241c',hat:'feltro',pelle:1,extra:AT.baffi('#3a241c')})}
-function scena(t){TT=t;tempo(t);if(t<P2)s1(t);else if(t<P3)s2(t);else if(t<P4)s3(t);else if(t<P5)s4(t);else if(t<P6)s5(t);else if(t<P7)s6(t);else s7(t);[P2,P3,P4,P5,P6,P7].forEach(function(T){velo(t,T)});S.anello(t,DUR)}
+function scena(t){TT=t;tempo(t);C.teatro(t,[s1,s2,s3,s4,s5,s6,s7],[P2,P3,P4,P5,P6,P7],DUR);S.anello(t,DUR)}
 C.avvia(DUR,function(){prepara();S.scatto(scena)},scena,{segui:tQua-.2,max:21});
 })();
