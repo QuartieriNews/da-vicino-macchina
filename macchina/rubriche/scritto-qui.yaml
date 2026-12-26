@@ -15,7 +15,7 @@ reel:
   modello_voce: gemini-3.1-flash-tts-preview
   musica: "dal catalogo scritto-qui del magazzino"
   struttura:
-    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "il luogo del quartiere riconoscibile, con il nome di apertura di dati/account.yaml"}
+    - {momento: aggancio, da_s: 0, a_s: 2, cosa: "la cosa strana o forte dell'episodio, detta subito insieme al luogo (nome di apertura di dati/account.yaml); data e indirizzo vengono dopo"}
     - {momento: episodio, da_s: 2, a_s: 32, cosa: "un solo episodio del libro raccontato con parole nostre, ambientato in un luogo preciso del quartiere"}
     - {momento: rivelazione, da_s: 32, a_s: 40, cosa: "solo alla fine titolo e autore"}
     - {momento: uscita, da_s: 40, a_s: 43, cosa: "una domanda o un invito a leggere, coda al massimo 3 secondi"}
@@ -50,6 +50,7 @@ revisore_contenuto:
 revisore_reel:
   criteri:
     - "nei primi 2 secondi il luogo e il nome del quartiere"
+    - "nei primi 3-4 secondi, a voce e a schermo, c'è un elemento che coinvolge (domanda, fatto curioso o strano, persona nota, sfida, tema forte): nome del quartiere, data o indirizzo da soli non bastano. Obbligatorio (Riccardo, 26/12/2026)"
     - "immagini del luogo vero, pertinenti alla storia"
     - "nessun cartello di solo testo oltre 3 secondi, stessa immagine al massimo 8"
     - "la rivelazione del libro è chiara e leggibile"

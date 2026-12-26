@@ -15,6 +15,14 @@ Burattini di `carta.js`: angolo 0 = braccio verso destra, 0,5 π = verso il bass
 
 Didascalie: se nel reel nuovo non c'è più nessuna foto, togliere i crediti delle foto e la frase sulla licenza CC BY-SA; le fonti dei fatti restano.
 
+## I primi secondi devono coinvolgere (obbligatorio, Riccardo, 26/12/2026)
+Vale per ogni reel di ogni rubrica. Nei primi secondi, **a voce e nella prima schermata**, ci deve essere almeno un elemento che coinvolge: una domanda, un fatto curioso o strano, una persona nota, una sfida, oppure il tema, quando è il tema che interessa. Nome del quartiere, data e indirizzo ci possono essere, ma da soli non bastano.
+
+- **Misura (di Claude, non ancora decisa da Riccardo):** l'elemento è già detto entro 3-4 secondi.
+- **No:** «Corviale, edificio 2, scala A, interno 12…» (il drago arriva a 11 secondi). **Sì:** «A Corviale, in un appartamento, abita un drago.»
+- **Per rubrica:** Perché…? parte dalla domanda, senza «Siamo a…»; Chi era? mette il fatto strano nella prima frase; I VIP dicono subito il nome, se è noto, altrimenti l'episodio; Scritto qui parte dalla cosa strana dell'episodio, luogo e data dopo; Il Quizzone ha la domanda a schermo dal primo secondo, senza sigla, ruota e tema; Una è falsa parte dalla sfida; Il weekend e Tutti al campo dalla battuta.
+- **Prima di consegnare** si scrive in una riga qual è l'elemento e a che secondo arriva. Se non si riesce a scriverlo, l'apertura si rifà.
+
 ## Che cosa c'è
 - `kit/`: `lab.js` (curve, sottotitoli parola per parola), `carta.js` (teatrino di carta: burattini, palazzi, strisce strappate, lettere ritagliate, `CARTA.avvia`), `libro.js` (libro pop-up: apertura, volta pagina, copertina), `base.css`; `sotto.js` (viaggio unico in verticale: terra, stanze, gallerie, telecamera, anni che scorrono).
 - `tools/`: gli strumenti cercano tutto in `/home/claude/lab` (copiare qui dentro `kit`, `tools` e le cartelle di `reel`).
