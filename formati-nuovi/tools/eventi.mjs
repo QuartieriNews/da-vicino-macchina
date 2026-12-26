@@ -1,0 +1,12 @@
+// eventi.mjs <cartella> [extra.fx] : trova da solo quando nella scena qualcosa si alza (C.alza), quando entra un'etichetta (AT.et) e quando cambia scena (velo), e scrive gli effetti in mix.json (tonfo, carta, vento); le righe di extra.fx («suono tempi dB [velocita]») si aggiungono
+import {createRequire} from 'module';const require=createRequire('/home/claude/lab/tools/');const p=require('puppeteer-core');import fs from 'fs';import path from 'path';import {spawnSync} from 'child_process';
+const [d,ex]=process.argv.slice(2),D=path.resolve('/home/claude/lab',d);let h=fs.readFileSync(D+'/index.html','utf8');
+const spia=`<script>window.EV={a:{},e:{},v:{}};(function(){var al=CARTA.alza;CARTA.alza=function(t,t0,k){if(t0>.05)EV.a[t0.toFixed(2)]=1;return al(t,t0,k)};var et=AT.et;AT.et=function(s,a,b,o){if(a>.05)EV.e[a.toFixed(2)]=1;return et(s,a,b,o)};var an=SOTTO.anello})()</script>`;
+fs.writeFileSync(D+'/spia.html',h.replace('<script src="scena.js">',spia+'<script src="spia.js">'));
+fs.writeFileSync(D+'/spia.js',fs.readFileSync(D+'/scena.js','utf8').replace(/function velo\(t,T\)\{/,'function velo(t,T){EV.v[T.toFixed(2)]=1;'));
+const b=await p.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--allow-file-access-from-files'],headless:'new'}),pg=await b.newPage();await pg.goto('file://'+D+'/spia.html');await new Promise(r=>setTimeout(r,900));
+const dur=JSON.parse(fs.readFileSync(D+'/mix.json')).dur;const EV=await pg.evaluate(async dur=>{for(let t=0;t<dur;t+=.45)PAINT(t);return EV},dur);await b.close();fs.unlinkSync(D+'/spia.html');fs.unlinkSync(D+'/spia.js');
+const n=o=>Object.keys(o).map(Number).filter(x=>x>0&&x<dur-.3).sort((a,b)=>a-b),rad=(L,s)=>L.filter((x,i)=>!i||x-L[i-1]>=s),V=n(EV.v),A=rad(n(EV.a),.10).filter(x=>true),Et=n(EV.e);
+let r=[];if(V.length)r.push('vento '+V.map(x=>Math.max(0,x-.15).toFixed(2)).join()+' -9');if(A.length)r.push('tonfo '+A.map(x=>(x+.12).toFixed(2)).join()+' -14');if(Et.length)r.push('carta '+Et.map(x=>x.toFixed(2)).join()+' -14');
+const f=ex||('/home/claude/lab/nuovi/'+d+'.fx');if(fs.existsSync(f))r.push(fs.readFileSync(f,'utf8').trim());
+const o=spawnSync('python3',['tools/effetti.py',d],{cwd:'/home/claude/lab',input:r.join('\n')+'\n'});process.stdout.write(o.stdout.toString()+o.stderr.toString());const m=spawnSync('python3',['tools/mix.py',d],{cwd:'/home/claude/lab'});process.stdout.write(m.stdout.toString()+m.stderr.toString());
