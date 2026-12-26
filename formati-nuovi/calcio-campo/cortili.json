@@ -13,6 +13,8 @@
  "aurelio": {"tipo": 2, "pal": 3, "sp": 0, "tende": 1, "infisso": 1, "gatto": 2, "vaso": 1, "cx": 560, "cy": 680, "seme": 83, "carte": "qgv", "sca": -30, "cielo": 3},
  "cassia": {"tipo": 3, "pal": 5, "sp": 0, "tende": 3, "infisso": 3, "gatto": 0, "vaso": 2, "cx": 500, "cy": 800, "seme": 59, "carte": "arq", "sca": 48, "cielo": 0},
  "torrino": {"tipo": 1, "pal": 3, "sp": 1, "tende": 1, "infisso": 0, "gatto": 1, "vaso": 0, "cx": 580, "cy": 740, "seme": 67, "carte": "grv", "sca": -48, "cielo": 3},
+ "acilia": {"tipo": 3, "pal": 4, "sp": 1, "tende": 0, "infisso": 1, "gatto": 3, "vaso": 0, "cx": 530, "cy": 730, "seme": 101, "carte": "gva", "sca": -42, "cielo": 2},
+ "roma-nord": {"tipo": 2, "pal": 0, "sp": 0, "tende": 3, "infisso": 1, "gatto": 2, "vaso": 1, "cx": 590, "cy": 760, "seme": 113, "carte": "raq", "sca": 38, "cielo": 1},
  "torre-angela": {"tipo": 0, "pal": 4, "sp": 1, "tende": 2, "infisso": 0, "gatto": 0, "vaso": 0, "cx": 610, "cy": 710, "seme": 89, "carte": "qva", "sca": 32, "cielo": 3},
  "trieste-salario": {"tipo": 2, "pal": 1, "sp": 1, "tende": 2, "infisso": 3, "gatto": 1, "vaso": 1, "cx": 490, "cy": 750, "seme": 97, "carte": "rag", "sca": -38, "cielo": 0}
 }
