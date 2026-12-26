@@ -16,6 +16,7 @@ if not os.path.isdir(D):
     for k in("user.name","user.email"):
         v=subprocess.run(["git","-C",R,"config",k],capture_output=True,text=True).stdout.strip()
         if v: g("config",k,v)
+g("pull","-q","--rebase","origin",B,ok=False)   # prima si allinea al ramo: un'altra chat puo' aver consegnato intanto (26/12: conflitto sulle consegne con la voce provvisoria)
 f=f"{D}/{i}.mp4"; src=f"{L}/out/{n}.mp4"
 KIT=va in("nuovo-boh","nuovo-buco")
 prov=os.path.exists(f"{L}/{n}/voce-provvisoria")   # lo scrive kit_scheda.py video: la voce vera deve ancora arrivare
