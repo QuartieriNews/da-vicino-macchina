@@ -1,5 +1,5 @@
 {
- "nota": "Pagine «… da vicino» del pacco. Le sei con nuova=false ricevono le consegne con raccogli.py (righe già nel pacco); le pagine con nuova=true le riceve formati-nuovi/tools/calendario_pagine.py (un reel al giorno all'ora della pagina). Una pagina senza asset_id non ha ancora Facebook e Instagram: quando Riccardo la crea, si scrive qui l'asset_id di Business Suite e da lì entra nel flusso. Deciso da Riccardo il 23/12/2026, 23:51 («un unico flusso»).",
+ "nota": "Pagine «… da vicino» del pacco. Dal 27/12/2026 i reel nuovi di TUTTE le pagine li mette formati-nuovi/tools/calendario_pagine.py: primo giorno vuoto all'ora della pagina, poi una seconda uscita a pranzo dove le scorte lo permettono (obiettivo: 4 giorni doppi a settimana, weekend e partite compresi; Riccardo, 27/12, 9:54). Una pagina senza asset_id non ha ancora Facebook e Instagram: quando Riccardo la crea, si scrive qui l'asset_id di Business Suite, si aggiunge «dal» (primo giorno) e da lì entra nel flusso. Le pagine aperte da meno di 14 giorni non raddoppiano.",
  "pagine": {
   "prati": {
    "nome": "Prati",
