@@ -1,0 +1,26 @@
+Nei quartieri lungo la Cassia abitava un uomo che ha nascosto la sua faccia in una porta di San Pietro.
+È dietro, sulla maniglia: si vede solo da dentro.
+Lui è Venanzo Crocetti, scultore.
+Nasce in Abruzzo, e a 5 anni disegna col carbone sui muri.
+Resta orfano, e arriva a Roma da ragazzino, come apprendista.
+Poi il Vaticano lo sceglie per una porta di bronzo, alta più di 7 metri.
+Per farla, su via Cassia si costruisce uno studio apposta.
+E ci lavora 14 anni.
+Rinuncia pure a una famiglia: le statue, dice, sono i suoi figli.
+Nel 1965 la porta è finita, e la inaugura papa Paolo Sesto.
+E per i suoi figli fa una casa: il museo di via Cassia 492.
+Lui è ancora lì, in una cappella sotto le sale.
+E tu, a che cosa dedicheresti 14 anni?
+
+Fonti lette il 27/12/2026:
+- Museo Venanzo Crocetti, scheda «La consegna della chiave. Cristo» https://www.museocrocetti.it/product/la-consegna-della-chiave-cristo/ e pannello PDF https://museocrocetti.it/contenuti/cicimm/risorse/90/202307211056343482-CDrI8NHVbNqtALhnsg4F9iR-eventidocumento-4.pdf (maniglioni sul retro, «visibile solo dall'interno della Basilica»; in basso «una medaglia in cui è inserita la firma e l'autoritratto di profilo»; triangolo; inaugurazione di Paolo VI il 12/9/1965)
+- Turismo Roma https://turismoroma.it/it/luoghi/museo-fondazione-venanzo-crocetti (studio nato per realizzare la Porta; casa e museo in via Cassia 492; Giulianova 1913 - Roma 2003; museo 2002)
+- Regione Lazio, PDF Casa Museo https://regione.lazio.it/sites/default/files/2021-03/Casa-Museo-Venanzo-Crocetti.pdf («opera alla quale lavora per quattordici anni (1951-1965)»; «ho rinunciato a tutto quello che è estraneo all'arte, anche al piacere di formare una famiglia»; cappella sotto il museo per le sue ceneri)
+- Google Arts & Culture, Foundation Venanzo Crocetti https://artsandculture.google.com/partner/foundation-venanzo-crocetti («the house where he would place his children, as he used to call his artworks») e la porta https://artsandculture.google.com/asset/basilica-vaticana’s-sacraments’-door-venanzo-crocetti/9wFVyrtj2T_2wg (7,40 x 3,80 m)
+- Accademia di Belle Arti di Venezia, biografia PDF https://www.accademiavenezia.it/upload/eventi/file/Venanzo_Crocetti_Palazzo_Zenobio_II.pdf (a 5 anni disegna col carbone sui muri; perde la madre nel 1923 e il padre nel 1925; nel 1928 apprendista a Roma)
+- Vediromainbici https://www.vediromainbici.it/statistiche/foto-e-schede-2016/74-2016-04-17-case-museo (visse lì per circa cinquant'anni)
+Fonti discordi: l'Accademia di Venezia dice inaugurazione nel 1966; museo e Google 12/9/1965 (usato). Concorso: modello del 1947, vittoria nel 1951 (nel reel nessuna data).
+La medaglia e la maniglia sono disegni nostri, non una copia: il volto non è un ritratto.
+Immagini dal magazzino: vip-la-porta-dei-sacramenti-01.jpg, vip-il-museo-crocetti-via-cassia-492-01.jpg, vip-la-casa-natale-a-giulianova-01.jpg, vip-la-cupola-di-san-pietro-01.jpg; ritagli con ritagli.py.
+Pause usate con nuovo.py: PAUSE="4:0.55,7:0.5,9:0.8,10:0.45,11:0.5,12:0.5". Dopo eventi.mjs: due suoni del magazzino aggiunti a mix.json (folla, treno).
+Telecamera: la funzione viva() muove la scena e lascia ferme le etichette (movimento da 5,7 a 8,0).
