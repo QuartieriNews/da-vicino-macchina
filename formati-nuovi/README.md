@@ -2,6 +2,8 @@
 
 Reel disegnati tutti dal codice con HyperFrames 0.10.15 (`HYPERFRAMES_NO_TELEMETRY=1`). Qui solo codice: voci, musiche, effetti e immagini stanno nel magazzino `da-vicino-materiali`.
 
+> **Dal 27/12/2026 i reel nuovi li fa un turno automatico, a partire dai buchi:** istruzioni in `produzione/ISTRUZIONI.md`, storie in `produzione/storie.csv`, prenotazioni in `produzione/prese/`. Le ricerche delle rubriche che non ne avevano una: `ricerca/METODO.md`. Il pacco si aggiorna con `produzione/pacco.sh` (primo giorno vuoto di ogni pagina, poi doppie uscite dove c'è margine).
+
 ## Cominciare da zero in una chat nuova
 1. Collegare con `add_repo` (accesso push) `QuartieriNews/da-vicino-macchina` in `/home/claude/da-vicino-macchina` (ramo `main`, clone leggero `--filter=blob:none`: i video del repository pesano 5 GB) e `QuartieriNews/da-vicino-materiali` in `/home/claude/da-vicino-materiali` (`--filter=blob:none --sparse`).
 2. `bash /home/claude/da-vicino-macchina/formati-nuovi/ambiente.sh` prepara `/home/claude/lab` (provato da zero il 23/12: 10 secondi).

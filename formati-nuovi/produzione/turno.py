@@ -1,0 +1,89 @@
+"""turno.py : attrezzi del turno di produzione (ISTRUZIONI.md). Una storia presa da un turno non la prende un altro.
+  scegli [giri.json]                               i buchi, dal piu' urgente, con la prima storia pronta di ognuno
+  scheda <schede.json> <quartiere> <rubrica>       le prime 3 schede della ricerca non ancora usate
+  prenota <quartiere> <rubrica> <id> "<titolo>" [n della riga di storie.csv]     la blocca per questo turno (push su main)
+  voce <id> <token>                                registra UNA richiesta di voce; si ferma se il giorno e' finito
+  fatto <id> | lascia <id> "<motivo>"              chiude la prenotazione
+  oggi                                             riepilogo delle ultime 24 ore"""
+import csv,datetime as dt,glob,json,os,re,subprocess,sys,unicodedata,urllib.request
+P=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(P); R=os.path.dirname(F); sys.path.insert(0,f"{F}/ricerca")
+import ricerca
+TETTO=40        # richieste di voce al giorno per tutti i turni (la chiave ne ha 100, divise con le altre chat)
+META=36         # reel per pagina nei prossimi 28 giorni: 28 giorni pieni piu' 2 doppie uscite a settimana (weekend e partite ne fanno altre 2; Riccardo, 27/12)
+SCADE=3         # ore: una prenotazione piu' vecchia e mai chiusa torna libera
+PESO={"perche":1.6,"il-quizzone":1.2,"chi-era":1.2,"vip-del-quartiere":1.0,"scritto-qui":.7,"una-e-falsa":.5}
+SCHEDE={"perche":"perche","il-quizzone":"quizzone","scritto-qui":"scritto-qui","chi-era":"chi-era","vip-del-quartiere":"vip"}
+NOMI={"chi-era":"Chi era?","vip-del-quartiere":"I VIP del quartiere","perche":"Perché…?","il-quizzone":"Il Quizzone","scritto-qui":"Scritto qui","una-e-falsa":"Una è falsa"}
+RUB={v:k for k,v in NOMI.items()}; ora=lambda: dt.datetime.now(dt.timezone.utc)
+def git(*a,ok=False): return subprocess.run(["git","-C",R,*a],capture_output=True,text=True,check=ok)
+def raw(f): return json.load(urllib.request.urlopen("https://raw.githubusercontent.com/QuartieriNews/da-vicino-macchina/uscite/"+f,timeout=60))
+def prese(): return [json.load(open(f,encoding="utf8")) for f in glob.glob(f"{P}/prese/*.json")]
+def eta(r): return (ora()-dt.datetime.fromisoformat(r["quando"])).total_seconds()/3600
+def viva(r): return r["stato"]=="fatto" or r["stato"]=="presa" and eta(r)<SCADE
+def salva(r,msg):
+    f=f"{P}/prese/{r['id']}.json"; json.dump(r,open(f,"w",encoding="utf8"),ensure_ascii=False,indent=1); git("add",f); git("-c","user.name=Turno produzione","-c","user.email=noreply@anthropic.com","commit","-q","-m",msg)
+    for _ in range(5):
+        p=git("push","-q","origin","HEAD:main")
+        if p.returncode==0: return True
+        q=git("pull","-q","--rebase","origin","main")
+        if q.returncode: git("rebase","--abort"); git("fetch","-q","origin","main"); git("reset","-q","--hard","origin/main"); return False
+    sys.exit("push non riuscito: "+p.stderr[-300:])
+def consegne(q):
+    git("fetch","-q","--depth","1","origin",f"+refs/heads/nuovo-{q}:refs/remotes/origin/nuovo-{q}"); o=[]
+    for f in git("ls-tree","--name-only",f"origin/nuovo-{q}").stdout.split("\n"):
+        if f.endswith(".json"):
+            try: o.append(json.loads(git("show",f"origin/nuovo-{q}:{f}").stdout))
+            except Exception: pass
+    return o
+def scegli(G):
+    U=raw("uscite.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); PR=[r for r in prese() if viva(r)]; giri={d["id"]:d.get("data",d) for d in G}; ST=list(csv.DictReader(open(f"{P}/storie.csv",encoding="utf8"))); usate={str(r.get("riga")) for r in PR}; out=[]
+    datate=("Il weekend","Tutti al campo","La schedina del quartiere"); giorni=[(oggi+dt.timedelta(i)).isoformat() for i in range(1,29)]
+    for q,p in PG.items():
+        mie=[u for u in U if u["account"]==q]; C=consegne(q); ids={u["id"] for u in mie}; attesa=[c for c in C if c["id"] not in ids and c.get("rubrica") not in("il-weekend","tutti-al-campo") and c.get("esito")!="no"]; mp=[r for r in PR if r["quartiere"]==q and r["id"] not in ids and r["id"] not in{c["id"] for c in attesa}]
+        pieni={u["data"] for u in mie if u["rubrica"] not in datate}; cop=sum(g in pieni for g in giorni)+sum(1 for u in mie if u["data"] in giorni and u["rubrica"] not in datate and sum(z["data"]==u["data"] and z["rubrica"] not in datate for z in mie)>1)//2+len(attesa)+len(mp); vuoto=next((g for g in giorni if g not in pieni),"")
+        n={k:0 for k in PESO}
+        for x in [RUB.get(u["rubrica"]) for u in mie]+[c.get("rubrica") for c in attesa]+[r["rubrica"] for r in mp]:
+            if x in n: n[x]+=1
+        manca=META-cop
+        if manca<=0: continue
+        urg=(8 if p.get("asset_id") else 0)+(10 if p.get("asset_id") and vuoto and vuoto<=(oggi+dt.timedelta(9)).isoformat() and len(attesa)+len(mp)<3 else 0)
+        for k,w in PESO.items():
+            s=[r for r in ST if r["quartiere"]==q and r["rubrica"]==k and r["n"] not in usate and r["stato"]!="laboratorio"]; s.sort(key=lambda r:("pronta","manca","testo da c","testo da s").index(next(z for z in("pronta","manca","testo da c","testo da s") if r["stato"].startswith(z))))
+            c=ricerca.CAMPO.get(SCHEDE.get(k,""),""); sch=giri.get(q,{}).get(c,0) if c else 0
+            if k=="una-e-falsa": s=[r for r in s if r["stato"].startswith("pronta")]
+            if not s and not sch: continue
+            bonus=5 if s and s[0]["stato"].startswith("pronta") else 1.0
+            out.append((round((manca+urg)*w*bonus/(n[k]+1.5),2),q,k,n[k],cop,vuoto,s[0] if s else None,sch))
+    out.sort(key=lambda x:-x[0]); print("voci registrate oggi dai turni:",voci_oggi(),"su",TETTO)
+    for x in out[:12]:
+        st=x[6]; print(f"{x[0]:6} {x[1]:16} {x[2]:18} gia' {x[3]:2} · pronti {x[4]:2}/36 · primo giorno vuoto {x[5] or '-'} · "+(f"riga {st['n']}: {st['storia']} ({st['stato']}; {st['serve']}){' id '+st['id_vecchio'] if st['id_vecchio'] else ''}" if st else f"{x[7]} schede: dati/{x[1]}-{SCHEDE[x[2]]}.json"))
+    if not out: print("NIENTE DA FARE: tutte le pagine hanno i reel per 28 giorni, doppie uscite comprese, o mancano le storie")
+def voci_oggi():
+    z=ora()-dt.timedelta(hours=8); g=z.date().isoformat()   # il contatore di Google riparte alle 9 di Roma
+    return sum(1 for r in prese() for v in r.get("voci",[]) if (dt.datetime.fromisoformat(v["quando"])-dt.timedelta(hours=8)).date().isoformat()==g)
+def parole(s): return {w for w in re.findall(r"[a-z]{4,}",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode())}-{"viale","piazza","largo","quartiere","perche","nella","della","dello","delle","degli","roma","sotto","sono","quale"}
+if __name__=="__main__":
+    a=sys.argv[1:] or ["oggi"]
+    if a[0]=="scegli": scegli(ricerca.leggi(a[1]) if len(a)>1 else [])
+    elif a[0]=="scheda":
+        S=json.load(open(a[1],encoding="utf8")); G=[parole(t) for _,t in ricerca.gia(a[2])]; n=0
+        for x in sorted(S,key=lambda x:(bool(x.get("secondaria")),x.get("rank",999))):
+            if not str(x.get("verifica","")).startswith("confermato") or x.get("nel_quartiere") is False or x.get("politico_in_carica") or "SENZA FOTO" in str(x.get("dubbi","")): continue
+            k=parole((x.get("via") or "")+" "+re.sub(r"\(.*?\)","",x.get("persona") or "") if a[3] in("chi-era","vip-del-quartiere","vip") else (x.get("titolo") or "")+" "+(x.get("libro") or ""))
+            if k and any(len(k&g)>=max(1,min(2,len(k))) for g in G): continue
+            print(json.dumps(x,ensure_ascii=False,indent=1)); n+=1
+            if n==3: break
+        print(n,"schede libere mostrate")
+    elif a[0]=="prenota":
+        q,k,i,t=a[1:5]; assert q in ricerca.ID and k in PESO and re.fullmatch(r"[a-z0-9-]+",i); git("fetch","-q","origin","main"); git("reset","-q","--hard","origin/main")
+        v=[r for r in prese() if viva(r) and (r["id"]==i or len(a)>5 and str(r.get("riga"))==a[5])]
+        if v: sys.exit(f"GIA' PRESA da un altro turno: {v[0]['id']} ({v[0]['stato']}). Scegline un'altra.")
+        r=dict(id=i,quartiere=q,rubrica=k,titolo=t,riga=a[5] if len(a)>5 else "",stato="presa",quando=ora().isoformat(timespec="seconds"),voci=[])
+        print("PRENOTATA",i) if salva(r,f"turno: prende {i}") else sys.exit("GIA' PRESA mentre prenotavi: scegline un'altra.")
+    elif a[0] in("voce","fatto","lascia"):
+        git("pull","-q","--rebase","origin","main"); r=next(x for x in prese() if x["id"]==a[1])
+        if a[0]=="voce":
+            r.setdefault("voci",[]).append(dict(quando=ora().isoformat(timespec="seconds"),token=int(a[2]))); salva(r,f"turno: voce {a[1]}"); n=voci_oggi(); print("voci di oggi:",n,"su",TETTO,"· costo di questa circa",round(int(a[2])*20/1e6*.93,3),"euro")
+        else: r["stato"]="fatto" if a[0]=="fatto" else "lasciata"; r["chiusa"]=ora().isoformat(timespec="seconds"); r["motivo"]=a[2] if len(a)>2 else ""; salva(r,f"turno: {r['stato']} {a[1]}"); print(r["stato"],a[1])
+    elif a[0]=="oggi":
+        L=sorted([r for r in prese() if eta(r)<24],key=lambda r:r["quando"]); [print(r["stato"],r["quartiere"],NOMI[r["rubrica"]],"·",r["titolo"],r.get("motivo","")) for r in L]; print(len(L),"prese,",sum(r["stato"]=="fatto" for r in L),"fatte, voci",voci_oggi(),"su",TETTO)

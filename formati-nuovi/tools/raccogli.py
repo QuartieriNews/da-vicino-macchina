@@ -15,6 +15,7 @@ for q in Q:
         if not r: print("non e' nel pacco:",q,c["id"],c["esito"]); continue
         if c["esito"]!="si" or v not in T: print("aspetta:",q,r["data"],c["id"],c["esito"]); continue
         ora=g("ls-tree","HEAD",r["file"],text=True).split()
+        if r.get("apertura") and c.get("quando","")[:16]<="2026-12-27T01:10" and not os.environ.get("ANCHE_APERTURE"): continue   # inizio rifatto direttamente nel pacco (26-27/12): la consegna vecchia non deve rimettere l'inizio debole
         if ora and ora[2]==T[v] and r.get("didascalia")==c["didascalia"] and r.get("variante")==c["variante"]: continue
         print("nel pacco:",r["data"],r["ora"],q,c["id"],c["variante"]); n+=1
         if secco: continue

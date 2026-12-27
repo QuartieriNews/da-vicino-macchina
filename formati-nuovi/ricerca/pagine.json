@@ -1,0 +1,207 @@
+{
+ "pagine": [
+  {
+   "id": "ostia",
+   "nome": "Ostia",
+   "municipio": "X",
+   "colore": "#1F6E9C",
+   "a_voce": "a Ostia",
+   "zone": "Lido di Ostia, Ostia Antica, Castel Fusano, Idroscalo, Casal Palocco, Axa, Infernetto (non Acilia, Dragona, Casal Bernocchi: hanno la loro pagina)"
+  },
+  {
+   "id": "prati",
+   "nome": "Prati",
+   "municipio": "I",
+   "colore": "#8E3B46",
+   "a_voce": "nel quartiere Prati (mai solo «a Prati» nella prima frase)",
+   "zone": "Prati, Della Vittoria, Mazzini, piazza Cavour, via Cola di Rienzo, piazza Risorgimento, Trionfale basso; bordo: Borgo"
+  },
+  {
+   "id": "monteverde",
+   "nome": "Monteverde",
+   "municipio": "XII",
+   "colore": "#2F6B45",
+   "a_voce": "a Monteverde",
+   "zone": "Monteverde Vecchio e Nuovo, Donna Olimpia, Gianicolense, Villa Pamphilj, Villa Sciarra, Colli Portuensi, Gianicolo"
+  },
+  {
+   "id": "garbatella",
+   "nome": "Garbatella",
+   "municipio": "VIII",
+   "colore": "#B04E37",
+   "a_voce": "alla Garbatella",
+   "zone": "Garbatella, Ostiense, San Paolo, Montagnola, Tor Marancia, Navigatori"
+  },
+  {
+   "id": "centocelle",
+   "nome": "Centocelle",
+   "municipio": "V",
+   "colore": "#6A4C8C",
+   "a_voce": "a Centocelle",
+   "zone": "Centocelle, Alessandrino, Quarticciolo, Tor Tre Teste, Gordiani, Prenestino, Villa De Sanctis; bordo: Torpignattara, Pigneto"
+  },
+  {
+   "id": "montesacro",
+   "nome": "Montesacro",
+   "municipio": "III",
+   "colore": "#4F6B3A",
+   "a_voce": "a Montesacro",
+   "zone": "Città Giardino, Talenti, Tufello, Val Melaina, Vigne Nuove, Serpentara, Nuovo Salario, Bufalotta, Conca d'Oro, Ponte Nomentano, Fidene"
+  },
+  {
+   "id": "pietralata",
+   "nome": "Pietralata",
+   "municipio": "IV",
+   "colore": "#A1462F",
+   "a_voce": "a Pietralata",
+   "zone": "Pietralata, Tiburtino, Casal Bruciato, Ponte Mammolo, Rebibbia, Casal de' Pazzi, San Basilio, Portonaccio"
+  },
+  {
+   "id": "torre-angela",
+   "nome": "Torre Angela",
+   "municipio": "VI",
+   "colore": "#A85A22",
+   "a_voce": "a Torre Angela",
+   "zone": "Torre Angela, Tor Bella Monaca, Torre Maura, Torre Gaia, Giardinetti, Borghesiana, Finocchio, Ponte di Nona, Lunghezza, Tor Vergata"
+  },
+  {
+   "id": "trieste-salario",
+   "nome": "Trieste-Salario",
+   "municipio": "II",
+   "colore": "#2F5D8A",
+   "a_voce": "nei quartieri Trieste e Salario",
+   "zone": "Trieste, Salario, Coppedè, Africano (viale Libia), Nomentano, Villa Ada, Villa Torlonia, Villa Paganini; bordo: Parioli"
+  },
+  {
+   "id": "marconi",
+   "nome": "Marconi",
+   "municipio": "XI",
+   "colore": "#7E5A2E",
+   "a_voce": "nel quartiere Marconi",
+   "zone": "viale Marconi, Portuense, Magliana, Trullo, Corviale, Pian Due Torri, Villa Bonelli, ponte Marconi"
+  },
+  {
+   "id": "aurelio",
+   "nome": "Aurelio",
+   "municipio": "XIII",
+   "colore": "#7F6219",
+   "a_voce": "nel quartiere Aurelio",
+   "zone": "Aurelio, Boccea, Valle Aurelia, Baldo degli Ubaldi, Gregorio VII, Cornelia, Casalotti, Montespaccato, Villa Carpegna"
+  },
+  {
+   "id": "cassia",
+   "nome": "Cassia",
+   "municipio": "XV",
+   "colore": "#4B4F7A",
+   "a_voce": "nei quartieri lungo la Cassia (mai «quartiere Cassia»)",
+   "zone": "Cassia, Tomba di Nerone, La Giustiniana, La Storta, Olgiata, Cesano, Isola Farnese, Grottarossa alta (non Ponte Milvio, Vigna Clara, Fleming, Labaro, Prima Porta: sono di Roma Nord)"
+  },
+  {
+   "id": "torrino",
+   "nome": "Eur Torrino",
+   "municipio": "IX",
+   "colore": "#2B7A78",
+   "a_voce": "nei quartieri Eur e Torrino",
+   "zone": "Eur, Torrino, Mostacciano, Spinaceto, Tor de' Cenci, Decima, Vitinia, Laurentino, Fonte Ostiense, Mezzocammino"
+  },
+  {
+   "id": "acilia",
+   "nome": "Acilia",
+   "municipio": "X",
+   "colore": "#5B7F2B",
+   "a_voce": "ad Acilia",
+   "zone": "Acilia, Dragona, Dragoncello, Casal Bernocchi, Centro Giano, Monti di San Paolo, Poggio di Acilia, Madonnetta, Malafede, Villaggio San Giorgio e San Francesco"
+  },
+  {
+   "id": "roma-nord",
+   "nome": "Roma Nord",
+   "municipio": "XV e II",
+   "colore": "#35526E",
+   "a_voce": "a Roma Nord (mai «quartiere»)",
+   "zone": "Ponte Milvio, Vigna Clara, Fleming, Corso Francia, Tor di Quinto, Camilluccia, Foro Italico, Flaminio, Saxa Rubra, Labaro, Prima Porta"
+  },
+  {
+   "id": "primavalle",
+   "nome": "Primavalle",
+   "municipio": "XIV",
+   "colore": "#9C3F5E",
+   "a_voce": "a Primavalle",
+   "zone": "Primavalle, Torrevecchia, Monte Mario, Balduina, Trionfale alto, Ottavia, Pineta Sacchetti, Torresina, Santa Maria della Pietà"
+  },
+  {
+   "id": "cinecitta",
+   "nome": "Cinecittà",
+   "municipio": "VII",
+   "colore": "#23434F",
+   "a_voce": "nel quartiere Cinecittà",
+   "zone": "Cinecittà, Don Bosco, Tuscolano, Quadraro, Quarto Miglio, Appio Claudio, Lamaro, Romanina, Parco degli Acquedotti, Capannelle"
+  }
+ ],
+ "ordine_primo_giro": {
+  "perche": [
+   "pietralata",
+   "torre-angela",
+   "trieste-salario",
+   "marconi",
+   "aurelio",
+   "cassia",
+   "centocelle",
+   "garbatella",
+   "montesacro",
+   "monteverde",
+   "ostia",
+   "prati",
+   "torrino",
+   "acilia",
+   "roma-nord",
+   "primavalle",
+   "cinecitta"
+  ],
+  "quizzone": [
+   "pietralata",
+   "torre-angela",
+   "torrino",
+   "cassia",
+   "trieste-salario",
+   "marconi",
+   "aurelio",
+   "ostia",
+   "prati",
+   "monteverde",
+   "garbatella",
+   "centocelle",
+   "montesacro",
+   "acilia",
+   "roma-nord",
+   "primavalle",
+   "cinecitta"
+  ],
+  "scritto-qui": [
+   "torre-angela",
+   "pietralata",
+   "trieste-salario",
+   "cassia",
+   "marconi",
+   "aurelio",
+   "torrino",
+   "acilia",
+   "roma-nord",
+   "cinecitta",
+   "primavalle",
+   "ostia",
+   "centocelle",
+   "montesacro",
+   "garbatella",
+   "monteverde",
+   "prati"
+  ],
+  "chi-era": [
+   "acilia",
+   "roma-nord"
+  ],
+  "vip": [
+   "roma-nord",
+   "acilia"
+  ]
+ }
+}
