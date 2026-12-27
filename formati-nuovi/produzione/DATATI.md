@@ -25,3 +25,6 @@ In un turno se ne possono fare fino a 4, prima degli altri reel. La grafica non 
 3. Commit, push, `produzione/pacco.sh`: i reel controllati entrano nel pacco e il turno delle 13:47 li programma su Meta.
 **Venerdì mattina:** `scarica.py`, `calcio.py`, `controlla.py <venerdì>` senza «correggi»: se una partita di oggi è cambiata e il reel è già programmato, si avvisa subito Riccardo (pagina, partita, che cosa cambia): i post su Meta li sposta solo la sua chat del laboratorio.
 **Una volta al mese** (mercoledì, quando mancano le schede dei venerdì nelle 5 settimane dopo): si allunga il calendario delle partite con i passi di `calcio/piano-mese/LEGGIMI.md` (`W` in `scelte.py`, `VEN` in `schede_campo.py`), si aggiungono le righe a `piano/datati.csv` agli stessi orari di gennaio e si segnano `pronta` con `CALENDARIO=1`.
+
+## Spese
+Ogni richiesta di voce si conta con `turno.py voce <id> <token>` (l'id prenotato). **Non aprire `claude/spese-strumenti.md`: è lunghissimo**; il totale del giorno va in `claude/spese-turni.md`, lo scrive il turno delle 20. Vale anche se il messaggio dell'attività nomina ancora l'altro documento.
