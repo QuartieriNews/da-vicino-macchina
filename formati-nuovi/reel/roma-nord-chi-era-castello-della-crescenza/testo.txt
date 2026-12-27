@@ -1,0 +1,21 @@
+A Roma Nord c'è un castello, ma il suo ritratto è a New York.
+È il castello della Crescenza, e la via porta il suo nome.
+Ma chi era la Crescenza?
+Non era una donna. Era una famiglia: i Crescenzi.
+Il castello era una fortezza del Medioevo. Loro ne fanno una casa di campagna.
+Verso il 1648 lo dipinge un pittore francese: Claude Lorrain.
+Lui, di solito, i castelli se li inventa.
+Questo no.
+Oggi il quadro è al Metropolitan, a New York.
+Il castello è ancora qui, vicino alla Flaminia.
+E tu, quale posto di Roma Nord faresti dipingere?
+
+Apertura che coinvolge: «Un castello a Roma Nord… col ritratto a New York?», a schermo dal primo fotogramma; a voce entro 4 secondi.
+
+Fonti rilette il 28/12/2026:
+- Metropolitan Museum of Art https://www.metmuseum.org/art/collection/search/435909 (1648-50; «represents an existing building rather than one taken from his imagination»; fortezza medievale diventata casa di campagna, dei Crescenzi)
+- Associazione Dimore Storiche Italiane https://www.dimorestoricheitaliane.it/en/structures/castello-di-tor-crescenza/ (torre del 1100, castello dei Crescenzi nel Quattrocento, vicino a via Flaminia, zona Corso Francia; tra i pittori ispirati dal luogo cita Claude Lorrain)
+Tolte dalla voce tre righe della lettura originale (rn-crescenza): «È l'unico edificio vero di tutti i suoi quadri» (lo dice solo il Met, ma Claude dipinse anche altri luoghi veri) e le due sulla conca e sulla roccia (nessuna fonte aperta le conferma). La cartella della voce ridotta e' voci/rn-castello, fatta con le righe 0-7 e 11-13.
+Immagini dal magazzino: chi-era-roma-nord-view-of-la-crescenza-claude-lorrain.jpg, -ritratto-di-claude-lorrain.jpg, -castello-di-torcrescenza-edera.jpg. Ritagli: ritagli.py.
+Pause usate con nuovo.py: PAUSE="1:0.10,2:0.35,3:0.85,4:0.25,5:0.40,6:0.15,7:0.50,8:0.75,9:0.75,10:0.65" CODA=2.4.
+Pezzi riusabili nella scena: cornice() dorata, tela() (quadro con lo zoom sul dettaglio), grattacieli(), taxi, rocca() (fortezza o casa di campagna), strappo in orizzontale tra due scene (s4), finto() castelli sulle nuvole, pittore() con tavolozza e pennello, foto() con i cerchi rossi, gallina().
