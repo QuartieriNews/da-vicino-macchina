@@ -1,0 +1,28 @@
+Ad Acilia, un campione l'hanno scoperto con la testa dentro un cofano.
+Si chiama Rigivan Ganeshamoorthy. Per tutti, Rigi.
+Cresce a Dragona, e qui fa le elementari e le medie.
+Dopo una malattia e una caduta, si muove in carrozzina.
+Prova il basket, ma è troppa fatica.
+Poi un giorno è nell'officina di un amico, e sta smontando un motore.
+Lo vede una donna della federazione, e non ci crede: vieni al campo, gli dice.
+Primo settembre 2024, Parigi, Paralimpiadi: lancio del disco.
+Rigi lancia, ed è record del mondo.
+Lancia ancora: record.
+E ancora: ventisette metri e sei centimetri.
+Tre record e un oro, tutto in una gara.
+Torna a Dragona, e una signora gli chiede se la medaglia è sua.
+E lui risponde: questa è di Dragona.
+E tu, a chi la dedicheresti una medaglia d'oro?
+
+Apertura che coinvolge: il campione «con la testa dentro un cofano», a voce e a schermo da 0 a 4 secondi.
+
+Fonti lette il 27/12/2026:
+- Avvenire https://www.avvenire.it/agora/pagine/rigivan-l-uomo-dal-braccio-d-oro-due-mesi-di-gare-e-un-record (cresciuto a Dragona, elementari e medie; officina di un amico, «quando mi ha visto smontare il motore… oppure muovermi dentro il cofano è rimasta incredula»: Arianna Mainardi, allora alla Fispes; malattia nel 2017, poi le cadute; si è costruito da solo la sedia per lanciare)
+- Fanpage, 5/9/2024 https://www.fanpage.it/sport/altri-sport/rigivan-torna-a-dragona-dopo-loro-chi-fa-la-cacio-e-pepe-piu-buona-lo-porto-con-me-a-los-angeles/ («Questa è di Dragona» alla signora; «detto Rigi»; il coro «Grande Rigi»)
+- Il Post, 1/9/2024 https://www.ilpost.it/2024/09/01/rigivan-ganeshamoorthy-oro-lancio-del-disco-record-mondo/ (tre record nella stessa gara: 25,48, 25,80, 27,06)
+- Open, 2/9/2024 https://www.open.online/2024/09/02/chi-e-rigivan-ganeshamoorthy-atleta-italiano-paralimpico-lancio-disco-video («il basket era troppo faticoso per me»; le stesse tre misure)
+- Il Foglio, 2/9/2024 https://ilfoglio.it/sport/2024/09/02/news/rigivan-ganeshamoorthy-molto-piu-di-un-oro-alle-paralimpiadi--104106
+Fonti discordi: su quali lanci della serie siano stati i tre record (Il Post: dal secondo al quarto; Open: secondo e quinto): nel reel non si dice.
+Nella didascalia niente nome della malattia. Il volto e' un burattino, non un ritratto.
+Immagini: vip-discobolo-lancellotti-01.jpg, vip-la-tour-eiffel-1889-01.jpg (magazzino), ritagli con ritagli.py.
+Pause usate con nuovo.py: PAUSE="1:0.34,7:0.75,8:0.42,12:0.5,14:0.55". Pezzi riusabili nella scena: carr() (carrozzina di fronte e sedia da lancio), spalle(), autoFronte(), motore(), folla(), tabella().
