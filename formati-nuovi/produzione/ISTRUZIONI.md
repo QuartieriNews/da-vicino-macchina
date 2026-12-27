@@ -1,6 +1,6 @@
 # Turno di produzione dei reel «da vicino» (dal 27/12/2026)
 
-Richiesta di Riccardo (27/12, 9:42): reel nuovi di continuo, finché ci sono contenuti, partendo **dai buchi** (pagine e rubriche che ne hanno meno), nel modo migliore di oggi, pensati per i social: un fatto forte nei primi 3-5 secondi e l'invito a seguire la pagina dentro il reel. **Un turno = un reel**, dall'inizio alla fine. Nessuno guarda: non si fanno domande, si decide.
+Richiesta di Riccardo (27/12, 9:42): reel nuovi di continuo, finché ci sono contenuti, partendo **dai buchi** (pagine e rubriche che ne hanno meno), nel modo migliore di oggi, pensati per i social: un fatto forte nei primi 3-5 secondi e l'invito a seguire la pagina dentro il reel. **Un turno all'ora, due reel per turno**, uno dopo l'altro (le attività programmate non possono girare più spesso di una volta all'ora). Meglio uno buono che due così così. Nessuno guarda: non si fanno domande, si decide.
 
 ## 0. Ambiente (circa 2 minuti)
 1. `add_repo` con accesso push: `QuartieriNews/da-vicino-macchina` e `QuartieriNews/da-vicino-materiali`. Se uno dei due non si raggiunge: messaggio a Riccardo in una riga e fine.
@@ -49,9 +49,9 @@ Richiesta di Riccardo (27/12, 9:42): reel nuovi di continuo, finché ci sono con
 ## 5. Consegna e pacco
 1. Didascalia come nei modelli: la domanda o il gancio, la storia in 4-6 frasi, la domanda finale, «Scrivilo nei commenti.», «Fonti: …», eventuali crediti, «Disegni: Quartieri News.», hashtag. Per il Quizzone anche il raddoppio e la sua risposta in fondo.
 2. `python3 tools/consegna.py <n> <quartiere> <id> didascalia.txt <variante> si`, poi `python3 tools/salva.py <n> <quartiere>-<rubrica>-<slug> "<Rubrica>" "<Quartiere · titolo>" "voce <nome>, una lettura"` e copiare in quella cartella `testo.txt` con le fonti, poi `turno.py fatto <id>`.
-3. **Nel pacco:** `bash /home/claude/da-vicino-macchina/formati-nuovi/produzione/pacco.sh`. Dà a ogni reel il primo giorno vuoto della sua pagina e, dove c'è margine, le doppie uscite (regola in `tools/calendario_pagine.py`). **Mai `raccogli.py`** nei turni, mai toccare a mano `uscite.json`, mai `--force`. Le pagine senza Facebook e Instagram aspettano da sole.
+3. **Nel pacco:** `bash /home/claude/da-vicino-macchina/formati-nuovi/produzione/pacco.sh`. Dà a ogni reel il primo giorno vuoto della sua pagina e, dove c'è margine, le doppie uscite (regola in `tools/calendario_pagine.py`: 4 giorni doppi a settimana, **mai più di 3 reel della stessa rubrica nella stessa settimana**). **Mai `raccogli.py`** nei turni, mai toccare a mano `uscite.json`, mai `--force`. Le pagine senza Facebook e Instagram aspettano da sole.
 4. Mai aprire browser, Facebook o Instagram: su Meta programma il suo turno.
 5. Spesa: una riga in `claude/spese-strumenti.md` (tabella della settimana in corso, con `project_write` e `edits`): data e ora, «Turno di produzione», Gemini TTS, storia, token, euro.
 
 ## 6. Messaggi a Riccardo
-Nessun messaggio per ogni reel: li vede nella pagina «Calendario da vicino». `SendUserMessage` solo se: un repository non si raggiunge; la voce risponde «credito finito» (402); tre storie di fila lasciate; oppure se il turno parte **tra le 20:00 e le 20:29 di Roma**: riepilogo del giorno in 6 righe (`turno.py oggi`): quanti reel, per quali pagine e rubriche, quali lasciati e perché, voci usate e spesa. Italiano semplice.
+Nessun messaggio per ogni reel: li vede nella pagina «Calendario da vicino». `SendUserMessage` solo se: un repository non si raggiunge; la voce risponde «credito finito» (402); tre storie di fila lasciate; oppure se il turno parte **tra le 20:00 e le 20:59 di Roma**: riepilogo del giorno in 6 righe (`turno.py oggi`): quanti reel, per quali pagine e rubriche, quali lasciati e perché, voci usate e spesa. Italiano semplice.
