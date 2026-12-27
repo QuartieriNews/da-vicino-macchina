@@ -47,13 +47,14 @@ def scegli(G):
             if x in n: n[x]+=1
         manca=META-cop
         if manca<=0: continue
-        urg=(8 if p.get("asset_id") else 0)+(10 if p.get("asset_id") and vuoto and vuoto<=(oggi+dt.timedelta(9)).isoformat() and len(attesa)+len(mp)<3 else 0)
+        on=bool(p.get("asset_id")); vv=[(dt.date.fromisoformat(g)-oggi).days for g in giorni[:14] if g not in pieni][len(attesa)+len(mp):]   # giorni vuoti vicini, tolti quelli gia' coperti da reel in arrivo
+        urg=(8+(60 if vv and vv[0]<=7 else 25 if vv and vv[0]<=9 else 12 if vv else 0)) if on else 0
         for k,w in PESO.items():
             s=[r for r in ST if r["quartiere"]==q and r["rubrica"]==k and r["n"] not in usate and r["stato"]!="laboratorio"]; s.sort(key=lambda r:("pronta","manca","testo da c","testo da s").index(next(z for z in("pronta","manca","testo da c","testo da s") if r["stato"].startswith(z))))
             c=ricerca.CAMPO.get(SCHEDE.get(k,""),""); sch=giri.get(q,{}).get(c,0) if c else 0
             if k=="una-e-falsa": s=[r for r in s if r["stato"].startswith("pronta")]
             if not s and not sch: continue
-            bonus=5 if s and s[0]["stato"].startswith("pronta") else 1.0
+            bonus=(2.5 if s and s[0]["stato"].startswith("pronta") else 1.0)*(1 if on else .4)   # prima le pagine che escono gia'; quelle da aprire intanto si riempiono piu' piano
             out.append((round((manca+urg)*w*bonus/(n[k]+1.5),2),q,k,n[k],cop,vuoto,s[0] if s else None,sch))
     out.sort(key=lambda x:-x[0]); print("voci registrate oggi dai turni:",voci_oggi(),"su",TETTO)
     for x in out[:12]:
