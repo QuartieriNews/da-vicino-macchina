@@ -54,4 +54,4 @@ Stesse regole di `REGOLE-AGENTI.md` della pagina «Soggetti da vicino» (leggerl
 2. Si cerca e si scrivono le schede in `nuove.jsonl`: il 30% in più del minimo.
 3. **Verifica separata**: un agente nuovo, che non ha cercato, riceve solo le schede e riapre le fonti. Per ognuna scrive in `verifiche.jsonl` `{"titolo":"…","verifica":"confermato"}` oppure `"confermato dopo la correzione: …"` (con i campi corretti in `correzioni`), `"da rivedere: …"`, `"sbagliato: …"`.
 4. `python3 ricerca.py unisci <account> <rubrica> <vecchio.json o -> nuove.jsonl verifiche.jsonl <uscita.json>`: controlla i campi, toglie doppioni e schede sbagliate, dà id e posizione.
-5. Si pubblica il file nella pagina con `publish_files` (`mode: "patch"`, un file solo) e si aggiorna `giri/<account>`.
+5. Si pubblica il file nella pagina con `publish_files` (`mode: "patch"`, un file solo) e si aggiorna `giri2/<account>` (merge): `<campo>_stato` «fatto» o «esaurito», `<campo>` numero di schede in pagina, `<campo>_data` «gg/mm». I campi: `perche`, `quizzone`, `scritto`, `chi_era`, `vip`. **La collezione `giri` è delle due ricerche vecchie: non si scrive.**

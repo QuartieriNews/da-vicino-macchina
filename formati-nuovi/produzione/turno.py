@@ -1,5 +1,5 @@
 """turno.py : attrezzi del turno di produzione (ISTRUZIONI.md). Una storia presa da un turno non la prende un altro.
-  scegli [giri.json]                               i buchi, dal piu' urgente, con la prima storia pronta di ognuno
+  scegli [giri.json giri2.json]                             i buchi, dal piu' urgente, con la prima storia pronta di ognuno
   scheda <schede.json> <quartiere> <rubrica>       le prime 3 schede della ricerca non ancora usate
   prenota <quartiere> <rubrica> <id> "<titolo>" [n della riga di storie.csv]     la blocca per questo turno (push su main)
   voce <id> <token>                                registra UNA richiesta di voce; si ferma se il giorno e' finito
@@ -36,7 +36,7 @@ def consegne(q):
             except Exception: pass
     return o
 def scegli(G):
-    U=raw("uscite.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); PR=[r for r in prese() if viva(r)]; giri={d["id"]:d.get("data",d) for d in G}; ST=list(csv.DictReader(open(f"{P}/storie.csv",encoding="utf8"))); usate={str(r.get("riga")) for r in PR}; out=[]
+    U=raw("uscite.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); PR=[r for r in prese() if viva(r)]; giri={}; [giri.setdefault(d["id"],{}).update(d.get("data",d)) for d in G]; ST=list(csv.DictReader(open(f"{P}/storie.csv",encoding="utf8"))); usate={str(r.get("riga")) for r in PR}; out=[]
     datate=("Il weekend","Tutti al campo","La schedina del quartiere"); giorni=[(oggi+dt.timedelta(i)).isoformat() for i in range(1,29)]
     for q,p in PG.items():
         mie=[u for u in U if u["account"]==q]; C=consegne(q); ids={u["id"] for u in mie}; attesa=[c for c in C if c["id"] not in ids and c.get("rubrica") not in("il-weekend","tutti-al-campo") and c.get("esito")!="no"]; mp=[r for r in PR if r["quartiere"]==q and r["id"] not in ids and r["id"] not in{c["id"] for c in attesa}]
@@ -64,7 +64,7 @@ def voci_oggi():
 def parole(s): return {w for w in re.findall(r"[a-z]{4,}",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode())}-{"viale","piazza","largo","quartiere","perche","nella","della","dello","delle","degli","roma","sotto","sono","quale"}
 if __name__=="__main__":
     a=sys.argv[1:] or ["oggi"]
-    if a[0]=="scegli": scegli(ricerca.leggi(a[1]) if len(a)>1 else [])
+    if a[0]=="scegli": scegli([d for f in a[1:] for d in ricerca.leggi(f)])
     elif a[0]=="scheda":
         S=json.load(open(a[1],encoding="utf8")); G=[parole(t) for _,t in ricerca.gia(a[2])]; n=0
         for x in sorted(S,key=lambda x:(bool(x.get("secondaria")),x.get("rank",999))):

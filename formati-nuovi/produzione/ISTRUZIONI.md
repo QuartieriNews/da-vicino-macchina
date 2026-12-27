@@ -9,7 +9,7 @@ Richiesta di Riccardo (27/12, 9:42): reel nuovi di continuo, finché ci sono con
 4. La chiave di Gemini sta nelle istruzioni del progetto: va **solo** nel file `~/.config/davicino/gemini.key` (permessi 600), mai in un repository, in un documento o in un messaggio. I due repository vanno trattati come pubblici.
 
 ## 1. Scegliere: prima i buchi
-`cd /home/claude/da-vicino-macchina/formati-nuovi/produzione && python3 turno.py scegli giri.json` (giri.json = i documenti della collezione `giri` della pagina «Soggetti da vicino», presi con `db_query`; senza, funziona lo stesso ma non vede le schede della ricerca).
+`cd /home/claude/da-vicino-macchina/formati-nuovi/produzione && python3 turno.py scegli giri.json giri2.json` (i documenti delle collezioni `giri` e `giri2` della pagina «Soggetti da vicino», slug `105b9162-a76b-48a6-804d-ef11be241232`, presi con `db_query` e `as_file: true`; senza, funziona lo stesso ma non vede le schede della ricerca).
 - Si prende la **prima riga** dell'elenco. Se dice «riga N», la storia è in `storie.csv`: `serve` dice che cosa manca. Se dice «N schede», si legge il file della pagina «Soggetti da vicino» con `read_file` e poi `python3 turno.py scheda <file> <quartiere> <rubrica>` mostra le prime tre non ancora usate: si sceglie la più forte nei primi 5 secondi.
 - Una storia «da correggere» si corregge davvero (due fonti aperte). Se in 10 minuti non si risolve: `lascia` con il motivo e si passa alla riga dopo.
 - **Si prenota prima di lavorare:** `python3 turno.py prenota <quartiere> <rubrica> <id> "<titolo>" [N]`. Id: `chi-era-<q>-<slug>`, `vip-<q>-<slug>`, `perche-<q>-<slug>`, `quiz-quizzone-<q>-<slug>`, `scritto-qui-<q>-<slug>` (quello vecchio, se in lista c'è `id`). Se risponde «GIA' PRESA» si sceglie un'altra.

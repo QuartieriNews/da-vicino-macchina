@@ -1,6 +1,6 @@
 """ricerca.py : attrezzi della ricerca dei soggetti (METODO.md). Niente rete a parte due file pubblici del pacco.
   gia <account>                                    tutto quello che la pagina ha gia' raccontato o ha in lista
-  prossimo <giri.json> <rubrica>                   il prossimo quartiere (giri.json = elenco dei documenti della collezione «giri»)
+  prossimo <giri.json> <rubrica>                   il prossimo quartiere (giri.json = i documenti della collezione «giri2»)
   unisci <account> <rubrica> <vecchio.json|-> <nuove.jsonl> <verifiche.jsonl|-> <uscita.json>"""
 import csv,glob,json,os,re,sys,unicodedata,urllib.request
 Q=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(Q); R=os.path.dirname(F)
@@ -11,7 +11,7 @@ def slug(s): return re.sub(r"[^a-z0-9]+","-",unicodedata.normalize("NFD",s.lower
 def leggi(p):
     T=open(p,encoding="utf8").read().strip()
     if T.startswith("["): return json.loads(T)
-    return [json.loads(l) for l in T.splitlines() if l.strip()]
+    return [json.loads(l) for l in T.splitlines() if l.strip().startswith("{")]
 def gia(q):
     """lista di (rubrica, titolo) senza doppioni"""
     V=[]
