@@ -109,7 +109,7 @@ function quizzone(o){DUR=o.DUR;var tR=o.tR,gi=o.giusta,tG=[0,1,2].map(function(i
 function falsa(o){var DUR=o.DUR,f=o.falsa,tV=o.tV,tF=tV[f],PO=M.POS,TT_=o.t.map(function(q){return q-.45}),W3,uc=o.uccello||pap,TB=o.tQ-.42;
  var fl=voli(TT_.map(function(T,i){return{T:T,dur:.62,ox:M.PX,oy:M.PY,K:1,d:DD[i]}}).concat(tV.map(function(T,i){return{T:T-.1,dur:.55,ox:PO[i][0],oy:PO[i][1],K:M.KP,d:DD[(i+1)%4]}})),function(t){return[972,336]});
  M.gioco({DUR:DUR,falsa:f,seme:o.seme||0,TT:TT_,TB:TB,tQ:o.tQ,tCO:o.tQt,passo:(tV[0]-.55-o.tQt)/4,tV:tV.map(function(q){return q-.1}),tZ0:tF+.45,tZ1:(f<2?tV[f+1]-.6:o.tCi-.45),tCi:o.tCi,tScr:o.tSc,tQu:o.tNu,n:[o.tNu,o.tNu+.15,o.tNu+.3],TN:DUR-1.2,tMu:f<2?tV[f+1]-.05:1e9,soloFalsa:1,segui:o.segui,
- fin:[['L’AVEVI CAPITO?',446,104,o.tCi-.05,NE,GG,-.02],['SCRIVI 1, 2 O 3',1090,96,o.tSc-.05,RR,CC,.015],['il numero che avevi scelto',1196,56,o.tNu-.05,NE,CC,-.01]],
+ fin:o.fin||[['L’AVEVI CAPITO?',446,104,o.tCi-.05,NE,GG,-.02],['SCRIVI 1, 2 O 3',1090,96,o.tSc-.05,RR,CC,.015],['il numero che avevi scelto',1196,56,o.tNu-.05,NE,CC,-.01]],
  manifesti:o.manif,sopraM:o.sopra,vero:o.vero,
  prepara:function(){usa(K.g);AT.tempo(0);M.setG(K.g);S.terra(5);o.prepara();W3=muro(o.muro)},
  dietro:function(t){TT=t;AT.tempo(t);usa(K.g);g.drawImage(W3,-210,-240)},
