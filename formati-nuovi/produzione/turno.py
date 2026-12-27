@@ -4,7 +4,8 @@
   prenota <quartiere> <rubrica> <id> "<titolo>" [n della riga di storie.csv]     la blocca per questo turno (push su main)
   voce <id> <token>                                registra UNA richiesta di voce; si ferma se il giorno e' finito
   fatto <id> | lascia <id> "<motivo>"              chiude la prenotazione
-  oggi                                             riepilogo delle ultime 24 ore"""
+  oggi                                             riepilogo delle ultime 24 ore
+  spese                                            una riga al giorno per claude/spese-turni.md"""
 import csv,datetime as dt,glob,json,os,re,subprocess,sys,unicodedata,urllib.request
 P=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(P); R=os.path.dirname(F); sys.path.insert(0,f"{F}/ricerca")
 import ricerca
@@ -102,5 +103,11 @@ if __name__=="__main__":
         if a[0]=="voce":
             r.setdefault("voci",[]).append(dict(quando=ora().isoformat(timespec="seconds"),token=int(a[2]))); salva(r,f"turno: voce {a[1]}"); n=voci_oggi(); print("voci di oggi:",n,"su",TETTO,"· costo di questa circa",round(int(a[2])*20/1e6*.93,3),"euro")
         else: r["stato"]="fatto" if a[0]=="fatto" else "lasciata"; r["chiusa"]=ora().isoformat(timespec="seconds"); r["motivo"]=a[2] if len(a)>2 else ""; salva(r,f"turno: {r['stato']} {a[1]}"); print(r["stato"],a[1])
+    elif a[0]=="spese":
+        G={}; T=dt.timedelta(hours=1)
+        for r in prese():
+            for v in r.get("voci",[]): g=(dt.datetime.fromisoformat(v["quando"])+T).date().isoformat(); x=G.setdefault(g,[0,0]); x[0]+=1; x[1]+=v["token"]
+        fatti=lambda g:sum(1 for r in prese() if r["stato"]=="fatto" and r.get("chiusa") and (dt.datetime.fromisoformat(r["chiusa"])+T).date().isoformat()==g)
+        [print(f"| {g} | {n} | {t} | {t*20/1e6*.93:.2f} | {fatti(g)} |") for g,(n,t) in sorted(G.items())]
     elif a[0]=="oggi":
         L=sorted([r for r in prese() if eta(r)<24],key=lambda r:r["quando"]); [print(r["stato"],r["quartiere"],NOMI[r["rubrica"]],"·",r["titolo"],r.get("motivo","")) for r in L]; print(len(L),"prese,",sum(r["stato"]=="fatto" for r in L),"fatte, voci",voci_oggi(),"su",TETTO)
