@@ -1,0 +1,25 @@
+Ad Acilia c'è la piazza di un Casanova che diventò santo.
+È piazza San Leonardo da Porto Maurizio.
+Ma chi era?
+All'anagrafe, Paolo Girolamo Casanova. Nasce in Liguria, nel 1676.
+Si fa frate, e sogna di partire per la Cina.
+Un cardinale gli risponde: la tua Cina sarà l'Italia.
+E lui la gira, predicando, per più di quarant'anni.
+Nel 1750 è a Roma, e guarda il Colosseo.
+È una rovina abbandonata.
+Leonardo ci mette una grande croce e quattordici cappelline.
+È la prima Via Crucis al Colosseo.
+E secondo il Vaticano, è così che il Colosseo si salvò.
+Ad Acilia la chiesa col suo nome arriva nel 1936, e la piazza lo prende da lì.
+E tu, lo sapevi che il santo della piazza si chiamava Casanova?
+
+Fonti rilette il 27 e 28/12/2026:
+- Stato della Città del Vaticano https://vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/3121-26-november-saint-leonard-of-porto-maurizio.html (Paolo Girolamo Casanova, 20/12/1676, Porto Maurizio; «his China would be Italy»; più di quarant'anni di predicazione; quattordici cappelle e una grande croce al Colosseo; «effectively saving the monument from abandonment and decay»)
+- Regione Lazio, «Case dei Santi» https://regione.lazio.it/sites/default/files/2021-03/Case-Santi-San-Leonardo-Porto-Maurizio.pdf (nome e nascita; «Il Cardinale Colloredo gli aveva risposto: La tua Cina sarà l'Italia»)
+- «La prima Via Crucis al Colosseo»: Il Centro https://www.ilcentro.it/blog/27-dicembre-1.2759372 (27 dicembre 1750, frate Leonardo, Paolo Girolamo Casanova) e Wikipedia, Via Crucis https://it.wikipedia.org/wiki/Via_crucis (1750, 14 edicole e una grande croce; indica il venerdì santo: per questo nel reel c'è solo l'anno)
+- Il Giorno https://www.ilgiorno.it/cultura/san-leonardo-da-porto-maurizio-91ecc942 (quattordici stazioni e grande croce centrale, Anno Santo 1750)
+- 1936: Turismo Roma https://www.turismoroma.it/it/node/5208 (parrocchia eretta il 5 novembre 1936) e l'iscrizione sulla facciata, che si legge nella foto: «IN HON. S. LEONARDI A PORTV MAVRITIO A.D. MCMXXXVI»
+Il frate è disegnato come nel ritratto di Clarice Vasini del 1763: senza barba, tonsura, mantellina. Le cappelline cerchiate in rosso sono quelle vere, nella stampa di Piranesi dell'interno del Colosseo.
+Immagini nel magazzino: chi-era-acilia-san-leonardo-da-porto-maurizio-vasini-1763.jpg, chi-era-acilia-chiesa-di-san-leonardo-facciata.jpg e -campanile.jpg (Pufui PcPifpef, CC BY-SA 4.0), esperimento-colosseo-facciata-1778.jpg, esperimento-colosseo-interno.jpg. Ritagli: ritagli.py.
+Voce Umbriel già pronta, nessuna spesa. Pause usate con nuovo.py: PAUSE="2:0.30,3:1.15,7:0.70,11:0.40,12:0.70,13:0.50".
+Pezzi riusabili nella scena: burattino a due facce (s1), aureola(), targa(), sipario(), sogno() con cina(), italia() con il percorso, capra(), cappella(), croce(), cerotto(), saio() e parrucca nelle extra di persona().
