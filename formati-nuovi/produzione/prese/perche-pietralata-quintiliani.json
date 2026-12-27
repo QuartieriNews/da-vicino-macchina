@@ -4,12 +4,14 @@
  "rubrica": "perche",
  "titolo": "Perché la metro B saltava una stazione già finita?",
  "riga": "",
- "stato": "presa",
+ "stato": "fatto",
  "quando": "2026-12-27T17:32:40+00:00",
  "voci": [
   {
    "quando": "2026-12-27T17:40:45+00:00",
    "token": 1830
   }
- ]
+ ],
+ "chiusa": "2026-12-27T18:00:51+00:00",
+ "motivo": ""
 }
