@@ -13,7 +13,7 @@ META=36         # reel per pagina nei prossimi 28 giorni: 28 giorni pieni piu' 2
 SCADE=3         # ore: una prenotazione piu' vecchia e mai chiusa torna libera
 PESO={"perche":1.6,"il-quizzone":1.2,"chi-era":1.2,"vip-del-quartiere":1.0,"scritto-qui":.7,"una-e-falsa":.5}
 SCHEDE={"perche":"perche","il-quizzone":"quizzone","scritto-qui":"scritto-qui","chi-era":"chi-era","vip-del-quartiere":"vip"}
-NOMI={"chi-era":"Chi era?","vip-del-quartiere":"I VIP del quartiere","perche":"Perché…?","il-quizzone":"Il Quizzone","scritto-qui":"Scritto qui","una-e-falsa":"Una è falsa"}
+NOMI={"chi-era":"Chi era?","vip-del-quartiere":"I VIP del quartiere","perche":"Perché…?","il-quizzone":"Il Quizzone","scritto-qui":"Scritto qui","una-e-falsa":"Una è falsa","il-weekend":"Il weekend","tutti-al-campo":"Tutti al campo"}
 RUB={v:k for k,v in NOMI.items()}; ora=lambda: dt.datetime.now(dt.timezone.utc)
 def git(*a,ok=False): return subprocess.run(["git","-C",R,*a],capture_output=True,text=True,check=ok)
 def raw(f): return json.load(urllib.request.urlopen("https://raw.githubusercontent.com/QuartieriNews/da-vicino-macchina/uscite/"+f,timeout=60))
@@ -57,7 +57,24 @@ def scegli(G):
     out.sort(key=lambda x:-x[0]); print("voci registrate oggi dai turni:",voci_oggi(),"su",TETTO)
     for x in out[:12]:
         st=x[6]; print(f"{x[0]:6} {x[1]:16} {x[2]:18} gia' {x[3]:2} · pronti {x[4]:2}/36 · primo giorno vuoto {x[5] or '-'} · "+(f"riga {st['n']}: {st['storia']} ({st['stato']}; {st['serve']}){' id '+st['id_vecchio'] if st['id_vecchio'] else ''}" if st else f"{x[7]} schede: dati/{x[1]}-{SCHEDE[x[2]]}.json"))
+    D=datati(PG,U,PR,oggi)
+    if D: print("\nCON IL LORO GIORNO, da fare PRIMA degli altri (kit gia' pronto, DATATI.md):"); [print("  ",d["data"],d["ora"],d["quartiere"],d["rubrica"],d["id"],"·",d["scheda"],"·",m) for d,m in D[:15]]
     if not out: print("NIENTE DA FARE: tutte le pagine hanno i reel per 28 giorni, doppie uscite comprese, o mancano le storie")
+def datati(PG,U,PR,oggi):
+    """reel del weekend e delle partite con la scheda pronta e il video che manca, prossimi 21 giorni"""
+    o=[]; ids={u["id"] for u in U}; vive={r["id"] for r in PR}; C={}
+    f=f"{P}/laboratorio.txt"; vive|=set(open(f,encoding="utf8").read().split()) if os.path.exists(f) else set()   # quelli che sta facendo il laboratorio
+    for d in csv.DictReader(open(f"{F}/piano/datati.csv",encoding="utf8")):
+        q=d["quartiere"]; g=(dt.date.fromisoformat(d["data"])-oggi).days
+        if not 1<=g<=21 or d["id"] in ids or d["id"] in vive or not PG.get(q,{}).get("asset_id"): continue
+        if q not in C: C[q]={c["id"]:c for c in consegne(q)}
+        c=C[q].get(d["id"])
+        if c and not c.get("voce_provvisoria"): continue
+        try: S=json.load(open(f"{F}/{d['scheda']}",encoding="utf8"))
+        except Exception: continue
+        if not S.get("pronta"): continue
+        o.append((d,"voce gia' nel magazzino" if os.path.exists(f"{F}/voci/{S['voce']}.json") and S["voce"] not in open(f"{F}/piano/voci-provvisorie.txt",encoding="utf8").read().split() else "voce da registrare"))
+    return o
 def voci_oggi():
     z=ora()-dt.timedelta(hours=8); g=z.date().isoformat()   # il contatore di Google riparte alle 9 di Roma
     return sum(1 for r in prese() for v in r.get("voci",[]) if (dt.datetime.fromisoformat(v["quando"])-dt.timedelta(hours=8)).date().isoformat()==g)
@@ -75,7 +92,7 @@ if __name__=="__main__":
             if n==3: break
         print(n,"schede libere mostrate")
     elif a[0]=="prenota":
-        q,k,i,t=a[1:5]; assert q in ricerca.ID and k in PESO and re.fullmatch(r"[a-z0-9-]+",i); git("fetch","-q","origin","main"); git("reset","-q","--hard","origin/main")
+        q,k,i,t=a[1:5]; assert q in ricerca.ID and (k in PESO or k in("il-weekend","tutti-al-campo")) and re.fullmatch(r"[a-z0-9-]+",i); git("fetch","-q","origin","main"); git("reset","-q","--hard","origin/main")
         v=[r for r in prese() if viva(r) and (r["id"]==i or len(a)>5 and str(r.get("riga"))==a[5])]
         if v: sys.exit(f"GIA' PRESA da un altro turno: {v[0]['id']} ({v[0]['stato']}). Scegline un'altra.")
         r=dict(id=i,quartiere=q,rubrica=k,titolo=t,riga=a[5] if len(a)>5 else "",stato="presa",quando=ora().isoformat(timespec="seconds"),voci=[])
