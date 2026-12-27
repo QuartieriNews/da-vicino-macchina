@@ -3,6 +3,8 @@
 # e /home/claude/da-vicino-materiali (basta un clone leggero: --filter=blob:none --sparse). Si puo' rilanciare: non cancella niente.
 set -e; R=/home/claude/da-vicino-macchina/formati-nuovi; M=/home/claude/da-vicino-materiali; L=/home/claude/lab
 mkdir -p $L/voci $L/out /tmp/k; cp -r $R/kit $R/tools $L/; chmod +x $L/tools/*.sh
+# repository gia' clonati per intero dall'ambiente: senza queste righe pull e fetch scaricano anche i rami con i video (salva.py oltre 200 s, turno.py scegli 3 minuti e mezzo; 27/12)
+for d in /home/claude/da-vicino-macchina $M; do git -C $d config --replace-all remote.origin.fetch '+refs/heads/main:refs/remotes/origin/main'; git -C $d config remote.origin.promisor true; git -C $d config remote.origin.partialclonefilter blob:none; done
 for p in ffmpeg montage google-chrome node; do command -v $p >/dev/null || echo "MANCA $p"; done
 python3 -c "import faster_whisper,soundfile,scipy,google.genai" 2>/dev/null || pip install -q --break-system-packages faster-whisper soundfile scipy numpy google-genai
 cd $L/tools; [ -d node_modules/puppeteer-core -a -d node_modules/matter-js ] || npm install --silent --no-audit --no-fund
