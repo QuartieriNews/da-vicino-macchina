@@ -1,0 +1,24 @@
+A Roma Nord, al Fleming, un vicino va a restituire delle palline da ping pong.
+Suona alla porta, e gli apre Alberto Sordi, con la racchetta in mano.
+Ma la casa non è sua.
+È di Monica Vitti.
+Siamo in via Vincenzo Tiberio, negli anni Sessanta.
+Lei sta all'attico. Al piano di sopra c'è il regista Michelangelo Antonioni.
+Stanno insieme, ma hanno due case.
+E tra le due c'è un segreto: una botola.
+Si apre, e si passa da una casa all'altra senza uscire sulle scale.
+Poi, nel 1988, un incendio brucia l'appartamento.
+Lei non ci vuole tornare più.
+Eppure, la sua casa del cuore resta quella del Fleming.
+E tu, la tua casa del cuore dov'è?
+
+Apertura che coinvolge: «Chi gli apre la porta?», a schermo dal primo secondo; a voce il vicino con le palline, poi Alberto Sordi con la racchetta (5,6-9 s).
+
+Fonti lette il 27/12/2026:
+- la Repubblica, «Album Monica Vitti» (24/2/2022), PDF https://www.cinecircoloromano.it/wp-content/uploads/2022/02/ALBUM-MONICA-VITTI_compressed.pdf (p. 6: attico in via Vincenzo Tiberio, collina Fleming; Emilio Levi: «Lei abitava all'attico e Antonioni al superattico», le palline cadute nel suo giardino, «mi aprì Alberto Sordi con la racchetta da ping pong»; p. 7, 1994: «la mia casa del cuore resta quella al Fleming», «da quando andò a fuoco però non riuscivo più a viverci»; p. 11: i due appartamenti «segretamente collegati da una botola», «distrutti poi da un incendio»)
+- Secret Roma, 1/12/2026 https://secretroma.com/monica-vitti-antonioni-casa-roma-botola/ (anni Sessanta, due appartamenti sovrapposti in via Vincenzo Tiberio, lei sotto e lui sopra, botola e scala a chiocciola senza uscire sul pianerottolo)
+- Fanpage, 2/2/2022 https://www.fanpage.it/roma/monica-vitti-e-la-sua-roma-innamorata-pazza-dei-suoi-colori-senza-di-lei-sarei-molto-piu-triste/ (stessi appartamenti, anni '60, botola con scala a chiocciola)
+- Rivista Studio, 3/11/2021 https://www.rivistastudio.com/monica-vitti-90-anni/ (1988: «mentre è a Torino, un incendio distrugge la sua casa di Roma»)
+L'anno 1988 sta solo in Rivista Studio, che parla della «casa di Roma» senza dire quale; la Repubblica conferma l'incendio del Fleming senza l'anno.
+Persone: solo burattini, nessuna foto e nessuna scena di film. Immagine dal magazzino: chi-era-cassia-milvische-brug-te-rome-...jpg (Piranesi, CC0), ritaglio con ritagli.py.
+Pause usate con nuovo.py: PAUSE="1:0.30,2:0.45,3:0.35,4:0.45,7:0.35,9:0.75,11:0.45,12:0.6". Pezzi riusabili nella scena: palazzina(), casaB() (casa in sezione), chiocciola(), racchetta(), sipario(), cuore().
