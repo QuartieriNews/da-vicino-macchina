@@ -85,7 +85,7 @@ def pagina_righe(S):
 
 def monta(S):
     if os.environ.get("PROVA"): S=dict(S); global VN; VN="prova-"
-    n=S["nome"]; D=f"{L}/{n}"; q=A["quartieri"][S["quartiere"]]; a=A["aperture"][S["apertura"]]; W=Voci(); vp=S["voce"]; NP=S.get("voci_amici","wk-"); mix=[]; sfx=[]
+    n=S["nome"]; D=f"{L}/{n}"; q=A["quartieri"][S["quartiere"]]; a=A["aperture"][S["apertura"]]; W=Voci(); vp=S["voce"]; NP=S.get("voci_amici") or A.get("voci_amici",{}).get(S["quartiere"],"wk-"); mix=[]; sfx=[]
     os.makedirs(f"{D}/assets/font",exist_ok=True); os.makedirs(f"{D}/assets/img",exist_ok=True)
     NOMI={"marta":"Marta","dario":"Dario","ilaria":"Ilaria"}
     # --- la chat
