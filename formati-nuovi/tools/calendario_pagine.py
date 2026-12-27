@@ -13,6 +13,9 @@ Regole (decisione di Riccardo del 23/12, 23:51: «un unico flusso»):
   un buon vantaggio (almeno VANTAGGIO reel tra quelli già in calendario e quelli pronti) escono anche a pranzo, finché ogni
   settimana ha DOPPI giorni con due uscite (Il weekend del giovedì e le partite del venerdì contano già). Se le scorte non
   bastano non si raddoppia niente: ogni reel va prima nei giorni vuoti. Le pagine aperte da meno di 14 giorni aspettano;
+- **mai più di MASSIMO (3) reel della stessa rubrica nella stessa settimana**, da lunedì a domenica, doppie uscite comprese
+  (Riccardo, 27/12, 10:07). È una regola che non si forza: se restano solo reel di una rubrica già a 3, il reel aspetta una
+  settimana libera e il giorno resta vuoto finché non c'è un reel di un'altra rubrica;
 - entrano solo le consegne con esito «si» e il video; ordine: quello della consegna (`quando`);
 - un reel già programmato a mano (per esempio la prima uscita del 24/12, in `programmazioni.json`) entra con la sua data;
 - il video non si scarica: la riga del pacco punta allo stesso file della consegna (stesso oggetto git), quindi il
@@ -23,7 +26,7 @@ import datetime as dt, json, os, subprocess, sys
 RUBRICHE = {"chi-era": "Chi era?", "scritto-qui": "Scritto qui", "una-e-falsa": "Una è falsa", "il-quizzone": "Il Quizzone",
             "vip-del-quartiere": "I VIP del quartiere", "perche": "Perché…?", "dipinto-qui": "Dipinto qui", "il-weekend": "Il weekend"}
 secco = os.environ.get("SECCO")
-PRIMA, VANTAGGIO, DOPPI = 14, 4, 4          # giorni coperti prima di raddoppiare; reel di scorta per rubrica; giorni doppi a settimana
+PRIMA, VANTAGGIO, DOPPI, MASSIMO = 14, 4, 4, 3   # giorni coperti prima di raddoppiare; reel di scorta per rubrica; giorni doppi a settimana
 GIORNI_DOPPI = [1, 6, 2, 5, 0, 3, 4]        # martedì, domenica, mercoledì, sabato, lunedì, poi giovedì e venerdì (già doppi con weekend e partite)
 SECONDA = {"acilia": "14:15", "roma-nord": "14:20"}   # ora della seconda uscita: quella del weekend in datati.csv
 
@@ -86,6 +89,10 @@ for q in Q:
     oggi_s = oggi.isoformat(); adulta = p.get("dal", "2026-11-01") <= (oggi - dt.timedelta(14)).isoformat()
     scorta = lambda R: sum(1 for d, r in G.items() if d > oggi_s and r == R) + sum(1 for c in pronti if NOME(c) == R) + sum(1 for d, _, r in doppie if r == R)
     doppie = []   # (data, consegna, rubrica) della seconda uscita
+    lunedi = lambda g_: g_ - dt.timedelta(g_.weekday())
+    def posto(d, R):   # c'è ancora posto per la rubrica R nella settimana di d?
+        l_ = lunedi(d); dentro = lambda s_: l_ <= dt.date.fromisoformat(s_) < l_ + dt.timedelta(7)
+        return sum(1 for r in U if r["account"] == q and r["rubrica"] == R and dentro(r["data"])) + sum(1 for d2, c2 in righe if NOME(c2) == R and dentro(d2)) + sum(1 for d2, _, r2 in doppie if r2 == R and dentro(d2)) < MASSIMO
     def lontano(d, R): return all(G.get((d + dt.timedelta(k)).isoformat()) != R and (k == 0 or not any(x == (d + dt.timedelta(k)).isoformat() and r == R for x, _, r in doppie)) for k in (-1, 0, 1))
     while pronti:
         giorno = primo
@@ -100,17 +107,23 @@ for q in Q:
                 for k in GIORNI_DOPPI:
                     d = sett[k]
                     if d < primo + dt.timedelta(1) or d.isoformat() not in G or len(ORE.get(d.isoformat(), ())) >= 2 or SECONDA[q] in ORE.get(d.isoformat(), ()): continue
-                    c = next((c for c in sorted(pronti, key=lambda c: -scorta(NOME(c))) if scorta(NOME(c)) >= VANTAGGIO and lontano(d, NOME(c))), None)
+                    c = next((c for c in sorted(pronti, key=lambda c: -scorta(NOME(c))) if scorta(NOME(c)) >= VANTAGGIO and lontano(d, NOME(c)) and posto(d, NOME(c))), None)
                     if c:
                         pronti.remove(c); doppie.append((d.isoformat(), c, NOME(c))); ORE.setdefault(d.isoformat(), set()).add(SECONDA[q]); fatto = True; break
                 if fatto: break
             if fatto: continue
         vicine = {G.get((giorno + dt.timedelta(k)).isoformat()) for k in (-1, 1)}
-        d_, c = giorno, next((c for c in pronti if NOME(c) not in vicine), None)
-        if c is None:   # tutte uguali alle vicine: si guarda se un giorno vuoto più avanti (entro 28 giorni) va meglio
-            alt = next(((g_, c_) for k in range(1, 29) for g_ in [giorno + dt.timedelta(k)] if g_.isoformat() not in G for c_ in pronti
-                        if NOME(c_) not in {G.get((g_ + dt.timedelta(j)).isoformat()) for j in (-1, 1)}), None)
-            d_, c = alt if alt else (giorno, pronti[0])
+        d_, c = giorno, next((c for c in pronti if NOME(c) not in vicine and posto(giorno, NOME(c))), None)
+        for severo in (True, False):   # niente di adatto: un altro giorno vuoto entro 8 settimane; poi si accetta la stessa rubrica del giorno vicino, mai più di 3 a settimana
+            if c is not None: break
+            for k in range(0, 57):
+                g_ = giorno + dt.timedelta(k)
+                if g_.isoformat() in G: continue
+                vic = {G.get((g_ + dt.timedelta(j)).isoformat()) for j in (-1, 1)} if severo else ()
+                c = next((c for c in pronti if NOME(c) not in vic and posto(g_, NOME(c))), None)
+                if c is not None: d_ = g_; break
+        if c is None:
+            print("aspettano una settimana libera:", q, [c["id"] for c in pronti]); break
         pronti.remove(c)
         righe.append((d_.isoformat(), c)); G[d_.isoformat()] = NOME(c); ORE.setdefault(d_.isoformat(), set()).add(ORA(d_.isoformat()))
     righe = [(d, c, ORA(d)) for d, c in righe] + [(d, c, SECONDA[q]) for d, c, _ in doppie]

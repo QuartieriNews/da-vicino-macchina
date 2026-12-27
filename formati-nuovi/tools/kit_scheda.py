@@ -52,7 +52,7 @@ def controlla(p):
         for x in S["partite"]:
             if not re.fullmatch(r"\d\d?:\d\d",x["ore"]): E.append(f"ora scritta male: {x['ore']}")
             if re.search(r"\d",x.get("via_detta",x["via"])): E.append(f"via con un numero: serve via_detta ({x['via']})")
-        if any((x.get("_") or {}).get("stato") not in("ufficiale","confermata") for x in S["partite"]): E.append("partite non ancora ufficiali: la voce si registra quando esce il programma (martedì)")
+        if any((x.get("_") or {}).get("stato") not in("ufficiale","confermata") for x in S["partite"]) and not os.environ.get("CALENDARIO"): E.append("partite non ancora ufficiali: la voce si registra quando esce il programma (martedì)")
     return E
 
 def prova(p):
