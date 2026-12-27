@@ -1,0 +1,23 @@
+Nel quartiere Aurelio una via porta il nome di un professore che, si racconta, morì per il morso della sua gatta.
+È via Baldo degli Ubaldi, quella della metro. Ma chi era?
+Un professore di legge di Perugia, nel Trecento, tra i più famosi d'Europa.
+Un suo allievo diventò pure papa.
+Firenze lo rivuole, come un campione al calciomercato.
+E nel 1385 Perugia gli chiede di giurare: da qui non te ne vai.
+Cinque anni dopo, lui va a Pavia lo stesso, dai Visconti.
+E lì, il 28 aprile del 1400, muore. Ma come?
+Un vecchio dizionario inglese dà la colpa alla gatta.
+E riporta pure un epitaffio: mi morde un dito, e muoio.
+Per gli storici, invece, morì al banco di lavoro, su una causa di feudi.
+E la sua lapide, a Pavia, della gatta non dice una parola.
+E il tuo gatto, ti ha mai morso?
+
+Fonti lette il 27/12/2026:
+- Treccani, «Baldo degli Ubaldi», Il contributo italiano alla storia del pensiero: Diritto (F. Bambi) https://www.treccani.it/enciclopedia/baldo-degli-ubaldi_(Il-Contributo-italiano-alla-storia-del-Pensiero:-Diritto)/ (Firenze lo richiede nel 1385; il 16/7/1385 Perugia «lo invitò a giurare che non avrebbe abbandonato la città»; nel 1390 a Pavia, chiamato da Gian Galeazzo Visconti; muore «al banco di lavoro il 28 aprile 1400», su «una questione di diritto feudale»)
+- A. Chalmers, General Biographical Dictionary https://words.fromoldbooks.org/Chalmers-Biography/b/baldi-de-ubaldus.html (il morso della gatta e l'epitaffio «improba felis / dum capitur, digitum mordet, et intereo»): unica fonte della gatta, raccontata come diceria e con la versione degli storici accanto
+- Ames Foundation, Harvard https://amesfoundation.law.harvard.edu/BioBibCanonists/KP_BP_Baldus_bio.html («the most renowned jurist in Europe»; allievo Pierre Roger de Beaufort, Gregorio XI)
+- Lombardia Beni Culturali, scheda 20220-00066 https://lombardiabeniculturali.it/opere-arte/schede-complete/20220-00066 (lapide dell'Università di Pavia, iscrizione intera: solo data e luogo della morte, nessuna gatta)
+- O. Vervaart, Madoc 2002 https://dbnl.org/tekst/_mad001200201_01/_mad001200201_01_0032.php (morte in circostanze non chiarite; il figlio: mentre scriveva un parere); Wikipedia it/en
+Lasciati fuori: anno di nascita (1319 o 1327), se abbia davvero giurato (la fonte dice solo che glielo chiesero), prima opera sulla cambiale.
+Immagini dal magazzino: quattro chi-era-aurelio-… di Baldo (ritratto, lapide, metro) e quiz-q2-aurelio-baldo-ritratto.jpg; ritagli con ritagli.py.
+Pause usate con nuovo.py: PAUSE="5:0.7,7:0.75,8:0.45,10:0.4,12:0.45". Dopo eventi.mjs: tre suoni del magazzino aggiunti a mix.json (galoppo, penna d'oca, folla).
