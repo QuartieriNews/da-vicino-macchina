@@ -1,0 +1,33 @@
+{
+ "nome": "et-oreste",
+ "rubrica": "scritto-qui",
+ "durata": 42.7,
+ "quando": "2026-12-28T21:32",
+ "movimento": 11.86,
+ "cambi": 71,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 8.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.6,
+ "prima_frase": "In una cassaforte, vicino ai quartieri Eur e Torrino, c'è una pistola ancora carica.",
+ "ultima_frase": "E tu, che segreto hai trovato in un cassetto di famiglia?",
+ "segui": [
+  19.7,
+  0.46
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La cassaforte si apre in un secondo e la pistola esce subito; ogni frase ha la sua pagina. Tono sobrio al letto vuoto. Lettera a Oreste che diventa a Ulisse, chiara anche senza audio. Rifacimento: movimento da 4 a 11,9."
+}
