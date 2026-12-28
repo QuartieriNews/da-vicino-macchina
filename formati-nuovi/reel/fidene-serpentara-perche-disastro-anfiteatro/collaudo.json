@@ -1,0 +1,38 @@
+{
+ "nome": "fid-guinness",
+ "rubrica": "perche",
+ "durata": 50.0,
+ "quando": "2026-12-29T00:36",
+ "movimento": 9.2,
+ "cambi": 59,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -1.5,
+ "inizio_movimento": 8.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.54,
+ "prima_frase": "Perché Fidene è nel Guinness dei primati? Per il peggior disastro sportivo di sempre.",
+ "ultima_frase": "A te, questa storia, l'aveva mai raccontata qualcuno?",
+ "segui": [
+  20.0,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  19.7,
+  0.39
+ ],
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "La medaglia N. 1 cade al primo fotogramma e si spacca su «il peggior disastro»; le fondamenta corte viste in sezione sono la risposta; crollo senza vittime disegnate, notte sobria, due cifre dette con la loro fonte. Rifatto una volta: la tavola della legge spariva prima di poterla leggere."
+}
