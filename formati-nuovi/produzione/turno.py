@@ -47,7 +47,8 @@ def scegli(G):
             if x in n: n[x]+=1
         manca=META-cop
         if manca<=0: continue
-        on=bool(p.get("asset_id")); vv=[(dt.date.fromisoformat(g)-oggi).days for g in giorni[:14] if g not in pieni][len(attesa)+len(mp):]   # giorni vuoti vicini, tolti quelli gia' coperti da reel in arrivo
+        on=bool(p.get("asset_id") or p.get("creata"));   # «creata»: la pagina c'e', manca solo il collegamento
+        vv=[(dt.date.fromisoformat(g)-oggi).days for g in giorni[:14] if g not in pieni][len(attesa)+len(mp):]   # giorni vuoti vicini, tolti quelli gia' coperti da reel in arrivo
         urg=(8+(60 if vv and vv[0]<=7 else 25 if vv and vv[0]<=9 else 12 if vv else 0)) if on else 0
         for k,w in PESO.items():
             s=[r for r in ST if r["quartiere"]==q and r["rubrica"]==k and r["n"] not in usate and r["stato"]!="laboratorio"]; s.sort(key=lambda r:("pronta","manca","testo da c","testo da s").index(next(z for z in("pronta","manca","testo da c","testo da s") if r["stato"].startswith(z))))
@@ -68,10 +69,10 @@ def datati(PG,U,PR,oggi):
     f=f"{P}/laboratorio.txt"; vive|=set(open(f,encoding="utf8").read().split()) if os.path.exists(f) else set()   # quelli che sta facendo il laboratorio
     for d in csv.DictReader(open(f"{F}/piano/datati.csv",encoding="utf8")):
         q=d["quartiere"]; g=(dt.date.fromisoformat(d["data"])-oggi).days
-        if not 1<=g<=21 or d["id"] in ids or d["id"] in vive or not PG.get(q,{}).get("asset_id"): continue
+        if not 1<=g<=21 or d["id"] in ids or d["id"] in vive or not (PG.get(q,{}).get("asset_id") or PG.get(q,{}).get("creata")): continue
         if q not in C: C[q]={c["id"]:c for c in consegne(q)}
         c=C[q].get(d["id"])
-        if c and not c.get("voce_provvisoria"): continue
+        if c and not c.get("voce_provvisoria") and c.get("esito")!="no": continue
         try: S=json.load(open(f"{F}/{d['scheda']}",encoding="utf8"))
         except Exception: continue
         if not S.get("pronta"): continue

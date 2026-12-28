@@ -76,8 +76,11 @@ class Voci:
         if not T: raise SystemExit(f"MANCA la voce di {n}: «{testo}»")
         i=T[s.usate.get((n,k),0)%len(T)]; s.usate[(n,k)]=s.usate.get((n,k),0)+1; return i,s.r[n][i]
 
+def nome_pagina(S,voce=0):   # il nome con cui la pagina si presenta («Sono … da vicino»); «nomi_pagina» in amici.json quando non e' quello del quartiere
+    x=A.get("nomi_pagina",{}).get(S["quartiere"]); n=A["quartieri"][S["quartiere"]][2]; return x[voce] if x else n[0].upper()+n[1:]
+
 def pagina_righe(S):
-    q=A["quartieri"][S["quartiere"]]; a=A["aperture"][S["apertura"]]; R=[("saluto",S.get("saluto") or f"Ciao. Sono {q[2][0].upper()+q[2][1:]} da vicino. Ci penso io.")]
+    q=A["quartieri"][S["quartiere"]]; a=A["aperture"][S["apertura"]]; R=[("saluto",S.get("saluto") or f"Ciao. Sono {nome_pagina(S,1)} da vicino. Ci penso io.")]
     for i,e in enumerate(S["eventi"]):
         R.append((f"e{i}",e["voce"])); 
         if e.get("risposta"): R.append((f"r{i}",e["risposta"]))
@@ -146,7 +149,7 @@ def monta(S):
             m=re.match(r"\{([^|{}]*)\|([^{}]*)\}([,.;:!?]*)",x); c=len(m[2].split()) if m else 1
             did.append([(m[1]+m[3]) if m else x,P[j][1],P[min(j+c,len(P))-1][2]]); j+=c
     seg0=EV[-1]["t"]["da"]+.6 if N>1 else EV[0]["t"]["da"]+1
-    piano=dict(dur=DUR,q=q[0],nome=q[2],handle=S.get("handle") or q[3],conta=a["contatore"],fila=a["fila"],chat=chat,pioggia=dict(da=pio["da"],a=pio["a"]),punti=round(tT,3),ciao=round(sal[0][1]-.05,3),sono=round(sono-.05,3),ci=round(ci,3),eventi=EV,pop=pop,dec=round(tDec,3),fin=fin,ven=round(tV,3),manda=righe,loop=round(tLoop,3),did=did,segui=[round(seg0,3),round(seg0+3.2,3)] if (S.get("handle") or q[3]) else None)
+    piano=dict(dur=DUR,q=q[0],nome=nome_pagina(S),handle=S.get("handle") or q[3],conta=a["contatore"],fila=a["fila"],chat=chat,pioggia=dict(da=pio["da"],a=pio["a"]),punti=round(tT,3),ciao=round(sal[0][1]-.05,3),sono=round(sono-.05,3),ci=round(ci,3),eventi=EV,pop=pop,dec=round(tDec,3),fin=fin,ven=round(tV,3),manda=righe,loop=round(tLoop,3),did=did,segui=[round(seg0,3),round(seg0+3.2,3)] if (S.get("handle") or q[3]) else None)
     open(f"{D}/assets/piano.js","w").write("window.PIANO="+json.dumps(piano,ensure_ascii=False)+";")
     json.dump(dict(seme=int(hashlib.md5(n.encode()).hexdigest()[:6],16)%997,boom=ci,pavimento=1560,chat=chat,pioggia=pio,eventi=[dict(tipo=e["tipo"],da=round(e["t"]["da"]+.12,3),a=round(e["t"]["a"]+.4,3),n=e.get("n",16),scala=1.0,box=dict(x0=110,x1=970,y1=e["W1"])) for e in EV]),open(f"{D}/dati.json","w"),ensure_ascii=False)
     MU=["vip-funk-gioioso-01.mp3","vip-swing-giocoso-01.mp3","vip-pop-giocoso-01.mp3","vip-swing-giocoso-02.mp3","vip-funk-scherzoso-01.mp3"]; m2=S.get("musica") or MU[int(hashlib.md5(n.encode()).hexdigest(),16)%len(MU)]; t1=EV[0]["t"]["da"]
@@ -158,7 +161,7 @@ def monta(S):
         import numpy as np; from PIL import Image
         Image.fromarray(np.clip(np.random.default_rng(3).normal(200,34,(960,540)),0,255).astype("uint8")).resize((1080,1920)).convert("RGB").save(f"{D}/assets/grana.png")
     h=open(f"{Q}/modello/index.html",encoding="utf8").read()
-    for k,v in dict(DUR=DUR,QUARTIERE=q[0],HANDLE=piano["handle"],TITOLO=f"Il weekend · {q[2]}").items(): h=h.replace("%"+k+"%",str(v))
+    for k,v in dict(DUR=DUR,QUARTIERE=q[0],HANDLE=piano["handle"],TITOLO=f"Il weekend · {nome_pagina(S)}").items(): h=h.replace("%"+k+"%",str(v))
     if S["quartiere"]=="cassia": h=h.replace("le storie del quartiere, ogni giorno","le storie dei quartieri, ogni giorno")   # Cassia non e' un quartiere (Riccardo, 26/12)
     open(f"{D}/index.html","w",encoding="utf8").write(h)
     subprocess.run([sys.executable,f"{L}/tools/mix.py",D],check=True); subprocess.run(["node",f"{Q}/modello/sim.cjs",D],check=True)

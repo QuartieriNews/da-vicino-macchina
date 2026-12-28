@@ -6,7 +6,8 @@ turno «Programmazione Business Suite» (13:47 e 21:47), che programma su Facebo
 
 Regole (decisione di Riccardo del 23/12, 23:51: «un unico flusso»):
 - le pagine stanno in `pagine.json` (ramo `uscite`): una pagina entra solo con `asset_id` pieno
-  (le pagine senza Facebook e Instagram aspettano: basta scrivere l'asset_id quando Riccardo le crea);
+  (le pagine senza Facebook e Instagram aspettano: basta scrivere l'asset_id quando Riccardo le crea;
+  «sospesa» nella pagina = non entra niente finché non si toglie, tools/sospendi.py);
 - un reel al giorno per pagina, all'ora della pagina, **nel primo giorno vuoto** da domani in poi (dal 27/12: prima si riempiono
   i buchi, mai prima di `dal`); mai la stessa rubrica il giorno prima o il giorno dopo, se si può;
 - **doppie uscite secondo le scorte** (Riccardo, 27/12, 9:54): quando la pagina ha i prossimi PRIMA giorni coperti, le rubriche con
@@ -52,6 +53,8 @@ for q in Q:
     p = PAG.get(q)
     if not p:
         print(q, "non è in pagine.json"); continue
+    if p.get("sospesa"):
+        print(q, "sospesa:", p["sospesa"]); continue
     if not p.get("asset_id"):
         print(q, "senza asset_id: la pagina non c'è ancora, aspetta"); continue
     try:

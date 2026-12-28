@@ -33,6 +33,7 @@ for r in R:
     if c.get("voce_provvisoria"): print("voce provvisoria, non entra:",r["data"],q,r["id"]); continue
     if c["esito"]!="si" and not (c["esito"]=="attesa" and c.get("variante") in APPR): print("aspetta il si':",r["data"],q,r["id"]); continue
     if r["data"]<oggi: print("SCADUTO, non entra:",r["data"],q,r["id"]); continue
+    if PAG.get(q,{}).get("sospesa"): print("pagina sospesa:",q,r["id"]); continue
     if not PAG.get(q,{}).get("asset_id"): print("la pagina non c'e' ancora:",q,r["id"]); continue
     if (q,r["data"],r["ora"]) in occ: print("ORARIO OCCUPATO da",occ[(q,r["data"],r["ora"])],":",r["data"],r["ora"],q,r["id"]); continue
     if pronto(r): print(pronto(r)+":",r["data"],q,r["id"]); continue
