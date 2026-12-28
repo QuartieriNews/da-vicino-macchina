@@ -319,5 +319,81 @@
   "zona_perche": "Gianicolense",
   "account_prima": "monteverde",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché i vialetti del Roseto comunale disegnano un candelabro?",
+  "domanda": "Perché i vialetti del Roseto comunale, visti dall'alto, disegnano un candelabro?",
+  "gancio": "Guardate il Roseto comunale dall'alto: i vialetti disegnano un candelabro a sette bracci. Lì, prima delle rose, c'era un cimitero.",
+  "risposta": "Perché dal 1645 lì c'era il cimitero degli ebrei di Roma: quando nel 1950 il Comune ci fece il roseto, d'accordo con la comunità ebraica, i vialetti presero la forma della menorah, il candelabro a sette bracci, per ricordarlo.",
+  "dettaglio": "All'ingresso c'è una stele con le Tavole della Legge: è il grazie della città alla comunità ebraica. E il posto si chiamava Orto, o Ortaccio, degli Ebrei.",
+  "sotto": "Tre strati nello stesso pendio dell'Aventino: oggi le rose e i vialetti a candelabro visti dal drone; prima, gli orti di guerra; prima ancora, le pietre del cimitero (senza nomi, con rispetto).",
+  "storia": "Siamo sull'Aventino, davanti al Circo Massimo. Dal 1645 qui la comunità ebraica di Roma aveva il suo cimitero. Nel 1934 il cimitero viene spostato al Verano e nel mezzo si apre una strada, via di Valle Murcia. In guerra ci si coltivano orti, poi il terreno resta incolto. Il vecchio roseto di Roma, nato nel 1931 da un'altra parte, era andato distrutto in guerra: nel 1950 il Comune, d'accordo con la comunità ebraica, lo rifà qui. I vialetti della collezione disegnano la menorah.",
+  "legame": "Aventino, via di Valle Murcia: quartiere Ripa e Aventino, controllato sulla mappa.",
+  "luogo": "Via di Valle Murcia 6, Aventino",
+  "S": 9,
+  "L": 9,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Roseto Comunale",
+    "url": "https://turismoroma.it/it/luoghi/roseto-comunale",
+    "conferma": "fatto: menorah, cimitero dal 1645, 1934, 1950, stele"
+   },
+   {
+    "titolo": "Jewish Heritage Europe / Foundation, cimitero dell'Aventino",
+    "url": "https://jewisheritage.org/?p=421589",
+    "conferma": "fatto: vialetti a candelabro, 1645, 1934, pietra con le Tavole della Legge"
+   },
+   {
+    "titolo": "Wikipedia, Roseto di Roma",
+    "url": "https://it.wikipedia.org/wiki/Roseto_di_Roma",
+    "conferma": "data: 1931, 1934, 1950, orti di guerra, accordo con la comunità"
+   }
+  ],
+  "immagini": "Coordinate 41.8852, 12.4834 (Ripa). La pianta a candelabro si ridisegna da una foto dall'alto.",
+  "dubbi": "Tono rispettoso, niente battute sul cimitero. Il cimitero fu usato dal 1645 al 1895 e spostato nel 1934: non dire «per quasi tre secoli», dire «dal 1645». Non dire che i morti sono ancora lì né che sono stati tutti spostati: le fonti parlano di 372 tombe trasferite al Verano. Il Roseto è aperto solo in primavera e, di solito, in ottobre.",
+  "punteggio": 8.5,
+  "verifica": "confermato dopo la correzione: 1) «quasi nessuno nota» la stele non è in nessuna fonte, tolto; 2) «per quasi tre secoli è stato il cimitero» è impreciso: la fonte ebraica dice in uso dal 1645 al 1895 (250 anni) e nel 1934 «non più usato», quindi ora si dice solo «dal 1645»; 3) il ringraziamento alla comunità ebraica, per Turismo Roma, è la stele; i vialetti a menorah ricordano che cosa c'era prima; 4) i cipressi del disegno non sono nelle fonti, tolti. Confermati 1645, 1931, 1934, 1950, via di Valle Murcia, orti di guerra, accordo con la comunità.",
+  "id": "trastevere-testaccio--perche--perche-i-vialetti-del-roseto-comunale-disegnano-un",
+  "account": "trastevere-testaccio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché nelle grotte del Monte dei Cocci fa fresco anche ad agosto?",
+  "domanda": "Perché a Testaccio, nelle grotte del Monte dei Cocci, fa fresco anche ad agosto?",
+  "gancio": "A Testaccio c'è un frigorifero grande come una collina: funziona da secoli e non ha la spina.",
+  "risposta": "Perché la collina è fatta di milioni di anfore rotte: la terracotta isola dal caldo, e nelle grotte scavate tra i cocci restano 10-12 gradi tutto l'anno.",
+  "dettaglio": "Le anfore erano per lo più da olio e non si potevano riusare per altri cibi: dentro non erano smaltate. Si rompevano, si impilavano in ordine e ogni tanto ci si buttava sopra la calce, per la puzza.",
+  "sotto": "La collina tagliata a metà come una torta: strati di cocci e strisce bianche di calce; in basso le grotte con le botti, il termometro fermo a 10-12 gradi e, sopra, il sole di agosto.",
+  "storia": "Il monte è alto 36 metri sopra la strada ed è fatto di cocci: si stimano più di 53 milioni di anfore, arrivate al porto sul Tevere e buttate qui in circa due secoli. Lì dentro fa fresco, e per secoli la gente di Roma ha scavato grotte alla base: stalle, dispense, cantine per il vino dei Castelli e, dal medioevo, osterie. Ma c'era chi portava via i cocci, e le grotte non erano più sicure: nel 1742 un editto protesse la collina. Oggi ci sono ristoranti e locali. E nel 2024 una grotta è stata scelta per far stagionare i formaggi.",
+  "legame": "Testaccio, via Nicola Zabaglia 24: la collina di cocci che porta lo stesso nome del rione.",
+  "luogo": "Monte dei Cocci, via di Monte Testaccio",
+  "S": 8,
+  "L": 10,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Gambero Rosso, la grotta di affinamento nel Monte dei Cocci (16 settembre 2024)",
+    "url": "https://www.gamberorosso.it/notizie/roma-grotta-affinamento-formaggi-salumi/",
+    "conferma": "fatto: 12 gradi costanti, scambio di calore con i cocci, formaggi"
+   },
+   {
+    "titolo": "Wikipedia, Monte Testaccio",
+    "url": "https://it.wikipedia.org/wiki/Monte_Testaccio",
+    "conferma": "fatto: 10 gradi tutto l'anno, 53 milioni di anfore, calce, editto del 1742"
+   },
+   {
+    "titolo": "Turismo Roma, Monte dei Cocci",
+    "url": "https://turismoroma.it/it/luoghi/monte-dei-cocci",
+    "conferma": "legame: grottini, calce, cantine e stalle"
+   }
+  ],
+  "immagini": "Coordinate 41.8760, 12.4757 (Testaccio).",
+  "dubbi": "La temperatura cambia da fonte a fonte: 10 gradi per Wikipedia, 12 per il Gambero Rosso; dire «10-12 gradi». Non parlare di vento che esce dai cocci: nessuna fonte aperta lo dice. La grotta dei formaggi è raccontata da un articolo del settembre 2024: non dire che c'è ancora senza controllare. Che la collina sia fatta di cocci è cosa conosciuta: la storia parte dal freddo, non dalle anfore. L'altezza: 36 metri sulla strada, 54 sul livello del mare (Turismo Roma scrive solo 54).",
+  "punteggio": 8.45,
+  "verifica": "confermato dopo la correzione: 1) anfore «quasi tutte da olio»: la fonte dice «per lo più»; 2) «non si potevano riusare»: la fonte dice non per altri cibi, e una piccola parte finì nell'edilizia; 3) «a forza di scavare… le grotte rischiavano di cadere»: la fonte dice che portare via cocci minacciava l'agibilità dei locali, non parla di crolli né di scavi; 4) «i romani si accorsero» faceva pensare agli antichi romani: la fonte dice «per secoli», con le osterie dal medioevo; 5) i formaggi «dal 2024»: l'articolo del settembre 2024 annuncia l'apertura per ottobre, che la grotta sia ancora in uso oggi non è verificato; 6) via Galvani non è nelle fonti: Turismo Roma dà via Nicola Zabaglia 24. Confermati 36 metri, 53 milioni, due secoli, calce, 1742, 10 e 12 gradi.",
+  "id": "trastevere-testaccio--perche--perche-nelle-grotte-del-monte-dei-cocci-fa-fresco-",
+  "account": "trastevere-testaccio"
  }
 ]
