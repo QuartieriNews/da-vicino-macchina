@@ -638,5 +638,88 @@
   "verifica": "confermato dopo la correzione: il titolo non parla più di «porta da garage» e dice «si poteva entrare»; tolti acciaio, «per decenni» e la riapertura del 2026. Tre ritocchi ancora da applicare: 1) «solo per la famiglia reale»: nelle pagine che ho letto c'è «della famiglia reale», il «solo» viene da Quotidiano.net, non ricontrollato; 2) «dopo la guerra resta abbandonato» non l'ho letto in modo esplicito: la fonte dice che per anni ci dormirono persone senza casa; 3) «a prova di bomba» era una mia traduzione troppo larga: la fonte dice porte contro le esplosioni e a tenuta di gas.",
   "id": "parioli-flaminio--perche--perche-nel-bunker-di-villa-ada-si-poteva-entrare-i",
   "account": "parioli-flaminio"
+ },
+ {
+  "domanda": "Quale finale si giocò dove oggi c'è lo Stadio Flaminio?",
+  "a": "Mondiali di calcio 1934",
+  "b": "Europei di calcio 1968",
+  "c": "Mondiali di calcio 1990",
+  "giusta": "a",
+  "gancio": "Dove oggi c'è lo Stadio Flaminio, l'Italia di calcio è diventata campione del mondo.",
+  "spiegazione": "Il 10 giugno 1934 l'Italia batté la Cecoslovacchia 2-1 ai supplementari. Lo stadio era un altro, lo Stadio Nazionale: fu demolito nel 1957 e al suo posto nacque il Flaminio.",
+  "raddoppio": "Le statue di bronzo che stavano sopra l'ingresso dello stadio vecchio dove sono finite?",
+  "raddoppio_risposta": "Nei giardini del Villaggio Olimpico: sono il Calcio, la Corsa, la Lotta e il Pugilato, dello scultore Amleto Cataldi.",
+  "epoca": "1934",
+  "tema": "sport",
+  "storia": "Lo Stadio Nazionale apre nel 1911, proprio dove oggi c'è il Flaminio. Nel 1934 ci si gioca la finale dei Mondiali: segnano Orsi e Schiavio, e l'Italia vince. Nel 1957 lo stadio viene demolito. Per le Olimpiadi del 1960 arriva il Flaminio, disegnato da Antonio Nervi con il padre Pier Luigi. Dal 2011 l'Italia del rugby non ci gioca più: è passata all'Olimpico.",
+  "legame": "Viale Tiziano, Stadio Flaminio: sulla mappa cade nel Villaggio Olimpico, tra i Parioli e il Flaminio.",
+  "luogo": "Stadio Flaminio, viale Tiziano",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "La Voce di New York, Mondiale 1934: fu vera gloria? (15 giugno 2014)",
+    "url": "https://lavocedinewyork.com/lifestyles/sport/2014/06/15/mondiale-1934-fu-vera-gloria/",
+    "conferma": "fatto e data: 10 giugno, 2-1 ai supplementari, stadio poi Flaminio"
+   },
+   {
+    "titolo": "Wikipedia, Stadio Nazionale",
+    "url": "https://it.wikipedia.org/wiki/Stadio_Nazionale",
+    "conferma": "fatto: finale del 1934, demolizione del 1957, statue di Cataldi nei giardini del Villaggio Olimpico"
+   },
+   {
+    "titolo": "Wikipedia, Stadio Flaminio",
+    "url": "https://it.wikipedia.org/wiki/Stadio_Flaminio",
+    "conferma": "legame: costruito sull'area dello Stadio Nazionale, Nervi, inutilizzato dal 2011"
+   }
+  ],
+  "dubbi": "Le finali del 1968 e del 1990 si sono giocate all'Olimpico (non è nelle fonti della scheda, ma il Flaminio non compare come sede di finali di calcio dopo le Olimpiadi del 1960). Nel 1934 lo stadio si chiamava Stadio del Partito Nazionale Fascista: dirlo senza simboli. Non dire «abbandonato» e non entrare nei progetti di recupero: stanno cambiando.",
+  "rubrica": "quizzone",
+  "titolo": "Quale finale si giocò dove oggi c'è lo Stadio Flaminio?",
+  "punteggio": 9.0,
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: finale del 10 giugno 1934, 2-1 ai supplementari, Orsi e Schiavio (La Voce di New York), stadio demolito nel 1957 e Flaminio sulla stessa area (Wikipedia) riscontrati. Corretto: 1) «abbandonato» non è nelle fonti, e ci sono progetti in corso: tolto dal gancio; 2) «la sua prima Coppa del Mondo»: «prima» non è nelle parti di fonte lette, tolto; 3) «le statue di bronzo dello stadio vecchio»: ce n'erano anche altre dal 1911, quelle finite al Villaggio Olimpico sono i quattro gruppi dell'ingresso (1929); 4) «a due passi» non è nelle fonti, tolto; 5) «le squadre non ci giocano più» precisato: la fonte parla delle partite dell'Italia di rugby.",
+  "id": "parioli-flaminio--quizzone--quale-finale-si-gioco-dove-oggi-c-e-lo-stadio-flam",
+  "account": "parioli-flaminio"
+ },
+ {
+  "domanda": "Secondo una teoria, da quale frutto viene il nome Parioli?",
+  "a": "Dalle pere",
+  "b": "Dalle pesche",
+  "c": "Dai fichi",
+  "giusta": "a",
+  "gancio": "I Parioli, quartiere elegante di Roma, forse si chiamano così per colpa di chi coltivava le pere.",
+  "spiegazione": "«Peraioli»: chi coltivava i peri su queste colline. È una delle due ipotesi sul nome, e se ne discute ancora.",
+  "raddoppio": "E l'altra teoria, che cosa dice?",
+  "raddoppio_risposta": "Che viene dal latino «paries», parete: le pareti di tufo dei Monti Parioli.",
+  "epoca": "origini del nome",
+  "tema": "nome del quartiere",
+  "storia": "Prima dei palazzi i Parioli erano colline di tufo, con frutteti, orti e pascoli. Il nome è un mistero a metà: per alcuni viene dai «peraioli», quelli che coltivavano i peri; per altri dal latino «paries», parete, per le pareti di tufo. Le due ipotesi sono tutte e due plausibili, e se ne discute ancora.",
+  "legame": "Parioli, il nome del quartiere e dei Monti Parioli.",
+  "luogo": "Parioli",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Idealista News, Perché i Parioli si chiamano così? (30 settembre 2026)",
+    "url": "https://www.idealista.it/news/node/466019",
+    "conferma": "fatto: le due ipotesi, peraioli e paries, entrambe plausibili"
+   },
+   {
+    "titolo": "Wikipedia, Parioli",
+    "url": "https://it.wikipedia.org/wiki/Parioli",
+    "conferma": "legame e nome"
+   }
+  ],
+  "dubbi": "È un'ipotesi: la domanda e la risposta devono dirlo. «Paries» è solo su Idealista; i «peraioli» sono anche su Wikipedia, che in un punto dà «Peraiolo» come nome originario dei colli. Non dire «studiosi»: nessuna fonte li cita.",
+  "rubrica": "quizzone",
+  "titolo": "Secondo una teoria, da quale frutto viene il nome Parioli?",
+  "punteggio": 8.7,
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: le due ipotesi, peraioli e paries, sono su Idealista, che le chiama tutte e due plausibili; Wikipedia riporta anche i peraioli e i colli di tufo. Corretto: 1) «gli studiosi non sono d'accordo»: nessuna fonte cita studiosi, Idealista dice solo che l'origine è oggetto di dibattito; 2) «nessuna è dimostrata» non è scritto così: ora «se ne discute ancora»; 3) «il quartiere più elegante di Roma» è un giudizio (lo scrive Idealista): ora «quartiere elegante».",
+  "id": "parioli-flaminio--quizzone--secondo-una-teoria-da-quale-frutto-viene-il-nome-p",
+  "account": "parioli-flaminio"
  }
 ]
