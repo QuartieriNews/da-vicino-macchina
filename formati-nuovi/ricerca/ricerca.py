@@ -12,8 +12,8 @@ OBBL={"perche":["domanda","risposta","dettaglio","sotto"],"quizzone":["domanda",
 TUTTE=[dict(p,si=True) for p in PAG["pagine"]]+[dict(p,si=False) for p in PAG["pagine_da_creare"]]+[dict(p,si=False,stato="senza pagina") for p in PAG["zone_senza_pagina"]]
 def dove(n):
     """pagine e zone che hanno quel quartiere: prima il nome uguale, poi quelli che lo contengono"""
-    k=slug(n); u=[(z,p) for p in TUTTE for z in p["zone"] if slug(re.sub(r"\(.*?\)","",z))==k]
-    return u or [(z,p) for p in TUTTE for z in p["zone"]+[p["nome"]] if len(k)>3 and (k in slug(z) or slug(z) in k and len(slug(z))>5)]
+    k=slug(n); u=[(z,p) for p in TUTTE for z in p["zone"]+p.get("luoghi",[]) if slug(re.sub(r"\(.*?\)","",z))==k]
+    return u or [(z,p) for p in TUTTE for z in p["zone"]+p.get("luoghi",[])+[p["nome"]] if len(k)>3 and (k in slug(z) or slug(z) in k and len(slug(z))>5)]
 def slug(s): return re.sub(r"[^a-z0-9]+","-",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode()).strip("-")[:60]
 def leggi(p):
     T=open(p,encoding="utf8").read().strip()

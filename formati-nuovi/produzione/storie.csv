@@ -35,7 +35,7 @@ n,quartiere,rubrica,storia,stato,serve,id_vecchio
 34,pietralata,vip-del-quartiere,Giancarlo Fisichella,testo da correggere,Trovare dov'era l'officina del padre,
 35,pietralata,vip-del-quartiere,Renzo Vespignani,testo da correggere,Aggiungere la domanda finale,
 36,pietralata,vip-del-quartiere,Fernando Orsi,testo da correggere,Verificare la stagione in cui diventa titolare,
-37,pietralata,vip-del-quartiere,Fabrizio Moro,testo da correggere,Verificare i premi e trovare la via a San Basilio,
+37,pietralata,vip-del-quartiere,Fabrizio Moro,altra pagina: san-basilio-ponte-mammolo,Verificare i premi e trovare la via a San Basilio,
 38,pietralata,vip-del-quartiere,Loredana Lipperini,testo da correggere,Trovare un luogo preciso del quartiere,
 39,trieste-salario,vip-del-quartiere,Angelo De Fiore,testo da correggere,Aggiungere solo la domanda finale,
 40,trieste-salario,una-e-falsa,"Guardie e ladri in viale Somalia, Vescovio, Nemorense",testo da correggere,"Cambiare il fatto su Nemorense, troppo noto",
@@ -43,7 +43,7 @@ n,quartiere,rubrica,storia,stato,serve,id_vecchio
 42,trieste-salario,vip-del-quartiere,Beniamino Gigli,testo da correggere,Aggiungere la domanda finale e la vita in via Serchio,
 43,trieste-salario,vip-del-quartiere,Giorgio Parisi,testo da correggere,Aggiungere la domanda finale,
 44,trieste-salario,vip-del-quartiere,Margherita Buy,testo da correggere,Trovare episodi veri al Coppedè,
-45,marconi,vip-del-quartiere,Renata Polverini,testo da correggere,Trovare un luogo alla Magliana e correggere l'anno di fine mandato,
+45,marconi,vip-del-quartiere,Renata Polverini,altra pagina: magliana,Trovare un luogo alla Magliana e correggere l'anno di fine mandato,
 47,aurelio,vip-del-quartiere,Aurora Giovinazzo,testo da correggere,Trovare un luogo preciso a Casalotti,
 48,aurelio,vip-del-quartiere,Bombolo,manca la voce,testo e fonti pronti: produzione/pronte/au-bombolo.md,vip-aurelio-bombolo
 49,aurelio,vip-del-quartiere,Federico Peluso,testo da correggere,Verificare la parte sul lavoro con Palladino,
@@ -54,13 +54,13 @@ n,quartiere,rubrica,storia,stato,serve,id_vecchio
 53,aurelio,chi-era,Via Maria Malibran,manca la voce,testo e fonti pronti: produzione/pronte/au-malibran.md,chi-era-aurelio-maria-malibran
 54,aurelio,una-e-falsa,"Villa Carpegna, l'Aurelia, Gregorio VII",testo da correggere,Cambiare la bugia e un fatto,
 55,aurelio,una-e-falsa,"Pio XI, la Malibran, Pio V",testo da correggere,Sostituire i fatti con luoghi dell'Aurelio,
-56,cassia,una-e-falsa,"Il pallone di Napoleone, la Flaminia, Labaro",testo da correggere,Rileggere con «nei quartieri lungo la Cassia»,
+56,cassia,una-e-falsa,"Il pallone di Napoleone, la Flaminia, Labaro",testo da correggere,Rileggere con «nei quartieri lungo la Cassia» e cambiare i fatti sulla Flaminia e su Labaro: sono di Roma Nord,
 57,cassia,vip-del-quartiere,Venanzo Crocetti,testo da correggere,Dire subito che ha fatto una porta di San Pietro,
 58,cassia,vip-del-quartiere,Humaira Begum,manca la voce,testo e fonti pronti: produzione/pronte/ca-humaira.md,vip-cassia-humaira-begum
 59,cassia,vip-del-quartiere,Claudio Colica,testo da correggere,Aggiungere la domanda finale e un luogo preciso,
-60,cassia,vip-del-quartiere,Roberta Serdoz,testo da correggere,"Meno carriera, più Vigna Clara",
-61,cassia,una-e-falsa,Tor di Quinto e La Storta,testo da correggere,Cambiare uno dei due fatti su La Storta,
-62,cassia,una-e-falsa,"La Cassia, la tomba di Nerone, i lucchetti di Ponte Milvio",testo da correggere,Cambiare la bugia e un fatto,
+60,roma-nord,vip-del-quartiere,Roberta Serdoz,testo da correggere,"Meno carriera, più Vigna Clara: dal 28/12 è una storia di Roma Nord",
+61,cassia,una-e-falsa,Tor di Quinto e La Storta,testo da correggere,Cambiare uno dei due fatti su La Storta e quello su Tor di Quinto: è di Roma Nord,
+62,cassia,una-e-falsa,"La Cassia, la tomba di Nerone, i lucchetti di Ponte Milvio",testo da correggere,Cambiare la bugia e il fatto su Ponte Milvio: è di Roma Nord,
 63,torrino,una-e-falsa,"Corsini, il Divino Amore, il simbolo dell'Agip",testo da correggere,Il Divino Amore è fuori zona: cambiare il fatto e la bugia,
 64,torrino,chi-era,Piazzale dello Sport: l'oro di Cassius Clay a 18 anni,testo da scrivere,,
 65,torrino,chi-era,Passeggiata del Giappone: i ciliegi del laghetto,testo da scrivere,Stesso tema del Perché…? sui ciliegi: non farli uscire vicini,
@@ -113,13 +113,13 @@ n,quartiere,rubrica,storia,stato,serve,id_vecchio
 112,primavalle,vip-del-quartiere,Antonio Giuliani,testo da correggere,Trovare un luogo preciso a Primavalle,
 113,cinecitta,il-quizzone,"1959, la strada di Roma rifatta per Fellini",testo da correggere,Cambiare la domanda del raddoppio,
 114,cinecitta,una-e-falsa,"Ben-Hur, gli acquedotti, gli studi",testo da correggere,"Cambiare la bugia, troppo facile",
-115,cinecitta,una-e-falsa,"Appio Claudio, Tor Fiscale, Spartaco",testo da correggere,Cambiare la bugia su Spartaco,
+115,cinecitta,una-e-falsa,"Appio Claudio, Tor Fiscale, Spartaco",testo da correggere,Cambiare la bugia su Spartaco e il fatto su Tor Fiscale: è di Appio Latino,
 116,pietralata,perche,Perché il generale trovato a Pietralata non ha la faccia?,manca la voce,testo e fonti pronti: produzione/pronte/pt-generale.md,perche-pietralata-generale-senza-faccia
 117,torre-angela,perche,Perché i gladiatori della Galleria Borghese vengono da Torrenova?,manca la voce,testo e fonti pronti: produzione/pronte/ta-gladiatori.md,perche-torre-angela-gladiatori-torrenova
 118,pietralata,il-quizzone,"1923, il primo nome della stazione Tiburtina",manca la voce,testo e fonti pronti: produzione/pronte/pt-quizzone-tiburtina.md,quiz-quizzone-pietralata-tiburtina-primo-nome
-119,trieste-salario,chi-era,Piazzale Scipione Borghese: il cardinale e il Raffaello sparito di notte,manca la voce,testo e fonti pronti: produzione/pronte/ts-borghese.md,chi-era-trieste-salario-scipione-borghese
-120,centocelle,vip-del-quartiere,Lillo e il «Casilino alto»,manca la voce,testo e fonti pronti: produzione/pronte/ce-lillo.md,vip-centocelle-lillo
-121,marconi,vip-del-quartiere,Luca Zingaretti: il Montalbano che doveva avere i baffi,manca la voce,testo e fonti pronti: produzione/pronte/ma-zingaretti.md,vip-marconi-luca-zingaretti
+119,trieste-salario,chi-era,Piazzale Scipione Borghese: il cardinale e il Raffaello sparito di notte,altra pagina: parioli-flaminio,testo e fonti pronti: produzione/pronte/ts-borghese.md,chi-era-trieste-salario-scipione-borghese
+120,centocelle,vip-del-quartiere,Lillo e il «Casilino alto»,altra pagina: pigneto-torpignattara,testo e fonti pronti: produzione/pronte/ce-lillo.md,vip-centocelle-lillo
+121,marconi,vip-del-quartiere,Luca Zingaretti: il Montalbano che doveva avere i baffi,altra pagina: magliana,testo e fonti pronti: produzione/pronte/ma-zingaretti.md,vip-marconi-luca-zingaretti
 124,torrino,chi-era,Piazza Guglielmo Marconi: il tasto che accese Rio,"pronta, manca solo il video","RIFACIMENTO, voce registrata: leggere produzione/pronte/et-marconi.md",chi-era-torrino-3
 125,torrino,chi-era,Piazzale Enrico Mattei: doveva chiudere l'Agip,"pronta, manca solo il video","RIFACIMENTO, voce registrata: leggere produzione/pronte/et-mattei.md",chi-era-torrino-4
 123,torrino,chi-era,Via Sant'Andrea Corsini: il ragazzaccio diventato santo,"pronta, manca solo il video","RIFACIMENTO, voce registrata: leggere produzione/pronte/et-corsini.md",chi-era-torrino-2

@@ -4,6 +4,8 @@ Reel disegnati tutti dal codice con HyperFrames 0.10.15 (`HYPERFRAMES_NO_TELEMET
 
 > **Dal 27/12/2026 i reel nuovi li fa un turno automatico, a partire dai buchi:** istruzioni in `produzione/ISTRUZIONI.md`, storie in `produzione/storie.csv`, prenotazioni in `produzione/prese/`. Le ricerche delle rubriche che non ne avevano una: `ricerca/METODO.md`. Il pacco si aggiorna con `produzione/pacco.sh` (primo giorno vuoto di ogni pagina, poi doppie uscite dove c'è margine).
 
+> **Dal 28/12/2026 nomi, zone e voce di tutte le pagine sono in `NOMI-E-ZONE.md`** (dati: `ricerca/pagine.json`): quali quartieri sono di ogni pagina, come la voce chiama il posto, quali pagine non si producono ancora. Vale per tutte le rubriche e per tutte le chat, e viene prima di ogni elenco di zone più vecchio.
+
 ## Cominciare da zero in una chat nuova
 1. Collegare con `add_repo` (accesso push) `QuartieriNews/da-vicino-macchina` in `/home/claude/da-vicino-macchina` (ramo `main`, clone leggero `--filter=blob:none`: i video del repository pesano 5 GB) e `QuartieriNews/da-vicino-materiali` in `/home/claude/da-vicino-materiali` (`--filter=blob:none --sparse`).
 2. `bash /home/claude/da-vicino-macchina/formati-nuovi/ambiente.sh` prepara `/home/claude/lab` (provato da zero il 23/12: 10 secondi).
