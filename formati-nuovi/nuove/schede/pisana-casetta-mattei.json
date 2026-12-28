@@ -511,5 +511,83 @@
   "punteggio": 8.88,
   "id": "pisana-casetta-mattei--perche--perche-il-papa-di-giacomo-leopardi-perse-una-fortu",
   "account": "pisana-casetta-mattei"
+ },
+ {
+  "titolo": "In «Christian», la serie tv, Corviale ha un altro nome. Quale?",
+  "gancio": "Corviale è finito in una serie tv. Ma lì dentro non si chiama Corviale.",
+  "domanda": "In «Christian», la serie tv, Corviale ha un altro nome. Quale?",
+  "a": "Il Castello",
+  "b": "Città Palazzo",
+  "c": "La Muraglia",
+  "giusta": "b",
+  "spiegazione": "La serie «Christian» è uscita nel gennaio del 2022 ed è ambientata in un posto che si chiama Città Palazzo. Ma il palazzo che si vede è il Serpentone di Corviale.",
+  "raddoppio": "Al protagonista fanno male le mani. Poi che cosa gli compare?",
+  "raddoppio_risposta": "Le stimmate",
+  "epoca": "2022",
+  "tema": "cinema e tv",
+  "storia": "«Christian» è una serie Sky uscita il 28 gennaio 2022. Racconta lo scagnozzo di un boss: gli fanno male le mani, poi gli compaiono le stimmate. Il posto della storia si chiama Città Palazzo, ma ha le forme del Serpentone di Corviale, dove la serie è stata girata.",
+  "legame": "Corviale: la serie è girata al Serpentone",
+  "luogo": "Corviale",
+  "S": 8,
+  "L": 8.5,
+  "E": 8.5,
+  "fonti": [
+   {
+    "titolo": "TV Sorrisi e Canzoni, «Christian, la serie supernatural crime italiana»",
+    "url": "https://www.sorrisi.com/tv/serie-tv/christian-la-serie-supernatural-crime-italiana/",
+    "conferma": "fatto: il luogo si chiama Città Palazzo; le stimmate; 28 gennaio 2022"
+   },
+   {
+    "titolo": "Wikipedia, Corviale",
+    "url": "https://it.wikipedia.org/wiki/Corviale",
+    "conferma": "legame e dati del palazzo; «Christian» girata qui"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non nominare gli attori: sono viventi.",
+  "verifica": "confermato dopo la correzione: risposta giusta, stimmate e 28 gennaio 2022 confermati. La fonte scrive «Città Palazzo» senza trattino. «Una sera» e «passato difficile» non trovati: la fonte dice che il protagonista è lo scagnozzo di un boss. La fonte parla di dolore alle mani e poi di stimmate: il raddoppio ora dice questo.",
+  "rubrica": "quizzone",
+  "punteggio": 8.3,
+  "id": "pisana-casetta-mattei--quizzone--in-christian-la-serie-tv-corviale-ha-un-altro-nome",
+  "account": "pisana-casetta-mattei"
+ },
+ {
+  "titolo": "Quanti chilometri di tubi del riscaldamento ci sono dentro Corviale?",
+  "gancio": "Dentro Corviale ci sono così tanti tubi del riscaldamento che si misurano in chilometri.",
+  "domanda": "Quanti chilometri di tubi del riscaldamento ci sono dentro Corviale?",
+  "a": "5 chilometri",
+  "b": "15 chilometri",
+  "c": "50 chilometri",
+  "giusta": "c",
+  "spiegazione": "Sono circa cinquanta chilometri di tubi. Il palazzo è lungo 986 metri e ha 1.200 appartamenti.",
+  "raddoppio": "E quanti ascensori ci sono?",
+  "raddoppio_risposta": "75",
+  "epoca": "anni Settanta e Ottanta",
+  "tema": "case",
+  "storia": "Il Serpentone di Corviale è lungo 986 metri, ha nove piani e 1.200 appartamenti. Per scaldarli tutti, nel palazzo corrono circa cinquanta chilometri di tubi. Gli ascensori sono 75.",
+  "legame": "Corviale: il Serpentone",
+  "luogo": "Corviale",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Il Post, «Fuori e dentro il Corviale», 15 giugno 2025",
+    "url": "https://www.ilpost.it/2025/06/15/corviale-riqualificazione-regione-comune/",
+    "conferma": "fatto: 50 chilometri di tubi, 75 ascensori, 1.200 appartamenti, 986 metri; il ponentino è una leggenda"
+   },
+   {
+    "titolo": "L'Espresso, «Corviale, il risveglio del Serpentone», 15 maggio 2025",
+    "url": "https://lespresso.it/c/cultura/2025/5/15/corviale-risveglio-serpentone-quartiere-periferia-roma-nuova-fierezza/54245",
+    "conferma": "fatto: 50 chilometri di condutture di riscaldamento, 37 metri di altezza"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "",
+  "verifica": "confermato",
+  "rubrica": "quizzone",
+  "punteggio": 8.35,
+  "id": "pisana-casetta-mattei--quizzone--quanti-chilometri-di-tubi-del-riscaldamento-ci-son",
+  "account": "pisana-casetta-mattei"
  }
 ]
