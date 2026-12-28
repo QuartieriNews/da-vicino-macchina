@@ -1,0 +1,33 @@
+{
+ "nome": "quiz-hap",
+ "rubrica": "il-quizzone",
+ "durata": 48.0,
+ "quando": "2026-12-29T00:01",
+ "movimento": 3.7,
+ "cambi": 21,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 3.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.44,
+ "prima_frase": "Il tetto di Happio, all'Alberone, prima copriva tutta un'altra cosa!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "segui": [
+  22.1,
+  0.46
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Il tetto che si alza e lascia uscire i punti di domanda fa capire il gioco senza audio; le carte ora si muovono anche durante il conto; il raddoppio (la metro, la mattina dopo) e' una sorpresa vera. Corretto rispetto alla scheda: niente anni Novanta."
+}
