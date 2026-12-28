@@ -1,0 +1,35 @@
+{
+ "nome": "et-pizzurro",
+ "rubrica": "vip-del-quartiere",
+ "durata": 50.0,
+ "quando": "2026-12-28T19:06",
+ "movimento": 10.06,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 8.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.42,
+ "prima_frase": "A cinque anni sale su un palco dei quartieri Eur e Torrino. Oggi è un attore premiato.",
+ "ultima_frase": "E tu, su quale palco sei salito da bambino?",
+ "segui": [
+  26.7,
+  0.53
+ ],
+ "parole_capite": 0.95,
+ "difetti": [
+  "la prima frase finisce a 6.42 s: il fatto che ferma chi scorre va detto entro 5"
+ ],
+ "passa": false,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il difetto segnato e' solo formale: la prima riga di voce contiene due frasi; il fatto che ferma (a cinque anni sale su un palco) e' detto entro 2 s e la frase finisce a 4,6 s. Voce gia' registrata, non rifatta. Primo render troppo agitato (14,9 e 91%): camere, raggi e applausi calmati, ora 10,1 e 63%."
+}
