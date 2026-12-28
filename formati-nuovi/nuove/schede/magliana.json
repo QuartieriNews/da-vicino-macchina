@@ -209,5 +209,134 @@
   "id": "marconi--chi-era--rampa-santi-simplicio-e-faustino",
   "account_prima": "marconi",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "titolo": "Perché alla Magliana i primi due piani dovevano stare sottoterra?",
+  "domanda": "Perché alla Magliana i primi due piani dei palazzi dovevano finire sottoterra?",
+  "gancio": "Alla Magliana, sulla carta, i primi due piani dei palazzi dovevano finire sottoterra.",
+  "risposta": "Perché il quartiere sta sette metri più in basso dell'argine del Tevere: i costruttori si erano impegnati a riportare terra fino al livello dell'argine, coprendo i primi due piani. Non l'hanno mai fatto.",
+  "dettaglio": "Gli inquilini non sono rimasti a guardare: si sono ridotti l'affitto da soli e hanno portato i costruttori in tribunale.",
+  "sotto": "Il quartiere in sezione: il Tevere, l'argine alto, i palazzi in basso; una linea tratteggiata di terra che doveva coprire i primi due piani, e che non è mai arrivata. Prima ancora: i campi di carciofi e la pompa di Bonelli che tirava l'acqua dal fiume.",
+  "storia": "Negli anni Venti qui ci sono zanzare, alluvioni e campi: l'ingegner Bonelli compra la terra e porta l'acqua del Tevere con una pompa, per coltivare carciofi e ortaggi. Tra gli anni Sessanta e Settanta arrivano i palazzi, i «casermoni». La zona però è sette metri sotto l'argine. Il Comune dà il permesso di costruire a una condizione: i costruttori firmano un atto d'obbligo, e più avanti dovranno riportare terra fino al livello dell'argine, seppellendo i primi due piani. Il patto non è mai stato rispettato. Chi ci è andato ad abitare si è organizzato: affitti ridotti da soli e una causa contro i costruttori.",
+  "legame": "Quartiere Magliana (Magliana Nuova), tra via della Magliana, via dell'Impruneta, via Pescaglia e l'argine del Tevere.",
+  "luogo": "Via dell'Impruneta",
+  "S": 9,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Pian due Torri: sette metri sotto l'argine e l'atto d'obbligo",
+    "url": "https://it.wikipedia.org/wiki/Pian_due_Torri",
+    "conferma": "fatto: argine, atto d'obbligo, primi due piani, anni"
+   },
+   {
+    "titolo": "Vediromainbici, scheda «Magliana» (2010)",
+    "url": "https://www.vediromainbici.it/Storico/Testi%202010/2010.10.03%20Magliana.htm",
+    "conferma": "fatto: sette metri, atto d'obbligo di interrare i primi due piani, patto non rispettato; legame"
+   },
+   {
+    "titolo": "G. Zitelli Conti, Magliana Nuova. Un cantiere politico nella periferia romana (1967-1985), FrancoAngeli 2019, estratto",
+    "url": "https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1792.261_demo.pdf",
+    "conferma": "fatto: quartiere sotto l'argine, autoriduzioni, case comprate a prezzi ribassati; date"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Dire «sette metri sotto l'argine», non «sotto il fiume». Dire «i primi due piani», non «il primo e il secondo piano»: nessuna fonte spiega se si conta il piano terra. La scheda Vediromainbici non è del tutto indipendente da Wikipedia. Affitti ridotti e processo ai costruttori: dalla scheda già confermata «Magliana Nuova» (Zitelli Conti e l'Unità 1988), non riaperti in questo controllo; non dire come è finito il processo, né date o numeri di case comprate. Via Pescaglia in parte cade in Villa Bonelli (pagina Marconi): nominare via dell'Impruneta. Nessun accenno alla banda né alla cronaca.",
+  "rubrica": "perche",
+  "punteggio": 9.1,
+  "verifica": "confermato dopo la correzione: riaperte Wikipedia (Pian due Torri) e Vediromainbici 2010. Reggono: sette metri sotto l'argine, atto d'obbligo, primi due piani, patto mai rispettato, Bonelli. Corretto il gancio (le fonti dicono «i primi due piani», non «primo o secondo piano»: può contare anche il piano terra). Tolte le date 1971-1985 e le centinaia di case comprate a prezzo ribassato: stanno solo nel libro di Zitelli Conti, non riaperto in questo controllo. Tolto «uno attaccato all'altro», che non è in nessuna fonte letta.",
+  "id": "magliana--perche--perche-alla-magliana-i-primi-due-piani-dovevano-st",
+  "account": "magliana"
+ },
+ {
+  "titolo": "Perché il ponte della Magliana ha un pezzo d'acciaio in mezzo?",
+  "domanda": "Perché il ponte della Magliana, quello dell'autostrada, ha un pezzo d'acciaio in mezzo?",
+  "gancio": "Il ponte della Magliana, quello dell'autostrada per Fiumicino, una volta si poteva aprire in mezzo.",
+  "risposta": "Perché quella è la parte che si poteva aprire: un meccanismo la sollevava e la faceva scorrere su binari d'acciaio. È rimasta apribile fino al 1976.",
+  "dettaglio": "Il primo ponte, nel 1901, era di seconda mano: prima stava tra Prati e Ripetta. Era troppo corto, così lo tagliarono in due e in mezzo misero un piccolo ponte levatoio elettrico. All'inizio ci passavano soprattutto i pastori della transumanza.",
+  "sotto": "Il fiume in sezione con i piloni; il pezzo centrale che si alza e scorre sui binari; poi si torna indietro al vecchio ponte tagliato in due, con il levatoio in mezzo e le pecore che passano.",
+  "storia": "Nel 1901 il Comune porta qui un ponte usato, che era servito tra Prati e Ripetta prima di ponte Cavour. È lungo cento metri, troppo pochi: lo tagliano in due e in mezzo mettono un piccolo ponte levatoio elettrico. All'inizio ci passano soprattutto i pastori della transumanza; dalle loro capanne, sulla riva, nasce Borgata Petrelli. Il ponte nuovo si comincia prima della guerra, in vista dell'Esposizione del 1942. Nel 1943 i tedeschi lo danneggiano, e viene finito solo nel 1948: sette arcate, quasi tutte di cemento rivestito di travertino; il pezzo centrale invece è d'acciaio, e si poteva aprire fino al 1976. Intanto ci è passata sopra la strada per l'aeroporto, che nel 1969 diventa autostrada. Sul ponte ci sono quattro corsie e nessuna corsia d'emergenza.",
+  "legame": "Magliana (Idrovore della Magliana): lì arriva la testata di destra del ponte, sul confine con Pian Due Torri e vicino a Borgata Petrelli; dall'altra parte del Tevere c'è l'Eur.",
+  "luogo": "Ponte della Magliana, autostrada Roma-Fiumicino",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Ponte della Magliana (cita la relazione tecnica del Comune di Roma)",
+    "url": "https://it.wikipedia.org/wiki/Ponte_della_Magliana",
+    "conferma": "fatto e date: ponte del 1901, levatoio, pastori, campata d'acciaio apribile fino al 1976, corsie"
+   },
+   {
+    "titolo": "Turismo Roma, Ponte della Magliana",
+    "url": "https://turismoroma.it/en/node/1496",
+    "conferma": "fatto: arcata centrale mobile, danni del 1943, fine nel 1948"
+   },
+   {
+    "titolo": "Vediromainbici, scheda «Magliana» (2010)",
+    "url": "https://www.vediromainbici.it/Storico/Testi%202010/2010.10.03%20Magliana.htm",
+    "conferma": "fatto: sette arcate, quella centrale mobile, 1938-1948; legame"
+   },
+   {
+    "titolo": "Laboratorio Roma, I ponti sul Tevere",
+    "url": "https://www.laboratorioroma.it/files/ponti-sul-Tevere.pdf",
+    "conferma": "date: progetto del 1930, guerra, 1945-1948"
+   }
+  ],
+  "immagini": "Su Commons ci sono foto del ponte (da controllare).",
+  "dubbi": "Nessuna fonte letta dice PERCHÉ si apriva, né se è mai stato aperto: non dire «per far passare le navi», al massimo chiederlo a chi guarda. Inizio dei lavori: 1930 per Turismo Roma, 1938 per Wikipedia e Vediromainbici: dire «prima della guerra». Lunghezza tra 223 e 235 metri: non dirla. Non parlare di rischio di crollo. Il ponte è sul confine: appena a monte comincia Pian Due Torri, che è della pagina Marconi, e la pagina Marconi ha già un Quizzone sul ponte levatoio del 1901: qui il centro della storia deve restare il pezzo d'acciaio.",
+  "rubrica": "perche",
+  "punteggio": 9.0,
+  "verifica": "confermato dopo la correzione: riaperte Wikipedia (Ponte della Magliana, italiana e inglese; Ponti di Roma; Autostrada A91), Turismo Roma e Vediromainbici 2010. Reggono: 1901, campata centrale mobile in acciaio apribile fino al 1976, danni del 1943, fine nel 1948, autostrada dal 1969. Corretto: «si apriva» diventa «si poteva aprire» (nessuna fonte racconta un'apertura); il centro non è un'arcata di cemento ma un pezzo d'acciaio; i pastori «all'inizio»; le quattro corsie senza emergenza sono del ponte, non di tutta l'autostrada; Borgata Petrelli è a circa 500 metri, quindi «vicino», non «accanto».",
+  "id": "magliana--perche--perche-il-ponte-della-magliana-ha-un-pezzo-d-accia",
+  "account": "magliana"
+ },
+ {
+  "titolo": "Perché tra la Magliana e il Trullo tenevano un diario di marmo?",
+  "domanda": "Perché tra la Magliana e il Trullo c'era un diario scritto sul marmo?",
+  "gancio": "Vicino all'incrocio tra via della Magliana e via del Trullo, dodici sacerdoti alla volta hanno tenuto un diario per più di trecento anni. Sul marmo.",
+  "risposta": "Lì c'era il bosco sacro degli Arvali, dodici sacerdoti che pregavano per il raccolto e facevano incidere sul marmo i verbali delle loro cerimonie, anno per anno. Poi i cristiani hanno riusato molte di quelle lastre nel pavimento della loro basilica.",
+  "dettaglio": "Gli Arvali cantavano una canzone così antica che il senso si era perso. E molte delle loro lastre sono arrivate fino a noi proprio perché erano finite nel pavimento della basilica di Generosa, davanti alla catacomba.",
+  "sotto": "Una collina in sezione: sopra il bosco sacro con il tempio e le lastre sui muri; dentro, una cava di pozzolana diventata catacomba; davanti la piccola basilica con le lastre riusate nel pavimento.",
+  "storia": "A destra del Tevere, su una collina della Magliana, gli antichi romani avevano un bosco sacro alla dea Dia, che proteggeva i campi. Se ne occupavano gli Arvali: dodici sacerdoti, scelti a vita. Ogni anno a maggio facevano la festa per il raccolto, e sul marmo facevano incidere i loro verbali: i riti, i sacrifici, i voti, le date. Quelli che abbiamo vanno dal 21 avanti Cristo al 304 dopo Cristo. Nella stessa collina una cava di pozzolana diventa un cimitero cristiano, la catacomba di Generosa, e verso il 382 papa Damaso ci fa costruire davanti una basilica. Molte lastre degli Arvali finiscono nel suo pavimento. Nel Cinquecento si comincia a scavare nel bosco sacro, ma il grosso arriva nell'Ottocento: nel 1868 vengono fuori la basilica e, poco dopo, la catacomba. Oggi le lastre sono al Museo Nazionale Romano.",
+  "legame": "Colle del Sole, alla Magliana: la collina di Monte delle Piche, in via delle Catacombe di Generosa, a due passi dal Trullo.",
+  "luogo": "Via delle Catacombe di Generosa",
+  "S": 9,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Catacombe di Generosa",
+    "url": "https://it.wikipedia.org/wiki/Catacombe_di_Generosa",
+    "conferma": "fatto: bosco sacro, lastre riusate nel pavimento della basilica; date"
+   },
+   {
+    "titolo": "Wikipedia, Arvali",
+    "url": "https://it.wikipedia.org/wiki/Arvali",
+    "conferma": "legame: il tempio all'incrocio tra via della Magliana e via del Trullo; i dodici sacerdoti; la festa di maggio"
+   },
+   {
+    "titolo": "Turismo Roma, Basilica di Generosa",
+    "url": "https://turismoroma.it/it/luoghi/basilica-di-generosa",
+    "conferma": "legame e fatto: santuario della dea Dia, cava, catacomba, Damaso"
+   },
+   {
+    "titolo": "Turismo Roma, Catacombe di Generosa",
+    "url": "https://turismoroma.it/it/luoghi/catacombe-di-generosa",
+    "conferma": "data: scoperta nel 1868 cercando il santuario"
+   },
+   {
+    "titolo": "Following Hadrian, The Acts of the Arval Brethren of 118 AD",
+    "url": "https://followinghadrian.com/2018/01/21/the-acts-of-the-arval-brethren-of-118-ad-hadrian1900/",
+    "conferma": "fatto: che cosa sono gli Atti, anni 21 a.C.-304 d.C., dove si vedono oggi"
+   }
+  ],
+  "immagini": "Su Commons foto degli Atti degli Arvali e della catacomba (da controllare).",
+  "dubbi": "Turismo Roma dice che il pavimento originale della basilica non è stato ritrovato e che facevano da pavimento le lastre di marmo che chiudevano le tombe, senza dire che erano degli Arvali: questo lo dice Wikipedia. Il punto preciso del tempio («all'incrocio») è solo in Wikipedia: dire «vicino». Che le lastre si vedano alle Terme di Diocleziano (una sede del Museo Nazionale Romano) lo dice solo Following Hadrian, non riaperto in questo controllo. Colle del Sole ha un quasi omonimo a Ponte di Nona: in voce dire «alla Magliana, vicino al Trullo».",
+  "rubrica": "perche",
+  "punteggio": 8.75,
+  "verifica": "confermato dopo la correzione: riaperte Wikipedia (Arvali, Catacombe di Generosa, Dia, Carmen Arvale e le voci inglesi Acta Arvalia e Arval Brethren), Turismo Roma (Basilica di Generosa) e Vediromainbici 2010. Reggono: bosco sacro, dodici sacerdoti a vita, anni 21 a.C.-304 d.C., cava, Damaso verso il 382, scoperta del 1868, zona Colle del Sole. Corretto: non gli stessi dodici uomini per trecento anni; le lastre non sono state ritrovate solo nell'Ottocento (i primi scavi sono del Cinquecento); «scrivevano tutto» ridotto a quello che dicono le fonti; tolte le «lastre capovolte»; il posto dove si vedono oggi è il Museo Nazionale Romano.",
+  "id": "magliana--perche--perche-tra-la-magliana-e-il-trullo-tenevano-un-dia",
+  "account": "magliana"
  }
 ]
