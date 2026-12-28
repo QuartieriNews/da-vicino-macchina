@@ -218,5 +218,129 @@
   "id": "torre-angela--chi-era--via-vigne-di-colle-mattia",
   "account_prima": "torre-angela",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Finocchio hanno rifatto una ferrovia e due anni dopo l'hanno chiusa?",
+  "domanda": "Perché a Finocchio e alla Borghesiana hanno rifatto una ferrovia, e due anni dopo l'hanno chiusa?",
+  "gancio": "A Finocchio aspettano quasi dieci anni la ferrovia nuova. Quando arriva, dura ventotto mesi. Poi si chiude tutto di nuovo.",
+  "risposta": "Perché al suo posto doveva passare la metro C: i binari del trenino erano più stretti di quelli della metro, e la linea andava trasformata.",
+  "dettaglio": "Tra il 1996 e il 2014 sono diciotto anni: i treni, da queste parti, ne hanno viaggiati poco più di due.",
+  "sotto": "Tre strati uno sopra l'altro: i binari stretti del trenino, la ferrovia rifatta del 2006, i binari della metro C.",
+  "storia": "Il trenino della Casilina passava in mezzo alla Borghesiana e a Finocchio, fino a Pantano. Nel giugno del 1996 si ferma: c'è da rifare la linea. I lavori di ammodernamento costano 135 milioni di euro. La ferrovia nuova apre il primo marzo del 2006, con le stazioni già pronte per diventare metropolitana. Il 7 luglio del 2008 è già chiusa: arriva il cantiere della metro C. Il primo treno della metro parte il 9 novembre del 2014. In diciotto anni, qui, i treni hanno viaggiato per ventotto mesi.",
+  "legame": "Finocchio e Borghesiana: il tratto della ferrovia Roma-Pantano lungo la Casilina, oggi metro C.",
+  "luogo": "Via Casilina, stazioni Borghesiana e Finocchio",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "il Giornale, Chiude la ferrovia rifatta nel 2006 (20 giugno 2008)",
+    "url": "https://www.ilgiornale.it/news/chiude-ferrovia-rifatta-nel-2006.html",
+    "conferma": "fatto e date: riapertura il 1° marzo 2006, 135 milioni, chiusura il 7 luglio 2008 per la metro C, stazioni predisposte"
+   },
+   {
+    "titolo": "Ferrovie.it, La ferrovia Roma-Frosinone (9 settembre 1999)",
+    "url": "https://www.ferrovie.it/portale/articoli/83/pdf",
+    "conferma": "legame e data: tratto nei quartieri Borghesiana e Finocchio, servizio fino a Pantano finito nel giugno 1996"
+   },
+   {
+    "titolo": "Ferrovie.it, Roma, aperta la metro C (12 novembre 2014)",
+    "url": "https://www.ferrovie.it/portale/articoli/3423/pdf",
+    "conferma": "data: metro C aperta il 9 novembre 2014 sul percorso della vecchia ferrovia"
+   },
+   {
+    "titolo": "Wikipedia, Ferrovia Roma-Giardinetti",
+    "url": "https://it.wikipedia.org/wiki/Ferrovia_Roma-Giardinetti",
+    "conferma": "fatto: stazioni di Borghesiana e Finocchio rifatte nel 2006 e predisposte per i binari larghi"
+   },
+   {
+    "titolo": "Wikipedia, Finocchio (metropolitana di Roma)",
+    "url": "https://it.wikipedia.org/wiki/Finocchio_(metropolitana_di_Roma)",
+    "conferma": "data: stazione di Finocchio chiusa il 7 luglio 2008 e riaperta il 9 novembre 2014"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "I 135 milioni sono per i lavori di ammodernamento della linea, non solo per Finocchio. Le stazioni del 2006 erano predisposte per la metro: non dire che è stato tutto buttato. Non nominare politici.",
+  "verifica": "confermato dopo la correzione: da giugno 1996 a marzo 2006 sono nove anni e otto mesi, quindi «quasi dieci anni» e non dieci",
+  "punteggio": 9.0,
+  "id": "borghesiana-finocchio--perche--perche-a-finocchio-hanno-rifatto-una-ferrovia-e-du",
+  "account": "borghesiana-finocchio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché una fermata della metro C si chiama Due Leoni?",
+  "domanda": "Perché sulla Casilina c'è una fermata della metro che si chiama Due Leoni?",
+  "gancio": "Sulla metro C c'è la fermata Due Leoni. Ma i due leoni, dove sono?",
+  "risposta": "Sono un portale, all'angolo tra via Siculiana e via Casilina: era l'ingresso della tenuta dei conti Vaselli, e poi è diventato la porta del quartiere.",
+  "dettaglio": "Fino ai lavori della metro C, per entrare in via Siculiana si passava proprio attraverso quel portale.",
+  "sotto": "Prima e dopo: il portale all'ingresso delle terre dei conti, poi la borgata degli anni Sessanta dove si entra passando di lì, poi la metro e il portale rimasto da parte.",
+  "storia": "All'incrocio tra via Siculiana e via Casilina c'è un portale che chiamano «I due Leoni». Nasce come ingresso delle terre dei conti Vaselli. Poi passa alla famiglia Amati, che ne fa l'entrata della villa. Negli anni Sessanta lungo via Siculiana crescono le case costruite senza permesso. Per arrivarci si passa da lì, e tutta la zona comincia a chiamarsi Due Leoni. Fino ai lavori della metro C la strada passava ancora attraverso il portale. Poi hanno cambiato le strade, e quella porta è rimasta da sola. Il nome però è salito sulla metro.",
+  "legame": "Due Leoni, vicino alla Borghesiana: portale all'incrocio tra via Siculiana e via Casilina.",
+  "luogo": "Via Siculiana, angolo via Casilina",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Municipio Roma VI, Archeologia, cultura e paesaggio: guida ai siti del Municipio VI (2020)",
+    "url": "https://www.comune.roma.it/web-resources/cms/documents/Guida_Archeologica_Mun_06.pdf",
+    "conferma": "legame e fatto: portale «I due Leoni», conti Vaselli, famiglia Amati, borgata degli anni Sessanta, passaggio fino ai lavori della metro C"
+   },
+   {
+    "titolo": "Ferrovie.it, Roma, aperta la metro C (12 novembre 2014)",
+    "url": "https://www.ferrovie.it/portale/articoli/3423/pdf",
+    "conferma": "legame: fermata Due Leoni-Fontana Candida della metro C, aperta il 9 novembre 2014"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La guida non descrive le statue: disegnare un portale con due leoni semplici, senza dire come sono fatti. Il nome intero della fermata è «Due Leoni-Fontana Candida».",
+  "verifica": "confermato dopo la correzione: la guida dice che il portale fu fatto come ingresso delle terre dei conti Vaselli, non che lo fecero loro; nella borgata si entrava passando dal portale, non è la borgata a entrarci dentro. La storia del portale sta solo nella guida del Municipio VI; Ferrovie.it conferma il nome della fermata",
+  "punteggio": 8.7,
+  "id": "borghesiana-finocchio--perche--perche-una-fermata-della-metro-c-si-chiama-due-leo",
+  "account": "borghesiana-finocchio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Finocchio c'è un parco che si chiama Collina della Pace?",
+  "domanda": "Perché a Finocchio c'è un parco che si chiama Collina della Pace?",
+  "gancio": "A Finocchio doveva esserci un albergo abusivo di sei piani. Oggi in quel posto ci sono un parco e una biblioteca.",
+  "risposta": "Perché lì c'era un palazzo abusivo: è stato confiscato e buttato giù, e il quartiere si è dato da fare per averci un parco. Da allora quel posto si chiama Collina della Pace, e così si chiama anche l'associazione degli abitanti.",
+  "dettaglio": "Per quel posto si era parlato anche di un centro commerciale. Il comitato di quartiere chiese agli abitanti di proporre un progetto, e il centro commerciale non si fece.",
+  "sotto": "Lo stesso pezzo di collina in tre momenti: l'azienda agricola con i casali, lo scheletro del palazzo di sei piani, il prato con la biblioteca.",
+  "storia": "Sulla Casilina, al chilometro 18, per anni c'è un palazzo di sei piani mai finito. È abusivo, e doveva diventare un albergo. Nel 2001 viene confiscato alla criminalità, con tutta l'area intorno: 13.000 metri quadri. Si parla anche di un centro commerciale, ma nel 2002 il comitato di quartiere chiede agli abitanti di proporre un progetto, e quell'idea viene messa da parte. Nel maggio del 2004 il palazzo viene abbattuto. Il 17 dicembre del 2007 apre il parco, dedicato a Peppino Impastato. Nel 2016 arriva anche la biblioteca.",
+  "legame": "Finocchio, via Casilina al chilometro 18: parco e biblioteca Collina della Pace, in via Bompietro.",
+  "luogo": "Via Casilina e via Bompietro",
+  "S": 8,
+  "L": 9,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "daSud, Collina della Pace, dalla confisca al primo murales antimafie (1 luglio 2014)",
+    "url": "https://www.dasud.it/la-storiacollina-della-pace-dalla-confisca-al-primo-murales-antimafie/",
+    "conferma": "fatto e date: palazzo abusivo di sei piani per un albergo, confisca del 2001, centro commerciale evitato dal comitato, demolizione nel maggio 2004, parco il 17 dicembre 2007"
+   },
+   {
+    "titolo": "Turismo Roma, Parco Collina della Pace - Peppino Impastato",
+    "url": "https://turismoroma.it/it/node/2129",
+    "conferma": "legame: 13.000 metri quadri confiscati nel 2001, parco dedicato a Peppino Impastato"
+   },
+   {
+    "titolo": "Turismo Roma, Biblioteca Collina della Pace",
+    "url": "https://turismoroma.it/it/node/31927",
+    "conferma": "legame e data: biblioteca aperta nel 2016, via Bompietro 16"
+   },
+   {
+    "titolo": "Wikipedia, Finocchio (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Finocchio_(Roma)",
+    "conferma": "data: demolizione il 19 maggio 2004"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non fare nomi di criminali né di politici: basta «confiscato alla criminalità». Il reel racconta il parco, non il processo. Nessuna fonte spiega chi scelse il nome: non inventarlo.",
+  "verifica": "confermato dopo la correzione: nessuna fonte spiega chi ha scelto il nome, quindi la risposta non lo fa più credere; il comitato chiese agli abitanti un progetto e l'idea del centro commerciale fu evitata, ma nessuna frase letta dice che «disse di no»",
+  "punteggio": 8.1,
+  "id": "borghesiana-finocchio--perche--perche-a-finocchio-c-e-un-parco-che-si-chiama-coll",
+  "account": "borghesiana-finocchio"
  }
 ]
