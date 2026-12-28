@@ -830,5 +830,101 @@
   "id": "cassia--vip--pino-quartullo-1957",
   "account_prima": "cassia",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché alla Balduina si pedala sopra il treno?",
+  "domanda": "Perché alla Balduina si pedala sopra il treno?",
+  "gancio": "Alla Balduina, mentre pedali, sotto le ruote ti può passare un treno. E prima il treno passava proprio dove adesso stai tu.",
+  "risposta": "Perché tra il 1998 e il 2000 la ferrovia Roma-Viterbo è stata raddoppiata, e per circa cinque chilometri interrata: il treno è finito sotto, e la pista è nata in gran parte lì sopra.",
+  "dettaglio": "Il treno è sceso sottoterra entro il 2000, ma la pista sopra ha aperto solo il 14 giugno 2014: quattordici anni dopo.",
+  "sotto": "Il taglio della collina: in alto bici, cani e panchine; in mezzo la copertura della galleria; sotto, i due binari e la banchina della stazione Balduina con il treno che arriva.",
+  "storia": "La ferrovia per Viterbo passa di qui dal 1894. La stazione della Balduina apre molto dopo, nel maggio del 1968, quando intorno c'è ormai il quartiere nuovo. Poi, tra il 1998 e il 2000, la linea viene raddoppiata, e circa cinque chilometri, da Valle Aurelia a Monte Mario, finiscono sottoterra. Sopra resta una striscia lunga e vuota in mezzo ai palazzi. Il progetto prevede un giardino con una pista, ma bisogna aspettare il 2014. Oggi si va da Monte Mario a Monte Ciocci in bici o a piedi, con dieci ingressi dalle strade intorno. E quando arrivi in fondo, davanti hai la cupola di San Pietro.",
+  "legame": "Balduina: la pista incrocia la stazione Balduina, e segue il vecchio tracciato della Roma-Viterbo fino a Monte Ciocci.",
+  "luogo": "Parco lineare tra Monte Mario e Monte Ciocci, stazione Balduina",
+  "S": 8,
+  "L": 10,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Ferrovie dello Stato, Riutilizzo del patrimonio: Roma-Cesano (caso di studio 4)",
+    "url": "https://www.fsitaliane.it/content/dam/fsitaliane/Documents/impegno/per-le-persone/riutilizzo-patrimonio/Riutilizzo_patrimonio_Roma_Cesano_progetto.pdf",
+    "conferma": "fatto e data: lavori 1998-2000, raddoppio, interramento di circa 5 km tra Valle Aurelia e Monte Mario, area verde sopra la copertura"
+   },
+   {
+    "titolo": "Turismo Roma, Parco lineare di Monte Ciocci",
+    "url": "https://turismoroma.it/en/places/parco-lineare-di-monte-ciocci-pista-ciclopedonale-di-monte-mario",
+    "conferma": "data e legame: apertura 14 giugno 2014, cinque chilometri, stazione Balduina, dieci accessi"
+   },
+   {
+    "titolo": "Turismo Roma, Parco di Monte Ciocci",
+    "url": "https://turismoroma.it/it/luoghi/parco-di-monte-ciocci",
+    "conferma": "fatto: la pista ricalca il vecchio tracciato della Roma-Viterbo; vista sul Cupolone"
+   },
+   {
+    "titolo": "Wikipedia, Stazione di Roma Balduina",
+    "url": "https://it.wikipedia.org/wiki/Stazione_di_Roma_Balduina",
+    "conferma": "data: apertura nel maggio 1968, raddoppio 1998-2000, banchine sotterranee"
+   },
+   {
+    "titolo": "Wikipedia, Monte Mario",
+    "url": "https://it.wikipedia.org/wiki/Monte_Mario",
+    "conferma": "data: ferrovia inaugurata il 29 aprile 1894 sul fianco di Monte Mario; binari in gran parte coperti; parco lineare inaugurato il 14 giugno 2014"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non tutta la pista sta per forza sopra la galleria: dire «in gran parte» o parlare del tratto della Balduina. «Per trent'anni allo scoperto» vale per il tratto interrato nel 1998-2000.",
+  "verifica": "confermato dopo la correzione: «per trent'anni il treno passa allo scoperto» era sbagliato, perché la ferrovia è del 1894 e solo la stazione è del 1968 (Wikipedia, Monte Mario e Ferrovia Roma-Capranica-Viterbo). «Arriva il secondo binario» tra 1998 e 2000 era impreciso: alla Balduina un secondo binario per gli incroci c'era già dal 1971; ora si dice «raddoppiata». La pista non sta tutta sopra la galleria (documento FS: dove la linea non è coperta corre accanto): aggiunto «in gran parte». Confermati 1998-2000, circa 5 km, Valle Aurelia-Monte Mario, maggio 1968, 14 giugno 2014, dieci ingressi. Aggiunta la fonte per il 1894.",
+  "punteggio": 8.45,
+  "id": "balduina--perche--perche-alla-balduina-si-pedala-sopra-il-treno",
+  "account": "balduina"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Monte Ciocci, davanti al Cupolone, c'erano le baracche?",
+  "domanda": "Perché a Monte Ciocci, davanti al Cupolone, c'erano le baracche?",
+  "gancio": "Oggi a Monte Ciocci si va a guardare il Cupolone dalla terrazza. Cinquant'anni fa, sulla stessa collina, c'erano le baracche. E un film famoso.",
+  "risposta": "Perché negli anni Settanta sulla collina abbandonata vivevano operai e gente senza casa: per questo Ettore Scola la scelse per «Brutti, sporchi e cattivi», del 1976.",
+  "dettaglio": "Nel 2016 il film è tornato a casa: lo hanno proiettato proprio lì, sulla terrazza del parco, per i suoi quarant'anni.",
+  "sotto": "La stessa terrazza in tre strati: sotto, la villa del Cinquecento di cui resta una torre, con la cupola ancora in costruzione; in mezzo, le baracche di lamiera degli anni Settanta; sopra, il prato e le panchine di oggi. Sullo sfondo, sempre la cupola.",
+  "storia": "Nel Cinquecento su questa collina c'è una villa con la vista sulla cupola che stanno ancora costruendo: oggi ne resta un torrione. A fine Ottocento arrivano le fortificazioni militari e, negli anni Trenta, gli eucalipti, piantati per asciugare il terreno. Dopo la guerra la collina diventa un rifugio per gli sfollati. Negli anni Settanta ci sono le baracche, e tanti di quelli che ci vivono lavorano nei cantieri della zona. Ettore Scola la sceglie per «Brutti, sporchi e cattivi», con Nino Manfredi, e per il film se ne costruiscono altre: dentro una ci vive una famiglia di circa venticinque persone, con San Pietro sullo sfondo. Il film vince il premio per la regia a Cannes. Il parco apre nel 2013. E nel 2016, per i quarant'anni del film, lo schermo lo montano sulla terrazza.",
+  "legame": "Monte Ciocci, quartiere della pagina Balduina (sulla mappa: Parco Monte Ciocci).",
+  "luogo": "Parco di Monte Ciocci, terrazza panoramica",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Parco di Monte Ciocci",
+    "url": "https://turismoroma.it/it/luoghi/parco-di-monte-ciocci",
+    "conferma": "legame e fatto: baracche negli anni Settanta, scelta di Scola, eucalipti degli anni Trenta, villa e torrione, apertura 2013"
+   },
+   {
+    "titolo": "Cinecircolo Romano, Monte Mario nella letteratura e nel cinema",
+    "url": "https://www.cinecircoloromano.it/2021/05/qui-cinema-aprile-2021/monte-mario-nella-letteratura-e-nel-cinema-articolo-di-pino-acquafredda/",
+    "conferma": "fatto: scene principali a Monte Ciocci, vicino alla scuola agraria di via Domizia Lucilla"
+   },
+   {
+    "titolo": "Il Davinotti, location di Brutti, sporchi e cattivi",
+    "url": "https://www.davinotti.com/index.php?forum=50001444",
+    "conferma": "fatto: baracca del protagonista al centro di Monte Ciocci"
+   },
+   {
+    "titolo": "Wikipedia, Parco di Monte Ciocci",
+    "url": "https://it.wikipedia.org/wiki/Parco_di_Monte_Ciocci",
+    "conferma": "fatto: proiezione del film sulla terrazza nel 2016"
+   },
+   {
+    "titolo": "Wikipedia, Brutti, sporchi e cattivi",
+    "url": "https://it.wikipedia.org/wiki/Brutti,_sporchi_e_cattivi",
+    "conferma": "fatto: 1976, premio per la regia a Cannes, baraccopoli vera fino al 1977"
+   }
+  ],
+  "immagini": "Nessun fotogramma del film e nessun ritratto di Manfredi: baracche, lamiere e cupola disegnate da noi.",
+  "dubbi": "Le fonti dicono due cose: le baracche c'erano davvero, e per il film se ne costruì anche una apposta (forum del Davinotti). Si possono dire tutte e due. Parlare di chi ci abitava con rispetto.",
+  "verifica": "confermato dopo la correzione: «il tramonto sul Cupolone» non è nelle fonti ed è sbagliato, perché da Monte Ciocci la cupola è verso est e il sole tramonta alle spalle. «Un forte militare»: le fonti parlano di una cinta di fortificazioni di fine Ottocento, con due casematte rimaste. La famiglia del film è di «circa» venticinque persone. Le fonti dicono due cose sulle baracche (vere fino al 1977, e altre costruite per il film: Davinotti): ora la storia le dice tutte e due. In «sotto» la cupola nel Cinquecento era ancora in costruzione. Confermati 1976, Cannes, 2013, 2016, eucalipti, torrione, operai.",
+  "punteggio": 8.7,
+  "id": "balduina--perche--perche-a-monte-ciocci-davanti-al-cupolone-c-erano-",
+  "account": "balduina"
  }
 ]
