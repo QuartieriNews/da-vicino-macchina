@@ -600,5 +600,43 @@
   "verifica": "confermato dopo la correzione: 1) il concorso è del 1993, non del 1994 (Fondazione Renzo Piano e Wikipedia: «vincitore del concorso a inviti del 1993»); 2) il 21 aprile 2002 aprì la sola sala Sinopoli, non «le prime sale»: il resto il 21 dicembre 2002; 3) forno e torchio sono ricostruzioni nel museo; 4) la villa sta tra la sala Santa Cecilia e la sala Sinopoli, non «al centro»; 5) «invece di coprirla» non è nelle fonti; 6) «novembre 1995»: è citato solo dal sito dell'Auditorium, che non ho potuto aprire (tetto di 14 pagine raggiunto); la Fondazione dice solo «durante gli scavi preparatori» dopo l'apertura del cantiere il 25 settembre 1995, quindi il mese è tolto. Confermati la villa del VI secolo a.C., l'angolo tra le sale aumentato, oltre 2.000 metri quadri, circa 500 a.C.",
   "id": "parioli-flaminio--perche--perche-renzo-piano-ha-dovuto-cambiare-il-disegno-d",
   "account": "parioli-flaminio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché nel bunker di Villa Ada si poteva entrare in macchina?",
+  "domanda": "Perché nel bunker di Villa Ada si poteva entrare in macchina?",
+  "gancio": "Nel bunker di Villa Ada si poteva entrare in macchina. Con le bombe in arrivo, il re non doveva neanche scendere.",
+  "risposta": "Perché il rifugio dei Savoia era a circa 350 metri dalla loro casa: in auto ci si arrivava in 2-3 minuti, e le porte erano grandi abbastanza da far entrare una macchina.",
+  "dettaglio": "Ogni battente del portone, fatto per fermare esplosioni e gas, pesa circa 1.200 chili. E la casetta rotonda che si vede sulla collina non è un pozzo: è la presa d'aria, con dentro la scala a chiocciola per scappare.",
+  "sotto": "La collina di Villa Ada tagliata: sopra i corridori e i cani; dentro, un ambiente curvo quasi rotondo con un'auto d'epoca ferma dietro al portone, le stanze e la scala a chiocciola che sale alla presa d'aria.",
+  "storia": "Villa Ada era la casa dei Savoia. In piena guerra, all'inizio degli anni Quaranta, si scava un rifugio nella collina: più di 200 metri quadri, quasi a cerchio, per la famiglia reale. L'idea era semplice: la macchina arriva, il portone si apre, l'auto entra. In seguito, per anni, ci ha dormito chi non aveva casa. Dal 2015 i volontari di Roma Sotterranea lo rimettono a posto: più di 3.000 ore di lavoro, e nel 2016 apre alle visite. Oggi si visita con la guida.",
+  "legame": "Villa Ada, dentro il parco, a circa 350 metri dalla Palazzina Reale.",
+  "luogo": "Villa Ada, bunker Savoia",
+  "S": 9,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Bunker di Villa Ada Savoia",
+    "url": "https://turismoroma.it/it/luoghi/bunker-di-villa-ada-savoia",
+    "conferma": "legame e fatto: 350 metri, 2-3 minuti in auto, autovetture dentro, porte da 1.200 kg, più di 200 mq, uso della famiglia reale"
+   },
+   {
+    "titolo": "Subterranea Britannica, Villa Ada Air Raid Shelter (6 maggio 2016)",
+    "url": "https://www.subbrit.org.uk/sites/villa-ada-air-raid-shelter/",
+    "conferma": "fatto: porte grandi abbastanza per un'auto, scala a chiocciola nella presa d'aria, abbandono, 3.000 ore di lavoro, apertura nel 2016"
+   },
+   {
+    "titolo": "Quotidiano.net, riapre il bunker di Villa Ada (2 marzo 2026)",
+    "url": "https://www.quotidiano.net/itinerari/lazio/bunker-villa-ada-rifugio-antiaereo-savoia-w59vyxcf",
+    "conferma": "data: riapertura del 2026, uso solo della famiglia reale"
+   }
+  ],
+  "immagini": "Coordinate da controllare: parco di Villa Ada.",
+  "dubbi": "L'anno di costruzione cambia: 1940-42 per Turismo Roma, circa 1941 per Subterranea Britannica, fine 1942-metà 1943 per Quotidiano.net (non ricontrollato): dire «in piena guerra». Che il re ci sia entrato davvero non è documentato nelle pagine aperte: dire «si poteva», «era fatto per». Che fosse riservato «solo» alla famiglia reale, il secondo restauro e la riapertura del 2026 stanno solo su Quotidiano.net: ricontrollare prima di dirli. Prima di uscire controllare che le visite siano attive. Non nominare i riti satanici.",
+  "punteggio": 8.75,
+  "verifica": "confermato dopo la correzione: il titolo non parla più di «porta da garage» e dice «si poteva entrare»; tolti acciaio, «per decenni» e la riapertura del 2026. Tre ritocchi ancora da applicare: 1) «solo per la famiglia reale»: nelle pagine che ho letto c'è «della famiglia reale», il «solo» viene da Quotidiano.net, non ricontrollato; 2) «dopo la guerra resta abbandonato» non l'ho letto in modo esplicito: la fonte dice che per anni ci dormirono persone senza casa; 3) «a prova di bomba» era una mia traduzione troppo larga: la fonte dice porte contro le esplosioni e a tenuta di gas.",
+  "id": "parioli-flaminio--perche--perche-nel-bunker-di-villa-ada-si-poteva-entrare-i",
+  "account": "parioli-flaminio"
  }
 ]
