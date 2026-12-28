@@ -32,5 +32,6 @@ def scrivi(P):
        f"## Pagine da creare: per ora non si produce ({len(P['pagine_da_creare'])})",tab(P["pagine_da_creare"],1),
        f"## Zone senza pagina in questa fase ({len(P['zone_senza_pagina'])})","Le storie di questi quartieri non si producono per nessuna pagina.",
        "| Zona | Municipio | Quartieri |\n|---|---|---|\n"+"\n".join(f"| {p['nome']} | {p['municipio']} | {', '.join(p['zone'])+('' if not p.get('luoghi') else '. Luoghi: '+', '.join(p['luoghi']))} |" for p in P["zone_senza_pagina"]),
-       "## Idee aperte\n"+"\n".join(f"- {p['nome']}: {p['idea']}." for p in P["pagine"] if p.get("idea"))]
+       "## Idee aperte\n"+"\n".join(f"- {p['nome']}: {p['idea']}." for p in P["pagine"] if p.get("idea")),
+       "## Da sistemare\n- **Frasi fisse da registrare di nuovo** (quando c'è credito per le voci): Il weekend e Tutti al campo di Trieste-Salario dicono ancora «nel quartiere Trieste-Salario» e «A Trieste-Salario», quelli di Primavalle solo «Primavalle». Finché le voci nuove non ci sono, `weekend/amici.json` e `calcio-campo/aperture.json` non si toccano: il testo deve essere uguale alla voce registrata, se no il montaggio si ferma."]
     f=f"{F}/NOMI-E-ZONE.md"; open(f,"w",encoding="utf8").write("\n\n".join(T)+"\n"); print("scritto",f)

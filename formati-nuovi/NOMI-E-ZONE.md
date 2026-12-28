@@ -83,3 +83,6 @@ Le storie di questi quartieri non si producono per nessuna pagina.
 
 ## Idee aperte
 - Torre Angela: a febbraio 2027 rivedere il nome: «Tre Torri» (idea di Riccardo, non decisa).
+
+## Da sistemare
+- **Frasi fisse da registrare di nuovo** (quando c'è credito per le voci): Il weekend e Tutti al campo di Trieste-Salario dicono ancora «nel quartiere Trieste-Salario» e «A Trieste-Salario», quelli di Primavalle solo «Primavalle». Finché le voci nuove non ci sono, `weekend/amici.json` e `calcio-campo/aperture.json` non si toccano: il testo deve essere uguale alla voce registrata, se no il montaggio si ferma.
