@@ -52,7 +52,8 @@ elif c=="consegna":
     b=f"nuovo-{q}"; subprocess.run(["git","-C",R,"fetch","-q","--depth","1","origin",b],check=True); d=json.loads(subprocess.run(["git","-C",R,"show",f"FETCH_HEAD:{i}.json"],capture_output=True,check=True).stdout)
     t=f"/tmp/didascalia-{n}.txt"; open(t,"w").write(d["didascalia"]); sh(sys.executable,"tools/consegna.py",n,q,i,t,d["variante"],"si")
     NR={"perche":"Perché…?","vip":"I VIP del quartiere","chi-era":"Chi era?","il-quizzone":"Il Quizzone","quizzone":"Il Quizzone","scritto-qui":"Scritto qui"}
-    mp=f"{G}/voci/formati-nuovi-{cart}.mp3"; sh(sys.executable,"tools/salva.py",n,cart,NR.get(p["rubrica"],p["rubrica"]),p["titolo"],"stessa lettura, ritmo calmo")
+    if subprocess.run(["git","-C",G,"pull","-q","--rebase"],capture_output=True).returncode: subprocess.run(["git","-C",G,"rebase","--abort"]); sys.exit("magazzino non allineato: guardare")
+    sh(sys.executable,"tools/salva.py",n,cart,NR.get(p["rubrica"],p["rubrica"]),p["titolo"],"stessa lettura, ritmo calmo")
     import shutil
     for a,z in ((f"{L}/{n}/collaudo.json","collaudo.json"),(f"{L}/nuovi/{n}.fx","effetti.fx"),(t,"didascalia.txt")):
         if os.path.exists(a): shutil.copy(a,f"{F}/reel/{cart}/{z}")

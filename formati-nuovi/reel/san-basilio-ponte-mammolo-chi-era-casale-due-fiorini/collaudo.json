@@ -1,38 +1,40 @@
 {
- "nome": "sb-casale",
+ "nome": "sb-calmo",
  "rubrica": "chi-era",
- "durata": 47.1,
- "quando": "2026-12-29T00:25",
- "movimento": 8.89,
- "cambi": 56,
+ "durata": 55.0,
+ "quando": "2026-12-29T00:50",
+ "movimento": 8.08,
+ "cambi": 50,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
  "lufs": -14.5,
- "picco": -2.7,
- "inizio_movimento": 7.1,
+ "picco": -2.6,
+ "inizio_movimento": 6.6,
  "voce_da": 0.12,
- "prima_frase_fino_a": 5.39,
+ "prima_frase_fino_a": 5.97,
  "prima_frase": "Affittasi, a San Basilio, casale con palazzo: due monete d'oro!",
  "ultima_frase": "La tua prima casa a San Basilio, in che via era?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.67,
  "segui": [
-  21.1,
-  0.45
+  24.3,
+  0.44
  ],
  "segui_a_voce": [
   "Ma prima di scoprirlo, segui la nostra pagina!",
-  20.6,
-  0.44
+  23.9,
+  0.43
  ],
  "parole_capite": 0.98,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 5,
-  "chiarezza": 4,
+  "chiarezza": 5,
   "disegno": 4,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 4,
   "finale": 4
  },
- "nota": "Il cartello AFFITTASI cade al primo fotogramma e arrivano due fiorini veri del 1323; foto vera dello scavo del 1930 con la torre cerchiata; Foro di Augusto con la casa dei Cavalieri; torre ridisegnata come nella foto. La data del nome resta «probabilmente»."
+ "nota": "Rimontato con il ritmo calmo chiesto da Riccardo il 29/12: 55 secondi, un secondo e mezzo dopo l'invito."
 }
