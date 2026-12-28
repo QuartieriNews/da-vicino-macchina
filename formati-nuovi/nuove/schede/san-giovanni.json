@@ -180,5 +180,119 @@
   "id": "cinecitta--vip--maurizio-battista-roma-1957",
   "account_prima": "cinecitta",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "titolo": "Perché sotto la metro San Giovanni c'era un muro di ghiaccio?",
+  "domanda": "Perché a San Giovanni hanno costruito un muro di ghiaccio sotto la metro?",
+  "gancio": "Sotto la metro San Giovanni hanno costruito un muro di ghiaccio. Spesso fino a tre metri.",
+  "risposta": "Perché la linea C doveva passare sotto la linea A, in una terra piena d'acqua, mentre sopra i treni continuavano a correre. Con la terra congelata l'acqua resta fuori e si può scavare.",
+  "dettaglio": "All'inizio la linea C doveva passare sopra la linea A, non sotto. Poi gli strati antichi hanno costretto tutti a scendere: per non distruggerli, la stazione è stata fatta più profonda.",
+  "sotto": "Una torta di strati vista di lato: in cima largo Brindisi con i semafori, poi la linea A con il suo treno, sotto un anello di ghiaccio azzurro e dentro l'anello la galleria della linea C. Sul fianco, tubi sottili che portano il freddo.",
+  "storia": "Alla metro San Giovanni si incontrano due linee: la A e la C. Nel primo progetto la C passava sopra la A. Ma lì c'erano strati antichi da salvare, e la nuova linea è dovuta passare sotto. La terra era piena d'acqua e i treni della A continuavano a correre. Così nel terreno hanno fatto girare azoto liquido, dodici milioni di litri, e hanno creato un muro di ghiaccio spesso fino a tre metri. La terra congelata doveva arrivare a dieci gradi sotto zero. Intanto, per quasi tutto il 2011, la linea A chiudeva alle nove di sera. La stazione della C ha aperto il 12 maggio 2018, con sette anni di ritardo.",
+  "legame": "Largo Brindisi, stazione San Giovanni: quartiere Tuscolano San Giovanni, il cuore della pagina.",
+  "luogo": "Largo Brindisi, stazione metro San Giovanni",
+  "S": 9,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Metro C S.p.A., Stazione San Giovanni",
+    "url": "https://metrocspa.it/en/the-project/stazione-san-giovanni/",
+    "conferma": "fatto e legame: passaggio sotto la linea A, congelamento con azoto liquido, muro di ghiaccio fino a 3 m, -10 gradi, 12 milioni di litri, 36 sonde per galleria"
+   },
+   {
+    "titolo": "Wikipedia, San Giovanni (metropolitana di Roma)",
+    "url": "https://it.wikipedia.org/wiki/San_Giovanni_(metropolitana_di_Roma)",
+    "conferma": "fatto e date: la C prevista sopra la A e poi passata sotto per salvare lo strato archeologico, azoto liquido, linea A chiusa alle 21 nel 2011, apertura il 12 maggio 2018 con 7 anni di ritardo"
+   },
+   {
+    "titolo": "Trevi, Metro Roma Line C - San Giovanni station",
+    "url": "https://trevispa.com/en/metro-roma-line-c---san-giovanni-station",
+    "conferma": "fatto: due gallerie scavate sotto la linea A in esercizio, congelamento, scavo sotto la falda"
+   }
+  ],
+  "immagini": "Nessuna foto: si disegna lo spaccato.",
+  "dubbi": "La profondità cambia: 32 metri per Metro C, 30 per Trevi: non dirla o dire «una trentina di metri». Non dire che i treni non si sono mai fermati: nel 2011 la A chiudeva alle 21. Il muro di ghiaccio non c'è più: parlare al passato.",
+  "rubrica": "perche",
+  "verifica": "confermato",
+  "punteggio": 9.1,
+  "id": "san-giovanni--perche--perche-sotto-la-metro-san-giovanni-c-era-un-muro-d",
+  "account": "san-giovanni"
+ },
+ {
+  "titolo": "Perché a San Giovanni c'era una pista per le corse dei carri?",
+  "domanda": "Perché tra i palazzi di San Giovanni c'era una pista per le corse dei carri?",
+  "gancio": "Dove oggi ci sono i palazzi di San Giovanni c'era una pista per i carri lunga più di mezzo chilometro. E ci correva l'imperatore in persona.",
+  "risposta": "Perché lì accanto aveva la sua villa Eliogabalo, l'imperatore ragazzino. Amava le corse dei carri, e in gara ci andava anche lui. La pista andava dalla zona di Santa Croce in Gerusalemme fino a via Alcamo.",
+  "dettaglio": "In mezzo alla pista c'era un obelisco. Esiste ancora, ma ha cambiato quartiere: è quello del Pincio.",
+  "sotto": "I palazzi e le auto di via Alcamo in alto; sotto, come in filigrana, l'ovale lunghissimo della pista con i carri e l'obelisco in mezzo; le Mura Aureliane che scendono e la tagliano in due.",
+  "storia": "Siamo a inizio Duecento dopo Cristo. Eliogabalo diventa imperatore da ragazzo e regna solo quattro anni, dal 218 al 222. Accanto alla sua villa c'è il Circo Variano: più di mezzo chilometro, quasi come il Circo Massimo. Lui ama i carri, tanto che in gara ci va anche lui. Al centro della pista fa mettere un obelisco. Una cinquantina d'anni dopo arrivano le Mura Aureliane e la tagliano in due: la parte più grande resta fuori, e la pista finisce abbandonata. Nel Cinquecento l'obelisco viene ritrovato, rotto in tre pezzi. Oggi sta sul Pincio. E uno dei lati lunghi della pista ha fatto da base all'ultimo tratto dell'Acquedotto Felice.",
+  "legame": "Via Alcamo, quartiere Tuscolano San Giovanni: lì finiva la curva della pista, fuori dalle Mura.",
+  "luogo": "Via Alcamo, tra le Mura Aureliane e la ferrovia",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Circo Variano",
+    "url": "https://it.wikipedia.org/wiki/Circo_Variano",
+    "conferma": "legame e fatto: curva all'altezza di via Alcamo, misure, Eliogabalo in gara, obelisco, lato nord usato per l'Acqua Felice, scavi fino al 1959"
+   },
+   {
+    "titolo": "Imperium Romanum, Forgotten hippodrome of mad emperor",
+    "url": "https://imperiumromanum.pl/en/curiosities/forgotten-hippodrome-of-mad-emperor/",
+    "conferma": "legame e fatto: da Santa Croce a via Alcamo, 565 metri, le Mura che lo tagliano, l'obelisco sulla spina"
+   },
+   {
+    "titolo": "Wikipedia, Obelisco del Pincio",
+    "url": "https://it.wikipedia.org/wiki/Obelisco_del_Pincio",
+    "conferma": "fatto: obelisco sulla spina del Circo Variano per volere di Eliogabalo, ritrovato rotto in tre pezzi, oggi al Pincio"
+   },
+   {
+    "titolo": "Turismo Roma, Circo Variano",
+    "url": "https://turismoroma.it/it/luoghi/circo-variano",
+    "conferma": "fatto: circo completato da Eliogabalo, da cui prende il nome"
+   }
+  ],
+  "immagini": "Obelisco del Pincio: foto libere su Commons, ma basta il disegno.",
+  "dubbi": "La lunghezza cambia: 565 metri (Imperium Romanum, Wikipedia inglese) o 630 all'inizio (Wikipedia, Turismo Roma): dire «più di mezzo chilometro». L'anno del ritrovamento dell'obelisco cambia da fonte a fonte: dire «nel Cinquecento». La parte vicino a Santa Croce è all'Esquilino (Roma Centro): nel reel restare su via Alcamo. Non dire che la pista è intatta sotto i palazzi.",
+  "rubrica": "perche",
+  "verifica": "confermato dopo la correzione: che Eliogabalo «voleva un circo tutto suo» non è nelle fonti, e su chi lo costruì le fonti non sono d'accordo (Settimio Severo, Caracalla o lui): tolto. La misura «poco meno del Circo Massimo» vale solo per la pista accorciata a 565 metri: resa più larga. Le Mura non passano «proprio in mezzo»: tagliano la pista e ne lasciano fuori la parte più grande.",
+  "punteggio": 8.65,
+  "id": "san-giovanni--perche--perche-a-san-giovanni-c-era-una-pista-per-le-corse",
+  "account": "san-giovanni"
+ },
+ {
+  "titolo": "Perché vicino alla metro Furio Camillo ruggiva un leone?",
+  "domanda": "Perché a Furio Camillo, di notte, si sentiva ruggire un leone?",
+  "gancio": "Vicino a Furio Camillo, negli anni Ottanta, di notte si sentiva ruggire. Lo racconta un abitante: era un leone vero, e viveva in un cortile.",
+  "risposta": "Perché un appassionato di circo, racconta un abitante del quartiere, lo aveva preso da cucciolo: il circo non lo voleva più, perché era troppo buono per imparare a fare il feroce.",
+  "dettaglio": "Quando qualcuno fece l'esposto, arrivò la Polizia Veterinaria. Non trovò maltrattamenti, e finì con una foto ricordo davanti alla gabbia.",
+  "sotto": "Il cortile di un palazzetto visto di lato: panni stesi, una barca in riparazione, un box in muratura con la gabbia e dentro due occhi gialli. Fuori, le finestre che si accendono una alla volta a ogni ruggito.",
+  "storia": "La storia l'ha raccontata Enrico Lanza, in un gruppo di quartiere. All'angolo tra via Clelia e via Muzio Scevola, in un cortile, viveva Tarzan. Era il cucciolo di un circo, ma non era aggressivo e non voleva imparare: volevano sopprimerlo. Un appassionato di circo chiese di adottarlo. Crescendo gli venne la criniera, e di notte i ruggiti si sentivano in tutto l'Alberone. Qualcuno dice fino a San Giovanni. Arrivò un esposto. La Polizia Veterinaria venne a controllare, non trovò niente fuori posto e si fece fotografare davanti alla gabbia. All'ingresso del cortile i bambini avevano organizzato una manifestazione per lui. Ne parlò anche la televisione, in un programma di Corrado. Alla fine Tarzan partì per una specie di villaggio in provincia di Frosinone: doveva fare compagnia a un altro leone.",
+  "legame": "Via Clelia angolo via Muzio Scevola: quartiere Furio Camillo, a due passi dall'Alberone.",
+  "luogo": "Via Clelia angolo via Muzio Scevola",
+  "S": 10,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "AppiOH, Via Muzio Scevola: la storia del leone Tarzan (29 ottobre 2019, racconto di Enrico Lanza)",
+    "url": "https://appiohblog.altervista.org/via-muzio-scevola-la-storia-del-leone-tarzan/",
+    "conferma": "fatto e legame: tutta la storia, raccontata da un abitante"
+   },
+   {
+    "titolo": "OpenAlfa, Via Clelia, quartiere Tuscolano, Municipio VII",
+    "url": "https://italy-streets.openalfa.com/streets/via-clelia-quartiere-viii-tuscolano-municipio-roma-vii-rome",
+    "conferma": "legame: via Clelia è nel Tuscolano, incrocia via Muzio Scevola, tra Appia Nuova e Tuscolana, vicino a viale Furio Camillo"
+   }
+  ],
+  "immagini": "Nessuna foto del leone trovata: solo disegno.",
+  "dubbi": "Il fatto ha UNA fonte sola, il racconto di un abitante: a voce dire «lo racconta un abitante del quartiere». Gli anni Ottanta li dà il blog, non il racconto. Non dire il nome del padrone, né la sua malattia, né come morì il leone (ci sono solo sospetti). Non usare la stessa settimana del reel sul leone di via Taranto (Scritto qui): sono due leoni diversi.",
+  "rubrica": "perche",
+  "verifica": "confermato dopo la correzione: il fatto ha una fonte sola (il racconto di Enrico Lanza, ripreso da AppiOH), quindi adesso lo dice anche il gancio. Riaperta la pagina: i ruggiti di notte, la foto davanti alla gabbia, la criniera, la manifestazione dei bambini, il box in muratura e il villaggio ci sono. Corretto quello che la fonte non dice: che Tarzan fosse nato nel circo (era un cucciolo del circo), che chi lo prese fosse un abitante del quartiere (era un amante del circo), che i bambini fossero in strada (erano all'ingresso del cortile). Dell'altro leone si dice solo che Tarzan sarebbe andato a fargli compagnia. Aggiunto il programma tv di Corrado, che è nella fonte.",
+  "punteggio": 9.4,
+  "id": "san-giovanni--perche--perche-vicino-alla-metro-furio-camillo-ruggiva-un-",
+  "account": "san-giovanni"
  }
 ]
