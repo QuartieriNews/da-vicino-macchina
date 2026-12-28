@@ -1,0 +1,33 @@
+{
+ "nome": "ta-gladiatori",
+ "rubrica": "perche",
+ "durata": 51.1,
+ "quando": "2026-12-28T16:16",
+ "movimento": 7.73,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 5.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.99,
+ "prima_frase": "A Torrenova, vicino a Torre Angela, sotto terra c'erano quasi 28 metri di gladiatori.",
+ "ultima_frase": "Secondo te, qualche gladiatore dovrebbe tornare a casa?",
+ "segui": [
+  25.1,
+  0.49
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il mosaico si vede sotto il prato dal primo fotogramma e i 28 metri arrivano entro 5 secondi; i gladiatori con la valigia chiudono bene. Scavo del 1834, 27,9 metri, criptoportico, theta e salone riletti oggi sulle schede della Galleria."
+}
