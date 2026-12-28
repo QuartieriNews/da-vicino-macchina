@@ -17,4 +17,6 @@ Già usate da questo elenco il 28/12: `chi-era-pietralata-scipione-rebiba-v3.mp3
 
 **28/12, 8:32: voce riprovata con una prova minima, ancora errore 402.** Nessuna storia con la voce pronta: il turno ha chiuso senza reel. I giorni già nel pacco bastano fino all'8/1; il primo vuoto è il 9/1 (Garbatella, Trieste-Salario, Aurelio).
 
+**28/12, 9:30: voce riprovata, ancora errore 402.** Nessun reel finito; preparati due testi con le fonti per le pagine che si svuotano prima: `ts-borghese` (Trieste-Salario, Chi era?) e `ce-lillo` (Centocelle, VIP). Pronti da registrare in tutto: `au-bombolo`, `au-malibran`, `ca-humaira`, `ce-lillo`, `pt-generale`, `pt-quizzone-tiburtina`, `ta-gladiatori`, `ts-borghese`, più le 12 schede del weekend del 23-24 gennaio.
+
 Senza domanda finale, da non usare così come sono: Aurelio (Portanova, Peluso, Bernabè, Calafiori, Cosulich), Cassia (Velitti, Colica, Rendina), Centocelle (Maraini, Barreca, Calderara, Fresi, Secchiaroli), Marconi (Giusti, Salimei), Torre Angela (Lodoli), Trieste-Salario (Crocetta, Buy).
