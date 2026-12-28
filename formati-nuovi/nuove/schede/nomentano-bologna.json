@@ -802,5 +802,50 @@
   "punteggio": 8.4,
   "id": "nomentano-bologna--quizzone--che-cosa-fabbricava-dal-1952-l-istituto-di-sanita-",
   "account": "nomentano-bologna"
+ },
+ {
+  "titolo": "La Storia, di Elsa Morante: la mattina di San Lorenzo",
+  "libro": "La Storia",
+  "autore": "Elsa Morante",
+  "anno": "1974",
+  "gancio": "In un romanzo, una mamma e un bambino tornano dalla spesa. Sono sulla strada di casa, a San Lorenzo, quando cadono le bombe. E la casa non c'è più.",
+  "cosa_strana": "Li salva la spesa: quando cadono le bombe Ida e Useppe sono ancora in strada, sulla via di casa. Nel palazzo è rimasto il cane, Blitz.",
+  "scena": "È il 19 luglio 1943. La maestra Ida torna dalla spesa con due grosse borse e il figlio piccolo, Useppe, per mano. Camminano lungo un viale alberato, vicino allo Scalo Merci, e vanno verso via dei Volsci. Nessun allarme li ha avvisati. Useppe alza gli occhi e si accorge degli aerei prima della mamma. Poi arrivano le bombe: Ida si butta con il bambino in una buca nella terra, sotto un tronco d'albero, e gli copre la testa con una borsa vuota. Quando escono, l'aria è piena di polvere e dallo Scalo Merci salgono fuoco e fumo. Del loro palazzo resta in piedi una parete. Useppe chiama il cane, Blitz, ma Blitz non risponde.",
+  "luogo": "Via dei Volsci e lo Scalo Merci, San Lorenzo",
+  "pagina": "Giorno 19 luglio 1943. Il brano è riportato nell'antologia scolastica «Noi e la letteratura», volume 3B (Palumbo), pp. 564-567, con via dei Volsci e lo Scalo Merci.",
+  "storia": "Elsa Morante pubblica «La Storia» nel 1974. Racconta la guerra vista dalla gente umile: Ida, una maestra con due figli, e Useppe, il più piccolo. All'inizio vivono a San Lorenzo, un quartiere popolare di Roma. Il 19 luglio 1943, verso le undici di mattina, arrivano le bombe vere sullo scalo ferroviario: solo a San Lorenzo i morti sono centinaia. Nel romanzo Ida e Useppe si salvano perché sono fuori a fare la spesa, ma perdono tutto. Da lì comincia il loro giro per Roma.",
+  "legame": "San Lorenzo, Scalo Merci e via dei Volsci: la strada di Ida verso casa e il bombardamento del 19 luglio 1943.",
+  "S": 8,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Palumbo Editore, Noi e la letteratura: brano da La Storia sul 19 luglio 1943 (PDF)",
+    "url": "https://www.palumboeditore.it/portals/0/piattaforme/ixls/pdf/25aprile/nel_2.pdf",
+    "conferma": "legame e scena: via dei Volsci, Scalo Merci, la spesa, il riparo, la casa distrutta, Blitz"
+   },
+   {
+    "titolo": "Libreriamo, La Storia, itinerario alla scoperta della Roma di Elsa Morante (28/1/2024)",
+    "url": "https://libreriamo.it/societa/la-storia-itinerario-romano/",
+    "conferma": "legame: casa di Ida in via dei Volsci, quartiere di ferrovieri e operai"
+   },
+   {
+    "titolo": "AGI, 80 anni fa il bombardamento di San Lorenzo (16/7/2023)",
+    "url": "https://www.agi.it/cronaca/news/2023-07-16/roma-80-anni-bombardamento-san-lorenzo-22247225/",
+    "conferma": "fatto e data: 19 luglio 1943, ore 11, scalo ferroviario, 717 morti a San Lorenzo"
+   },
+   {
+    "titolo": "Wikipedia, La Storia (romanzo)",
+    "url": "https://it.wikipedia.org/wiki/La_Storia_(romanzo)",
+    "conferma": "fatto: 1974, casa a San Lorenzo distrutta, morte di Blitz"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Mai copiare frasi del romanzo. Tono serio, nessun effetto buffo. I morti di San Lorenzo: 717 per AGI, circa 1.500 per altre fonti: dire «centinaia». Non raccontare come finiscono Useppe e Nino. Lo stesso romanzo ha già una scheda per Testaccio (via Bodoni e il cane Bella): qui solo San Lorenzo e il 19 luglio.",
+  "rubrica": "scritto-qui",
+  "verifica": "confermato dopo la correzione: la scena è davvero a San Lorenzo, sulla strada per via dei Volsci, vicino allo Scalo Merci, il 19 luglio 1943 (brano nell'antologia Palumbo). Corretto: il gancio faceva sparire la casa prima delle bombe; «a pochi passi da via dei Volsci» e «a casa non c'è nessuno» non li ho ritrovati nella lettura del brano; le sirene suonano, ma dopo; «i muri che cadono» e «strada piena di macerie» sostituiti con quello che c'è; le pagine del brano sono 564-567, non 564-565. I morti: 717 per AGI, ma il campo dubbi segnala altre cifre, quindi «centinaia». «Ferrovieri e operai» veniva da Libreriamo, che non ho riaperto (finite le letture): ora «quartiere popolare», come scrive AGI. Riscontrato: 1974, casa di San Lorenzo distrutta, morte di Blitz (Wikipedia); due sporte, tronco, borsa vuota sulla testa, una sola parete rimasta, richiamo al cane (Palumbo); ore 11 e scalo ferroviario (AGI). Nessuna frase del libro, finale non raccontato.",
+  "punteggio": 8.95,
+  "id": "nomentano-bologna--scritto-qui--la-storia-di-elsa-morante-la-mattina-di-san-lorenz",
+  "account": "nomentano-bologna"
  }
 ]
