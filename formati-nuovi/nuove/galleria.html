@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel delle pagine nuove</title>
+<meta name="claude:search" content="Galleria dei reel preparati per le nuove pagine di quartiere di Roma. Si sceglie la rubrica o la pagina, si tocca una copertina e il video parte a tutto schermo, con la didascalia sotto. Copertine colorate in stile carta ritagliata su fondo viola scuro. Raccolta video, vetrina dei reel.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#2a1836;--su:#3b2449;--ink:#fff8ea;--tenue:#cdbbd6;--giallo:#f2bd35;--rosso:#d3202a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Abril Fatface",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+.w{max-width:1240px;margin:auto;padding-inline:16px}
+button,select{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--giallo);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:24px 0 14px}
+h1{font-size:clamp(32px,6vw,46px)}
+header p{margin:8px 0 0;color:var(--tenue)}
+.f{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0}
+.ch{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:3px 0}
+.ch button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--su)}
+.ch button[aria-pressed=true]{background:var(--giallo);color:#2a1836;font-weight:700}
+.se{display:flex;gap:8px;margin-top:8px}
+.se select{flex:1;max-width:320px;min-height:44px;padding:0 12px;border:0;border-radius:8px;background:var(--su)}
+</style>
+<header class="w"><h1>Reel delle pagine nuove</h1><p id="conto">Carico i reel…</p></header>
+<div class="f"><div class="w">
+<div class="ch" id="rub" role="group" aria-label="Rubrica"></div>
+<div class="se"><select id="pag" aria-label="Pagina"><option value="">Tutte le pagine</option></select><select id="ord" aria-label="Ordine"><option value="q">Per quartiere</option><option value="n">Ultimi arrivati</option></select></div>
+</div></div>
+<style>
+#g{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(158px,46%),1fr));gap:22px 14px;padding-top:12px;padding-bottom:60px}
+#g button{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+#g i{display:block;position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:var(--su)}
+#g img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+#g button:hover img{transform:scale(1.03)}
+#g i span{position:absolute;right:8px;bottom:8px;padding:1px 8px;border-radius:12px;background:#1b0f24e0;font:600 13px/1.6 Barlow,Arial,sans-serif}
+#g i .v{right:auto;left:8px;background:var(--giallo);color:#2a1836}
+#g b{display:block;margin-top:9px;font-size:16px;line-height:1.25}
+#g em{display:block;font-style:normal;font-size:15px;line-height:1.35;margin-top:3px}
+#g small{display:block;font-size:13px;color:var(--tenue);margin-top:3px}
+</style>
+<main class="w" id="g"></main>
+<style>
+dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#170c1f;color:var(--ink);overflow-y:auto}
+.p{max-width:980px;margin:auto;padding:10px 16px 40px;display:grid;gap:14px 32px}
+.t{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.t span{color:var(--tenue)}
+.p button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--su);font-weight:600}
+video{display:block;margin:auto;height:min(74vh,calc((100vw - 32px)*16/9));aspect-ratio:9/16;border-radius:10px;background:#000}
+.n{display:flex;gap:10px}.n button{flex:1}.n #av{background:var(--rosso)}
+.p h2{font-size:28px;margin-top:2px}
+.p .r{color:var(--giallo);font-weight:600;margin:0}
+#te{white-space:pre-line;overflow-wrap:anywhere;color:#eadff0;margin:12px 0 0;max-width:68ch}
+@media(min-width:820px){.p{grid-template-columns:auto minmax(0,1fr);align-items:start}.t{grid-column:1/-1}video{height:min(84vh,820px)}}
+</style>
+<dialog id="d" aria-labelledby="ti"><div class="p">
+<div class="t"><span id="po"></span><button id="ch">Chiudi</button></div>
+<video id="vi" controls playsinline preload="metadata"></video>
+<div><div class="n"><button id="in">Precedente</button><button id="av">Prossimo</button></div>
+<p class="r" id="ru" style="margin-top:16px"></p><h2 id="ti"></h2><p id="te"></p></div>
+</div></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),K='reel-visti',e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let T=[],L=[],r='',k=0,visti=new Set();
+try{visti=new Set(JSON.parse(localStorage.getItem(K)||'[]'))}catch(x){}
+const ora=s=>s.slice(8,10)+'/'+s.slice(5,7)+' alle '+s.slice(11),min=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function disegna(){
+  L=T.filter(x=>(!r||x.rubrica===r)&&(!$('pag').value||x.pagina===$('pag').value));
+  L.sort($('ord').value==='n'?(a,b)=>b.fatto.localeCompare(a.fatto):(a,b)=>a.pagina.localeCompare(b.pagina,'it')||a.fatto.localeCompare(b.fatto));
+  $('g').innerHTML=L.map((x,i)=>`<button data-i="${i}"><i><img loading="lazy" alt="" src="p/${e(x.file)}.jpg"><span>${min(x.sec)}</span>${visti.has(x.id)?'<span class="v">visto</span>':''}</i><b>${e(x.pagina)}</b><em>${e(x.titolo)}</em><small>${e(x.rubrica)}${x.ok?'':' · ancora da ricontrollare'}</small></button>`).join('')||'<p>Nessun reel con questi filtri.</p>';
+  $('rub').innerHTML=['',...new Set(T.map(x=>x.rubrica))].map(n=>`<button data-r="${e(n)}" aria-pressed="${n===r}">${e(n||'Tutte')} ${T.filter(x=>(!n||x.rubrica===n)&&(!$('pag').value||x.pagina===$('pag').value)).length}</button>`).join('');
+}
+function apri(i){
+  k=(i+L.length)%L.length;const x=L[k],v=$('vi');
+  v.poster='p/'+x.file+'.jpg';v.src='v/'+x.file+'.mp4';
+  $('po').textContent=(k+1)+' di '+L.length;$('ru').textContent=x.pagina+' · '+x.rubrica;$('ti').textContent=x.titolo;$('te').textContent=x.testo;
+  if(!$('d').open)$('d').showModal();$('d').scrollTop=0;v.play().catch(()=>{});
+  visti.add(x.id);try{localStorage.setItem(K,JSON.stringify([...visti]))}catch(z){}
+}
+$('g').onclick=ev=>{const b=ev.target.closest('button');if(b)apri(+b.dataset.i)};
+$('rub').onclick=ev=>{const b=ev.target.closest('button');if(b){r=b.dataset.r;disegna()}};
+$('pag').onchange=$('ord').onchange=disegna;
+$('in').onclick=()=>apri(k-1);$('av').onclick=()=>apri(k+1);$('ch').onclick=()=>$('d').close();
+$('d').onclose=()=>{$('vi').pause();disegna()};
+$('d').onkeydown=ev=>{if(ev.target===$('vi'))return;if(ev.key==='ArrowRight')apri(k+1);if(ev.key==='ArrowLeft')apri(k-1)};
+fetch('reel.json').then(a=>a.json()).then(j=>{T=j;
+  const P=[...new Set(T.map(x=>x.pagina))].sort((a,b)=>a.localeCompare(b,'it'));
+  P.forEach(p=>$('pag').add(new Option(p,p)));
+  $('conto').textContent=T.length+' reel per '+P.length+' pagine. Ultimo arrivato il '+ora(T.map(x=>x.fatto).sort().pop())+'.';
+  disegna()}).catch(()=>{$('conto').textContent='Non riesco a caricare i reel. Ricarica la pagina.'});
+}
+</script>
+</body>
+</html>
