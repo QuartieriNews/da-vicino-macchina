@@ -705,5 +705,49 @@
   "punteggio": 9.05,
   "id": "fidene-serpentara--perche--perche-il-peggior-disastro-sportivo-della-storia-e",
   "account": "fidene-serpentara"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Di che edificio era il mosaico dentro Porta di Roma?",
+  "domanda": "Il mosaico antico dentro Porta di Roma: di che edificio era il pavimento?",
+  "a": "Una stazione di posta",
+  "b": "Le terme di Nerone",
+  "c": "Un tempio di Venere",
+  "giusta": "a",
+  "gancio": "Al centro commerciale Porta di Roma, tra i negozi, c'è un pavimento antico con disegni ispirati al Nilo.",
+  "spiegazione": "Era una stazione di posta: il posto dove chi viaggiava si fermava a riposare, un po' come un autogrill. Il mosaico ha disegni ispirati al Nilo. È uscito dagli scavi fatti insieme ai cantieri di Porta di Roma.",
+  "raddoppio": "A che piano sta la sala con i mosaici?",
+  "raddoppio_risposta": "Al piano 0, dentro la galleria dei negozi",
+  "epoca": "Età romana, secolo non indicato",
+  "tema": "scavi",
+  "storia": "Mentre nasceva Porta di Roma gli archeologi hanno lavorato accanto ai cantieri per almeno vent'anni, su 300 ettari di terreno. Tra le altre cose è uscita un'antica stazione di posta, con pavimenti a mosaico e disegni ispirati al Nilo. I mosaici sono stati recuperati, restaurati e rimessi al centro di una sala dentro la galleria commerciale, al piano 0. La sala si chiama «Fidenae alla Porta di Roma» ed è stata inaugurata il 26 gennaio 2019.",
+  "legame": "Porta di Roma, Municipio III, a poco più di 2 chilometri in linea d'aria da Fidene: sala dentro la galleria commerciale.",
+  "luogo": "Galleria commerciale Porta di Roma, piano 0",
+  "S": 9,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Fidenae alla Porta di Roma",
+    "url": "https://turismoroma.it/it/luoghi/fidenae-alla-porta-di-roma",
+    "conferma": "sala, stazione di posta, mosaici con motivi del Nilo, 300 ettari, due decenni di ricerche, piano 0, 26 gennaio 2019"
+   },
+   {
+    "titolo": "Klépierre, Success Story (Porta di Roma)",
+    "url": "https://www.klepierre.com/en/newsroom/stories/la-belle-histoire-5e99b6f1aa1f8",
+    "conferma": "resti romani trovati durante gli scavi per costruire Porta di Roma, ora in una sala permanente"
+   },
+   {
+    "titolo": "Wikipedia, Porta di Roma",
+    "url": "https://it.wikipedia.org/wiki/Porta_di_Roma",
+    "conferma": "dove si trova: Municipio III, galleria commerciale"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Nessuna fonte dà l'età del mosaico: dire solo «antico». «Stazione di posta», piano 0 e data del 2019 vengono da una fonte sola, ma ufficiale (Turismo Roma); il 26 gennaio 2019 era davvero un sabato, come dice la pagina. Klépierre parla di «villaggio romano» scoperto lì, ma la città di Fidenae stava sulle colline di Fidene e Villa Spada: non dire che Fidenae era a Porta di Roma. La sala risulta aperta sabato e domenica, 15-20: ricontrollare prima di dirlo.",
+  "verifica": "confermato dopo la correzione: tolto «duemila anni fa» (nessuna fonte dà l'età: ora «antico»); le ricerche sono andate avanti insieme ai cantieri, non prima; i 300 ettari sono le aree da cui vengono i reperti; tolto «staccati» e corretto il titolo della pagina Klépierre; domanda resa più chiara",
+  "punteggio": 8.75,
+  "id": "fidene-serpentara--quizzone--di-che-edificio-era-il-mosaico-dentro-porta-di-rom",
+  "account": "fidene-serpentara"
  }
 ]
