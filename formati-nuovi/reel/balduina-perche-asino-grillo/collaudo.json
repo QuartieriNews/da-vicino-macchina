@@ -1,0 +1,33 @@
+{
+ "nome": "bal-grillo",
+ "rubrica": "perche",
+ "durata": 43.1,
+ "quando": "2026-12-28T23:29",
+ "movimento": 8.32,
+ "cambi": 52,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.4,
+ "inizio_movimento": 7.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.98,
+ "prima_frase": "Perché alla Pineta Sacchetti fecero un mausoleo a un asino?",
+ "ultima_frase": "Tu l'hai mai notato?",
+ "segui": [
+  19.5,
+  0.45
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Un asino con la spesa passa davanti al suo mausoleo che esce da terra: si capisce anche senza audio. Rifatto due volte: camera piu' viva dentro le stanze, targhetta e scritte intere."
+}
