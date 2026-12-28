@@ -593,5 +593,142 @@
   "verifica": "confermato dopo la correzione: controllati sulla scheda Vediromainbici la città lineare, i percorsi pedonali sopraelevati («questi non sono stati realizzati»), le prime case 1966-1969, le scuole 1968-1970, i servizi 1981-1985, il Censis 1983 (il 10% andrebbe via volentieri), Moretti e il 1993, la villa di 1.200 mq con i mosaici interrati; su Wikipedia le case ai lati e i negozi in mezzo. Attenzione: i passaggi mai costruiti stanno in una sola fonte. Corretto: la fonte dice che i percorsi rialzati dovevano unire i servizi alle case e al verde, non che passavano «sopra le macchine»; la forma a Y è solo di un asse di strade (viali Eroi di Cefalonia ed Eroi di Rodi), non di tutto il quartiere; la data di scoperta della villa non c'è, quindi via «intanto spunta»; tolti «in fretta» e «la frase diventa famosa».",
   "id": "spinaceto-trigoria--perche--perche-a-spinaceto-si-doveva-camminare-per-aria",
   "account": "spinaceto-trigoria"
+ },
+ {
+  "titolo": "Quale nazionale viveva a Trigoria durante i Mondiali del 1990?",
+  "domanda": "Quale nazionale viveva a Trigoria durante i Mondiali del 1990?",
+  "a": "Il Brasile",
+  "b": "L'Argentina",
+  "c": "La Germania Ovest",
+  "giusta": "b",
+  "gancio": "Mondiali del 1990: a Trigoria, nel centro della Roma, dormiva una nazionale. Quale?",
+  "spiegazione": "L'Argentina di Maradona. Scelse il centro sportivo della Roma come casa e da lì arrivò fino alla finale, persa 1 a 0 all'Olimpico.",
+  "raddoppio": "Prima della finale, che cosa trovarono tagliato all'ingresso?",
+  "raddoppio_risposta": "La bandiera argentina",
+  "epoca": "1990",
+  "tema": "sport",
+  "storia": "Per Italia '90 l'Argentina sceglie Trigoria. All'ingresso ci sono tre bandiere: quella della Roma, quella dell'Italia e in mezzo quella argentina. Il 3 luglio l'Argentina elimina l'Italia ai rigori, a Napoli. Tre giorni dopo, a due giorni dalla finale, la bandiera argentina viene trovata tagliata: Maradona disse che era una vergogna. L'8 luglio, all'Olimpico, la Germania Ovest vince 1 a 0. A Trigoria la Roma si allena dal 1979.",
+  "legame": "Trigoria: il centro sportivo Fulvio Bernardini della Roma.",
+  "luogo": "Piazzale Dino Viola, Trigoria",
+  "S": 8,
+  "L": 10,
+  "E": 10,
+  "fonti": [
+   {
+    "titolo": "La Nación, 9/5/2018, la bandiera argentina a Trigoria",
+    "url": "https://www.lanacion.com.ar/deportes/futbol/la-lucha-de-maradona-en-italia-90-una-bandera-argentina-tajeada-y-la-advertencia-diplomatica-de-ruckauf-nid2132327",
+    "conferma": "legame e fatto: ritiro a Trigoria, tre bandiere, bandiera tagliata, finale"
+   },
+   {
+    "titolo": "Wikipedia, Centro sportivo Fulvio Bernardini (cita la Repubblica del 10/5/1990)",
+    "url": "https://it.wikipedia.org/wiki/Centro_sportivo_Fulvio_Bernardini",
+    "conferma": "legame: ritiro dell'Argentina; data 1979"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non si sa chi tagliò la bandiera: dire «trovata tagliata» e basta. Nessun accenno alla lite con la sicurezza. Non nominare allenatore e giocatori viventi. Controllare dove stavano Brasile (Asti) e Germania Ovest (Erba).",
+  "rubrica": "quizzone",
+  "punteggio": 9.2,
+  "verifica": "confermato dopo la correzione: controllati su La Nación e Wikipedia il ritiro dell'Argentina a Trigoria, le tre bandiere con quella argentina al centro, la frase di Maradona («una vergüenza»), Italia-Argentina il 3 luglio a Napoli ai rigori, la finale dell'8 luglio persa 1-0 all'Olimpico, la Roma a Trigoria dal 1979. Corretto: la bandiera fu trovata la mattina dopo la notte di giovedì 5 luglio, cioè il 6, due giorni prima della finale e non «alla vigilia»; nel 1990 il centro aveva undici anni, non era «nuovo»; la squadra è la Germania Ovest. Risposte sbagliate: il Brasile giocò tutte le sue partite a Torino, la Germania Ovest a Milano fino ai quarti e a Torino in semifinale. Quindi sono false; i nomi dei loro ritiri (Asti, Erba) però non li ho trovati su Wikipedia: non dirli nel reel.",
+  "id": "spinaceto-trigoria--quizzone--quale-nazionale-viveva-a-trigoria-durante-i-mondia",
+  "account": "spinaceto-trigoria"
+ },
+ {
+  "titolo": "Che pietra preziosa c'era su un anello della ragazza romana trovata a Vallerano?",
+  "domanda": "Che pietra preziosa c'era su un anello della ragazza romana trovata a Vallerano?",
+  "a": "Un diamante",
+  "b": "Un rubino",
+  "c": "Un opale",
+  "giusta": "a",
+  "gancio": "A Vallerano, nel 1993, trovano una ragazza romana sepolta con i suoi gioielli. Su un anello c'è una pietra che veniva da molto lontano. Quale?",
+  "spiegazione": "Un diamante, montato su un anello. Lei aveva tra i 16 e i 18 anni e visse al tempo di Marco Aurelio.",
+  "raddoppio": "Da quale Paese arrivava quel diamante?",
+  "raddoppio_risposta": "Dall'India",
+  "epoca": "II secolo d.C.",
+  "tema": "scavi",
+  "storia": "Nel 1993, a Vallerano, lungo la Laurentina, viene alla luce un sarcofago. Dentro c'è una ragazza tra i 16 e i 18 anni, sepolta nella seconda metà del secondo secolo. Con lei ci sono collane d'oro, zaffiri, smeraldi, ametiste, uno specchio d'argento e una bambola d'avorio. E un anello con un diamante che veniva dall'India. I suoi gioielli sono del Museo Nazionale Romano.",
+  "legame": "Vallerano, vicino a Trigoria: la necropoli romana lungo la via Laurentina.",
+  "luogo": "Vallerano, via Laurentina",
+  "S": 8,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "R. Conway Morris, Mystery of a Young Girl, International Herald Tribune, 3/2/1996",
+    "url": "https://roderickconwaymorris.com/Articles/391.html",
+    "conferma": "legame, data 1993, età, gioielli, diamanti dall'India"
+   },
+   {
+    "titolo": "GIA, Gems & Gemology, primavera 2012: il diamante di Vallerano",
+    "url": "https://www.gia.edu/gems-gemology/spring-2012-vallerano-diamond-bedino",
+    "conferma": "legame e fatto: anello d'oro con diamante"
+   },
+   {
+    "titolo": "Colors and Stones, Vallerano necropolis, 12/2/2022",
+    "url": "https://colorsandstones.eu/2022/02/12/vallerano-necropolis/",
+    "conferma": "fatto: diamante grezzo dall'India, elenco delle pietre, rarità"
+   },
+   {
+    "titolo": "L. Grassi, Metro, 6/6/2006",
+    "url": "https://www.lorenzograssi.it/archivio/Barbie.pdf",
+    "conferma": "fatto: 19 marzo 1993, la bambola"
+   },
+   {
+    "titolo": "Wikipedia, Area archeologica di Vallerano",
+    "url": "https://it.wikipedia.org/wiki/Area_archeologica_di_Vallerano",
+    "conferma": "legame, museo"
+   }
+  ],
+  "immagini": "Su Commons c'è una foto dell'anello con diamante: File:Anellovallerano.jpg, autore Marcellom, 9/9/2023, licenza CC BY-SA 4.0.",
+  "dubbi": "Non dire «al dito», «grezzo» o «piccolissimo»: non riconfermati. Morris parla di diamanti al plurale negli anelli: dire «un anello con un diamante». La bambola è in Wikipedia e in Grassi (Metro, 2006), non in Morris. Tono rispettoso: è una sepoltura.",
+  "rubrica": "quizzone",
+  "punteggio": 8.25,
+  "verifica": "confermato dopo la correzione: controllati sull'articolo di Conway Morris il sarcofago del 1993 a Vallerano sulla Laurentina, i 16-18 anni, la seconda metà del II secolo, gli anelli con diamanti che vengono dall'India, collane d'oro, zaffiri, smeraldi, ametiste, specchio d'argento; su Wikipedia la bambola d'avorio, l'anello con diamante e il Museo Nazionale Romano. Rubino e opale non compaiono tra le pietre elencate da Morris. Tolto quello che non ho potuto confermare (GIA e Colors and Stones non riaperti per il tetto di pagine): che l'anello fosse «al dito», «grezzo», «piccolissimo» e «quasi mai nei gioielli romani». Corretto anche il titolo.",
+  "id": "spinaceto-trigoria--quizzone--che-pietra-preziosa-c-era-su-un-anello-della-ragaz",
+  "account": "spinaceto-trigoria"
+ },
+ {
+  "titolo": "Per quale film Fellini costruì un paese intero a Castel Romano?",
+  "domanda": "Per quale film Fellini costruì un paese intero a Castel Romano?",
+  "a": "Amarcord",
+  "b": "La dolce vita",
+  "c": "La voce della Luna",
+  "giusta": "c",
+  "gancio": "A Castel Romano, sulla Pontina, Fellini fece costruire un paese finto. Per quale film?",
+  "spiegazione": "«La voce della Luna», il suo ultimo film, girato nel 1989. Il paese era un set costruito negli studi sulla Pontina creati da Dino De Laurentiis: Dinocittà.",
+  "raddoppio": "Che cosa c'è oggi su quei terreni?",
+  "raddoppio_risposta": "Il parco Cinecittà World",
+  "epoca": "1989",
+  "tema": "cinema",
+  "storia": "Negli anni Sessanta Dino De Laurentiis apre i suoi studi di cinema a Castel Romano, sulla Pontina. Nel 1989 Federico Fellini ci fa costruire il paese del suo ultimo film, «La voce della Luna»: un paesino della bassa bolognese, rifatto alle porte di Roma. Dal 2014 su quei terreni c'è Cinecittà World.",
+  "legame": "Castel Romano, vicino a Trigoria: gli ex studi Dinocittà, oggi Cinecittà World.",
+  "luogo": "Via Pontina, Castel Romano",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, La voce della Luna",
+    "url": "https://it.wikipedia.org/wiki/La_voce_della_Luna",
+    "conferma": "legame e fatto: paese ricostruito negli stabilimenti di Castel Romano, riprese del 1989, ultima regia"
+   },
+   {
+    "titolo": "Wikipedia, Castel Romano",
+    "url": "https://it.wikipedia.org/wiki/Castel_Romano",
+    "conferma": "legame: Dinocittà, La voce della Luna, Cinecittà World dal 2014"
+   },
+   {
+    "titolo": "Italia.it, Cinecittà World",
+    "url": "https://www.italia.it/it/lazio/roma/cinecitta-world",
+    "conferma": "legame: il parco è sui terreni di Dinocittà"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non nominare gli attori viventi del film. Se la pagina ha già il Perché…? sulla Cappella Sistina a Castel Romano, tenere distanti i due reel.",
+  "rubrica": "quizzone",
+  "punteggio": 8.35,
+  "verifica": "confermato dopo la correzione: controllati su Wikipedia (La voce della Luna, Castel Romano, Dino De Laurentiis, Cinecittà World) il paesino ricostruito negli ex stabilimenti di Castel Romano, le riprese dal 22 febbraio al 13 giugno 1989, l'ultima regia di Fellini, gli studi di De Laurentiis (prima pietra 15/1/1962), il parco aperto il 24/7/2014 sugli stessi terreni. Risposte sbagliate false: «Amarcord» fu girato quasi tutto a Cinecittà, più Anzio, Ostia Antica e Fiumicino; «La dolce vita» è del 1959, prima che gli studi esistessero. Corretto: non tutto il film fu girato lì (la fabbrica è a Ostia), il paesino è un set, e Castel Romano non è «a due passi» da Trigoria.",
+  "id": "spinaceto-trigoria--quizzone--per-quale-film-fellini-costrui-un-paese-intero-a-c",
+  "account": "spinaceto-trigoria"
  }
 ]
