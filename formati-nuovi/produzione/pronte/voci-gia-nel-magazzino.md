@@ -21,4 +21,6 @@ Già usate da questo elenco il 28/12: `chi-era-pietralata-scipione-rebiba-v3.mp3
 
 **28/12, 10:30: voce riprovata due volte (10:32 e 10:38), ancora errore 402.** Nessun reel finito; preparati altri due testi con le fonti: `ce-quizzone-forte` (Centocelle, Il Quizzone) e `ma-zingaretti` (Marconi, VIP). Pronti da registrare in tutto: `au-bombolo`, `au-malibran`, `ca-humaira`, `ce-lillo`, `ce-quizzone-forte`, `ma-zingaretti`, `pt-generale`, `pt-quizzone-tiburtina`, `ta-gladiatori`, `ts-borghese`, più le 12 schede del weekend del 23-24 gennaio: bastano per almeno 5 turni, quindi finché il credito manca il turno può chiudere subito dopo la prova della voce.
 
+**28/12, 11:33: voce riprovata, ancora errore 402.** Nessuna storia con la voce pronta e nessun reel datato da fare: il turno ha chiuso senza reel e senza prenotare. I testi pronti da registrare sono gli stessi 10 dell'elenco delle 10:30. Primi giorni vuoti: Centocelle 8/1, Aurelio e Trieste-Salario 9/1.
+
 Senza domanda finale, da non usare così come sono: Aurelio (Portanova, Peluso, Bernabè, Calafiori, Cosulich), Cassia (Velitti, Colica, Rendina), Centocelle (Maraini, Barreca, Calderara, Fresi, Secchiaroli), Marconi (Giusti, Salimei), Torre Angela (Lodoli), Trieste-Salario (Crocetta, Buy).
