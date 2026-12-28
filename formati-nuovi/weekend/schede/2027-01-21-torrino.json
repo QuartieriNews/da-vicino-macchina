@@ -1,0 +1,76 @@
+{
+ "nome": "wk-01-21-torrino",
+ "id": "weekend-torrino-2027-01-21",
+ "quartiere": "torrino",
+ "esce": "2027-01-21",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-torrino-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "mostra",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24 gennaio, 10-17 (la mostra resta fino al 7 febbraio)",
+   "titolo": "EUR, 90 ANNI",
+   "luogo": "Palazzo Uffici dell'Eur",
+   "indirizzo": "piazzale Konrad Adenauer 8",
+   "frase": "foto e filmati del quartiere che nasce",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sabato e domenica, dalle {10|dieci} alle {17|cinque}, al Palazzo Uffici: {Eur, 90 anni|Eùr, novant'anni}. Foto, disegni e filmati del quartiere mentre lo costruivano.",
+   "_fonte": "https://www.eurspa.it/eventi/eur-una-storia-lunga-90-anni/",
+   "_nota": "",
+   "ancora": "Eùr",
+   "luogo_detto": "al Palazzo",
+   "prezzo": "Gratis, ultimo ingresso alle 16",
+   "ore": "10 – 17",
+   "_fonte2": "https://www.turismoroma.it/it/eventi/eur-%E2%80%93-una-storia-lunga-90-anni",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. È gratis.",
+   "_controllo": "28/12: giorni, orari e ingresso dalla pagina di Eur Spa"
+  },
+  {
+   "tipo": "libri",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, 17:30",
+   "ore": "17:30",
+   "titolo": "A CHE SERVE UN MUSEO?",
+   "luogo": "Libreria Nuova Europa, I Granai",
+   "indirizzo": "via Mario Rigamonti 100",
+   "frase": "Christian Greco e il suo libro",
+   "voce": "Domenica, alle {17:30|cinque e mezza}, alla Libreria Nuova Europa, ai Granai: a che serve un museo? Lo spiega Christian Greco, il direttore del Museo Egizio di Torino, con il suo libro nuovo.",
+   "ancora": "a che serve",
+   "luogo_detto": "alla Libreria",
+   "prima": "e-domenica",
+   "prezzo": "Presentazione di «Perché abbiamo bisogno dei musei» (Franco Cosimo Panini)",
+   "_fonte": "https://www.facebook.com/events/4841408642851671/",
+   "_fonte2": "https://librerianuovaeuropa.it/it/incontri",
+   "_controllo": "evento letto il 23/12; il sito della libreria da riaprire il 20/1",
+   "_nota": ""
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24 gennaio, 9-19 (la mostra resta fino al 31 gennaio)",
+   "titolo": "INTERFERENZE",
+   "luogo": "La Vaccheria",
+   "indirizzo": "via Giovanni L'Eltore 35",
+   "frase": "le tracce delle colonie a Roma",
+   "voce": "Sabato e domenica, dalle {9|nove} alle {19|sette}, alla Vaccheria: Interferenze. Foto di Isabella Balena sulle tracce delle colonie, nelle strade di Roma. Ci passate tutti i giorni.",
+   "_fonte": "https://www.romatoday.it/eventi/interferenze-fotografie-isabella-balena-8-31-gennaio-2027.html",
+   "_nota": "",
+   "ancora": "Interferenze",
+   "luogo_detto": "alla Vaccheria",
+   "ore": "9 – 19",
+   "bollo": [
+    "GRATIS"
+   ],
+   "prezzo": "Gratis",
+   "_fonte2": "https://www.arte.it/calendario-arte/roma/mostra-interferenze-tracce-coloniali-a-roma-fotografie-di-isabella-balena-105071",
+   "solo_didascalia": true
+  }
+ ],
+ "fonti": "Eur Spa, Libreria Nuova Europa, RomaToday",
+ "pronta": "2026-12-28 12:31"
+}
