@@ -1,0 +1,33 @@
+{
+ "nome": "et-arrivederci",
+ "rubrica": "scritto-qui",
+ "durata": 42.0,
+ "quando": "2026-12-28T17:01",
+ "movimento": 10.42,
+ "cambi": 64,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.7,
+ "inizio_movimento": 6.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.0,
+ "prima_frase": "Nei quartieri Eur e Torrino una ragazza riceve un anello. Dentro c'è inciso il nome di un'altra.",
+ "ultima_frase": "E tu, qual è il regalo più strano che ti hanno mai fatto?",
+ "segui": [
+  18.7,
+  0.44
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "L'anello con il nome di un'altra si capisce anche senza audio dal primo fotogramma. Tolto «in viale Pasteur» come indirizzo dello studio: la recensione non lo dice. Prima riga stretta (pause e 8% di velocita')."
+}
