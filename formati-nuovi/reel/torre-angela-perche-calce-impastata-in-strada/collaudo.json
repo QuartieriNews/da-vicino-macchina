@@ -1,0 +1,33 @@
+{
+ "nome": "ta-calce",
+ "rubrica": "perche",
+ "durata": 48.5,
+ "quando": "2026-12-28T23:24",
+ "movimento": 6.65,
+ "cambi": 43,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 4.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.92,
+ "prima_frase": "A Torre Angela passavi per strada, e ti mettevi a impastare la calce. Per la casa di un altro!",
+ "ultima_frase": "E nella tua famiglia, chi ha costruito casa con le sue mani?",
+ "segui": [
+  25.1,
+  0.52
+ ],
+ "parole_capite": 0.99,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "La calce e il gesto partono a mezzo secondo e la striscia per la casa di un altro fa scattare il perche'; le mani nella calce sotto l'intonaco sono l'immagine che resta. La testimonianza e' di una persona sola e la voce lo dice. Corretti il titolo che copriva la testa, i mattoni volanti e le strade vuote."
+}
