@@ -7,7 +7,7 @@
 - Obiettivo di stile: movimento almeno 6, cambi almeno 35% (`misura_stile.py`); Fisichella e Zarrillo del 27/12 fanno 7,5 e 44%. Pillola «Segui @eurtorrinodavicino» tra 8 e 20 secondi.
 - Prima schermata: «A CINQUE ANNI IN SCENA», il sipario che si apre su un bambino minuscolo sotto un riflettore enorme.
 - **Scene:** sipario e riflettore → l'insegna del Teatro del Torrino → il papà dietro le quinte → la valigia della tournée → un cappello dopo l'altro in testa al bambino → la fila dei ragazzi del Torrino in scena, sobria → il telefono, il ciak → il premio → il banco di scuola tra Milano e Roma → il palco di casa, le stesse poltrone.
-- I personaggi (Lumière, Simba, Charlot) NON si disegnano: solo cappelli e oggetti generici, i nomi si dicono e basta. Sul Diario di Anna Frank tono sobrio. Una seconda fonte sul debutto da aggiungere prima di registrare (oggi solo Wikipedia).
+- I personaggi (Lumière, Simba, Charlot) NON si disegnano: solo cappelli e oggetti generici, i nomi si dicono e basta. Sul Diario di Anna Frank tono sobrio.
 
 ## Testo
 
@@ -26,6 +26,8 @@ E tu, su quale palco sei salito da bambino?
 
 ## Fonti
 
+- Trend Online https://www.trend-online.com/lifestyle/gabriele-pizzurro-chi-e/ (debutto a 5 anni al Teatro del Torrino)
+- ComingSoon https://www.comingsoon.it/personaggi/gabriele-pizzurro/283481/biografia/ (padre, Fiorello a 17 anni, premio 2023)
 - Wikipedia, «Gabriele Pizzurro»
 
 ## Didascalia
@@ -36,7 +38,7 @@ Gabriele Pizzurro, classe 2004, è figlio di Luca, direttore artistico del Teatr
 
 E tu, su quale palco sei salito da bambino? Scrivilo nei commenti.
 
-Fonti: Wikipedia, «Gabriele Pizzurro».
+Fonti: Trend Online; ComingSoon; Wikipedia, «Gabriele Pizzurro».
 Disegni: Quartieri News.
 
 #EurTorrino #EurTorrinoDaVicino #GabrielePizzurro #TeatroDelTorrino #StranizzaDamuri #Roma

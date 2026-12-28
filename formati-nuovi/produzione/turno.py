@@ -60,8 +60,9 @@ def scegli(G):
     out.sort(key=lambda x:-x[0]); print("voci registrate oggi dai turni:",voci_oggi(),"su",TETTO)
     for x in out[:12]:
         st=x[6]; print(f"{x[0]:6} {x[1]:16} {x[2]:18} gia' {x[3]:2} · pronti {x[4]:2}/36 · primo giorno vuoto {x[5] or '-'} · "+(f"riga {st['n']}: {st['storia']} ({st['stato']}; {st['serve']}){' id '+st['id_vecchio'] if st['id_vecchio'] else ''}" if st else f"{x[7]} schede: dati/{x[1]}-{SCHEDE[x[2]]}.json"))
-    D=datati(PG,U,PR,oggi)
-    if D: print("\nCON IL LORO GIORNO, da fare PRIMA degli altri (kit gia' pronto, DATATI.md):"); [print("  ",d["data"],d["ora"],d["quartiere"],d["rubrica"],d["id"],"·",d["scheda"],"·",m) for d,m in D[:15]]
+    D=datati(PG,U,PR,oggi); vic=[x for x in D if (dt.date.fromisoformat(x[0]["data"])-oggi).days<=10]; lon=[x for x in D if x not in vic]
+    for T_,L_ in(("\nCON IL LORO GIORNO, entro 10 giorni: da fare PRIMA degli altri (kit gia' pronto, DATATI.md):",vic),("\nCON IL LORO GIORNO, piu' avanti: UNO per turno, dopo il primo reel dell'elenco qui sopra:",lon)):
+        if L_: print(T_); [print("  ",d["data"],d["ora"],d["quartiere"],d["rubrica"],d["id"],"·",d["scheda"],"·",m) for d,m in L_[:12]]
     if not out: print("NIENTE DA FARE: tutte le pagine hanno i reel per 28 giorni, doppie uscite comprese, o mancano le storie")
 def datati(PG,U,PR,oggi):
     """reel del weekend e delle partite con la scheda pronta e il video che manca, prossimi 21 giorni"""
