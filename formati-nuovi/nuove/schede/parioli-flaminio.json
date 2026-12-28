@@ -756,5 +756,49 @@
   "verifica": "confermato dopo la correzione: 2009, Sasà Chiatti, Villa Ada comprata dal Comune, safari, elefanti e tigri, setta di Oriolo Romano, atleti sovietici del 1960 nelle catacombe di Priscilla riscontrati su Wikipedia e SoloLibri. Complete Review non riaperta per il tetto di pagine: tolto quello che stava solo lì. Corretto: 1) volpe, leone e tigre «sugli elefanti» non sono nelle fonti lette: SoloLibri conferma solo che le battute di caccia sono tre; 2) «tra i camerieri» si nasconde la setta: nessuna fonte letta lo dice; 3) «per inaugurarla» e «la casa» di un miliardario: le fonti dicono sua proprietà, dove si tiene la festa; 4) «il parco dove tutti vanno a correre», «la festa più esagerata di Roma» e «si ride, e si riconosce la città» sono giudizi senza fonte, tolti; 5) tra gli invitati la fonte cita artisti e un solo scrittore di successo; 6) Villa Ada è un parco (e una zona urbanistica del Municipio II), non un quartiere.",
   "id": "parioli-flaminio--scritto-qui--che-la-festa-cominci-di-niccolo-ammaniti",
   "account": "parioli-flaminio"
+ },
+ {
+  "domanda": "Nel 1910, come arrivarono da Amburgo gli animali dello zoo di Villa Borghese?",
+  "a": "In nave",
+  "b": "In treno",
+  "c": "A piedi",
+  "giusta": "b",
+  "gancio": "Novembre 1910: a Roma arriva un treno, e a bordo ci sono quasi mille animali.",
+  "spiegazione": "In treno: otto giorni di viaggio da Amburgo. Li aveva scelti Carl Hagenbeck, il mercante di animali tedesco che aveva cambiato l'idea di zoo, con i recinti senza sbarre. A guardare la scena c'erano tanti curiosi e una troupe del cinema.",
+  "raddoppio": "Prima degli animali, lo zoo aprì le porte solo per una categoria di persone: quale?",
+  "raddoppio_risposta": "I giornalisti, il 28 settembre 1910: il treno da Amburgo non era ancora arrivato.",
+  "epoca": "1910",
+  "tema": "animali e trasporti",
+  "storia": "Nel 1907 il Comune decide di fare un giardino zoologico dentro Villa Borghese. Il progetto è di Carl Hagenbeck, che ad Amburgo ha aperto uno zoo con i recinti senza sbarre. Il treno con quasi mille animali arriva a Roma ai primi di novembre del 1910, dopo otto giorni di viaggio; a guardare la scena ci sono tanti curiosi e una troupe del cinema. L'inaugurazione ufficiale è il 5 gennaio 1911. Oggi si chiama Bioparco.",
+  "legame": "Villa Borghese, il Bioparco (sulla mappa cade nel quartiere Villa Borghese).",
+  "luogo": "Bioparco, Villa Borghese",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Bioparco di Roma",
+    "url": "https://it.wikipedia.org/wiki/Bioparco_di_Roma",
+    "conferma": "fatto, legame e date: treno di otto giorni da Amburgo, 1 e 2 novembre 1910, 28 settembre 1910, 5 gennaio 1911"
+   },
+   {
+    "titolo": "Bioparco di Roma, storia del giardino zoologico",
+    "url": "https://bioparco.it/?p=24676",
+    "conferma": "legame, Hagenbeck, fossati al posto delle gabbie, inaugurazione il 5 gennaio 1911 (non parla del treno)"
+   },
+   {
+    "titolo": "La Voce di New York, Zoo di Roma, dimenticato regno esotico (5 luglio 2016)",
+    "url": "https://lavocedinewyork.com/arts/arte-e-design/2016/07/05/zoo-roma-dimenticato-regno-esotico",
+    "conferma": "fatto: treno, otto giorni di viaggio, quasi un migliaio di animali, troupe cinematografica e curiosi"
+   }
+  ],
+  "dubbi": "Il giorno cambia: per Wikipedia il treno arriva a Termini il 1° novembre 1910 e gli animali vanno allo zoo il 2; per La Voce di New York il treno arriva la mattina del 2: dire «ai primi di novembre» e non nominare Termini, che è solo su Wikipedia. L'apertura per i soli giornalisti del 28 settembre 1910 è solo su Wikipedia. Come gli animali attraversarono la città (a piedi, sui carri) non è nelle fonti: non dirlo e non disegnarlo.",
+  "rubrica": "quizzone",
+  "titolo": "Nel 1910, come arrivarono da Amburgo gli animali dello zoo di Villa Borghese?",
+  "punteggio": 9.0,
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: il treno, gli otto giorni e i quasi mille animali ora stanno in due fonti, Wikipedia e La Voce di New York (questa non l'ho riaperta io: mi baso sulle citazioni riportate da un altro agente). «Novembre 1910», «ai primi di novembre» e «quasi mille» vanno bene per tutte e due le versioni. Corretto: 1) «ad aspettarli» e «ad aspettarlo»: le citazioni dicono che c'erano una troupe e dei curiosi, non che aspettavano il treno, e le due fonti non concordano sul giorno: ora «a guardare la scena»; 2) «con la cinepresa» e «perfino» non sono nella fonte, che dice «troupe cinematografica»; 3) nei dubbi il consiglio «furono portati» non serviva più: aggiornato, e aggiunto che l'apertura per i giornalisti è solo su Wikipedia.",
+  "id": "parioli-flaminio--quizzone--nel-1910-come-arrivarono-da-amburgo-gli-animali-de",
+  "account": "parioli-flaminio"
  }
 ]
