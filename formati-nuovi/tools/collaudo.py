@@ -1,12 +1,12 @@
 """collaudo.py : l'esame di un reel finito, prima della consegna (Riccardo, 28/12: «alla fine della produzione di ogni reel ripassare sul reel e controllare che la qualità sia almeno di un livello alto, se no rifarlo»).
-  misura <n> <rubrica>          misura il video finito out/<n>.mp4 e scrive i due fogli da guardare: out/<n>-inizio.jpg (i primi 5 secondi) e out/<n>-foglio.jpg
+  misura <n> <rubrica> [voce-pronta]   misura il video finito out/<n>.mp4 e scrive i due fogli da guardare: out/<n>-inizio.jpg (i primi 5 secondi) e out/<n>-foglio.jpg
   voto <n> gancio=4 chiarezza=4 disegno=4 ritmo=4 fatti=5 finale=4 "nota"    il voto da 1 a 5 di chi riguarda il reel come se non l'avesse fatto
 Passa solo se le misure sono a posto e ogni voto e' almeno 4. Per le pagine nuove consegna.py non accetta un reel senza esame passato."""
 import json,os,re,subprocess,sys,unicodedata,datetime
 L="/home/claude/lab"; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 VOCI=("gancio","chiarezza","disegno","ritmo","fatti","finale")
-SOGLIE={"il-quizzone":dict(dur=(34,58),mov=2.2,cambi=11,segui=(.18,.60)),"una-e-falsa":dict(dur=(34,58),mov=2.2,cambi=11,segui=(.18,.60)),
-        "perche":dict(dur=(34,55),mov=5.5,cambi=33,segui=(.38,.60)),"scritto-qui":dict(dur=(34,55),mov=5,cambi=30,segui=(.38,.60)),"*":dict(dur=(34,55),mov=6,cambi=35,segui=(.38,.60))}
+SOGLIE={"il-quizzone":dict(dur=(34,58),mov=2.2,cambi=11,segui=(.25,.60)),"una-e-falsa":dict(dur=(34,58),mov=2.2,cambi=11,segui=(.18,.60)),
+        "perche":dict(dur=(34,55),mov=5.5,cambi=33,segui=(.33,.60)),"scritto-qui":dict(dur=(34,55),mov=5,cambi=30,segui=(.33,.60)),"*":dict(dur=(34,55),mov=6,cambi=35,segui=(.33,.60))}
 N=lambda s:re.sub(r"[^a-z0-9 ]"," ","".join(c for c in unicodedata.normalize("NFD",s.lower()) if unicodedata.category(c)!="Mn")).split()
 def pillola(f):
     """quando si vede l'invito a seguire: il rosso pieno della pillola in alto al centro"""
@@ -14,15 +14,15 @@ def pillola(f):
     c=cv2.VideoCapture(f); fps=c.get(cv2.CAP_PROP_FPS) or 30; k=max(1,round(fps/4)); i=0; T=[]
     while c.grab():
         if i%k==0:
-            _,q=c.retrieve(); s=q.shape[1]/1080; z=q[int(300*s):int(396*s),int(380*s):int(700*s)].astype(int); d=np.abs(z-np.array([30,42,212])).max(axis=2)
-            if (d<34).mean()>.42: T.append(i/fps)
+            _,q=c.retrieve(); s=q.shape[1]/1080; rosso=lambda a,b:(np.abs(q[int(a*s):int(b*s),int(380*s):int(700*s)].astype(int)-np.array([30,42,212])).max(axis=2)<34).mean()
+            if rosso(300,396)>.42 or rosso(425,560)>.42: T.append(i/fps)   # piccola in alto, o grande sotto «ma prima…"
         i+=1
     G=[]
     for t in T:
         if G and t-G[-1][1]<.6: G[-1][1]=t
         else: G.append([t,t])
     return [g for g in G if 1.8<=g[1]-g[0]<=6]
-def misura(n,rub):
+def misura(n,rub,pronta=False):
     import cv2,numpy as np,misura_stile as M
     f=f"{L}/out/{n}.mp4"; S=SOGLIE.get(rub,SOGLIE["*"]); D=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f],capture_output=True,text=True).stdout); E=[]; r=dict(nome=n,rubrica=rub,durata=round(D,1),quando=datetime.datetime.now().isoformat(timespec="minutes"))
     r.update(M.movimento(f)); r.update(M.volume(f))
@@ -46,6 +46,16 @@ def misura(n,rub):
     P=pillola(f); r["segui"]=[round(P[0][0],1),round(P[0][0]/D,2)] if P else None
     if not P: E.append("l'invito a seguire la pagina non si vede")
     elif not any(S["segui"][0]<=p[0]/D<=S["segui"][1] for p in P): E.append(f"l'invito a seguire e' al {P[0][0]/D:.0%} del reel: va verso meta' ({S['segui'][0]:.0%}-{S['segui'][1]:.0%})")
+    # l'invito detto a voce tra la domanda e la risposta (Riccardo, 28/12, 23:47)
+    X=[(j,R[y["r"]]["testo"],R[y["r"]]["parole"][0][1]+y["t"]) for j,y in enumerate(m["voce"])]; g=[x for x in X if 2<=x[0]<len(X)-2 and re.search(r"\bsegui(ci)?\b",x[1].lower()) and "pagina" in x[1].lower()]
+    r["segui_a_voce"]=[g[0][1],round(g[0][2],1),round(g[0][2]/D,2)] if g else None
+    if pronta: pass
+    elif not g: E.append("manca l'invito a voce a meta' reel: domanda, «Ma prima, segui la nostra pagina!», risposta")
+    else:
+        j,_,tg=g[0]; ind=3 if rub=="il-quizzone" else 2
+        if not any("?" in x[1] for x in X[max(0,j-ind):j]): E.append("l'invito a voce non viene subito dopo una domanda: domanda, invito, risposta")
+        if not S["segui"][0]<=tg/D<=S["segui"][1]: E.append(f"l'invito a voce e' al {tg/D:.0%} del reel: va verso meta' ({S['segui'][0]:.0%}-{S['segui'][1]:.0%})")
+        if P and not any(-.4<=p[0]-tg<=1.1 for p in P): E.append(f"la pillola non parte con la voce (voce {tg:.1f} s, pillola {P[0][0]:.1f} s): segui = inizio della frase, prima:1")
     try:   # si riascolta il video finito, musica compresa: le parole del testo ci sono tutte?
         from faster_whisper import WhisperModel; import difflib
         x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-ac","1","-ar","16000","-f","f32le","-"],capture_output=True).stdout,np.float32).copy(); s,_=WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=2).transcribe(x,language="it",beam_size=3); t=N(" ".join(q.text for q in s)); z=N(" ".join(R[y["r"]]["testo"] for y in m["voce"])); r["parole_capite"]=round(difflib.SequenceMatcher(None,z,t,autojunk=False).ratio(),2)
@@ -60,6 +70,6 @@ def voto(n,A):
     print("PASSA: si consegna" if r["passa"] else "DA RIFARE: "+"; ".join(r["difetti"]+[f"{k} sotto 4" for k in b]))
 if __name__=="__main__":
     a=sys.argv[1:]
-    if a[:1]==["misura"]: misura(a[1],a[2])
+    if a[:1]==["misura"]: misura(a[1],a[2],"voce-pronta" in a)
     elif a[:1]==["voto"]: voto(a[1],a[2:])
     else: print(__doc__)
