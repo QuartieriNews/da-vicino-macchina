@@ -4,10 +4,11 @@ Controllo del 28/12/2026, 4:30-5:05: catalogo voci contro pacco, rami `nuovo-…
 
 | Voce (`voci/`) | Pagina e rubrica | Nota |
 |---|---|---|
-| `chi-era-prati-federico-cesi-p5-rev27.mp3` | Prati, Chi era? | la parola «telescopio», 1611. Immagini e mappa già nel magazzino |
 | `vip-cassia-blanche-baker-01.mp3` | Cassia, VIP | l'attrice alla scuola americana; dice «Sulla via Cassia». Nome poco noto |
 | `vip-marconi-ilary-blasi-01.mp3` | Marconi, VIP | quasi solo carriera; ricontrollare i fatti del 2026 |
 
-Già usate da questo elenco il 28/12: `chi-era-pietralata-scipione-rebiba-v3.mp3` (riga 33) `vip-trieste-tullio-de-mauro-01.mp3` e `chi-era-prati-pietro-della-valle-rev27.mp3`.
+Già usate da questo elenco il 28/12: `chi-era-pietralata-scipione-rebiba-v3.mp3` (riga 33) `vip-trieste-tullio-de-mauro-01.mp3` `chi-era-prati-pietro-della-valle-rev27.mp3` e `chi-era-prati-federico-cesi-p5-rev27.mp3`.
+
+**28/12, 6:25: restano solo i due VIP della tabella, tutti e due con l'inizio debole** (Ilary Blasi comincia con «Portuense, una zona raccontata popolarissima»; Blanche Baker è poco nota). Riprovata la voce alle 5:35: ancora errore 402. Senza credito nuovo i turni non hanno altre storie buone con la voce pronta.
 
 Senza domanda finale, da non usare così come sono: Aurelio (Portanova, Peluso, Bernabè, Calafiori, Cosulich), Cassia (Velitti, Colica, Rendina), Centocelle (Maraini, Barreca, Calderara, Fresi, Secchiaroli), Marconi (Giusti, Salimei), Torre Angela (Lodoli), Trieste-Salario (Crocetta, Buy).
