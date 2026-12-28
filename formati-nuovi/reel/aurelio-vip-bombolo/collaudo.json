@@ -1,0 +1,33 @@
+{
+ "nome": "au-bombolo",
+ "rubrica": "vip-del-quartiere",
+ "durata": 52.0,
+ "quando": "2026-12-28T22:01",
+ "movimento": 9.76,
+ "cambi": 62,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.3,
+ "inizio_movimento": 3.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.91,
+ "prima_frase": "Nel quartiere Aurelio viveva Bombolo. E diventò attore per un foglietto dimenticato nei pantaloni.",
+ "ultima_frase": "E tu, te lo ricordi Bombolo, a Boccèa?",
+ "segui": [
+  23.5,
+  0.45
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Nome noto e pantaloni giganti con il foglietto dal primo fotogramma. Campo de' Fiori e piazza del Popolo da foto vere ritagliate. L'episodio del 1982 lo racconta solo il figlio, e la didascalia lo dice. Fatti verificati il 27/12; oggi le due pagine principali non si sono riaperte. Rifatto una volta: scritte dei due nomi, suoni piu' bassi sulla frase del cinema (parole capite dal 61 al 96%)."
+}
