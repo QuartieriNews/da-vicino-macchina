@@ -1,0 +1,33 @@
+{
+ "nome": "ottavia-paolina",
+ "rubrica": "perche",
+ "durata": 46.5,
+ "quando": "2026-12-28T23:18",
+ "movimento": 8.34,
+ "cambi": 51,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.3,
+ "inizio_movimento": 8.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.03,
+ "prima_frase": "Perché il quartiere Ottavia si chiama così? La risposta è sotto una casa.",
+ "ultima_frase": "Tu che dici: deve tornare a Ottavia?",
+ "segui": [
+  19.7,
+  0.42
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "la villetta sollevata dalle rose giganti ferma lo sguardo; un viaggio solo dalla strada alla tomba, Milano e Ministero compresi; domanda che divide il quartiere"
+}
