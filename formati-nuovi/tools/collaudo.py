@@ -5,8 +5,8 @@ Passa solo se le misure sono a posto e ogni voto e' almeno 4. Per le pagine nuov
 import json,os,re,subprocess,sys,unicodedata,datetime
 L="/home/claude/lab"; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 VOCI=("gancio","chiarezza","disegno","ritmo","fatti","finale")
-SOGLIE={"il-quizzone":dict(dur=(34,58),mov=2.2,cambi=11,segui=(.25,.60)),"una-e-falsa":dict(dur=(34,58),mov=2.2,cambi=11,segui=(.18,.60)),
-        "perche":dict(dur=(34,55),mov=5.5,cambi=33,segui=(.33,.60)),"scritto-qui":dict(dur=(34,55),mov=5,cambi=30,segui=(.33,.60)),"*":dict(dur=(34,55),mov=6,cambi=35,segui=(.33,.60))}
+SOGLIE={"il-quizzone":dict(dur=(34,60),mov=2.2,cambi=11,segui=(.25,.60)),"una-e-falsa":dict(dur=(34,60),mov=2.2,cambi=11,segui=(.18,.60)),
+        "perche":dict(dur=(34,58),mov=5.5,cambi=33,segui=(.33,.60)),"scritto-qui":dict(dur=(34,58),mov=5,cambi=30,segui=(.33,.60)),"*":dict(dur=(34,58),mov=6,cambi=35,segui=(.33,.60))}
 N=lambda s:re.sub(r"[^a-z0-9 ]"," ","".join(c for c in unicodedata.normalize("NFD",s.lower()) if unicodedata.category(c)!="Mn")).split()
 def pillola(f):
     """quando si vede l'invito a seguire: il rosso pieno della pillola in alto al centro"""
@@ -21,7 +21,7 @@ def pillola(f):
     for t in T:
         if G and t-G[-1][1]<.6: G[-1][1]=t
         else: G.append([t,t])
-    return [g for g in G if 1.8<=g[1]-g[0]<=6]
+    return [g for g in G if 1.8<=g[1]-g[0]<=8]
 def misura(n,rub,pronta=False):
     import cv2,numpy as np,misura_stile as M
     f=f"{L}/out/{n}.mp4"; S=SOGLIE.get(rub,SOGLIE["*"]); D=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f],capture_output=True,text=True).stdout); E=[]; r=dict(nome=n,rubrica=rub,durata=round(D,1),quando=datetime.datetime.now().isoformat(timespec="minutes"))
@@ -43,6 +43,12 @@ def misura(n,rub,pronta=False):
     if r["voce_da"]>.6: E.append("la voce parte tardi: entro mezzo secondo")
     if r["prima_frase_fino_a"]>6: E.append(f"la prima frase finisce a {r['prima_frase_fino_a']} s: il fatto che ferma chi scorre va detto entro 5")
     if "?" not in r["ultima_frase"]+R[m["voce"][-2]["r"]]["testo"]: E.append("manca la domanda finale")
+    # il passo: deve respirare (Riccardo, 29/12, 0:40: «scorre un po' troppo veloce, sembra aver fretta di finire»)
+    I=[(R[y["r"]]["testo"],R[y["r"]]["parole"][0][1]+y["t"],R[y["r"]]["parole"][-1][2]+y["t"],len(R[y["r"]]["parole"])) for y in m["voce"]]; r["parole_al_minuto"]=round(sum(i[3] for i in I)/(I[-1][2]-I[0][1])*60); H=[z[1]-q[2] for q,z in zip(I,I[1:])]; r["pausa_media_s"]=round(sum(H)/len(H),2)
+    if r["parole_al_minuto"]>148: E.append(f"va di fretta: {r['parole_al_minuto']} parole al minuto, al massimo 148. Voce con cut.py «calma», pause di nuovo.py, e se non basta meno parole (85-105)")
+    if r["pausa_media_s"]<.5: E.append(f"tra una riga e l'altra passano in media solo {r['pausa_media_s']} s: almeno mezzo secondo")
+    k=[h for q,h in zip(I,H) if re.search(r"\bsegui(ci)?\b",q[0].lower()) and "pagina" in q[0].lower()]
+    if k and k[0]<1.3: E.append(f"dopo l'invito a seguire la storia riparte dopo {k[0]:.1f} s: serve una pausa di 1,5 s, il tempo di premere")
     P=pillola(f); r["segui"]=[round(P[0][0],1),round(P[0][0]/D,2)] if P else None
     if not P: E.append("l'invito a seguire la pagina non si vede")
     elif not any(S["segui"][0]<=p[0]/D<=S["segui"][1] for p in P): E.append(f"l'invito a seguire e' al {P[0][0]/D:.0%} del reel: va verso meta' ({S['segui'][0]:.0%}-{S['segui'][1]:.0%})")

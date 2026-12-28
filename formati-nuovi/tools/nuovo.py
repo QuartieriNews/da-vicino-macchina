@@ -1,12 +1,20 @@
 """nuovo.py <cartella> <voce> <QUARTIERE> <handle> <titolo> <musica> [crea_carta|crea_viaggio|crea_quizzone] : reel nuovo da una lettura intera (tts.py, align.py, cut.py gia' fatti).
-Mette le righe in fila (pausa 0.26 s, PAUSE="i:secondi,j:secondi" prima delle righe i, j), scrive mix.json, copia nuovi/<cartella>.js in scena.js, monta la pagina e l'audio. CODA=secondi dopo l'ultima parola (1.35)."""
+Mette le righe in fila con il respiro giusto (Riccardo, 29/12, 0:40): 0,55 s tra una riga e l'altra, 0,70 dopo una domanda, 1,50 dopo l'invito a seguire, 0,80 prima della domanda finale (Quizzone 0,45). PAUSE="i:secondi,j:secondi" prima delle righe i, j serve solo per averne di piu' lunghe; VELOCE=1 per tornare alle pause scritte in PAUSE, scrive mix.json, copia nuovi/<cartella>.js in scena.js, monta la pagina e l'audio. CODA=secondi dopo l'ultima parola (1.35)."""
 import json,os,re,sys,subprocess,shutil
 L="/home/claude/lab"; d,v,q,h,t,mus=sys.argv[1:7]; sh=sys.argv[7] if len(sys.argv)>7 else "crea_carta"
 R=json.load(open(f"{L}/voci/{v}/righe.json")); P={int(a.split(":")[0]):float(a.split(":")[1]) for a in os.environ.get("PAUSE","").split(",") if a}
 D=f"{L}/{d}"; os.makedirs(D,exist_ok=True); x=.12; V=[]
+def respiro(i):
+    """la pausa prima della riga i"""
+    if os.environ.get("VELOCE"): return P.get(i,.26)
+    b=R[i-1]["testo"].strip(); z=.45 if sh=="crea_quizzone" else .55
+    if b.endswith("?"): z=max(z,.70)
+    if i==len(R)-1 or (i==len(R)-2 and "?" not in R[-1]["testo"]): z=max(z,.80)
+    if re.search(r"\bsegui(ci)?\b",b.lower()) and "pagina" in b.lower(): z=1.50
+    return max(z,P.get(i,0))
 for i,r in enumerate(R):
     a,b=r["parole"][0][1],r["parole"][-1][2]
-    if i: x+=P.get(i,.26)
+    if i: x+=respiro(i)
     V.append({"n":v,"r":i,"t":round(x-a,3)}); print("%2d %6.2f-%6.2f  %s"%(i,x,x+b-a,r["testo"])); x+=b-a
 dur=round(x+float(os.environ.get("CODA","1.35")),1)
 m=json.load(open(f"{D}/mix.json")) if os.path.exists(f"{D}/mix.json") else {}
