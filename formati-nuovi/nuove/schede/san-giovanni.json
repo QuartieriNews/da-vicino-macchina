@@ -294,5 +294,132 @@
   "punteggio": 9.4,
   "id": "san-giovanni--perche--perche-vicino-alla-metro-furio-camillo-ruggiva-un-",
   "account": "san-giovanni"
+ },
+ {
+  "titolo": "Che cosa hanno trovato gli archeologi sotto la metro San Giovanni?",
+  "domanda": "Scavando la metro San Giovanni è uscito un avanzo di cibo dei Romani. Quale?",
+  "a": "Chicchi di mais",
+  "b": "Noccioli di pesca",
+  "c": "Semi di pomodoro",
+  "giusta": "b",
+  "gancio": "Sotto la metro San Giovanni hanno trovato gli avanzi di qualcosa che si mangiava duemila anni fa. Di che cosa?",
+  "spiegazione": "Erano noccioli di pesca. Qui in età romana c'era una grande azienda agricola, e uno dei racconti esposti in stazione parla proprio dell'arrivo delle pesche.",
+  "raddoppio": "Accanto c'era una vasca enorme per l'acqua dei campi. Quanti litri teneva: 40 mila, 400 mila o 4 milioni?",
+  "raddoppio_risposta": "Più di 4 milioni di litri: misurava circa 35 metri per 70.",
+  "epoca": "antica Roma",
+  "tema": "scavi e metro",
+  "storia": "Per fare la stazione della metro C gli archeologi hanno scavato un'area di circa 3.000 metri quadrati. Sono usciti i resti di una grande azienda agricola di età romana: un forcone di ferro, un cesto di vimini, noccioli di pesca. E una vasca per l'acqua di circa 35 metri per 70, più di 4 milioni di litri: nella campagna romana non se ne conosce un'altra così grande. Mais e pomodoro, invece, i Romani non li hanno mai visti: vengono dall'America. Oggi i reperti si vedono in stazione, scendendo con le scale mobili.",
+  "legame": "Largo Brindisi, stazione San Giovanni: quartiere Tuscolano San Giovanni.",
+  "luogo": "Largo Brindisi, stazione metro San Giovanni",
+  "S": 8,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "ARTE.it, Nell'archeo-stazione di San Giovanni antiche monete, ceramiche e noccioli di 2mila anni fa (14 maggio 2018)",
+    "url": "https://www.arte.it/notizie/roma/nell-archeo-stazione-di-san-giovanni-antiche-monete-ceramiche-e-noccioli-di-2mila-anni-fa-14491",
+    "conferma": "fatto: noccioli di pesca, forcone in ferro, cesto in vimini"
+   },
+   {
+    "titolo": "Metro C S.p.A., Stazione San Giovanni",
+    "url": "https://metrocspa.it/en/the-project/stazione-san-giovanni/",
+    "conferma": "fatto e legame: azienda agricola, vasca di circa 35 per 70 metri, più di 4 milioni di litri, scavo di circa 3.000 metri quadrati, l'arrivo delle pesche"
+   },
+   {
+    "titolo": "Turismo Roma, Stazione-Museo Metro C San Giovanni",
+    "url": "https://turismoroma.it/it/luoghi/stazione-museo-metro-c-san-giovanni",
+    "conferma": "fatto e legame: largo Brindisi, vasca, «arrivano le pesche»"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non dire «merenda»: i noccioli sono resti trovati nell'area agricola. Mais e pomodoro sono sicuramente sbagliati: sono arrivati in Europa dopo il 1492.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: i noccioli di pesca ci sono, ma nessuna fonte parla di una «merenda» (sono resti di una zona agricola): tolta dalla domanda e dal gancio. Il primato della vasca regge: per Wikipedia è il più grande bacino d'acqua di età imperiale.",
+  "punteggio": 8.95,
+  "id": "san-giovanni--quizzone--che-cosa-hanno-trovato-gli-archeologi-sotto-la-met",
+  "account": "san-giovanni"
+ },
+ {
+  "titolo": "Chi si fermò a Villa Fiorelli per far bere il cavallo?",
+  "domanda": "Secondo una lapide, chi si fermò a Villa Fiorelli per far bere il cavallo?",
+  "a": "Mazzini",
+  "b": "Garibaldi",
+  "c": "Vittorio Emanuele II",
+  "giusta": "b",
+  "gancio": "A Villa Fiorelli, dove oggi c'è il parco, un uomo famoso in fuga si fermò a far bere il cavallo. Lo dice una lapide. Chi era?",
+  "spiegazione": "Garibaldi, nel 1849, dopo la caduta della Repubblica Romana: lo ricorda una lapide messa a Villa Fiorelli nel 1982. I Fiorelli lo ospitarono, lui riorganizzò i suoi e ripartì verso Venezia.",
+  "raddoppio": "Sessant'anni dopo, chi comprò quei terreni: un circo, una fabbrica di esplosivi o una squadra di calcio?",
+  "raddoppio_risposta": "Una società di Milano che faceva esplosivi. Il parco pubblico è arrivato solo tra il 1930 e il 1931.",
+  "epoca": "Ottocento e Novecento",
+  "tema": "parchi e storia",
+  "storia": "Prima di essere un parco, Villa Fiorelli era una vigna in campagna. Nel 1849 cade la Repubblica Romana e Garibaldi lascia Roma. Secondo la lapide, i Fiorelli, contrari al Papa e repubblicani, lo ospitano: il cavallo beve, lui riorganizza i suoi e parte verso Venezia. All'inizio del Novecento i terreni vengono venduti a una società di Milano che fa esplosivi. Poi arrivano le case popolari, che si prendono metà del verde. Nel 1930 quello che resta diventa del Comune, con l'obbligo di farne un parco. Durante la guerra, sotto terra, c'era un rifugio antiaereo.",
+  "legame": "Villa Fiorelli, quartiere Tuscolano San Giovanni, il cuore della pagina.",
+  "luogo": "Piazza di Villa Fiorelli",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Villa Fiorelli, già Vigna Costantini",
+    "url": "https://www.turismoroma.it/it/luoghi/villa-fiorelli-gi%C3%A0-vigna-costantini",
+    "conferma": "fatto e legame: targa del 1982, Garibaldi e il cavallo, società di esplosivi di Milano, parco dal 1931, rifugio antiaereo"
+   },
+   {
+    "titolo": "Wikipedia, Villa Fiorelli",
+    "url": "https://it.wikipedia.org/wiki/Villa_Fiorelli",
+    "conferma": "fatto e legame: lapide del 1982, Garibaldi ospite dei Fiorelli nel 1849, il cavallo, parco dal 1930"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Garibaldi: è quello che dice la lapide, quindi «secondo la lapide». La società di esplosivi sta solo su Turismo Roma: l'anno non è scritto (sei anni dopo il 1903). I terreni passano di mano nel 1903 e la vendita è sei anni dopo: 1909.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: Garibaldi e il cavallo vengono solo dalla lapide del 1982, quindi domanda e gancio ora lo dicono. Sul punto della lapide le fonti cambiano (al centro del parco, su un muro della villa): scritto «a Villa Fiorelli». Il cane non è nelle fonti: tolto. La vendita alla società di esplosivi è del 1909 (sei anni dopo il 1903): «sessant'anni dopo» è esatto.",
+  "punteggio": 8.7,
+  "id": "san-giovanni--quizzone--chi-si-fermo-a-villa-fiorelli-per-far-bere-il-cava",
+  "account": "san-giovanni"
+ },
+ {
+  "titolo": "Che cosa si mangiava a San Giovanni la notte delle streghe?",
+  "domanda": "Che cosa si mangiava a San Giovanni nella notte delle streghe?",
+  "a": "Le lumache",
+  "b": "Le castagne",
+  "c": "La pastiera",
+  "giusta": "a",
+  "gancio": "La notte del 23 giugno, a San Giovanni, si mangiavano le corna. Le corna di chi?",
+  "spiegazione": "Le lumache, al sugo. Le corna erano il segno dei litigi e dei rancori: mangiarle voleva dire farli sparire e fare pace.",
+  "raddoppio": "All'alba, che cosa annunciava la messa del Papa nella basilica?",
+  "raddoppio_risposta": "Un colpo di cannone da Castel Sant'Angelo. E dopo la messa, dalla loggia della basilica, si gettavano monete d'oro e d'argento.",
+  "epoca": "Roma di una volta",
+  "tema": "feste e cibo",
+  "storia": "La notte tra il 23 e il 24 giugno è la notte di San Giovanni. I romani arrivavano da tutti i rioni con torce e candele. Facevano rumore con trombe, campanacci e tamburelli per spaventare le streghe. Poi si mangiava: lumache al sugo, nelle baracche della piazza e nelle osterie fuori Porta San Giovanni. Qualche famiglia le lumache se le portava da casa. All'alba sparava il cannone di Castel Sant'Angelo: cominciava la messa del Papa. Finita la messa, dalla loggia della basilica si lanciavano monete.",
+  "legame": "Le osterie fuori Porta San Giovanni, dove comincia l'Appia Nuova: quartiere Appio San Giovanni.",
+  "luogo": "Fuori Porta San Giovanni, piazzale Appio",
+  "S": 8,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, San Giovanni e la notte delle streghe",
+    "url": "https://turismoroma.it/it/node/34880",
+    "conferma": "fatto: lumache al sugo, corna come discordie, rumore contro le streghe, cannone all'alba, monete dalla loggia"
+   },
+   {
+    "titolo": "Affaritaliani, 23 giugno: quando Roma mangiava i rancori tra lumache e streghe (2026)",
+    "url": "https://www.affaritaliani.it/cronache/23-giugno-quando-roma-mangiava-i-rancori-tra-lumache-e-streghe.html",
+    "conferma": "legame e fatto: osterie fuori Porta San Giovanni, corna come rancori e litigi"
+   },
+   {
+    "titolo": "Gambero Rosso, Festa di San Giovanni: usanze e cibi",
+    "url": "https://www.gamberorosso.it/notizie/festa-di-san-giovanni-usanze-cibi-benauguranti-come-nocino-e-lumache/",
+    "conferma": "fatto: le corna da seppellire nello stomaco"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La piazza della basilica è Roma Centro: nel reel restare sulle osterie fuori Porta San Giovanni. L'epoca non è scritta nelle fonti: non dare anni. Castagne a giugno non ce ne sono; la pastiera è un dolce napoletano di Pasqua.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: il cannone non chiudeva la festa, annunciava la messa, e dopo la messa si gettavano ancora le monete: cambiati il raddoppio e la sua risposta. Da casa, dice la fonte, si portavano le lumache, non «la pentola». L'epoca «Ottocento e primo Novecento» non è in nessuna fonte: tolta.",
+  "punteggio": 8.25,
+  "id": "san-giovanni--quizzone--che-cosa-si-mangiava-a-san-giovanni-la-notte-delle",
+  "account": "san-giovanni"
  }
 ]
