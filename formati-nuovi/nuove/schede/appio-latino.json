@@ -878,5 +878,45 @@
   "punteggio": 8.35,
   "id": "appio-latino--quizzone--perche-si-chiama-tor-fiscale",
   "account": "appio-latino"
+ },
+ {
+  "rubrica": "scritto-qui",
+  "titolo": "L'editor, di Massimiliano Governi",
+  "libro": "L'editor",
+  "autore": "Massimiliano Governi",
+  "anno": "2020",
+  "gancio": "Alla Caffarella trovano morto un uomo famoso, come se l'avesse assalito un branco di cinghiali. Ma succede in un romanzo.",
+  "scena": "Un mattino di dicembre, nel parco della Caffarella, viene trovato il corpo di un noto editor di libri, quasi irriconoscibile: sembra passato un branco di cinghiali. Arriva un ispettore di mezza età, venuto dal Sud e mandato a Roma per punizione. Il caso diventa la sua ossessione.",
+  "luogo": "Parco della Caffarella",
+  "cosa_strana": "Il morto è uno che di mestiere aggiustava i libri degli altri, e la scena del ritrovamento è il parco dove tutti vanno a correre.",
+  "pagina": "È il fatto da cui parte la storia: lo dice la presentazione del libro (IBS e Barnes & Noble)",
+  "storia": "«L'editor» è un romanzo di Massimiliano Governi, scrittore nato a Roma, uscito a ottobre 2020 con Blu Atlantide. Tutto parte da un ritrovamento nel parco della Caffarella: un mattino di dicembre c'è il corpo di un editor famoso, ridotto come se lo avesse assalito un branco di cinghiali. A indagare è un ispettore arrivato dal Sud, mandato a Roma per punizione, che non riesce più a staccarsi dal caso.",
+  "legame": "Caffarella, vicino all'Appio Latino: è il luogo del ritrovamento.",
+  "S": 8,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "IBS, L'editor (Blu Atlantide)",
+    "url": "https://www.ibs.it/editor-libro-massimiliano-governi/e/9791280028037",
+    "conferma": "corpo trovato un mattino di dicembre nel parco della Caffarella, ispettore dal Sud, editore, ottobre 2020"
+   },
+   {
+    "titolo": "Barnes & Noble, L'editor",
+    "url": "https://www.barnesandnoble.com/w/leditor-massimiliano-governi/1140124871",
+    "conferma": "noto editor romano trovato nel parco della Caffarella, ispettore mandato a Roma per punizione, ossessione"
+   },
+   {
+    "titolo": "Wikipedia, Massimiliano Governi",
+    "url": "https://it.wikipedia.org/wiki/Massimiliano_Governi",
+    "conferma": "L'editor, Atlantide, ottobre 2020; nato a Roma"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "È narrativa: dire subito che è un romanzo, niente dettagli cruenti nel disegno. I cinghiali sono un paragone della scheda del libro («come se»), non la soluzione. Dove finisce l'indagine non lo sappiamo: non raccontarlo.",
+  "verifica": "confermato dopo la correzione: tolto ciò che non risultava; i cinghiali ricontrollati con una seconda lettura della scheda su Barnes & Noble",
+  "punteggio": 8.0,
+  "id": "appio-latino--scritto-qui--l-editor-di-massimiliano-governi",
+  "account": "appio-latino"
  }
 ]
