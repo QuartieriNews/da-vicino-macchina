@@ -1,0 +1,20 @@
+nota1 0.3 -15
+nota2 1.75 -14
+nota3 2.75 -14
+manata 4.35 -10
+botto 5.15 -12
+nota4 10.4 -13
+scricchio 16.6,17.4,18.2 -16 1.8
+blob1 23.4 -14
+blob2 23.75 -14
+blob4 24.1 -14
+tic 26.3,26.52,26.74 -10
+blocco 27.95 -9
+boato 31.15,36.9,37.25 -11
+sbam 31.2,37.25 -13
+sassi 32.55 -13
+botto 32.9 -12
+tonfo 37.75 -10
+scricchio 40.85 -13
+nota3 41.55 -13
+carta 46.2 -8
