@@ -433,5 +433,83 @@
   "verifica": "confermato dopo la correzione: il titolo ora dice «qualcuno ha scritto» e non «c'è scritto», perché già nel 1887 i graffiti erano in gran parte perduti; la «sebaciaria» è data come ipotesi, le date 215-245 valgono per le scritte datate, tolti gradi e ringraziamenti agli dei. Ultimo ritocco al dettaglio: la mia frase di prima faceva illuminare le strade alle candele di sego, mentre la fonte dice che il nome viene dal sego e parla di torce, per le strade o per la ronda.",
   "id": "trastevere-testaccio--perche--perche-otto-metri-sotto-trastevere-qualcuno-ha-scr",
   "account": "trastevere-testaccio"
+ },
+ {
+  "domanda": "Quale malattia inventarono i medici dell'Isola Tiberina per salvare gli ebrei?",
+  "a": "Il morbo di K",
+  "b": "La febbre del Tevere",
+  "c": "La tosse di Trastevere",
+  "giusta": "a",
+  "gancio": "All'Isola Tiberina, nel 1943, i nazisti ebbero paura di una malattia che non esisteva.",
+  "spiegazione": "Era il morbo di K: nel 1943, all'ospedale Fatebenefratelli, i medici la scrivevano sulle cartelle degli ebrei nascosti in reparto. Il primario spiegò ai soldati che era molto contagiosa, e quelli rinunciarono a ispezionare il reparto.",
+  "raddoppio": "Che cosa voleva dire, di nascosto, quella K?",
+  "raddoppio_risposta": "Era l'iniziale di due ufficiali nazisti: Kesselring e Kappler.",
+  "epoca": "1943",
+  "tema": "guerra e memoria",
+  "storia": "È il 1943. Dopo la retata del 16 ottobre, alcuni ebrei trovano rifugio all'ospedale Fatebenefratelli, sull'Isola Tiberina. Il primario Giovanni Borromeo e i suoi medici li ricoverano sotto falso nome e scrivono per tutti la stessa diagnosi: morbo di K. Durante un controllo Borromeo, che parla tedesco, spiega ai soldati quanto è contagioso, e loro rinunciano a ispezionare quel reparto. I racconti non concordano su tutto: un altro medico, Vittorio Sacerdoti, ricordava che tra loro li chiamavano «pazienti Kesselring». Nel 2004 lo Yad Vashem ha riconosciuto Borromeo come «giusto», per l'aiuto dato a cinque persone di una famiglia ebrea.",
+  "legame": "Isola Tiberina, ospedale Fatebenefratelli: quartiere Ripa e Aventino, controllato sulla mappa.",
+  "luogo": "Isola Tiberina",
+  "S": 10,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Quotidiano Sanità, Il «morbo K», quella malattia misteriosa che salvò la vita di tanti ebrei romani",
+    "url": "https://www.quotidianosanita.it/cronache/giornata-della-memoria-il-morbo-k-quella-malattia-misteriosa-che-salv-la-vita-di-tanti-ebrei-romani/",
+    "conferma": "fatto e legame"
+   },
+   {
+    "titolo": "Wikipedia, Morbo di K",
+    "url": "https://it.wikipedia.org/wiki/Morbo_di_K",
+    "conferma": "fatto, date, Yad Vashem 2004, versioni diverse"
+   }
+  ],
+  "dubbi": "Tono serio: niente suoni buffi, niente risate. Le versioni non concordano: per Quotidiano Sanità la malattia la inventano Borromeo e il suo allievo Adriano Ossicini, per Wikipedia il solo Borromeo (dire «i medici»). Il medico Vittorio Sacerdoti parla solo di «pazienti Kesselring», e secondo Wikipedia la storia pare aver preso forma con il libro del figlio di Borromeo (2007). Il numero dei salvati non è certo: dire «decine» solo con «si racconta». Lo Yad Vashem premia l'aiuto a cinque persone della famiglia Almajà-Ajò-Tedesco: non dire che è per il morbo di K.",
+  "rubrica": "quizzone",
+  "titolo": "Quale malattia inventarono i medici dell'Isola Tiberina per salvare gli ebrei?",
+  "punteggio": 9.15,
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: risposta giusta, 1943, 16 ottobre, Kesselring e Kappler, 2004 riscontrati su Quotidiano Sanità e Wikipedia. Corretto: 1) il riconoscimento dello Yad Vashem del 2004 è per l'aiuto dato a cinque persone della famiglia Almajà-Ajò-Tedesco, non per il morbo di K: la scheda faceva pensare il contrario; 2) «non entrarono a controllare»: i tedeschi controllarono i degenti dell'ospedale e rinunciarono a ispezionare solo il reparto del morbo di K; 3) «Dissero»: a parlare fu Borromeo; 4) «iniziali» della sola K: è l'iniziale di due cognomi; 5) aggiunto che i racconti non concordano (Sacerdoti ricordava «pazienti Kesselring»; Quotidiano Sanità fa inventare la malattia a Borromeo con Adriano Ossicini, Wikipedia al solo Borromeo).",
+  "id": "trastevere-testaccio--quizzone--quale-malattia-inventarono-i-medici-dell-isola-tib",
+  "account": "trastevere-testaccio"
+ },
+ {
+  "domanda": "Quanti gol fece la Roma alla Juventus a Campo Testaccio, il 15 marzo 1931?",
+  "a": "Tre",
+  "b": "Cinque",
+  "c": "Sette",
+  "giusta": "b",
+  "gancio": "A Testaccio una partita finì così bene che ci girarono sopra un film.",
+  "spiegazione": "Cinque a zero. Il regista Mario Bonnard ci fece un film, e il titolo era proprio «Cinque a zero». Le tribune di Campo Testaccio erano di legno, dipinte di giallo e di rosso.",
+  "raddoppio": "E chi non aveva il biglietto, da dove guardava le partite?",
+  "raddoppio_risposta": "Dalla cima del Monte dei Cocci: ma si vedeva solo metà campo, l'altra metà la copriva la tettoia della tribuna.",
+  "epoca": "1929-1940",
+  "tema": "sport",
+  "storia": "Campo Testaccio è la casa della Roma dal 3 novembre 1929 al 30 giugno 1940. Ci stanno 20.000 persone, vicinissime al campo, su quattro tribune di legno. Il 15 marzo 1931 la Roma batte la Juventus 5-0. Chi resta senza biglietto sale sul Monte dei Cocci, che sta proprio sopra lo stadio. Nell'ottobre del 1940 lo stadio viene demolito.",
+  "legame": "Testaccio, tra via Zabaglia e via Caselli.",
+  "luogo": "Campo Testaccio, via Nicola Zabaglia",
+  "S": 8,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "AS Roma, Historic XI: Roma hit five past Juventus in 1931",
+    "url": "https://www.asroma.com/en/news/60287/historic-xi-roma-hit-five-past-juventus-in-1931",
+    "conferma": "fatto e data: 15 marzo 1931, 5-0, film di Mario Bonnard"
+   },
+   {
+    "titolo": "Wikipedia, Campo Testaccio",
+    "url": "https://it.wikipedia.org/wiki/Campo_Testaccio",
+    "conferma": "legame, tribune di legno, Monte dei Cocci, date"
+   }
+  ],
+  "dubbi": "Non usare stemmi delle squadre né immagini del film. Niente prese in giro della Juventus oltre il risultato. Non dire «la prima casa della Roma»: nessuna fonte lo dice. La pagina di asroma.com scrive il titolo del film «5-0», Wikipedia «Cinque a zero».",
+  "rubrica": "quizzone",
+  "titolo": "Quanti gol fece la Roma alla Juventus a Campo Testaccio, il 15 marzo 1931?",
+  "punteggio": 8.95,
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: 5-0, 15 marzo 1931 e film di Mario Bonnard riscontrati su asroma.com e Wikipedia; tribune, 20.000 posti, date 3 novembre 1929, 30 giugno 1940 e ottobre 1940 riscontrati su Wikipedia. Corretto: 1) «la prima casa della Roma» non sta in nessuna fonte (la Roma esiste dal 1927 e qui arriva nel 1929): ora «la casa della Roma»; 2) nel raddoppio «la partita» sembrava quella con la Juventus: la fonte parla di un'abitudine, ora «le partite».",
+  "id": "trastevere-testaccio--quizzone--quanti-gol-fece-la-roma-alla-juventus-a-campo-test",
+  "account": "trastevere-testaccio"
  }
 ]
