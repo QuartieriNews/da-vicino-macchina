@@ -87,5 +87,86 @@
   "id": "cinecitta--vip--emanuela-fanelli-roma-1986",
   "account_prima": "cinecitta",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché nel parcheggio dell'IKEA di Anagnina c'è una strada antica?",
+  "domanda": "Perché nel parcheggio dell'IKEA di Anagnina c'è una strada antica?",
+  "gancio": "Nel parcheggio dell'IKEA di Anagnina, tra le macchine, c'è una strada con i segni dei carri. È più vecchia dell'Impero romano.",
+  "risposta": "Perché la strada c'era molto prima: è venuta fuori con gli scavi per costruire il negozio, e invece di coprirla l'hanno restaurata e lasciata da vedere.",
+  "dettaglio": "Vicino alla scala mobile d'entrata c'è anche una vetrina con i dolia, i grandi vasi dove si tenevano il vino e l'olio. Ci si passa accanto quando si entra nel negozio.",
+  "sotto": "Il taglio del negozio: in alto gli scaffali, sotto il parcheggio con le macchine e, allo stesso livello, la strada antica con i solchi, i due marciapiedi e un carro di allora.",
+  "storia": "Nel 1995 si fanno i primi scavi di controllo, prima di costruire. In via Anagnina, dove una volta c'erano i prati con i cavalli al pascolo, spunta una strada di ciottoli lunga sessanta metri. Un testo sulla storia di Morena la fa risalire al sesto secolo avanti Cristo. I solchi lasciati dalle ruote sono più tardi, del tempo della Repubblica romana. Era una strada di campagna: divideva i campi e collegava tra loro le grandi vie. Ci sono due tracciati, uno sopra l'altro, e due marciapiedi. Accanto c'era un magazzino agricolo, del terzo secolo avanti Cristo. Il negozio apre nel 2000, il primo IKEA di Roma, e la strada resta lì: restaurata, nel parcheggio, con i pannelli che la spiegano.",
+  "legame": "Tor di Mezzavia, via Anagnina (sulla mappa il punto cade nel quartiere Tor di Mezzavia, della pagina Morena).",
+  "luogo": "Parcheggio dell'IKEA Anagnina, via Anagnina",
+  "S": 9,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Mashi Mashi, Picconata in testa all'archeologo vs. musealizzazione commerciale",
+    "url": "https://mashimashiblog.wordpress.com/2018/11/27/picconata-in-testa-allarcheologo-vs-musealizzazione-commerciale-1-di-2/",
+    "conferma": "fatto: via antica e magazzino agricolo, resti restaurati e visitabili nel parcheggio, teca con i dolia vicino alla scala mobile"
+   },
+   {
+    "titolo": "RomaVerso, 5 inusuali musei di Roma",
+    "url": "https://romaversoblog.wordpress.com/2017/11/03/5-inusuali-musei-di-roma/",
+    "conferma": "fatto e data: primo IKEA di Roma nel 2000, strada con i segni dei carri, dolia"
+   },
+   {
+    "titolo": "Wikimapia, Strada romana",
+    "url": "https://wikimapia.org/32803911/it/Strada-romana",
+    "conferma": "legame e fatto: parcheggio dell'IKEA Anagnina, VI secolo a.C., due tracciati, marciapiedi, solchi, coordinate"
+   },
+   {
+    "titolo": "Carte in Regola, Morena",
+    "url": "https://www.carteinregola.it/wp-content/uploads/2013/10/morena.pdf",
+    "conferma": "data: scavi del 1995, strada di 60 metri a ciottoli, VI secolo a.C.; i prati con i cavalli"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Dire «strada antica», non «strada romana»: la data più antica (VI secolo a.C.) è di prima che Roma arrivasse fin lì; i solchi sono di età repubblicana. Niente marchio né colori del negozio nel disegno. Prima dell'uscita controllare che la strada sia ancora visitabile.",
+  "verifica": "confermato dopo la correzione: 1) «quasi tutti ci passano davanti con il carrello» non è in nessuna fonte, tolto; 2) «gli archeologi la fanno risalire al sesto secolo»: la data della strada è solo nel testo di Carte in Regola, che non dice chi l'ha stabilita; Wikimapia riferisce il VI secolo ai campi e dice repubblicani i solchi, Mashi Mashi mette il magazzino nel III secolo a.C.: ora le date sono distinte; 3) i cavalli «ancora» al pascolo nel 1995: la fonte è un ricordo senza data, ora «una volta»; 4) la strada è allo stesso livello del parcheggio, non sotto; tolti i buoi, che le fonti non nominano. «Più vecchia dell'Impero romano», 1995, 60 metri, 2000 e «primo IKEA di Roma» tornano. Le fonti sulla visita libera sono del 2017-2018: da ricontrollare prima dell'uscita.",
+  "punteggio": 8.75,
+  "id": "morena--perche--perche-nel-parcheggio-dell-ikea-di-anagnina-c-e-un",
+  "account": "morena"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché un papa ha voluto l'acqua di Morena?",
+  "domanda": "Perché un papa ha voluto l'acqua di Morena?",
+  "gancio": "Novecento anni fa un papa ha messo gli occhi sull'acqua che passava a Morena. E quell'acqua è arrivata fino al Circo Massimo.",
+  "risposta": "Perché Roma era a corto d'acqua: gli acquedotti antichi erano rovinati da secoli, da quando li aveva danneggiati il re dei Goti. E papa Callisto II giudicò l'acqua di Morena adatta per la città.",
+  "dettaglio": "Per farla passare usarono un pezzo sotterraneo dell'acquedotto dell'imperatore Claudio, vecchio di mille anni. Poi l'acqua entrava in un letto artificiale, fatto in gran parte su vecchi tratti di fiume abbandonati: è la marana.",
+  "sotto": "Sotto le case di Morena il condotto di pietra dell'acquedotto di Claudio, con l'acqua che ci entra al buio, esce in un fosso e corre fino al Circo Massimo e al Tevere.",
+  "storia": "L'acqua scende dai Colli Albani: è un affluente del corso che gli antichi chiamavano Crabra. Nel sesto secolo il re dei Goti danneggia gli acquedotti e Roma resta a corto d'acqua. Nel Medioevo papa Callisto II giudica adatta quella che passa qui. A Morena l'acqua entra in un tratto sotterraneo dell'acquedotto di Claudio, e più avanti in un letto artificiale. Passa vicino a San Giovanni, attraversa la valle del Circo Massimo e finisce nel Tevere, davanti all'Isola Tiberina. Su una pianta antica si chiama Acqua Mariana. Per la gente diventa la marrana, e la parola finisce per indicare i fossi. A Morena si racconta che quando straripava, in primavera e in autunno, si prendevano le anguille. A metà del Novecento, dopo gli allagamenti, l'hanno girata verso la Caffarella.",
+  "legame": "Morena: la deviazione comincia qui, nella zona del Casalotto, presso le rovine dei Centroni.",
+  "luogo": "Il corso della marana tra Morena e Centroni",
+  "S": 9,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Luberti e altri, Le modifiche alla rete dei fossi di Roma: il caso dell'Aqua Mariana (Alpine and Mediterranean Quaternary, 2018)",
+    "url": "https://iris.uniroma1.it/bitstream/11573/1503573/3/Luberti_Anthropogenic_2018.pdf",
+    "conferma": "legame e fatto: deviazione dall'Aqua Crabra a Morena, acquedotto Claudio, papa Callisto II, XII secolo, Circo Massimo, Isola Tiberina, deviazione nell'Almone a metà Novecento"
+   },
+   {
+    "titolo": "Carte in Regola, Morena",
+    "url": "https://www.carteinregola.it/wp-content/uploads/2013/10/morena.pdf",
+    "conferma": "legame e fatto: percorso a Morena e Centroni, nome Acqua Mariana e marrana, anguille quando straripava"
+   },
+   {
+    "titolo": "Wikipedia, Papa Callisto II",
+    "url": "https://it.wikipedia.org/wiki/Papa_Callisto_II",
+    "conferma": "data: papa dal 1119 al 1124"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "L'anno preciso non è nella fonte: dire «nel Medioevo» o «novecento anni fa» (papa dal 1119 al 1124). Si scrive marana o marrana.",
+  "verifica": "confermato dopo la correzione: 1) «scavato a mano» non è nelle fonti, tolto; il nuovo letto era artificiale, ma in gran parte su vecchi tratti di fiume abbandonati (Luberti), quindi via anche «scavarono un fosso apposta»; 2) Luberti dice che Callisto II «giudicò adatta» l'acqua, non che diede l'ordine dei lavori: gancio, risposta e storia ora dicono questo; 3) l'acqua deviata è un affluente della Crabra, non la Crabra stessa; 4) «assedio dei Goti» e «a secco»: la fonte parla di danni agli acquedotti fatti dal re dei Goti Vitige e di scarsità d'acqua; 5) «nome ufficiale» non è nelle fonti: Acqua Mariana è il nome su una pianta antica; 6) legame: la fonte dice zona del Casalotto, presso le rovine dei Centroni, non «tra». Tornano: XII secolo e «novecento anni fa» (papa dal 1119 al 1124), «mille anni» (acquedotto finito nel 52), San Giovanni, Circo Massimo, Isola Tiberina, anguille, deviazione a metà Novecento. Nota: il «si è preso» del titolo è più forte della fonte.",
+  "punteggio": 8.4,
+  "id": "morena--perche--perche-un-papa-ha-voluto-l-acqua-di-morena",
+  "account": "morena"
  }
 ]
