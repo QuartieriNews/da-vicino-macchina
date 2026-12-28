@@ -395,5 +395,43 @@
   "verifica": "confermato dopo la correzione: 1) anfore «quasi tutte da olio»: la fonte dice «per lo più»; 2) «non si potevano riusare»: la fonte dice non per altri cibi, e una piccola parte finì nell'edilizia; 3) «a forza di scavare… le grotte rischiavano di cadere»: la fonte dice che portare via cocci minacciava l'agibilità dei locali, non parla di crolli né di scavi; 4) «i romani si accorsero» faceva pensare agli antichi romani: la fonte dice «per secoli», con le osterie dal medioevo; 5) i formaggi «dal 2024»: l'articolo del settembre 2024 annuncia l'apertura per ottobre, che la grotta sia ancora in uso oggi non è verificato; 6) via Galvani non è nelle fonti: Turismo Roma dà via Nicola Zabaglia 24. Confermati 36 metri, 53 milioni, due secoli, calce, 1742, 10 e 12 gradi.",
   "id": "trastevere-testaccio--perche--perche-nelle-grotte-del-monte-dei-cocci-fa-fresco-",
   "account": "trastevere-testaccio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché otto metri sotto Trastevere qualcuno ha scritto «sono stanco, datemi il cambio»?",
+  "domanda": "Perché otto metri sotto Trastevere qualcuno ha scritto «sono stanco, datemi il cambio»?",
+  "gancio": "«Sono stanco, datemi il cambio». Qualcuno l'ha scritto su un muro, otto metri sotto Trastevere, circa 1.800 anni fa.",
+  "risposta": "Perché lì sotto c'è una caserma dei vigili dell'antica Roma: facevano la ronda di notte, contro gli incendi e per la sicurezza, e lasciavano messaggi sui muri.",
+  "dettaglio": "Le scritte erano più di cento. Più di sessanta le lasciarono i vigili di turno alla «sebaciaria», un servizio che durava un mese. Il nome viene dal sego: forse per le torce che illuminavano le strade, forse per quelle della ronda. Quando filava tutto liscio scrivevano «tutto a posto»; uno, Fufio Getulico, scrisse che era stanco e voleva il cambio.",
+  "sotto": "Dall'alto in basso: la via della VII Coorte di oggi con i motorini; sotto, otto metri di terra; in fondo, la sala con la vasca a sei lati, un vigile con la torcia di sego e i graffiti sul muro.",
+  "storia": "In via della VII Coorte c'è una porta chiusa. Sotto, a otto metri, c'è un posto di guardia dei vigili romani, il corpo creato da Augusto nel 6 d.C. Era una casa privata, trasformata verso la fine del II secolo. La settima coorte ci teneva un distaccamento: ronde di notte, incendi, ordine nelle strade. Sui muri i vigili lasciavano nomi, date e frasi come «tutto a posto»; le scritte con la data vanno dal 215 al 245. Nell'Ottocento, tra il 1865 e il 1866, chi scavava cercava opere d'arte e trovò la caserma. Gran parte dei graffiti e il mosaico con i mostri marini oggi sono perduti.",
+  "legame": "Trastevere, via della VII Coorte 9: la strada prende il nome proprio dalla coorte che stava lì sotto.",
+  "luogo": "Via della VII Coorte, Trastevere",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Excubitorium della VII Coorte dei Vigili",
+    "url": "https://turismoroma.it/it/luoghi/excubitorium-della-vii-coorte-dei-vigili",
+    "conferma": "legame, otto metri, scoperta 1865-1866, compiti dei vigili, chiuso"
+   },
+   {
+    "titolo": "Ostia-antica.org, Graffiti in the guardhouse of the seventh cohort",
+    "url": "https://www.ostia-antica.org/dict/topics/caserma/graffiti-guardhouse.htm",
+    "conferma": "fatto: «lassus sum, successorem date», oltre 100 graffiti, 63 sulla sebaciaria, date 215-245"
+   },
+   {
+    "titolo": "Wikipedia, Excubitorium (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Excubitorium",
+    "conferma": "legame, mosaico perduto, casa privata"
+   }
+  ],
+  "immagini": "Coordinate 41.8888, 12.4744 (Trastevere). Su Commons ci sono foto dell'excubitorium: da scegliere.",
+  "dubbi": "Il sito è chiuso: non dire «si può visitare». Gran parte dei graffiti era già perduta nel 1887: non dire che la scritta si vede ancora, dire «c'era scritto» o «qualcuno ha scritto». La data precisa di quella scritta non si sa: dire «circa 1.800 anni fa». Che cosa fosse di preciso la sebaciaria è discusso (torce per le strade o per la ronda).",
+  "punteggio": 9.0,
+  "verifica": "confermato dopo la correzione: il titolo ora dice «qualcuno ha scritto» e non «c'è scritto», perché già nel 1887 i graffiti erano in gran parte perduti; la «sebaciaria» è data come ipotesi, le date 215-245 valgono per le scritte datate, tolti gradi e ringraziamenti agli dei. Ultimo ritocco al dettaglio: la mia frase di prima faceva illuminare le strade alle candele di sego, mentre la fonte dice che il nome viene dal sego e parla di torce, per le strade o per la ronda.",
+  "id": "trastevere-testaccio--perche--perche-otto-metri-sotto-trastevere-qualcuno-ha-scr",
+  "account": "trastevere-testaccio"
  }
 ]
