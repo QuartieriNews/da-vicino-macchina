@@ -39,6 +39,7 @@ Richiesta di Riccardo (27/12, 9:42): reel nuovi di continuo, finché ci sono con
   - Il gancio dei primi 5 secondi resta: il nome sta dentro la frase, non al suo posto. Un testo già pronto con la formula vecchia si corregge prima di registrare; una voce già registrata si tiene.
 - **Etichetta a schermo:** il nome della pagina in `pagine.json`. Per Primavalle ora è «PRIMAVALLE TORREVECCHIA»; l'utente resta @primavalledavicino finché Riccardo non ne sceglie un altro.
 - Niente cronaca giudiziaria su Prati.
+- Pagine web: solo indirizzi usciti da WebSearch in questo turno o link di una pagina già aperta dello stesso sito, mai presi da un file, ricordati o composti a mano (regola «Quali pagine aprire» in `../ricerca/METODO.md`). Se una pagina chiede l'ok, si lascia e si cambia fonte.
 - Fatti solo con due fonti aperte; ogni anno controllato due volte; leggende dette come leggende; temi contesi con le due versioni; niente cronaca nera, malattie, processi, politici in carica.
 - Mai dire o scrivere che il contenuto è fatto con l'IA. Mai immagini generate che sembrino foto vere. Mai disegnare personaggi di film o cartoni, marchi, copertine o opere protette: si disegnano le persone in burattino, e dei libri e dei film si dice il titolo. Mai «QN» in pubblico.
 - Scritte importanti tra 288 e 1248 px di altezza. Una sola domanda alla fine, con «Scrivilo nei commenti».
