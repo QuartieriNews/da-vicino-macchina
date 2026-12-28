@@ -357,5 +357,124 @@
   "id": "ostia--vip--matteo-gigante-2002",
   "account_prima": "ostia",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "titolo": "Perché tra l'Axa e Casal Palocco c'era uno schermo di cemento gigante?",
+  "domanda": "Perché tra l'Axa e Casal Palocco hanno costruito uno schermo di cemento più grande di un campo da basket?",
+  "gancio": "Tra l'Axa e Casal Palocco c'era un cinema senza poltrone e senza tetto.",
+  "risposta": "Perché nell'agosto del 1957 qui aprì il primo drive-in d'Italia: il film si guardava seduti in macchina. Era pensato per chi tornava dal mare.",
+  "dettaglio": "Lo schermo è di 540 metri quadrati, tutto di cemento: era il più grande d'Europa. Il primo film fu «La nonna Sabella».",
+  "sotto": "Dietro lo schermo: i sostegni di cemento inclinati che lo tengono su. Davanti, il grande piazzale che si riempie di macchine degli anni Cinquanta.",
+  "storia": "Agosto 1957. Casal Palocco quasi non esiste ancora. Alcuni imprenditori copiano un'idea americana per fermare chi torna dalla spiaggia di Ostia: un cinema dove si entra con la macchina. C'è posto per circa settecento auto. Lo schermo è di cemento, 540 metri quadrati. Negli anni Ottanta si spegne. Qualcuno propone di farci un campo da golf o un centro commerciale. Lo riaccendono per poco nel 1997, e per due sere nel 2015, con «Grease» e «American Graffiti».",
+  "legame": "Metro Drive-In, tra via Pindaro, via Eschilo, via Alceo e via Senofane, nel quartiere Axa, vicino a Casal Palocco.",
+  "luogo": "Piazza Fonte degli Acilii, via Pindaro",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Rome the Second Time, il primo drive-in di Roma a Casal Palocco (2020)",
+    "url": "https://www.romethesecondtime.com/2020/05/romes-first-drive-in-theater-casal.html",
+    "conferma": "fatto: primo d'Italia, 540 metri quadrati, 700 auto, chiusura e riaperture"
+   },
+   {
+    "titolo": "Cinema Treasures, Metro Drive-In",
+    "url": "https://cinematreasures.org/theaters/37550",
+    "conferma": "legame e data: agosto 1957, La nonna Sabella, via Pindaro e via Eschilo, schermo ancora in piedi nel 2020"
+   },
+   {
+    "titolo": "Wikipedia, Metro Drive In",
+    "url": "https://it.wikipedia.org/wiki/Metro_Drive_In",
+    "conferma": "fatto e date: il più grande d'Europa, le quattro vie, 1997 e 2015, campo da golf"
+   },
+   {
+    "titolo": "Ostia TV, Ex drive in Axa Palocco: finalmente iniziano i lavori",
+    "url": "http://www.ostiatv.it/ex-drive-in-axa-palocco-finalmente-iniziano-i-lavori-0078318.html",
+    "conferma": "che cosa si vuole fare dell'area"
+   }
+  ],
+  "dubbi": "Il giorno di apertura cambia (19 agosto per Cinema Treasures, 29 agosto per Wikipedia): dire «agosto 1957». Le auto sono 700 per Rome the Second Time, 750 per Cinema Treasures: dire «circa settecento». Non si sa se oggi lo schermo sia ancora in piedi: nel 2020 c'era; Ostia TV (articolo senza data leggibile) parla di pulizia e di palazzine previste «attorno allo schermo», ma non dice se resta. Usare il passato: il titolo dice «c'è», nel parlato meglio la domanda con «hanno costruito». Il campo da basket è un conto nostro: 28 per 15 fa 420 metri quadrati. Domanda finale: chi ci è andato, e con quale macchina?",
+  "rubrica": "perche",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: tolto «senza porte» (il drive-in aveva quattro ingressi con le biglietterie); chiarito che «Grease» e «American Graffiti» sono solo del 2015, non del 1997; tolto il «prato in discesa di asfalto», che non è in nessuna fonte; «tornando dal mare» detto come scopo, non come fatto di tutti.",
+  "punteggio": 8.7,
+  "id": "infernetto-palocco--perche--perche-tra-l-axa-e-casal-palocco-c-era-uno-schermo",
+  "account": "infernetto-palocco"
+ },
+ {
+  "titolo": "Perché Casal Palocco è parente del Watergate?",
+  "domanda": "Perché Casal Palocco è parente del Watergate di Washington?",
+  "gancio": "Casal Palocco e il Watergate, il palazzo dello scandalo americano, hanno lo stesso padre.",
+  "risposta": "Perché li ha costruiti la stessa società romana, la Generale Immobiliare, negli stessi anni.",
+  "dettaglio": "Tra i suoi azionisti c'era il Vaticano. E Coppola ha detto di essersi ispirato a quella società per «Il padrino - Parte III».",
+  "sotto": "Sotto i prati e le villette di Casal Palocco, le carte della società: un filo parte dalla Colombo, passa per San Pietro e arriva a Washington.",
+  "storia": "La Società Generale Immobiliare costruisce interi quartieri di Roma: la Balduina, Vigna Clara, l'Olgiata. Dal 1958 progetta e costruisce Casal Palocco, vicino alla Cristoforo Colombo. Nel 1960 compra per dieci milioni di dollari un terreno a Washington. Il progetto è dell'architetto Luigi Moretti: nasce il Watergate. Nel 1972, in quel palazzo, comincia lo scandalo che porta alle dimissioni del presidente Nixon. Intanto, nel 1968, la società è passata a Michele Sindona, e nel 1987 fallisce. Nel terzo «Padrino» Michael Corleone vuole comprare dal Vaticano una società che si chiama Internazionale Immobiliare.",
+  "legame": "Casal Palocco, costruito dalla Società Generale Immobiliare.",
+  "luogo": "Casal Palocco",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Il Post, L'architetto del Watergate (2012)",
+    "url": "https://www.ilpost.it/2012/06/17/moretti-watergate/",
+    "conferma": "fatto e date: la società romana, il terreno del 1960 per dieci milioni di dollari, Luigi Moretti, fallimento nel 1987"
+   },
+   {
+    "titolo": "Vediromainbici, scheda Acilia - Casal Palocco - Ostia (2011)",
+    "url": "https://www.vediromainbici.it/Storico/2011%20Schede/2011.06.05%20Acilia-CasalPalocco-Ostia.pdf",
+    "conferma": "legame e date: Casal Palocco della Società Generale Immobiliare 1958-1965; Axa dal consorzio del 1941; vie dedicate all'antica Grecia"
+   },
+   {
+    "titolo": "Il Foglio, Cinquant'anni dopo, il Watergate racconta anche la storia d'Italia e del Vaticano (2022)",
+    "url": "https://ilfoglio.it/terrazzo/2022/06/28/news/cinquantanni-dopo-il-watergate-racconta-anche-la-storia-ditalia-e-del-vaticano--151539",
+    "conferma": "legame e fatto: la stessa società, Casal Palocco, il Vaticano tra gli azionisti, Sindona dal 1968"
+   },
+   {
+    "titolo": "Wikipedia, Società generale immobiliare",
+    "url": "https://it.wikipedia.org/wiki/Societ%C3%A0_generale_immobiliare",
+    "conferma": "fatto: Casal Palocco, Watergate, Il padrino - Parte III"
+   }
+  ],
+  "dubbi": "Non dire che il Vaticano «ha costruito» il Watergate: era tra gli azionisti. «Negli stessi anni»: Casal Palocco 1958-1965 (per Wikipedia progetto del 1958 e cantieri dal 1961), Watergate terreno nel 1960 e cantiere dal 1963. La frase su Coppola la riporta solo Wikipedia: dire «ha detto». Niente volti di politici: solo il palazzo. Non copiare scene del film.",
+  "rubrica": "perche",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: «costruisce mezza Roma» è più forte delle fonti (interi quartieri); «romano» detto di Moretti non è risultato nelle fonti riaperte; l'ispirazione di Coppola è una sua dichiarazione in un'intervista, riportata da Wikipedia.",
+  "punteggio": 8.65,
+  "id": "infernetto-palocco--perche--perche-casal-palocco-e-parente-del-watergate",
+  "account": "infernetto-palocco"
+ },
+ {
+  "titolo": "Perché l'Infernetto potrebbe chiamarsi così per un albero?",
+  "domanda": "Perché l'Infernetto si chiama così, se l'inferno forse non c'entra niente?",
+  "gancio": "All'Infernetto l'inferno forse non c'entra niente. Forse c'entra un albero.",
+  "risposta": "Le ipotesi sono due. La più conosciuta: qui si faceva il carbone, e da lontano si vedevano fumo e fiamme. L'altra: il nome viene dal farnetto, un albero che qui un tempo era molto comune.",
+  "dettaglio": "L'ipotesi del carbone è la più diffusa: il nome vorrebbe dire «piccolo inferno».",
+  "sotto": "Due mondi sotto le villette: da una parte le cataste di legna che bruciano piano e fanno fumo, dall'altra il bosco di farnetti. In mezzo, il cartello con il nome.",
+  "storia": "Secondo l'ipotesi più diffusa, qui si produceva carbone di legna: fumo e fiamme si vedevano da lontano, come un piccolo inferno. Una seconda ipotesi parla del farnetto, un albero un tempo molto comune in questa zona. Nel 1947 il Comune concede l'area a una cooperativa che si chiama Casa Mia, e nasce il quartiere. Le vie prendono nomi da musicisti, da scrittori e da paesi del Trentino-Alto Adige.",
+  "legame": "Infernetto, è il nome del quartiere.",
+  "luogo": "Infernetto",
+  "S": 6,
+  "L": 10,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Il Post, I nomi più belli dei quartieri di Roma (2020)",
+    "url": "https://www.ilpost.it/2020/05/16/storia-nomi-quartieri-di-roma/",
+    "conferma": "legame e fatto: le due ipotesi sul nome"
+   },
+   {
+    "titolo": "Wikipedia, Infernetto",
+    "url": "https://it.wikipedia.org/wiki/Infernetto",
+    "conferma": "fatto e date: carbonaie, farnetto, cooperativa Casa Mia nel 1947, nomi delle vie"
+   }
+  ],
+  "dubbi": "Sono due ipotesi: dirlo sempre, senza scegliere. Domanda finale: a voi quale avevano raccontato?",
+  "rubrica": "perche",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: il gancio dava l'albero per certo, ma è un'ipotesi; «dappertutto» è più forte delle fonti (molto comune); tolti «quasi tutti conoscono» e «la sanno in pochi», «prima delle case qui c'erano boschi» e «una quercia», che non sono nelle fonti.",
+  "punteggio": 7.65,
+  "id": "infernetto-palocco--perche--perche-l-infernetto-potrebbe-chiamarsi-cosi-per-un",
+  "account": "infernetto-palocco"
  }
 ]
