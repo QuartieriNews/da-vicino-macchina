@@ -1,0 +1,28 @@
+Shakespeare lo cita, e nei quartieri Eur e Torrino ha un viale.
+Ma tu sai chi era?
+È Battista Spagnoli, detto il Mantovano.
+Si fa frate carmelitano, e scrive.
+Scrive tantissimo: più di 50.000 versi, in latino.
+Erasmo lo chiama il Virgilio cristiano.
+Poi arriva Shakespeare.
+In una sua commedia, Pene d'amor perdute, un maestro recita il primo verso di una poesia di Battista.
+E sospira: buon vecchio Mantovano!
+Tanti hanno pensato a Virgilio, il mantovano più famoso.
+E invece parlava proprio di lui.
+Oggi il suo nome sta su una targa: viale Beato Battista Spagnoli.
+E tu, sai chi c'è dietro il nome della tua via?
+
+RIFACIMENTO del reel del 26/12 (richiesta di Riccardo, 28/12). Apertura: «SHAKESPEARE cita un poeta» dal primo fotogramma, poi «che ha un viale al Torrino!».
+Voce: formati-nuovi-letta-et-spagnoli.mp3 (Umbriel), nessuna richiesta nuova. Tolte dalla lettura, tagliando solo nelle pause, le cose senza due fonti:
+- «Lutero lo leggeva da bambino» (riga 1) e tutta la riga «Lutero ricorda che fu il primo poeta che lesse da bambino»: lo dice solo Wikipedia in italiano (che rimanda alle Tischreden); cercato in altre 6 pagine, non c'e';
+- «Nasce a Mantova nel 1448»: 1447 per Catholic Encyclopedia, New Catholic Encyclopedia, Pinho e Wikipedia in inglese; 1448 per Wikipedia in italiano, Chalmers e Spectator. Nella voce e nella didascalia l'anno non c'e'.
+Fonti aperte il 28/12/2026:
+- Wikipedia in italiano (API) https://it.wikipedia.org/wiki/Battista_Spagnoli (carmelitano; oltre 50.000 versi; Erasmo «Christianus Maro»; Oloferne cita il primo verso della prima egloga; lettori che pensano a Virgilio) e in inglese https://en.wikipedia.org/wiki/Baptista_Mantuanus (oltre 55.000 versi)
+- W. P. Mustard, The Eclogues of Baptista Mantuanus (1911) https://archive.org/download/ecloguesofbaptis00baptrich/ecloguesofbaptis00baptrich.pdf (piu' di 55.000 versi; Erasmo 1496; «the modern reader is apt to think of the Eclogues of Virgil; but the reference is to another and much later poet»)
+- S. Tavares de Pinho, Humanitas 41-42 https://ap1.sib.uc.pt/bitstream/10316.2/28739/1/humanitas41-42_artigo2.pdf (circa 55.000 versi)
+- Shakespeare, Love's Labour's Lost, IV.2 https://ccat.sas.upenn.edu/gopher/text/earlymodern/shakespeare/comedy/LovesLaboursLost/LovesLaboursLost_ACT_IV_SCENE_II (Oloferne, maestro: «Ah, good old Mantuan!»)
+- The Carmelite Library https://thecarmelitelibrary.blogspot.com/2023/02 (Erasmo; il verso e' il primo delle egloghe); Catholic Encyclopedia https://www.newadvent.org/cathen/02276a.htm
+Immagini dal magazzino (catalogo-chi-era.csv), preparate con ritagli.py <cartella delle immagini>: ritratto inciso (pubblico dominio), Erasmo di Durer (CC0), First Folio (CC BY-SA 4.0), medaglia (Sailko, CC BY 3.0), Virgilio al Bardo (Boyd Dwyer, pubblico dominio).
+Montaggio: CODA=1.7 PAUSE="1:.40,2:.42,3:.38,4:.42,5:.45,6:.50,7:.45,8:.36,9:.50,10:.40,11:.50,12:.52". Musica: chi-era-rinascimento-seicento-01.mp3.
+Pezzi riusabili nella scena: foto() e tonda() (immagini d'archivio incollate, con ombra), piuma(), fascio() di luce, tende() e palco() con la platea, la pila di fogli con il contatore, le targhe da cui sbuca la gente (s15). Le scritte stanno fuori dai quadri (scritte()).
+Misura: movimento 7,7, cambi 47%, nessun fermo, -14,6 LUFS.

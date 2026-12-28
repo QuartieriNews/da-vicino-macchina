@@ -1,0 +1,33 @@
+{
+ "nome": "et-spagnoli",
+ "rubrica": "chi-era",
+ "durata": 47.1,
+ "quando": "2026-12-28T17:23",
+ "movimento": 7.67,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 11.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.57,
+ "prima_frase": "Shakespeare lo cita, e nei quartieri Eur e Torrino ha un viale.",
+ "ultima_frase": "E tu, sai chi c'è dietro il nome della tua via?",
+ "segui": [
+  23.7,
+  0.5
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Shakespeare e il viale si capiscono dal primo fotogramma, anche senza audio. Tolti due fatti non confermati: l'anno di nascita (le fonti dicono 1447 o 1448) e Lutero da bambino (una fonte sola)."
+}
