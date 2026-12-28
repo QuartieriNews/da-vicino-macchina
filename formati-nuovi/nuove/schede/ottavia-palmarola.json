@@ -635,5 +635,137 @@
   "punteggio": 8.35,
   "id": "ottavia-palmarola--perche--perche-il-parco-di-santa-maria-della-pieta-sembra-",
   "account": "ottavia-palmarola"
+ },
+ {
+  "titolo": "Quale film comico ha la scena della fontana di notte a Santa Maria di Galeria?",
+  "domanda": "Quale film comico ha la scena della fontana di notte a Santa Maria di Galeria?",
+  "a": "Il ciclone",
+  "b": "Mediterraneo",
+  "c": "Tre uomini e una gamba",
+  "giusta": "c",
+  "gancio": "Nel film quella piazza è sulla strada per la Puglia. In realtà è a Roma, a Santa Maria di Galeria.",
+  "spiegazione": "È «Tre uomini e una gamba», del 1997. In piazza di Santa Maria di Galeria c'erano la fontana dove siedono di notte, l'ospedale e l'officina.",
+  "raddoppio": "Quale film famosissimo del 1962 passa di notte nella stessa piazza?",
+  "raddoppio_risposta": "«Il sorpasso»: ci passano di notte inseguendo un'altra macchina.",
+  "epoca": "1997",
+  "tema": "cinema",
+  "storia": "Nel film tre amici partono da Milano e devono arrivare a Gallipoli, in Puglia. Ma quasi tutte le scene all'aperto sono girate a Roma e nel Lazio. La piazza dove si siedono di notte sulla fontana è quella di Santa Maria di Galeria: nella stessa piazza ci sono, nel film, anche l'ospedale e l'officina. Il cinema ci era già passato nel 1962, con «Il sorpasso». Il borgo è stato scelto per diversi film perché non ha costruzioni moderne.",
+  "legame": "Piazza di Santa Maria di Galeria, nel quartiere Santa Maria di Galeria.",
+  "luogo": "Piazza di Santa Maria di Galeria",
+  "S": 8,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Davinotti, location di Tre uomini e una gamba",
+    "url": "https://www.davinotti.com/location/tre-uomini-e-una-gamba-1997",
+    "conferma": "legame e fatto: la piazza della fontana di notte, dell'ospedale e dell'officina"
+   },
+   {
+    "titolo": "Davinotti, location de Il sorpasso",
+    "url": "https://www.davinotti.com/location/il-sorpasso-1962",
+    "conferma": "raddoppio: la stessa piazza, di notte, inseguendo la Cinquecento"
+   },
+   {
+    "titolo": "Wikipedia, Tre uomini e una gamba",
+    "url": "https://it.wikipedia.org/wiki/Tre_uomini_e_una_gamba",
+    "conferma": "fatto e data: 1997, il viaggio verso Gallipoli, le scene all'aperto intorno a Roma"
+   },
+   {
+    "titolo": "Wikipedia, Santa Maria di Galeria",
+    "url": "https://it.wikipedia.org/wiki/Santa_Maria_di_Galeria",
+    "conferma": "fatto: il borgo scelto dal cinema perché senza costruzioni moderne"
+   }
+  ],
+  "dubbi": "Niente nomi né volti degli attori, che sono viventi: basta il titolo. Non copiare battute del film. L'auto inseguita nel «Sorpasso» è una Cinquecento «spider» per Davinotti, una Seicento per Wikipedia: non dire il modello e non disegnarne uno riconoscibile.",
+  "rubrica": "quizzone",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: piazza, fontana di notte, ospedale e officina tornano. Nel raddoppio l'auto è una Cinquecento per Davinotti e una Seicento per Wikipedia, quindi tolto il modello; le scene all'aperto sono a Roma e nel Lazio, non solo «intorno a Roma»; il borgo è stato scelto «talvolta», non «piace ai registi».",
+  "punteggio": 8.6,
+  "id": "ottavia-palmarola--quizzone--quale-film-comico-ha-la-scena-della-fontana-di-not",
+  "account": "ottavia-palmarola"
+ },
+ {
+  "titolo": "Che cosa è inciso sulla brocca etrusca trovata a Tragliatella?",
+  "domanda": "Che cosa è inciso sulla brocca etrusca trovata a Tragliatella?",
+  "a": "Un labirinto",
+  "b": "Una lupa con due gemelli",
+  "c": "Un cavallo di legno",
+  "giusta": "a",
+  "gancio": "È alta 24 centimetri e l'hanno trovata a Tragliatella. Gli studiosi ne discutono da più di cent'anni.",
+  "spiegazione": "È un labirinto tondo a sette giri, inciso circa 2.600 anni fa. Da lì escono due cavalieri, e il primo si porta dietro una scimmia.",
+  "raddoppio": "Quale parola è scritta dentro il labirinto?",
+  "raddoppio_risposta": "«Truia», scritta da destra a sinistra. Alcuni studiosi la collegano a Troia, altri no.",
+  "epoca": "VII secolo a.C.",
+  "tema": "scavi",
+  "storia": "Tra il 1877 e il 1878 la famiglia Tittoni scava nella sua tenuta di Tragliatella e trova diciannove tombe antiche. In una c'è una piccola brocca etrusca di circa 2.600 anni fa. Sopra, qualcuno ha inciso una storia: soldati in fila, due cavalieri, una scimmia, un labirinto con dentro una parola, «Truia». C'è chi ci vede Teseo e Arianna, chi un gioco a cavallo, chi la vita di un nobile etrusco. Dal 1964 è ai Musei Capitolini.",
+  "legame": "Tragliatella, frazione di Roma e quartiere della zona di Ottavia e Palmarola.",
+  "luogo": "Tragliatella",
+  "S": 9,
+  "L": 8,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Oinochoe della Tragliatella",
+    "url": "https://it.wikipedia.org/wiki/Oinochoe_della_Tragliatella",
+    "conferma": "fatto e date: scavi 1877-1878, 24 centimetri, labirinto a sette giri, scimmia, Musei Capitolini dal 1964"
+   },
+   {
+    "titolo": "Átopon, Il fregio dell'oinochoe di Tragliatella",
+    "url": "https://www.atopon.it/il-fregio-dell-oinochoe-di-tragliatella/",
+    "conferma": "fatto: labirinto a sette corridoi, Truia da destra a sinistra, cavalieri e scimmia"
+   },
+   {
+    "titolo": "Italia Comune, Tragliatella",
+    "url": "https://italiacomune.it/frazione/tragliatella/",
+    "conferma": "legame: Tragliatella è nel comune di Roma, la brocca con la scritta Truia"
+   }
+  ],
+  "dubbi": "Sulla brocca ci sono anche scene erotiche: non disegnarle. Nell'Ottocento la tenuta era nel comune di Bracciano. Il significato di «Truia» è ancora discusso: dirlo come ipotesi. La scimmia è «un animale rassomigliante a una scimmia» per Átopon, una scimmia per Wikipedia. Non disegnare il Minotauro: sul vaso non c'è.",
+  "rubrica": "quizzone",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: labirinto a sette giri, scimmia, 24 centimetri e scritta tornano. Il legame di «Truia» con Troia è discusso (non «molti studiosi»); le fonti parlano di Teseo e Arianna e dicono che la lotta col Minotauro non c'è; le tombe sono diciannove, ma non tutte dette etrusche.",
+  "punteggio": 8.15,
+  "id": "ottavia-palmarola--quizzone--che-cosa-e-inciso-sulla-brocca-etrusca-trovata-a-t",
+  "account": "ottavia-palmarola"
+ },
+ {
+  "titolo": "Che cosa si produce dal 2023 al carcere minorile di Casal del Marmo?",
+  "domanda": "Che cosa si produce dal 2023 al carcere minorile di Casal del Marmo?",
+  "a": "Gelato",
+  "b": "Pasta",
+  "c": "Cioccolato",
+  "giusta": "b",
+  "gancio": "Al carcere minorile di Casal del Marmo è nato un marchio che trovi nei negozi. Si chiama Futuro.",
+  "spiegazione": "È la pasta del Pastificio Futuro, dieci formati, venduta in molti negozi del Lazio. La fanno, con una cooperativa, ragazzi che sono in carcere o ci sono passati.",
+  "raddoppio": "Quale frase è diventata il motto del pastificio?",
+  "raddoppio_risposta": "«Non lasciatevi rubare la speranza». La disse papa Francesco ai ragazzi, qui, il 28 marzo 2013.",
+  "epoca": "2013-2023",
+  "tema": "cibo",
+  "storia": "Il 28 marzo 2013, due settimane dopo l'elezione, papa Francesco celebra la messa del Giovedì Santo con i ragazzi del carcere minorile di Casal del Marmo. Dice loro: «Non lasciatevi rubare la speranza». Dieci anni dopo, appena fuori dalle mura, parte un pastificio. Ci lavorano ragazzi che sono in carcere o ci sono passati. Lo chiamano Futuro, e quella frase è diventata il suo motto. Prima di morire, il papa ha donato al progetto duecentomila euro.",
+  "legame": "Casal del Marmo, luogo della zona di Ottavia e Palmarola.",
+  "luogo": "Casal del Marmo",
+  "S": 7,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Avvenire, Dal carcere alla pasta: i ragazzi di Casal del Marmo e quel sogno chiamato «Futuro»",
+    "url": "https://www.avvenire.it/idee-e-commenti/dal-carcere-alla-pasta-i-ragazzi-di-casal-del-marmo-e-quel-sogno-chiamato-futuro_98270",
+    "conferma": "legame, date e frase: progetto del 2023, 28 marzo 2013, appena fuori dalle mura, vendita nel Lazio"
+   },
+   {
+    "titolo": "Wikipedia in inglese, Pastificio Futuro",
+    "url": "https://en.wikipedia.org/wiki/Pastificio_Futuro",
+    "conferma": "fatto: produzione dal 2023, dieci formati, la frase sui pacchi, i duecentomila euro"
+   }
+  ],
+  "dubbi": "Non disegnare ragazzi riconoscibili né celle: solo pasta, forno, il cancello da fuori. L'ingresso è appena fuori dalle mura per Avvenire, dentro l'istituto per Wikipedia in inglese: seguire Avvenire. L'inizio della produzione nel 2023, i dieci formati e i duecentomila euro li dice solo Wikipedia in inglese; Avvenire dice che nel 2023 è nato il progetto.",
+  "rubrica": "quizzone",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: pasta, 2023, dieci formati, frase e data del papa tornano. Il marchio è della cooperativa, non «dei ragazzi»; ci lavora anche chi dal carcere è già uscito o sconta la pena fuori.",
+  "punteggio": 7.95,
+  "id": "ottavia-palmarola--quizzone--che-cosa-si-produce-dal-2023-al-carcere-minorile-d",
+  "account": "ottavia-palmarola"
  }
 ]
