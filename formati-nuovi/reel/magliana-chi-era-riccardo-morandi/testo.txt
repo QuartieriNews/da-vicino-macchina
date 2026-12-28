@@ -1,0 +1,24 @@
+Alla Magliana c'è un ponte Morandi, e forse ci passi sopra.
+È sull'autostrada per Fiumicino, e tutto comincia con una frana.
+Negli anni 60 la strada è ancora un cantiere, e la frana si porta via alcuni piloni.
+Allora un ingegnere romano ha un'idea: niente piloni, lì in mezzo. La strada si appende.
+Quattro grandi tiranti reggono il viadotto: 145 metri, e pure in curva.
+A Roma, uno così non s'era mai visto.
+Ma chi era Riccardo Morandi?
+Lo stesso ingegnere del ponte di Genova, crollato nel 2018.
+E di un ponte in Venezuela, lungo più di 8 chilometri.
+Ma a Roma lo conosci già, per i cinema.
+Ha lavorato a circa 30 sale, in gran parte a Roma: anche al Maestoso, sull'Appia.
+E tu, al Maestoso, che film hai visto?
+
+FONTI (aperte il 28/12/2026)
+- Ministero della Cultura, Atlante architettura contemporanea (https://atlantearchitetturacontemporanea.cultura.gov.it/en/viadotto-sullansa-del-fiume-tevere/): 1964-1967, frana che trascina alcuni piloni dell'autostrada in costruzione, fondazioni fuori dalla frana, circa 145 m, due coppie di tiranti, unico strallato di Morandi in curva, primo del genere a Roma; coordinate 41.8341, 12.4277 (Municipio XI, Magliana)
+- Anas, 29/4/2005 (https://stradeanas.it/it/print/66848): 1964-1967, 145 m, quattro stralli
+- Sapienza, IRIS (https://iris.uniroma1.it/handle/11573/982259): «circa trenta sale cinematografiche, delle quali la maggior parte proprio a Roma»
+- Cinema Treasures (https://cinematreasures.org/theaters/24933) e Architectuul: il Maestoso, via Appia Nuova, è di Morandi
+- Artribune (https://www.artribune.com/?p=684733): ponte di Maracaibo, 8.678 metri; il Maestoso
+- Wikiwand e substack «Dannati architetti»: nato a Roma il 1/9/1902; viadotto Polcevera di Genova crollato il 14/8/2018
+Tolto perché con una fonte sola: i cinema Giulio Cesare e Quattro Fontane. Non detto: l'intitolazione del viadotto (attentato del 1985), cause e processi di Genova.
+IMMAGINI (magazzino, cartella immagini): chi-era-magliana-viadotto-morandi.jpg, -riccardo-morandi.jpg, -ponte-maracaibo.jpg, -cinema-maestoso.jpg; i ritagli si rifanno con ritaglio.py (sfoca anche le targhe)
+SUONI boato, sassi: effetti/esperimento-<nome>-01.mp3 convertiti in kit/sfx/<nome>-01.wav. Nessun effetto tra 29,2 e 32,9 s (Genova): dopo eventi.mjs vanno tolti da mix.json
+PAUSE 2:0.4,3:0.35,6:0.5,7:0.4,9:0.5,11:0.45 · velocità 1.10
