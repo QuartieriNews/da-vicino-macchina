@@ -1,0 +1,33 @@
+{
+ "nome": "macheda",
+ "rubrica": "vip-del-quartiere",
+ "durata": 46.2,
+ "quando": "2026-12-28T21:23",
+ "movimento": 10.89,
+ "cambi": 68,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 7.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.43,
+ "prima_frase": "Un ragazzo di Ponte di Nona è in panchina col Manchester United. E tifa per gli altri!",
+ "ultima_frase": "E a te, da piccolo, chi ti accompagnava al campo?",
+ "segui": [
+  24.5,
+  0.53
+ ],
+ "parole_capite": 0.88,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Gancio forte (in panchina tifa per gli avversari), il gol in tre colonne e l'abbraccio col padre sono i momenti migliori. Dopo il primo render: targa della via piu' piccola, edicola spostata sotto i sottotitoli, un pallone che passa davanti alla panchina nei primi 3 secondi."
+}
