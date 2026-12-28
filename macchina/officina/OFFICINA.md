@@ -1,5 +1,7 @@
 # Officina «da vicino»: il lavoro che può girare ogni notte
 
+> **Dal 28/12/2026 nomi, zone e voce delle pagine sono in `formati-nuovi/NOMI-E-ZONE.md`** (dati in `formati-nuovi/ricerca/pagine.json`, riportati in `macchina/dati/account.yaml`). Valgono al posto degli elenchi di zone e di zone secondarie scritti qui sotto: una storia fuori dalla zona della pagina non si usa per quella pagina.
+
 ## DAL 22/12 SERA: REVISIONE DELLE RUBRICHE (decisione di Riccardo del 22/12, 20:39) — leggere per primo
 
 Riccardo ha approvato una revisione di tutte le rubriche (documento di progetto `claude/revisione-rubriche-2027.md`). Fino al 31/12 non cambia niente di quello che esce; **dal 1/1 i reel escono nel formato nuovo**, anche quelli già nel pacco, che la regia rifà. Finché qui sotto non compare la sezione «MODELLO 2027 APPROVATO», per l'officina valgono queste regole:

@@ -4,6 +4,8 @@ Stato e codice della macchina dei post «… da vicino» di Quartieri News.
 
 Le regole stanno nel progetto claude.ai «QN - Other», documento `claude/regia-da-vicino.md`.
 
+**Nomi delle pagine, zone e come la voce chiama il posto:** `formati-nuovi/NOMI-E-ZONE.md` (Riccardo, 28/12/2026). Vale per tutta la produzione.
+
 ## Pacco uscite
 
 La release `uscite` contiene i post approvati pronti per Meta Business Suite:

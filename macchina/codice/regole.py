@@ -4,6 +4,9 @@ Regola dei nomi (Riccardo, 21 novembre 2026): per Prati, Trieste e Salario, Cine
 e Cassia, la prima volta che il quartiere viene nominato all'inizio del reel (voce e prima scritta) si dice
 «quartiere …» («quartieri Trieste e Salario»). Dopo basta il nome. Il nome dell'account non cambia.
 
+Dal 28 dicembre 2026: se la storia è in un quartiere preciso della zona si nomina quello e si dice «vicino a» quello
+della pagina, oppure il solo quartiere (regole complete in formati-nuovi/NOMI-E-ZONE.md).
+
 - nome_in_apertura(misure, account): controllo in codice sulla voce trascritta (primi 10 secondi).
   La prima scritta la controlla il revisore del reel (vede il video).
 - esito(voto_contenuto, voto_reel, giro, blocchi): coda | modifica | cestino, con le soglie decise il 20 novembre.
@@ -44,6 +47,8 @@ def nome_in_apertura(misure, account):
     prima = t[:primo[0]].split()[-2:]
     if any(w in ("quartiere", "quartieri") for w in prima):
         return True, "la voce dice «quartiere» davanti al nome"
+    if "vicino" in prima:   # storia in un quartiere preciso: «A Don Bosco, vicino a Cinecittà» (Riccardo, 28/12/2026)
+        return True, "la voce nomina il quartiere preciso e lo dice vicino a quello della pagina"
     frase = testa.strip()[:80]
     return False, (f"la voce dice il nome senza «quartiere» all'inizio («{frase}…»): "
                    f"va detto «{account['apertura']}»")

@@ -88,10 +88,12 @@ if __name__=="__main__":
     if a[0]=="scegli": scegli([d for f in a[1:] for d in ricerca.leggi(f)])
     elif a[0]=="scheda":
         S=json.load(open(a[1],encoding="utf8")); G=[parole(t) for _,t in ricerca.gia(a[2])]; n=0
-        for x in sorted(S,key=lambda x:(bool(x.get("secondaria")),x.get("rank",999))):
+        zona=lambda x: ricerca.altrove(a[2]," · ".join(str(x.get(k) or "") for k in("legame","luogo","via","titolo")))   # le schede sono state scelte con le zone vecchie (NOMI-E-ZONE.md, 28/12)
+        for x in sorted(S,key=lambda x:(bool(zona(x)),bool(x.get("secondaria")),x.get("rank",999))):
             if not str(x.get("verifica","")).startswith("confermato") or x.get("nel_quartiere") is False or x.get("politico_in_carica") or "SENZA FOTO" in str(x.get("dubbi","")): continue
             k=parole((x.get("via") or "")+" "+re.sub(r"\(.*?\)","",x.get("persona") or "") if a[3] in("chi-era","vip-del-quartiere","vip") else (x.get("titolo") or "")+" "+(x.get("libro") or ""))
             if k and any(len(k&g)>=max(1,min(2,len(k))) for g in G): continue
+            if zona(x): print("ATTENZIONE, FORSE FUORI ZONA:",", ".join(f"{z} e' di {p}" for z,p,_ in zona(x)),"(controllare con «ricerca.py dove»)")
             print(json.dumps(x,ensure_ascii=False,indent=1)); n+=1
             if n==3: break
         print(n,"schede libere mostrate")

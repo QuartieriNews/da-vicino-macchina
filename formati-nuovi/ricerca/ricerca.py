@@ -12,8 +12,15 @@ OBBL={"perche":["domanda","risposta","dettaglio","sotto"],"quizzone":["domanda",
 TUTTE=[dict(p,si=True) for p in PAG["pagine"]]+[dict(p,si=False) for p in PAG["pagine_da_creare"]]+[dict(p,si=False,stato="senza pagina") for p in PAG["zone_senza_pagina"]]
 def dove(n):
     """pagine e zone che hanno quel quartiere: prima il nome uguale, poi quelli che lo contengono"""
-    k=slug(n); u=[(z,p) for p in TUTTE for z in p["zone"]+p.get("luoghi",[]) if slug(re.sub(r"\(.*?\)","",z))==k]
-    return u or [(z,p) for p in TUTTE for z in p["zone"]+p.get("luoghi",[])+[p["nome"]] if len(k)>3 and (k in slug(z) or slug(z) in k and len(slug(z))>5)]
+    k=slug(n); u=[(z,p) for p in TUTTE for z in p["zone"]+p.get("luoghi",[])+p.get("alias",[]) if slug(re.sub(r"\(.*?\)","",z))==k]
+    return u or [(z,p) for p in TUTTE for z in p["zone"]+p.get("luoghi",[])+p.get("alias",[])+[p["nome"]] if len(k)>3 and (k in slug(z) or slug(z) in k and len(slug(z))>5)]
+COMUNI=set("Ponte Monti Regola Pigna Colonna Trevi Celio Italia Sapienza Pretorio Verano Belvedere Statuario Fotografia Longoni Miani Ludovisi Prati Castelluccia Decima Pineto Igea".split())   # nomi di quartiere che sono anche parole o cognomi
+def altrove(q,testo):
+    """quartieri di ALTRE pagine nominati in un testo che della pagina q nomina al massimo il nome (un aiuto, non una sentenza)"""
+    c=lambda n: re.search(r"(?<![\w])"+re.escape(n.replace("’","'"))+r"(?![\w])",testo.replace("’","'"))
+    N=lambda p:[re.sub(r" \(.*?\)","",z) for z in p["zone"]+p.get("luoghi",[])+p.get("alias",[])]+[p["nome"]]
+    if any(c(n) for p in TUTTE if p.get("id")==q for n in N(p) if n!=p["nome"]): return []
+    return [(n,p["nome"],p.get("id") if p["si"] else None) for p in TUTTE if p.get("id")!=q for n in N(p) if len(n)>3 and n not in COMUNI and c(n)]
 def slug(s): return re.sub(r"[^a-z0-9]+","-",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode()).strip("-")[:60]
 def leggi(p):
     T=open(p,encoding="utf8").read().strip()
