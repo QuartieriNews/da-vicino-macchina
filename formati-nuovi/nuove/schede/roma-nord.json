@@ -575,5 +575,132 @@
   "punteggio": 8.65,
   "id": "roma-nord--perche--perche-a-prima-porta-una-villa-imperiale-si-chiama",
   "account": "roma-nord"
+ },
+ {
+  "domanda": "Perché la Lazio del 1974 aveva due spogliatoi a Tor di Quinto?",
+  "a": "Uno era sempre allagato",
+  "b": "Due gruppi non si parlavano",
+  "c": "Uno era per i soli titolari",
+  "giusta": "b",
+  "gancio": "A Tor di Quinto, nel 1974, si allenava una squadra con due spogliatoi. E quella squadra vinse lo scudetto.",
+  "spiegazione": "La Lazio era divisa in due clan, che in settimana non si parlavano e in allenamento si davano battaglia. La domenica però tornavano una squadra sola, e il 12 maggio 1974 vinsero il primo scudetto.",
+  "raddoppio": "Quale allenatore riusciva a tenerli insieme?",
+  "raddoppio_risposta": "Tommaso Maestrelli.",
+  "epoca": "1974",
+  "tema": "sport",
+  "storia": "La Lazio si allena a Tor di Quinto. Dentro la squadra ci sono due gruppi: da una parte Chinaglia e Wilson, dall'altra Re Cecconi. In settimana non si parlano, hanno spogliatoi separati e gli allenamenti sono durissimi. L'allenatore Tommaso Maestrelli non cancella la rivalità: la lascia sfogare, così la domenica fanno a gara a chi è più decisivo. Il 12 maggio 1974 la Lazio vince il suo primo scudetto.",
+  "legame": "Campo di allenamento di Tor di Quinto: quartiere Tor di Quinto.",
+  "luogo": "Tor di Quinto",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Avvenire, Romanzo sentimentale. Che storia quella Lazio del '74 (marzo 2024)",
+    "url": "https://www.avvenire.it/agora/sport/romanzo-sentimentale-che-storia-quella-lazio-del-74_74406",
+    "conferma": "legame e fatto: due spogliatoi distinti a Tor di Quinto"
+   },
+   {
+    "titolo": "Il Fatto Quotidiano, Lazio, il primo scudetto compie 50 anni (11/5/2024)",
+    "url": "https://www.ilfattoquotidiano.it/2024/05/11/lazio-il-primo-scudetto-compie-50-anni-le-pistole-in-spogliatoio-i-vizi-di-chinaglia-e-maestrelli-il-partigiano-tra-mito-e-realta/7544633/",
+    "conferma": "legame e fatto: due clan che non si parlavano, allenamenti a Tor di Quinto"
+   },
+   {
+    "titolo": "TuttoMercatoWeb, il figlio di Maestrelli: erano due clan (11/5/2024)",
+    "url": "https://www.tuttomercatoweb.com/serie-a/50-anni-dal-primo-scudetto-lazio-il-figlio-di-maestrelli-erano-due-clan-ci-vediamo-sempre-1966942",
+    "conferma": "fatto: i due gruppi, Maestrelli lascia vivere la rivalità"
+   }
+  ],
+  "dubbi": "Non nominare i giocatori viventi. Non parlare di armi né di come sono morti alcuni giocatori. I due spogliatoi separati li dice chiaramente solo Avvenire; i due clan li dicono tutte e tre. Tenere un tono che diverta anche i romanisti.",
+  "immagini": "",
+  "rubrica": "quizzone",
+  "titolo": "Perché la Lazio del 1974 aveva due spogliatoi a Tor di Quinto?",
+  "verifica": "confermato dopo la correzione: riscontrati i due clan e i «due spogliatoi distinti a Tor di Quinto durante la settimana» (Avvenire), i due clan che «non si parlavano» e se le davano in allenamento a Tor di Quinto (Il Fatto Quotidiano), Chinaglia e Wilson da una parte e Re Cecconi dall'altra, Maestrelli che lascia vivere la rivalità, la gara a chi è più decisivo (TuttoMercatoWeb), il 12 maggio 1974 e il primo scudetto (Avvenire, Il Fatto). Corretto nella storia: «partitelle» diventa «allenamenti», parola delle fonti. I due spogliatoi separati li dice solo Avvenire. Nessun giocatore vivente è nominato.",
+  "punteggio": 8.65,
+  "id": "roma-nord--quizzone--perche-la-lazio-del-1974-aveva-due-spogliatoi-a-to",
+  "account": "roma-nord"
+ },
+ {
+  "domanda": "Chi ha regalato le 60 statue dello Stadio dei Marmi?",
+  "a": "Le province d'Italia",
+  "b": "Gli atleti olimpici",
+  "c": "Le squadre di calcio",
+  "giusta": "a",
+  "gancio": "Al Foro Italico c'è uno sciatore di marmo alto quattro metri. E sul piedistallo c'è scritto chi l'ha regalato.",
+  "spiegazione": "Le statue furono offerte dalle province d'Italia, che allora erano 94. Il nome della provincia che ha fatto il regalo è inciso sul piedistallo.",
+  "raddoppio": "Di quale velocista porta oggi il nome lo stadio?",
+  "raddoppio_risposta": "Pietro Mennea.",
+  "epoca": "1928-1932",
+  "tema": "scultura e sport",
+  "storia": "Lo Stadio dei Marmi è progettato da Enrico Del Debbio e costruito tra il 1928 e il 1932. In cima alle gradinate ci sono 60 atleti di marmo, alti 4 metri, fatti da una ventina di scultori. Li hanno offerti le province italiane, e il nome di chi ha fatto il regalo è inciso sul piedistallo. Ci sono il discobolo e l'arciere, ma anche un timoniere, uno sciatore e uno che tira con la fionda. Oggi lo stadio porta il nome di Pietro Mennea.",
+  "legame": "Stadio dei Marmi: quartiere Foro Italico, controllato sulla mappa (41.9337, 12.4579).",
+  "luogo": "Stadio dei Marmi, Foro Italico",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Stadio dei Marmi al Foro Italico",
+    "url": "https://www.turismoroma.it/it/luoghi/stadio-dei-marmi-al-foro-italico",
+    "conferma": "legame e fatto: 60 statue alte 4 metri, 60 delle 94 province, nome sul piedistallo"
+   },
+   {
+    "titolo": "Italia.it, Stadio dei Marmi",
+    "url": "https://www.italia.it/it/lazio/roma/stadio-dei-marmi",
+    "conferma": "fatto: province, sciatore, timoniere, fromboliere"
+   },
+   {
+    "titolo": "Wikipedia, Stadio dei Marmi",
+    "url": "https://it.wikipedia.org/wiki/Stadio_dei_Marmi",
+    "conferma": "legame, data: 1928-1932, Mennea"
+   }
+  ],
+  "dubbi": "Per Wikipedia sono «quasi tutte» donate dalle province; Turismo Roma e Italia.it dicono 60 su 94. Non dire che era pensato per le Olimpiadi del 1944. Le statue hanno pose nude: nel disegno coprire.",
+  "immagini": "Commons ha molte foto delle statue; vanno ridisegnate.",
+  "rubrica": "quizzone",
+  "titolo": "Chi ha regalato le 60 statue dello Stadio dei Marmi?",
+  "verifica": "confermato dopo la correzione: riscontrati le 60 statue di marmo alte 4 metri, donate da 60 delle allora 94 province, con il nome sul piedistallo (Turismo Roma, Italia.it), lo sciatore, il timoniere, l'arciere, il discobolo e il fromboliere (Italia.it), la ventina di scultori (Turismo Roma), Del Debbio, 1928-1932 e Mennea (tutte e tre). Corretto: Wikipedia dice che le province ne offrirono «quasi tutte», quindi spiegazione e storia usano una frase vera per tutte le fonti, senza «ogni statua». Risposta giusta certa, le altre due false. Cambiato il raddoppio (lo sciatore era già nel gancio): Mennea è confermato da tutte e tre le fonti.",
+  "punteggio": 8.35,
+  "id": "roma-nord--quizzone--chi-ha-regalato-le-60-statue-dello-stadio-dei-marm",
+  "account": "roma-nord"
+ },
+ {
+  "domanda": "Chi fece saltare in aria Ponte Milvio nel 1849?",
+  "a": "L'esercito francese",
+  "b": "Il Papa",
+  "c": "Garibaldi",
+  "giusta": "c",
+  "gancio": "Ponte Milvio sta lì da più di duemila anni. Poi, nel 1849, lo fa saltare in aria un eroe d'Italia.",
+  "spiegazione": "Fu Garibaldi: voleva rallentare l'avanzata delle truppe francesi. L'anno dopo, nel 1850, lo fece riparare papa Pio IX.",
+  "raddoppio": "Con quale soprannome lo chiamano da secoli i romani?",
+  "raddoppio_risposta": "Ponte Mollo (o Molle).",
+  "epoca": "1849",
+  "tema": "storia",
+  "storia": "Intorno al 109 avanti Cristo il censore Marco Emilio Scauro rifà il ponte in muratura. Nel 312 da queste parti si combatte la battaglia di Ponte Milvio, tra Costantino e Massenzio. Nel 1849 avanzano le truppe francesi e Garibaldi fa saltare il ponte per rallentarle. Nel 1850 papa Pio IX lo fa riparare. Del ponte antico restano le tre arcate di mezzo. I romani lo chiamano Ponte Mollo: per alcuni perché è il primo a finire sott'acqua nelle piene, per altri perché ballava una vecchia passerella di legno.",
+  "legame": "Ponte Milvio: quartiere Ponte Milvio, controllato sulla mappa.",
+  "luogo": "Ponte Milvio",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Ponte Milvio e la Torretta Valadier",
+    "url": "https://www.turismoroma.it/it/luoghi/ponte-milvio-e-la-torretta-valadier",
+    "conferma": "legame e fatto: Garibaldi nel 1849 per rallentare i francesi, Pio IX nel 1850, nome Mollo, tre arcate"
+   },
+   {
+    "titolo": "Wikipedia, Ponte Milvio",
+    "url": "https://it.wikipedia.org/wiki/Ponte_Milvio",
+    "conferma": "fatto: 1849, 1850, origine del soprannome"
+   }
+  ],
+  "dubbi": "Sul nome Mollo ci sono due versioni (piene del Tevere per Wikipedia, passerella di legno che oscillava per Turismo Roma): dire «per alcuni… per altri». Non si sa quale parte saltò: non dire «tutto il ponte». La stampa di Stanford è protetta da diritti (INASA): non usarla, si ridisegna.",
+  "immagini": "Usare foto libere di Ponte Milvio su Commons; non la litografia.",
+  "rubrica": "quizzone",
+  "titolo": "Chi fece saltare in aria Ponte Milvio nel 1849?",
+  "verifica": "confermato dopo la correzione: riscontrati Garibaldi che nel 1849 fa saltare il ponte per rallentare i francesi, il restauro di Pio IX nel 1850, le tre arcate centrali antiche, il censore Scauro, il 312, le due spiegazioni del nome Mollo (Turismo Roma, Wikipedia). Corretto: tolto «per abbattere la Repubblica Romana», che non sta in nessuna delle fonti aperte. Scauro: «intorno al 109» e «in muratura», perché Wikipedia scrive 110-109. Tolta la frase sulla stampa del 1849: la pagina di Stanford non è stata riaperta, quindi non è verificata. La battaglia del 312 è sul ponte per Turismo Roma e nelle campagne vicine per Wikipedia: usata una frase vera per tutte e due.",
+  "punteggio": 8.35,
+  "id": "roma-nord--quizzone--chi-fece-saltare-in-aria-ponte-milvio-nel-1849",
+  "account": "roma-nord"
  }
 ]
