@@ -1,0 +1,31 @@
+A Monteverde c'è la piazza di un patriota che partì per la Sicilia prima di Garibaldi.
+È piazza Rosolino Pilo.
+Ma chi era?
+Rosolino Pilo nasce a Palermo nel 1820, figlio di un conte.
+All'anagrafe è Rosolino, ma lui si firmerà sempre Rosalino.
+Da giovane protesta contro i Borboni, e deve lasciare la sua isola.
+Nel marzo del 1860 arrivano le voci di una spedizione di Garibaldi.
+Pilo non aspetta.
+Con Giovanni Corrao si imbarca a Genova su una piccola barca a vela, e sbarca a Messina.
+In Sicilia prepara il terreno.
+E quando Garibaldi marcia su Palermo, attacca le truppe borboniche dall'altro lato.
+Il 21 maggio, a San Martino delle Scale, viene colpito alla testa.
+Sei giorni dopo, Palermo insorge e si libera.
+E tu, passando da piazza Rosolino Pilo, sapevi chi era?
+
+Apertura che coinvolge: «Monteverde: chi partì per la Sicilia prima di Garibaldi?», a schermo dal primo fotogramma; a voce entro 5,4 secondi.
+
+Voce: chi-era-monteverde-rosolino-pilo-p6.mp3 del magazzino (Vindemiatrix), nessuna richiesta nuova. Tolto un pezzo: «e il 10 aprile sbarca a Messina» → «e sbarca a Messina», perche' le fonti danno 9, 10 o 12 aprile (taglio a 38,96-39,985 s della lettura intera).
+
+Fonti lette il 28/12/2026:
+- G. C. Abba, Storia dei Mille https://linux.studenti.polito.it/static_resources/liberliber/biblioteca/a/abba/storia_dei_mille/pdf/storia_p.pdf (parte il 26 marzo «su di un povero legno viareggino» con Giovanni Corrao; quattordici giorni di mare; sbarco «presso Messina»; colli di San Martino; «colpito al capo da una palla di rimbalzo, mentre scriveva un biglietto a Garibaldi»)
+- G. C. Abba, Da Quarto al Volturno, su it.wikisource.org («Morto d'una palla nel capo»)
+- R. De Cesare, La fine di un Regno https://it.wikisource.org/wiki/La_fine_di_un_Regno/Parte_II/Capitolo_IX (sbarcato la sera del 9 aprile a Messina; «affermava sempre imminente l'arrivo di Garibaldi»)
+- Ministero della Difesa https://musei.difesa.it/allegati/General%20Giuseppe%20GARIBALDI%20-%20english%20version/files/basic-html/page177.html (21 maggio, alla Neviera, muore mentre scrive a Garibaldi)
+- Lombardia Beni Culturali https://lombardiabeniculturali.it/stampe/schede-complete/S0230-00129 (28 marzo 1860 con Corrao; volontari; sei giorni prima della fine dell'insurrezione)
+- Balarm https://www.balarm.it/news/era-il-piu-masculazzo-di-palermo-rosolino-pilo-il-capo-ultra-della-tifoseria-da-teatro-123090 (15 luglio 1820, figlio del conte di Capaci; «Rosalino, come piaceva firmarsi»)
+- Wikipedia, «Rosolino Pilo» (it, en): quartogenito; all'anagrafe Rosolino, si firmava Rosalino; esule nel 1849; tartana da Genova; 21 maggio, pallottola alla testa
+Immagini dal magazzino: due ritratti di Pilo, Garibaldi (quiz-ov-p4), abbazia di San Martino, cippo «Precorse i Mille», mappa della piazza. Ritagli: ritagli.py.
+Pause usate: PAUSE="1:0.22,2:0.32,3:0.60,4:0.42,5:0.45,6:0.85,7:0.42,8:0.45,9:0.45,10:0.32,11:0.90,12:0.90,13:2.70" CODA=2.4. Nella pausa lunga c'e' il cippo di Palermo.
+Pezzi riusabili nella scena: italia() con Sicilia, Sardegna e Corsica di carta, pr(lon,lat), rotta() tratteggiata e punto() con il nome; barca() a vela latina con i passeggeri; lanterna(), duomo() con le cupole rosse, falo(), tricolore() senza stemmi, campana(), folla(), soldato con kepi.
+Misura di stile: movimento 12,1, cambi grandi 70%, nessun fermo, -14,6 LUFS.
