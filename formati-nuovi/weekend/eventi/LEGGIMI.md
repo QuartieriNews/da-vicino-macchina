@@ -8,3 +8,9 @@
 - `foto.json` e `foto.py`: la foto del luogo di ogni reel. `foto.py` va rilanciato dopo `scelti.py`, che riscrive le schede senza foto.
 
 Una chat che cambia un evento cambia **solo la sua scheda**, non questi file.
+- `leggi.py`: legge le pagine degli eventi dalla shell (firma del progetto, conto delle chiamate, tetto 90). `python3 leggi.py -g "gennaio|€" -c 2 <pagina>`.
+
+## Fonti provate il 28/12/2026 (weekend 23-24 gennaio)
+- **Danno giorno, ora e indirizzo:** `turismoroma.it/it/eventi/…` (sezione «Orari»), `teatriincomune.roma.it/events/…` (provati Lido e Tor Bella Monaca, con il programma completo), `teatrodiroma.net` (India, Torlonia: anche i prezzi), i siti dei Musei Civici (`arapacis.it`, `museivillatorlonia.it`, `museodellemuraroma.it`: anche i prezzi), `teatroverde.it`, `teatromarconi.it`, `teatroninomanfredi.it`, `teatrodegliaudaci.it`, `teatro7off.it`, `centraleprenesteteatro.it`, `monkroma.it/programma/`, `concertiiuc.it`, `santacecilia.it`, `casadeljazz.com/eventi/`, `teatropalladium.uniroma3.it`, `eventiromanatura.it` (passeggiate gratis con i Guardiaparco, fino a marzo), `dice.fm` (prezzo).
+- **Non si aprono, non insistere:** `teatroghione.it` e `teatrolemaschere.it` (controllo anti-robot), `teatrovascello.it`, `zero.eu`, `iltaccodibacco.it` (403), `oazis.app` (429).
+- **Poveri di eventi in zona:** Garbatella, Aurelio, Cassia. Per loro cercare prima RomaNatura, Musei Civici sull'Appia, Teatro Ciak, Auditorium Conciliazione.
