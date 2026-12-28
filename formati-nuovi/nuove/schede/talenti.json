@@ -601,5 +601,98 @@
   "punteggio": 8.35,
   "id": "talenti--perche--perche-la-chiesa-di-talenti-si-chiama-sant-achille",
   "account": "talenti"
+ },
+ {
+  "titolo": "Che cosa ritiravano per Roma i mezzi della ditta di Talenti?",
+  "domanda": "Che cosa ritiravano per Roma i mezzi della ditta di Talenti?",
+  "a": "La posta",
+  "b": "La spazzatura",
+  "c": "Il latte",
+  "giusta": "b",
+  "gancio": "Prima che nascesse il quartiere, i mezzi della ditta di Talenti giravano già per Roma. Carichi di che cosa?",
+  "spiegazione": "L'impresa Tudini & Talenti aveva dal Comune l'appalto della nettezza urbana, in periferia. Uno dei suoi mezzi si vede in «Ladri di biciclette», il film di De Sica del 1948.",
+  "raddoppio": "In quale film famoso si vede uno di quei mezzi?",
+  "raddoppio_risposta": "In «Ladri di biciclette» di Vittorio De Sica: al padre e al bambino danno una mano proprio i netturbini.",
+  "epoca": "anni Quaranta",
+  "tema": "cinema e mestieri",
+  "storia": "Nel 1924 Giuseppe Tudini e Achille Talenti mettono su un'impresa di costruzioni. Fanno ponti e palazzi pubblici. Ma una parte importante del lavoro è un'altra: l'appalto del Comune per la nettezza urbana. Un loro mezzo finisce dentro «Ladri di biciclette», dove i netturbini aiutano il protagonista a cercare la bici, a piazza Vittorio e a Porta Portese. Negli anni Cinquanta arriva il permesso di costruire sui propri terreni: nasce il quartiere Talenti.",
+  "legame": "Talenti: il quartiere prende il nome dalla famiglia Talenti ed è nato sui suoi terreni.",
+  "luogo": "Talenti",
+  "S": 9,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Impresa Tudini & Talenti",
+    "url": "https://it.wikipedia.org/wiki/Impresa_Tudini_%26_Talenti",
+    "conferma": "legame e fatto: 1924, appalto della nettezza urbana, mezzo in Ladri di biciclette, nascita del quartiere"
+   },
+   {
+    "titolo": "Wikipedia, AMA (Roma)",
+    "url": "https://it.wikipedia.org/wiki/AMA_(Roma)",
+    "conferma": "fatto: appalti della nettezza urbana in periferia a imprese private, tra cui Tudini & Talenti"
+   },
+   {
+    "titolo": "Catalogo «Tricicli OSNU Tudini-Talenti, Forniture Nettezza Urbana», Roma 1956 (inserzione)",
+    "url": "https://www.ebay.it/itm/254134624468",
+    "conferma": "fatto: l'impresa lavorava per la nettezza urbana ancora nel 1956"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il camion nel film sta solo su Wikipedia. Non ridisegnare scene del film né gli attori.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: il gancio diceva «prima che sui palazzi», ma l'impresa costruiva palazzi dal 1924: ora dice «prima che nascesse il quartiere»; le fonti parlano di «mezzi», non di «camion» (corretto anche nel titolo); tolte le «strade», che nelle fonti non ci sono; l'appalto era nelle zone di periferia (Wikipedia, AMA); il permesso di costruire è degli anni Cinquanta, perché le fonti vanno dal 1955 ai primi anni Sessanta. Risposta giusta certa. Il mezzo nel film sta solo su Wikipedia. Inserzione eBay non riaperta.",
+  "punteggio": 8.4,
+  "id": "talenti--quizzone--che-cosa-ritiravano-per-roma-i-mezzi-della-ditta-d",
+  "account": "talenti"
+ },
+ {
+  "titolo": "Quale di questi posti starebbe tutto dentro il Parco Talenti?",
+  "domanda": "Quale di questi posti starebbe tutto dentro il Parco Talenti?",
+  "a": "Villa Borghese",
+  "b": "Villa Pamphilj",
+  "c": "La Città del Vaticano",
+  "giusta": "c",
+  "gancio": "A Talenti c'è un parco più grande di uno Stato.",
+  "spiegazione": "Il Parco Talenti è di circa 53 ettari, la Città del Vaticano di circa 44. Uno Stato intero, con la basilica, i musei e i giardini, starebbe dentro il parco dove porti il cane.",
+  "raddoppio": "E Villa Borghese quanto è grande, più o meno?",
+  "raddoppio_risposta": "Circa 80 ettari: una volta e mezza il Parco Talenti.",
+  "epoca": "oggi",
+  "tema": "natura",
+  "storia": "Il Parco Talenti si estende per circa 53 ettari: è il più grande del quartiere, più del Parco della Cecchina e di quello delle Mimose. Ci sono giochi per i bambini, una pista ciclabile, i sentieri e un percorso di agility per i cani. La Città del Vaticano ha una superficie di circa 0,44 chilometri quadrati, cioè 44 ettari. Villa Borghese è di circa 80 ettari, Villa Doria Pamphilj di circa 180.",
+  "legame": "Talenti, Parco Talenti, da via Ugo Ojetti.",
+  "luogo": "Parco Talenti, via Ugo Ojetti",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Parco Talenti",
+    "url": "https://www.turismoroma.it/it/luoghi/parco-talenti",
+    "conferma": "legame e fatto: circa 53 ettari, il più grande del quartiere, giochi, ciclabile, percorso per i cani"
+   },
+   {
+    "titolo": "Wikipedia, Città del Vaticano",
+    "url": "https://it.wikipedia.org/wiki/Citt%C3%A0_del_Vaticano",
+    "conferma": "fatto: circa 0,44 km²"
+   },
+   {
+    "titolo": "Wikipedia, Villa Borghese",
+    "url": "https://it.wikipedia.org/wiki/Villa_Borghese",
+    "conferma": "fatto: 80 ettari"
+   },
+   {
+    "titolo": "Wikipedia, Villa Doria Pamphilj",
+    "url": "https://it.wikipedia.org/wiki/Villa_Doria_Pamphilj",
+    "conferma": "fatto: circa 180 ettari"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Misure tonde: dire sempre «circa». È un confronto di superficie, non di forma.",
+  "rubrica": "quizzone",
+  "verifica": "confermato",
+  "punteggio": 9.0,
+  "id": "talenti--quizzone--quale-di-questi-posti-starebbe-tutto-dentro-il-par",
+  "account": "talenti"
  }
 ]
