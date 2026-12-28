@@ -619,5 +619,91 @@
   "id": "montesacro--vip--angelo-di-livio-1966",
   "account_prima": "montesacro",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché tutti chiamano manicomio l'edificio abbandonato della Marcigliana?",
+  "domanda": "Perché tutti chiamano manicomio l'edificio abbandonato della Marcigliana?",
+  "gancio": "Il manicomio della Marcigliana non è mai stato un manicomio. Lo è stato solo in un film.",
+  "risposta": "Per colpa di un film, racconta Vistanet. Nel 1977 ci girarono «La banda del gobbo», con Tomas Milian: lì l'edificio fa la parte dell'ospedale psichiatrico Santa Maria della Pietà. In realtà era nato come orfanotrofio per bambine. Roma.com dà un'altra spiegazione: forse lo hanno confuso con un altro posto abbandonato.",
+  "dettaglio": "Sempre nel 1977 ci girarono anche «Come una regina», un episodio de «I nuovi mostri». Alberto Sordi fa la parte di un figlio che lascia la madre in ospizio. E in quegli anni l'edificio era davvero un ospizio per anziani.",
+  "sotto": "Lo stesso edificio in quattro epoche: 1934 con le bambine e le suore; il dopoguerra con i letti degli anziani; il 1977 con la cinepresa e il nome finto dell'ospedale psichiatrico; oggi vuoto, nella riserva della Marcigliana.",
+  "storia": "Negli anni Trenta il senatore Carlo Scotti fa costruire un orfanotrofio femminile nella tenuta della Bufalotta. Lo inaugurano nel 1934: c'è anche il cinegiornale Luce. Ci vivono bambine senza famiglia, con le suore. Dopo la guerra diventa un ospedale per anziani. Nel 1977 arriva il cinema. Nella «Banda del gobbo» il Monnezza, cioè Tomas Milian, viene rinchiuso lì: nel film l'edificio ha il nome del vero ospedale psichiatrico di Monte Mario, il Santa Maria della Pietà. Nello stesso anno, ne «I nuovi mostri», il personaggio di Alberto Sordi ci lascia la madre. Poi l'edificio chiude: per alcuni alla fine degli anni Settanta, per altri negli anni Ottanta. In tanti lo chiamano ancora manicomio, ma secondo Roma.com pazienti psichiatrici lì non ce ne sono mai stati.",
+  "legame": "Marcigliana, a circa 4 chilometri in linea d'aria da Fidene: ex orfanotrofio femminile, via Bartolomea Capitanio, nella riserva della Marcigliana.",
+  "luogo": "Via Bartolomea Capitanio, riserva della Marcigliana",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Roma.com, Il silenzio dell'ex orfanotrofio della Marcigliana (2021)",
+    "url": "https://www.roma.com/roma-abbandonata-il-silenzio-dellex-orfanotrofio-della-marcigliana/",
+    "conferma": "luogo, 1934, orfanotrofio e poi ospedale per anziani, mai pazienti psichiatrici, i due film, voce nata forse da una confusione"
+   },
+   {
+    "titolo": "Vistanet, L'ex Manicomio della Marcigliana (2022)",
+    "url": "https://www.vistanet.it/roma/2022/06/29/lo-sapevate-lex-manicomio-della-marcigliana-e-uno-dei-luoghi-piu-misteriosi-di-roma/",
+    "conferma": "luogo, 1934, era un orfanotrofio, i due film nel 1977, voce nata dal cinema, chiusura a fine anni Settanta"
+   },
+   {
+    "titolo": "Wikipedia, Ex Orfanotrofio femminile di Roma",
+    "url": "https://it.wikipedia.org/wiki/Ex_Orfanotrofio_femminile_di_Roma",
+    "conferma": "luogo, storia, film, cinegiornale Luce 1934, chiusura negli anni Ottanta"
+   },
+   {
+    "titolo": "Wikipedia, La banda del gobbo",
+    "url": "https://it.wikipedia.org/wiki/La_banda_del_gobbo",
+    "conferma": "1977, il Monnezza rinchiuso lì, nome del Santa Maria della Pietà di Monte Mario"
+   },
+   {
+    "titolo": "Wikipedia, I nuovi mostri",
+    "url": "https://it.wikipedia.org/wiki/I_nuovi_mostri",
+    "conferma": "1977, episodio «Come una regina»: il figlio Franchino porta la madre in ospizio"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Edificio abbandonato: mai invitare a entrarci. Origine della voce: due spiegazioni diverse, non darne una come certa. «La banda del gobbo» è del 1977 (uscita il 18 agosto 1977); solo la voce di Wikipedia sull'orfanotrofio scrive 1978. Chiusura: fine anni Settanta per Vistanet, anni Ottanta per Roma.com e Wikipedia. All'inaugurazione del 1934 e nel cinegiornale Luce c'è Mussolini: attenzione alla scelta delle immagini.",
+  "verifica": "confermato dopo la correzione: l'origine della voce non è certa (Vistanet dice il cinema, Roma.com dice probabilmente la confusione con un altro posto abbandonato): ora ci sono tutte e due; il film è del 1977; Sordi recita un personaggio, non porta sua madre; chiusura con date diverse; tolti «da allora per tutti» e il «cartello» finto",
+  "punteggio": 9.0,
+  "id": "fidene-serpentara--perche--perche-tutti-chiamano-manicomio-l-edificio-abbando",
+  "account": "fidene-serpentara"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché il peggior disastro sportivo della storia è successo a Fidene?",
+  "domanda": "Perché il peggior disastro sportivo della storia è successo a Fidene?",
+  "gancio": "Fidene ha un record nel Guinness dei primati. Ma non è bello: il peggior disastro sportivo di sempre.",
+  "risposta": "Perché nell'anno 27 un certo Atilio, per guadagnarci, montò qui vicino un anfiteatro di legno senza fondamenta solide. Arrivò una folla enorme e venne giù tutto.",
+  "dettaglio": "A Roma, sotto l'imperatore Tiberio, gli spettacoli erano pochi: così in tantissimi corsero a Fidene, che è vicina. Dopo il crollo il Senato fece una regola che sembra di oggi: gli anfiteatri si costruiscono solo su un terreno di solidità sicura.",
+  "sotto": "Disegno di fantasia: l'anfiteatro di legno in sezione, con le travi legate male e appoggiate su un terreno non solido; le gradinate piene; il legno che cede da sotto; poi le colline di Fidene di oggi con i palazzi, senza dire che il punto è quello.",
+  "storia": "Anno 27. A Roma, sotto l'imperatore Tiberio, di spettacoli se ne vedono pochi. Un liberto, Atilio, costruisce vicino a Fidene un anfiteatro di legno per i gladiatori. Lo fa per soldi. Non poggia le fondamenta sul terreno solido e non lega bene le travi. Arriva una folla enorme, perché Roma è vicina. Durante lo spettacolo l'anfiteatro crolla. Quanti morti? Gli antichi non sono d'accordo. Svetonio scrive più di ventimila morti. Tacito scrive cinquantamila tra morti e feriti. Un altro testo antico, il Cronografo del 354, dice 4.205 morti, e per alcuni è la cifra più credibile. Le grandi famiglie aprono le case ai feriti e ci sono medici per curarli. Il Senato manda in esilio Atilio e fa due regole: chi ha meno di 400.000 sesterzi non può organizzare giochi di gladiatori, e gli anfiteatri si costruiscono solo su terreno solido.",
+  "legame": "Fidene: l'antica Fidenae stava sulle colline di Fidene e Villa Spada. L'anfiteatro era «presso» la città.",
+  "luogo": "Fidene (l'antica Fidenae); punto esatto non indicato dalle fonti",
+  "S": 10,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Guinness World Records, Worst sporting disaster",
+    "url": "https://www.guinnessworldrecords.de/world-records/64249-worst-sporting-disaster",
+    "conferma": "primato, Fidenae, anno 27, 20.000 morti, Atilio"
+   },
+   {
+    "titolo": "Tacito, Annali IV, 62-63 (LacusCurtius)",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/4E*.html",
+    "conferma": "Atilio, guadagno, fondamenta e travi deboli, folla da Roma, cinquantamila, case aperte, medici, Senato, 400.000 sesterzi, esilio"
+   },
+   {
+    "titolo": "Wikipedia, Fidenae",
+    "url": "https://it.wikipedia.org/wiki/Fidenae",
+    "conferma": "legame con la Fidene di oggi, anfiteatro «presso Fidenae», le tre cifre dei morti"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "I numeri sono degli autori antichi: dire sempre «secondo Svetonio», «secondo Tacito». Le cifre sono molto diverse (4.205, più di 20.000, 50.000 tra morti e feriti). Il primato è del Guinness, che usa la cifra di Svetonio: dire «per il Guinness». Non indicare un punto preciso per l'anfiteatro. La troppa folla come causa è solo una possibilità citata dal Guinness.",
+  "verifica": "confermato dopo la correzione: tolto «si riempì troppo» (non provato come causa); tolto «il posto esatto non si è mai trovato» e la tesi (non aperta, nessun'altra fonte lo dice): Wikipedia scrive solo «presso Fidenae»; aggiunta la terza cifra dei morti, 4.205; tolti la terra molle sopra la roccia e il crollo «su chi sta intorno»",
+  "punteggio": 9.05,
+  "id": "fidene-serpentara--perche--perche-il-peggior-disastro-sportivo-della-storia-e",
+  "account": "fidene-serpentara"
  }
 ]
