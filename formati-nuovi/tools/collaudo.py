@@ -5,8 +5,8 @@ Passa solo se le misure sono a posto e ogni voto e' almeno 4. Per le pagine nuov
 import json,os,re,subprocess,sys,unicodedata,datetime
 L="/home/claude/lab"; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 VOCI=("gancio","chiarezza","disegno","ritmo","fatti","finale")
-SOGLIE={"il-quizzone":dict(dur=(34,60),mov=2.2,cambi=11,segui=(.25,.60)),"una-e-falsa":dict(dur=(34,60),mov=2.2,cambi=11,segui=(.18,.60)),
-        "perche":dict(dur=(34,58),mov=5.5,cambi=33,segui=(.33,.60)),"scritto-qui":dict(dur=(34,58),mov=5,cambi=30,segui=(.33,.60)),"*":dict(dur=(34,58),mov=6,cambi=35,segui=(.33,.60))}
+SOGLIE={"il-quizzone":dict(dur=(34,68),mov=2.2,cambi=11,segui=(.25,.60)),"una-e-falsa":dict(dur=(34,68),mov=2.2,cambi=11,segui=(.18,.60)),
+        "perche":dict(dur=(34,68),mov=5.5,cambi=33,segui=(.33,.60)),"scritto-qui":dict(dur=(34,68),mov=5,cambi=30,segui=(.33,.60)),"*":dict(dur=(34,68),mov=6,cambi=35,segui=(.33,.60))}
 N=lambda s:re.sub(r"[^a-z0-9 ]"," ","".join(c for c in unicodedata.normalize("NFD",s.lower()) if unicodedata.category(c)!="Mn")).split()
 def pillola(f):
     """quando si vede l'invito a seguire: il rosso pieno della pillola in alto al centro"""
@@ -45,7 +45,7 @@ def misura(n,rub,pronta=False):
     if "?" not in r["ultima_frase"]+R[m["voce"][-2]["r"]]["testo"]: E.append("manca la domanda finale")
     # il passo: deve respirare (Riccardo, 29/12, 0:40: «scorre un po' troppo veloce, sembra aver fretta di finire»)
     I=[(R[y["r"]]["testo"],R[y["r"]]["parole"][0][1]+y["t"],R[y["r"]]["parole"][-1][2]+y["t"],len(R[y["r"]]["parole"])) for y in m["voce"]]; r["parole_al_minuto"]=round(sum(i[3] for i in I)/(I[-1][2]-I[0][1])*60); H=[z[1]-q[2] for q,z in zip(I,I[1:])]; r["pausa_media_s"]=round(sum(H)/len(H),2)
-    if r["parole_al_minuto"]>148: E.append(f"va di fretta: {r['parole_al_minuto']} parole al minuto, al massimo 148. Voce con cut.py «calma», pause di nuovo.py, e se non basta meno parole (85-105)")
+    if r["parole_al_minuto"]>148: E.append(f"va di fretta: {r['parole_al_minuto']} parole al minuto, al massimo 148. Voce con cut.py «calma», pause di nuovo.py, mai tagliare il racconto per starci dentro")
     if r["pausa_media_s"]<.5: E.append(f"tra una riga e l'altra passano in media solo {r['pausa_media_s']} s: almeno mezzo secondo")
     k=[h for q,h in zip(I,H) if re.search(r"\bsegui(ci)?\b",q[0].lower()) and "pagina" in q[0].lower()]
     if k and k[0]<1.3: E.append(f"dopo l'invito a seguire la storia riparte dopo {k[0]:.1f} s: serve una pausa di 1,5 s, il tempo di premere")
