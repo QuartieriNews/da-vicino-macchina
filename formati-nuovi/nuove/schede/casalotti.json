@@ -265,5 +265,119 @@
   "id": "aurelio--chi-era--via-di-montespaccato",
   "account_prima": "aurelio",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "titolo": "Perché a Montespaccato c'è un binario di cemento senza treno?",
+  "domanda": "Perché a Montespaccato, accanto alla scuola Bachelet, c'è un binario di cemento senza treno?",
+  "gancio": "A Montespaccato c'è un binario. Ma è di cemento, e sopra non ci passavano i treni: ci passavano i camion.",
+  "risposta": "Perché nel 1937 provarono qui la «strada guidata»: una guida di cemento in mezzo alla pista teneva in riga i camion, come un treno senza ferrovia.",
+  "dettaglio": "Il camion era un Fiat 634 normale e sterzava da solo: sotto aveva delle ruotine di gomma che correvano lungo la guida. Finita la pista, poteva continuare su una strada qualunque.",
+  "sotto": "La pista in sezione: il fondo di cemento largo 2,70 metri, la guida al centro, sotto il camion le ruotine di gomma che la stringono; intorno il prato del conte Fogaccia; oggi, sopra, la scuola e via Nazareth.",
+  "storia": "Oggi si chiama via Nazareth; fino al 1965 questo tratto era via di Acquafredda. Nel 1937 qui c'è la campagna del conte Piero Fogaccia. L'ingegnere Gaetano Ciocca ha un'idea nata al fronte, nella Prima guerra mondiale: fare lunghi treni di camion senza costruire una ferrovia. Il conte gli dà il terreno. Si costruisce una pista di circa 500 metri con curve, salite, scambi e un ponticello. Un camion Fiat 634 si tira dietro una fila di rimorchi, fino a dieci. Vengono a vedere le prove Mussolini e il re. L'idea era di usarla nelle colonie in Africa. Ma i camion bevono troppo carburante, e in quegli anni il carburante va risparmiato: dopo pochi mesi si ferma tutto. Il prato diventa quartiere. Prima e dopo l'Istituto Bachelet, i resti della pista si trovano ancora.",
+  "legame": "Montespaccato: l'Istituto Bachelet, in via Nazareth 150, cade dentro il quartiere ufficiale Montespaccato (controllato sulla mappa con le coordinate). Nel 1937 era la Borgata Fogaccia.",
+  "luogo": "via Nazareth, accanto all'Istituto Bachelet",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Primavalle in Rete, La guidovia di Mussolini all'Acquafredda (22/1/2021)",
+    "url": "https://primavalleinrete.wordpress.com/2021/01/22/la-guidovia-di-mussolini-allacquafredda/",
+    "conferma": "legame: via Nazareth, resti prima e dopo l'Istituto Bachelet; prove davanti a Mussolini e al re; consumo di carburante"
+   },
+   {
+    "titolo": "Rerum Romanarum, Guidovia sperimentale di Via di Acquafredda (11/2018)",
+    "url": "https://www.rerumromanarum.com/2018/11/guidovia-via-di-acquafredda.html",
+    "conferma": "fatto e date: 1937, 500 metri, Fiat 634, rimorchi Viberti, via Nazareth era via di Acquafredda fino al 1965, tracce rimaste"
+   },
+   {
+    "titolo": "Panorama, L'ingegnere italiano che inventò la strada guidata (20/7/2025)",
+    "url": "https://www.panorama.it/tempo-libero/cultura/forse-non-sapevi-che-un-ingegnere-italiano-invento-la-strada-guidata-prima-delle-metropolitane",
+    "conferma": "fatto e data: 15 dicembre 1937, pista larga 2,70 metri, terreno di Fogaccia a Montespaccato"
+   },
+   {
+    "titolo": "Wikipedia, Strada guidata",
+    "url": "https://it.wikipedia.org/wiki/Strada_guidata",
+    "conferma": "fatto: ruotine di gomma, sterzo automatico, fino a dieci rimorchi, scambi e ponticello, abbandono per il carburante, resti ancora visibili"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La lunghezza: 500 metri per Rerum Romanarum e Wikipedia «Strada guidata», un chilometro e mezzo per la voce sulla villa. Il fine: non fare propaganda, Mussolini si nomina solo tra chi venne a vedere. Il resto della via, verso Boccea, cade in altri quartieri. L'anno: quasi tutte le fonti dicono 1937, due dicono 1936. Non dire «benzina»: le fonti dicono «carburante». Fogaccia è conte per quasi tutti, marchese per Panorama. I resti vicino alla scuola sono raccontati nel 2021: controllare con una foto di oggi.",
+  "verifica": "confermato dopo la correzione: le fonti parlano di «carburante», mai di benzina, quindi «benzina» va tolto. Nei dubbi ho aggiunto le differenze tra le fonti. Anno 1937: lo danno Rerum Romanarum, Panorama (15 dicembre 1937) e Wikipedia (voci Montespaccato e Villa Giovanelli Fogaccia); Primavalle in Rete e l'inizio della voce «Strada guidata» dicono 1936. Sta in una fonte sola: «fino a dieci rimorchi» e lo sterzo automatico (Wikipedia, «Strada guidata»), l'anno 1965 del cambio di nome della via (Rerum Romanarum). I resti accanto al Bachelet li dà Primavalle in Rete nel 2021: prima di girare serve una foto di oggi. Non controllati da me, perché non sono nelle fonti: il numero civico 150 e il confine del quartiere (Primavalle in Rete mette il Bachelet all'incrocio con la Boccea; Wikipedia e Panorama mettono la pista a Montespaccato).",
+  "rubrica": "perche",
+  "punteggio": 8.65,
+  "id": "casalotti--perche--perche-a-montespaccato-c-e-un-binario-di-cemento-s",
+  "account": "casalotti"
+ },
+ {
+  "titolo": "Perché a Casal Lumbroso, sotto un cantiere, c'era un elefante?",
+  "domanda": "Perché a Casal Lumbroso, sotto un cantiere, c'era un elefante?",
+  "gancio": "A Casal Lumbroso una ruspa scava per fare dei palazzi. E dalla terra spunta la zanna di un elefante.",
+  "risposta": "Perché lì sotto c'era un elefante di circa 400 mila anni fa, e intorno gli attrezzi di chi l'aveva fatto a pezzi.",
+  "dettaglio": "Quegli uomini non volevano solo la carne: spaccarono le ossa dell'elefante e ne fecero degli attrezzi. Posti così, in tutto il mondo, se ne conoscono meno di venti.",
+  "sotto": "Il cantiere in alto con la ruspa; sotto, strati di cenere dei vulcani; ancora più giù la riva di un piccolo fiume in un bosco caldo, l'elefante disteso e gli uomini con le schegge di selce.",
+  "storia": "È il 2017. In via di Casal Lumbroso si scava per dei palazzi nuovi e l'escavatore scopre un pezzo di zanna. Arrivano gli archeologi: scavano fino al 2019, poi di nuovo dal 2023 con l'università Sapienza. Sotto c'è un elefante antico: gli studiosi lo chiamano Palaeoloxodon antiquus. Aveva tra i 45 e i 49 anni. Di lui restano 341 pezzi. Le ceneri dei vulcani dicono quando: circa 400 mila anni fa. Qui passava un piccolo fiume, dentro un bosco, con un clima caldo e umido. Intorno vivevano rinoceronti, daini e lupi. Accanto alle ossa ci sono centinaia di pietre lavorate. Gli uomini hanno rotto le ossa dell'elefante apposta, e alcune le hanno usate come attrezzi. Lo studio è uscito nell'ottobre 2025.",
+  "legame": "Casal Lumbroso, vicino a Casalotti: lo scavo è lungo via di Casal Lumbroso, che sta tutta nella zona della pagina.",
+  "luogo": "via di Casal Lumbroso",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Mecozzi e altri, From meat to raw material: the Middle Pleistocene elephant butchery site of Casal Lumbroso (PLOS One, 8/10/2025)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12507280",
+    "conferma": "legame, fatto e date: via Casal Lumbroso, zanna scoperta da un escavatore nel 2017, 341 resti di elefante, 45-49 anni, circa 404 mila anni, ossa fratturate e usate"
+   },
+   {
+    "titolo": "Sapienza Università di Roma, Un racconto di 400.000 anni fa: quando a Roma vivevano gli elefanti",
+    "url": "https://www.uniroma1.it/it/notizia/un-racconto-di-400000-anni-faquando-roma-vivevano-gli-elefanti",
+    "conferma": "fatto: scavi 2017-2019 e 2023, piccolo fiume, bosco caldo-umido, altri animali, meno di venti siti nel mondo"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non si sa se l'elefante fu cacciato o trovato già morto: non dire «cacciato». Non dire «mammut». Lo studio dice che forse morì da solo, ma non esclude che siano stati gli uomini a spingerlo lì. Il numero delle pietre lavorate cambia da un punto all'altro dello studio: dire «centinaia» e basta.",
+  "verifica": "confermato dopo la correzione: lo studio dice che l'escavatore ha scoperto una parte della zanna, non che l'ha tirata fuori (gancio). Nella storia ho tolto «enorme» e «con le zanne dritte», che non ho trovato in quello che ho letto delle due fonti; al loro posto c'è il nome della specie. Il resto torna: 2017, scavi fino al 2019 e dal 2023, 45-49 anni, 341 resti, circa 404 mila anni, meno di venti siti, uscita l'8 ottobre 2025. Sta in una fonte sola (lo studio): zanna ed escavatore, età dell'elefante, 341 resti. «Meno di venti siti» e il clima caldo stanno solo nella pagina della Sapienza. «La ruspa si è fermata» è una deduzione, non una frase delle fonti. Non controllato da me: che tutta la via stia nella zona della pagina (lo studio dice solo via Casal Lumbroso, nord-ovest di Roma). Titolo e domanda cambiati dopo la verifica: «si è fermata» non era nelle fonti.",
+  "rubrica": "perche",
+  "punteggio": 8.65,
+  "id": "casalotti--perche--perche-a-casal-lumbroso-sotto-un-cantiere-c-era-un",
+  "account": "casalotti"
+ },
+ {
+  "titolo": "Perché il parco di Casalotti si chiama Cellulosa?",
+  "domanda": "Perché il parco di Casalotti si chiama Cellulosa?",
+  "gancio": "A Casalotti c'è un parco con un nome da fabbrica di carta. E dentro ci cresce pure il gelso da carta.",
+  "risposta": "Perché qui lavorava l'Ente nazionale per la cellulosa e la carta: dal 1953 aveva un centro di ricerca con serre, laboratori e alberi di prova.",
+  "dettaglio": "Tra le querce e i lecci cresce anche il gelso da carta. E nei laboratori del centro si studiavano perfino gli insetti.",
+  "sotto": "Il parco di oggi, con le querce e l'istrice; sotto, come una pagina girata, il parco di prima: file di alberi tutti uguali con il cartellino, serre, laboratori, e in fondo un foglio di carta che esce da un tronco.",
+  "storia": "Nel 1935 nasce l'Ente nazionale per la cellulosa e la carta: deve far crescere la produzione di cellulosa e di carta in Italia. Nel 1953 apre un centro di prova a Casalotti, su circa 90 ettari. Ci sono serre e laboratori: si studiano le malattie delle piante, gli insetti, il legno. Fuori ci sono le piantagioni di prova, con gli alberi da legno. Nel 1994 comincia la chiusura dell'ente, ma il bosco resta lì. Nel 2005 un gruppo di abitanti fa un comitato per difenderlo. L'anno dopo la Regione lo dichiara monumento naturale: 100 ettari. Oggi ci vivono istrici, volpi, civette e upupe. Il nome è rimasto quello della carta.",
+  "legame": "Casalotti, il cuore della pagina: ingressi da via della Cellulosa e da via di Santa Seconda.",
+  "luogo": "Parco della Cellulosa, via della Cellulosa",
+  "S": 8,
+  "L": 10,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Monumento naturale Parco della Cellulosa",
+    "url": "https://turismoroma.it/it/luoghi/monumento-naturale-parco-della-cellulosa",
+    "conferma": "legame e fatto: ex Ente Nazionale Cellulosa e Carta, impianti sperimentali di alberi da legno, ingressi, istrice, volpe, upupa, civetta"
+   },
+   {
+    "titolo": "Wikipedia, Ente nazionale per la cellulosa e la carta",
+    "url": "https://it.wikipedia.org/wiki/Ente_nazionale_per_la_cellulosa_e_la_carta",
+    "conferma": "fatto e date: 1935, centro di Casalotti 1953, circa 90 ettari, laboratori e serre, liquidazione dal 1994"
+   },
+   {
+    "titolo": "Wikipedia, Monumento naturale Parco della Cellulosa",
+    "url": "https://it.wikipedia.org/wiki/Monumento_naturale_Parco_della_Cellulosa",
+    "conferma": "fatto e date: comitato 2005, decreto 11 maggio 2006, 100 ettari, gelso da carta (Broussonetia papyrifera)"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Turismo Roma dice che oggi si può usare solo una parte del parco (14 ettari). Wikipedia dice che a maggio 2024 alcune parti erano chiuse: non invitare a visitarlo tutto. Non dire che la carta si fa con il gelso da carta, né che l'ha piantato il centro: le fonti dicono solo che nel parco c'è.",
+  "verifica": "confermato dopo la correzione: 1) gancio: nessuna fonte dice che con quell'albero si fa la carta; Wikipedia mette solo la Broussonetia papyrifera (il gelso da carta) nell'elenco delle piante, e non dice che l'ha piantata il centro. 2) risposta: il nome viene dall'ente, e il centro studiava le piante in generale, non solo «gli alberi per fare la carta». 3) storia: nel 1994 comincia la liquidazione, l'ente esisteva ancora nel 2008; «farsi la carta da sola» e «quali crescono meglio» non sono nelle fonti. 4) dubbi: la chiusura di alcune parti è segnalata a maggio 2024. Sta solo su Wikipedia: 1935, 1953, 90 ettari, 1994, comitato del 2005, decreto dell'11 maggio 2006, 100 ettari, gelso da carta. Turismo Roma conferma ente, piantagioni di prova, animali, ingressi e i 14 ettari aperti.",
+  "rubrica": "perche",
+  "punteggio": 8.45,
+  "id": "casalotti--perche--perche-il-parco-di-casalotti-si-chiama-cellulosa",
+  "account": "casalotti"
  }
 ]
