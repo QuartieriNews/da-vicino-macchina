@@ -1143,5 +1143,43 @@
   "punteggio": 7.35,
   "id": "balduina--scritto-qui--monte-mario-di-carlo-cassola",
   "account": "balduina"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché alla Pineta Sacchetti c'era il mausoleo di un asino?",
+  "domanda": "Perché alla Pineta Sacchetti, vicino alla Balduina, c'era il mausoleo di un asino?",
+  "gancio": "Alla Pineta Sacchetti si racconta di un asino che andava a fare la spesa da solo. E quando è morto gli hanno dedicato un mausoleo.",
+  "risposta": "Perché si racconta che Grillo, l'asino dei Sacchetti, andasse in città da solo a fare la spesa per la villa: quando morì gli dedicarono un monumento in fondo a un viale di cipressi.",
+  "dettaglio": "Grillo passava dalle botteghe dei fornitori con le ceste sul basto. E se qualcuno provava a metterci le mani, le difendeva a calci.",
+  "sotto": "Dietro il parco di oggi, un passo indietro nel tempo: la villa dei Sacchetti con logge, ninfei e giochi d'acqua, il viale di cipressi e in fondo l'urna antica. Poi la villa sparisce e l'erba copre gli ultimi pezzi.",
+  "storia": "Nel Seicento qui c'è la villa dei Sacchetti, una famiglia nobile che viene da Firenze: la disegna Pietro da Cortona. I Sacchetti hanno un asino, si chiama Grillo. Si racconta che scendesse da solo in città, passasse dalle botteghe dei fornitori e tornasse da solo alla villa con la spesa. Chi provava a toccare le ceste prendeva calci. Quando muore, i padroni gli dedicano un monumento, per gratitudine: un'urna antica in fondo a un viale di cipressi. Nel 1727 Pier Leone Ghezzi lo disegna, e nella didascalia racconta la storia dell'asino. Oggi non ci sono più né il monumento né la villa: della villa restano pochi pezzi in mezzo all'erba. Ma Grillo è tornato: davanti all'ingresso del parco c'è un murale che lo ricorda.",
+  "legame": "Pineto: il Parco del Pineto, chiamato anche Pineta Sacchetti (sulla mappa cade nel quartiere Pineto, della pagina Balduina).",
+  "luogo": "Parco del Pineto, via della Pineta Sacchetti",
+  "S": 10,
+  "L": 9,
+  "E": 10,
+  "fonti": [
+   {
+    "titolo": "Primavalle in rete, Il monumento dell'asino alla Pineta Sacchetti (2021)",
+    "url": "https://primavalleinrete.wordpress.com/2021/02/08/il-monumento-dellasino-alla-pineta-sacchetti/",
+    "conferma": "fatto: Grillo, la spesa, i calci, il disegno di Ghezzi del 1727, il murale; cita Incisa della Rocchetta, Urbe 1949"
+   },
+   {
+    "titolo": "Primavalle in rete, Lo storico asino della Pineta Sacchetti (2018)",
+    "url": "https://primavalleinrete.wordpress.com/2018/01/08/lo-storico-asino-della-pineta-sacchetti/",
+    "conferma": "fatto: urna antica in fondo al viale di cipressi, didascalia di Ghezzi"
+   },
+   {
+    "titolo": "RomaNatura, Villa Sacchetti e Casali Torlonia",
+    "url": "https://old.romanatura.roma.it/wp2/i-parchi/p-r-u-pineto/villa-sacchetti-e-casali-torlonia/",
+    "conferma": "legame: villa nel Parco del Pineto, Pietro da Cortona, Mausoleo dell'Asino Grillo, pochi resti"
+   }
+  ],
+  "immagini": "Il disegno di Pier Leone Ghezzi (1727) è di pubblico dominio per età: si può rifare in un disegno nostro.",
+  "dubbi": "Se l'asino fosse davvero sepolto nell'urna non si sa: la didascalia lascia il dubbio. Dire «gli dedicarono», non «lo seppellirono». Il racconto viene dalle carte dei Sacchetti: «si racconta». Niente data per il monumento e per la villa: le fonti non sono d'accordo. Non confondere il Pigneto dei Sacchetti con il quartiere Pigneto. Il murale è citato in un articolo del 2021: controllare che ci sia ancora.",
+  "verifica": "confermato dopo la correzione: tolte la data della morte dell'asino e quella del monumento, perché le fonti non sono d'accordo (la didascalia di Ghezzi dice solo che lo fecero alla sua morte, per gratitudine, su disegno di Pietro da Cortona). «Si racconta» anche in gancio e risposta. I calci e il giro delle botteghe sono confermati con la frase esatta nei due articoli di Primavalle in rete, che riportano Incisa della Rocchetta (Urbe, 1949).",
+  "punteggio": 9.65,
+  "id": "balduina--perche--perche-alla-pineta-sacchetti-c-era-il-mausoleo-di-",
+  "account": "balduina"
  }
 ]
