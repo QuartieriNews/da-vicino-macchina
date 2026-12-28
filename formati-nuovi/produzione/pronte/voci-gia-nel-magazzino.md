@@ -15,4 +15,6 @@ Già usate da questo elenco il 28/12: `chi-era-pietralata-scipione-rebiba-v3.mp3
 
 **28/12, 7:35: voce riprovata, ancora errore 402.** Controllata anche Centocelle, San Felice da Cantalice (`chi-era-centocelle-felice-da-cantalice-v1.mp3` e `-v2.mp3`): non dicono «quartiere Centocelle» e non hanno la domanda finale, quindi serve una lettura nuova (riga 23 di `storie.csv` corretta). Le storie con «manca solo il video» sono finite: finché la prova della voce dà 402 il turno può chiudere subito.
 
+**28/12, 8:32: voce riprovata con una prova minima, ancora errore 402.** Nessuna storia con la voce pronta: il turno ha chiuso senza reel. I giorni già nel pacco bastano fino all'8/1; il primo vuoto è il 9/1 (Garbatella, Trieste-Salario, Aurelio).
+
 Senza domanda finale, da non usare così come sono: Aurelio (Portanova, Peluso, Bernabè, Calafiori, Cosulich), Cassia (Velitti, Colica, Rendina), Centocelle (Maraini, Barreca, Calderara, Fresi, Secchiaroli), Marconi (Giusti, Salimei), Torre Angela (Lodoli), Trieste-Salario (Crocetta, Buy).
