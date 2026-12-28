@@ -1,12 +1,19 @@
 """ricerca.py : attrezzi della ricerca dei soggetti (METODO.md). Niente rete a parte due file pubblici del pacco.
   gia <account>                                    tutto quello che la pagina ha gia' raccontato o ha in lista
   prossimo <giri.json> <rubrica>                   il prossimo quartiere (giri.json = i documenti della collezione «giri2»)
+  dove "<quartiere>"                               di quale pagina e' un quartiere e come lo dice la voce (regole in ../NOMI-E-ZONE.md)
+  tabella                                          riscrive ../NOMI-E-ZONE.md con i dati di pagine.json
   unisci <account> <rubrica> <vecchio.json|-> <nuove.jsonl> <verifiche.jsonl|-> <uscita.json>"""
 import csv,glob,json,os,re,sys,unicodedata,urllib.request
 Q=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(Q); R=os.path.dirname(F)
 PAG=json.load(open(f"{Q}/pagine.json",encoding="utf8")); ID=[p["id"] for p in PAG["pagine"]]
 CAMPO={"perche":"perche","quizzone":"quizzone","scritto-qui":"scritto","chi-era":"chi_era","vip":"vip"}
 OBBL={"perche":["domanda","risposta","dettaglio","sotto"],"quizzone":["domanda","a","b","c","giusta","spiegazione","raddoppio","raddoppio_risposta"],"scritto-qui":["libro","autore","anno","scena","luogo","cosa_strana","pagina"],"chi-era":["via","persona"],"vip":["persona","luogo"]}
+TUTTE=[dict(p,si=True) for p in PAG["pagine"]]+[dict(p,si=False) for p in PAG["pagine_da_creare"]]+[dict(p,si=False,stato="senza pagina") for p in PAG["zone_senza_pagina"]]
+def dove(n):
+    """pagine e zone che hanno quel quartiere: prima il nome uguale, poi quelli che lo contengono"""
+    k=slug(n); u=[(z,p) for p in TUTTE for z in p["zone"] if slug(re.sub(r"\(.*?\)","",z))==k]
+    return u or [(z,p) for p in TUTTE for z in p["zone"]+[p["nome"]] if len(k)>3 and (k in slug(z) or slug(z) in k and len(slug(z))>5)]
 def slug(s): return re.sub(r"[^a-z0-9]+","-",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode()).strip("-")[:60]
 def leggi(p):
     T=open(p,encoding="utf8").read().strip()
@@ -42,6 +49,12 @@ if __name__=="__main__":
     a=sys.argv[1:]
     if a[0]=="gia":
         for r,t in gia(a[1]): print(f"{r} · {t}")
+    elif a[0]=="dove":
+        D=dove(a[1])
+        for z,p in D: print(f"{z}: {p['nome']} (Municipio {p['municipio']}) · "+(f"SI PRODUCE per «{p['id']}» · inizio «{p['a_voce']}» oppure il quartiere preciso, «{p['vicino']}» · dopo «{p['dopo']}»" if p["si"] else "zona senza pagina: la storia non si produce" if p["stato"]=="senza pagina" else "pagina da creare: la storia non si produce ancora"))
+        if not D: print("non e' nell'elenco: guardare sulla mappa in quale quartiere cade e riprovare con quel nome")
+    elif a[0]=="tabella":
+        import tabella_nomi; tabella_nomi.scrivi(PAG)
     elif a[0]=="prossimo": print(*prossimo(leggi(a[1]),a[2]))
     elif a[0]=="unisci":
         q,rub,vec,nuo,ver,out=a[1:7]; assert q in ID and rub in OBBL
