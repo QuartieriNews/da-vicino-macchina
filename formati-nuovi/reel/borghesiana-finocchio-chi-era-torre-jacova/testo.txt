@@ -1,0 +1,28 @@
+A Finocchio c'è un grattacielo del Medioevo, con il nome di una donna.
+Iàcova. Ma chi era?
+Forse Giacoma Conti, moglie di un Colonna.
+Per qualcuno la torre la volle lei: sei piani, in mezzo alla campagna.
+Per altri la fece il marito, e le diede il suo nome.
+Poi, nel 1402, il papa la toglie a un ribelle e la dà agli Annibaldi.
+E nel 1446, sotto la torre, si combatte: Annibaldi contro Colonna.
+Ci vuole un processo, per ridarla ai Colonna.
+E in zona, ancora oggi, c'è via del Colle della Lite.
+Dei sei piani, ne restano tre.
+Uno studioso, nel 1965, scrisse: più ti avvicini, più sembra allontanarsi.
+Tu ci sei mai arrivato sotto?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «un grattacielo del Medioevo, a Finocchio?» (e a schermo la torre che spunta un piano alla volta)
+
+FONTI (aperte il 28/12/2026)
+- Sotterranei di Roma, «Torre Iacova» (https://www.sotterraneidiroma.it/sites/torre-iacova): eretta da Giacoma Conti, moglie di Nicolò Colonna, tra XIII e XIV secolo; selcetti e fasce di mattoni; la proprietaria volle sei piani, oggi circa tre
+- Guida archeologica del Municipio VI, Roma Capitale, p. 43 (https://www.comune.roma.it/web-resources/cms/documents/Guida_Archeologica_Mun_06.pdf): costruita da Nicolò Colonna e intitolata alla moglie; 1402 il papa la toglie ai Palosci ribelli e la dà a Teobaldo Annibaldi; 1446 battaglia sotto la torre; processo e restituzione ai Colonna; «Colle della lite» viene da queste contese
+- Giuseppe Tomassetti, La Campagna Romana, vol. III (dalla scheda della ricerca): «Turris Iacobi», 1402 Bonifacio IX, 1446 gli Annibaldi occupano i casali, 1450 sentenza a favore dei Colonna; Giacoma e' un'ipotesi: per questo «forse», e in didascalia c'e' la torre di Giacomo
+- FATTO IN PIU': Jean Coste, taccuino del 1 maggio 1965: la torre «sembra allontanarsi man mano che ci avviciniamo»; tre piani, vuota, senza tetto (Societa' romana di storia patria, https://www.srsp.it/index.php/cr-jc-ca-2/)
+- Via del Colle della Lite esiste a Roma, zona Finocchio-Colle Mattia (tuttocitta.it, idealista.it)
+- NON USATO: l'altezza (la guida dice circa 20 metri, Sotterranei sei piani previsti)
+ZONA: Torre Jacova (ricerca.py dove), pagina Borghesiana Finocchio
+IMMAGINI (magazzino, cartella immagini): chi-era-borghesiana-finocchio-*.jpg, Codex Manesse e Bonifacio IX, pubblico dominio; i ritagli si rifanno con ritaglio.py
+SUONI: galoppo, boato, sbam, sassi, belato, corno dal magazzino, convertiti in kit/sfx/<nome>-01.wav
+Pronuncia: nel testo della voce «Iàcova», nei sottotitoli «Jacova» (opzione scrivi)
+Pezzi riusabili: torre a piani (piano, merli, piano rotto) che cresce, crolla e si sposta; cavalieri con la lancia; papa nel tondo con le braccia lunghe; giudice con il martello; taccuino che si scrive; torre che si allontana tra le vigne
+Voce Vindemiatrix, una lettura, velocita' 1.05 · PAUSE 1:.35,2:.4,3:.35,4:.3,5:.45,6:.35,7:.3,8:.5,9:.45,10:.4,11:.5 · CODA 1.7 · musica chi-era-medioevo-canossa-01.mp3 · montaggio crea_carta
