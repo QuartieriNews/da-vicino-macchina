@@ -551,5 +551,44 @@
   "verifica": "confermato dopo la correzione: Marrocco a Testaccio (tesi p. 14, SiViaggia, Wikipedia), via Bodoni nel 1946, Nino e Bella ad agosto, Bella «quasi una seconda madre» (tesi pp. 15-16) riscontrati; via Bodoni è solo nella tesi. Corretto: 1) errore di trama: ad agosto Bella NON resta, riparte con Nino; resta per sempre con Useppe solo più avanti, e le passeggiate sono del 1947; 2) Affaritaliani non riaperta per il tetto di pagine: tolti 1912 e via Anicia, che stavano solo lì; infanzia a Testaccio (fino ai 10 anni) è su SiViaggia, 1974 ed edizione a basso costo su Wikipedia, voce La Storia; 3) «famosissimo» e «il personaggio più materno» sono giudizi, tolti; 4) «gira da solo» era in contrasto con il cane; 5) Santina non abita dai Marrocco, frequenta la casa, e dice lei di saper leggere le carte; 6) «casa tutta sua»: è un appartamento in affitto; 7) la famiglia Marrocco è a p. 14 della tesi, e «1944» non è nelle parti lette.",
   "id": "trastevere-testaccio--scritto-qui--la-storia-di-elsa-morante",
   "account": "trastevere-testaccio"
+ },
+ {
+  "domanda": "Chi erano gli «scortichini» di Testaccio?",
+  "a": "I barcaioli del Tevere",
+  "b": "Gli operai del Mattatoio",
+  "c": "I ladri di cocci",
+  "giusta": "b",
+  "gancio": "A Testaccio c'era un mestiere con un nome che fa paura: lo scortichino.",
+  "spiegazione": "Erano gli operai del Mattatoio di Testaccio, aperto alla fine dell'Ottocento. Nel 1975 il mattatoio si era ormai spostato in periferia.",
+  "raddoppio": "Con che cosa li pagavano, in parte?",
+  "raddoppio_risposta": "Con gli scarti della carne, il «quinto quarto»: parti come la coda, la trippa e le interiora.",
+  "epoca": "fine Ottocento-1975",
+  "tema": "lavoro e cibo",
+  "storia": "Il Mattatoio di Testaccio apre alla fine dell'Ottocento; nel 1975 si è ormai spostato in periferia. Ci lavorano gli scortichini, pagati in parte con gli scarti: coda, trippa, interiora. È il «quinto quarto», quello che resta a chi non può permettersi i tagli migliori. Nelle case e nelle osterie vicine quegli scarti diventano piatti. La regina del quinto quarto è la coda alla vaccinara: il nome verrebbe dai vaccinari del rione Regola.",
+  "legame": "Testaccio, il Mattatoio.",
+  "luogo": "Mattatoio di Testaccio",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Coda alla vaccinara",
+    "url": "https://turismoroma.it/it/pagina/coda-alla-vaccinara",
+    "conferma": "fatto: scortichini = operai del Mattatoio, pagati in parte con gli scarti; apertura nel 1890; coda alla vaccinara regina del quinto quarto, nome forse dai vaccinari del rione Regola"
+   },
+   {
+    "titolo": "Great Italian Chefs, Quinto quarto: inside Rome's offal obsession (7 agosto 2018)",
+    "url": "https://www.greatitalianchefs.com/features/quinto-quarto-inside-rome-offal-obsession-testaccio",
+    "conferma": "fatto: quinto quarto come parte della paga degli operai; nel 1975 il mattatoio si è spostato in periferia"
+   }
+  ],
+  "dubbi": "L'anno di apertura cambia: 1890 per Turismo Roma, Great Italian Chefs parla del 1888 per i lavori: dire «alla fine dell'Ottocento». La parola «scortichini» è solo su Turismo Roma; che gli operai fossero pagati in parte con il quinto quarto è in tutte e due le fonti. La storia contiene la risposta del raddoppio: non mostrarla prima. Niente disegni di animali uccisi.",
+  "rubrica": "quizzone",
+  "titolo": "Chi erano gli «scortichini» di Testaccio?",
+  "punteggio": 8.7,
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: spiegazione, raddoppio, storia e dubbi non si contraddicono, e la spiegazione non brucia più la risposta del raddoppio. Paga in parte con gli scarti: Turismo Roma e Great Italian Chefs. Tre ritocchi: 1) nel raddoppio coda, trippa e interiora sono esempi di «quinto quarto», non l'elenco esatto della paga; 2) nella «conferma» delle fonti c'era ancora «chiusura nel 1975», ma la fonte dice che nel 1975 il mattatoio si era spostato in periferia, e «magnacode», che la scheda non usa più; 3) nei dubbi aggiunto che la storia contiene la risposta del raddoppio.",
+  "id": "trastevere-testaccio--quizzone--chi-erano-gli-scortichini-di-testaccio",
+  "account": "trastevere-testaccio"
  }
 ]
