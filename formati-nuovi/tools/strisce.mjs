@@ -1,0 +1,5 @@
+// strisce.mjs <cartella> <durata> : larghezza e margine di ogni striscia dei titoli, senza render (10 secondi). «STRETTA» = meno di 60 px da un lato: si accorcia la frase o si rimpicciolisce.
+import {createRequire} from 'module';const require=createRequire('/home/claude/lab/tools/');const p=require('puppeteer-core');import path from 'path';
+const [d,dur]=process.argv.slice(2);const b=await p.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--allow-file-access-from-files'],headless:'new'});const pg=await b.newPage();await pg.setViewport({width:1080,height:1920});await pg.goto('file://'+path.resolve(d)+'/index.html');await new Promise(r=>setTimeout(r,900));
+const R=await pg.evaluate(dur=>{const M={},o=CARTA.strip;CARTA.strip=function(s,x,y,z,k){const w=o(s,x,y,z,k);if(w&&(!M[s]||w>M[s][0]))M[s]=[Math.round(w),Math.round(Math.min(x-w/2,1080-x-w/2)),z];return w};for(let t=0;t<dur;t+=.1)PAINT(t);return M},+dur);await b.close();
+for(const [s,v] of Object.entries(R))console.log(v[1]<60?'STRETTA':'ok',v.join(' '),s);

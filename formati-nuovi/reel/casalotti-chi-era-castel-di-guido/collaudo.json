@@ -1,0 +1,33 @@
+{
+ "nome": "casalotti",
+ "rubrica": "chi-era",
+ "durata": 49.2,
+ "quando": "2026-12-28T17:26",
+ "movimento": 7.5,
+ "cambi": 46,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.1,
+ "inizio_movimento": 4.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.47,
+ "prima_frase": "A Castel di Guido, un imperatore romano morì dopo una mangiata di formaggio.",
+ "ultima_frase": "E tu, a quale formaggio non sai dire di no?",
+ "segui": [
+  21.6,
+  0.44
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Il busto vero che mastica ferma subito. Il fatto del formaggio ha una fonte antica sola: nel reel e' detto «cosi' racconta la sua antica biografia». La scena della guardia e' la piu' calma, ma e' voluta. Rifatto due volte: piu' movimento, poi strisce entro 60 px dai lati."
+}
