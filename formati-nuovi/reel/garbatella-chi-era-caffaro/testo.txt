@@ -1,0 +1,26 @@
+Alla Garbatella c'è la via di un uomo che cominciò a scrivere la storia della sua città a vent'anni, e la consegnò a settanta.
+È via Caffaro.
+Ma chi era?
+Caffaro nasce verso il 1080, vicino a Genova.
+Il primo agosto del 1100, appena ventenne, si imbarca con i Genovesi per la Terrasanta, dove i crociati hanno appena conquistato Gerusalemme.
+E comincia ad annotare tutto: i fatti a cui assiste, e i nomi dei consoli della sua città.
+Lo fa di sua iniziativa, per mezzo secolo.
+Nel 1152, a più di settant'anni, porta il manoscritto ai consoli.
+Loro lo fanno ricopiare da un notaio, e lo conservano nell'archivio del Comune.
+Così i suoi Annali diventano la cronaca ufficiale di Genova:
+uno dei primi libri di storia scritti da un laico.
+E tu, se scrivessi gli annali della Garbatella, che cosa ci metteresti per primo?
+
+Apertura che coinvolge: «Garbatella: chi cominciò un libro a 20 anni e lo consegnò a 70?», a schermo dal primo fotogramma; a voce «a vent'anni» a 5,7 secondi.
+
+Voce: chi-era-garbatella-caffaro-p6.mp3 del magazzino, intera, nessuna richiesta nuova. La nota della lista («la voce dice 1552») era sbagliata: riascoltata al rallentatore e con due modelli, la voce dice 1152 (era la prima trascrizione a sbagliare).
+
+Fonti lette il 28/12/2026:
+- University of Leeds, introduzione a «The Genoese annals of Ottobuono Scriba» https://ahc.leeds.ac.uk/download/downloads/id/973/the-genoese-annals-of-ottobuono-scriba-1191-1194.pdf (annali cominciati nel 1100, «then a young man of twenty»; presentati ai consoli, che ne fecero fare una copia per l'archivio della citta'; smette nel 1163)
+- White Rose Research Online, introduzione a Caffaro, Almeria https://eprints.whiterose.ac.uk/216937/1/Caffaro-Almeria.pdf (1080-1164 circa; annali dal 1099 al 1163; presentati nel 1152; base della storia ufficiale della citta'; in bibliografia R. Face, «Secular history in twelfth-century Italy: Caffaro of Genoa»)
+- Wikipedia in inglese https://en.wikipedia.org/wiki/Caffaro_di_Rustico_da_Caschifellone (nato a Caschifellone nel 1080 o 1081; Terrasanta dall'agosto 1100; prima cronaca del genere a Genova)
+- Wikipedia in italiano, letta il 17/11 per la puntata 6 (1° agosto 1100, di sua iniziativa, notaio, uno dei primi annalisti laici): oggi l'API rispondeva 429
+Immagini dal magazzino: busto (CC0), miniatura di Froissart (navi della crociata di Mahdia, 1390: solo come immagine d'epoca), stampa del porto di Genova, mappa della via. Ritagli: ritagli.py.
+Pause usate: PAUSE="1:0.22,2:0.32,3:0.58,4:0.62,5:0.42,6:0.50,7:0.90,8:0.42,9:0.45,10:0.30,11:0.75" CODA=2.5, velocita' 1.07.
+Pezzi riusabili nella scena: librone() con le pagine che girano, tomo() chiuso, croce() (bandiera di Genova), barca() a vela quadra, ME e ROT (Mediterraneo di carta con la rotta), torre(), sole() e luna che corrono, archivio con i rotoli, monaci con la tonsura, berretta e barba bianca di Caffaro (B.eta: quattro eta').
+Misura di stile: movimento 10,7, cambi grandi 62%, nessun fermo, -14,6 LUFS.
