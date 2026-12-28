@@ -1,0 +1,24 @@
+Lo fanno vescovo e lui scappa: nei quartieri Eur e Torrino c'è la sua via.
+È Andrea Corsini, nato a Firenze in una famiglia nobile.
+Da giovane è un ragazzaccio, uno che fa una vita sregolata.
+Poi cambia strada, e si fa frate carmelitano.
+Nel 1349 lo scelgono come vescovo di Fiesole.
+E lui? Fugge, e si nasconde.
+Secondo la tradizione, a scovarlo è un bambino.
+Alla fine accetta. E ha un talento: sa mettere pace.
+Tanto che il papa lo manda a Bologna, una città divisa dalle lotte, a fare da paciere.
+Muore il giorno dell'Epifania, e nel 1629 il papa lo fa santo.
+Un ragazzaccio, un fuggiasco, un paciere: oggi, al Torrino, è via Sant'Andrea Corsini.
+E tu, chi manderesti a mettere pace nel tuo condominio?
+
+RIFACIMENTO del reel del 26/12 (richiesta di Riccardo, 28/12). Apertura: «Lo fanno VESCOVO e lui scappa!» dal primo fotogramma.
+Voce NUOVA (Umbriel, una lettura, 1.602 token): il testo gia' registrato (formati-nuovi-letta-et-corsini.mp3) aveva due fatti non confermati da una seconda fonte, la Madonna che lo convince ad accettare e il malore durante la messa di Natale (Aleteia e Wikipedia in inglese raccontano invece, come leggenda, un'apparizione alla messa di Natale). Tolti; al loro posto la fuga e il bambino, che sono nelle fonti.
+Fonti aperte il 28/12/2026:
+- Catholic Encyclopedia https://www.newadvent.org/cathen/01472d.htm («wild and dissolute in youth»; «he fled, but was discovered by a child»; paciere; Bologna; santo nel 1629 con Urbano VIII)
+- Stato della Citta' del Vaticano https://vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/1322-9-january-saint-andrew-corsini-bishop.html (nato il 30/11/1301; «feeling unworthy, he hid»; vescovo nell'ottobre 1349; Bologna; morto la sera dell'Epifania del 1374)
+- Wikipedia in inglese https://en.wikipedia.org/wiki/Andrew_Corsini (nascita 1302; il bambino come leggenda; canonizzato il 22/4/1629)
+- Aleteia https://aleteia.org/daily-prayer/thursday-january-9 (giovinezza sregolata; si nasconde; Urbano V lo manda a Bologna; morto il 6 gennaio)
+Le fonti non sono d'accordo sull'anno di nascita (1301 o 1302) e di morte (1373 o 1374): nella voce non ci sono.
+Immagini dal magazzino (catalogo-chi-era.csv): Guido Reni (pubblico dominio), Fiesole (pubblico dominio), Due Torri (Vanni Lazzari, CC BY-SA 4.0), mappa (OpenStreetMap). Ritagli: ritagli.py <cartella delle immagini>.
+Montaggio: CODA=1.6, musica chi-era-medioevo-canossa-01.mp3. Scena in lab: nuovi/et-corsini.js, voce et-corsini2.
+Pezzi riusabili nella scena: corre() (figura in tunica che corre), mitra(), cespuglio(), bosco(), colomba(), aureola(), carta() (tre carte da gioco), papa e fazioni (PEZZI), condominio che litiga (s18).

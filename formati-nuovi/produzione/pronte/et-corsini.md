@@ -1,5 +1,7 @@
 # Via Sant'Andrea Corsini: il ragazzaccio diventato santo
 
+> **FATTO il 28/12, 15:35, con testo e voce nuovi** (`reel/torrino-chi-era-andrea-corsini-2`). Il testo qui sotto e la voce `formati-nuovi-letta-et-corsini.mp3` **non si usano**: la Madonna che lo convince e il malore alla messa di Natale non hanno una seconda fonte.
+
 - Pagina: torrino (Eur Torrino da vicino) · rubrica: chi-era · variante: `nuovo-teatrino` · id: `chi-era-torrino-2` · riga 123 di `storie.csv`
 - **RIFACIMENTO** (Riccardo, 28/12, 12:01): il reel del 26/12 non regge le regole di oggi (inizio debole a voce, poco movimento, domanda o invito a seguire fuori posto). Testo nuovo con gli stessi fatti, qui sotto. **Voce già registrata** (Vindemiatrix, una lettura intera, tagliata, riascoltata il 28/12): magazzino `voci/formati-nuovi-letta-et-corsini.mp3`. In lab: `git -C /home/claude/da-vicino-materiali show origin/main:voci/formati-nuovi-letta-et-corsini.mp3 > /tmp/et-corsini.mp3 && python3 tools/voci_unite.py dividi /tmp/et-corsini.mp3 et-corsini`, poi `nuovo.py` come al solito (nome `et-corsini`). Nessuna richiesta nuova a Gemini. La voce vecchia non si usa.
 - Musica: `chi-era-medioevo-canossa-01.mp3`.
