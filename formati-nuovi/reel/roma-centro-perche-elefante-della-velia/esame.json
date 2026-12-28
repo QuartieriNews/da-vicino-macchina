@@ -1,0 +1,33 @@
+{
+ "nome": "velia",
+ "rubrica": "perche",
+ "durata": 46.0,
+ "quando": "2026-12-28T21:41",
+ "movimento": 8.78,
+ "cambi": 54,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 7.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.51,
+ "prima_frase": "Perché sotto via dei Fori Imperiali, nel centro di Roma, c'era un elefante?",
+ "ultima_frase": "Tu li avevi mai notati?",
+ "segui": [
+  21.1,
+  0.46
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Dal primo fotogramma l'elefante solleva la strada con le auto sopra. Viaggio unico: collina, mappa, taglio, casa romana, sabbie, pittrice, deposito, strada di oggi. Dopo la prima misura (movimento 5,2, cambi 28%) telecamera rifatta: 8,8 e 54%."
+}
