@@ -1,0 +1,27 @@
+Alla Garbatella c'è la via dell'uomo che, facendo il giro del mondo, perse un giorno.
+È via Francesco Antonio Pigafetta, verso l'Ostiense.
+Ma chi era?
+Nasce a Vicenza, intorno al 1492.
+Nel 1519 si imbarca come passeggero nella spedizione di Ferdinando Magellano.
+E annota tutto, giorno per giorno.
+Nelle Filippine Magellano viene ucciso in battaglia.
+Nel 1522 rientra in Spagna una sola nave, la Victoria, con 18 superstiti.
+È il primo giro del mondo, e Pigafetta è tra loro.
+Al ritorno scoprono che il calendario di bordo è indietro di un giorno.
+Anche se il suo diario non ha errori.
+Girando la Terra verso occidente, un giorno è sparito.
+E tu, in quale via della Garbatella abiti, o vorresti abitare?
+
+Apertura che coinvolge: «Garbatella: chi era l'uomo che fece il giro del mondo e perse un giorno?», a schermo dal primo fotogramma; a voce entro 5,7 secondi.
+
+Voce: chi-era-garbatella-antonio-pigafetta-v3.mp3 del magazzino, intera, nessuna richiesta nuova. Il dubbio della lista (il nome sulla targa) e' sciolto: la via si chiama davvero «Via Francesco Antonio Pigafetta», 00154 (OpenStreetMap; UST Roma-Cagliari di RFI, al numero 3), anche se lui si chiamava solo Antonio.
+
+Fonti lette il 28/12/2026:
+- Pigafetta, Relazione https://it.wikisource.org/wiki/Relazione_del_primo_viaggio_intorno_al_mondo (a bordo mercoledi' 9 luglio, a terra giovedi'; aveva scritto ogni giorno senza interruzione, «non era errore»; «il viaggio fatto sempre per occidente»; 6 settembre 1522, diciotto uomini)
+- Comune di Vicenza https://www.comune.vicenza.it/fotonot/319235-cnp_pigafetta_notizie_varie.pdf (nato verso il 1490; una sola caravella, 6 settembre 1522, «appena 18 uomini, tra i quali Pigafetta»)
+- Focus https://www.focus.it/cultura/storia/pigafetta-l-esploratore-italiano-che-per-primo-circumnavigo-il-globo (1492-1531; il giorno perso; mette lo scalo alle Azzorre: sbaglia, la Relazione dice Capo Verde)
+- Linda Hall Library https://lindahall.org/about/news/scientist-of-the-day/antonio-pigafetta (imbarcato in soprannumero, diario giorno per giorno, 18 tornati, Magellano ucciso a Mactan)
+- https://en.wikipedia.org/wiki/Antonio_Pigafetta (genitori sposati nel marzo 1492: nato dopo; Mactan, aprile 1521)
+Immagini dal magazzino: carta di Ortelius del 1589 (mappa, dettaglio Philippinas e nave Victoria ritagliata), Magellano inciso, mappa della via. Ritagli: ritagli.py.
+Pause usate: PAUSE="1:0.18,2:0.30,3:0.55,4:0.78,5:0.35,6:0.60,7:0.80,8:0.40,9:0.55,10:0.35,11:0.40,12:0.65" CODA=2.4.
+Pezzi riusabili nella scena: vista(t,K), una telecamera a tempi precisi per ogni scena (ha portato i cambi grandi dal 32 al 63%: le scritte e S.anni vanno FUORI, dopo g.restore()); globo() che gira e TERRE (continenti di carta), rotta() che si disegna sul planisfero, nave(), onde(), pagina() di calendario, penna(), libro a pagine che girano (s5), lotto() della Garbatella.
