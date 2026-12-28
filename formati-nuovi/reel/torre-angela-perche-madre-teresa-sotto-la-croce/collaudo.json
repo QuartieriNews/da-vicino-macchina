@@ -1,0 +1,33 @@
+{
+ "nome": "ta-sari",
+ "rubrica": "perche",
+ "durata": 51.5,
+ "quando": "2026-12-28T20:19",
+ "movimento": 6.61,
+ "cambi": 42,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 4.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.26,
+ "prima_frase": "A Tor Bella Monaca, vicino a Torre Angela, sotto la croce c'è una donna con il sari.",
+ "ultima_frase": "E tu, sotto quella croce, chi ci metteresti oggi?",
+ "segui": [
+  23.2,
+  0.45
+ ],
+ "parole_capite": 0.88,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La chiesa si apre, due sagome, poi la donna con il sari. Croce di luce leggibile, Raffaello per Maria e Giovanni, domanda finale forte. Nomi a voce controllati."
+}
