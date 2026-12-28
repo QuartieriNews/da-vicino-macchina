@@ -1,6 +1,6 @@
 """salva.py <nome lab> <cartella reel> "<Rubrica>" "<Quartiere N · titolo>" ["nota sulla voce"]: dopo la consegna mette al sicuro il reel.
 Codice (scena.js, mix.json, voce.json, stile.css) in formati-nuovi/reel/<cartella>/ su main; voce tagliata in un solo mp3 nel magazzino (voci/formati-nuovi-<cartella>.mp3) con la riga di catalogo. Fa pull --rebase e push."""
-import sys,json,os,shutil,subprocess,csv,datetime,numpy as np,soundfile as sf
+import sys,json,os,time,shutil,subprocess,csv,datetime,numpy as np,soundfile as sf
 n,cart,rub,tit=sys.argv[1:5]; nota=sys.argv[5] if len(sys.argv)>5 else "righe tagliate e velocizzate dalla voce del reel precedente"
 L="/home/claude/lab"; M="/home/claude/da-vicino-macchina"; G="/home/claude/da-vicino-materiali"; SR=48000
 D=f"{M}/formati-nuovi/reel/{cart}"; os.makedirs(D,exist_ok=True)
@@ -17,7 +17,10 @@ if not any(r and r[0]==mp for r in R):
 def git(d,*a): return subprocess.run(["git","-C",d,*a],capture_output=True,text=True)
 for d,p in ((M,["formati-nuovi"]),(G,["voci"])):
     git(d,"add","--sparse",*p); git(d,"commit","-q","-m",f"Reel {cart}")
-    for _ in range(4):
-        git(d,"pull","-q","--rebase"); q=git(d,"push","-q")
+    for k in range(8):   # 28/12: due turni salvano insieme; prima dopo 4 tentativi si arrendeva in silenzio e una voce e' rimasta fuori dal magazzino
+        if git(d,"pull","-q","--rebase").returncode: git(d,"rebase","--abort")
+        q=git(d,"push","-q","origin","HEAD:main")
         if q.returncode==0: break
+        time.sleep(2+3*k)
+    else: sys.exit("NON SALVATO in "+os.path.basename(d)+": rifare salva.py. "+q.stderr[-300:])
     print(os.path.basename(d),"ok" if q.returncode==0 else q.stderr[-300:],git(d,"log","--oneline","-1").stdout.strip())

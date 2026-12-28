@@ -26,6 +26,13 @@ Ambiente: `../produzione/ISTRUZIONI.md`, sezione 0 (con `user.name` «Pagine nuo
 10. **L'esame** (sezione 3), poi `consegna.py … si` (senza esame passato si rifiuta), `salva.py`, `turno.py fatto`. `pacco.sh` non serve: le pagine non esistono ancora e i reel aspettano nel ramo `nuovo-<pagina>`.
 11. Il secondo reel, dal punto 1, se sono passati meno di 45 minuti dall'inizio del turno.
 
+**Dal controllo del laboratorio (28/12, 16:20, primi quattro reel: tutti approvati, sono il livello da tenere).** Modelli da guardare: `ponte-di-nona-lunghezza-perche-sassi-toto-peppino`, `san-giovanni-vip-marcello-mastroianni`, `roma-centro-chi-era-porta-pia`, `borghesiana-finocchio-perche-valle-della-morte`. Da migliorare nei prossimi:
+- **Nei primi 2-3 secondi succede qualcosa**, non solo il titolo sopra una scena quasi ferma: il vetro che si rompe dei sassi di Totò va bene; il biglietto della «Dolce vita» che si strappa al quinto secondo arriva tardi.
+- **La striscia dei sottotitoli (y 1150-1250) non copre i volti:** i burattini si mettono più in alto o più in basso.
+- Le strisce dei titoli lasciano almeno 60 px per lato: se toccano i bordi si accorcia la frase.
+- La scena mostra la cosa mentre la voce la dice, non dopo che la telecamera è già partita.
+- `salva.py` deve finire con due «ok» (macchina e materiali): se dice «NON SALVATO» si rifà.
+
 ## 2. Il turno della ricerca
 Metodo, regole dei fatti, campi e punteggi: `../ricerca/METODO.md` (leggerlo tutto). Qui cambia solo il giro.
 
