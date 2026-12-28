@@ -2,7 +2,7 @@
   scegli [giri.json giri2.json]                             i buchi, dal piu' urgente, con la prima storia pronta di ognuno
   scheda <schede.json> <quartiere> <rubrica>       le prime 3 schede della ricerca non ancora usate
   prenota <quartiere> <rubrica> <id> "<titolo>" [n della riga di storie.csv]     la blocca per questo turno (push su main)
-  voce <id> <token>                                registra UNA richiesta di voce; si ferma se il giorno e' finito
+  voce <id> <token> [eleven]                       registra UNA richiesta di voce (con «eleven»: i crediti ElevenLabs, fuori dal conto di Gemini)
   fatto <id> | lascia <id> "<motivo>"              chiude la prenotazione
   oggi                                             riepilogo delle ultime 24 ore
   spese                                            una riga al giorno per claude/spese-turni.md"""
@@ -107,6 +107,7 @@ if __name__=="__main__":
     elif a[0] in("voce","fatto","lascia"):
         git("pull","-q","--rebase","origin","main"); r=next(x for x in prese() if x["id"]==a[1])
         if a[0]=="voce":
+            if a[3:]==["eleven"]: r.setdefault("voci_eleven",[]).append(dict(quando=ora().isoformat(timespec="seconds"),crediti=int(float(a[2])))); salva(r,f"turno: voce ElevenLabs {a[1]}"); print("ElevenLabs:",a[2],"crediti del piano Pro, nessuna spesa in piu'"); sys.exit()
             r.setdefault("voci",[]).append(dict(quando=ora().isoformat(timespec="seconds"),token=int(a[2]))); salva(r,f"turno: voce {a[1]}"); n=voci_oggi(r.get("campagna")); print("voci di oggi:",n,"su",TETTO_NUOVE if r.get("campagna")=="nuove" else TETTO,"· costo di questa circa",round(int(a[2])*20/1e6*.93,3),"euro")
         else: r["stato"]="fatto" if a[0]=="fatto" else "lasciata"; r["chiusa"]=ora().isoformat(timespec="seconds"); r["motivo"]=a[2] if len(a)>2 else ""; salva(r,f"turno: {r['stato']} {a[1]}"); print(r["stato"],a[1])
     elif a[0]=="spese":
