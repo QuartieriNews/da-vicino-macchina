@@ -481,5 +481,124 @@
   "id": "trieste-salario--vip--umberto-broccoli-1952",
   "account_prima": "trieste-salario",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché ai Parioli la catacomba di San Valentino era diventata una cantina?",
+  "domanda": "Perché ai Parioli la catacomba di San Valentino era diventata una cantina?",
+  "gancio": "Un archeologo entra in una cantina ai Parioli, si guarda intorno e si accorge che è un antico cimitero dipinto: la catacomba di San Valentino.",
+  "risposta": "Perché un ambiente della catacomba era stato adattato a uso agricolo: tra le pitture antiche c'era una cantina, e nel 1878 l'archeologo Orazio Marucchi ci entrò per caso.",
+  "dettaglio": "Il martire Valentino non era sepolto dentro la catacomba ma appena fuori, nella terra: sulla sua tomba un papa costruì una basilica, e i resti della basilica sono ancora lì, lungo viale Pilsudski.",
+  "sotto": "La collina dei Parioli tagliata: sopra i palazzi e gli alberi; ai piedi il traffico di viale Pilsudski; dentro, tre piani di gallerie, le botti e, dietro le botti, gli affreschi.",
+  "storia": "Viale Maresciallo Pilsudski, ai piedi dei Parioli. Il cimitero di San Valentino è del III secolo; nel IV papa Giulio I fa costruire una basilica sulla tomba del martire. Col tempo un pezzo della catacomba diventa una cantina. Nel 1878 Marucchi, che la cerca, entra per caso proprio lì e vede le pitture: tra queste un Cristo in croce, rarissimo in una catacomba. Le reliquie del santo intanto erano state portate a Santa Prassede. Nel 1986 un'alluvione e una frana hanno chiuso la maggior parte delle gallerie. La aprivano solo il 14 febbraio; adesso è chiusa per sicurezza.",
+  "legame": "Parioli, viale Maresciallo Pilsudski, ai piedi della collina.",
+  "luogo": "Viale Maresciallo Pilsudski 2, Parioli",
+  "S": 10,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Catacomba di San Valentino",
+    "url": "https://turismoroma.it/it/luoghi/catacomba-di-san-valentino",
+    "conferma": "legame, III secolo, Giulio I, Santa Prassede, chiusa, apertura il 14 febbraio"
+   },
+   {
+    "titolo": "Museionline, Catacomba di San Valentino",
+    "url": "https://museionline.info/tipologie-museo/catacomba-di-san-valentino",
+    "conferma": "fatto: ambulacro scoperto da Marucchi e trasformato in cantina"
+   },
+   {
+    "titolo": "Wikipedia, Catacomba di San Valentino",
+    "url": "https://it.wikipedia.org/wiki/Catacomba_di_San_Valentino",
+    "conferma": "fatto e data: 1878, entrato per caso in una cantina; tomba fuori dalla catacomba; frana del 1986; crocifisso rarissimo"
+   }
+  ],
+  "immagini": "Coordinate 41.9246, 12.4729 (Parioli).",
+  "dubbi": "Gli studiosi discutono se il Valentino di Roma e quello di Terni siano la stessa persona, e se sia mai esistito: dire «il martire Valentino, quello del 14 febbraio», non «il santo degli innamorati è sepolto qui». Tipo di cantina: una fonte dice «cantina», l'altra «uso agricolo»; le botti nel disegno sono un'idea nostra.",
+  "punteggio": 9.4,
+  "verifica": "confermato dopo la correzione: 1) «i resti sono ancora lì» si capiva come i resti del santo, che invece furono portati a Santa Prassede: sono i resti della basilica; 2) «dimenticata» non è nelle fonti (Bosio c'era entrato già tra Cinque e Seicento, Marucchi la cercava): tolto; 3) la cantina era un ambiente della catacomba, non tutta; 4) la frana del 1986 ha reso inaccessibile «la maggior parte» delle gallerie, non «quasi tutte», e c'entrava anche un'alluvione; 5) Marucchi si accorse che era un ambiente funerario dipinto: gancio reso più preciso. Il titolo può restare (parla della catacomba in generale). Confermati III secolo, Giulio I, 1878, tomba fuori dalla catacomba, crocifisso rarissimo, apertura il 14 febbraio, chiusura per sicurezza.",
+  "id": "parioli-flaminio--perche--perche-ai-parioli-la-catacomba-di-san-valentino-er",
+  "account": "parioli-flaminio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché la chiesa di piazza Euclide non ha la cupola?",
+  "domanda": "Perché la chiesa di piazza Euclide è rimasta senza cupola?",
+  "gancio": "La chiesa di piazza Euclide è rimasta senza testa: lassù doveva esserci una grande cupola. E una parte della colpa è di quello che c'è sotto.",
+  "risposta": "Perché il terreno era cattivo e pieno di vene d'acqua: servivano fondamenta fino a oltre 18 metri sotto la cripta. I costi salirono, il progetto fu semplificato, poi arrivò la guerra.",
+  "dettaglio": "Quel cilindro basso di mattoni con quattro finestre quadrate, lassù, non è un tetto: è la base su cui doveva appoggiarsi la cupola. E l'architetto, Armando Brasini, lavorò senza farsi pagare.",
+  "sotto": "La chiesa tagliata a metà: sopra, a tratteggio, la cupola mai costruita; in mezzo la chiesa vera; sotto la cripta, l'acqua nel terreno e i pali piantati uno accanto all'altro.",
+  "storia": "Il primo disegno è del 1918, i lavori partono nel 1923. Brasini vuole una cupola di 20 metri di diametro, poi scende a 18. Ma sotto piazza Euclide il terreno è cattivo e c'è acqua. I costi salgono e il progetto si semplifica più volte. Nel 1940 la guerra ferma il cantiere. Si riprende nel 1949 e si chiude come si può: al posto della cupola resta il tamburo, finito nel 1951. La chiesa si inaugura l'8 dicembre 1952. Un architetto americano, Robert Venturi, la paragonò a una sinfonia incompiuta.",
+  "legame": "Parioli, piazza Euclide: la chiesa del Sacro Cuore Immacolato di Maria.",
+  "luogo": "Piazza Euclide, Parioli",
+  "S": 9,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Basilica del Sacro Cuore Immacolato di Maria",
+    "url": "https://turismoroma.it/it/luoghi/basilica-del-sacro-cuore-immacolato-di-maria",
+    "conferma": "legame, 1923, tamburo del 1951 al posto della cupola"
+   },
+   {
+    "titolo": "Sacred Architecture Journal, vol. 47, An Unfinished Symphony (Procida e Semes)",
+    "url": "https://www.sacredarchitecture.org/articles/an_unfinished_symphony_armando_brasinis_basilica_in_rome",
+    "conferma": "fatto: terreno, acqua, 18 metri sotto la cripta, diametro, guerra, soldi, Venturi, 1952"
+   },
+   {
+    "titolo": "Wikipedia, Basilica del Sacro Cuore Immacolato di Maria",
+    "url": "https://it.wikipedia.org/wiki/Basilica_del_Sacro_Cuore_Immacolato_di_Maria",
+    "conferma": "fatto: zoccolo del tamburo in mattoni con quattro piccole finestre quadrate, cupola mai realizzata, tamburo del 1951"
+   }
+  ],
+  "immagini": "Coordinate 41.9274, 12.4811 (Parioli).",
+  "dubbi": "Non fare confronti di misura con San Pietro: il disegno del 1939 che le mette vicine era una fantasia dell'architetto.",
+  "punteggio": 9.1,
+  "verifica": "confermato dopo la correzione: 1) «a fermarla è stato quello che c'è sotto» è troppo netto: le fonti danno più cause (terreno e acqua, costi, guerra del 1940); 2) che i 18 metri servissero proprio «per reggere la cupola» non l'ho trovato scritto: la fonte dice che le fondamenta dovevano scendere oltre 18 metri sotto la cripta; 3) «famoso» per Venturi e «i soldi non bastano» non li ho trovati, tolti; 4) le quattro finestre quadrate stanno solo nella voce di Wikipedia, che mancava tra le fonti: aggiunta. Confermati 1918, 1923, da 20 a 18 metri, giugno 1940, 1949, 1951, 8 dicembre 1952, Brasini senza compenso, la «sinfonia incompiuta».",
+  "id": "parioli-flaminio--perche--perche-la-chiesa-di-piazza-euclide-non-ha-la-cupol",
+  "account": "parioli-flaminio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché Renzo Piano ha dovuto cambiare il disegno dell'Auditorium?",
+  "domanda": "Perché al Flaminio l'Auditorium non è come l'aveva disegnato Renzo Piano?",
+  "gancio": "L'Auditorium non è come l'aveva disegnato Renzo Piano. Gli ha fatto cambiare idea una casa di campagna di 2.500 anni fa.",
+  "risposta": "Perché scavando, all'inizio del cantiere, spuntarono i muri di una villa del VI secolo avanti Cristo: Piano allargò l'angolo tra le tre sale per lasciarla in vista.",
+  "dettaglio": "Si vede ancora: i muri stanno all'aperto tra la sala Santa Cecilia e la sala Sinopoli. E nel piccolo museo dell'Auditorium sono ricostruiti un forno per il pane e un torchio per l'olio.",
+  "sotto": "Prima e dopo dall'alto: le tre sale vicine nel primo disegno, poi la villa che spunta dallo scavo e le tre sale che si aprono a ventaglio per farle posto. Sotto: fattoria, villa dei signori, Auditorium.",
+  "storia": "Piano vince il concorso del 1993: tre grandi sale separate, attorno a un teatro all'aperto. Il cantiere apre a settembre del 1995, ma durante gli scavi spuntano i resti di una villa romana di oltre 2.000 metri quadri. La parte più antica era una fattoria, distrutta intorno al 500 avanti Cristo; poi arrivò una casa di signori. Piano cambia il progetto: apre l'angolo tra le sale e la villa resta in vista tra due di loro. L'inizio della costruzione slitta. La prima sala, la Sinopoli, apre il 21 aprile 2002; il resto il 21 dicembre dello stesso anno.",
+  "legame": "Auditorium Parco della Musica, al Villaggio Olimpico: è tra i luoghi della pagina.",
+  "luogo": "Auditorium Parco della Musica, viale Pietro de Coubertin",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Fondazione Renzo Piano, scheda Parco della Musica",
+    "url": "https://www.fondazionerenzopiano.org/media/project_document/5aec29c0f3fc0482940274.pdf",
+    "conferma": "fatto: angolo tra le sale aumentato per lasciare visibile la villa, cantiere del 25 settembre 1995, lavori rinviati"
+   },
+   {
+    "titolo": "Auditorium Parco della Musica, History",
+    "url": "https://www.auditorium.com/en/history/",
+    "conferma": "fatto e data: scavi fermi a novembre 1995, progetto cambiato, aperture del 2002"
+   },
+   {
+    "titolo": "Turismo Roma, Museo archeologico e villa romana dell'Auditorium",
+    "url": "https://turismoroma.it/it/luoghi/museo-archeologico-e-villa-romana-dellauditorium",
+    "conferma": "legame: villa di oltre 2.000 mq, fattoria distrutta intorno al 500 a.C., forno e torchio"
+   },
+   {
+    "titolo": "Wikipedia, Auditorium Parco della Musica",
+    "url": "https://it.wikipedia.org/wiki/Auditorium_Parco_della_Musica",
+    "conferma": "legame: resti visibili tra la sala Santa Cecilia e la sala Sinopoli"
+   }
+  ],
+  "immagini": "Coordinate 41.9291, 12.4746 (Villaggio Olimpico).",
+  "dubbi": "Renzo Piano è vivente: solo fatti di lavoro, niente battute messe in bocca a lui. Il numero della distanza tra le sale non c'è nelle fonti. Il mese del ritrovamento (novembre 1995) sta solo sul sito dell'Auditorium: non ricontrollato, dire «all'inizio del cantiere». Forno e torchio sono ricostruzioni nel museo: non dire che si vedono tra i muri.",
+  "punteggio": 8.35,
+  "verifica": "confermato dopo la correzione: 1) il concorso è del 1993, non del 1994 (Fondazione Renzo Piano e Wikipedia: «vincitore del concorso a inviti del 1993»); 2) il 21 aprile 2002 aprì la sola sala Sinopoli, non «le prime sale»: il resto il 21 dicembre 2002; 3) forno e torchio sono ricostruzioni nel museo; 4) la villa sta tra la sala Santa Cecilia e la sala Sinopoli, non «al centro»; 5) «invece di coprirla» non è nelle fonti; 6) «novembre 1995»: è citato solo dal sito dell'Auditorium, che non ho potuto aprire (tetto di 14 pagine raggiunto); la Fondazione dice solo «durante gli scavi preparatori» dopo l'apertura del cantiere il 25 settembre 1995, quindi il mese è tolto. Confermati la villa del VI secolo a.C., l'angolo tra le sale aumentato, oltre 2.000 metri quadri, circa 500 a.C.",
+  "id": "parioli-flaminio--perche--perche-renzo-piano-ha-dovuto-cambiare-il-disegno-d",
+  "account": "parioli-flaminio"
  }
 ]
