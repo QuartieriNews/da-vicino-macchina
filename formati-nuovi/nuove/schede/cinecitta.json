@@ -866,5 +866,137 @@
   "punteggio": 8.6,
   "id": "cinecitta--perche--perche-a-cinecitta-la-metro-a-e-arrivata-dopo-sedi",
   "account": "cinecitta"
+ },
+ {
+  "titolo": "Ne «La dolce vita» piazza Don Bosco finge di essere un altro quartiere. Quale?",
+  "domanda": "Ne «La dolce vita» piazza Don Bosco finge di essere un altro quartiere. Quale?",
+  "a": "L'Eur",
+  "b": "I Parioli",
+  "c": "Prati",
+  "giusta": "a",
+  "gancio": "Una piazza di Cinecittà ha recitato in uno dei film più famosi del mondo. Ma faceva la parte di un altro quartiere.",
+  "spiegazione": "Nel film di Fellini la casa dello scrittore Steiner sta all'Eur. Gli esterni però sono in piazza San Giovanni Bosco: i palazzi erano appena finiti e somigliavano a quelli dell'Eur.",
+  "raddoppio": "Perché Fellini scelse proprio piazza San Giovanni Bosco?",
+  "raddoppio_risposta": "Per comodità: era a pochi passi dagli studi di Cinecittà.",
+  "epoca": "1959-1960",
+  "tema": "cinema",
+  "storia": "Nel 1959 Fellini gira «La dolce vita». Uno dei personaggi, lo scrittore Steiner, nella storia abita all'Eur. Per gli esterni il regista non va fino all'Eur: usa piazza San Giovanni Bosco, a pochi passi dagli studi. I palazzi sono nuovi di zecca e hanno uno stile simile. Dal soggiorno di casa, nel film, si vede il Fungo dell'Eur: è un fondale, una foto ingrandita. Anche la chiesa inganna: fuori è la basilica di Don Bosco, dentro è un'altra chiesa, i Santi Martiri Canadesi.",
+  "legame": "Don Bosco, piazza San Giovanni Bosco (quartiere Don Bosco, della pagina Cinecittà).",
+  "luogo": "Piazza San Giovanni Bosco",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wayglo Roma, 7 set di film indimenticabili girati tra Cinecittà e Don Bosco",
+    "url": "https://roma.wayglo.it/scheda/7-set-di-film-indimenticabili-girati-tra-cinecitta-e-don-bosco/",
+    "conferma": "legame e fatto: la scena è ambientata all'Eur ma i palazzi sono quelli di piazza San Giovanni Bosco, scelta per la vicinanza agli studi"
+   },
+   {
+    "titolo": "Il Davinotti, Dove è stato girato La dolce vita",
+    "url": "https://www.davinotti.com/forum/location-verificate/la-dolce-vita-1960",
+    "conferma": "fatto: casa di Steiner in piazza San Giovanni Bosco 38; esterno della basilica e interno ai Santi Martiri Canadesi"
+   },
+   {
+    "titolo": "Wikipedia, La dolce vita",
+    "url": "https://it.wikipedia.org/wiki/La_dolce_vita",
+    "conferma": "fatto: casa di Steiner all'Eur nella finzione, fondale con il Fungo, riprese nel 1959"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Nel film la casa di Steiner è legata a una scena tragica: non parlarne. Non ridisegnare gli attori né le scene.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: il Fungo si vede dal soggiorno, non «dalla finestra»: è un fondale. Tutto il resto regge su Wayglo e Wikipedia (Steiner all'Eur nella finzione, esterni in piazza San Giovanni Bosco, vicinanza agli studi, riprese del 1959, interno della chiesa ai Santi Martiri Canadesi). Davinotti non riaperto per il tetto di pagine.",
+  "punteggio": 9.0,
+  "id": "cinecitta--quizzone--ne-la-dolce-vita-piazza-don-bosco-finge-di-essere-",
+  "account": "cinecitta"
+ },
+ {
+  "titolo": "Che cosa raccontano i mosaici dentro la cupola di Don Bosco?",
+  "domanda": "Che cosa raccontano i mosaici dentro la cupola di Don Bosco?",
+  "a": "I sette re di Roma",
+  "b": "La storia di Cinecittà",
+  "c": "I sogni di don Bosco",
+  "giusta": "c",
+  "gancio": "La cupola di Don Bosco è una delle più grandi di Roma. E dentro, se alzi la testa, ci sono dei sogni.",
+  "spiegazione": "I mosaici della cupola grande, di Augusto Ranocchi, mostrano alcuni dei sogni che hanno segnato la vita di san Giovanni Bosco. La cupola è larga circa 40 metri.",
+  "raddoppio": "Chi c'è lassù, in cima alla cupola, a reggere la corona con la croce?",
+  "raddoppio_risposta": "Quattro angeli di bronzo, alti tre metri l'uno.",
+  "epoca": "anni Cinquanta e Sessanta",
+  "tema": "arte",
+  "storia": "La prima pietra della basilica è del 12 settembre 1952, il progetto è di Gaetano Rapisardi. La consacrazione arriva il 2 maggio 1959, ma dentro manca ancora molto: la chiesa è finita nel 1964. Le cupole sono due. Quella grande è larga circa 40 metri. Dentro, i mosaici raccontano i sogni che hanno segnato la vita di don Bosco. In cima, fuori, quattro angeli di bronzo reggono una corona con la croce. Quando fu costruita, intorno c'era ancora campagna: la si vede così anche nei film di quegli anni.",
+  "legame": "Don Bosco, basilica di San Giovanni Bosco (quartiere Don Bosco, della pagina Cinecittà).",
+  "luogo": "Basilica di San Giovanni Bosco, piazza San Giovanni Bosco",
+  "S": 7,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Rerum Romanarum, Basilica di San Giovanni Bosco",
+    "url": "https://www.rerumromanarum.com/2021/02/basilica-di-san-giovanni-bosco.html",
+    "conferma": "legame e fatto: mosaici di Augusto Ranocchi con i sogni profetici di don Bosco, cupola di 40 metri, date, quattro angeli in cima"
+   },
+   {
+    "titolo": "Wikipedia, Basilica di San Giovanni Bosco",
+    "url": "https://it.wikipedia.org/wiki/Basilica_di_San_Giovanni_Bosco",
+    "conferma": "fatto: mosaici della grande cupola con alcuni sogni della vita di Giovanni Bosco, angeli di tre metri, date"
+   },
+   {
+    "titolo": "Wikipedia, Appio Claudio (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Appio_Claudio_(Roma)",
+    "conferma": "fatto: nei film del dopoguerra la cupola è ancora sola in mezzo alla campagna"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Le due fonti dicono tutte e due «sogni» ma non quali: non elencarli. Le vetrate mostrano storie della Bibbia: per questo «la Bibbia» non è tra le risposte.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: «la vedi da mezza Tuscolana» non sta in nessuna fonte, il gancio ora usa la grandezza della cupola; tolto «quelli che lui stesso considerava importanti», perché le fonti dicono solo «sogni profetici» e «sogni che hanno caratterizzato la vita». Confermati Ranocchi, 40 metri, i quattro angeli di bronzo (i tre metri solo su Wikipedia), 1952, 1959, 1964.",
+  "punteggio": 7.95,
+  "id": "cinecitta--quizzone--che-cosa-raccontano-i-mosaici-dentro-la-cupola-di-",
+  "account": "cinecitta"
+ },
+ {
+  "titolo": "Come viene chiamato il palazzo lungo di largo Spartaco?",
+  "domanda": "Come viene chiamato il palazzo lungo di largo Spartaco?",
+  "a": "Il Serpentone",
+  "b": "Il Boomerang",
+  "c": "Il Biscione",
+  "giusta": "b",
+  "gancio": "A largo Spartaco c'è un palazzo che ha un soprannome da lancio. Se ci abiti vicino, lo sai.",
+  "spiegazione": "È un edificio di sette piani piegato ad angolo, come un boomerang. Lo disegnarono negli anni Cinquanta Mario De Renzi e Saverio Muratori per le case popolari dell'Ina-Casa.",
+  "raddoppio": "In quale film con Alberto Sordi si vede il Boomerang?",
+  "raddoppio_risposta": "«Un borghese piccolo piccolo», del 1977.",
+  "epoca": "anni Cinquanta",
+  "tema": "case",
+  "storia": "Tra il 1950 e il 1952 nasce qui un grande quartiere di case popolari, il Tuscolano 2. Un ingresso è su largo Spartaco: un lungo palazzo di sette piani, piegato ad angolo. Chi lo ha studiato ci vede le mura di una città: nel punto della piega c'è un passaggio, la porta del quartiere. Lo chiamano il Boomerang. Nel 1977 si vede in «Un borghese piccolo piccolo», con Alberto Sordi.",
+  "legame": "Cecafumo, largo Spartaco (quartiere Tuscolano II dell'Ina-Casa, tra via del Quadraro e via Selinunte; pagina Cinecittà).",
+  "luogo": "Largo Spartaco",
+  "S": 7,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wayglo Roma, 7 set di film indimenticabili girati tra Cinecittà e Don Bosco",
+    "url": "https://roma.wayglo.it/scheda/7-set-di-film-indimenticabili-girati-tra-cinecitta-e-don-bosco/",
+    "conferma": "legame e fatto: alle spalle di largo Spartaco, lo chiamano il «boomerang», Un borghese piccolo piccolo (1977)"
+   },
+   {
+    "titolo": "VediRomaInBici, Urbanistica e architettura nel quartiere Ina-Casa Tuscolano (pdf)",
+    "url": "https://www.vediromainbici.it/Storico/2011%20Schede/2011.10.09%20Testo%20Arnaldo%20-%20Urbanistica%20e%20architettura%20nel%20quartiere%20INA%20casa%20Tuscolano.pdf",
+    "conferma": "fatto e date: Tuscolano 2 (1950-52), De Renzi e Muratori, sette piani, forma a V aperta, muro di cinta con la porta nel vertice"
+   },
+   {
+    "titolo": "Wikipedia, Tuscolano",
+    "url": "https://it.wikipedia.org/wiki/Tuscolano",
+    "conferma": "fatto: complesso con un edificio a boomerang, tra via del Quadraro, via Selinunte, via Cartagine e largo Spartaco"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Serpentone è il soprannome del palazzo di Corviale. Dire «largo Spartaco», non «viale Spartaco».",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: «per tutti è il Boomerang» diventa «lo chiamano il Boomerang», come scrive Wayglo, e «lunghissimo» diventa «lungo». Confermati i sette piani, la forma a V aperta con la porta nel vertice, De Renzi e Muratori, 1950-1952, il film del 1977 con Alberto Sordi. Il Serpentone è Corviale.",
+  "punteggio": 8.3,
+  "id": "cinecitta--quizzone--come-viene-chiamato-il-palazzo-lungo-di-largo-spar",
+  "account": "cinecitta"
  }
 ]
