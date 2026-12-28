@@ -1,0 +1,31 @@
+All'Infernetto c'è la chiesa di un santo con un facchino molto peloso!
+San Corbiniano, 1.300 anni fa, viaggia verso Roma.
+La leggenda dice che un animale gli sbrana il cavallo.
+Il santo lo sgrida, e gli carica i bagagli sulla schiena!
+Ma che animale era?
+Un lupo, un orso o un cinghiale?
+Cinque secondi!
+Un orso!
+Portò i bagagli fino a Roma. E solo lì il santo lo lasciò libero.
+All'Infernetto il nome è arrivato nel 2008: prima la parrocchia era San Guglielmo!
+E quell'orso sta nello stemma di un papa, che venne qui a consacrare la chiesa.
+Raddoppi?
+Quale papa?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Un santo dell'Infernetto con un facchino peloso? E che cos'e' quella montagna di bauli con le zampe?»
+
+FONTI (aperte il 28/12/2026)
+- vatican.va, omelia di Benedetto XVI a San Corbiniano all'Infernetto, 20/3/2011: l'orso aveva sbranato il cavallo del santo in viaggio per Roma; il santo lo rimprovera, lo ammansisce, gli carica il bagaglio, l'orso lo porta fino a Roma e solo li' e' lasciato libero; l'orso nello stemma; rito di dedicazione della chiesa
+- turismoroma.it «Chiesa di San Corbiniano»: parrocchia istituita il 20/10/1989 come San Guglielmo, rinominata nel 2008; consacrata il 20/3/2011 da Benedetto XVI
+- it.wikipedia.org (API) «Corbiniano di Frisinga»: circa 680-730, l'orso e il mulo, Ratzinger arcivescovo di Monaco e Frisinga; «Infernetto»: chiesa in via Ermanno Wolf Ferrari
+- L'Osservatore Romano, 22/3/2011, e La Nuova Bussola Quotidiana: la leggenda e lo stemma
+FATTO IN PIU' cercato oggi: la parrocchia si chiamava San Guglielmo fino al 2008
+RISPOSTE: B, un orso (lupo e cinghiale inventati). Raddoppio: Benedetto XVI
+DUBBI: l'orso sbrana un cavallo nell'omelia, un mulo per Wikipedia: si dice «cavallo», detto come leggenda
+NON DETTO: che il papa si paragonava all'orso (non trovato nelle fonti aperte)
+ZONA: Infernetto (ricerca.py dove)
+Voce: dopo «Cinque secondi!» la lettura aveva tre ticchettii in piu', tolti accorciando la parola nel file dei tempi
+Montaggio: cut.py 1.10 0.24 ; PAUSE="1:.34,2:.34,3:.34,4:.40,5:.34,6:.34,7:4.4,8:.42,9:.52,10:.52,11:.60,12:.34,13:.34" CODA=1.9 ; musica vip-mandolino-giocoso-01.mp3
+Effetti: effetti_quiz.py 4.92 16.41 18.31 19.12 20.05 21.78 26.26 42.54 44.52 47.5 con le righe in piu' che sono in mix.json
+Pezzi riusabili nella scena: orso, musoO, musoL, musoC, bestia, baule, fagotto, gabbia, pila, chiesa, scudo
