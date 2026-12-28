@@ -750,5 +750,137 @@
   "punteggio": 9.4,
   "id": "roma-centro--perche--perche-sotto-via-dei-fori-imperiali-c-era-un-elefa",
   "account": "roma-centro"
+ },
+ {
+  "titolo": "Che cosa servirono in piazza di Spagna contro il primo McDonald's di Roma?",
+  "domanda": "Contro il McDonald's di piazza di Spagna si protestò offrendo... che cosa?",
+  "a": "Piatti di pasta",
+  "b": "Supplì",
+  "c": "Pizza al taglio",
+  "giusta": "a",
+  "gancio": "Piazza di Spagna: apre il primo McDonald's di Roma. E ai piedi della scalinata, per protesta, arriva il cibo. Quale?",
+  "spiegazione": "Piatti di pasta, serviti sotto la scalinata di Trinità dei Monti circa un mese dopo l'apertura, nella primavera del 1986. Da quella protesta è nata l'idea di Slow Food.",
+  "raddoppio": "Quello di Roma non fu il primo McDonald's d'Italia. In quale città aprì il primo?",
+  "raddoppio_risposta": "A Bolzano, il 15 ottobre 1985: cinque mesi prima.",
+  "epoca": "anni Ottanta",
+  "tema": "cibo e proteste",
+  "storia": "Il 20 marzo 1986 apre il McDonald's di piazza di Spagna. Ha 450 posti a sedere: si diceva che fosse il più grande del mondo. Gli affari vanno subito benissimo, ma in tanti protestano. Circa un mese dopo, sotto la scalinata, si servono piatti di pasta. Ci sono attori, intellettuali e gente del Comune. A distribuire le penne c'è anche il giornalista che fonderà Slow Food. Una targa del locale lo chiama «primo ristorante». Ma non era il primo d'Italia: quello aveva aperto a Bolzano cinque mesi prima.",
+  "legame": "Piazza di Spagna, rione Campo Marzio, nel centro di Roma.",
+  "luogo": "Piazza di Spagna",
+  "S": 8,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "The Christian Science Monitor, Romans (loudly) debate the merits of spaghetti vs. Big Macs (7 luglio 1986)",
+    "url": "https://www.csmonitor.com/1986/0707/odon.html",
+    "conferma": "fatto e date: apertura il 20 marzo, protesta un mese dopo sotto la scalinata con piatti di pasta, 450 posti"
+   },
+   {
+    "titolo": "Time, McDonald's e Slow Food (10 dicembre 2014)",
+    "url": "https://time.com/3626290/mcdonalds-slow-food",
+    "conferma": "fatto: piatti di penne ai manifestanti, nascita di Slow Food"
+   },
+   {
+    "titolo": "Il Foglio, La saga del Big Mac (8 ottobre 2018)",
+    "url": "https://www.ilfoglio.it/societa/2018/10/08/news/la-saga-del-big-mac--238197",
+    "conferma": "fatto: Bolzano 15 ottobre 1985, Roma 20 marzo 1986"
+   },
+   {
+    "titolo": "Wikipedia, McDonald's",
+    "url": "https://it.wikipedia.org/wiki/McDonald's",
+    "conferma": "fatto: Bolzano primo, Roma secondo il 20 marzo 1986"
+   }
+  ],
+  "immagini": "Niente marchio, niente insegna, niente clown: solo un panino generico e la scalinata.",
+  "dubbi": "Avvenire e Time scrivono «primo d'Italia»: è una targa del locale a dirlo, ma Bolzano aprì prima (Il Foglio, Wikipedia, CSM). Non fare i nomi dei vivi. Non raccontare la causa con lo stilista vicino di casa.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: la protesta fu ai piedi della scalinata, non sopra (gancio); attori, intellettuali e gente del Comune c'erano, ma la fonte non dice che servissero loro la pasta; «metà città» non è in nessuna fonte; «il più grande del mondo» lo scrive il Christian Science Monitor, detto come voce dell'epoca; «è ancora lì» sostituito con la targa del locale, che è nella fonte (storia).",
+  "punteggio": 8.6,
+  "id": "roma-centro--quizzone--che-cosa-servirono-in-piazza-di-spagna-contro-il-p",
+  "account": "roma-centro"
+ },
+ {
+  "titolo": "Che cosa uscì dal muro di una casa di via Alessandrina?",
+  "domanda": "Che cosa trovò un operaio dentro il muro di una casa di via Alessandrina?",
+  "a": "Un quadro di Raffaello",
+  "b": "Una statua di Venere",
+  "c": "Un tesoro di monete d'oro",
+  "giusta": "c",
+  "gancio": "Un operaio butta giù il muro di una casa, accanto ai Fori. E dal muro comincia a cadere qualcosa. Che cosa?",
+  "spiegazione": "Più di duemila monete d'oro, e insieme gioielli e gemme antiche. Il 22 febbraio 1933 stavano demolendo le case intorno ai Fori, e dietro ai mattoni c'era una lastra di ferro.",
+  "raddoppio": "Chi aveva nascosto il tesoro: un cardinale, un antiquario o un ladro?",
+  "raddoppio_risposta": "Un antiquario, Francesco Martinetti, morto quasi quarant'anni prima. Il tesoro era rimasto nel muro.",
+  "epoca": "Novecento",
+  "tema": "tesori e demolizioni",
+  "storia": "A via Alessandrina, nel rione Monti, abitava Francesco Martinetti, antiquario. Comprava e vendeva cose antiche, e aveva pure la fama di falsario. Muore nel 1895. Nel 1933 si stanno demolendo le case intorno ai Fori, compresa la sua. Un manovale toglie una fila di mattoni e trova una lastra di ferro. La sposta, e viene giù una cascata d'oro: 2.529 monete, alcune greche e romane, e poi gioielli e gemme. Dopo una lite tra il Comune e gli eredi, il tesoro finisce ai Musei Capitolini.",
+  "legame": "Via Alessandrina, rione Monti, nel centro di Roma.",
+  "luogo": "Via Alessandrina, accanto ai Fori Imperiali",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Musei Capitolini, Medagliere",
+    "url": "https://museicapitolini.org/en/node/2541",
+    "conferma": "fatto: scoperta nel 1933 durante le demolizioni, vano nel muro, Francesco Martinetti morto nel 1895, monete e gioielli, ingresso nel Medagliere"
+   },
+   {
+    "titolo": "Wikipedia, Francesco Martinetti",
+    "url": "https://it.wikipedia.org/wiki/Francesco_Martinetti",
+    "conferma": "legame e fatto: via Alessandrina 101, rione Monti, 22 febbraio 1933, 2.529 monete d'oro, lite con gli eredi"
+   },
+   {
+    "titolo": "Wikipedia, Via dei Fori Imperiali",
+    "url": "https://it.wikipedia.org/wiki/Via_dei_Fori_Imperiali",
+    "conferma": "fatto: il manovale, la lastra di ferro, la cascata di monete e gioielli"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il peso cambia (17 chili per i Musei Capitolini, 20 per Wikipedia): non dirlo. L'anno di ingresso ai Musei cambia (1941 o 1942): non dirlo. «Senza dirlo a nessuno» è una deduzione.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: le fonti parlano di gemme antiche incise, non di pietre preziose (spiegazione); «senza dirlo a nessuno» era una deduzione (raddoppio); per Wikipedia è un falsario «vero o presunto», quindi si dice che ne aveva la fama; le demolizioni erano cominciate prima del 1933 (storia).",
+  "punteggio": 8.65,
+  "id": "roma-centro--quizzone--che-cosa-usci-dal-muro-di-una-casa-di-via-alessand",
+  "account": "roma-centro"
+ },
+ {
+  "titolo": "Che cos'era il palazzo ovale di piazza Manfredo Fanti?",
+  "domanda": "Vicino a Termini c'è un palazzo ovale in un giardino. Che cos'era, all'inizio?",
+  "a": "Un mattatoio",
+  "b": "Un acquario",
+  "c": "Una pista di pattinaggio",
+  "giusta": "b",
+  "gancio": "A cinque minuti da Termini c'è un palazzo ovale che sembra un teatro. Ma dentro dovevano nuotare i pesci.",
+  "spiegazione": "Un acquario, aperto nel 1887 a piazza Manfredo Fanti: si doveva anche allevare il pesce. Ma le vasche durarono al massimo una decina d'anni.",
+  "raddoppio": "Dopo i pesci ci è passato di tutto. Quale teatro ci teneva le scenografie?",
+  "raddoppio_risposta": "Il Teatro dell'Opera, che è lì vicino.",
+  "epoca": "Ottocento e Novecento",
+  "tema": "palazzi strani",
+  "storia": "Verso il 1880 uno studioso di pesci propone al Comune un acquario con allevamento. Il Comune gli dà gratis il terreno di piazza Manfredo Fanti, all'Esquilino. L'edificio apre nel 1887: pianta ovale, laghetto, ponticelli e statue sul tema del mare. Ma l'affare va male e le vasche durano al massimo una decina d'anni. Poi lì dentro passa di tutto: teatro, cinema, perfino il circo. Poi diventa il magazzino delle scenografie del Teatro dell'Opera. Dopo un lungo restauro oggi è la Casa dell'Architettura. Nel giardino c'è un pezzo di mura di Roma di circa 2.400 anni fa.",
+  "legame": "Piazza Manfredo Fanti, rione Esquilino, nel centro di Roma.",
+  "luogo": "Piazza Manfredo Fanti",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Acquario Romano",
+    "url": "https://it.wikipedia.org/wiki/Acquario_Romano",
+    "conferma": "legame e fatto: progetto del 1880 circa, terreno gratis, 1885-1887, pianta ellittica, vasche durate una decina d'anni, usi successivi"
+   },
+   {
+    "titolo": "Turismo Roma, Acquario Romano",
+    "url": "https://www.turismoroma.it/it/luoghi/acquario-romano",
+    "conferma": "legame e fatto: inaugurazione nel 1887, teatro, cinema, circo, deposito delle scene del Teatro dell'Opera, Mura Serviane nel giardino"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il nome dello studioso cambia: Garganico su Wikipedia, Carganico su Turismo Roma: non dirlo.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: per Wikipedia le vasche durarono «non più di una decina d'anni» e Turismo Roma dice «per poco tempo», quindi «al massimo» (spiegazione e storia); le Mura Serviane sono datate «circa» al IV secolo a.C., quindi «circa 2.400 anni fa» (storia).",
+  "punteggio": 8.35,
+  "id": "roma-centro--quizzone--che-cos-era-il-palazzo-ovale-di-piazza-manfredo-fa",
+  "account": "roma-centro"
  }
 ]
