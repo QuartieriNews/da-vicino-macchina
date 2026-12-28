@@ -342,5 +342,127 @@
   "punteggio": 8.1,
   "id": "borghesiana-finocchio--perche--perche-a-finocchio-c-e-un-parco-che-si-chiama-coll",
   "account": "borghesiana-finocchio"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cos'era l'edificio «del Finocchio» sulla Casilina?",
+  "domanda": "Sulla Casilina c'era un edificio del Seicento detto «del Finocchio». Che cos'era?",
+  "a": "Un convento",
+  "b": "Un mulino",
+  "c": "Un'osteria",
+  "giusta": "c",
+  "gancio": "Prima del quartiere Finocchio, sulla Casilina, c'era un edificio con lo stesso nome. Aveva circa trecento anni, e l'hanno buttato giù.",
+  "spiegazione": "Un'osteria del Seicento, l'Osteria del Finocchio, dove si fermava chi viaggiava sulla Casilina. L'hanno demolita all'inizio degli anni Sessanta per fare nuove costruzioni.",
+  "raddoppio": "E la Borghesiana? La famiglia Borghese regalò un terreno. Per farci che cosa?",
+  "raddoppio_risposta": "La stazione del treno, quello che andava da Roma a Fiuggi.",
+  "epoca": "dal Seicento agli anni Sessanta",
+  "tema": "cibo e nomi",
+  "storia": "All'incrocio tra via Casilina e via Prataporci c'era l'Osteria del Finocchio. Era del Seicento, e chi viaggiava ci si fermava per mangiare e riposare. Stava accanto alla chiesa di Santa Maria della Fiducia, che c'è ancora. All'inizio degli anni Sessanta la buttano giù per fare nuove costruzioni. Era l'edificio storico del quartiere, e oggi il suo nome resta su una strada: via Osteria del Finocchio. Anche la Borghesiana ha un nome con una storia: i Borghese regalarono la terra per la stazione del treno, e il nome fu un modo per dire grazie.",
+  "legame": "Finocchio, incrocio tra via Casilina e via Prataporci, vicino al civico 1837.",
+  "luogo": "Via Casilina 1837",
+  "S": 8,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Municipio Roma VI, Archeologia, cultura e paesaggio: guida ai siti del Municipio VI (2020)",
+    "url": "https://www.comune.roma.it/web-resources/cms/documents/Guida_Archeologica_Mun_06.pdf",
+    "conferma": "legame e fatto: osteria del XVII secolo, posizione, demolizione all'inizio degli anni Sessanta, foto degli anni Quaranta; nome della Borghesiana e terra per la stazione"
+   },
+   {
+    "titolo": "Wikipedia, Finocchio (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Finocchio_(Roma)",
+    "conferma": "legame e fatto: Osteria del Finocchio, edificio del Seicento, demolita con la dinamite nei primi anni Sessanta"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Nessuna fonte dice con certezza che il quartiere prende il nome dall'osteria: dire «aveva lo stesso nome». La demolizione con la dinamite è solo su Wikipedia: non usarla.",
+  "verifica": "confermato dopo la correzione: le fonti lo chiamano «Osteria del Finocchio», mai «il Finocchio» da solo; gli anni erano circa trecento; al suo posto «nuove costruzioni», non per forza case; tolta la foto degli anni Quaranta, perché la parrocchia accanto nasce nel 1954",
+  "punteggio": 8.95,
+  "id": "borghesiana-finocchio--quizzone--che-cos-era-l-edificio-del-finocchio-sulla-casilin",
+  "account": "borghesiana-finocchio"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Dove si fermò la metro C al primo viaggio?",
+  "domanda": "Il giorno dell'apertura la metro C si bloccò. A quale fermata?",
+  "a": "Due Leoni",
+  "b": "Finocchio",
+  "c": "Torre Angela",
+  "giusta": "a",
+  "gancio": "9 novembre 2014: primo viaggio della metro C, dopo sette anni di lavori. Il treno parte alle cinque e mezza del mattino... e si blocca. A quale fermata?",
+  "spiegazione": "A Due Leoni-Fontana Candida, per un guasto: il viaggio si fermò per circa dieci minuti. Era il primo treno del mattino, quello delle 5.30.",
+  "raddoppio": "Sulla metro C, quanti macchinisti ci sono su ogni treno?",
+  "raddoppio_risposta": "Nessuno: i treni vanno da soli, senza conducente a bordo.",
+  "epoca": "2014",
+  "tema": "trasporti",
+  "storia": "La metro C apre domenica 9 novembre 2014, alle cinque e mezza del mattino. Il primo tratto è tra Pantano e Parco di Centocelle: quindici stazioni, e i treni vanno da soli, senza conducente. Ci sono voluti sette anni di lavori. Ma al primo viaggio c'è un guasto: il treno si blocca alla fermata Due Leoni-Fontana Candida, e per circa dieci minuti si resta fermi. Poi il viaggio riprende. Per più di otto chilometri, su dodici e mezzo, la metro corre dove passava il vecchio trenino della Casilina.",
+  "legame": "Due Leoni, vicino alla Borghesiana: fermata Due Leoni-Fontana Candida della metro C.",
+  "luogo": "Via Casilina, fermata Due Leoni-Fontana Candida",
+  "S": 8,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Ferrovie.it, Roma, aperta la metro C (12 novembre 2014)",
+    "url": "https://www.ferrovie.it/portale/articoli/3423/pdf",
+    "conferma": "fatto e data: apertura il 9 novembre 2014 alle 5.30, guasto a Due Leoni-Fontana Candida per circa dieci minuti, treni senza conducente, quindici stazioni"
+   },
+   {
+    "titolo": "Wanted in Rome, First stretch of Rome's metro C opens",
+    "url": "https://www.wantedinrome.com/news/first-stretch-of-romes-metro-c-opens.html",
+    "conferma": "fatto: problema tecnico nel giorno dell'apertura"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La fermata la nomina solo Ferrovie.it; Wanted in Rome conferma il guasto e i circa dieci minuti, «dopo quattro fermate». Le fonti non sono d'accordo su dove partì il treno e su come si ripartì: non dire né l'uno né l'altro.",
+  "verifica": "confermato dopo la correzione: il primo treno non partì da Pantano ma, per Ferrovie.it, da Parco di Centocelle verso Pantano; alle 5.30 di novembre è ancora buio, non è l'alba; per Wanted in Rome i passeggeri scesero e aspettarono 11 minuti il treno dopo, quindi non si dice che ripartì lo stesso treno; tolta «la gente sale curiosa», che non è nelle fonti. La fermata Due Leoni la nomina solo Ferrovie.it",
+  "punteggio": 8.6,
+  "id": "borghesiana-finocchio--quizzone--dove-si-fermo-la-metro-c-al-primo-viaggio",
+  "account": "borghesiana-finocchio"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "A quale fontana famosa arriva l'acqua di Pantano Borghese?",
+  "domanda": "Quale fontana di Roma prendeva l'acqua da Pantano, dopo Finocchio?",
+  "a": "La Fontana di Trevi",
+  "b": "La Fontana del Tritone",
+  "c": "La Fontana dei Quattro Fiumi",
+  "giusta": "b",
+  "gancio": "Una fontana famosa di Roma beveva l'acqua di Pantano, dopo Finocchio. Quale?",
+  "spiegazione": "La Fontana del Tritone, a piazza Barberini. L'acqua partiva dalle sorgenti di Pantano, al ventesimo chilometro della Casilina, e faceva ventiquattro chilometri.",
+  "raddoppio": "Il primo a dirigere i lavori sbagliò il progetto. Che cosa rischiava di non succedere?",
+  "raddoppio_risposta": "L'acqua non sarebbe arrivata a Roma: finì il lavoro un altro, Giovanni Fontana.",
+  "epoca": "fine Cinquecento",
+  "tema": "acqua e fontane",
+  "storia": "Alla fine del Cinquecento papa Sisto V vuole l'acqua sul colle del Quirinale. La va a prendere a Pantano, dopo Finocchio, dove stavano anche le sorgenti di un acquedotto degli antichi romani. I lavori cominciano nel 1585. Il primo a dirigerli sbaglia il progetto: così l'acqua non sarebbe arrivata in città. Il lavoro passa a Giovanni Fontana, e nel 1587 l'opera è finita. L'acquedotto si chiama Felice, dal nome di battesimo del papa. Da lì hanno preso acqua la fontana del Mosè e, più di cinquant'anni dopo, quella del Tritone.",
+  "legame": "Pantano Borghese, dopo Finocchio, al ventesimo chilometro della Casilina.",
+  "luogo": "Pantano Borghese, via Casilina",
+  "S": 8,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Ancient History Sites, Acqua Felice",
+    "url": "https://www.ancient-history-sites.com/?p=122770",
+    "conferma": "fatto: sorgente a Pantano, chilometro 20 della Casilina, errori di progetto, Giovanni Fontana, Tritone tra le fontane servite"
+   },
+   {
+    "titolo": "Wikipedia, Acquedotto Felice",
+    "url": "https://it.wikipedia.org/wiki/Acquedotto_Felice",
+    "conferma": "legame e fatto: sorgenti a Pantano Borghese vicino a Finocchio, 1585-1587, Tritone e Mosè"
+   },
+   {
+    "titolo": "Municipio Roma VI, Archeologia, cultura e paesaggio: guida ai siti del Municipio VI (2020)",
+    "url": "https://www.comune.roma.it/web-resources/cms/documents/Guida_Archeologica_Mun_06.pdf",
+    "conferma": "legame: le sorgenti di Pantano Borghese servirono prima l'acquedotto Alessandrino e poi l'Acqua Felice"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Trevi e Quattro Fiumi prendono l'acqua Vergine: sicuramente sbagliate. La fontana del Tritone è del Seicento: non dire che la fece Sisto V.",
+  "verifica": "confermato dopo la correzione: chi sbagliò dirigeva i lavori, le fonti non lo chiamano ingegnere; la fontana del Tritone è del 1642-1643, più di cinquant'anni dopo l'acquedotto, e ora si capisce. Trevi e Quattro Fiumi prendono l'Acqua Vergine, che nasce a Salone: sicuramente sbagliate",
+  "punteggio": 8.0,
+  "id": "borghesiana-finocchio--quizzone--a-quale-fontana-famosa-arriva-l-acqua-di-pantano-b",
+  "account": "borghesiana-finocchio"
  }
 ]
