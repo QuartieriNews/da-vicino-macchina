@@ -1,0 +1,33 @@
+{
+ "nome": "pt-toto",
+ "rubrica": "il-quizzone",
+ "durata": 48.5,
+ "quando": "2026-12-28T22:53",
+ "movimento": 4.27,
+ "cambi": 23,
+ "fermo": 1,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 3.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.77,
+ "prima_frase": "Totò fa il professore, su una terrazza di Casal Bertone!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "segui": [
+  26.4,
+  0.54
+ ],
+ "parole_capite": 0.88,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Totò nella prima parola e lavagna con il punto interrogativo dal primo fotogramma; i nomi degli attori sui lenzuoli si leggono anche senza audio; il raddoppio (che cosa trovano in cucina) lo sanno in tanti e invita a rispondere. Aggiunta la striscia Scrivilo nei commenti."
+}
