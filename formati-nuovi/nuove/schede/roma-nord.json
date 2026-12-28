@@ -494,5 +494,86 @@
   "id": "cassia--chi-era--via-tiberina",
   "account_prima": "cassia",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "titolo": "Perché la stazione di Vigna Clara è rimasta chiusa 32 anni?",
+  "domanda": "Perché la stazione di Vigna Clara, costruita per i Mondiali, è rimasta chiusa 32 anni?",
+  "gancio": "A Vigna Clara c'è una stazione fatta per i Mondiali di calcio del 1990. È servita per sei partite, poi è rimasta chiusa 32 anni.",
+  "risposta": "Perché serviva solo a portare i tifosi all'Olimpico per Italia '90: finiti i Mondiali le istituzioni locali non si mostrarono interessate a usarla. Poi sono arrivati i cedimenti nella galleria e il ricorso di chi abita lì vicino, preoccupato per le vibrazioni dei treni.",
+  "dettaglio": "La ferrovia era lì da molto prima: cominciata prima della guerra, per motivi militari, e poi lasciata incompiuta.",
+  "sotto": "Lungo la linea c'è una galleria di circa 4,4 chilometri, la Cassia-Monte Mario: un tubo lungo e buio. Negli anni la galleria ha avuto dei cedimenti e alcuni pezzi di binario sono stati tolti per metterla in sicurezza. In cima alla linea, la stazione chiusa.",
+  "storia": "Prima della guerra si comincia una ferrovia ad anello intorno a Roma, per motivi militari, ma resta incompiuta. Nel 1990 arrivano i Mondiali: si rimette un binario e a Vigna Clara nasce una stazione, per portare i tifosi allo stadio Olimpico. Apre il 9 giugno 1990 e serve per le partite di Roma, sei in tutto. Poi si chiude. Con gli anni la galleria ha dei cedimenti e alcuni pezzi di binario vengono tolti per metterla in sicurezza. Nel 2014 si decide di rimettere a posto la stazione, ma c'è anche il ricorso di chi abita vicino e teme le vibrazioni: i tempi si allungano ancora. I treni ripartono il 13 giugno 2022: 32 anni dopo.",
+  "legame": "Stazione di Vigna Clara: quartiere Vigna Clara, controllato sulla mappa (41.9492, 12.4711).",
+  "luogo": "Stazione di Vigna Clara",
+  "S": 9,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "AGI, È stata riaperta la stazione di Vigna Clara (13/6/2022)",
+    "url": "https://www.agi.it/cronaca/news/2022-06-13/roma-riapre-dopo-30-anni-stazione-vigna-clara-a-roma-17078456/",
+    "conferma": "legame e fatto: Italia '90, poco più di una settimana, ricorso per le vibrazioni, riapertura"
+   },
+   {
+    "titolo": "Ferrovie.it, comunicato del Gruppo FS (9/4/2015)",
+    "url": "https://www.ferrovie.it/portale/articoli/738/pdf",
+    "conferma": "fatto: linea fatta per esigenze militari prima della guerra e mai usata, un binario per Italia '90, chiusa di nuovo, cedimenti, galleria di 4,4 km"
+   },
+   {
+    "titolo": "Trasporti-Italia, riapre dopo 32 anni la stazione Vigna Clara (13/6/2022)",
+    "url": "https://www.trasporti-italia.com/?p=52274",
+    "conferma": "data: 32 anni, 13 giugno 2022"
+   },
+   {
+    "titolo": "Wikipedia, Stazione di Vigna Clara",
+    "url": "https://it.wikipedia.org/wiki/Stazione_di_Vigna_Clara",
+    "conferma": "data: 9 giugno 1990, sei gare, ricorso dei residenti"
+   }
+  ],
+  "immagini": "Su Commons c'è una categoria sulla stazione di Vigna Clara (da controllare).",
+  "dubbi": "Le fonti non dicono lo stesso numero di giorni: «otto giorni» (Blitz, non riaperto nel controllo), «poco più di una settimana» (AGI), sei partite tra il 9 giugno e la fine dei Mondiali (Wikipedia): non dare i giorni, dire «sei partite». Per Wikipedia nei mesi dopo la chiusura la stazione servì ancora ogni tanto per eventi ferroviari: non dire «mai più usata». Sulla data del ricorso le fonti non sono chiare (2002 per Wikipedia, dopo il 2014 per come lo racconta AGI): non dare l'anno. Non confondere con la stazione Farneto, altra stazione dei Mondiali, vicino all'Olimpico. Nel 1993 ci fu un sequestro per presunte irregolarità: non parlarne. Il 9 settembre 2026 un incendio ha danneggiato gli impianti; RFI annunciava la riapertura per il 12 ottobre, ma non abbiamo la conferma (notizia non ricontrollata): non dire «oggi i treni passano», dire «nel 2022 sono ripartiti i treni».",
+  "rubrica": "perche",
+  "verifica": "confermato dopo la correzione: riscontrate le date 9 giugno 1990 (Wikipedia) e 13 giugno 2022 (Wikipedia, Trasporti-Italia, AGI), i 32 anni (Trasporti-Italia), la ferrovia fatta prima della guerra per motivi militari, i cedimenti, la galleria di 4,4 km (comunicato FS su Ferrovie.it) e il ricorso per le vibrazioni (AGI, Wikipedia). Corretto: la durata dell'apertura, perché le fonti non concordano («poco più di una settimana» per AGI, sei partite dal 9 giugno a fine Mondiali per Wikipedia): ora si dice «sei partite». «Nessuno chiese di tenerla aperta» diventa «le istituzioni locali non si mostrarono interessate» (FS). Il ricorso non è messo dopo il 2014, perché Wikipedia lo data al 2002. Tolti solo alcuni pezzi di binario, non tutti (FS). La ferrovia era «cominciata» e mai finita (Wikipedia).",
+  "punteggio": 8.75,
+  "id": "roma-nord--perche--perche-la-stazione-di-vigna-clara-e-rimasta-chiusa",
+  "account": "roma-nord"
+ },
+ {
+  "titolo": "Perché a Prima Porta una villa imperiale si chiamava «alle galline bianche»?",
+  "domanda": "Perché a Prima Porta la villa della moglie di Augusto si chiamava «alle galline bianche»?",
+  "gancio": "Gli antichi raccontano che un'aquila fece cadere una gallina bianca in braccio alla moglie di Augusto. E a Prima Porta una villa imperiale prese il nome dalle galline.",
+  "risposta": "Per un prodigio raccontato dagli antichi: un'aquila lasciò cadere in grembo a Livia una gallina bianca con un rametto di alloro nel becco. Gli indovini dissero di allevare la gallina e i suoi pulcini e di piantare il rametto.",
+  "dettaglio": "Da quel rametto, si racconta, nacque un boschetto: lì gli imperatori coglievano l'alloro per i trionfi. E Svetonio racconta che nell'ultimo anno di Nerone il boschetto seccò tutto e le galline morirono.",
+  "sotto": "Nella villa c'è una stanza mezza interrata che aveva un giardino dipinto sulle pareti: piante, fiori, uccelli. Le pitture sono state staccate nel 1951 e oggi sono a Palazzo Massimo. Sopra si disegnano l'aquila, la gallina, il boschetto di alloro.",
+  "storia": "Livia, la moglie di Augusto, ha una villa sulla via Flaminia, a Prima Porta, sopra il Tevere. Gli antichi raccontano che un giorno un'aquila le lascia cadere in grembo una gallina bianca, viva, con un ramo di alloro nel becco. Gli indovini ordinano di allevare la gallina e i pulcini e di piantare il ramo. Nasce un boschetto: da lì vengono i rami di alloro dei trionfi. Svetonio racconta che, quando moriva un imperatore, seccava anche l'alloro piantato da lui. E che nell'ultimo anno di Nerone secca tutto il boschetto e muoiono tutte le galline. Oggi sulla terrazza della villa il giardino è stato rifatto, con più di 60 piante: forse il boschetto degli allori era proprio lì.",
+  "legame": "Villa di Livia, via della Villa di Livia: quartiere Prima Porta sulla mappa (coordinate di Wikipedia 42.0021, 12.4936).",
+  "luogo": "Villa di Livia, Prima Porta",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Villa di Livia a Prima Porta",
+    "url": "https://turismoroma.it/it/luoghi/villa-di-livia-prima-porta",
+    "conferma": "legame e fatto: ad gallinas albas, aquila, alloro, sala dipinta, 1951, Palazzo Massimo, giardino della terrazza rifatto con più di 60 piante"
+   },
+   {
+    "titolo": "Davide Faoro, Le bianche (e sacre) galline di Livia, Rivista DILEF 2023",
+    "url": "https://flore.unifi.it/retrieve/0bc479fe-0b21-4109-b4b7-6791639d7973/2_Faoro.pdf",
+    "conferma": "fatto: Plinio 15,136-137, Svetonio Galba 1, l'ultimo anno di Nerone, villa a Prima Porta"
+   },
+   {
+    "titolo": "Wikipedia, Villa di Livia",
+    "url": "https://it.wikipedia.org/wiki/Villa_di_Livia",
+    "conferma": "legame e fatto: leggenda, nome, 1951"
+   }
+  ],
+  "immagini": "Commons: categoria sulla villa di Livia; il giardino dipinto è a Palazzo Massimo.",
+  "dubbi": "È una leggenda: dire «gli antichi raccontano» o «si racconta». Non sicuro se il prodigio sia prima o dopo le nozze: non dirlo. Le coordinate di Turismo Roma cadono un po' più a nord, nel cimitero Flaminio: quelle di Wikipedia e il nome del posto dicono Prima Porta.",
+  "rubrica": "perche",
+  "verifica": "confermato dopo la correzione: riscontrati il nome «ad gallinas albas», il prodigio dell'aquila con la gallina e l'alloro, il boschetto dei trionfi, il 1951 e Palazzo Massimo (Turismo Roma, Wikipedia); Plinio 15,136-137 e Svetonio, Galba 1, con il boschetto secco e le galline morte sotto Nerone (saggio di Faoro). Corretto: il gancio dava la leggenda come un fatto e metteva la caduta della gallina a Prima Porta, ora dice «gli antichi raccontano». Nel dettaglio l'ultimo anno di Nerone è attribuito a Svetonio. Nel dipinto Turismo Roma parla di uccelli, fiori e arbusti: tolti «alberi» e «tutte le pareti». Oggi: Turismo Roma parla di un giardino sulla terrazza rifatto con più di 60 piante, «forse» il boschetto antico; tolto «gli allori sono stati ripiantati», che dava per certo il luogo.",
+  "punteggio": 8.65,
+  "id": "roma-nord--perche--perche-a-prima-porta-una-villa-imperiale-si-chiama",
+  "account": "roma-nord"
  }
 ]
