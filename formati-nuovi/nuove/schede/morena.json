@@ -168,5 +168,83 @@
   "punteggio": 8.4,
   "id": "morena--perche--perche-un-papa-ha-voluto-l-acqua-di-morena",
   "account": "morena"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa usciva dalla FATME, la grande fabbrica di via Anagnina?",
+  "domanda": "Che cosa usciva dalla FATME, la grande fabbrica di via Anagnina?",
+  "a": "Frigoriferi",
+  "b": "Motorini",
+  "c": "Telefoni e centrali telefoniche",
+  "giusta": "c",
+  "gancio": "In via Anagnina c'era una fabbrica con circa quattromila persone. Quello che faceva è finito in tante case italiane.",
+  "spiegazione": "FATME vuol dire Fabbrica Apparecchiature Telefoniche e Materiale Elettrico. Dalla metà degli anni Sessanta era in via Anagnina 203, e ha montato tante centrali telefoniche italiane.",
+  "raddoppio": "Quante persone ci lavoravano nei tempi d'oro?",
+  "raddoppio_risposta": "Circa quattromila, tra gli operai della produzione e gli impiegati di uffici e laboratori.",
+  "epoca": "anni Sessanta-Novanta",
+  "tema": "lavoro",
+  "storia": "La FATME nasce a Roma nel 1918. Per anni sta sull'Appia Nuova, poi, a metà degli anni Sessanta, si sposta in una fabbrica nuova in via Anagnina 203. Ci lavorano circa quattromila persone, e molti operai vengono ad abitare a Morena. Fanno telefoni, centralini e le grandi centrali che collegano le telefonate. Nel 1982 installano a Napoli una centrale digitale: occupa sette volte meno spazio di quelle di prima. Negli anni Novanta il nome sparisce: diventa tutto Ericsson, l'azienda svedese che era dentro da decenni.",
+  "legame": "Via Anagnina 203, Gregna Sant'Andrea (sulla mappa cade nella pagina Morena).",
+  "luogo": "Via Anagnina 203",
+  "S": 7,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, FATME",
+    "url": "https://it.wikipedia.org/wiki/FATME",
+    "conferma": "fatto e data: nome per esteso, 1918, via Anagnina 203 dalla metà degli anni Sessanta, circa 4.000 dipendenti, prodotti, prima centrale digitale, fine del marchio"
+   },
+   {
+    "titolo": "Carte in Regola, Morena",
+    "url": "https://www.carteinregola.it/wp-content/uploads/2013/10/morena.pdf",
+    "conferma": "legame: stabilimento FATME negli anni Sessanta e arrivo degli operai a Morena"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Niente marchio Ericsson nel disegno. Buona domanda finale: chi in famiglia ci ha lavorato?",
+  "verifica": "confermato dopo la correzione: risposta giusta certa, le due sbagliate false. 1) «ce l'avevano in casa tutti» non è nelle fonti, tolto; 2) quattromila è «circa» nella fonte, aggiunto nel gancio; 3) «la prima centrale digitale d'Italia» sta solo su Wikipedia e ho un dubbio mio, non controllato (mi risulta una centrale digitale sperimentale a Torino negli anni Settanta): tolto il primato, resta il fatto; 4) «tra operai, impiegati e laboratori» sistemato secondo la fonte. Tornano: nome per esteso, 1918, Appia Nuova, via Anagnina 203 dalla metà degli anni Sessanta, operai venuti ad abitare a Morena, fine del nome tra il 1993 e il 1994, Ericsson presente dagli anni Venti. Che il civico 203 cada in Gregna Sant'Andrea non è nelle fonti: viene dalla mappa.",
+  "punteggio": 7.95,
+  "id": "morena--quizzone--che-cosa-usciva-dalla-fatme-la-grande-fabbrica-di-",
+  "account": "morena"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Perché a Centroni c'è una zona che si chiama «Combattenti»?",
+  "domanda": "Perché a Centroni c'è una zona che si chiama «Combattenti»?",
+  "a": "Per le vigne date ai reduci",
+  "b": "Per una battaglia dei Romani",
+  "c": "Per una palestra di pugilato",
+  "giusta": "a",
+  "gancio": "A Centroni, vicino a Morena, c'è una zona che la gente chiama «Combattenti». Ma il nome non viene da una battaglia.",
+  "spiegazione": "Dopo la Prima guerra mondiale quei terreni furono divisi e dati ai soldati tornati a casa. Era la terra delle vigne. Il nome è rimasto a loro: i Combattenti.",
+  "raddoppio": "Dove si leggono ancora i loro nomi?",
+  "raddoppio_risposta": "Su una lapide in via Anagnina, vicino a vicolo Anagnino.",
+  "epoca": "primo dopoguerra",
+  "tema": "borgata e vigne",
+  "storia": "Finita la Grande Guerra, gran parte delle terre dei grandi proprietari viene espropriata e data agli ex combattenti. Ai Centroni i reduci ricevono il loro pezzo di campagna: molti abitano a Grottaferrata. Sono gli anni dei primi vigneti della zona. All'entrata della borgata, su via Anagnina, una lapide ricorda i nomi di chi ebbe la terra. Le vigne sono durate a lungo, poi la borgata è cresciuta in fretta. Il soprannome è rimasto.",
+  "legame": "Centroni, via Anagnina all'altezza di vicolo Anagnino (pagina Morena).",
+  "luogo": "Via Anagnina, vicolo Anagnino",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Centroni",
+    "url": "https://it.wikipedia.org/wiki/Centroni",
+    "conferma": "fatto e legame: «zona combattenti», vigne assegnate ai reduci, lapide in via Anagnina vicino a vicolo Anagnino"
+   },
+   {
+    "titolo": "Carte in Regola, Morena",
+    "url": "https://www.carteinregola.it/wp-content/uploads/2013/10/morena.pdf",
+    "conferma": "fatto: dopo la guerra 1915-1918 terre espropriate e date agli ex combattenti, primi vigneti"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non dire che lì non si è mai combattuto: nel giugno del 1944 a Morena ci furono scontri.",
+  "verifica": "confermato dopo la correzione: risposta giusta certa, le due sbagliate false. 1) «ci piantarono le vigne»: le fonti non sono d'accordo (per Wikipedia furono assegnate le vigne già lottizzate, per Carte in Regola i vigneti sorsero dopo la cessione delle terre), ora non si dice chi le piantò; 2) «le vigne sono quasi sparite, sotto le case» non è scritto così: Wikipedia dice che c'erano «fino a pochi anni fa» e che la borgata è cresciuta in fretta, frase ammorbidita; 3) le terre dei grandi proprietari espropriate sono «in gran parte», non «una parte». Tornano: primo dopoguerra, reduci in molti casi di Grottaferrata, vigneti anche ai Centroni, lapide in via Anagnina vicino a vicolo Anagnino. Della lapide «ancora oggi» parla solo Wikipedia: meglio vederla di persona prima dell'uscita.",
+  "punteggio": 8.35,
+  "id": "morena--quizzone--perche-a-centroni-c-e-una-zona-che-si-chiama-comba",
+  "account": "morena"
  }
 ]
