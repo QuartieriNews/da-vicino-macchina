@@ -665,5 +665,142 @@
   "punteggio": 7.75,
   "id": "nomentano-bologna--perche--perche-san-lorenzo-fuori-le-mura-e-fatta-di-due-ch",
   "account": "nomentano-bologna"
+ },
+ {
+  "domanda": "Che cosa c'era al posto del supermercato nel palazzone di viale XXI Aprile?",
+  "a": "Un cinema da 1.600 posti",
+  "b": "Una piscina coperta",
+  "c": "Una caserma dei pompieri",
+  "giusta": "a",
+  "gancio": "Vicino a piazza Bologna un supermercato ha preso il posto di una sala dove, si racconta, si esibiva un giovane Alberto Sordi.",
+  "spiegazione": "Nei Palazzi Federici, in viale XXI Aprile, c'era un cinema da 1.600 posti, che faceva anche spettacoli di varietà. Nel 1968 è diventato un supermercato.",
+  "raddoppio": "Quale film del 1977 racconta un solo giorno dentro quel palazzo?",
+  "raddoppio_risposta": "Una giornata particolare, di Ettore Scola.",
+  "epoca": "anni '30 - 1968",
+  "tema": "cinema e case",
+  "storia": "I Palazzi Federici, in viale XXI Aprile, li progetta Mario De Renzi e vengono costruiti tra il 1931 e il 1937. Dentro ci sono centinaia di appartamenti, decine di negozi, un asilo e un cinema da 1.600 posti. Fino agli anni Cinquanta la sala fa anche teatro di varietà: si racconta che ci siano passati Wanda Osiris, Renato Rascel, Aldo Fabrizi e un giovane Alberto Sordi. Nel 1968 il cinema diventa un supermercato. Il palazzo finisce anche al cinema: nel cortile con la fontana si girano le scene di folla di «Una giornata particolare», il film di Ettore Scola del 1977, con Marcello Mastroianni. Una sorpresa: secondo uno studio sul film, le terrazze che si vedono non sono quelle del palazzo, ma quelle dell'Istituto Eastman, in viale Regina Margherita.",
+  "legame": "Palazzi Federici, viale XXI Aprile: quartiere Nomentano, vicino a piazza Bologna, controllato sulla mappa.",
+  "luogo": "Palazzi Federici, viale XXI Aprile",
+  "S": 8,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "FilmTv, Palazzi Federici e «Una giornata particolare» (11/7/2023)",
+    "url": "https://www.filmtv.it/articoli/840/palazzi-federici-e-una-giornata-particolare/",
+    "conferma": "legame e fatto: cinema-teatro da 1.600 posti, supermercato nel 1968, film"
+   },
+   {
+    "titolo": "in_bo, Alessandra Carlini, articolo su De Renzi e «Una giornata particolare» (2020)",
+    "url": "https://in-bo.unibo.it/article/download/10442/11695/40425",
+    "conferma": "fatto: cinema da 1.600 posti diventato supermercato, cortili del film, terrazze all'Eastman"
+   },
+   {
+    "titolo": "Wikipedia, Palazzi Federici",
+    "url": "https://it.wikipedia.org/wiki/Palazzi_Federici",
+    "conferma": "fatto: 1968, varietà, Sordi, Fabrizi, Rascel, Osiris"
+   }
+  ],
+  "dubbi": "Gli appartamenti sono 442 o 650 a seconda delle fonti: dire «centinaia». I negozi 70 o 100: dire «decine». Sordi, Fabrizi, Rascel e Osiris sono solo su Wikipedia: dire «si racconta». Non controllato se il supermercato c'è ancora oggi: dire «è diventato un supermercato». Le terrazze all'Eastman e gli appartamenti ricostruiti in studio li dice solo in_bo; Wikipedia chiama il palazzo «unico scenario» del film: dire «secondo uno studio sul film». Non nominare l'attrice, vivente. Nel palazzo ci sono tre pietre d'inciampo: non scherzarci.",
+  "immagini": "",
+  "rubrica": "quizzone",
+  "titolo": "Che cosa c'era al posto del supermercato nel palazzone di viale XXI Aprile?",
+  "verifica": "confermato dopo la correzione: il gancio diceva che Sordi si esibiva «tra gli scaffali», che non è vero alla lettera: la sala c'era prima del supermercato. Ho aggiunto «si racconta» per gli artisti, perché li nomina solo Wikipedia. Le terrazze: lo dice l'articolo di Alessandra Carlini su in_bo (nota 27), non è certo che siano parole del regista, quindi ora «secondo uno studio sul film». Tolto «nel 1977 Scola sceglie i cortili»: il 1977 è l'anno del film. Riscontrato: De Renzi, 1931-1937, 1.600 posti, asilo (FilmTv e in_bo); 1968 (FilmTv e Wikipedia); quartiere Nomentano (FilmTv e Wikipedia); film del 1977 (FilmTv e Wikipedia). Le due risposte sbagliate non compaiono in nessuna fonte tra i servizi del palazzo.",
+  "punteggio": 8.6,
+  "id": "nomentano-bologna--quizzone--che-cosa-c-era-al-posto-del-supermercato-nel-palaz",
+  "account": "nomentano-bologna"
+ },
+ {
+  "domanda": "Che cosa nacque nel 1907 in un palazzo popolare di via dei Marsi?",
+  "a": "La mensa dei ferrovieri",
+  "b": "La prima scuola Montessori",
+  "c": "La squadra di calcio della Roma",
+  "giusta": "b",
+  "gancio": "Nel 1907, in un palazzo popolare di San Lorenzo, una dottoressa inaugura una stanza. Da quella stanza parte qualcosa che esiste ancora oggi.",
+  "spiegazione": "Il 6 gennaio 1907, in via dei Marsi, Maria Montessori aprì la prima Casa dei Bambini. Accoglieva una cinquantina di bambini di quei palazzi, che di giorno restavano soli.",
+  "raddoppio": "Quanti giocattoli c'erano, il primo giorno, per quei bambini?",
+  "raddoppio_risposta": "Nessuno: Montessori raccontò che non c'erano giocattoli e nemmeno una vera maestra.",
+  "epoca": "1907",
+  "tema": "scuola",
+  "storia": "All'inizio del Novecento San Lorenzo è un quartiere pieno di gente povera. Una società immobiliare sistema i palazzi e li dà alle famiglie, ma una cinquantina di bambini resta senza nessuno che li guardi. L'idea è riunirli di giorno in una stanza. Per occuparsene viene chiamata una dottoressa, Maria Montessori. Il 6 gennaio 1907, in via dei Marsi, si inaugura la Casa dei Bambini, per i piccoli dai tre anni in su. Anni dopo lei racconta che all'inizio non c'era niente: né giocattoli, né una maestra. L'edificio esiste ancora, e una targa del 2007 ricorda i cento anni.",
+  "legame": "Via dei Marsi, San Lorenzo: quartiere San Lorenzo.",
+  "luogo": "Via dei Marsi, San Lorenzo",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Association Montessori Internationale, First Casa dei Bambini",
+    "url": "https://montessori-ami.org/news/day-first-casa-dei-bambini",
+    "conferma": "fatto: 6 gennaio 1907, circa 50 bambini, niente giocattoli né maestra"
+   },
+   {
+    "titolo": "Rome the Second Time, San Lorenzo, where Maria Montessori got her start (9/11/2024)",
+    "url": "https://www.romethesecondtime.com/2024/11/san-lorenzo-where-maria-montessori-got.html",
+    "conferma": "legame: via dei Marsi 58, edificio ancora in piedi, targa del 2007"
+   },
+   {
+    "titolo": "La Tecnica della Scuola, La Casa dei bambini di Montessori (7/1/2022)",
+    "url": "https://www.tecnicadellascuola.it/la-casa-dei-bambini-di-montessori-115-anni-fa-la-prima-fu-aperta-a-roma",
+    "conferma": "legame e data: via dei Marsi, 6 gennaio 1907, dai tre ai sei anni"
+   }
+  ],
+  "dubbi": "Le fonti danno numeri civici diversi (53, 56, 58): dire solo «via dei Marsi». Una donna di quarant'anni guardava i bambini: per questo si dice «nemmeno una vera maestra».",
+  "immagini": "La facciata si ridisegna.",
+  "rubrica": "quizzone",
+  "titolo": "Che cosa nacque nel 1907 in un palazzo popolare di via dei Marsi?",
+  "verifica": "confermato dopo la correzione: il gancio diceva già la risposta (scuola Montessori): riscritto. Tolti «figli di operai», «mentre i genitori lavoravano» e «fanno danni»: non li ho riscontrati nelle tre fonti. L'età: «3-6 anni» per La Tecnica della Scuola, «3-7» per Rome the Second Time, quindi «dai tre anni in su». La risposta c «Il primo asilo notturno» era discutibile (anche la Casa dei Bambini era una specie di asilo): sostituita con una sicuramente falsa, perché la Roma è nata nel 1927 (conoscenza generale, non nelle fonti della scheda). Riscontrato: 6 gennaio 1907 (tutte e tre le fonti), via dei Marsi a San Lorenzo (La Tecnica della Scuola e Rome the Second Time), una cinquantina di bambini, niente giocattoli e niente maestra raccontati da Montessori nel 1942 (AMI), edificio ancora in piedi e targa del 2007 (Rome the Second Time).",
+  "punteggio": 8.35,
+  "id": "nomentano-bologna--quizzone--che-cosa-nacque-nel-1907-in-un-palazzo-popolare-di",
+  "account": "nomentano-bologna"
+ },
+ {
+  "domanda": "Che cosa fabbricava dal 1952 l'Istituto di Sanità di viale Regina Elena?",
+  "a": "La birra",
+  "b": "Il sapone",
+  "c": "La penicillina",
+  "giusta": "c",
+  "gancio": "All'Istituto Superiore di Sanità lavorava un premio Nobel. E mandava avanti una fabbrica.",
+  "spiegazione": "L'Istituto Superiore di Sanità aveva una sua fabbrica di penicillina, pronta nel 1952. La gestiva Ernst Boris Chain, premio Nobel proprio per la penicillina, che lasciò Oxford per Roma.",
+  "raddoppio": "Con chi divise il Nobel del 1945 il professor Chain?",
+  "raddoppio_risposta": "Con Alexander Fleming e Howard Florey.",
+  "epoca": "1952",
+  "tema": "scienza",
+  "storia": "Nel 1946 gli aiuti internazionali offrono all'Italia un impianto per produrre penicillina. Il direttore dell'Istituto Superiore di Sanità, Domenico Marotta, chiama a Roma Ernst Boris Chain, che nel 1945 ha vinto il Nobel con Fleming e Florey. Nel febbraio 1948 c'è la cerimonia per la nuova fabbrica, con De Gasperi. Nel 1952 l'impianto è pronto. Al centro di ricerca di Chain arrivano anche studiosi da fuori, e lui resta a Roma fino agli anni Sessanta. Alcuni dei fermentatori più piccoli sono rimasti in uso all'Istituto anche dopo.",
+  "legame": "Istituto Superiore di Sanità, viale Regina Elena 299: quartiere Sapienza, controllato sulla mappa (41.9044, 12.5181).",
+  "luogo": "Istituto Superiore di Sanità, viale Regina Elena",
+  "S": 9,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Museo dell'Istituto Superiore di Sanità",
+    "url": "https://turismoroma.it/it/node/257",
+    "conferma": "legame: viale Regina Elena 299; l'Istituto produceva penicillina"
+   },
+   {
+    "titolo": "Mauro Capocci, A Chain is gonna come, Dynamis 2011",
+    "url": "https://ddd.uab.cat/pub/dynamis/dynamis_a2011v31n2/dynamis_a2011v31n2p343.pdf",
+    "conferma": "fatto e date: Chain da Oxford a Roma, UNRRA 1946, cerimonia di febbraio 1948, impianto pronto a giugno 1952, fabbrica a qualche centinaio di metri dall'edificio principale"
+   },
+   {
+    "titolo": "Himetop, Old ISS Penicillin Plant",
+    "url": "https://himetop.unicampus.it/old-iss-penicillin-plant/",
+    "conferma": "fatto: fabbrica dell'Istituto a Roma, produzione dal 1952, fermentatori piccoli ancora usati (non dà la via)"
+   },
+   {
+    "titolo": "Wikipedia, Ernst Boris Chain",
+    "url": "https://it.wikipedia.org/wiki/Ernst_Boris_Chain",
+    "conferma": "fatto: Nobel 1945 con Fleming e Florey, fabbrica dell'Istituto gestita da Chain e inaugurata nel 1952"
+   }
+  ],
+  "dubbi": "La fabbrica era a qualche centinaio di metri dall'edificio principale: dire «la fabbrica dell'Istituto», non «dentro il palazzo». Una fonte chiama «inaugurazione» la cerimonia del febbraio 1948, l'altra «prima pietra»: dire «cerimonia». L'anno di arrivo di Chain è 1947 o 1948 e quello di partenza 1961 o 1963 a seconda delle fonti: non dirli. Non parlare del processo a Marotta.",
+  "immagini": "",
+  "rubrica": "quizzone",
+  "titolo": "Che cosa fabbricava dal 1952 l'Istituto di Sanità di viale Regina Elena?",
+  "verifica": "confermato dopo la correzione: il controllo separato ha confermato il fatto (impianto pronto a giugno 1952, Chain, Nobel del 1945, cerimonia del febbraio 1948, UNRRA nel 1946) su Capocci, Himetop e Wikipedia, ma chiedeva una fonte con l'indirizzo. Il turno di ricerca l'ha trovata dopo: Turismo Roma, Museo dell'Istituto, viale Regina Elena 299, che nomina anche la produzione di penicillina. Corretti gancio, spiegazione e storia: tolti «davanti al Policlinico» e la penicillina che scarseggia.",
+  "punteggio": 8.4,
+  "id": "nomentano-bologna--quizzone--che-cosa-fabbricava-dal-1952-l-istituto-di-sanita-",
+  "account": "nomentano-bologna"
  }
 ]
