@@ -749,5 +749,54 @@
   "punteggio": 8.75,
   "id": "fidene-serpentara--quizzone--di-che-edificio-era-il-mosaico-dentro-porta-di-rom",
   "account": "fidene-serpentara"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Con che arma uscirono in battaglia gli abitanti di Fidene?",
+  "domanda": "Fidene contro Roma, 426 avanti Cristo: con quale arma a sorpresa uscirono?",
+  "a": "Fiaccole accese",
+  "b": "Cani da guerra",
+  "c": "Carri con le falci",
+  "giusta": "a",
+  "gancio": "Una volta da Fidene uscì un'arma che spaventò i soldati romani. E non erano le spade.",
+  "spiegazione": "Livio racconta che dalle porte di Fidene uscì di corsa, come invasata, una folla enorme con le fiaccole accese, e per un po' i Romani si spaventarono. Poi strapparono le fiaccole ai nemici, combatterono anche loro con il fuoco e presero la città.",
+  "raddoppio": "Il comandante romano sgridò i suoi, che arretravano. A che cosa li paragonò?",
+  "raddoppio_risposta": "A uno sciame d'api cacciato dal fumo",
+  "epoca": "426 a.C.",
+  "tema": "battaglie",
+  "storia": "Nel 426 avanti Cristo Fidene si allea con Veio contro Roma. Livio racconta che i Romani hanno già messo in difficoltà i nemici, quando si aprono le porte della città ed esce di corsa una folla enorme con le fiaccole accese. È un modo di combattere mai visto: i Romani si spaventano e un'ala dell'esercito arretra. Il dittatore Mamerco Emilio li sgrida: vi fate cacciare dal fumo come uno sciame d'api? Ordina di strappare le fiaccole ai nemici e di rivoltare il fuoco contro Fidene. Quel giorno stesso i Romani entrano in città e la prendono.",
+  "legame": "Fidene: l'antica Fidenae stava sulle colline di Fidene e Villa Spada.",
+  "luogo": "Fidene",
+  "S": 9,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Tito Livio, Ab urbe condita IV, 31-34 (Wikisource, in latino)",
+    "url": "https://la.wikisource.org/wiki/Ab_Urbe_Condita/liber_IV",
+    "conferma": "alleanza con Veio, porte aperte, fiaccole accese, corsa da invasati, paura dei Romani, sciame d'api, fiaccole strappate, presa della città"
+   },
+   {
+    "titolo": "Wikipedia, Battaglia di Fidene (426 a.C.)",
+    "url": "https://it.wikipedia.org/wiki/Battaglia_di_Fidene_(426_a.C.)",
+    "conferma": "426 a.C., soldati usciti da Fidene urlanti e armati di fuochi, Romani in scompiglio, dittatore, città presa"
+   },
+   {
+    "titolo": "Wikipedia, Fidenae",
+    "url": "https://it.wikipedia.org/wiki/Fidenae",
+    "conferma": "legame con la Fidene di oggi, 426 a.C. data della tradizione"
+   },
+   {
+    "titolo": "Wikipedia (inglese), Aulus Cornelius Cossus",
+    "url": "https://en.wikipedia.org/wiki/Aulus_Cornelius_Cossus",
+    "conferma": "426 a.C., Romani nel panico, fuoco e fumo in battaglia, città presa"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il racconto è di Livio, che scrive secoli dopo: dire sempre «Livio racconta». L'anno 426 viene dalle voci di Wikipedia ed è la data tradizionale; la voce inglese su Fidenae parla di una conquista nel 435 a.C. Livio parla di «una folla enorme» uscita dalle porte di Fidene, non dice chi fossero uno per uno. Non dire che i Romani scapparono: si spaventarono «per un po'» e l'ala sinistra arretrò. Non dire che Fidene fu bruciata: il dittatore lo ordina a parole, ma Livio racconta solo la presa e il saccheggio.",
+  "verifica": "confermato dopo la correzione: riletto Livio IV, 31-34; reggono fiaccole, corsa da invasati, sciame d'api, fiaccole strappate e presa della città; corretti «fece scappare i Romani» (si spaventarono per un po' e un'ala arretrò), «a metà battaglia» (i nemici erano già in difficoltà dal primo scontro), «si apre una porta» (le porte) e «raccolsero le fiaccole» (le strapparono ai nemici)",
+  "punteggio": 8.4,
+  "id": "fidene-serpentara--quizzone--con-che-arma-uscirono-in-battaglia-gli-abitanti-di",
+  "account": "fidene-serpentara"
  }
 ]
