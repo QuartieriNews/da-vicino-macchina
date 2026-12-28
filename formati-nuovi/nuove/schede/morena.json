@@ -1,0 +1,91 @@
+[
+ {
+  "rubrica": "perche",
+  "titolo": "Perché la seconda università di Roma è nata in un motel?",
+  "domanda": "Perché le prime lezioni dell'università di Tor Vergata si fecero in un motel?",
+  "gancio": "Sette piani, trecento camerette. Era un motel: diventò la seconda università di Roma.",
+  "risposta": "Perché nel 1982 l'università esisteva sulla carta, ma a Tor Vergata non c'era ancora un mattone: sui terreni pascolavano le pecore. Così comprarono un motel alla Romanina.",
+  "dettaglio": "Un professore deluso ci scherzò con il giornale: mai un'università aveva avuto tanti gabinetti. Il motel costò 16 miliardi e mezzo di lire.",
+  "sotto": "Lo spaccato del motel: sette piani di camerette che diventano aule, uffici e segreteria. Accanto, il grande prato di Tor Vergata vuoto, con le pecore.",
+  "storia": "La seconda università di Roma si aspettava da venticinque anni. Una prima legge è del 1972, quella decisiva è del 3 aprile 1979. Ma nel 1982 i terreni di Tor Vergata sono ancora vuoti. A marzo si compra per 16 miliardi e mezzo di lire un motel alla Romanina: sette piani, 300 camerette, poche sale grandi. A settembre aprono le iscrizioni: più di duemila posti, all'inizio si presentano in circa 360. Le lezioni cominciano lì alla fine dell'anno. Nel marzo 1983 gli studenti sono 900 e non c'è neppure il bar. Oggi l'ateneo occupa circa 600 ettari.",
+  "legame": "L'università è quella di Tor Vergata, nel municipio. Il motel era alla Romanina, a otto chilometri dai terreni.",
+  "luogo": "Tor Vergata e La Romanina",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "punteggio": 8.65,
+  "fonti": [
+   {
+    "titolo": "L'Unità, 26 settembre 1982, cronaca di Roma (p. 17 stampata, file page_013), «Ore 9, lezione nel motel»",
+    "url": "https://archivio.unita.news/assets/main/1982/09/26/page_013.pdf",
+    "conferma": "fatto e date: motel, piani, camere, prezzo, iscritti, pecore"
+   },
+   {
+    "titolo": "L'Unità, 27 marzo 1983, cronaca di Roma (p. 20 stampata, file page_016), «Tor Vergata: dal motel al sogno difficile del campus americano»",
+    "url": "https://archivio.unita.news/assets/main/1983/03/27/page_016.pdf",
+    "conferma": "fatto: l'ateneo nel motel, 900 studenti"
+   },
+   {
+    "titolo": "Università di Roma Tor Vergata, Campus",
+    "url": "https://web-2022.uniroma2.it/it/percorso/campus",
+    "conferma": "legame e data: attività didattica dal 1982, circa 600 ettari"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La Romanina è nelle zone della pagina Cinecittà: non rifare la stessa storia lì. Le fonti del 1982 danno date diverse per l'inizio delle lezioni (15 novembre o dicembre): dire «alla fine del 1982». Nel settembre 1982 L'Unità descrive il motel come un palazzo «non ultimato», con i lavori in corso: non dire che ci avevano dormito dei clienti. Non si è cercato che cosa c'è oggi nell'edificio.",
+  "verifica": "confermato dopo la correzione: motel, sette piani, 300 camerette, prezzo, pecore, circa 360 domande e 900 studenti ci sono nelle fonti. Aggiunta la prima legge del 1972: «la legge arriva nell'aprile 1979» faceva sembrare che fosse la sola. La distanza tra il motel e i terreni è di otto chilometri, lo dice L'Unità. Corretti i numeri di pagina del giornale: 13 e 16 sono i numeri dei file, le pagine stampate sono 17 e 20.",
+  "id": "torre-angela--perche--perche-la-seconda-universita-di-roma-e-nata-in-un-motel",
+  "account": "morena",
+  "rank": 7,
+  "account_prima": "torre-angela",
+  "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "vip",
+  "persona": "Emanuela Fanelli (Roma, 1986)",
+  "chi_e": "attrice e comica, la spalla di «Una pezza di Lundini», due David di Donatello come miglior attrice non protagonista,…",
+  "gancio": "Emanuela Fanelli è nata e cresciuta a Morena",
+  "storia": "«Sono nata e cresciuta a Morena, periferia di Roma che non ha niente a che vedere con il Bronx: un posto tranquillo, per famiglie», ha raccontato a Sorrisi. Morena era «un po' lontana da tutto»: il sabato, per andare in via del Corso con le amiche, ci volevano autobus e metro. La comicità l'ha imparata in casa: da piccola faceva gli scherzi al telefono con la nonna, che per farla ridere una volta tirò giù i pantaloni al nonno. Il teatro è arrivato al liceo classico Cicerone di Frascati: si iscrisse al laboratorio perché «lo frequentavano i fighetti».…",
+  "legame": "Nata e cresciuta a Morena (Municipio VII), dove ha passato infanzia e adolescenza.",
+  "luogo": "Morena, periferia sud-est del Municipio VII (via e casa non indicate dalle fonti)",
+  "tipo_legame": "nato e cresciuto",
+  "titolo_wikipedia": "Emanuela Fanelli",
+  "R": 9,
+  "L": 8,
+  "S": 8,
+  "E": 7,
+  "V": 5,
+  "punteggio": 7.85,
+  "fonti": [
+   {
+    "titolo": "Sorrisi, Emanuela Fanelli è l'attrice comica di «Una pezza di Lundini» (S. Zizzari, 15 ott",
+    "url": "https://www.sorrisi.com/tv/programmi/emanuela-fanelli-e-lattrice-comica-di-una-pezza-di-lundini/",
+    "conferma": "chi è | legame (nata e cresciuta a Moren"
+   },
+   {
+    "titolo": "Il Foglio, Allegra coscienza, conversazione con Emanuela Fanelli (S. Sciandivasci, 28 marz",
+    "url": "https://www.ilfoglio.it/cultura/2021/03/28/news/allegra-coscienza-2090865",
+    "conferma": "fatto (scherzi al telefono con la nonna;"
+   },
+   {
+    "titolo": "DiLei, Chi è l'attrice Emanuela Fanelli",
+    "url": "https://dilei.it/vip/emanuela-fanelli-chi/1676761/",
+    "conferma": "legame (cresciuta a Morena) | fatto (tea"
+   },
+   {
+    "titolo": "Virgilio Sapere, Che scuola ha fatto Emanuela Fanelli",
+    "url": "https://sapere.virgilio.it/scuola/mondo-scuola/che-scuola-ha-fatto-emanuela-fanelli-maestra-d-asilo-per-10-anni",
+    "conferma": "chi è | legame (cresciuta a Morena) | fa"
+   }
+  ],
+  "immagini": "foto di Fanelli su Commons da verificare (probabili scatti da festival con licenza CC BY-SA); Morena e la Torre Morena da fotografare",
+  "dubbi": "Wikipedia non raggiungibile (visite non misurate, R stimato). Nessuna fonte indica la via o la scuola elementare a Morena. Il mestiere di maestra: «scuola materna» per Il Foglio, «scuola elementare» per DiLei (meglio dire solo «maestra»). Oggi vive a Montesacro (idealista). Correzione della verifica: Tutto nelle fonti lette. Sorrisi (15/10/2020): «Sono…",
+  "verifica": "confermato",
+  "account": "morena",
+  "rank": 19,
+  "giro": "14/12",
+  "id": "cinecitta--vip--emanuela-fanelli-roma-1986",
+  "account_prima": "cinecitta",
+  "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ }
+]

@@ -1,6 +1,6 @@
 """nuovo.py <cartella> <voce> <QUARTIERE> <handle> <titolo> <musica> [crea_carta|crea_viaggio|crea_quizzone] : reel nuovo da una lettura intera (tts.py, align.py, cut.py gia' fatti).
 Mette le righe in fila (pausa 0.26 s, PAUSE="i:secondi,j:secondi" prima delle righe i, j), scrive mix.json, copia nuovi/<cartella>.js in scena.js, monta la pagina e l'audio. CODA=secondi dopo l'ultima parola (1.35)."""
-import json,os,sys,subprocess,shutil
+import json,os,re,sys,subprocess,shutil
 L="/home/claude/lab"; d,v,q,h,t,mus=sys.argv[1:7]; sh=sys.argv[7] if len(sys.argv)>7 else "crea_carta"
 R=json.load(open(f"{L}/voci/{v}/righe.json")); P={int(a.split(":")[0]):float(a.split(":")[1]) for a in os.environ.get("PAUSE","").split(",") if a}
 D=f"{L}/{d}"; os.makedirs(D,exist_ok=True); x=.12; V=[]
@@ -17,6 +17,6 @@ if os.path.exists(s): open(f"{D}/scena.js","w").write(open(s).read().replace("wi
 elif not os.path.exists(f"{D}/scena.js"): open(f"{D}/scena.js","w").write("")
 subprocess.run([f"{L}/tools/{sh}.sh",d,q,h,t],cwd=L,check=True)
 open(f"{D}/assets/carta.js","a").write("\n"+open(f"{L}/kit/pezzi.js").read())
-if q in("CASSIA","EUR TORRINO","ROMA NORD","ACILIA"):
+if q in("CASSIA","EUR TORRINO","ROMA NORD","ACILIA","ROMA CENTRO","NOMENTANO BOLOGNA") or any(p["nome"].upper()==q and re.match(r"nei (quartieri|rioni)",p["a_voce"]) for p in json.load(open("/home/claude/da-vicino-macchina/formati-nuovi/ricerca/pagine.json",encoding="utf8"))["pagine"]):
     p=f"{D}/index.html"; z=open(p).read(); open(p,"w").write(z.replace("le storie del quartiere, ogni giorno","le storie dei quartieri, ogni giorno"))
 subprocess.run([sys.executable,"tools/mix.py",d],cwd=L,check=True)

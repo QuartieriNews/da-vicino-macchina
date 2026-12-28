@@ -9,6 +9,7 @@
 import csv,datetime as dt,glob,json,os,re,subprocess,sys,unicodedata,urllib.request
 P=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(P); R=os.path.dirname(F); sys.path.insert(0,f"{F}/ricerca")
 import ricerca
+TETTO_NUOVE=45  # richieste di voce al giorno del turno delle pagine nuove (nuove/PIANO.md, 28-29/12)
 TETTO=40        # richieste di voce al giorno per tutti i turni (la chiave ne ha 100, divise con le altre chat)
 META=36         # reel per pagina nei prossimi 28 giorni: 28 giorni pieni piu' 2 doppie uscite a settimana (weekend e partite ne fanno altre 2; Riccardo, 27/12)
 SCADE=3         # ore: una prenotazione piu' vecchia e mai chiusa torna libera
@@ -79,9 +80,9 @@ def datati(PG,U,PR,oggi):
         if not S.get("pronta"): continue
         o.append((d,"voce gia' nel magazzino" if os.path.exists(f"{F}/voci/{S['voce']}.json") and S["voce"] not in open(f"{F}/piano/voci-provvisorie.txt",encoding="utf8").read().split() else "voce da registrare"))
     return o
-def voci_oggi():
+def voci_oggi(camp=None):   # camp: «nuove» per il turno delle pagine nuove
     z=ora()-dt.timedelta(hours=8); g=z.date().isoformat()   # il contatore di Google riparte alle 9 di Roma
-    return sum(1 for r in prese() for v in r.get("voci",[]) if (dt.datetime.fromisoformat(v["quando"])-dt.timedelta(hours=8)).date().isoformat()==g)
+    return sum(1 for r in prese() if r.get("campagna")==camp for v in r.get("voci",[]) if (dt.datetime.fromisoformat(v["quando"])-dt.timedelta(hours=8)).date().isoformat()==g)
 def parole(s): return {w for w in re.findall(r"[a-z]{4,}",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode())}-{"viale","piazza","largo","quartiere","perche","nella","della","dello","delle","degli","roma","sotto","sono","quale"}
 if __name__=="__main__":
     a=sys.argv[1:] or ["oggi"]
@@ -106,7 +107,7 @@ if __name__=="__main__":
     elif a[0] in("voce","fatto","lascia"):
         git("pull","-q","--rebase","origin","main"); r=next(x for x in prese() if x["id"]==a[1])
         if a[0]=="voce":
-            r.setdefault("voci",[]).append(dict(quando=ora().isoformat(timespec="seconds"),token=int(a[2]))); salva(r,f"turno: voce {a[1]}"); n=voci_oggi(); print("voci di oggi:",n,"su",TETTO,"· costo di questa circa",round(int(a[2])*20/1e6*.93,3),"euro")
+            r.setdefault("voci",[]).append(dict(quando=ora().isoformat(timespec="seconds"),token=int(a[2]))); salva(r,f"turno: voce {a[1]}"); n=voci_oggi(r.get("campagna")); print("voci di oggi:",n,"su",TETTO_NUOVE if r.get("campagna")=="nuove" else TETTO,"· costo di questa circa",round(int(a[2])*20/1e6*.93,3),"euro")
         else: r["stato"]="fatto" if a[0]=="fatto" else "lasciata"; r["chiusa"]=ora().isoformat(timespec="seconds"); r["motivo"]=a[2] if len(a)>2 else ""; salva(r,f"turno: {r['stato']} {a[1]}"); print(r["stato"],a[1])
     elif a[0]=="spese":
         G={}; T=dt.timedelta(hours=1)

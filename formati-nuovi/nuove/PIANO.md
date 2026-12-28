@@ -1,0 +1,52 @@
+# Le 24 pagine nuove: ricerca e reel senza sosta (dal 28/12/2026, 14:19, al 29/12, 17:00)
+
+Richiesta di Riccardo (28/12, 14:19): per ogni pagina «da vicino» che ancora non esiste, un reel alla volta, **uno ogni 30-45 minuti, ogni volta di una rubrica diversa**, fino a domani alle 17. «La cosa importante innanzitutto è fare una ricerca approfondita e sistematizzata e di qualità»; poi reel di buona durata, con qualcosa di coinvolgente nei primi 3, massimo 5 secondi, l'invito a seguire la pagina a metà reel, e alla fine **ripassare sul reel: se la qualità non è alta, si rifà**. Se qualcosa blocca il lavoro, avviso urgente.
+
+Le pagine sono quelle con `campagna: "nuove"` in `../ricerca/pagine.json`: le 20 che non avevano niente, più Acilia, Roma Nord, Primavalle Torrevecchia e Cinecittà. Nomi, zone e formule a voce: `../NOMI-E-ZONE.md`. Primo giro: un reel per pagina, nell'ordine di `coda.csv`. Dal secondo giro sceglie `nuove.py`: la pagina che ne ha meno, una rubrica che non ha ancora e diversa dall'ultima.
+
+Due turni all'ora lavorano insieme: **la ricerca** (sezione 2) riempie `schede/<pagina>.json`; **i reel** (sezione 1) le usano, due per turno. Nessuno guarda: non si fanno domande, si decide.
+
+**Rubriche:** Perché…?, I VIP del quartiere, Chi era?, Il Quizzone, Scritto qui. **Mai qui:** Dipinto qui (ritirata), Una è falsa, La schedina, i formati bocciati (marziano, Bocca della Verità, Zitti tutti) e quelle che non si fanno in anticipo (Il weekend, Tutti al campo).
+
+## 1. Il turno dei reel
+Ambiente: `../produzione/ISTRUZIONI.md`, sezione 0 (con `user.name` «Pagine nuove»). Le sue sezioni 2, 3, 4 e 5 valgono anche qui, con queste differenze.
+
+1. **Scegliere:** `cd /home/claude/da-vicino-macchina/formati-nuovi/nuove && python3 nuove.py prossima`. Si fa il primo dell'elenco. `nuove.py scheda <pagina> <id>` stampa storia e fonti.
+2. **Controllare la storia prima di prenotare (5 minuti, vale più di tutto il resto):**
+   - **La zona.** Le schede con `zona_da_controllare` sono state trovate con le zone vecchie. `ricerca.py dove "<quartiere>"`; se serve la mappa, `nuove.py dove <lat> <lon>` con le coordinate di una fonte (Wikipedia, scheda del monumento). Fuori zona: `nuove.py scarta <pagina> <id> "<motivo>"` e di nuovo `prossima`.
+   - **I fatti.** Riaprire almeno due fonti della scheda: legame con il posto e fatto che sorprende. Anni controllati due volte.
+   - **Il gancio.** Che cosa sente chi scorre nei primi 3 secondi? Se la risposta è un luogo, una data o un nome sconosciuto, si gira la storia finché davanti c'è il fatto strano, la domanda o il nome noto.
+3. **Prenotare:** `nuove.py prenota <pagina> <rubrica> <id reel> "<titolo>" <id scheda>`. Id: `perche-<pagina>-<slug>`, `vip-<pagina>-<slug>`, `chi-era-<pagina>-<slug>`, `quiz-quizzone-<pagina>-<slug>`, `scritto-qui-<pagina>-<slug>`. Poi `turno.py voce`, `fatto`, `lascia` come sempre.
+4. **Testo:** 10-13 righe, 90-120 parole: **il reel dura 35-50 secondi**. La prima riga è il fatto (entro 5 secondi) con il nome del posto dentro la frase; ogni 2-3 righe una sorpresa nuova; niente elenchi di date. L'ultima è una domanda facile, a cui un abitante risponde con un ricordo suo.
+5. **Voce:** una sola lettura (Umbriel e Vindemiatrix alternate). Tetto di questo turno: **45 richieste al giorno** (il contatore riparte alle 9 di Roma), diviso da quello del turno di prima.
+6. **Pagina del reel:** `nuovo.py <n> <n> "<NOME DELLA PAGINA IN MAIUSCOLO>" "<Nome della pagina> da vicino" "<titolo>" <musica> <montaggio>`. **Lo username non esiste ancora: mai scrivere una @** nel video o nella didascalia; con il nome e gli spazi la pillola diventa «Segui San Giovanni da vicino».
+7. **L'invito a seguire va a metà reel** (`segui:` tra il 40% e il 55% della durata), dopo un colpo di scena e prima della parte più bella. Nel Quizzone va dove sta nel modello.
+8. **Prima schermata:** titolo grande di 2-5 parole, un disegno che si muove già al primo fotogramma, niente pagina ferma con il solo nome del quartiere.
+9. **Varietà:** nello stesso turno i due reel non usano lo stesso modello, la stessa musica né gli stessi fondali; se un reel somiglia a uno già fatto (`ls ../reel | grep <rubrica>`), si cambia scena d'apertura.
+10. **L'esame** (sezione 3), poi `consegna.py … si` (senza esame passato si rifiuta), `salva.py`, `turno.py fatto`. `pacco.sh` non serve: le pagine non esistono ancora e i reel aspettano nel ramo `nuovo-<pagina>`.
+11. Il secondo reel, dal punto 1, se sono passati meno di 45 minuti dall'inizio del turno.
+
+## 2. Il turno della ricerca
+Metodo, regole dei fatti, campi e punteggi: `../ricerca/METODO.md` (leggerlo tutto). Qui cambia solo il giro.
+
+1. `python3 nuove.py ricerca` dà **due pagine** e che cosa manca a ognuna (di solito 2 Perché…?, 2 Quizzone, 1 Scritto qui) e le prenota.
+2. Per ogni pagina, in quest'ordine:
+   - **La mappa della pagina** (5 minuti): i quartieri della zona, che cosa vede ogni giorno chi ci abita, che cosa c'è di strano sotto, dietro o prima. Si parte da lì, non da un elenco di monumenti.
+   - **Le fonti:** siti di quartiere e comitati, Sovrintendenza, Turismo Roma, Archivio Capitolino, giornali con cronaca locale, musei e università, editori e recensioni per i libri; Wikipedia solo con le API e la firma del progetto (`claude/wikimedia-accesso.md`).
+   - **Più candidati di quanti ne servono** (almeno il doppio), poi si tengono i migliori. Domanda da farsi per ognuno: un abitante lo manderebbe a un amico con «ma lo sapevi?». Se no, fuori.
+   - Quello che ha portato follower finora (`claude/analisi-reel-follower.md`): cose che si vedono ogni giorno, una stranezza che sta in una frase, qualcosa da discutere, memoria comune del quartiere. La fama da sola porta visualizzazioni, non follower.
+3. **Verifica separata:** un agente nuovo riceve solo le schede, riapre le fonti e scrive `verifiche.jsonl`. Senza conferma la scheda non entra.
+4. `python3 nuove.py unisci <pagina> <rubrica> nuove.jsonl verifiche.jsonl` (una rubrica alla volta): tiene solo schede confermate, con due fonti e almeno 7 punti, e fa il push. **Una rubrica appena finita si salva subito:** il turno dei reel la sta aspettando.
+5. **Tetto: 90 chiamate web per turno**, agente compreso. Meglio 3 schede forti che 5 così così: se una pagina non dà uno Scritto qui serio, si lascia vuoto.
+
+## 3. L'esame di ogni reel (non si salta)
+1. `python3 tools/collaudo.py misura <n> <rubrica>`: durata, movimento, cambi, tratti fermi, volume, primi 3 secondi, prima frase, invito a metà, domanda finale, e riascolta il video finito. Ogni difetto si corregge.
+2. **Guardare con Read** `out/<n>-inizio.jpg` (i primi 5 secondi) e `out/<n>-foglio.jpg`, e almeno 3 fotogrammi grandi dove c'è più testo. Scritte tagliate o coperte, burattini storti, vuoti, sovrapposizioni con i sottotitoli: si correggono.
+3. **Il voto**, come chi lo vede per la prima volta e non l'ha fatto, da 1 a 5: `gancio` (mi fermo nei primi 3 secondi?), `chiarezza` (si capisce senza audio?), `disegno` (è bello e curato quanto i modelli?), `ritmo` (succede qualcosa di nuovo ogni 5-6 secondi?), `fatti` (ogni frase è nelle fonti?), `finale` (viene voglia di rispondere?). `collaudo.py voto <n> gancio=… … "nota"`. **Sotto 4 anche in una sola voce si rifà** la parte debole e si rimisura. Il voto è onesto: 5 solo se è meglio dei modelli.
+4. Al massimo due rifacimenti; se non basta, `turno.py lascia <id> "<motivo>"` e si passa a un'altra storia. Un reel mediocre non si consegna.
+
+## 4. Se qualcosa si blocca: avviso urgente
+**Subito** `PushNotification` («URGENTE da vicino: …», una riga con che cosa serve) e `SendUserMessage` con due righe in più, quando: un repository non si raggiunge; la voce risponde 402 (credito finito) o 429 del giorno; il render o l'ambiente non partono dopo due tentativi; due reel di fila non passano l'esame. Un avviso solo per problema: prima di mandarlo guardare `avvisi.txt` in questa cartella (una riga con data e ora per ogni avviso già mandato, con push) e non ripeterlo entro 3 ore. Mai aggirare un blocco. Se la voce è finita ma ci sono schede da studiare, il turno dei reel fa ricerca.
+
+## 5. Fine
+Dalle 17:00 del 29/12 `nuove.py prossima` risponde FINE: non si comincia niente, si finisce solo il reel in corso. Il riepilogo a Riccardo lo manda il laboratorio. Nessun messaggio per i singoli reel.

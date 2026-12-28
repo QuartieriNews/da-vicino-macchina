@@ -2,7 +2,7 @@
 
 Richiesta di Riccardo (27/12, 9:42): «deve esserci sempre nuovi contenuti disponibili». Chi era? e I VIP hanno già la loro ricerca notturna sui 15 quartieri. Qui ci sono le regole per **Perché…?**, **Il Quizzone**, **Scritto qui**, e per **Chi era? e I VIP di Acilia e Roma Nord**, che quella ricerca non copre. **Dipinto qui è ritirata: mai.** Una è falsa pesca dai fatti del Quizzone, non ha una ricerca sua.
 
-Un giro = **un quartiere e una rubrica**. Non si fanno video. Le schede vanno nella pagina «Soggetti da vicino» (slug `105b9162-a76b-48a6-804d-ef11be241232`), file `dati/<account>-<rubrica>.json`, dove le prende il turno di produzione.
+Un giro = **un quartiere e una rubrica** (per le pagine nuove, fino al 29/12: `../nuove/PIANO.md`, sezione 2). Non si fanno video. Le schede vanno nella pagina «Soggetti da vicino» (slug `105b9162-a76b-48a6-804d-ef11be241232`), file `dati/<account>-<rubrica>.json`, dove le prende il turno di produzione.
 
 ## Regole dei fatti (valgono sempre)
 - Mai inventare nomi, date, numeri, legami. Ogni scheda ha **almeno due fonti aperte davvero** (indirizzo vero): una per il legame con il posto, una per il fatto che sorprende. Se una pagina non si apre (robots, blocco, abbonamento) non si aggira: si cerca un'altra fonte.

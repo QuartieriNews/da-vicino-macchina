@@ -1,4 +1,4 @@
-"""crea.py <cartella> <QUARTIERE> <handle> <titolo> : pagina HyperFrames del reel di carta (la durata viene da mix.json)"""
+"""crea.py <cartella> <QUARTIERE> <handle, oppure «Nome da vicino» se lo username non c'e' ancora> <titolo> : pagina HyperFrames del reel di carta (la durata viene da mix.json)"""
 import sys,json,os,shutil,glob
 d,q,h,ti=sys.argv[1:5]; K='/home/claude/lab/kit'; os.makedirs(f'{d}/assets/font',exist_ok=True)
 dur=json.load(open(f'{d}/mix.json'))['dur']
@@ -22,7 +22,7 @@ open(f'{d}/index.html','w').write(f'''<!doctype html>
 <span class="font" style="font-family:Abr">a</span><span class="font" style="font-family:Fel">a<i>a</i></span>
 <canvas id="c" width="1080" height="1920"></canvas>
 <div id="brand" class="ab">{q}<em>da vicino</em></div>
-<div id="segui" class="ab">Segui @{h}<em>le storie del quartiere, ogni giorno</em></div>
+<div id="segui" class="ab">Segui {h if ' ' in h else '@'+h}<em>le storie del quartiere, ogni giorno</em></div>
 <div id="cap" class="ab"></div>
 <audio id="mix" src="assets/mix.wav" data-start="0" data-duration="{dur}" data-track-index="1" data-volume="1"></audio>
 </div>

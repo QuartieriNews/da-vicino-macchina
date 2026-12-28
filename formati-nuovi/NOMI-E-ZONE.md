@@ -5,7 +5,7 @@
 ## Le zone
 1. **Una storia vale per una pagina solo se è in un quartiere della sua zona.** Stesso municipio o «lì vicino» non basta. `python3 ricerca/ricerca.py dove "<quartiere>"` dice di chi è.
 2. Un posto che non è nell'elenco (una via, una villa, una borgata) prende la pagina del quartiere in cui cade sulla mappa. I luoghi già controllati sono nelle tabelle.
-3. **Si produce solo per le pagine della prima tabella.** Quelle da creare e le zone senza pagina servono a sapere di chi è un quartiere: le loro storie si mettono da parte. Una pagina da creare entra nella produzione quando lo decide Riccardo: si sposta da `pagine_da_creare` a `pagine`, con il colore e il posto nell'ordine di ricerca.
+3. **Si produce solo per le pagine della prima tabella.** Dal 28/12 alle 14:19 ci sono tutte e 37, anche quelle ancora da creare (decisione di Riccardo): le 24 da creare le fa il turno delle pagine nuove (`nuove/PIANO.md`). Le zone senza pagina servono a sapere di chi è un quartiere: le loro storie non si fanno.
 4. I reel già consegnati o programmati non cambiano pagina.
 
 ## La voce
@@ -35,7 +35,7 @@
 | **Cassia** (`cassia`) | XV | Nei quartieri lungo la Cassia (mai «quartiere Cassia») | lungo la Cassia | lungo la Cassia | Tomba di Nerone, San Godenzo, Due Ponti, Grottarossa, La Giustiniana, Veientana, La Storta, Isola Farnese, Olgiata, Cesano, Borgo di Cesano, Osteria Nuova, Anguillarese |
 | **Eur Torrino** (`torrino`) | IX e VIII | Nei quartieri Eur e Torrino | all'Eur, al Torrino | vicino all'Eur, vicino al Torrino | Eur, Torrino Nord, Torrino Sud, Mostacciano, Mezzocammino, Decima, Ferratella, Acqua Acetosa Ostiense, Castellaccio, Tre Fontane, Ottavo Colle. Luoghi: Luneur, laghetto dell'Eur |
 
-### Da creare, ma già in produzione (4)
+### Da creare, ma già in produzione (24)
 
 | Pagina | Municipio | All'inizio | Dopo | Quartiere preciso | Quartieri della zona |
 |---|---|---|---|---|---|
@@ -43,11 +43,6 @@
 | **Roma Nord** (`roma-nord`) | XV | A Roma Nord (mai «quartiere Roma Nord») | a Roma Nord | a Roma Nord | Ponte Milvio, Vigna Clara, Collina Fleming, Farnesina, Camilluccia, Cortina d'Ampezzo, Foro Italico, Tor di Quinto, Grottarossa Valle Vescovo, Saxa Rubra, Labaro, Prima Porta, Valle Muricana, Santa Cornelia, Tiberina. Luoghi: corso Francia, Malborghetto |
 | **Primavalle Torrevecchia** (`primavalle`) | XIV e XIII | Nei quartieri Primavalle e Torrevecchia | a Primavalle, a Torrevecchia | vicino a Primavalle, vicino a Torrevecchia | Primavalle, Torrevecchia Alta, Torrevecchia Bassa, Torresina, Quartaccio, Podere San Giusto, Podere Zara, Bastogi |
 | **Cinecittà** (`cinecitta`) | VII | Nel quartiere Cinecittà | a Cinecittà | vicino a Cinecittà | Cinecittà Est, Lamaro, Don Bosco, Quadraro, Appio Claudio, Torre Spaccata, Cecafumo. Luoghi: gli studi di Cinecittà, piazza dei Consoli, Parco degli Acquedotti |
-
-## Pagine da creare: per ora non si produce (20)
-
-| Pagina | Municipio | All'inizio | Dopo | Quartiere preciso | Quartieri della zona |
-|---|---|---|---|---|---|
 | **Roma Centro** (`roma-centro`) | I | Nel centro di Roma | in centro, oppure il rione della storia: a Monti, all'Esquilino | nel centro di Roma | Esquilino, Monti, Castro Pretorio, Campo Marzio, Ponte, Regola, Pigna, Celio, Parione, Sallustiano, Trevi, Colonna, Sant'Eustachio, Ludovisi, Sant'Angelo, Campitelli. Luoghi: Porta Pia |
 | **Trastevere Testaccio** (`trastevere-testaccio`) | I | Nei rioni Trastevere e Testaccio | a Trastevere, a Testaccio | vicino a Trastevere, vicino a Testaccio | Trastevere, Testaccio, Ripa e Aventino, San Saba, Miani. Luoghi: Gianicolo, Villa Sciarra |
 | **Parioli Flaminio** (`parioli-flaminio`) | II | Nei quartieri Parioli e Flaminio | ai Parioli, al Flaminio | vicino ai Parioli, vicino al Flaminio | Parioli, Flaminio, Pinciano, Villaggio Olimpico, Villa Ada, Villa Borghese, Valle Giulia, Acqua Acetosa. Luoghi: Auditorium Parco della Musica, MAXXI, Galleria Borghese |

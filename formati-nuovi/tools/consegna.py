@@ -5,11 +5,15 @@ import csv,json,os,re,subprocess,sys,datetime
 n,q,i,df,va=sys.argv[1:6]; es=sys.argv[6] if len(sys.argv)>6 else "attesa"; assert es in("si","attesa","no") and re.fullmatch(r"nuovo-[a-z]+",va)
 R="/home/claude/da-vicino-macchina"; D=f"/home/claude/consegna-{q}"; B=f"nuovo-{q}"; L=f"/home/claude/lab"
 def g(*a,ok=True): return subprocess.run(["git","-C",D,*a],check=ok,capture_output=True,text=True)
-rr={r["id"]:r for r in csv.DictReader(open(f"{R}/formati-nuovi/piano/{q}.csv",encoding="utf8"))}; rr.update({r["id"]:r for r in csv.DictReader(open(f"{R}/formati-nuovi/piano/datati.csv",encoding="utf8")) if r["quartiere"]==q})
+_c=f"{R}/formati-nuovi/piano/{q}.csv"; rr={r["id"]:r for r in csv.DictReader(open(_c,encoding="utf8"))} if os.path.exists(_c) else {}; rr.update({r["id"]:r for r in csv.DictReader(open(f"{R}/formati-nuovi/piano/datati.csv",encoding="utf8")) if r["quartiere"]==q})
 _p=f"{R}/formati-nuovi/produzione/prese/{i}.json"   # storie prese dal turno di produzione (dal 27/12): non stanno nel piano
 if i not in rr and os.path.exists(_p): x=json.load(open(_p,encoding="utf8")); assert x["quartiere"]==q; rr[i]=dict(id=i,rubrica=x["rubrica"],titolo=x["titolo"])
 assert i in rr,f"{i} non e' nella lista di {q} e non e' prenotata (produzione/turno.py prenota)"
 c=open(df,encoding="utf8").read().strip()
+_n=next((p for p in json.load(open(f"{R}/formati-nuovi/ricerca/pagine.json",encoding="utf8"))["pagine"] if p["id"]==q),{})
+if es=="si" and _n.get("campagna")=="nuove" and va not in("nuovo-boh","nuovo-buco"):   # pagine nuove (28/12): senza esame passato non si consegna
+    _e=f"{L_}/{n}/collaudo.json" if (L_:="/home/claude/lab") else ""; _x=json.load(open(_e,encoding="utf8")) if os.path.exists(_e) else {}
+    if not _x.get("passa") or os.path.getmtime(_e)<os.path.getmtime(f"{L_}/out/{n}.mp4"): sys.exit("NON CONSEGNATO: manca l'esame passato su questo video (tools/collaudo.py misura, poi voto)")
 for vietata in ("IA da fonti","con l'IA","intelligenza artificiale","realizzati dal codice"," QN "): assert vietata not in c,f"didascalia: togliere «{vietata}»"
 assert "Disegni: Quartieri News." in c and "Scrivilo nei commenti" in c,"didascalia: mancano «Disegni: Quartieri News.» o «Scrivilo nei commenti»"
 if not os.path.isdir(D):

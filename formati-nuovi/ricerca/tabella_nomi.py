@@ -8,7 +8,7 @@ R="""# Nomi, zone e voce delle pagine «da vicino» (Riccardo, 28/12/2026)
 ## Le zone
 1. **Una storia vale per una pagina solo se è in un quartiere della sua zona.** Stesso municipio o «lì vicino» non basta. `python3 ricerca/ricerca.py dove "<quartiere>"` dice di chi è.
 2. Un posto che non è nell'elenco (una via, una villa, una borgata) prende la pagina del quartiere in cui cade sulla mappa. I luoghi già controllati sono nelle tabelle.
-3. **Si produce solo per le pagine della prima tabella.** Quelle da creare e le zone senza pagina servono a sapere di chi è un quartiere: le loro storie si mettono da parte. Una pagina da creare entra nella produzione quando lo decide Riccardo: si sposta da `pagine_da_creare` a `pagine`, con il colore e il posto nell'ordine di ricerca.
+3. **Si produce solo per le pagine della prima tabella.** Dal 28/12 alle 14:19 ci sono tutte e 37, anche quelle ancora da creare (decisione di Riccardo): le 24 da creare le fa il turno delle pagine nuove (`nuove/PIANO.md`). Le zone senza pagina servono a sapere di chi è un quartiere: le loro storie non si fanno.
 4. I reel già consegnati o programmati non cambiano pagina.
 
 ## La voce
@@ -29,7 +29,7 @@ def scrivi(P):
         return "\n".join(o)
     es=[p for p in P["pagine"] if p["stato"]=="esiste"]; pr=[p for p in P["pagine"] if p["stato"]!="esiste"]
     T=[R,"## Pagine che si producono",f"### Già aperte ({len(es)})",tab(es,1),f"### Da creare, ma già in produzione ({len(pr)})",tab(pr,1),
-       f"## Pagine da creare: per ora non si produce ({len(P['pagine_da_creare'])})",tab(P["pagine_da_creare"],1),
+       *([f"## Pagine da creare: per ora non si produce ({len(P['pagine_da_creare'])})",tab(P["pagine_da_creare"],1)] if P["pagine_da_creare"] else []),
        f"## Zone senza pagina in questa fase ({len(P['zone_senza_pagina'])})","Le storie di questi quartieri non si producono per nessuna pagina.",
        "| Zona | Municipio | Quartieri |\n|---|---|---|\n"+"\n".join(f"| {p['nome']} | {p['municipio']} | {', '.join(p['zone'])+('' if not p.get('luoghi') else '. Luoghi: '+', '.join(p['luoghi']))} |" for p in P["zone_senza_pagina"]),
        "## Idee aperte\n"+"\n".join(f"- {p['nome']}: {p['idea']}." for p in P["pagine"] if p.get("idea")),
