@@ -379,5 +379,88 @@
   "punteggio": 8.45,
   "id": "casalotti--perche--perche-il-parco-di-casalotti-si-chiama-cellulosa",
   "account": "casalotti"
+ },
+ {
+  "titolo": "Come si chiamava Montespaccato fino al 1945?",
+  "domanda": "Come si chiamava Montespaccato fino al 1945?",
+  "a": "Borgata Fogaccia",
+  "b": "Borgata Littoria",
+  "c": "Villaggio Boccea",
+  "giusta": "a",
+  "gancio": "Montespaccato non si è sempre chiamato così. Il nome di prima faceva venire fame.",
+  "spiegazione": "Si chiamava Borgata Fogaccia, dal conte Piero Fogaccia: era lui che negli anni Venti divideva i suoi campi in lotti e li vendeva. Il nome Montespaccato arriva nel 1945.",
+  "raddoppio": "Nel 1959, scavando per il Raccordo, trovarono i resti di un animale preistorico. Quale?",
+  "raddoppio_risposta": "Un elefante: lo chiamarono «il mammuth della Borgata Fogaccia».",
+  "epoca": "anni Quaranta",
+  "tema": "nomi e case",
+  "storia": "Negli anni Venti, tra Boccea e Aurelia, ci sono i terreni di un conte che viene da Clusone, Piero Fogaccia. Li divide in lotti e nasce una borgata con il suo nome. Nello stemma di famiglia c'è proprio una focaccia. Nel 1945 il Comune cambia nome al posto: Montespaccato. Dopo la guerra arrivano famiglie da tutta Italia, che si costruiscono la casa da sole. Nel febbraio 1959, mentre si fa il Raccordo, dalla terra spuntano i resti di un elefante preistorico.",
+  "legame": "Montespaccato, vicino a Casalotti: tutto il quartiere.",
+  "luogo": "Montespaccato, via Cornelia",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Montespaccato",
+    "url": "https://it.wikipedia.org/wiki/Montespaccato",
+    "conferma": "legame, fatto e date: Borgata Fogaccia, anni Venti, nome cambiato dal Comune nel 1945, elefante del febbraio 1959"
+   },
+   {
+    "titolo": "ForzaNocerina.it, Maciniamo chilometri: Montespaccato (19/2/2026)",
+    "url": "https://www.forzanocerina.it/2026/02/maciniamo-chilometri-montespaccato-il-suburbio-orientale-di-roma-58467/",
+    "conferma": "fatto e data: Borgata Fogaccia, Piero Fogaccia, nome attuale dal 1945"
+   },
+   {
+    "titolo": "Wikipedia, Villa Giovanelli Fogaccia",
+    "url": "https://it.wikipedia.org/wiki/Villa_Giovanelli_Fogaccia",
+    "conferma": "fatto: Piero Fogaccia originario di Clusone, focaccia nello stemma"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "L'elefante del 1959 sta solo su Wikipedia. Era un elefante antico, non un mammut: «mammuth» è solo il soprannome. Una parte dei terreni della borgata era del Vaticano: non dire che era tutto del conte. Niente cronaca sulla squadra di calcio.",
+  "verifica": "confermato dopo la correzione: la risposta giusta è certa e le due sbagliate non compaiono in nessuna fonte. Nella storia la terra non era tutta del conte: Wikipedia dice che la borgata nasce sui suoi terreni e su appezzamenti del Vaticano. Il 1945 sta su Wikipedia e su ForzaNocerina, che però potrebbe averlo preso da lì. Sta solo su Wikipedia: anni Venti, focaccia nello stemma, Clusone, elefante del febbraio 1959 (che è la domanda del raddoppio). ForzaNocerina fa nascere la borgata «dopo l'Unità d'Italia» e non scrive «conte».",
+  "rubrica": "quizzone",
+  "punteggio": 8.7,
+  "id": "casalotti--quizzone--come-si-chiamava-montespaccato-fino-al-1945",
+  "account": "casalotti"
+ },
+ {
+  "titolo": "Chi manda avanti la fattoria di mucche maremmane a Castel di Guido?",
+  "domanda": "Chi manda avanti la fattoria di mucche maremmane a Castel di Guido?",
+  "a": "Il Vaticano",
+  "b": "Un'università",
+  "c": "Il Comune di Roma",
+  "giusta": "c",
+  "gancio": "A Castel di Guido, dentro Roma, ci sono mucche maremmane e uomini a cavallo che le guidano. Chi se ne occupa?",
+  "spiegazione": "È il Comune di Roma: a Castel di Guido porta avanti una fattoria pubblica di 2.000 ettari, con mucche maremmane, olio e latte. Le mucche vivono all'aperto e per spostarle servono i butteri, i cowboy della Maremma.",
+  "raddoppio": "Quanto ha speso il Comune per comprare tre puledri per i butteri: 4.100 o 41.000 euro?",
+  "raddoppio_risposta": "4.100 euro, per un maschio e due femmine di razza maremmana.",
+  "epoca": "oggi",
+  "tema": "natura e lavoro",
+  "storia": "A Castel di Guido c'è una delle fattorie pubbliche più grandi d'Europa: 2.000 ettari. La terra è della Regione, la fattoria la manda avanti il Comune di Roma. Ci sono 1.500 ulivi secolari, campi, latte, e la mandria di vacche maremmane più grande del Lazio. Le mucche stanno all'aperto: per guidarle servono uomini a cavallo, i butteri. Per questo il Comune ha comprato tre puledri maremmani: lo racconta un articolo del marzo 2021. Prezzo: 4.100 euro in tutto.",
+  "legame": "Castel di Guido, vicino a Casalotti: la tenuta di Castel di Guido.",
+  "luogo": "Castel di Guido, via Aurelia",
+  "S": 8,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Olive Oil Times, Rome's Olive Oil Production on Public Farm (13/1/2025)",
+    "url": "https://www.oliveoiltimes.com/production/romes-olive-oil-production-on-public-farm-supports-community-sustainability/136449",
+    "conferma": "legame e fatto: tenuta della Regione gestita dal Comune, 2.000 ettari, mandria di maremmane più grande del Lazio, 1.500 ulivi"
+   },
+   {
+    "titolo": "Cavallo Magazine, Il Campidoglio ha bisogno di cavalli per i suoi butteri (4/3/2021)",
+    "url": "https://cavallomagazine.it/cronaca/roma-il-campidoglio-ha-bisogno-di-cavalli-per-i-suoi-butteri",
+    "conferma": "fatto: azienda agricola del Comune, vacche maremmane allo stato brado, butteri, tre puledri per 4.100 euro"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La terra è della Regione, la gestione è del Comune: la domanda chiede chi la manda avanti. Il titolo «più grande d'Europa» è dell'articolo: dire «una delle più grandi». Cavallo Magazine scrive che la tenuta è del Comune, Olive Oil Times che è della Regione: non dire di chi è la terra come se fosse del Comune. La data precisa dell'acquisto dei puledri non c'è.",
+  "verifica": "confermato dopo la correzione: la risposta giusta è certa (terra della Regione Lazio, gestione del Comune di Roma) e le due sbagliate sono false. 1) gancio: «Di chi sono?» chiede un'altra cosa rispetto alla domanda, e le corna lunghe non sono nelle fonti. 2) storia: «tra il 2020 e il 2021» non è nelle fonti, c'è solo un articolo del 4 marzo 2021. 3) «lungo l'Aurelia» non è in nessuna delle due fonti: tolto da storia e legame; anche il campo «luogo» nomina via Aurelia e va controllato sulla mappa. Sta in una fonte sola: 2.000 ettari, 1.500 ulivi, latte e mandria più grande del Lazio (Olive Oil Times); butteri, tre puledri e 4.100 euro IVA compresa (Cavallo Magazine).",
+  "rubrica": "quizzone",
+  "punteggio": 8.0,
+  "id": "casalotti--quizzone--chi-manda-avanti-la-fattoria-di-mucche-maremmane-a",
+  "account": "casalotti"
  }
 ]
