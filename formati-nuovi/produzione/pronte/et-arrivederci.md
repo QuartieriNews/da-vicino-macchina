@@ -1,7 +1,7 @@
 # Arrivederci, Roma, di Monica Mazzarella
 
 - Pagina: torrino (Eur Torrino da vicino) · rubrica: scritto-qui · variante: `nuovo-popup` · id: `scritto-qui-torrino-02-arrivederci-roma` · riga 129 di `storie.csv`
-- **RIFACIMENTO** (Riccardo, 28/12, 12:01): il reel del 26/12 non regge le regole di oggi (inizio debole a voce, poco movimento, domanda o invito a seguire fuori posto). Testo nuovo con gli stessi fatti, qui sotto. **La voce vecchia non si usa: serve una lettura nuova.** Va in `voci/et-arrivederci.txt`, si registra con Vindemiatrix.
+- **RIFACIMENTO** (Riccardo, 28/12, 12:01): il reel del 26/12 non regge le regole di oggi (inizio debole a voce, poco movimento, domanda o invito a seguire fuori posto). Testo nuovo con gli stessi fatti, qui sotto. **Voce già registrata** (Vindemiatrix, una lettura intera, tagliata, riascoltata il 28/12): magazzino `voci/formati-nuovi-letta-et-arrivederci.mp3`. In lab: `git -C /home/claude/da-vicino-materiali show origin/main:voci/formati-nuovi-letta-et-arrivederci.mp3 > /tmp/et-arrivederci.mp3 && python3 tools/voci_unite.py dividi /tmp/et-arrivederci.mp3 et-arrivederci`, poi `nuovo.py` come al solito (nome `et-arrivederci`). Nessuna richiesta nuova a Gemini. La voce vecchia non si usa.
 - Musica: `vip-folk-caldo-01.mp3`.
 - Disegni da cui partire: `reel/torrino-scritto-qui-arrivederci-roma-eur/scena.js` (personaggi e fondali sono buoni; vanno mossi di più, con più cambi di scena).
 - Obiettivo di stile: movimento almeno 6, cambi almeno 35% (`misura_stile.py`); Fisichella e Zarrillo del 27/12 fanno 7,5 e 44%. Pillola «Segui @eurtorrinodavicino» tra 8 e 20 secondi.
