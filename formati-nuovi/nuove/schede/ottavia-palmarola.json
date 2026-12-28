@@ -516,5 +516,124 @@
   "id": "primavalle--chi-era--via-di-cornazzano",
   "account_prima": "primavalle",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "titolo": "Perché Ottavia si chiama Ottavia?",
+  "domanda": "Perché Ottavia si chiama proprio Ottavia?",
+  "gancio": "Sotto una casa di Ottavia c'è una stanza dipinta con rose giganti. Il nome del quartiere viene da lì.",
+  "risposta": "Perché negli anni Venti, costruendo i primi villini, hanno trovato sotto terra la tomba degli Ottavi, una famiglia dell'antica Roma. Il quartiere ha preso il loro nome.",
+  "dettaglio": "Lì fu sepolta anche una bambina di sei anni, Ottavia Paolina. Il suo sarcofago oggi è a Milano, in una collezione privata. Un altro sta in un corridoio del Ministero dell'Istruzione.",
+  "sotto": "Il villino visto in spaccato: sopra la casa, sotto un cunicolo nel tufo che scende fino alla stanza dipinta, con i bambini che colgono rose più grandi di loro.",
+  "storia": "All'inizio degli anni Venti, lungo la via Trionfale, si costruiscono le prime case della borgata. Scavando si trova una tomba romana di circa 1.800 anni fa. Dentro ci sono quattro sarcofagi. Uno è di Ottavio Felice, uno è della figlia Ottavia Paolina, morta a soli sei anni: per lei hanno scritto «dolcissima» e «carissima». Sul muro, dei bambini giocano e colgono rose gigantesche davanti a Ermes, il dio che accompagna i morti. Il sarcofago di Paolina è decorato con gare tra bambini. Oggi nella tomba è rimasto solo quello del padre.",
+  "legame": "Ottavia, via della Stazione di Ottavia 73, nel quartiere Ottavia.",
+  "luogo": "Via della Stazione di Ottavia 73",
+  "S": 9,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Ipogeo degli Ottavi",
+    "url": "https://www.turismoroma.it/it/luoghi/ipogeo-degli-ottavi",
+    "conferma": "legame e fatto: il quartiere prende il nome dal sepolcro, Paolina morta a sei anni, rose gigantesche, dove stanno i sarcofagi"
+   },
+   {
+    "titolo": "Soprintendenza Speciale di Roma, scheda 152, Ipogeo degli Ottavi e Ninfeo della Lucchina",
+    "url": "https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/03/id-152-Ipogeo-degli-Ottavi-Ninfeo-Lucchina.pdf",
+    "conferma": "legame, date e fatti: via della Stazione di Ottavia 73, quattro sarcofagi; il ninfeo scoperto nel 1990, il corridoio e la rotonda"
+   },
+   {
+    "titolo": "Wikipedia, Ipogeo degli Ottavi",
+    "url": "https://it.wikipedia.org/wiki/Ipogeo_degli_Ottavi",
+    "conferma": "fatto e legame: scoperto nel 1920 durante i lavori delle prime case, sopra c'è il Villino Cardani, il nome della borgata"
+   }
+  ],
+  "dubbi": "La data della scoperta cambia: 1920 per Wikipedia, 1921 per la Soprintendenza, «anni Venti» per Turismo Roma. Dire «all'inizio degli anni Venti». Il nome viene dalla famiglia, non per forza dalla bambina: non dire che il quartiere si chiama come lei. Che la bambina fu la prima sepolta non è confermato dalle fonti riaperte: non dirlo. I bambini con le rose sono dipinti sul muro per Turismo Roma; Wikipedia mette i fiori giganti su un sarcofago: seguire Turismo Roma. Sopra c'è una casa privata: non mostrare il civico.",
+  "rubrica": "perche",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: tolto «la prima a essere sepolta lì», perché riaprendo le fonti non ho trovato la frase; il resto torna.",
+  "punteggio": 9.35,
+  "id": "ottavia-palmarola--perche--perche-ottavia-si-chiama-ottavia",
+  "account": "ottavia-palmarola"
+ },
+ {
+  "titolo": "Perché vicino al benzinaio del Raccordo c'è una sala dell'antica Roma?",
+  "domanda": "Perché vicino a un'area di servizio del Raccordo c'è una sala dell'antica Roma?",
+  "gancio": "Fai benzina sul Raccordo, a Selva Candida. Lì vicino, sotto terra, c'è una sala romana con i mosaici.",
+  "risposta": "Perché lì i Romani avevano fatto un ninfeo, cioè una sala con l'acqua. Forse era di una villa lì vicino. L'hanno trovata nel 1990, durante i lavori per i Mondiali di calcio.",
+  "dettaglio": "Si entra da un corridoio con il soffitto a volta e poi la stanza si apre, rotonda. Secondo una guida ai musei, prima ancora era una tomba etrusca.",
+  "sotto": "Lo spaccato del terreno accanto al Raccordo: in alto le macchine e la pompa di benzina, di lato, sotto terra, il corridoio con la volta e la sala rotonda, con i mosaici e i muri dipinti.",
+  "storia": "Per i Mondiali del 1990 si fanno lavori vicino al Grande Raccordo Anulare, dalle parti dell'area di servizio Selva Candida Interna. Salta fuori un ninfeo romano, cioè una sala con l'acqua. Nelle case romane si affacciava sul giardino e ci si facevano i banchetti. Qui un corridoio con la volta porta in una stanza rotonda, con intonaci dipinti, mosaici e una fascia di marmo. Secondo Turismo Roma è del terzo secolo dopo Cristo e forse faceva parte di una villa trovata lì vicino. Si chiama Ninfeo della Lucchina. Si visita solo su appuntamento.",
+  "legame": "Ninfeo della Lucchina, Grande Raccordo Anulare, circa al chilometro 8 e mezzo, nel quartiere Ottavia (zona Lucchina).",
+  "luogo": "Grande Raccordo Anulare, area di servizio Selva Candida Interna",
+  "S": 9,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Soprintendenza Speciale di Roma, scheda 152, Ipogeo degli Ottavi e Ninfeo della Lucchina",
+    "url": "https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/03/id-152-Ipogeo-degli-Ottavi-Ninfeo-Lucchina.pdf",
+    "conferma": "legame, date e fatti: via della Stazione di Ottavia 73, quattro sarcofagi; il ninfeo scoperto nel 1990, il corridoio e la rotonda"
+   },
+   {
+    "titolo": "Turismo Roma, Ninfeo della Lucchina",
+    "url": "https://turismoroma.it/it/node/1243",
+    "conferma": "legame, epoca, che cos'è un ninfeo, la villa vicina"
+   },
+   {
+    "titolo": "Museionline, Ninfeo della Lucchina",
+    "url": "https://museionline.info/roma-musei-e-monumenti/ninfeo-della-lucchina",
+    "conferma": "fatto: scoperto durante i lavori per i Mondiali del 1990 vicino all'area di servizio Selva Candida Interna; tomba etrusca; visita su appuntamento"
+   },
+   {
+    "titolo": "Wikipedia, Ottavia (zona di Roma)",
+    "url": "https://it.wikipedia.org/wiki/Ottavia_(zona_di_Roma)",
+    "conferma": "legame: ninfeo sotterraneo presso l'uscita dell'area di servizio Selva Candida Interna, nella zona Ottavia"
+   }
+  ],
+  "dubbi": "La villa vicina è un «forse» di Turismo Roma: dirlo. La tomba etrusca e i Mondiali li dice solo Museionline; la Soprintendenza conferma l'anno 1990. Che sia sotto terra lo dice Wikipedia, voce «Ottavia (zona di Roma)» («ninfeo ipogeo», presso l'uscita dell'area di servizio): fonte da aggiungere. La stessa voce lo mette nel terzo secolo avanti Cristo, Turismo Roma dopo Cristo: seguire Turismo Roma. Chilometro 8,500 per Turismo Roma, 8,700 per la Soprintendenza. L'acqua che esce da una nicchia vale per i ninfei in generale: non disegnarla come un fatto di questo. Non mostrare marchi di benzina.",
+  "rubrica": "perche",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: la risposta dava per certo il giardino di una villa, ma per Turismo Roma è un «forse»; il giardino e l'acqua dalla nicchia descrivono i ninfei in generale, non questo; la sala sta vicino al Raccordo, non sotto.",
+  "punteggio": 8.75,
+  "id": "ottavia-palmarola--perche--perche-vicino-al-benzinaio-del-raccordo-c-e-una-sa",
+  "account": "ottavia-palmarola"
+ },
+ {
+  "titolo": "Perché il parco di Santa Maria della Pietà sembra un paese?",
+  "domanda": "Perché il parco di Santa Maria della Pietà sembra un paese?",
+  "gancio": "Viali, case, una stalla con le mucche. A Santa Maria della Pietà avevano costruito un paese da cui non si poteva uscire.",
+  "risposta": "Perché era un manicomio pensato come un villaggio: tante case sparse nel verde invece di un solo palazzo, e intorno tutto quello che serviva per vivere.",
+  "dettaglio": "La rete che lo chiudeva non si vedeva: era nascosta dentro una siepe molto fitta.",
+  "sotto": "Dietro la siepe del parco si scopre la rete di metallo. Poi la pianta del paese: i padiglioni, i viali, la lavanderia, i campi, la stalla e la porcilaia.",
+  "storia": "Il re Vittorio Emanuele terzo lo inaugura il 31 maggio 1914. Ci sono più di trenta padiglioni e sette chilometri di viali alberati. C'è anche una colonia agricola di 23 edifici, con le mucche e i maiali: ci lavoravano i ricoverati. Fino al 1978 è il manicomio più grande d'Europa: dopo la Prima guerra mondiale arriva fino a tremila persone. Chiude all'inizio del 2000. Oggi in alcuni padiglioni ci sono gli uffici del municipio, ambulatori e il Museo della Mente. Nel 2015 ventotto artisti di strada hanno dipinto le facciate di alcuni padiglioni abbandonati.",
+  "legame": "Santa Maria della Pietà, uno dei quartieri della zona di Ottavia e Palmarola, nel Municipio quattordici.",
+  "luogo": "Parco di Santa Maria della Pietà",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Il Post, Il recupero dell'ex manicomio più grande d'Europa (20 gennaio 2024)",
+    "url": "https://www.ilpost.it/2024/01/20/santa-maria-pieta-ex-manicomio/",
+    "conferma": "fatti e numeri: 37 padiglioni, 7 km di viali, tremila pazienti, colonia agricola, chiusura, 28 artisti nel 2015"
+   },
+   {
+    "titolo": "Turismo Roma, Parco di Santa Maria della Pietà",
+    "url": "https://www.turismoroma.it/it/luoghi/parco-di-santa-maria-della-piet%C3%A0-0",
+    "conferma": "legame, data e fatto: inaugurazione del 31 maggio 1914, 23 edifici della colonia, rete nascosta dalla siepe"
+   },
+   {
+    "titolo": "Wikipedia, Ospedale psichiatrico Santa Maria della Pietà",
+    "url": "https://it.wikipedia.org/wiki/Ospedale_psichiatrico_Santa_Maria_della_Piet%C3%A0",
+    "conferma": "fatto: il manicomio-villaggio"
+   }
+  ],
+  "dubbi": "Tono rispettoso: niente burattini di malati, niente «matti». I padiglioni sono 37 per Il Post; Wikipedia conta 41 edifici, 24 per i ricoverati: dire «più di trenta». La chiusura è fine 1999 per Turismo Roma, 14 gennaio 2000 per Il Post e Wikipedia: dire «all'inizio del 2000». Che cosa c'è nei padiglioni viene da un articolo del 2024: allora il Museo della Mente era chiuso per lavori, controllare prima di uscire. La zona è decisa in NOMI-E-ZONE.md: Santa Maria della Pietà è di Ottavia Palmarola, anche se le guide dicono Monte Mario.",
+  "rubrica": "perche",
+  "immagini": "",
+  "verifica": "confermato dopo la correzione: gli uffici e gli ambulatori stanno solo in alcuni padiglioni (molti sono rimasti abbandonati); il legame «uno dei quartieri della zona di Ottavia» non è in nessuna fonte, sostituito con il municipio.",
+  "punteggio": 8.35,
+  "id": "ottavia-palmarola--perche--perche-il-parco-di-santa-maria-della-pieta-sembra-",
+  "account": "ottavia-palmarola"
  }
 ]
