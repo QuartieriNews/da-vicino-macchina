@@ -1,0 +1,35 @@
+A Montesacro c'è un viale che porta il nome di una galleria.
+È viale Gottardo.
+Ma chi era?
+Il Gottardo è un passo delle Alpi svizzere.
+Sotto, nel 1872, comincia lo scavo di una galleria ferroviaria lunga 15 chilometri.
+L'appalto lo vince Louis Favre, figlio di un carpentiere di Ginevra, diventato ingegnere da autodidatta.
+Promette di finire in 8 anni.
+Ma la roccia è più dura del previsto, e i lavori sono durissimi anche per gli operai.
+Il 19 luglio 1879, Favre muore d'infarto, durante un sopralluogo in cantiere.
+Sette mesi dopo, cade l'ultimo diaframma di roccia tra le due metà del tunnel.
+E la compagnia ferroviaria fa causa ai suoi eredi.
+E tu, da viale Gottardo, quale montagna vorresti attraversare?
+
+Apertura che coinvolge: «Montesacro: chi attraversò la montagna in fotografia?», a schermo dal primo fotogramma (l'indovinello si scioglie a 41 secondi).
+
+Voce: chi-era-montesacro-gottardo-p5.mp3 del magazzino (Vindemiatrix), nessuna richiesta nuova. Tre tagli:
+- «che porta il nome di una galleria e di un uomo che non la vide finita» → «che porta il nome di una galleria»: il viale ricorda la montagna, non l'ingegnere (nota della riga 29). A schermo: «una montagna!» e «un passo delle Alpi».
+- «Promette di finire in 8 anni, e accetta una penale per ogni giorno di ritardo» → «Promette di finire in 8 anni»: la penale al giorno non sta in nessuna delle fonti aperte.
+- «fa causa ai suoi eredi, fino a rovinarli» → «fa causa ai suoi eredi»: la causa ha due fonti, la rovina nessuna.
+
+Fonti lette il 28/12/2026:
+- Dizionario storico della Svizzera https://hls-dhs-dss.ch/it/articles/030002/2024-11-11/ (nato nel 1826 a Chêne-Thônex; «Figlio di Claude, maestro carpentiere»; «studiò ingegneria come autodidatta»; «entro otto anni»; la Compagnia del Gottardo intenta causa agli eredi)
+- RSI https://www.rsi.ch/cultura/storia/Monumento-alle-vittime-del-Gottardo--1868010.html (lavori dal 13/9/1872; oltre 15 km; otto anni; «difficoltà tecniche impreviste»; morto nel tunnel sette mesi prima dell'ultimo diaframma; causa agli eredi; circa 200 morti)
+- SRF https://www.srf.ch/sendungen/die-schweizer/baustelle-gotthard-tunnel (29/2/1880; almeno 199 morti; Favre muore sul cantiere)
+- La Posta Svizzera https://www.post.ch/en/further-offers/stamps-and-philately/world-of-stamps/2026/louis-favre-1826-1879 («on 19 July 1879 … died of heart failure during a tunnel visit»; «symbolically represented at the breakthrough with a photo and an accompanying text»)
+- Today in Science History, articolo del 1890 https://todayinsci.com/Events/Tunnels/TunnelGotthard-Boring1890Article.htm («the photograph of Favre had been handed through the aperture»; caldo fino a 34 gradi, acqua e fango; operai «mostly Italians»)
+- Insubrica Historica https://insubricahistorica.ch/?p=5852 (infarto, 19/7/1879; 15 km tra Göschenen e Airolo)
+- Wikipedia, Louis Favre https://en.wikipedia.org/wiki/Louis_Favre_(engineer) e Monte Sacro https://en.wikipedia.org/wiki/Monte_Sacro_(quarter) (le strade con i nomi dei monti, viale Gottardo compreso); Turismo Roma https://turismoroma.it/it/node/1827
+Fonte discorde sulla causa della morte: un articolo del 1882 parla della rottura di un vaso sanguigno; La Posta Svizzera e Insubrica di cuore (usato).
+La fotografia nel reel e' un disegno nostro: dentro la cornice c'e' il busto di Ginevra, non la foto del 1880.
+Immagini dal magazzino (catalogo-chi-era.csv): busto di Favre a Ginevra, stampa «Favres Tod», mappa del viale. Ritagli: ritagli.py (prepara anche il portale di Göschenen, non usato: ha i pali della corrente di oggi).
+Pause usate: PAUSE="1:0.38,2:0.42,3:0.62,4:0.50,5:0.55,6:0.50,7:0.55,8:0.90,9:0.95,10:2.95,11:0.95" CODA=2.5. Nella pausa lunga passa la fotografia.
+Dopo eventi.mjs: suoni.py aggiunge zoccoli e treno del magazzino. Musica: vip-pianoforte-neutro-02.mp3.
+Pezzi riusabili nella scena: faccia() (parete di roccia a facce), varco() (buco nella roccia con la luce dietro), monte() con la neve, spaccato() con le due gallerie che avanzano, lampada(), foto() in cornice, mina() e picc() (minatori col piccone), schegge(), traversine(), la bilancia della causa.
+Misura di stile: movimento 10,3, cambi grandi 60%, nessun fermo, -14,6 LUFS.
