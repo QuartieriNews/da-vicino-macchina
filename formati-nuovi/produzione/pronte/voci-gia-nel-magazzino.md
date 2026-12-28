@@ -13,4 +13,6 @@ Già usate da questo elenco il 28/12: `chi-era-pietralata-scipione-rebiba-v3.mp3
 
 **28/12, 6:45: i due VIP della tabella non si fanno.** Il 23/11 erano finiti nel cestino con 4,5 su 10 di contenuto («elenco della carriera», nessun luogo preciso). La voce di Ilary Blasi è anche vecchia: dice che «viene annunciata» alla guida di «Ok, il prezzo è giusto!», che è in onda dal 7/12. **Fino al credito nuovo non resta nessuna voce pronta da usare.** Voce riprovata alle 6:31: ancora errore 402. Pronti da registrare: `au-bombolo`, `au-malibran`, `ca-humaira`, `pt-generale`, `ta-gladiatori`, `pt-quizzone-tiburtina`.
 
+**28/12, 7:35: voce riprovata, ancora errore 402.** Controllata anche Centocelle, San Felice da Cantalice (`chi-era-centocelle-felice-da-cantalice-v1.mp3` e `-v2.mp3`): non dicono «quartiere Centocelle» e non hanno la domanda finale, quindi serve una lettura nuova (riga 23 di `storie.csv` corretta). Le storie con «manca solo il video» sono finite: finché la prova della voce dà 402 il turno può chiudere subito.
+
 Senza domanda finale, da non usare così come sono: Aurelio (Portanova, Peluso, Bernabè, Calafiori, Cosulich), Cassia (Velitti, Colica, Rendina), Centocelle (Maraini, Barreca, Calderara, Fresi, Secchiaroli), Marconi (Giusti, Salimei), Torre Angela (Lodoli), Trieste-Salario (Crocetta, Buy).
