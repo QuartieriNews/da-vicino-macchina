@@ -329,5 +329,119 @@
   "zona_secondaria": "Acilia Sud",
   "account_prima": "ostia",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché ad Acilia una famiglia sola aveva due porte di casa?",
+  "domanda": "Perché ad Acilia, nel 1940, una famiglia sola aveva due porte di casa e due numeri civici?",
+  "gancio": "Due porte di casa, due numeri civici, due bagni. Ma dentro c'era una famiglia sola. Succedeva ad Acilia, nel 1940.",
+  "risposta": "Perché le casette erano fatte per due famiglie, ma quelle scelte per Acilia erano così grandi, di solito da nove a undici persone, che a ognuna ne diedero una intera.",
+  "dettaglio": "Nel 1941 il Governatore di Roma fece comprare 2.000 alberi da frutto, da dividere tra gli orti delle casette.",
+  "sotto": "La casetta tagliata a metà come una casa delle bambole: due ingressi, sei camere, due bagni, undici persone, e intorno l'orto di mille metri quadri.",
+  "storia": "Nella primavera del 1940, vicino alla via del Mare, apre un villaggio per le famiglie numerose di Roma. In tutto saranno 250 casette basse, tutte uguali, con un orto di mille metri quadri. Ogni casetta ha due alloggi, due ingressi e due numeri civici di fila. Ma le famiglie sono enormi: a settembre del 1940 sono 195, con 1.916 persone in tutto. Sette su dieci hanno tra i nove e gli undici componenti. Così ogni famiglia prende tutta la casetta: sei camere e due bagni, per 90 lire al mese. L'anno dopo il Governatore di Roma fa comprare duemila alberi da frutto per gli orti. Dovevano essere case provvisorie, ma molte ci sono ancora.",
+  "legame": "Acilia: il villaggio delle casette Pater, a destra della via del Mare, oggi Acilia Nord.",
+  "luogo": "Acilia Nord, intorno a largo Capelvenere",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Luciano Villani, Le borgate del fascismo (libro ad accesso aperto, Università di Torino), pagine 260-268",
+    "url": "https://zenodo.org/records/4700409/files/borgate_fascismo_web.pdf",
+    "conferma": "fatto e date: 250 casette, due ingressi e due numeri civici, sei camere e doppio gabinetto, 195 famiglie e 1.916 persone, 90 lire, 2.000 alberi da frutto"
+   },
+   {
+    "titolo": "Wikipedia, Acilia",
+    "url": "https://it.wikipedia.org/wiki/Acilia",
+    "conferma": "legame e fatto: casette divise in due appartamenti e date a una famiglia sola, molte esistono ancora"
+   },
+   {
+    "titolo": "Vedi Roma in bici, scheda Acilia - Casal Palocco - Ostia (5 giugno 2011)",
+    "url": "https://www.vediromainbici.it/Storico/2011%20Schede/2011.06.05%20Acilia-CasalPalocco-Ostia.pdf",
+    "conferma": "legame: largo Capelvenere, 1940"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Wikipedia dice 286 casette, il libro di Villani 250: usare «250» o «più di duecento». Wikipedia parla di due cucine, Villani di una: non nominare le cucine. I muri di legno pressato sono già nel reel «Una è falsa» di Acilia: qui non serve ripeterlo. Il villaggio lo volle il regime: dirlo senza elogi.",
+  "verifica": "confermato dopo la correzione: i 2.000 alberi li fece comprare il Governatore a settembre del 1941 per distribuirli negli orti (non «arrivarono»); le 250 casette sono il totale, all'apertura non erano tutte pronte",
+  "punteggio": 8.7,
+  "id": "acilia--perche--perche-ad-acilia-una-famiglia-sola-aveva-due-porte",
+  "account": "acilia"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché sotto Dragoncello c'è una stanza con ventiquattro cellette?",
+  "domanda": "Perché sotto Dragoncello c'è una stanza con ventiquattro cellette senza finestre?",
+  "gancio": "Sotto Dragoncello c'è una stanza con ventiquattro cellette. Senza finestre. E gli archeologi non sanno ancora a che cosa serviva.",
+  "risposta": "Forse era un magazzino della villa romana. All'inizio gli archeologi non hanno escluso neanche una prigione per schiavi. Una uguale, da altre parti, non l'hanno trovata.",
+  "dettaglio": "Ogni celletta è lunga poco più di due metri e larga uno e venti. La porta è larga sessanta centimetri.",
+  "sotto": "Una stanza sotterranea profonda due metri e trenta: un corridoio al centro, dodici cellette per lato, i blocchi di tufo dei pilastri, e intorno il quartiere di oggi.",
+  "storia": "Tra il Tevere e la via Ostiense, a Dragoncello, c'era una villa romana. I primi scavi sono degli anni Ottanta e Novanta. Nel 2016 ricominciano a scavare gli archeologi dell'università. Lì sotto trovano una stanza di venti metri per undici, con un corridoio al centro. Ai lati ci sono ventiquattro cellette, dodici per parte, e nessuna ha una finestra: la luce poteva arrivare solo dal corridoio. Si scendeva da sopra, probabilmente con delle scale. A che cosa serviva? Forse a conservare le cose prodotte dalla villa. Nei primi studi non era esclusa neanche una prigione per schiavi. Nel 2023 gli archeologi scrivevano che un'altra proprio uguale non si conosce.",
+  "legame": "Dragoncello, vicino ad Acilia: la villa romana detta «villa A», con accesso da via Francesco Buzomi.",
+  "luogo": "Dragoncello, via Francesco Buzomi",
+  "S": 9,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Olcese e altri, Prospezioni geofisiche e scavo della villa A di Dragoncello, campagna 2019 (Fasti Online, 2021)",
+    "url": "https://air.unimi.it/retrieve/dd11b5de-b134-428c-83f6-c92e6f93d877/FOLDER-it-2021-518.pdf",
+    "conferma": "legame e fatto: ambiente sotterraneo di 20 per 11 metri, 24 celle, misure, nessuna finestra, uso forse di magazzino, prigione per schiavi non esclusa nei primi studi"
+   },
+   {
+    "titolo": "Olcese e altri, Indagini geofisiche nel territorio di Dragoncello, campagne 2021 e 2022 (Fasti Online, 2023)",
+    "url": "https://air.unimi.it/retrieve/d1a96aec-ce07-4ee4-b548-c1bd1d7a50dd/FOLDER-it-2023-564.pdf",
+    "conferma": "fatto: una delle strutture più interessanti della villa, senza confronti precisi altrove"
+   },
+   {
+    "titolo": "Wikipedia, Dragoncello (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Dragoncello_(Roma)",
+    "conferma": "legame: villa di Dragoncello (sito A), accesso da via Francesco Buzomi"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "L'uso non è deciso: dire sempre «forse». Non dire che si può visitare: le fonti non lo dicono.",
+  "verifica": "confermato dopo la correzione: due metri e trenta è la profondità della stanza misurata dalla volta, non quanto sta sotto terra; i primi scavi sono degli anni Ottanta e Novanta, nel 2016 sono ripresi; tolto «grande» alla villa; il «non se ne conosce un'altra uguale» è del 2023",
+  "punteggio": 8.4,
+  "id": "acilia--perche--perche-sotto-dragoncello-c-e-una-stanza-con-ventiq",
+  "account": "acilia"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché in un parco di Acilia c'è un torchio degli antichi romani?",
+  "domanda": "Perché in un parco di Acilia, con i giochi per i bambini, c'è un torchio degli antichi romani?",
+  "gancio": "Un parco tra i palazzi, i giochi per i bambini. E nello stesso parco un torchio di quando ad Acilia il vino lo facevano i Romani.",
+  "risposta": "Perché sotto quel parco c'è una villa romana, metà casa con i mosaici e metà fattoria, che faceva vino e olio.",
+  "dettaglio": "La villa era già venuta fuori negli anni Ottanta, ma la esplorarono solo in superficie, per non lasciarla ai tombaroli. Nel 2021 hanno ricominciato a scavare.",
+  "sotto": "Sotto l'erba del parco: i pavimenti a mosaico bianchi e neri, il torchio incassato nel pavimento, la cisterna con intorno delle stanzette, forse magazzini.",
+  "storia": "Il parco di Villa Fralana è in via Gigi Chessa, in mezzo ai palazzi, e ha anche un'area giochi. La villa romana lì sotto era spuntata già negli anni Ottanta. Allora la guardano solo in superficie, per proteggerla dagli scavi clandestini. Nella primavera del 2021 la Soprintendenza ricomincia, e viene fuori un'area più grande. Vengono alla luce più di 700 metri quadri: quattro stanze con i mosaici in bianco e nero e la parte dove si lavorava, con un grande torchio, per il vino e per l'olio. All'inizio, forse più di duemila anni fa, era solo una piccola fattoria di tufo.",
+  "legame": "Malafede, ad Acilia: parco di Villa Fralana, tra via Gigi Chessa e via Francesco Menzio.",
+  "luogo": "Via Gigi Chessa",
+  "S": 8,
+  "L": 9,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Parco di Villa Fralana",
+    "url": "https://turismoroma.it/it/luoghi/parco-di-villa-fralana",
+    "conferma": "legame e fatto: scoperta negli anni Ottanta, scavo del 2021, 700 metri quadri, mosaici, torchio, area giochi"
+   },
+   {
+    "titolo": "Soprintendenza Speciale di Roma, scheda 326: Ville di Dragoncello e Fralana (marzo 2026)",
+    "url": "https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/03/id-326-Ville-di-Dragoncello-e-Fralana-interventi-archeologici-di-recupero-e-restauro-e-messa-in-sicurezza-dei-siti.pdf",
+    "conferma": "legame e fatto: villa di Fralana ad Acilia-Malafede, torchio da rendere visibile"
+   },
+   {
+    "titolo": "Wikipedia, Acilia Sud",
+    "url": "https://it.wikipedia.org/wiki/Acilia_Sud",
+    "conferma": "legame: villa di Fralana, via Francesco Menzio, parte residenziale e produttiva"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non dire che la villa si visita sempre dall'interno: la fonte parla di una giornata di apertura (7 novembre 2021) e di lavori previsti nel 2026.",
+  "verifica": "confermato dopo la correzione: la fonte dice che nel parco ci sono i giochi, non che il torchio è lì accanto; le stanzette intorno alla cisterna sono «forse» magazzini; lo scavo del 2021 trova un'area più ampia (non «molto più grande»); tolto «oggi si vedono», perché nel 2026 il sito aspetta altri lavori",
+  "punteggio": 8.1,
+  "id": "acilia--perche--perche-in-un-parco-di-acilia-c-e-un-torchio-degli-",
+  "account": "acilia"
  }
 ]
