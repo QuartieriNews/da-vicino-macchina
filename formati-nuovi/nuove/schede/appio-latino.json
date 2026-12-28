@@ -656,5 +656,134 @@
   "zona_perche": "Appio-Latino",
   "account_prima": "garbatella",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché in via Latina si scende da Ercole passando per un tombino?",
+  "domanda": "Perché in via Latina si va a trovare Ercole passando per un tombino?",
+  "gancio": "In via Latina c'è un tombino sul marciapiede. Lì sotto c'è Ercole, dipinto quasi 1.700 anni fa.",
+  "risposta": "Perché sotto un palazzo c'è una catacomba piena di pitture, trovata per caso negli anni Cinquanta scavando le fondamenta: il palazzo ha chiuso l'ingresso antico e adesso si entra dal marciapiede.",
+  "dettaglio": "Chi costruiva il palazzo la trovò e non lo disse a nessuno fino alla fine dei lavori. Intanto il cemento delle fondamenta e i tombaroli rovinarono una parte delle pitture.",
+  "sotto": "Il palazzo e il marciapiede di via Latina sopra; il tombino, le colate di cemento delle fondamenta che bucano le gallerie, e sotto le stanze dipinte con Ercole accanto alle storie della Bibbia.",
+  "storia": "A metà degli anni Cinquanta si scavano le fondamenta di un palazzo tra via Latina e via Dino Compagni. Il terreno cede e spunta una catacomba che nessuna fonte antica nomina. I lavori vanno avanti e il ritrovamento resta segreto. Solo alla fine il direttore dei lavori, Mario Santa Maria, avvisa la commissione del Vaticano che si occupa delle catacombe. Scende padre Antonio Ferrua e capisce subito che è eccezionale: stanze dipinte tra il 320 e il 360 circa. Ci sono Adamo ed Eva, Noè e Sansone, e in altre stanze le imprese di Ercole. Era il cimitero privato di poche famiglie, e non tutti erano già cristiani. Oggi è chiusa al pubblico.",
+  "legame": "Appio Latino: ipogeo di via Dino Compagni, via Latina 258.",
+  "luogo": "Via Latina 258, angolo via Dino Compagni",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Ipogeo di via Dino Compagni",
+    "url": "https://www.turismoroma.it/it/luoghi/ipogeo-di-dino-compagni",
+    "conferma": "via Latina 258, scoperta durante lavori edilizi, pitture dal 320 al 360 circa, Ercole e scene della Bibbia, chiuso al pubblico"
+   },
+   {
+    "titolo": "Wikipedia, Ipogeo di via Dino Compagni",
+    "url": "https://it.wikipedia.org/wiki/Ipogeo_di_via_Dino_Compagni",
+    "conferma": "segreto fino alla fine dei lavori, danni di cemento e tombaroli, ingresso antico chiuso, tombino sul marciapiede"
+   },
+   {
+    "titolo": "L'ipogeo di via Dino Compagni (blog)",
+    "url": "https://www.goodreads.com/author_blog_posts/21418506-l-ipogeo-di-via-dino-compagni",
+    "conferma": "terreno crollato, avviso dato solo a lavori quasi finiti, danni, botola nel marciapiede, incrocio con via Dino Compagni"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "L'anno della scoperta cambia secondo la fonte: 1954 per il blog, 1955 per Turismo Roma, 1956 per Wikipedia. A voce solo «a metà degli anni Cinquanta». È chiusa al pubblico: non far credere che si possa scendere.",
+  "verifica": "confermato dopo la correzione: età delle pitture («quasi 1.700 anni», Ercole è della fase più tarda), scoperta (il terreno cedette), Ercole in una parte diversa dalle storie della Bibbia, tre date diverse per la scoperta",
+  "punteggio": 9.0,
+  "id": "appio-latino--perche--perche-in-via-latina-si-scende-da-ercole-passando-",
+  "account": "appio-latino"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché sopra il cinema Maestoso ci sono le case?",
+  "domanda": "Perché sopra il cinema Maestoso hanno costruito delle case?",
+  "gancio": "Un palazzo di case appoggiato sopra un cinema. Succede all'Alberone, al Maestoso.",
+  "risposta": "Perché l'ingegnere Riccardo Morandi, famoso per i suoi ponti, fece reggere le case a sei grandi portali di cemento, larghi 40 metri, che scavalcano la sala.",
+  "dettaglio": "Il Maestoso è fatto a tre strati: sotto terra un magazzino di 3.000 metri quadrati, in mezzo il cinema da più di duemila posti, sopra le case. Una rivista del 1957 parla di cento appartamenti, e dice che il tetto della sala si poteva aprire.",
+  "sotto": "Il palazzo tagliato in due: il magazzino sotto l'Appia Nuova, la sala con lo schermo e le poltrone, i sei portali di cemento che la scavalcano, e in cima i balconi delle case.",
+  "storia": "Il Maestoso apre nel 1957 in via Appia Nuova, all'Alberone. Lo progetta Riccardo Morandi, l'ingegnere diventato famoso con i ponti. Nello stesso palazzo devono stare un magazzino, un cinema enorme e le case. Morandi li mette uno sopra l'altro. A reggere le case sono sei portali di cemento armato precompresso, che attraversano tutta la sala: 40 metri di luce, secondo una rivista del 1957. Poi il cinema è diventato una multisala con quattro schermi, e ha chiuso.",
+  "legame": "Alberone, vicino all'Appio Latino: cinema Maestoso, via Appia Nuova 416.",
+  "luogo": "Via Appia Nuova 416",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Informes de la Construcción, ottobre 1957 (CSIC)",
+    "url": "https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/5667/6549/9852",
+    "conferma": "via Appia Nuova, sei portali da 40 metri, sistema Morandi, magazzino di 3.000 mq, 2.800 posti, 100 appartamenti su tre piani, tetto apribile"
+   },
+   {
+    "titolo": "Architectuul, Cinema Maestoso",
+    "url": "https://architectuul.com/architecture/cinema-maestoso",
+    "conferma": "Morandi, sei portali precompressi, case sopra la sala, magazzini sotto terra"
+   },
+   {
+    "titolo": "Cinema Treasures, Cinema Teatro Maestoso",
+    "url": "https://cinematreasures.org/theaters/24933",
+    "conferma": "via Appia Nuova 416, apertura nel 1957, 2.500 posti, tre piani di case, quattro schermi, chiuso"
+   },
+   {
+    "titolo": "Wikipedia, Cinema Maestoso",
+    "url": "https://it.wikipedia.org/wiki/Cinema_Maestoso",
+    "conferma": "Morandi, costruito tra il 1954 e il 1957, chiuso nel 2018"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La rivista del 1957 non scrive il nome del cinema: è il Maestoso perché coincidono via Appia Nuova, i sei portali, il sistema Morandi e l'anno. Piani di case: tre per la rivista e per Cinema Treasures, quattro per Wikipedia. Posti: 2.800 per la rivista, 2.500 per Cinema Treasures: a voce «più di duemila». Appartamenti, 40 metri e tetto apribile stanno solo nella rivista. Wikipedia dice che il palazzo è in disuso dal 2018: non dire che oggi ci abita qualcuno. Il ponte di Genova meglio non nominarlo: richiama il crollo del 2018 e il processo.",
+  "verifica": "confermato dopo la correzione: tolto «abitano cento famiglie» (non provato, il palazzo risulta in disuso), i 100 appartamenti e i 40 metri attribuiti alla rivista del 1957, tolta la misura dello schermo, tolto il richiamo al ponte di Genova",
+  "punteggio": 8.7,
+  "id": "appio-latino--perche--perche-sopra-il-cinema-maestoso-ci-sono-le-case",
+  "account": "appio-latino"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Tor Fiscale c'è un Campo Barbarico?",
+  "domanda": "Perché a Tor Fiscale un pezzo di campagna si chiama Campo Barbarico?",
+  "gancio": "A Tor Fiscale i barbari si sono accampati dentro gli acquedotti. E il nome è rimasto.",
+  "risposta": "Perché nel 537 i Goti che assediavano Roma murarono gli archi di due acquedotti che lì si incrociavano due volte, e ci fecero un fortino.",
+  "dettaglio": "I Goti avevano già lasciato Roma senza acqua, tagliando gli acquedotti. Poi usarono gli archi come mura del campo. E da lì controllavano l'Appia e la via Latina, cioè la strada del cibo.",
+  "sotto": "Prima e dopo: i due acquedotti che si incrociano e fanno un recinto di circa 300 metri; gli archi che si riempiono di muri; dentro, le tende dei Goti; poi la torre medievale costruita sull'incrocio.",
+  "storia": "A Tor Fiscale l'acquedotto Claudio e quello dell'Acqua Marcia si incrociavano due volte, e in mezzo restava un recinto lungo circa 300 metri. Nel 537 il re dei Goti Vitige assedia Roma, difesa dal generale Belisario. I Goti tagliano gli acquedotti e la città resta senza acqua. Qui chiudono gli archi con pietre e terra e si sistemano dentro: così possono bloccare i rifornimenti che arrivano dall'Appia e dalla via Latina. Da allora il posto si chiama Campo Barbarico. Nel 1084 da queste parti si accampano anche i Normanni di Roberto il Guiscardo. Nel Duecento, sopra uno dei due incroci, viene costruita la torre che vedi oggi, alta circa 30 metri.",
+  "legame": "Tor Fiscale, vicino all'Appio Latino: parco di Tor Fiscale e via del Campo Barbarico.",
+  "luogo": "Parco di Tor Fiscale",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Atlas Obscura, Tor Fiscale Park",
+    "url": "https://atlasobscura.com/places/tor-fiscale-park",
+    "conferma": "Goti di Vitige nel 537, archi chiusi, accampamento, nome, Normanni nel 1084, torre del Duecento di 30 metri"
+   },
+   {
+    "titolo": "Parco degli Acquedotti, parte 2 (blog)",
+    "url": "https://www.goodreads.com/author_blog_posts/18008272-parco-degli-acquedotti-parte-2",
+    "conferma": "537, archi murati con pietre e terra, nome Campus Barbaricus, 1084"
+   },
+   {
+    "titolo": "Wikipedia, Acquedotto Claudio",
+    "url": "https://it.wikipedia.org/wiki/Acquedotto_Claudio",
+    "conferma": "doppio incrocio con l'Acqua Marcia, recinto di circa 300 metri, archi chiusi"
+   },
+   {
+    "titolo": "Wikipedia, Assedio di Roma (537-538)",
+    "url": "https://it.wikipedia.org/wiki/Assedio_di_Roma_(537-538)",
+    "conferma": "anno dell'assedio, acquedotti tagliati, blocco tra Appia e via Latina"
+   },
+   {
+    "titolo": "Wikipedia (inglese), Tor Fiscale Park",
+    "url": "https://en.wikipedia.org/wiki/Tor_Fiscale_Park,_Rome",
+    "conferma": "acqua interrotta, Appia e Latina, Normanni, torre"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "L'anno: 537 per Atlas Obscura, il blog e altre voci di Wikipedia; 539 per le voci «Acquedotto Claudio» e «Mausoleo di Campo Barbarico». L'assedio è del 537-538, quindi si usa 537. Le tende nel disegno sono una ricostruzione, non un dato delle fonti.",
+  "verifica": "confermato dopo la correzione: non fu la muratura degli archi a togliere l'acqua a Roma (i Goti avevano tagliato gli acquedotti), torre «circa» e non «quasi» 30 metri",
+  "punteggio": 8.35,
+  "id": "appio-latino--perche--perche-a-tor-fiscale-c-e-un-campo-barbarico",
+  "account": "appio-latino"
  }
 ]
