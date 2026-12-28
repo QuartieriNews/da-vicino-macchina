@@ -1,0 +1,31 @@
+A Rebibbia, il nome viene da un uomo da cui discendono quasi tutti i vescovi del mondo.
+È via di Rebibbia.
+Ma chi era?
+Il nome richiama la famiglia del cardinale Scipione Rebiba, che qui, attorno a Ponte Mammolo, aveva una grande tenuta.
+Rebiba nasce in Sicilia nel 1504.
+Studia legge, e a Roma entra al servizio del cardinale Carafa.
+Quando Carafa diventa papa, con il nome di Paolo IV, lo nomina governatore di Roma, e poi cardinale.
+Ma la sorpresa arriva secoli dopo.
+Ogni vescovo è consacrato da un altro vescovo, in una catena che si può ricostruire.
+Risalendo quella catena,
+oltre Rebiba non si riesce ad andare.
+E tu, che cosa racconteresti di Rebibbia a chi non la conosce?
+
+Apertura che coinvolge: «Da lui discendono quasi tutti i vescovi del mondo», a schermo dal primo fotogramma; a voce entro 5,9 secondi.
+
+Voce: chi-era-pietralata-scipione-rebiba-v3.mp3 del magazzino (Umbriel), nessuna richiesta nuova: la riga 33 diceva «voce non in magazzino», ma c'e' sotto il nome del cardinale. Tolto un pezzo (43,93-49,95 s della lettura intera): «più del 98% dei vescovi di oggi arriva a lui, papa compreso». Il 98% lo scrive solo Wikipedia in italiano; le altre fonti dicono «più del 95%». La frase ora e' «Risalendo quella catena, oltre Rebiba non si riesce ad andare», e nella pausa prima, a schermo, c'e' «più di 95 vescovi su 100, papa compreso» con 100 mitrie (96 d'oro).
+
+Fonti lette il 28/12/2026:
+- Salvador Miranda, The Cardinals of the Holy Roman Church (FIU) https://cardinals.fiu.edu/bios1555-ii.htm (nato il 3/2/1504 a San Marco d'Alunzio; legge e teologia a Palermo, dottore in utroque iure; nella casa del cardinale Carafa; governatore di Roma dal 5/7 al 20/12/1555; cardinale il 20/12/1555; «Most of the Roman Catholic bishops alive today trace their episcopal lineage back to Cardinal Rebiba»)
+- The Boston Pilot https://thebostonpilot.com/article.php?ID=198507 («more than 95 percent of the more than 5,550 bishops alive today», 9/2024; «no documentation of any kind has been found and therefore we must stop at Rebiba»)
+- Charles Bransom https://apostolicsuccession-episcopallineages.blogspot.com/2014 («approximately 95.8%», 2015)
+- Wikipedia in inglese https://en.wikipedia.org/wiki/Scipione_Rebiba (linea di papa Leone XIV; quasi il 95%; Carafa papa il 23/5/1555, Rebiba governatore il 5/7, cardinale il 20/12)
+- uCatholic https://ucatholic.com/blog/did-you-know-the-common-ancestor-for-95-of-catholic-bishops-pope-leo-xiv-too/ (Leone XIV compreso)
+- Catholic-Hierarchy https://www.catholic-hierarchy.org/bishop/brebi.html (date; nessun nome per chi lo consacro')
+- Wikipedia, «Scipione Rebiba» e «Rebibbia» (it, con l'API): il nome e la tenuta attorno a Ponte Mammolo
+- Espressione24, intervista alla comandante di Rebibbia https://www.espressione24.it/pianeta-carcere-italia-intervista-dellipa-al-comandante-di-reparto-della-casa-circondariale-rebibbia-di-roma-sarah-brunetti/ («Il nome richiama il casato del cardinale Scipione Rebiba», e la tenuta). E' la seconda fonte sul nome, ma le parole sono quasi quelle di Wikipedia: per questo la voce dice «richiama».
+
+ATTENZIONE alle immagini: il «calco del sigillo del cardinale Scipione Rebibbia» del magazzino NON e' suo. La scritta dice ANDREAS TT S PRISCAE PRES CAR DE VALLE, cioe' Andrea della Valle: non usarlo per Rebiba. Quello giusto e' «artista romano, sigillo... 1556»: srotolato si legge SCIP REBIBA ... CARD ... PISIS ... LEGATVS.
+Immagini: ritagli.py. Pause e comando: comando.sh. Suoni del magazzino aggiunti dopo eventi.mjs: suoni.py.
+Pezzi riusabili nella scena: mitra(), ves() (vescovo piccolo con la mitria), anello() e la catena d'oro che si risale, l'albero dei vescovi, pecora(), sic() (Sicilia di carta con l'Etna e il segnaposto), tenda() (sipario che si apre), Castel Sant'Angelo, librone() dei libri di legge, gente dei secoli che cammina (B.sec), berretta, mitria, zucchetto.
+Misura di stile: movimento 10,1, cambi grandi 56%, nessun fermo, -14,7 LUFS.
