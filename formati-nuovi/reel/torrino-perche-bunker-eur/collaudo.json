@@ -1,0 +1,33 @@
+{
+ "nome": "et-bunker",
+ "rubrica": "perche",
+ "durata": 52.3,
+ "quando": "2026-12-28T21:13",
+ "movimento": 10.2,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 16.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.01,
+ "prima_frase": "Perché sotto un palazzo dell'Eur ci sono due biciclette che non vanno da nessuna parte?",
+ "ultima_frase": "E tu, per quattro mesi là sotto, con chi pedaleresti?",
+ "segui": [
+  24.8,
+  0.47
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La sezione palazzo-bunker con i due tandem si capisce dal primo fotogramma, anche senza audio. Vuoto di 1,25 m, 300 persone, porte e dinamo leggibili; finale sopra/sotto e sella vuota. Bici e intercapedine su due fonti (Grassi, Vistanet)."
+}
