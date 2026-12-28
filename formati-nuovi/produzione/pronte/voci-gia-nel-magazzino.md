@@ -11,4 +11,6 @@ Già usate da questo elenco il 28/12: `chi-era-pietralata-scipione-rebiba-v3.mp3
 
 **28/12, 6:25: restano solo i due VIP della tabella, tutti e due con l'inizio debole** (Ilary Blasi comincia con «Portuense, una zona raccontata popolarissima»; Blanche Baker è poco nota). Riprovata la voce alle 5:35: ancora errore 402. Senza credito nuovo i turni non hanno altre storie buone con la voce pronta.
 
+**28/12, 6:45: i due VIP della tabella non si fanno.** Il 23/11 erano finiti nel cestino con 4,5 su 10 di contenuto («elenco della carriera», nessun luogo preciso). La voce di Ilary Blasi è anche vecchia: dice che «viene annunciata» alla guida di «Ok, il prezzo è giusto!», che è in onda dal 7/12. **Fino al credito nuovo non resta nessuna voce pronta da usare.** Voce riprovata alle 6:31: ancora errore 402. Pronti da registrare: `au-bombolo`, `au-malibran`, `ca-humaira`, `pt-generale`, `ta-gladiatori`, `pt-quizzone-tiburtina`.
+
 Senza domanda finale, da non usare così come sono: Aurelio (Portanova, Peluso, Bernabè, Calafiori, Cosulich), Cassia (Velitti, Colica, Rendina), Centocelle (Maraini, Barreca, Calderara, Fresi, Secchiaroli), Marconi (Giusti, Salimei), Torre Angela (Lodoli), Trieste-Salario (Crocetta, Buy).
