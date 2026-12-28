@@ -785,5 +785,98 @@
   "punteggio": 8.35,
   "id": "appio-latino--perche--perche-a-tor-fiscale-c-e-un-campo-barbarico",
   "account": "appio-latino"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa c'era prima di Happio?",
+  "domanda": "Che cosa c'era all'Alberone al posto del centro commerciale Happio?",
+  "a": "Il deposito dei tram dei Castelli",
+  "b": "Una fabbrica di birra",
+  "c": "Un mattatoio",
+  "giusta": "a",
+  "gancio": "Dove adesso c'è Happio, all'Alberone, una volta andavano a dormire i tram.",
+  "spiegazione": "Dal 1903 in via Appia Nuova 450 c'erano il deposito e le officine della STEFER, la società dei tram dei Castelli Romani. I tram si sono fermati nel 1980. Dagli anni Novanta il deposito è stato trasformato in un centro commerciale; l'edificio d'ingresso c'è ancora.",
+  "raddoppio": "In che anno fu costruito il deposito dei tram?",
+  "raddoppio_risposta": "Nel 1903",
+  "epoca": "1903 - anni Novanta",
+  "tema": "trasporti",
+  "storia": "Nel 1903 in via Appia Nuova 450 nasce il deposito delle Tranvie dei Castelli Romani, della società che poi si chiamerà STEFER. Ci sono le rimesse, le officine per riparare le vetture, la portineria e la sala che comandava il traffico. Nel 1980 apre la metropolitana A e gli ultimi tram di quelle linee si fermano. Dagli anni Novanta il deposito viene trasformato: oggi è il centro commerciale Happio. La palazzina d'ingresso è rimasta, con dentro delle attività commerciali.",
+  "legame": "Alberone, vicino all'Appio Latino: via Appia Nuova 448-450.",
+  "luogo": "Via Appia Nuova 450",
+  "S": 7,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Rete tranviaria di Roma (depositi)",
+    "url": "https://it.wikipedia.org/wiki/Rete_tranviaria_di_Roma",
+    "conferma": "deposito STEFER dell'Alberone, via Appia Nuova 450, 1903, chiusura, Happio, edificio d'ingresso"
+   },
+   {
+    "titolo": "Wikipedia, Appio-Latino",
+    "url": "https://it.wikipedia.org/wiki/Appio-Latino",
+    "conferma": "ex deposito e officina dei tram in via Appia Nuova 450, trasformato dagli anni Novanta, edifici rimasti"
+   },
+   {
+    "titolo": "Wikipedia, Tranvie dei Castelli Romani",
+    "url": "https://it.wikipedia.org/wiki/Tranvie_dei_Castelli_Romani",
+    "conferma": "deposito dell'Alberone in via Appia Nuova 450, in uso dal 1903 al 1980"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Le tre fonti sono tutte voci di Wikipedia, diverse ma d'accordo su indirizzo, deposito e trasformazione. Il nome Happio e l'anno 1994 stanno in una voce sola: a voce niente 1994. La pagina di Abitare a Roma non si è aperta al controllo: se si riesce a leggerla è la fonte esterna che manca.",
+  "verifica": "confermato dopo la correzione: la società dei tram era la STEFER fin dall'inizio (non «poi»), i tram si sono fermati nel 1980, il 1994 sta in una sola fonte e diventa «anni Novanta», tolta la pagina di Abitare a Roma che non si apre",
+  "punteggio": 8.55,
+  "id": "appio-latino--quizzone--che-cosa-c-era-prima-di-happio",
+  "account": "appio-latino"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Perché si chiama Tor Fiscale?",
+  "domanda": "Perché Tor Fiscale si chiama così?",
+  "a": "Perché lì si pagavano le tasse",
+  "b": "Perché il terreno era del tesoriere del papa",
+  "c": "Perché ci abitava un esattore del re",
+  "giusta": "b",
+  "gancio": "Tor Fiscale: tutti pensano a un posto dove si pagava. E invece il nome viene dal padrone.",
+  "spiegazione": "Nel Seicento la tenuta era del tesoriere del papa, chiamato «il fiscale». La torre è molto più vecchia, del Duecento, e sta proprio sopra l'incrocio di due acquedotti.",
+  "raddoppio": "Quanto è alta la torre?",
+  "raddoppio_risposta": "Circa 30 metri",
+  "epoca": "Medioevo e Seicento",
+  "tema": "nomi e torri",
+  "storia": "La torre è medievale, del Duecento. Sta sopra uno dei due punti in cui si incrociavano gli acquedotti Claudio e Marcio, ed era una torre di guardia tra l'Appia e la via Latina. Il nome fa pensare a un posto dove si pagava, come succedeva sull'Appia alla tomba di Cecilia Metella. Invece viene dal proprietario, e arriva molto dopo la torre: nel Seicento la tenuta è del tesoriere del papa, il «fiscale».",
+  "legame": "Tor Fiscale, vicino all'Appio Latino.",
+  "luogo": "Parco di Tor Fiscale",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Parco degli Acquedotti, parte 2 (blog)",
+    "url": "https://www.goodreads.com/author_blog_posts/18008272-parco-degli-acquedotti-parte-2",
+    "conferma": "il nome non compare prima del Seicento e viene dal fiscale, o tesoriere pontificio, proprietario della tenuta"
+   },
+   {
+    "titolo": "Wikipedia, Tor Fiscale",
+    "url": "https://it.wikipedia.org/wiki/Tor_Fiscale",
+    "conferma": "nome dal tesoriere pontificio nel Seicento, torre sull'incrocio degli acquedotti, circa 30 metri"
+   },
+   {
+    "titolo": "Wikipedia (inglese), Tor Fiscale Park",
+    "url": "https://en.wikipedia.org/wiki/Tor_Fiscale_Park,_Rome",
+    "conferma": "il nome non viene dalla raccolta di tasse ma dal tesoriere del papa, torre del Duecento, 30 metri"
+   },
+   {
+    "titolo": "Atlas Obscura, Tor Fiscale Park",
+    "url": "https://atlasobscura.com/places/tor-fiscale-park",
+    "conferma": "torre del Duecento sull'incrocio degli acquedotti, 30 metri"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Wikipedia dà anche il nome del tesoriere, Filippo Foppi: è una fonte sola, meglio non dirlo. Il 1277 come primo documento sta solo su Wikipedia inglese: a voce «Duecento». La voce italiana dice in un punto «tra XII e XIII secolo» e in un altro «XIII secolo». La pagina di Turismo Roma non è stata riaperta in questo controllo e quindi è tolta.",
+  "verifica": "confermato dopo la correzione: aggiunto il Seicento e la seconda fonte per il nome, tolto il 1277 (una sola fonte), torre «circa» 30 metri",
+  "punteggio": 8.35,
+  "id": "appio-latino--quizzone--perche-si-chiama-tor-fiscale",
+  "account": "appio-latino"
  }
 ]
