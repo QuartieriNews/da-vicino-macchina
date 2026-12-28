@@ -1,0 +1,34 @@
+A Monteverde c'è la via di un medico che trovò nelle mucche l'arma contro il vaiolo.
+È via Edoardo Jenner.
+Ma chi era?
+Edward Jenner è un medico di campagna inglese, nato nel 1749.
+Il suo nemico è il vaiolo.
+Jenner nota che i mungitori che prendono il vaiolo bovino, una forma leggera, poi non si ammalano di quello umano.
+Nel 1796 fa la prova.
+Prende il pus dalla mano di una donna contagiata da una mucca, e lo inietta a James Phipps, il figlio del suo giardiniere.
+Poi espone il bambino al vaiolo vero.
+E il bambino non si ammala.
+È la vaccinazione.
+In pochi anni Napoleone la rende obbligatoria per il suo esercito.
+E tu, per andare dove passi da via Jenner?
+
+Apertura che coinvolge: «Monteverde: chi trovò nelle mucche l'arma contro il vaiolo?», a schermo dal primo fotogramma; a voce entro 6 secondi.
+
+Voce: chi-era-monteverde-edward-jenner-v3.mp3 del magazzino (Umbriel), nessuna richiesta nuova. Tolto un pezzo: «il figlio di nove anni del suo giardiniere» → «il figlio del suo giardiniere» (taglio a 35,582-36,143 s della lettura intera), perche' James Phipps aveva 8 anni; a schermo c'e' «James Phipps, 8 anni».
+
+Fonti lette il 28/12/2026:
+- Jenner Institute, Oxford https://www.jenner.ac.uk/about/edward-jenner (nato a Berkeley il 17/5/1749; medico del posto dal 1772; la mucca Blossom; «eight-year old son of his gardener»; 14 maggio 1796; il 1° luglio il vaiolo vero, «James did not develop smallpox»; la parola da «vacca»; medaglia di Napoleone, 1804)
+- St George's, University of London https://sgul.ac.uk/for-alumni/our-alumni/edward-jenner (mungitrici, Sarah Nelmes, Blossom, 8 anni, figlio del giardiniere)
+- History of Vaccines https://historyofvaccines.org/history/edward-jenner-frs-frcpe/timeline/ (17/5/1749; 8 anni; luglio 1796)
+- National Library of Medicine https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html (mungitrici immuni; «an eight year old boy»)
+- PBS NewsHour https://www.pbs.org/newshour/health/the-day-doctors-began-to-conquer-smallpox («a country doctor»; Blossom; sei settimane dopo il vaiolo vero)
+- National Geographic https://www.nationalgeographic.com/history/history-magazine/article/vaccines («In 1805 Napoleon Bonaparte ordered the vaccination of his entire army») e CPP Digital Library https://cppdigitallibrary.org/exhibits/show/glimpse-beyond-the-stacks/french_vaccination_decree («vaccinated his troops in 1805»). L'obbligo scritto per tutti i militari e' del 29/5/1811: https://www.actu-juridique.fr/histoire-du-droit/lobligation-vaccinale-au-xixe-siecle/ . La voce dice «in pochi anni … obbligatoria», a schermo c'e' la data dell'ordine, 1805.
+- Himetop (Campus Bio-Medico) https://himetop.unicampus.it/edward-jenner-statue-by-giulio-monteverde/ e Wikipedia, «Edward Jenner» (la statua di Giulio Monteverde a Roma, Galleria Nazionale d'Arte Moderna, nei depositi; Jenner vaccina suo figlio; Vienna 1873)
+La satira e' «The Cow-Pock» di James Gillray, 1802 (riga del catalogo immagini).
+La statua e la mano di Sarah sono disegni nostri, non una copia.
+Immagini dal magazzino (catalogo-chi-era.csv): busto inciso (Fontaine), pastello di J. R. Smith (CC BY 4.0), quadro di E. Board, satira di Gillray, mappa della via. Ritagli: ritagli.py.
+Pause usate: PAUSE="1:0.30,2:0.42,3:0.62,4:0.42,5:0.55,6:0.90,7:0.36,8:0.62,9:0.36,10:0.50,11:2.55,12:2.75" CODA=2.4. Nella prima pausa lunga c'e' la satira, nella seconda la statua di Monteverde.
+Dopo eventi.mjs: suoni.py aggiunge zoccoli e muggiti del magazzino. Musica: vip-marimba-curioso-01.mp3.
+Pezzi riusabili nella scena: mucca() (ferma o che cammina, con campanaccio e muso), cottage() e campanile() inglesi, nube() scura, secchio(), lancetta(), mano(), cornice() per i quadri, albero(), prato(); in prepara() i ricci da parrucca, la cuffia, il bicorno di Napoleone e il soldato col colbacco.
+Misura di stile: movimento 14,3, cambi grandi 75%, nessun fermo, -14,7 LUFS.
+Account: @monteverde.davicino (con il punto).
