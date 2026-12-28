@@ -746,5 +746,86 @@
   "id": "centocelle--vip--phaim-bhuiyan-1995",
   "account_prima": "centocelle",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "titolo": "Perché al Pigneto arrivava la pipì delle suore?",
+  "domanda": "Perché al Pigneto, nel 1958, arrivavano sacchi pieni di pipì di suora?",
+  "gancio": "Nel 1958 al Pigneto arrivano sacchi pieni di pipì. Pipì di suora. E da lì nascono bambini.",
+  "risposta": "Perché in via Casilina c'era la fabbrica di medicine Serono: dalla pipì delle suore anziane ricavava ormoni che aiutano ad avere figli.",
+  "dettaglio": "Il presidente dell'azienda all'inizio disse di no: «Siamo una fabbrica di medicine, non una fabbrica di orinatoi». A sbloccare tutto fu un principe, nipote del Papa.",
+  "sotto": "La fabbrica in sezione, sull'angolo tra via Casilina e piazza del Pigneto: di sopra le finestre, di sotto le grandi cisterne di metallo dove i tecnici svuotavano i sacchi; tubi, filtri e alla fine una fialetta piccolissima.",
+  "storia": "Sull'angolo tra via Casilina e piazza del Pigneto c'è un grande palazzo: era la Serono, inaugurata nel 1909, la prima fabbrica di medicine della Capitale. Alla fine degli anni Quaranta un suo chimico, Piero Donini, trova il modo di ricavare dalla pipì gli ormoni che aiutano ad avere figli. Ne hanno tanti le donne in menopausa. Un giovane medico, Bruno Lunenfeld, propone di raccoglierla, ma l'azienda lo liquida. Nel 1957 incontra don Giulio Pacelli, nipote di papa Pio XII, e la porta si apre. Servivano donne che di sicuro non fossero incinte: le suore anziane delle case di riposo. Nel 1958 un centinaio di suore usa contenitori speciali a forma di goccia, con dentro un sacchetto. I sacchi arrivano al laboratorio di via Casilina e finiscono in cisterne di metallo. Le prime cento suore ne danno 30 mila litri. La medicina si chiama Pergonal. Nel 1962 una donna curata con il Pergonal ha un bambino sano. La fabbrica chiude nel 1977; oggi lì ci sono un albergo e gli uffici della Merck.",
+  "legame": "Pigneto: l'ex Istituto Farmacologico Serono è in via Casilina, all'angolo con piazza del Pigneto, vicino al ponte Casilino.",
+  "luogo": "via Casilina, angolo piazza del Pigneto",
+  "S": 10,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Longreads, The Vatican's Secret Role in the Science of IVF (1/5/2024, dall'inchiesta di Vanity Fair)",
+    "url": "https://longreads.com/2024/05/01/the-vaticans-secret-role-in-the-science-of-ivf/",
+    "conferma": "fatto e legame: 1957 incontro Lunenfeld-Pacelli, 1958 raccolta, 100 suore, 30.000 litri, contenitori a goccia, sacchi portati al laboratorio di via Casilina, cisterne di metallo"
+   },
+   {
+    "titolo": "Wikipedia, Ex Istituto farmaceutico Serono",
+    "url": "https://it.wikipedia.org/wiki/Ex_Istituto_farmaceutico_Serono",
+    "conferma": "legame e date: angolo piazza del Pigneto, 22 marzo 1909, chiusura 1977, albergo e uffici Merck"
+   },
+   {
+    "titolo": "Amusing Planet, The Fertility Drug Derived From Nuns' Urine (21/4/2026)",
+    "url": "https://www.amusingplanet.com/2026/04/the-fertility-drug-derived-from-nuns.html?m=0",
+    "conferma": "fatto: frase del presidente, Pacelli nipote di Pio XII, perché le suore, 1962 primo bambino"
+   },
+   {
+    "titolo": "Quartz, The strange story of a fertility drug (26/6/2016)",
+    "url": "https://qz.com/710516/the-strange-story-of-a-fertility-drug-made-with-the-popes-blessing-and-gallons-of-nun-urine",
+    "conferma": "fatto: Donini, fine anni Quaranta, donne in menopausa"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Tono rispettoso verso le suore. L'indirizzo della fabbrica di via Casilina nelle fonti inglesi è solo «laboratorio di via Casilina»; l'angolo con piazza del Pigneto è su Wikipedia. Non dire che il Papa ha dato l'ordine: le fonti parlano di un appoggio discreto. Il Vaticano come proprietario della Serono: non dirlo o dirlo solo con la fonte (Dizionario storico della Svizzera).",
+  "verifica": "confermato dopo la correzione: gli ormoni sono più di uno, non «un ormone» (Amusing Planet); per il 1962 la fonte dice che una donna curata con il Pergonal ha avuto un bambino sano, non che era il primo; il civico 125 non è in nessuna delle fonti aperte, quindi resta l'angolo con piazza del Pigneto (Wikipedia). Ritrovati in due fonti: le cento suore, i 30 mila litri, Pacelli. In una fonte sola: il 1957, il 1958, i contenitori a goccia e i sacchi portati in via Casilina (Longreads); la frase del presidente e il bambino del 1962 (Amusing Planet); 1909, 1977, albergo e Merck (Wikipedia). Quartz non è stato riaperto: «fine anni Quaranta» torna con Amusing Planet, che mette Lunenfeld circa dieci anni dopo Donini. La frase del presidente è una traduzione dall'inglese.",
+  "rubrica": "perche",
+  "punteggio": 9.4,
+  "id": "pigneto-torpignattara--perche--perche-al-pigneto-arrivava-la-pipi-delle-suore",
+  "account": "pigneto-torpignattara"
+ },
+ {
+  "titolo": "Perché il cinema Impero di Torpignattara ha un gemello in Africa?",
+  "domanda": "Perché il cinema Impero di Torpignattara ha un gemello in Africa?",
+  "gancio": "A Torpignattara c'è un cinema che ha un gemello. Sta in Africa. E quello là funziona ancora.",
+  "risposta": "Perché nel 1937 lo stesso architetto, Mario Messina, fece due cinema Impero quasi uguali: uno in via dell'Acqua Bullicante e uno ad Asmara, in Eritrea.",
+  "dettaglio": "Era la terza sala più grande di Roma. L'ultimo film è degli anni Settanta: dal 1976 il cinema è chiuso, mentre il gemello di Asmara è rimasto in funzione.",
+  "sotto": "Due facciate uguali una accanto all'altra, tagliate a metà: a sinistra via dell'Acqua Bullicante con la sala enorme e buia dietro la torre, a destra Asmara con le palme e lo schermo acceso; sotto, un filo che le unisce sulla carta geografica.",
+  "storia": "In via dell'Acqua Bullicante c'è una facciata alta, da grande cinema. È del 1937 e l'ha disegnata Mario Messina. Dentro c'era la terza sala più grande di Roma. Tutto il palazzo è un gigante di oltre duemila metri quadri. Nello stesso anno lo stesso architetto ne fa un altro, quasi uguale e con lo stesso nome, ad Asmara, in Eritrea. A Torpignattara si va al cinema Impero per una quarantina d'anni. Poi, nel 1976, le saracinesche si abbassano e restano giù per 38 anni. Nell'ottobre 2014 riapre una parte del palazzo: si chiama Spazio Impero e ci si studiano teatro e danza. Il cinema vero e proprio, no. Il gemello di Asmara, invece, è ancora in funzione.",
+  "legame": "Tor Pignattara: via dell'Acqua Bullicante, la strada che fa angolo con via Casilina.",
+  "luogo": "via dell'Acqua Bullicante, Torpignattara",
+  "S": 9,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Antonio Putini, Il cinema Impero a Roma (Labsus, 1/12/2014, archivio Sapienza)",
+    "url": "https://iris.uniroma1.it/retrieve/e3835323-38a4-15e8-e053-a505fe0a3de9/Putini_cinema-impero_2014.pdf",
+    "conferma": "fatto e date: Mario Messina, progetto gemello ad Asmara ancora in funzione, chiuso nel 1976, 38 anni, oltre 2 mila metri quadri, ottobre 2014"
+   },
+   {
+    "titolo": "Turismo Roma, Spazio Impero",
+    "url": "https://turismoroma.it/it/node/58862",
+    "conferma": "legame e fatto: 1937, Mario Messina, terza sala più grande di Roma, Spazio Impero dal 2014"
+   },
+   {
+    "titolo": "Wikipedia, Torpignattara",
+    "url": "https://it.wikipedia.org/wiki/Torpignattara",
+    "conferma": "fatto: stesso architetto, stesso anno, cinema di Asmara molto simile e in funzione"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il numero civico cambia da una fonte all'altra (122, 129, 133): non dirlo. Il cinema di Asmara «in funzione» è detto da Wikipedia e da Putini (2014): non dire che dà ancora film. Per l'anno Wikipedia dà sia 1937 (edificio) sia 1938 (inaugurazione): dire «del 1937», non «inaugurato nel 1937».",
+  "verifica": "confermato dopo la correzione: le fonti dicono che il cinema di Asmara è «tuttora in funzione» (Putini, 2014, e Wikipedia), non che dà ancora film, quindi gancio e finale sono più prudenti; i duemila metri quadri sono di tutto l'edificio, non della sala (Putini); «allora era una colonia italiana» è storia nota ma non l'ho trovato nelle fonti della scheda, quindi è tolto (si può rimettere con una fonte). Anno: 1937 su Turismo Roma e nell'elenco degli edifici di Wikipedia, ma la stessa voce di Wikipedia più sopra lo dice inaugurato nel 1938. In una fonte sola: «terza sala più grande di Roma» (Turismo Roma); il 1976 e i 38 anni (Putini; Turismo Roma dice solo «fino agli anni '70»); il 1937 del cinema di Asmara (Wikipedia).",
+  "rubrica": "perche",
+  "punteggio": 9.1,
+  "id": "pigneto-torpignattara--perche--perche-il-cinema-impero-di-torpignattara-ha-un-gem",
+  "account": "pigneto-torpignattara"
  }
 ]
