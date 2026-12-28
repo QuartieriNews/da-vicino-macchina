@@ -4,21 +4,21 @@ Richiesta di Riccardo (28/12, 14:19): per ogni pagina «da vicino» che ancora n
 
 Le pagine sono quelle con `campagna: "nuove"` in `../ricerca/pagine.json`: le 20 che non avevano niente, più Acilia, Roma Nord, Primavalle Torrevecchia e Cinecittà. Nomi, zone e formule a voce: `../NOMI-E-ZONE.md`. Primo giro: un reel per pagina, nell'ordine di `coda.csv`. Dal secondo giro sceglie `nuove.py`: la pagina che ne ha meno, una rubrica che non ha ancora e diversa dall'ultima.
 
-Due turni all'ora lavorano insieme: **la ricerca** (sezione 2) riempie `schede/<pagina>.json`; **i reel** (sezione 1) le usano, due per turno. Nessuno guarda: non si fanno domande, si decide.
+Alle 14:29 Riccardo ha chiesto di più: un reel all'ora per ogni quartiere, se la qualità regge. Non regge per tutte e 24 (100 voci al giorno, non abbastanza storie forti), quindi si va al massimo che la qualità permette: **4 reel all'ora**. Tre turni all'ora lavorano insieme: **la ricerca** (sezione 2) riempie `schede/<pagina>.json`; **i reel A e B** (sezione 1), ognuno con metà delle pagine, ne fanno due per turno. Il laboratorio riguarda ogni reel consegnato e boccia quelli che non sono all'altezza: tornano in cima a `prossima` con le note. Nessuno guarda: non si fanno domande, si decide.
 
 **Rubriche:** Perché…?, I VIP del quartiere, Chi era?, Il Quizzone, Scritto qui. **Mai qui:** Dipinto qui (ritirata), Una è falsa, La schedina, i formati bocciati (marziano, Bocca della Verità, Zitti tutti) e quelle che non si fanno in anticipo (Il weekend, Tutti al campo).
 
 ## 1. Il turno dei reel
 Ambiente: `../produzione/ISTRUZIONI.md`, sezione 0 (con `user.name` «Pagine nuove»). Le sue sezioni 2, 3, 4 e 5 valgono anche qui, con queste differenze.
 
-1. **Scegliere:** `cd /home/claude/da-vicino-macchina/formati-nuovi/nuove && python3 nuove.py prossima`. Si fa il primo dell'elenco. `nuove.py scheda <pagina> <id>` stampa storia e fonti.
+1. **Scegliere:** `cd /home/claude/da-vicino-macchina/formati-nuovi/nuove && python3 nuove.py prossima <A o B>` (il messaggio del turno dice quale). Si fa il primo dell'elenco; se c'è «PRIMA DI TUTTO, DA RIFARE» si comincia da quello, seguendo le note. `nuove.py scheda <pagina> <id>` stampa storia e fonti.
 2. **Controllare la storia prima di prenotare (5 minuti, vale più di tutto il resto):**
    - **La zona.** Le schede con `zona_da_controllare` sono state trovate con le zone vecchie. `ricerca.py dove "<quartiere>"`; se serve la mappa, `nuove.py dove <lat> <lon>` con le coordinate di una fonte (Wikipedia, scheda del monumento). Fuori zona: `nuove.py scarta <pagina> <id> "<motivo>"` e di nuovo `prossima`.
    - **I fatti.** Riaprire almeno due fonti della scheda: legame con il posto e fatto che sorprende. Anni controllati due volte.
    - **Il gancio.** Che cosa sente chi scorre nei primi 3 secondi? Se la risposta è un luogo, una data o un nome sconosciuto, si gira la storia finché davanti c'è il fatto strano, la domanda o il nome noto.
 3. **Prenotare:** `nuove.py prenota <pagina> <rubrica> <id reel> "<titolo>" <id scheda>`. Id: `perche-<pagina>-<slug>`, `vip-<pagina>-<slug>`, `chi-era-<pagina>-<slug>`, `quiz-quizzone-<pagina>-<slug>`, `scritto-qui-<pagina>-<slug>`. Poi `turno.py voce`, `fatto`, `lascia` come sempre.
-4. **Testo:** 10-13 righe, 90-120 parole: **il reel dura 35-50 secondi**. La prima riga è il fatto (entro 5 secondi) con il nome del posto dentro la frase; ogni 2-3 righe una sorpresa nuova; niente elenchi di date. L'ultima è una domanda facile, a cui un abitante risponde con un ricordo suo.
-5. **Voce:** una sola lettura (Umbriel e Vindemiatrix alternate). Tetto di questo turno: **45 richieste al giorno** (il contatore riparte alle 9 di Roma), diviso da quello del turno di prima.
+4. **Testo:** 10-13 righe, 90-120 parole: **il reel dura 35-50 secondi**. La prima riga è il fatto (entro 5 secondi) con il nome del posto dentro la frase; ogni 2-3 righe una sorpresa nuova; almeno **tre fatti che non si trovano nella prima frase di Wikipedia**; niente elenchi di date. L'ultima è una domanda facile, a cui un abitante risponde con un ricordo suo.
+5. **Voce:** una sola lettura (Umbriel e Vindemiatrix alternate). Tetto di questo turno: **65 richieste al giorno** per A e B insieme (il contatore riparte alle 9 di Roma), diviso da quello del turno di prima.
 6. **Pagina del reel:** `nuovo.py <n> <n> "<NOME DELLA PAGINA IN MAIUSCOLO>" "<Nome della pagina> da vicino" "<titolo>" <musica> <montaggio>`. **Lo username non esiste ancora: mai scrivere una @** nel video o nella didascalia; con il nome e gli spazi la pillola diventa «Segui San Giovanni da vicino».
 7. **L'invito a seguire va a metà reel** (`segui:` tra il 40% e il 55% della durata), dopo un colpo di scena e prima della parte più bella. Nel Quizzone va dove sta nel modello.
 8. **Prima schermata:** titolo grande di 2-5 parole, un disegno che si muove già al primo fotogramma, niente pagina ferma con il solo nome del quartiere.
@@ -42,7 +42,7 @@ Metodo, regole dei fatti, campi e punteggi: `../ricerca/METODO.md` (leggerlo tut
 ## 3. L'esame di ogni reel (non si salta)
 1. `python3 tools/collaudo.py misura <n> <rubrica>`: durata, movimento, cambi, tratti fermi, volume, primi 3 secondi, prima frase, invito a metà, domanda finale, e riascolta il video finito. Ogni difetto si corregge.
 2. **Guardare con Read** `out/<n>-inizio.jpg` (i primi 5 secondi) e `out/<n>-foglio.jpg`, e almeno 3 fotogrammi grandi dove c'è più testo. Scritte tagliate o coperte, burattini storti, vuoti, sovrapposizioni con i sottotitoli: si correggono.
-3. **Il voto**, come chi lo vede per la prima volta e non l'ha fatto, da 1 a 5: `gancio` (mi fermo nei primi 3 secondi?), `chiarezza` (si capisce senza audio?), `disegno` (è bello e curato quanto i modelli?), `ritmo` (succede qualcosa di nuovo ogni 5-6 secondi?), `fatti` (ogni frase è nelle fonti?), `finale` (viene voglia di rispondere?). `collaudo.py voto <n> gancio=… … "nota"`. **Sotto 4 anche in una sola voce si rifà** la parte debole e si rimisura. Il voto è onesto: 5 solo se è meglio dei modelli.
+3. **Il voto**, come chi lo vede per la prima volta e non l'ha fatto, da 1 a 5: `gancio` (mi fermo nei primi 3 secondi?), `chiarezza` (si capisce senza audio?), `disegno` (è bello e curato quanto i modelli?), `ritmo` (vivo ma non ansioso: qualcosa di nuovo ogni 5-6 secondi, ogni scritta ferma il tempo di leggerla, nessuno scossone continuo; di solito movimento tra 6 e 11, cambi tra 35 e 65%), `fatti` (ogni frase è nelle fonti?), `finale` (viene voglia di rispondere?). `collaudo.py voto <n> gancio=… … "nota"`. **Sotto 4 anche in una sola voce si rifà** la parte debole e si rimisura. Il voto è onesto: 5 solo se è meglio dei modelli.
 4. Al massimo due rifacimenti; se non basta, `turno.py lascia <id> "<motivo>"` e si passa a un'altra storia. Un reel mediocre non si consegna.
 
 ## 4. Se qualcosa si blocca: avviso urgente

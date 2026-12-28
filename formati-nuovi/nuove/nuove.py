@@ -1,11 +1,12 @@
 """nuove.py : la macchina delle pagine nuove (PIANO.md). Un reel ogni 30 minuti, ogni volta un'altra pagina e un'altra rubrica.
-  prossima                                          i prossimi 3 reel da fare, dal primo, con la scheda della storia
+  prossima [A|B]                                    i prossimi 3 reel da fare, dal primo, con la scheda della storia (A e B = le due meta' delle pagine, una per turno)
   scheda <pagina> <id scheda>                       la scheda intera (storia, legame, fonti)
   prenota <pagina> <rubrica> <id reel> "<titolo>" <id scheda>     la blocca per questo turno (push su main); poi «../produzione/turno.py voce|fatto|lascia» come sempre
   scarta <pagina> <id scheda> "<motivo>"            la scheda non va (posto fuori zona, fatto non confermato): non si propone piu'
   ricerca                                           le 2 pagine da studiare adesso e che cosa manca a ognuna (le prenota per 2 ore)
   unisci <pagina> <rubrica> <nuove.jsonl> <verifiche.jsonl>       mette le schede verificate in schede/<pagina>.json (push su main)
   dove <lat> <lon>                                  in quale quartiere ufficiale cade un punto, e di quale pagina e'
+  rifai <id reel> "<che cosa non va>"               il controllo del laboratorio lo boccia: torna in cima a «prossima» con le note
   stato                                             a che punto siamo: reel per pagina e rubrica, ultimo reel, voci, schede"""
 import csv,datetime as dt,glob,json,os,re,sys,urllib.request
 Q=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(Q); sys.path[:0]=[f"{F}/produzione",f"{F}/ricerca"]
@@ -25,11 +26,14 @@ def spingi(files,msg):
     return False
 def aggiorna(): turno.git("pull","-q","--rebase","origin","main")
 def mie(): return sorted([r for r in turno.prese() if r.get("campagna")=="nuove" and turno.viva(r)],key=lambda r:r["quando"])
-def usate(): return {r.get("scheda") for r in turno.prese() if r.get("campagna")=="nuove" and (turno.viva(r) or r["stato"]=="lasciata")}
+def usate(): return {r.get("scheda") for r in turno.prese() if r.get("campagna")=="nuove" and (turno.viva(r) or r["stato"] in("lasciata","rifare"))}
 def buone(q,rub,U): return sorted([x for x in schede(q) if x["rubrica"]==CORTA[rub] and str(x.get("verifica","")).startswith("confermato") and not x.get("scartata") and x["id"] not in U],key=lambda x:-x.get("punteggio",0))
-def scelte(n=3):
-    M=mie(); U=usate(); fatte={q:[r["rubrica"] for r in M if r["quartiere"]==q] for q in ID}; ult=[r["rubrica"] for r in M][-1:]; O=[]
-    coda=list(csv.DictReader(open(f"{Q}/coda.csv",encoding="utf8"))); pos={c["pagina"]:i for i,c in enumerate(coda)}; giro=min(len(v) for v in fatte.values())
+def gruppo(g):
+    """le pagine del turno A (posti dispari di coda.csv) o B (posti pari)"""
+    C=[c["pagina"] for c in csv.DictReader(open(f"{Q}/coda.csv",encoding="utf8"))]; return C if g not in("A","B") else C[0::2] if g=="A" else C[1::2]
+def scelte(n=3,g=""):
+    ID=gruppo(g); M=[r for r in mie() if r["quartiere"] in ID]; U=usate(); fatte={q:[r["rubrica"] for r in M if r["quartiere"]==q] for q in ID}; ult=[r["rubrica"] for r in M][-1:]; O=[]
+    coda=[c for c in csv.DictReader(open(f"{Q}/coda.csv",encoding="utf8")) if c["pagina"] in ID]; pos={c["pagina"]:i for i,c in enumerate(coda)}; giro=min(len(v) for v in fatte.values())
     if giro==0:
         for c in coda:
             if fatte[c["pagina"]]: continue
@@ -66,15 +70,19 @@ if __name__=="__main__":
     if a[0]=="prossima":
         aggiorna()
         if turno.ora()>=FINE: sys.exit("FINE: sono passate le 17:00 del 29/12. Non si comincia niente.")
-        O,g=scelte(); print(f"giro {g} · voci di oggi {turno.voci_oggi('nuove')} su {turno.TETTO_NUOVE}\n")
+        O,g=scelte(3,(a+[""])[1]); print(f"giro {g} · voci di oggi {turno.voci_oggi('nuove')} su {turno.TETTO_NUOVE}\n")
+        for x in [x for x in turno.prese() if x["stato"]=="rifare" and x["quartiere"] in gruppo((a+[""])[1])]: print(f"PRIMA DI TUTTO, DA RIFARE (bocciato dal laboratorio): {x['id']} · {NOME[x['quartiere']]} · {turno.NOMI[x['rubrica']]} · scheda {x['scheda']}\n   che cosa non va: {x['motivo']}\n   scena di prima: ../reel/ (cartella con questo titolo); la voce e' nel magazzino: se il testo va bene non si registra di nuovo. Prenotare con lo stesso id e la stessa scheda.\n")
         for i,o in enumerate(O): print(f"{i+1}. "+riassunto(*o[2:])+"\n")
         if not O: print("NIENTE SCHEDE LIBERE: fare la ricerca (sezione 2 di PIANO.md) per una pagina sola e una rubrica, poi il reel")
     elif a[0]=="scheda": print(json.dumps(next(x for x in schede(a[1]) if x["id"]==a[2]),ensure_ascii=False,indent=1))
     elif a[0]=="prenota":
         q,k,i,t,s=a[1:6]; assert q in ID and k in RUB and re.fullmatch(r"[a-z0-9-]+",i); turno.git("fetch","-q","origin","main"); turno.git("reset","-q","--hard","origin/main")
-        if s in usate() or any(r["id"]==i and turno.viva(r) for r in turno.prese()): sys.exit("GIA' PRESA: prendere la seconda di «prossima»")
-        r=dict(id=i,quartiere=q,rubrica=k,titolo=t,riga="",scheda=s,campagna="nuove",stato="presa",quando=turno.ora().isoformat(timespec="seconds"),voci=[])
+        vecchia=next((r for r in turno.prese() if r["id"]==i and r["stato"]=="rifare"),None)
+        if not vecchia and (s in usate() or any(r["id"]==i and turno.viva(r) for r in turno.prese())): sys.exit("GIA' PRESA: prendere la seconda di «prossima»")
+        r=dict(id=i,quartiere=q,rubrica=k,titolo=t,riga="",scheda=s,campagna="nuove",stato="presa",quando=turno.ora().isoformat(timespec="seconds"),voci=(vecchia or {}).get("voci",[]),rifatto=(vecchia or {}).get("rifatto",0)+bool(vecchia))
         print("PRENOTATA",i) if turno.salva(r,f"pagine nuove: prende {i}") else sys.exit("GIA' PRESA mentre prenotavi: rifare «prossima»")
+    elif a[0]=="rifai":
+        aggiorna(); r=next(x for x in turno.prese() if x["id"]==a[1] and x.get("campagna")=="nuove"); r["stato"]="rifare"; r["motivo"]=a[2]; print("torna in cima all'elenco" if turno.salva(r,f"pagine nuove: da rifare {a[1]}") else "push non riuscito")
     elif a[0]=="scarta":
         aggiorna(); S=schede(a[1]); x=next(x for x in S if x["id"]==a[2]); x["scartata"]=a[3]; scrivi(a[1],S); print("scartata" if spingi([f"{Q}/schede/{a[1]}.json"],f"pagine nuove: scarta {a[2]}") else "push non riuscito")
     elif a[0]=="ricerca":

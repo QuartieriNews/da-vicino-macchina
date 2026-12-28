@@ -9,7 +9,7 @@
 import csv,datetime as dt,glob,json,os,re,subprocess,sys,unicodedata,urllib.request
 P=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(P); R=os.path.dirname(F); sys.path.insert(0,f"{F}/ricerca")
 import ricerca
-TETTO_NUOVE=45  # richieste di voce al giorno del turno delle pagine nuove (nuove/PIANO.md, 28-29/12)
+TETTO_NUOVE=65  # richieste di voce al giorno del turno delle pagine nuove (nuove/PIANO.md, 28-29/12)
 TETTO=40        # richieste di voce al giorno per tutti i turni (la chiave ne ha 100, divise con le altre chat)
 META=36         # reel per pagina nei prossimi 28 giorni: 28 giorni pieni piu' 2 doppie uscite a settimana (weekend e partite ne fanno altre 2; Riccardo, 27/12)
 SCADE=3         # ore: una prenotazione piu' vecchia e mai chiusa torna libera

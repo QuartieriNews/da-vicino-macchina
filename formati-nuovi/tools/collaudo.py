@@ -29,6 +29,7 @@ def misura(n,rub):
     if not S["dur"][0]<=D<=S["dur"][1]: E.append(f"dura {D:.0f} s: deve stare tra {S['dur'][0]} e {S['dur'][1]}")
     if r["movimento"]<S["mov"]: E.append(f"movimento {r['movimento']}: almeno {S['mov']}, scene piu' vive")
     if r["cambi"]<S["cambi"]: E.append(f"cambi grandi {r['cambi']}%: almeno {S['cambi']}%, piu' passaggi di scena")
+    if r["movimento"]>12.5 or r["cambi"]>75: E.append(f"troppo agitato (movimento {r['movimento']}, cambi {r['cambi']}%): ritmo vivo ma non ansioso, al massimo 12,5 e 75%; scritte ferme il tempo di leggerle, telecamera piu' dolce")
     if r["fermo"]>6 or r["fermo_piu_lungo_s"]>1.5: E.append(f"fermo {r['fermo']}% (tratto piu' lungo {r['fermo_piu_lungo_s']} s): mai oltre 1,5 s")
     if abs(r["lufs"]+14.5)>.8: E.append(f"volume {r['lufs']}: va a -14,5")
     # i primi secondi: qualcosa si muove, la voce parte subito, la prima frase e' breve
