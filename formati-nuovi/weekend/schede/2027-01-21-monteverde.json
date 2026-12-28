@@ -1,0 +1,66 @@
+{
+ "nome": "wk-01-21-monteverde",
+ "id": "weekend-monteverde-2027-01-21",
+ "quartiere": "monteverde",
+ "esce": "2027-01-21",
+ "apertura": "ci-sto",
+ "voce": "wk-monteverde-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "bambini",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24, 17:00",
+   "ore": "17:00",
+   "titolo": "ZEUS E IL FUOCO DEGLI DEI",
+   "luogo": "Teatro Verde",
+   "indirizzo": "circonvallazione Gianicolense 10",
+   "frase": "attori e pupazzi, dai 5 anni",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro Verde: Zeus e il fuoco degli dei. Qualcuno ha rubato il fuoco, e Zeus è furioso. In scena sono solo in due, e fanno tutti.",
+   "ancora": "Zeus e",
+   "luogo_detto": "al Teatro",
+   "intermezzo": "quanto-costa",
+   "risposta": "{12|Dodici} euro.",
+   "prezzo": "12 €, dai 5 anni",
+   "_fonte": "https://www.teatroverde.it/spettacolo/40542/",
+   "_controllo": "28/12: giorni e ora dalla pagina dello spettacolo, prezzo dalle informazioni per le famiglie",
+   "_nota": ""
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 alle 19, domenica 24 alle 17",
+   "titolo": "IL VIALE DEL TRAMONTO",
+   "luogo": "Teatro Vascello",
+   "indirizzo": "via Giacinto Carini 78",
+   "frase": "sabato alle 19, domenica alle 17",
+   "voce": "Al Teatro Vascello: Il viale del tramonto. Una diva dimenticata, il suo cameriere, e uno sceneggiatore senza un soldo. Sabato alle {19|sette}, domenica alle {17|cinque}.",
+   "ancora": "Il viale",
+   "luogo_detto": "Al Teatro",
+   "prima": "e-la-sera",
+   "prezzo": "Biglietti su vivaticket.com",
+   "_fonte": "https://www.turismoroma.it/it/eventi/il-viale-del-tramonto",
+   "_controllo": "28/12: giorni e orari da Turismo Roma; il sito del teatro non si è aperto, il prezzo non è verificato e non si dice",
+   "_nota": ""
+  },
+  {
+   "tipo": "teatro",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, 11:30",
+   "ore": "11:30",
+   "titolo": "SOIT GENTIL ET TIENS COURAGE",
+   "luogo": "Teatro Villa Pamphilj",
+   "indirizzo": "via di San Pancrazio 10",
+   "frase": "dal diario di Anne Frank",
+   "prezzo": "Dal diario di Anne Frank, dagli 8 anni",
+   "voce": "",
+   "_fonte": "https://www.turismoroma.it/it/eventi/soit-gentil-et-tiens-courage-notizie-dall%E2%80%99alloggio-segreto",
+   "solo_didascalia": true,
+   "_nota": ""
+  }
+ ],
+ "fonti": "teatroverde.it, Teatri in Comune, Turismo Roma"
+}

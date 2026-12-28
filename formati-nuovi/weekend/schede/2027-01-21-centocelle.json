@@ -1,0 +1,52 @@
+{
+ "nome": "wk-01-21-centocelle",
+ "id": "weekend-centocelle-2027-01-21",
+ "quartiere": "centocelle",
+ "esce": "2027-01-21",
+ "apertura": "boh",
+ "voce": "wk-centocelle-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "24 GRANA",
+   "luogo": "Largo Venue",
+   "indirizzo": "via Biordo Michelotti 2",
+   "frase": "rock e reggae da Napoli, dal vivo",
+   "voce": "Sabato, alle {21|nove}, al {Largo Venue|Largo Veniu}: i {24 Grana|Ventiquattro Grana}. Da Napoli, trent'anni di rock e reggae. Sono tornati insieme, con un disco nuovo.",
+   "ancora": "Ventiquattro",
+   "luogo_detto": "al Largo",
+   "_fonte": "https://www.turismoroma.it/it/eventi/24-grana-0",
+   "_controllo": "28/12: giorno, ora e indirizzo da Turismo Roma; il prezzo non è verificato e non si dice",
+   "_nota": ""
+  },
+  {
+   "tipo": "bambini",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, 16:30",
+   "ore": "16:30",
+   "titolo": "LA GROTTA DEL MUTAMEMBRA",
+   "luogo": "Centrale Preneste",
+   "indirizzo": "via Alberto da Giussano 58",
+   "frase": "un folletto e un cavaliere, 3-10 anni",
+   "bollo": [
+    "7 €",
+    "PER TUTTI"
+   ],
+   "voce": "Domenica, alle {16:30|quattro e mezza}, a Centrale Preneste: La grotta del Mutamembra. Un folletto, un cavaliere prepotente, e una trappola. Dai tre ai dieci anni.",
+   "ancora": "La grotta",
+   "luogo_detto": "a Centrale",
+   "prima": "e-coi-bambini",
+   "intermezzo": "quanto-costa",
+   "risposta": "Sette euro, uguale per tutti.",
+   "prezzo": "7 € per tutti, dai 3 ai 10 anni",
+   "_fonte": "https://centraleprenesteteatro.it/24-genn-la-grotta-del-mutamembra/",
+   "_controllo": "28/12: giorno, età e prezzo dalla pagina dello spettacolo; l'ora (16:30 per tutta la rassegna) dalla pagina Famiglie a teatro",
+   "_nota": ""
+  }
+ ],
+ "fonti": "centraleprenesteteatro.it, Turismo Roma"
+}

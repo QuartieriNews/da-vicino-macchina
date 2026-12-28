@@ -1,0 +1,55 @@
+{
+ "nome": "wk-01-21-ostia",
+ "id": "weekend-ostia-2027-01-21",
+ "quartiere": "ostia",
+ "esce": "2027-01-21",
+ "apertura": "boh",
+ "voce": "wk-ostia-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "A CHE COSA SERVE ESSERE VIVI",
+   "luogo": "Teatro del Lido",
+   "indirizzo": "via delle Sirene 22",
+   "frase": "parole e musica per Giuseppe Fava",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sabato, alle {21|nove}, al Teatro del Lido: A che cosa serve essere vivi. Parole e musica per Giuseppe Fava, giornalista e scrittore. Suona l'orchestra del teatro.",
+   "ancora": "A che cosa",
+   "luogo_detto": "al Teatro",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "_fonte": "https://teatriincomune.roma.it/events/leredita-di-giuseppe-fava/",
+   "_controllo": "28/12: programma completo su teatriincomune.roma.it: attività gratuite",
+   "_nota": ""
+  },
+  {
+   "tipo": "bambini",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, 11:00",
+   "ore": "11:00",
+   "titolo": "UNA FAMIGLIA DA INCUBO",
+   "luogo": "Teatro Nino Manfredi",
+   "indirizzo": "via dei Pallottini 10",
+   "frase": "spettacolo per bambini e ragazzi",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Domenica, alle {11|undici}, al Teatro Nino Manfredi: Una famiglia da incubo. Per bambini e ragazzi. No, non è la vostra: questa è ancora più strana.",
+   "ancora": "Una famiglia",
+   "luogo_detto": "al Teatro",
+   "prima": "e-domenica",
+   "prezzo": "12 €",
+   "_fonte": "https://www.teatroninomanfredi.it/spettacoli/791/per-bambini-e-ragazzi/UNA-FAMIGLIA-DA-INCUBO",
+   "_controllo": "28/12: giorno, ora e prezzo dal sito del teatro",
+   "_nota": ""
+  }
+ ],
+ "fonti": "Teatri in Comune, teatroninomanfredi.it, Turismo Roma"
+}

@@ -1,0 +1,54 @@
+{
+ "nome": "wk-01-21-aurelio",
+ "id": "weekend-aurelio-2027-01-21",
+ "quartiere": "aurelio",
+ "esce": "2027-01-21",
+ "apertura": "ci-sto",
+ "voce": "wk-aurelio-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "natura",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, 9:30",
+   "ore": "9:30",
+   "titolo": "LA TENUTA DI ACQUAFREDDA",
+   "luogo": "capolinea dei bus 546 e 889",
+   "indirizzo": "via Roberto Ago",
+   "frase": "quattro chilometri con i Guardiaparco",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Domenica, alle {9:30|nove e mezza}, si parte da via Roberto Ago: quattro chilometri tra gli orti e i campi della Tenuta di Acquafredda, con i Guardiaparco.",
+   "ancora": "della Tenuta",
+   "luogo_detto": "via Roberto",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. È gratis, ma si prenota.",
+   "prezzo": "Gratis, prenotazione obbligatoria su eventiromanatura.it. Angolo via di Val Cannuta, due ore e mezza circa, scarpe da trekking",
+   "_fonte": "https://eventiromanatura.it/ ; https://romanatura.roma.it/eventi-di-romanatura/",
+   "_controllo": "28/12: giorno, ora, ritrovo e prezzo da tutti e due i siti di RomaNatura",
+   "_nota": ""
+  },
+  {
+   "tipo": "festa",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 alle 16 e alle 21, domenica 24 alle 15 e alle 18:30",
+   "titolo": "SUPERMAGIC IMPOSSIBILE",
+   "luogo": "Auditorium Conciliazione",
+   "indirizzo": "via della Conciliazione 4",
+   "frase": "sab 16:00 e 21:00, dom 15:00 e 18:30",
+   "voce": "All'Auditorium Conciliazione: {Supermagic|Supermegic} Impossibile, con maghi da tutto il mondo. Sabato alle {16|quattro} e alle {21|nove}, domenica alle {15|tre} e alle {18:30|sei e mezza}.",
+   "ancora": "Impossibile",
+   "luogo_detto": "Auditorium",
+   "prima": "e-coi-bambini",
+   "prezzo": "Biglietti su ticketone.it",
+   "foto": "il-weekend-auditorium-conciliazione.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.45,
+   "_fonte": "https://www.turismoroma.it/it/eventi/supermagic-impossibile ; https://auditoriumconciliazione.it/spettacolo/supermagic-impossibile/",
+   "_controllo": "28/12: giorni e orari da Turismo Roma, date e artisti dal sito dell'auditorium; il prezzo non è verificato e non si dice",
+   "_nota": ""
+  }
+ ],
+ "fonti": "Auditorium Conciliazione, RomaNatura, Turismo Roma"
+}

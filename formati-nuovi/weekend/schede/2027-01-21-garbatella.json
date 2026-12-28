@@ -1,0 +1,58 @@
+{
+ "nome": "wk-01-21-garbatella",
+ "id": "weekend-garbatella-2027-01-21",
+ "quartiere": "garbatella",
+ "esce": "2027-01-21",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-garbatella-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "mostra",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24, dalle 10 alle 16 (ultimo ingresso alle 15)",
+   "ore": "10 – 16",
+   "titolo": "IL MUSEO DELLE MURA",
+   "titolo_didascalia": "IL MUSEO DELLE MURA, con la mostra Correnti sotterranee di Marina Baciocchi",
+   "luogo": "Porta San Sebastiano",
+   "indirizzo": "via di Porta San Sebastiano 18",
+   "frase": "la mostra finisce il 31 gennaio",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sabato e domenica, dalle {10|dieci} alle {16|quattro}, a Porta San Sebastiano: il Museo delle Mura. Dentro ci sono i quadri di Marina Baciocchi, ancora per pochi giorni.",
+   "ancora": "il Museo",
+   "luogo_detto": "a Porta",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. È gratis.",
+   "prezzo": "Gratis",
+   "_fonte": "https://www.museodellemuraroma.it/mostra-evento/correnti-sotterranee",
+   "_controllo": "28/12: orari, ultimo ingresso e ingresso gratuito dal sito del museo",
+   "_nota": ""
+  },
+  {
+   "tipo": "bambini",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24, 17:00",
+   "ore": "17:00",
+   "titolo": "MARMOCCHIO",
+   "luogo": "Teatro India",
+   "indirizzo": "lungotevere Vittorio Gassman 1",
+   "frase": "un Pinocchio di marmo, dai 7 anni",
+   "bollo": [
+    "10 €",
+    "BAMBINI",
+    "7 €"
+   ],
+   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro India: Marmocchio. È un Pinocchio, però di marmo: più duro, e molto più cattivo. Dai sette anni.",
+   "ancora": "Marmocchio",
+   "luogo_detto": "al Teatro",
+   "prima": "e-coi-bambini",
+   "prezzo": "Intero 10 €, bambini 7 €, dai 7 anni",
+   "_fonte": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/marmocchio/",
+   "_controllo": "28/12: giorni, ora e prezzi dal sito del Teatro di Roma",
+   "_nota": ""
+  }
+ ],
+ "fonti": "Museo delle Mura, teatrodiroma.net, Turismo Roma"
+}

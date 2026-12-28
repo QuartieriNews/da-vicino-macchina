@@ -1,0 +1,57 @@
+{
+ "nome": "wk-01-21-marconi",
+ "id": "weekend-marconi-2027-01-21",
+ "quartiere": "marconi",
+ "esce": "2027-01-21",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-marconi-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "bambini",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 15:00",
+   "ore": "15:00",
+   "titolo": "FROZEN, LA REGINA DEI GHIACCI",
+   "luogo": "Teatro Marconi",
+   "indirizzo": "viale Marconi 698/e",
+   "frase": "tutto cantato dal vivo",
+   "bollo": [
+    "12 €"
+   ],
+   "voce": "Sabato, alle {15|tre}, al Teatro Marconi: Frozen, la regina dei ghiacci. Due sorelle, un segreto, e tutto cantato dal vivo. In platea, pure i genitori.",
+   "ancora": "Frozen",
+   "luogo_detto": "al Teatro",
+   "intermezzo": "quanto-costa",
+   "risposta": "{12|Dodici} euro.",
+   "prezzo": "12 €",
+   "_fonte": "https://www.teatromarconi.it/spettacoli/1098/per-bambini-e-ragazzi/FROZEN-LA-REGINA-DEI-GHIACCI",
+   "_controllo": "28/12: giorno, ora e prezzo dal sito del teatro",
+   "_nota": ""
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24, 17:00",
+   "ore": "17:00",
+   "titolo": "MARMOCCHIO",
+   "luogo": "Teatro India",
+   "indirizzo": "lungotevere Vittorio Gassman 1",
+   "frase": "un Pinocchio di marmo, dai 7 anni",
+   "bollo": [
+    "10 €",
+    "BAMBINI",
+    "7 €"
+   ],
+   "voce": "Domenica, ma pure sabato, alle {17|cinque}, al Teatro India: Marmocchio. Un bambino di marmo, così dispettoso che ha rubato la storia a Pinocchio. Dai sette anni.",
+   "ancora": "Marmocchio",
+   "luogo_detto": "al Teatro",
+   "prima": "e-domenica",
+   "prezzo": "Intero 10 €, bambini 7 €, dai 7 anni",
+   "_fonte": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/marmocchio/",
+   "_controllo": "28/12: giorni, ora e prezzi dal sito del Teatro di Roma. È anche nel reel di Garbatella, con un'altra battuta: il teatro sta tra i due quartieri",
+   "_nota": ""
+  }
+ ],
+ "fonti": "teatromarconi.it, teatrodiroma.net"
+}

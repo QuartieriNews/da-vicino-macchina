@@ -1,0 +1,57 @@
+{
+ "nome": "wk-01-21-cassia",
+ "id": "weekend-cassia-2027-01-21",
+ "quartiere": "cassia",
+ "esce": "2027-01-21",
+ "apertura": "basta-che",
+ "voce": "wk-cassia-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "teatro",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 alle 21, domenica 24 alle 17:30",
+   "titolo": "RODOLFO LAGANÀ",
+   "titolo_didascalia": "RODOLFO LAGANÀ, FERMO RESTANDO",
+   "luogo": "Teatro Ciak",
+   "indirizzo": "via Cassia 692",
+   "frase": "sabato alle 21, domenica alle 17:30",
+   "voce": "Al Teatro Ciak, sulla Cassia: Rodolfo Laganà. Quarant'anni di carriera e una band dal vivo. Sabato alle {21|nove}, domenica alle {17:30|cinque e mezza}. Tutto corre, lui sta fermo.",
+   "ancora": "Rodolfo",
+   "luogo_detto": "Al Teatro Ciak",
+   "prezzo": "Biglietti su vivaticket.com",
+   "_fonte": "https://www.turismoroma.it/it/eventi/rodolfo-lagana-fermo-restando",
+   "_controllo": "28/12: giorni, orari e indirizzo da Turismo Roma, orari abituali uguali sul sito del teatro; il prezzo non è verificato e non si dice",
+   "_nota": ""
+  },
+  {
+   "tipo": "musica",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 18:00",
+   "ore": "18:00",
+   "titolo": "TOCCATA E FUGA",
+   "titolo_didascalia": "TUGAN SOKHIEV DIRIGE BACH, TANEEV E ČAJKOVSKIJ",
+   "luogo": "Auditorium",
+   "indirizzo": "viale Pietro de Coubertin 30",
+   "frase": "Bach, con l'orchestra di Santa Cecilia",
+   "bollo": [
+    "DA 23 €"
+   ],
+   "voce": "Sabato, alle {18|sei}, all'Auditorium: la Toccata e fuga di Bach, quella che fa paura, suonata da tutta l'orchestra di Santa Cecilia. E poi {Čajkovskij|Ciaicovschi}.",
+   "ancora": "Toccata",
+   "luogo_detto": "all'Auditorium",
+   "intermezzo": "quanto-costa",
+   "risposta": "Da {23|ventitré} euro.",
+   "prezzo": "Da 23 a 54 €",
+   "foto": "il-weekend-auditorium-parco-della-musica.jpg",
+   "foto_x": 0.42,
+   "foto_y": 0.64,
+   "foto_z": 2.4,
+   "_fonte": "https://santacecilia.it/concerto/tugan-sokhiev-bach-cajkovskij/?replica=1696",
+   "_controllo": "28/12: giorno, ora, programma e prezzi dal sito di Santa Cecilia",
+   "_nota": ""
+  }
+ ],
+ "fonti": "Turismo Roma, Accademia Nazionale di Santa Cecilia",
+ "voci_amici": "wkc-"
+}

@@ -1,0 +1,57 @@
+{
+ "nome": "wk-01-21-pietralata",
+ "id": "weekend-pietralata-2027-01-21",
+ "quartiere": "pietralata",
+ "esce": "2027-01-21",
+ "apertura": "boh",
+ "voce": "wk-pietralata-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 17:30",
+   "ore": "17:30",
+   "titolo": "MARC-ANDRÉ HAMELIN",
+   "titolo_didascalia": "MARC-ANDRÉ HAMELIN AL PIANOFORTE",
+   "luogo": "Sapienza, Aula Magna",
+   "indirizzo": "piazzale Aldo Moro 5",
+   "frase": "al pianoforte: Chopin e Gershwin",
+   "bollo": [
+    "DA 15 €",
+    "UNDER 30",
+    "8 €"
+   ],
+   "voce": "Sabato, alle {17:30|cinque e mezza}, nell'Aula Magna della Sapienza: {Marc-André Hamelin|Marc André Amlen} al pianoforte. Chopin, Debussy, e le canzoni di {Gershwin|Gherscuin} suonate da un virtuoso.",
+   "ancora": "Marc",
+   "luogo_detto": "Aula Magna",
+   "intermezzo": "quanto-costa",
+   "risposta": "Da {15|quindici} euro. Sotto i trent'anni, {8|otto}.",
+   "prezzo": "Da 15 a 26 € più prevendita, under 30 8 €, under 18 5 €",
+   "foto": "vip-la-sapienza-citta-universitaria-01.jpg",
+   "foto_x": 0.45,
+   "foto_y": 0.4,
+   "_fonte": "https://www.concertiiuc.it/eventi/82-18/",
+   "_controllo": "28/12: giorno, ora, programma e prezzi dal sito della IUC",
+   "_nota": ""
+  },
+  {
+   "tipo": "mercatino",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, dalle 11",
+   "ore": "DALLE 11",
+   "titolo": "LA DOMENICA VINTAGE",
+   "luogo": "Monk",
+   "indirizzo": "via Giuseppe Mirri 35",
+   "frase": "mercatino, dalle 11 di mattina",
+   "voce": "Domenica, dalle {11|undici} di mattina, al Monk, in via Mirri: La domenica vintage. È un mercatino. Magari ritrovate la giacca che avete buttato voi.",
+   "ancora": "La domenica",
+   "luogo_detto": "al Monk",
+   "prima": "e-domenica",
+   "_fonte": "https://www.monkroma.it/programma/",
+   "_controllo": "28/12: giorno, ora e tipo (mercatini) dal programma del Monk; l'ingresso non è scritto e non si dice",
+   "_nota": ""
+  }
+ ],
+ "fonti": "concertiiuc.it, monkroma.it"
+}

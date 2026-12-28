@@ -1,0 +1,73 @@
+{
+ "nome": "wk-01-21-prati",
+ "id": "weekend-prati-2027-01-21",
+ "quartiere": "prati",
+ "esce": "2027-01-21",
+ "apertura": "ti-dico-dopo",
+ "voce": "wk-prati-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "natura",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 9:30",
+   "ore": "9:30",
+   "titolo": "PASSEGGIATA A MONTE MARIO",
+   "luogo": "Villa Mazzanti",
+   "indirizzo": "via Gomenizza 81",
+   "frase": "con i Guardiaparco, due ore a piedi",
+   "bollo": [
+    "GRATIS"
+   ],
+   "voce": "Sabato, alle {9:30|nove e mezza}, in via Gomenizza: passeggiata a Monte Mario con i Guardiaparco, nei giardini di Villa Mazzanti. Scarpe comode, quelle vere.",
+   "ancora": "passeggiata",
+   "luogo_detto": "Villa Mazzanti",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. È gratis, ma si prenota.",
+   "prezzo": "Gratis, prenotazione obbligatoria su eventiromanatura.it. Due ore circa, scarpe da trekking o da ginnastica",
+   "_fonte": "https://eventiromanatura.it/",
+   "_controllo": "28/12: data, ora e ritrovo dal sito delle prenotazioni di RomaNatura (prenotazioni aperte); gratis da romanatura.roma.it, che però nel suo elenco non riporta ancora questa data: ricontrollarla per prima",
+   "_nota": ""
+  },
+  {
+   "tipo": "mostra",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24 alle 20, alle 21 e alle 22",
+   "ore": "20 · 21 · 22",
+   "titolo": "L'ARA SI RIVELA",
+   "luogo": "Museo dell'Ara Pacis",
+   "indirizzo": "lungotevere in Augusta",
+   "frase": "il marmo bianco torna a colori",
+   "bollo": [
+    "15 €",
+    "FAMIGLIE",
+    "22 €"
+   ],
+   "voce": "Sabato e domenica, alle {20|otto}, alle {21|nove} e alle {22|dieci}, all'Ara Pacis: L'Ara si rivela. Si accendono le luci, e il marmo bianco torna a colori.",
+   "ancora": "L'Ara si",
+   "luogo_detto": "all'Ara Pacis",
+   "prima": "e-la-sera",
+   "prezzo": "Intero 15 €, ridotto 13 €; due adulti con i figli sotto i 18 anni 22 €, un adulto con i figli 11 €",
+   "foto": "il-weekend-ara-pacis.jpg",
+   "foto_x": 0.42,
+   "foto_y": 0.5,
+   "_fonte": "https://www.arapacis.it/mostra-evento/l-ara-si-rivela-2027",
+   "_controllo": "28/12: giorni, orari e prezzi da arapacis.it e Turismo Roma",
+   "_nota": ""
+  },
+  {
+   "tipo": "festa",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 alle 16 e alle 21, domenica 24 alle 15 e alle 18:30",
+   "titolo": "SUPERMAGIC IMPOSSIBILE",
+   "luogo": "Auditorium Conciliazione",
+   "indirizzo": "via della Conciliazione 4",
+   "frase": "maghi da tutto il mondo",
+   "voce": "",
+   "_fonte": "https://www.turismoroma.it/it/eventi/supermagic-impossibile",
+   "solo_didascalia": true,
+   "_nota": ""
+  }
+ ],
+ "fonti": "RomaNatura, Museo dell'Ara Pacis, Auditorium Conciliazione, Turismo Roma"
+}

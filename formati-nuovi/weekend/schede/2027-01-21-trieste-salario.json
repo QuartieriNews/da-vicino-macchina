@@ -1,0 +1,58 @@
+{
+ "nome": "wk-01-21-trieste-salario",
+ "id": "weekend-trieste-salario-2027-01-21",
+ "quartiere": "trieste-salario",
+ "esce": "2027-01-21",
+ "apertura": "boh",
+ "voce": "wk-trieste-salario-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "mostra",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "visite guidate sabato 23 alle 10, 15, 16 e 17, domenica 24 alle 10, 11, 12, 14 e 17",
+   "ore": "10 – 17",
+   "titolo": "SI SCENDE NEL BUNKER",
+   "titolo_didascalia": "IL BUNKER E IL RIFUGIO DI VILLA TORLONIA",
+   "luogo": "Villa Torlonia",
+   "indirizzo": "via Nomentana 70",
+   "frase": "visita guidata sotto il Casino Nobile",
+   "bollo": [
+    "12 €",
+    "RAGAZZI",
+    "6 €"
+   ],
+   "voce": "Sabato e domenica, a Villa Torlonia, si scende nel bunker: visite guidate sotto il Casino Nobile. La prima è alle {10|dieci}, l'ultima alle {17|cinque}.",
+   "ancora": "si scende",
+   "luogo_detto": "a Villa",
+   "intermezzo": "quanto-costa",
+   "risposta": "{12|Dodici} euro. I ragazzi, {6|sei}.",
+   "prezzo": "Intero 12 €, dai 6 ai 17 anni 6 €, gratis fino a 5 anni; 1 € di prevendita",
+   "foto": "dipinto-qui-trieste-salario-villa-torlonia.jpg",
+   "foto_x": 0.55,
+   "foto_y": 0.55,
+   "_fonte": "https://www.museivillatorlonia.it/mostra-evento/visite-singoli-gennaio-2027-al-bunker-e-ai-rifugi-antiaerei",
+   "_controllo": "28/12: orari e prezzi dal sito dei Musei di Villa Torlonia e da Turismo Roma",
+   "_nota": ""
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 alle 19, domenica 24 alle 17",
+   "titolo": "TERESA LA NOTTE",
+   "titolo_didascalia": "TERESA LA NOTTE, con Lucia Mascino",
+   "luogo": "Teatro Parioli",
+   "indirizzo": "via Giosuè Borsi 20",
+   "frase": "sabato alle 19, domenica alle 17",
+   "voce": "Al Teatro Parioli: Teresa la notte, con Lucia Mascino. Una vita normale, un incontro, e il lato oscuro di internet. Sabato alle {19|sette}, domenica alle {17|cinque}.",
+   "ancora": "Teresa",
+   "luogo_detto": "Al Teatro",
+   "prima": "e-la-sera",
+   "prezzo": "Biglietti su vivaticket.com",
+   "_fonte": "https://www.turismoroma.it/it/eventi/lucia-mascino-teresa-la-notte",
+   "_controllo": "28/12: giorni e orari da Turismo Roma; il prezzo non è verificato e non si dice",
+   "_nota": ""
+  }
+ ],
+ "fonti": "Musei di Villa Torlonia, Turismo Roma"
+}

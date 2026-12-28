@@ -1,0 +1,59 @@
+{
+ "nome": "wk-01-21-torre-angela",
+ "id": "weekend-torre-angela-2027-01-21",
+ "quartiere": "torre-angela",
+ "esce": "2027-01-21",
+ "apertura": "basta-che",
+ "voce": "wk-torre-angela-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "musica",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, dalle 19 alle 2",
+   "ore": "19 – 2",
+   "titolo": "DAJE FORTE",
+   "titolo_didascalia": "DAJE FORTE, il festival reggae con Brusco, Inna Cantina, Shakalab e Alborosie",
+   "luogo": "Fusolab",
+   "indirizzo": "viale della Bella Villa 94",
+   "frase": "reggae: Brusco, Alborosie e altri",
+   "bollo": [
+    "CIRCA",
+    "20 €"
+   ],
+   "voce": "Sabato, dalle {19|sette} alle {2|due} di notte, al Fusolab: Daje forte, il festival reggae. Sullo stesso palco Brusco, Inna Cantina, {Shakalab|Sciacalab} e Alborosie.",
+   "ancora": "Daje forte",
+   "luogo_detto": "al Fusolab",
+   "intermezzo": "quanto-costa",
+   "risposta": "Circa {20|venti} euro.",
+   "prezzo": "20,34 € in prevendita su DICE",
+   "_fonte": "https://dice.fm/event/6b167f54edd78600017fb61d",
+   "_controllo": "28/12: giorno, ora, nomi e indirizzo da Turismo Roma e DICE, prezzo da DICE (20,34 €, in vendita)",
+   "_nota": ""
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 alle 21, domenica 24 alle 17:30",
+   "titolo": "10 PICCOLI INDIANI",
+   "titolo_didascalia": "10 PICCOLI INDIANI… E POI NON RIMASE NESSUNO, di Agatha Christie",
+   "luogo": "Teatro Tor Bella Monaca",
+   "indirizzo": "via Bruno Cirino 5",
+   "frase": "sabato alle 21, domenica alle 17:30",
+   "bollo": [
+    "13 €",
+    "UNDER 26",
+    "9 €"
+   ],
+   "voce": "Al Teatro Tor Bella Monaca: {10 piccoli indiani|Dieci piccoli indiani}, di Agatha Christie. Domenica alle {17:30|cinque e mezza}, ma pure sabato alle {21|nove}. In scena sono dieci. All'inizio.",
+   "ancora": "Dieci piccoli",
+   "luogo_detto": "Al Teatro",
+   "prima": "e-domenica",
+   "prezzo": "Intero 13 €, over 65 11 €, under 26 9 €",
+   "_fonte": "https://teatriincomune.roma.it/events/10-piccoli-indiani-e-poi-non-rimase-nessuno/",
+   "_controllo": "28/12: giorni e orari dalla pagina dello spettacolo, prezzi da Info e biglietti del teatro",
+   "_nota": ""
+  }
+ ],
+ "fonti": "Teatri in Comune, Turismo Roma, DICE"
+}

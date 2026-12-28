@@ -1,0 +1,57 @@
+{
+ "nome": "wk-01-21-montesacro",
+ "id": "weekend-montesacro-2027-01-21",
+ "quartiere": "montesacro",
+ "esce": "2027-01-21",
+ "apertura": "basta-che",
+ "voce": "wk-montesacro-270121",
+ "date": "23 e 24 gennaio",
+ "eventi": [
+  {
+   "tipo": "bambini",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 16:30",
+   "ore": "16:30",
+   "titolo": "GLI ARISTOGATTI",
+   "luogo": "Teatro degli Audaci",
+   "indirizzo": "via Giuseppe De Santis 29",
+   "frase": "ultimo sabato in cartellone",
+   "bollo": [
+    "10 €",
+    "PER TUTTI"
+   ],
+   "voce": "Sabato, alle {16:30|quattro e mezza}, al Teatro degli Audaci: Gli Aristogatti. Una gatta elegante, tre gattini, e un randagio che li riporta a casa. È l'ultimo sabato.",
+   "ancora": "Gli Aristogatti",
+   "luogo_detto": "al Teatro",
+   "intermezzo": "quanto-costa",
+   "risposta": "{10|Dieci} euro, grandi e piccoli.",
+   "prezzo": "10 €, adulti e bambini",
+   "_fonte": "https://www.teatrodegliaudaci.it/2026/08/08/gli-aristogatti/",
+   "_controllo": "28/12: date (9, 16 e 23 gennaio), ora e prezzo dal sito del teatro",
+   "_nota": ""
+  },
+  {
+   "tipo": "teatro",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 alle 21, domenica 24 alle 18",
+   "titolo": "TUTTA COLPA DEL NATALE",
+   "luogo": "Teatro 7 Off",
+   "indirizzo": "via Monte Senario 81a",
+   "frase": "sabato alle 21, domenica alle 18",
+   "bollo": [
+    "DA 25 €",
+    "RIDOTTO",
+    "DA 20 €"
+   ],
+   "voce": "Al {Teatro 7 Off|Teatro Sette Off}: Tutta colpa del Natale. Una fuga in montagna in due, e poi arrivano tutti gli altri. Sabato alle {21|nove}, domenica alle {18|sei}.",
+   "ancora": "Tutta colpa",
+   "luogo_detto": "Al Teatro",
+   "prima": "e-la-sera",
+   "prezzo": "Intero 25 o 28 €, ridotto 20 o 22 €",
+   "_fonte": "https://www.teatro7off.it/tutta-colpa-del-natale",
+   "_controllo": "28/12: date, orari e prezzi dal sito del teatro; indirizzo dalla scheda del 31/12",
+   "_nota": ""
+  }
+ ],
+ "fonti": "teatrodegliaudaci.it, teatro7off.it"
+}
