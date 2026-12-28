@@ -1,0 +1,35 @@
+{
+ "nome": "et-buffoni",
+ "rubrica": "scritto-qui",
+ "durata": 40.1,
+ "quando": "2026-12-28T19:15",
+ "movimento": 9.7,
+ "cambi": 61,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.6,
+ "inizio_movimento": 13.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.6,
+ "prima_frase": "A sei anni usa i congiuntivi, e finisce al Laurentino 38, vicino ai quartieri Eur e Torrino.",
+ "ultima_frase": "E tu, da bambino, che cosa facevi per farti accettare?",
+ "segui": [
+  18.1,
+  0.45
+ ],
+ "parole_capite": 0.92,
+ "difetti": [
+  "la prima frase finisce a 6.6 s: il fatto che ferma chi scorre va detto entro 5"
+ ],
+ "passa": false,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il difetto segnato e' solo formale: la prima riga finisce a 6,6 s per il nome del posto, ma il fatto che ferma (a sei anni usa i congiuntivi) e' detto entro 2,3 s ed e' scritto nella prima schermata. Voce gia' registrata, non rifatta."
+}
