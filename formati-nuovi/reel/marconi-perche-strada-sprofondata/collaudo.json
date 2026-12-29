@@ -1,0 +1,40 @@
+{
+ "nome": "ma-strada",
+ "rubrica": "perche",
+ "durata": 59.9,
+ "quando": "2026-12-29T22:12",
+ "movimento": 9.6,
+ "cambi": 59,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.1,
+ "inizio_movimento": 9.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.42,
+ "prima_frase": "Al Portuense, una strada è sprofondata 10 volte in 30 anni!",
+ "ultima_frase": "E da te, qual è la buca che torna sempre?",
+ "parole_al_minuto": 133,
+ "pausa_media_s": 0.82,
+ "segui": [
+  20.5,
+  0.34
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  20.1,
+  0.34
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La strada cede dal primo fotogramma, dieci buche numerate; si capisce senza audio; discesa con la telecamera e invito mentre e' buio"
+}
