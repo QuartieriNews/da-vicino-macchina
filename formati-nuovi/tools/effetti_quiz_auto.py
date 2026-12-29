@@ -8,6 +8,7 @@ def ev(e): return eval(e,{},V)
 def pr(k): return re.search(r"[,{]"+k+r":(\[[^\]]*\]|[^,]+)",s[re.search(r"QUIZ\.(quizzone|falsa)\(\{",s).start():])[1]
 if "QUIZ.quizzone(" in s:
     T=ev(pr("TT"));O=ev(pr("tO")); a=[*T,*O,ev(pr("tCO")),ev(pr("tR")),ev(pr("tRad")),ev(pr("tCTA")),dur]; p="effetti_quiz.py"
+    if re.search(r"[,{]tCF:",s[re.search(r"QUIZ\.quizzone\(\{",s).start():]): import os; os.environ["CF"]=f"{ev(pr('tCF')):.2f}"
 else:
     t=ev(pr("t")); a=[*t,ev(pr("tQ")),ev(pr("tQt")),*ev(pr("tV")),int(pr("falsa")),ev(pr("tCi")),ev(pr("tSc")),ev(pr("tNu")),dur]; p="effetti_falsa.py"
 subprocess.run([sys.executable,f"{L}/tools/{p}",d,*[f"{x:.2f}" if isinstance(x,float) else str(x) for x in a],*sys.argv[2:]],check=True); subprocess.run([sys.executable,"tools/mix.py",d],cwd=L,check=True)
