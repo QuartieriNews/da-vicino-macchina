@@ -1,0 +1,40 @@
+{
+ "nome": "sb-tassotti",
+ "rubrica": "vip-del-quartiere",
+ "durata": 62.2,
+ "quando": "2026-12-29T12:42",
+ "movimento": 11.7,
+ "cambi": 72,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -1.8,
+ "inizio_movimento": 9.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.1,
+ "prima_frase": "Un ragazzo di San Basilio ha alzato la Champions League!",
+ "ultima_frase": "E tu, da piccolo, contro quale muro tiravi il pallone?",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.66,
+ "segui": [
+  24.5,
+  0.39
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  24.2,
+  0.39
+ ],
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il pallone quadrato che diventa tondo racconta la storia anche senza audio, e il muro torna nella domanda finale. Rifatto due volte per calmare telecamera, raggi e salti di colore (movimento da 14 a 11,7). Neo: tanti cambi di scena, ma ogni scritta resta il tempo di leggerla."
+}
