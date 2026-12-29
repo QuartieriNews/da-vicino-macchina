@@ -1,0 +1,36 @@
+{
+ "nome": "rc-elefante",
+ "rubrica": "perche",
+ "durata": 53.6,
+ "quando": "2026-12-29T01:24",
+ "movimento": 7.66,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.0,
+ "inizio_movimento": 7.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.11,
+ "prima_frase": "Perché sotto via dei Fori Imperiali, nel centro di Roma, c'era un elefante?",
+ "ultima_frase": "Tu li avevi mai notati?",
+ "parole_al_minuto": 144,
+ "pausa_media_s": 0.59,
+ "segui": [
+  25.3,
+  0.47
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
