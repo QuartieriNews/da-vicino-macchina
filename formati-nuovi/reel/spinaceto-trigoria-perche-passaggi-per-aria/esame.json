@@ -1,0 +1,40 @@
+{
+ "nome": "spi-aria",
+ "rubrica": "perche",
+ "durata": 62.3,
+ "quando": "2026-12-29T01:55",
+ "movimento": 8.04,
+ "cambi": 51,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.6,
+ "inizio_movimento": 5.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.07,
+ "prima_frase": "A Spinaceto i pedoni dovevano camminare per aria!",
+ "ultima_frase": "E tu, la prima volta a Spinaceto, che cosa hai pensato?",
+ "parole_al_minuto": 125,
+ "pausa_media_s": 0.67,
+ "segui": [
+  26.4,
+  0.42
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  26.1,
+  0.42
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "I pedoni camminano nel vuoto, il passaggio si monta sotto i piedi e a meta' sparisce: cadono, e sotto c'e' la villa romana. Il viaggio aria-strada-sottosuolo e' la storia stessa. Rifatta l'apertura (il piccione copriva un viso) e il foglio del progetto (restava vuoto mezzo secondo). I passaggi mai costruiti stanno in una fonte sola, che cita la guida di Rossi."
+}
