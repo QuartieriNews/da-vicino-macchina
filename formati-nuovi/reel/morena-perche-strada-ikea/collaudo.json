@@ -1,0 +1,40 @@
+{
+ "nome": "mo-ikea",
+ "rubrica": "perche",
+ "durata": 63.9,
+ "quando": "2026-12-29T05:13",
+ "movimento": 7.28,
+ "cambi": 42,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 6.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.36,
+ "prima_frase": "Perché all'IKEA di Anagnina passavano i carri?",
+ "ultima_frase": "Tu l'avevi mai vista, quella strada?",
+ "parole_al_minuto": 136,
+ "pausa_media_s": 0.67,
+ "segui": [
+  15.2,
+  0.24
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.2,
+  0.46
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Il carro col cavallo tra le macchine che suonano: si capisce subito e fa sorridere. Un solo viaggio: parcheggio, solchi, prato con i cavalli, scavo, 60 metri, i re, i carri, il negozio che cade a pezzi sopra, il ponte, i vasi, il cartellino NON E' IN VENDITA. La data della strada (VI secolo a.C.) viene da un testo sulla storia di Morena: detta con «forse»."
+}
