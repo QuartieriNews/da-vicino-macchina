@@ -1,0 +1,36 @@
+{
+ "nome": "nb-cinema",
+ "rubrica": "il-quizzone",
+ "durata": 53.5,
+ "quando": "2026-12-29T04:34",
+ "movimento": 3.72,
+ "cambi": 19,
+ "fermo": 6,
+ "fermo_piu_lungo_s": 0.75,
+ "lufs": -14.5,
+ "picco": -2.5,
+ "inizio_movimento": 2.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.71,
+ "prima_frase": "Vicino a piazza Bologna c'è un supermercato dove una volta entravano 1.600 persone insieme.",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 116,
+ "pausa_media_s": 0.93,
+ "segui": [
+  23.5,
+  0.44
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
