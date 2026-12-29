@@ -35,7 +35,7 @@ if c=="prepara":
     A=[0]+[t for r,m_ in zip(V,M["voce"]) for w in r["parole"] for t in (m_["t"]+w[1],m_["t"]+w[2])]; W=json.loads(re.search(r"window\.PAROLE=(\[.*?\]);",open(f"{L}/{n}/assets/parole.js").read()).group(1)); B=[0]+[t for w in W for t in w[1:3]]; assert len(A)==len(B); A=np.maximum.accumulate(A); B=np.maximum.accumulate(B)
     f=lambda x:round(float(np.interp(x,A,B)+max(0,x-A[-1])),2); mani=[]
     def sposta(z): v=f(float(z.group(2))); mani.append(z.group(0)+" -> "+str(v)); return z.group(1)+str(v)
-    s=re.sub(r"(segui:)(\d+\.\d+)",sposta,s); s=re.sub(r"(seg\(t,\s*)(\d+\.\d+)(?=,)",sposta,s)
+    s=re.sub(r"(segui:)(\d+\.\d+)",sposta,s); s=re.sub(r"(seg\(t,\s*)(\d+\.\d+)(?=,)",sposta,s); s=re.sub(r"(\b[PT]\d+=)(\d+\.\d+)(?=[,;])",sposta,s)   # anche i passaggi di scena P2=5.30 (28/12: Elodie e Charlot)
     if mani: open(f"{L}/nuovi/{n}.js","w").write(s); sh(sys.executable,"tools/nuovo.py",n,n,N.upper(),f"{N} da vicino",p["titolo"],m["f"],mon,env=env,zitto=True); print("TEMPI A MANO:",mani)
     # suoni speciali del reel che nel kit non ci sono: stanno nel magazzino (effetti/formati-nuovi-<nome>.mp3 o simili)
     LE=subprocess.run(["git","-C",G,"ls-tree","--name-only","origin/main","effetti/"],capture_output=True,text=True).stdout.split("\n")
