@@ -917,5 +917,49 @@
   "punteggio": 9.0,
   "id": "fidene-serpentara--perche--perche-la-stazione-di-castel-giubileo-divento-sett",
   "account": "fidene-serpentara"
+ },
+ {
+  "titolo": "Come fecero i Romani a prendere Fidene nel 435 avanti Cristo?",
+  "domanda": "Come fecero i Romani a entrare a Fidene, nel 435 avanti Cristo?",
+  "a": "Con un cavallo di legno",
+  "b": "Con un tunnel sotto la collina",
+  "c": "Lasciandola senza cibo",
+  "giusta": "b",
+  "gancio": "Fidene stava in alto, aveva mura forti e grano a volontà. I Romani ci entrarono lo stesso.",
+  "spiegazione": "Lo racconta Tito Livio: i Romani scavarono sotto la collina, dal lato meno difeso, fino alla rocca. Chi era dentro se ne accorse solo quando sentì le grida dei nemici sopra la testa.",
+  "raddoppio": "Perché dentro Fidene nessuno si accorse dello scavo?",
+  "raddoppio_risposta": "Perché i Romani attaccavano le mura giorno e notte, a turno, divisi in quattro gruppi: dentro erano tutti occupati a difendersi.",
+  "epoca": "antica Roma",
+  "tema": "battaglie",
+  "storia": "Lo racconta Tito Livio. Nel 435 avanti Cristo Fidene è in guerra con Roma, insieme agli Etruschi di Veio. I Romani la circondano, ma è un problema: la città sta in alto, è ben difesa e dentro c'è tanto grano, quindi non si può aspettare che finisca. Il dittatore, Quinto Servilio, sceglie la parte opposta della città, quella meno sorvegliata perché già protetta dalla natura. Lì fa scavare un tunnel sotto la collina, fino alla rocca. Intanto l'esercito, diviso in quattro turni, attacca le mura giorno e notte per distrarre chi è dentro. Quando il tunnel arriva in cima, la città è presa. Servilio si porta a casa un soprannome: Fidenate.",
+  "legame": "Fidene: l'antica Fidenae stava sulle colline di Fidene e Villa Spada.",
+  "luogo": "Le colline di Fidene",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Tito Livio, Ab urbe condita IV, 22 (Perseids)",
+    "url": "https://cts.perseids.org/read/latinLit/phi0914/phi001/perseus-eng3/4.22.2-4.22.7",
+    "conferma": "fatto: posizione alta, grano in abbondanza, tunnel dal lato meno difeso fino alla rocca, attacchi finti in quattro turni"
+   },
+   {
+    "titolo": "Wikipedia in inglese, Capture of Fidenae (435 BC)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Fidenae_(435_BC)",
+    "conferma": "legame e data: 435 a.C., dittatore Quinto Servilio Prisco, tunnel, soprannome Fidenas"
+   },
+   {
+    "titolo": "Wikipedia, Fidenae",
+    "url": "https://it.wikipedia.org/wiki/Fidenae",
+    "conferma": "legame: la città antica stava dove ora c'è la borgata Fidene"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "È il racconto di Livio, che scrive quattro secoli dopo: dire «lo racconta Tito Livio». È un'altra guerra rispetto al Quizzone sulle fiaccole (426 a.C.): non farli vicini.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: tunnel, grano, dittatore Quinto Servilio e anno 435 a.C. sono confermati; Livio parla della parte opposta della città, non del lato «opposto al suo campo», e dice che gli attacchi erano in punti lontani tra loro, quindi chi era dentro non guardava «da quella parte» sola; nella storia aggiunto che è il racconto di Livio",
+  "punteggio": 8.65,
+  "id": "fidene-serpentara--quizzone--come-fecero-i-romani-a-prendere-fidene-nel-435-ava",
+  "account": "fidene-serpentara"
  }
 ]
