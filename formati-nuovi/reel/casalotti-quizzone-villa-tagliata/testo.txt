@@ -1,0 +1,35 @@
+La strada principale di Casalotti taglia in due un segreto!
+Nel 1983 un abitante fotografa un prato dall'alto di una casa.
+E nella foto, sotto l'erba, si vedono dei muri.
+Che cosa c'è là sotto?
+Un bunker, un castello o una villa romana?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+Una villa romana!
+Quasi duemila anni fa qui c'erano le terme, con il pavimento riscaldato.
+E un mosaico di ninfe del mare, in groppa a cavalli con la coda di pesce.
+In magazzino, otto vasi per l'olio, alti un metro e sessanta.
+Oggi via di Casalotti ci passa proprio in mezzo: metà villa di qua, metà di là.
+E accanto agli scavi c'è il parco del quartiere.
+Raddoppi?
+Nel 2000 salta fuori il nome di una donna: forse la padrona di casa.
+Dov'era scritto? Su un anello, su un vaso o sui tubi dell'acqua?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Che cosa c'è sotto la strada dove passo ogni giorno?» (forbici giganti tagliano il prato, nel taglio spunta la strada con le macchine e il punto interrogativo resta diviso in due)
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- Soprintendenza Speciale di Roma, scheda 149 (PDF, marzo 2026) https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/03/id-149-Villa-romana-di-Casalotti_completamento-degli-scavi-restauro-delle-murature-e-degli-apparati-decorativi-dellinterno-valorizzazione-e-divulgazione.pdf : via di Casalotti angolo via Borgo Ticino, «due aree separate dall'attuale tracciato di Via di Casalotti», scoperta nel 1930, II secolo dopo Cristo, terme con settore riscaldato a ipocausto, mosaici bianchi e neri, dolia, parco pubblico «unica area verde attrezzata del quartiere»
+- Abitare a Roma https://abitarearoma.it/la-villa-romana-di-casalotti/ : la foto del 1983 di un cittadino dall'alto di una casa, i muri sotto il terreno, mosaico con Nereidi su ippocampi e Tritoni (Museo Nazionale Romano), otto vasi per l'olio alti 160 cm, tubi di piombo del 2000 con il nome Calpurnia Caeia M(arcellina), «probabilmente la proprietaria», parco con i giochi
+- Corsica Oggi, 5/10/2019 https://www.corsicaoggi.com/sito/la-villa-romana-a-casalotti/ : villa riportata alla luce nel 1983, terme, Bacco, tubi con il nome
+- Wikipedia, Casalotti (API ufficiale): 1930 durante lavori agricoli, scavi ripresi nel 1983-85 e nel 2000, deposito di dolia, Tritoni e Nereidi
+RISPOSTE: C, una villa romana. Raddoppio: sui tubi dell'acqua (il nome e' solo nella didascalia, in fondo)
+FATTO IN PIU' cercato oggi: la foto dal balcone del 1983 e il parco del quartiere accanto agli scavi
+VERSIONI DIVERSE: data della villa (II secolo d.C. per la Soprintendenza, II a.C. per Abitare a Roma, I d.C. per Corsica Oggi): «quasi duemila anni fa». Misure del mosaico (6 per 5 metri oppure 8 mq): non dette. Il nome e' scritto Caeia o Cacia: a voce non si dice.
+SOLO IN UNA FONTE (Abitare a Roma): la foto dell'abitante, gli otto vasi e la loro altezza
+NON DETTO: l'incendio del museo fotografico del 2006, la statuetta di Bacco, il vetro
+ZONA: Casalotti (ricerca.py dove)
+VOCE: Umbriel (Gemini), una lettura
+Montaggio: cut.py calma ; PAUSE="6:3.9" ; CODA=1.7 ; musica vip-mandolino-giocoso-01 ; crea_quizzone ; effetti_quiz_auto.py con le righe in piu' che sono in mix.json
+SUONI dal magazzino: scatto-01 = effetti/esperimento-scatto-01.mp3 ; fuoco-01 = effetti/chi-era-incendio-mix-01.mp3 (da 1 a 5,4 s) ; bimbi-01 = effetti/chi-era-ragazzi-in-cortile-01.mp3 (primi 3,2 s) ; spruzzo-01 = effetti/formati-nuovi-spruzzo-piccolo-01.mp3 (primi 1,6 s) ; forbici-01 = effetti/formati-nuovi-forbici-carta-01.mp3 (nuovo)
+Pezzi riusabili nella scena: forbici giganti (lama), auto viste dall'alto (autoSu), tetti e alberi dall'alto (tetto, chioma), fossa di scavo, macchina fotografica, balcone, foto in mano (fotografia), prato sollevato come un tappeto, bunker, castello, terme in sezione, mosaico a tessere da qualsiasi disegno (faiMosaico), vasi dell'olio (dolio), ruderi, parco giochi, anello, tubo

@@ -1,0 +1,40 @@
+{
+ "nome": "cas-villa",
+ "rubrica": "il-quizzone",
+ "durata": 66.2,
+ "quando": "2026-12-29T10:45",
+ "movimento": 4.38,
+ "cambi": 24,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.1,
+ "inizio_movimento": 4.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.37,
+ "prima_frase": "La strada principale di Casalotti taglia in due un segreto!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.82,
+ "segui": [
+  24.5,
+  0.37
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  24.2,
+  0.37
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Le forbici tagliano il prato e nel taglio spunta la strada, con il punto interrogativo diviso a meta'; il mosaico a tessere e le terme in sezione si capiscono senza audio. Titolo sopra la testa della ninfa per un secondo"
+}
