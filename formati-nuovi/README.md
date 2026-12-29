@@ -43,6 +43,7 @@ Elenco dei reel con l'inizio debole, uno per uno: `piano/aperture-deboli.csv`.
   - `crea.py <cartella> <QUARTIERE> <handle> <titolo>` pagina del reel; `crea_libro.sh` uguale, con `libro.js`
   - `voci_unite.py dividi <mp3 del magazzino> <nome>` rimette le righe di voce in `voci/<nome>/`
   - `mix.py <cartella>` audio e tempi delle parole; `rimonta.sh <nome>` rimette l'audio su un video già fatto senza rifare le immagini
+  - `clic.mjs <cartella>` mette il suono del clic sul bottone «Segui» (lo chiama `render.sh`)
   - `scatti.mjs` fotogrammi di prova, `coda.sh <nome> <secondo copertina>` render e controllo, uno alla volta
   - `frasi.py`, `righe.py`, `tempi.py`: dalle puntate di Perché…? alle righe di voce scelte e messe in fila; `effetti.py` i suoni; `crea_sotto.sh` la pagina; `allarga.py` cambia le pause e sposta con loro scene ed effetti
   - `prepara_giorno.py`, `pacco.py`: versione per il pacco, pezzi per il caricamento e riga di `uscite.json`
