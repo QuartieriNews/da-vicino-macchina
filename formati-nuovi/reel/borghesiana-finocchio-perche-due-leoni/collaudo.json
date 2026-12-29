@@ -1,0 +1,40 @@
+{
+ "nome": "bf-leoni",
+ "rubrica": "perche",
+ "durata": 60.6,
+ "quando": "2026-12-29T09:57",
+ "movimento": 7.24,
+ "cambi": 39,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 8.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.58,
+ "prima_frase": "Due leoni di cemento prendono il volo, vicino alla Borghesiana!",
+ "ultima_frase": "E tu, te li ricordi giallorossi?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.69,
+ "segui": [
+  31.5,
+  0.52
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  31.2,
+  0.51
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Due leoni di cemento appesi alla gru fanno il gancio e si capiscono senza audio; i teli con il punto interrogativo tengono l'attesa dell'invito; la domanda finale colora i leoni"
+}
