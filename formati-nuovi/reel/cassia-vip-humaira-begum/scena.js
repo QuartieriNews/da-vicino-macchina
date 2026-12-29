@@ -2,7 +2,7 @@
 (function(){
 var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,S=SOTTO,TAU=Math.PI*2,PI=Math.PI,g,B={},I={},TT=0;
 var {tempo,CR,INK,GI,BO,RO,VE,BL,cerchio,rr,poli,forma,pieno,linea,scritta,con,et}=AT;
-var DUR=53.9;
+var DUR=64.7;
 function X(w,n){n=n||0;for(var i=0;i<PAROLE.length;i++)if(PAROLE[i][0].toLowerCase().replace(/[.,:;?!«»"]/g,'')===w&&n--===0)return PAROLE[i][1];throw new Error('parola '+w)}
 var tLun=X('lungo'),tAbi=X('abitato'),tReg=X('regina'),tUna=X('una',1),tVer=X('vera'),tUlt=X("l'ultima"),tAfg=X("dell'afghanistan"),tSi=X('si'),tHum=X('humaira'),t31=X('1931'),tSpo=X('sposa'),tCug=X('cugino'),tPri=X('principe'),tDue=X('due'),tDop=X('dopo'),tRe=X('re'),tAgo=X("nell'agosto"),t59=X('1959'),tKab=X('kabul'),tPar=X('parata'),tNaz=X('nazionale'),tLei=X('lei'),tAff=X('affaccia'),tPal=X('palco'),tGes=X('gesto'),tEno=X('enorme'),tChe=X('che'),tMa=X('ma'),tPag=X('pagina'),tSi2=X('si',2),tSen=X('senza'),tVel=X('velo'),tDav=X('davanti'),tPoi=X('poi'),t73=X('1973'),tCol=X('colpo'),tRe2=X('re',1),tIta=X('italia'),tLe2=X('lei',1),tKa2=X('kabul',1),tChi=X('chiusa'),tQua=X('quando'),tPart=X('partire'),tRag=X('raggiunge'),tRom=X('roma'),tAlt=X('altro'),tReg2=X('reggia'),tVil=X('villa'),t4=X('4'),tCam=X('camere'),tEsi=X("l'esilio"),t29=X('29'),t02=X('2002'),tTor=X('tornare'),tMuo=X('muore'),tPoc=X('poche'),tTu=X('tu'),tInc=X('incrociata'),tReg3=X('regina',2);
 var P2=tUna-.22,P3=tSi-.24,P4=X('nel')-.30,P5=tDue-.34,P6=tAgo-.42,P7=tLei-.26,P8=tChe-.28,P9=tSi2-.30,P10=tPoi-.40,P11=X('il',2)-.24,P12=tLe2-.24,P13=tQua-.24,P14=tAlt-.24,P15=tEsi-.28,P16=X('nel',2)-.42,P17=tTu-.44;
