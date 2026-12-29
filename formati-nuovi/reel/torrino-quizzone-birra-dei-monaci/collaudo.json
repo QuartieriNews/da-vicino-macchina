@@ -1,0 +1,40 @@
+{
+ "nome": "et-birra",
+ "rubrica": "il-quizzone",
+ "durata": 61.7,
+ "quando": "2026-12-29T07:21",
+ "movimento": 3.39,
+ "cambi": 17,
+ "fermo": 1,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 2.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.76,
+ "prima_frase": "Alle Tre Fontane, vicino all'Eur, i monaci fanno una birra che sa di albero!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 118,
+ "pausa_media_s": 0.87,
+ "segui": [
+  28.8,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  28.5,
+  0.46
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "L'albero cresce dalla schiuma fin dal primo secondo; tolti gli eucalipti dal primo foglio e dalle mani del pubblico, che svelavano la risposta. Raddoppio con una leggenda che a Roma conoscono in tanti"
+}
