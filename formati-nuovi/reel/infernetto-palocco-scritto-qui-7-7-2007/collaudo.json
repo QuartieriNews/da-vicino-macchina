@@ -1,0 +1,40 @@
+{
+ "nome": "ip-manzini",
+ "rubrica": "scritto-qui",
+ "durata": 57.1,
+ "quando": "2026-12-29T05:33",
+ "movimento": 6.2,
+ "cambi": 33,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 5.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.11,
+ "prima_frase": "Un giallo famoso paragona l'Infernetto a una palude del Vietnam!",
+ "ultima_frase": "E tu, all'Infernetto, l'umidità come la combatti?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.65,
+ "segui": [
+  28.3,
+  0.49
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  27.5,
+  0.48
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "L'Infernetto sommerso con le rane e il canotto si capisce anche senza audio. Rifatto una volta: movimento 4,8, poi 6,2 con telecamera e fondali piu' vivi. Il protagonista del romanzo non e' mai disegnato (solo la macchina e la sagoma dell'uomo cercato), la copertina e' nostra. Confronto con la palude e terra sotto il mare: parole del libro, dette come tali."
+}
