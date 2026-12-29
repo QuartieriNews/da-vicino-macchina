@@ -761,5 +761,44 @@
   "punteggio": 8.88,
   "id": "trastevere-testaccio--perche--perche-un-imprenditore-giapponese-ha-ripulito-la-p",
   "account": "trastevere-testaccio"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Entro quanti giorni gli eredi dovevano finire la Piramide?",
+  "domanda": "Entro quanti giorni gli eredi dovevano finire la Piramide di Testaccio?",
+  "a": "33 giorni",
+  "b": "330 giorni",
+  "c": "3.300 giorni",
+  "giusta": "b",
+  "gancio": "A Testaccio un testamento diceva: o finite la mia Piramide in tempo, o niente eredità.",
+  "spiegazione": "Caio Cestio lo dispose nel testamento: 330 giorni, se no gli eredi perdevano l'eredità. La scritta che lo ricorda è ancora lì, sul marmo, sul lato est della Piramide.",
+  "raddoppio": "Nel Medioevo i romani credevano che fosse la tomba di un altro: di chi?",
+  "raddoppio_risposta": "Di Remo, il fratello di Romolo. Ci credeva anche Petrarca.",
+  "epoca": "I secolo a.C.",
+  "tema": "scavi e case antiche",
+  "storia": "Roma ha conquistato l'Egitto e va di moda lo stile egiziano. Tra il 18 e il 12 avanti Cristo si costruisce la tomba di Caio Cestio: una piramide. Nel testamento c'è una condizione: va finita in 330 giorni, se no gli eredi perdono l'eredità. Ce la fanno: una scritta sul marmo lo ricorda ancora oggi. È alta più di 36 metri. Nel Medioevo la gente crede che sia la tomba di Remo. L'errore lo fa anche Petrarca. Un altro studioso, Poggio Bracciolini, lo spiegò così: la scritta giusta era coperta dalle piante.",
+  "legame": "Testaccio, piazzale Ostiense: la Piramide Cestia.",
+  "luogo": "Piramide Cestia",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Piramide Cestia",
+    "url": "https://www.turismoroma.it/it/luoghi/piramide-cestia",
+    "conferma": "legame e fatto: 330 giorni, se no gli eredi perdevano l'eredità; 18-12 a.C.; 36,40 metri; creduta la tomba di Remo"
+   },
+   {
+    "titolo": "Wikipedia, Piramide Cestia (letta con l'API)",
+    "url": "https://it.wikipedia.org/wiki/Piramide_Cestia",
+    "conferma": "fatto: testamento, 330 giorni, iscrizione sul lato orientale, Petrarca e la tomba di Remo, la vegetazione sull'iscrizione"
+   }
+  ],
+  "immagini": "La Piramide: foto libere su Commons.",
+  "dubbi": "Non usarla vicino al Perché sulla Piramide ripulita. La storia contiene la risposta del raddoppio: non mostrarla prima.",
+  "verifica": "confermato dopo la correzione: 330 giorni, perdita dell'eredità, 18-12 a.C., 36,40 metri, tomba di Remo (Turismo Roma e Wikipedia) e Petrarca (solo Wikipedia) tornano; 33 e 3.300 sono sicuramente sbagliate. Corretti: (1) spiegazione: la scritta sui 330 giorni sta sul lato est; la pena era la perdita dell'eredità; (2) storia: nessuna fonte dice che la scritta la vollero gli eredi: Wikipedia dice solo che i lavori erano affidati all'erede Lucio Ponzio Mela e al liberto Potho; la moda egizia nasce dalla conquista dell'Egitto, mentre 18-12 a.C. è la data della costruzione; «tutti» diventa credenza popolare; la spiegazione delle piante è di Poggio Bracciolini.",
+  "punteggio": 9.0,
+  "id": "trastevere-testaccio--quizzone--entro-quanti-giorni-gli-eredi-dovevano-finire-la-p",
+  "account": "trastevere-testaccio"
  }
 ]
