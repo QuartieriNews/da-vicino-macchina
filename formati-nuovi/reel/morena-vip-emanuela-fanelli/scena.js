@@ -2,7 +2,7 @@
 (function(){
 var L=LAB,E=L.E,seg=L.seg,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,A=C.ancora,S=SOTTO,TAU=Math.PI*2,PI=Math.PI,g,B={},IM={},TT=0;
 var {tempo,CR,INK,GI,BO,RO,VE,BL,cerchio,rr,poli,forma,pieno,linea,scritta,con,et,titolo,coriandoli}=AT;var {cinepresa,uccelli}=PZ;
-var DUR=46.3;
+var DUR=54.0;
 var tMae=A('maestra'),tDue=A('due'),tDav=A('david'),tDon=A('donatello'),tSi=A('si'),tEma=A('emanuela'),tFan=A('fanelli'),tDa=A('da',1),tNon=A('nonna'),tGli=A('gli'),tSch=A('scherzi'),tTel=A('telefono'),tLic=A('liceo'),tLab=A('laboratorio'),tTea=A('teatro'),tPer=A('per'),tSer=A('serissimo'),tCi=A('ci'),tFig=A('fighetti'),tPoi=A('poi'),t10=A('10'),tAnn=A('anni'),tLav=A('lavora'),tMat=A('materna'),tRac=A('racconta'),tFav=A('favole'),tMa=A('ma',2),tCam=A('cambia'),tFin=A('finale'),tFar=A('far'),tRid=A('ridere'),tE=A('dal'),tBag=A('bagno'),tMel=A('mela'),tHo=A('ho'),tFat=A('fatto'),tPri=A('primo'),tPro=A('provino'),tCin=A('cinema'),tPas=A('passa'),tPar=A('parte'),tPrm=A('prima'),tSma=A('smandrappata'),tPo2=A('poi',1),tDu2=A('due',1),tDa2=A('david',1),tFil=A('fila'),t23=A('2023'),t24=A('2024'),tMa2=A('piano')-.23,tPia=A('piano'),tRis=A('riserva'),tPos=A('posso'),tTor=A('tornare'),tMa3=A('maestra',1),tTu=A('tu'),tMa4=A('maestra',2),tRic=A('ricordi'),tCom=A('come'),tChi=A('chiamava');
 var P2=tSi-.1,P3=tDa-.24,P4=tLic-.30,P5=tPer-.10,P6=tCi-.16,P7=tPoi-.18,P8=tRac-.20,P9=tE-.24,P10=tPri-.36,P11=tPar-.28,P12=tPo2-.26,P13=tMa2-.26,P14=tTu-.34,SG=tRid+.02;
 function h1(n){var v=Math.sin(n*127.1+3.7)*43758.5453;return v-Math.floor(v)}
@@ -28,7 +28,7 @@ function s1(t){aula(t);var a=[.38,.86];C.attore(t>.3?B.mw:B.m,540,1850-Math.abs(
  [[300,-.05],[780,.05]].forEach(function(q,i){var u=(t-a[i]+.34)/.34;if(u<0)return;var y=u<1?lerp(420,1660,u*u):1660-Math.abs(Math.sin((u-1)*2.2))*90*Math.exp(-(u-1)*1.6),gl=t>tDue-.1?1+.10*Math.abs(Math.sin((t-tDue)*6))*Math.exp(-(t-tDue)*.8):1,sq=u>=1?1-.2*Math.exp(-(u-1)*3)*Math.cos((u-1)*4):1;if(t>tDue-.1)alone(q[0],1490,330,.75*Math.exp(-Math.max(0,t-tDue-.6)*1.2)+.2);coppa(q[0],y,1.0*gl,{sy:sq,r:q[1]+Math.sin(t*3+i)*.02})});
  bimbi([[438,2130,520,2],[642,2130,520,3,1]],t,t>.9);
  coriandoli(.40,300,1560,34,[GI,CR,RO,'#5ab0c0'],{v:900,d:1.9});coriandoli(.88,780,1560,34,[GI,CR,'#ff8aa0','#4f8a45'],{v:900,d:1.9,s:9});if(t>tDav-.1)coriandoli(tDav,540,900,60,[GI,CR,RO,'#5ab0c0'],{v:1100,d:2.2,s:12});
- /* aeroplanino di carta */var ax=lerp(-200,1300,seg(t,1.5,3.9)),ay=1000-Math.sin(seg(t,1.5,3.9)*PI*2)*120;if(t>1.5&&t<3.9)con(ax,ay,{r:-.15-Math.cos(seg(t,1.5,3.9)*PI*2)*.25,k:1.1},function(){forma(poli([-90,-26,100,0,-90,34,-56,4]),'#fffdf6',9);pieno(poli([-56,4,100,0,-90,34]),'#cfd8e6')});
+ /* aeroplanino di carta */var ax=lerp(-200,1300,seg(t,1.62,3.9)),ay=1000-Math.sin(seg(t,1.62,3.9)*PI*2)*120;if(t>1.5&&t<3.9)con(ax,ay,{r:-.15-Math.cos(seg(t,1.62,3.9)*PI*2)*.25,k:1.1},function(){forma(poli([-90,-26,100,0,-90,34,-56,4]),'#fffdf6',9);pieno(poli([-56,4,100,0,-90,34]),'#cfd8e6')});
  titolo(P2-.03,function(){C.strip('A Morena',540,420,92,{r:-.014+Math.sin(t*2)*.006,bg:RO,c:CR});C.lettere('LA MAESTRA',540,600,158,[INK,'#1f5f8c',VE],{max:900,st:.96,t:t,balla:1});C.lettere('CON 2 DAVID',540,752,150,[INK,'#a81e2c'],{max:910,st:.96,t:t,balla:1})})}
 /* 2: il nome, sopra le case di Morena */
 function s2(t){if(t<P2)return;C.raggi('#8ed0e4','#a4dcec',540,1000,t*.08,20);pieno(cerchio(880,900,96),'#ffe9a0');for(var i=0;i<4;i++)C.put(B.nuv,((i*360+t*60)%1500)-200,850+((i*97)%160),{k:.8});C.striscia(-200,1280,1240,900,'#8fbf78',C.ondina(230,26,1+t*.1),{om:.12});
