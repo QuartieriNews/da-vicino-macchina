@@ -1,0 +1,26 @@
+Al Portuense, una strada è sprofondata 10 volte in 30 anni!
+È via Giannetto Valli, vicino a Marconi. La riparano, e cede di nuovo!
+I tecnici bucano l'asfalto, e calano giù una telecamera.
+E che cosa c'è, là sotto?
+Ma prima di scoprirlo, segui la nostra pagina!
+Gallerie! Una vecchia cava di ghiaia, tutta sottoterra.
+E quella ghiaia finiva sotto i binari del treno!
+Lo dice un elenco del 1887: serviva alla ferrovia per Civitavecchia.
+Poi la cava chiude, e sopra arrivano le case.
+Ma là sotto il soffitto cade, un po' alla volta. E si porta giù la strada!
+Nel 2001 si apre una buca larga 5 metri.
+Riempiono un tratto di gallerie, ma il terreno cede ancora.
+E da te, qual è la buca che torna sempre?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «una strada è sprofondata 10 volte?» (l'asfalto cede dal primo fotogramma, poi dieci buche con il numero)
+
+FONTI (aperte il 29/12/2026)
+- ISPRA, Lanzini, Memorie descrittive 107 (2020), pp. 345-356 https://development.isprambiente.gov.it/resolveuid/1c803694f4fa462bbd54fb9d45ff8863 : 10 voragini dal 1978 al 2008, riprese video nei fori (1995-1997), cava n. 124 dell'elenco delle cave al 31 dicembre 1887, ghiaia per la ferrovia Roma-Civitavecchia, riempimento di un tratto nel 2003, altre voragini fino al 2017, zona agricola fino alla fine degli anni '50
+- ISPRA, Ciotoli e Nisio, Memorie descrittive 108 (2021), pp. 347-358 https://development.isprambiente.gov.it/resolveuid/d623a72db851462984bf0aa43d93afeb : cronologia dal 1978, voragine del settembre 2001 (5 metri di diametro, 2,5 di profondita'), cave di ghiaia in sotterraneo
+- Succhiarelli e Di Stefano (2004) https://www.isprambiente.gov.it/contentfiles/00003300/3393-677-696.pdf : cavita' negli strati di ghiaia in via G. Valli, crolli delle volte e voragini nella strada (anche 1966 e 1997), cave attive fino al 1940 circa, nessuna mappa conosciuta
+NON DETTO: la tragedia di via di Vigna Jacobini (altro posto), se la strada oggi e' aperta, la profondita' delle gallerie (gli studi danno misure diverse), l'ordine tra telecamera (1995-97) e buca del 2001.
+ZONA: Portuense, pagina Marconi (ricerca.py dove).
+
+VOCE: Vindemiatrix (Gemini), una lettura, cut.py calma. Tolta la riga «E una mappa completa, di quelle gallerie, non si conosce.» per portare l'invito al 34%. Tempi delle parole tra riga 9 e 10 corretti a mano (Whisper small le aveva attaccate).
+MONTAGGIO: CODA=1.6 PAUSE="1:0.75,2:1.1,3:1.75"; musica vip-marimba-curioso-01; crea_viaggio; eventi.mjs con suoni.fx (qui salvato); «sassi» e «treno» = esperimento-sassi-01.mp3 e esperimento-treno-01.mp3 del magazzino.
+RIUSO: un taglio solo della terra con tutti i vuoti in un tracciato (vuoti: galleria, buche, pozzi che salgono, foro, rampa); lo strato di ghiaia (B.gh); trivella, sonda con il fascio di luce, carrello sulla rampa, locomotiva con tre vagoni, autobetoniera, metro giallo, cono.
