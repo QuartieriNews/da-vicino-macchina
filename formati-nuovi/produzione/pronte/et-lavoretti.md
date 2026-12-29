@@ -4,7 +4,7 @@
 - **RIFACIMENTO** (Riccardo, 28/12, 12:01): il reel del 26/12 non regge le regole di oggi (inizio debole a voce, poco movimento, domanda o invito a seguire fuori posto). Testo nuovo con gli stessi fatti, qui sotto. **Voce già registrata** (Vindemiatrix, una lettura intera, tagliata, riascoltata il 28/12): magazzino `voci/formati-nuovi-letta-et-lavoretti.mp3`. In lab: `git -C /home/claude/da-vicino-materiali show origin/main:voci/formati-nuovi-letta-et-lavoretti.mp3 > /tmp/et-lavoretti.mp3 && python3 tools/voci_unite.py dividi /tmp/et-lavoretti.mp3 et-lavoretti`, poi `nuovo.py` come al solito (nome `et-lavoretti`). Nessuna richiesta nuova a Gemini. La voce vecchia non si usa.
 - Musica: `vip-basso-giocoso-02.mp3`.
 - Disegni da cui partire: `reel/torrino-lavoretti-eur/scena.js` (personaggi e fondali sono buoni; vanno mossi di più, con più cambi di scena).
-- Obiettivo di stile: movimento almeno 6, cambi almeno 35% (`misura_stile.py`); Fisichella e Zarrillo del 27/12 fanno 7,5 e 44%. Pillola «Segui @eurtorrinodavicino» tra 8 e 20 secondi.
+- Obiettivo di stile: movimento almeno 6, cambi almeno 35% (`misura_stile.py`); Fisichella e Zarrillo del 27/12 fanno 7,5 e 44%. Pillola «Segui Eur Torrino da vicino» tra 8 e 20 secondi.
 - Prima schermata: «SI PUÒ RIDERE DEL PRECARIATO?», un omino in equilibrio su una pila di scatoloni con scritto «a tempo».
 - **Scene:** equilibrista → i ponti del Laurentino 38 → Boosta con lo zaino → il piedistallo con «IL LAVORO VERO» illuminato come una statua → i lavoretti che le piovono addosso → lo zio e il groviglio di fili, la lampadina che frigge → la sala d'attesa, la barba che cresce fino a terra → il libro che si apre → il finale con tutti e tre.
 - Ironia sui lavoretti, mai sul quartiere. Copertina disegnata da noi.
