@@ -4,6 +4,7 @@
   prenota <quartiere> <rubrica> <id> "<titolo>" [n della riga di storie.csv]     la blocca per questo turno (push su main)
   voce <id> <token> [eleven]                       registra UNA richiesta di voce (con «eleven»: i crediti ElevenLabs, fuori dal conto di Gemini)
   fatto <id> | lascia <id> "<motivo>"              chiude la prenotazione
+  settimane                                        quanti reel e quanti Perché…? ha ogni pagina nelle prossime 4 settimane (servono 10 e 3)
   oggi                                             riepilogo delle ultime 24 ore
   spese                                            una riga al giorno per claude/spese-turni.md"""
 import csv,datetime as dt,glob,json,os,re,subprocess,sys,unicodedata,urllib.request
@@ -43,6 +44,15 @@ def consegne(q):
             try: o.append(json.loads(git("show",f"origin/nuovo-{q}:{f}").stdout))
             except Exception: pass
     return o
+SETT=SCORTE.get("settimana",{}); PERCHE=SETT.get("perche",3)
+def lunedi_utili(oggi,n=2):
+    """i primi n lunedi' delle settimane ancora da riempire: dalla prossima, mai prima dell'inizio della regola"""
+    l=max(oggi+dt.timedelta(7-oggi.weekday()),dt.date.fromisoformat(SETT.get("dal","2027-01-11"))); return [l+dt.timedelta(7*i) for i in range(n)]
+def perche_mancanti(oggi,mie,attesa,mp):
+    """quanti Perché…? mancano perché le prossime 2 settimane utili ne abbiano 3 ciascuna (tassativi, Riccardo 29/12): contano quelli in calendario, consegnati e in lavoro"""
+    L=lunedi_utili(oggi); manca=0
+    for l in L: manca+=max(0,PERCHE-sum(1 for u in mie if u["rubrica"]=="Perché…?" and l.isoformat()<=u["data"]<=(l+dt.timedelta(6)).isoformat()))
+    return max(0,manca-sum(1 for c in attesa if c.get("rubrica")=="perche")-sum(1 for r in mp if r["rubrica"]=="perche"))
 def scegli(G):
     U=raw("uscite.json"); PM=raw("programmazioni.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); PR=[r for r in prese() if viva(r)]; giri={}; [giri.setdefault(d["id"],{}).update(d.get("data",d)) for d in G]; ST=list(csv.DictReader(open(f"{P}/storie.csv",encoding="utf8"))); usate={str(r.get("riga")) for r in PR}; out=[]
     datate=("Il weekend","Tutti al campo","La schedina del quartiere"); giorni=[(oggi+dt.timedelta(i)).isoformat() for i in range(1,29)]
@@ -57,16 +67,20 @@ def scegli(G):
         manca=META-cop
         on=bool(p.get("asset_id") or p.get("creata"));   # «creata»: la pagina c'e', manca solo il collegamento
         vv=[(dt.date.fromisoformat(g)-oggi).days for g in giorni[:14] if g not in pieni][len(attesa)+len(mp):]   # giorni vuoti vicini, tolti quelli gia' coperti da reel in arrivo
-        if manca<=0 and not (vv and vv[0]<=9): continue   # scorta piena e nessun giorno vuoto vicino
-        manca=max(manca,1); urg=(8+(60 if vv and vv[0]<=7 else 25 if vv and vv[0]<=9 else 12 if vv else 0)) if on else 0
+        pm=perche_mancanti(oggi,mie,attesa,mp) if on else 0
+        if manca<=0 and not (vv and vv[0]<=9) and not pm: continue   # scorta piena, nessun giorno vuoto vicino e i Perché…? ci sono
+        pieno=manca<=0; manca=max(manca,1); urg=(8+(60 if vv and vv[0]<=7 else 25 if vv and vv[0]<=9 else 12 if vv else 0)) if on else 0
+        solo_perche=pieno and not (vv and vv[0]<=9)
         for k,w in PESO.items():
+            if solo_perche and k!="perche": continue   # scorta piena: si fanno solo i Perché…? che mancano
             s=[r for r in ST if r["quartiere"]==q and r["rubrica"]==k and r["n"] not in usate and not r["stato"].startswith(("laboratorio","altra pagina"))]; s.sort(key=lambda r:("pronta","manca","testo da c","testo da s").index(next(z for z in("pronta","manca","testo da c","testo da s") if r["stato"].startswith(z))))
             c=ricerca.CAMPO.get(SCHEDE.get(k,""),""); sch=giri.get(q,{}).get(c,0) if c else 0
             if k=="una-e-falsa": s=[r for r in s if r["stato"].startswith("pronta")]
             if not s and not sch: continue
             bonus=(2.5 if s and s[0]["stato"].startswith("pronta") else 1.0)*(1 if on else .4)   # prima le pagine che escono gia'; quelle da aprire intanto si riempiono piu' piano
-            out.append((round((manca+urg)*w*bonus/(n[k]+1.5),2),q,k,n[k],cop,vuoto,s[0] if s else None,sch))
+            out.append((round((manca+urg)*w*bonus/(n[k]+1.5),2)+(1000+10*pm if k=="perche" and pm else 0),q,k,n[k],cop,vuoto,s[0] if s else None,sch))
     out.sort(key=lambda x:-x[0]); print("voci registrate oggi dai turni:",voci_oggi(),"su",TETTO)
+    if any(x[0]>=1000 for x in out): print("PRIMA I PERCHÉ (3 a settimana per ogni pagina, tassativi): le righe da 1000 in su")
     for x in out[:12]:
         st=x[6]; print(f"{x[0]:6} {x[1]:16} {x[2]:18} gia' {x[3]:2} · scorta {x[4]:2}/{META} · primo giorno vuoto {x[5] or '-'} · "+(f"riga {st['n']}: {st['storia']} ({st['stato']}; {st['serve']}){' id '+st['id_vecchio'] if st['id_vecchio'] else ''}" if st else f"{x[7]} schede: dati/{x[1]}-{SCHEDE[x[2]]}.json"))
     D=datati(PG,U,PR,oggi); vic=[x for x in D if (dt.date.fromisoformat(x[0]["data"])-oggi).days<=10]; lon=[x for x in D if x not in vic]
@@ -74,6 +88,14 @@ def scegli(G):
         if L_: print(T_); [print("  ",d["data"],d["ora"],d["quartiere"],d["rubrica"],d["id"],"·",d["scheda"],"·",m) for d,m in L_[:12]]
     if not out: print(f"PAGINE CHE ESCONO: scorta piena ({META} reel ciascuna) o storie finite.")
     print("\nPAGINE DA APRIRE (solo quando qui sopra non c'e' piu' niente da fare): cd ../nuove && python3 nuove.py prossima P")
+def settimane():
+    U=raw("uscite.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); l0=oggi-dt.timedelta(oggi.weekday()); L=[l0+dt.timedelta(7*i) for i in range(1,5)]
+    print(f"{'':16}"+"".join(f"{l.strftime('dal %d/%m'):>22}" for l in L)+"     (reel in tutto, Perché…?)")
+    for q,p in PG.items():
+        if not p.get("asset_id") or q=="aurelio" and p.get("sospesa"): continue
+        r=[]
+        for l in L: S=[u for u in U if u["account"]==q and l.isoformat()<=u["data"]<=(l+dt.timedelta(6)).isoformat()]; k=sum(u["rubrica"]=="Perché…?" for u in S); r.append(f"{len(S)} e {k}"+(" ok" if len(S)>=SETT.get("almeno",10) and k>=PERCHE else "  !"))
+        print(f"{q:16}"+"".join(f"{x:>22}" for x in r))
 def datati(PG,U,PR,oggi):
     """reel del weekend e delle partite con la scheda pronta e il video che manca, prossimi 21 giorni"""
     o=[]; ids={u["id"] for u in U}; vive={r["id"] for r in PR}; C={}
@@ -118,6 +140,7 @@ if __name__=="__main__":
             if a[3:]==["eleven"]: r.setdefault("voci_eleven",[]).append(dict(quando=ora().isoformat(timespec="seconds"),crediti=int(float(a[2])))); salva(r,f"turno: voce ElevenLabs {a[1]}"); print("ElevenLabs:",a[2],"crediti del piano Pro, nessuna spesa in piu'"); sys.exit()
             r.setdefault("voci",[]).append(dict(quando=ora().isoformat(timespec="seconds"),token=int(a[2]))); salva(r,f"turno: voce {a[1]}"); n=voci_oggi(r.get("campagna")); print("voci di oggi:",n,"su",TETTO_NUOVE if r.get("campagna")=="nuove" else TETTO,"· costo di questa circa",round(int(a[2])*20/1e6*.93,3),"euro")
         else: r["stato"]="fatto" if a[0]=="fatto" else "lasciata"; r["chiusa"]=ora().isoformat(timespec="seconds"); r["motivo"]=a[2] if len(a)>2 else ""; salva(r,f"turno: {r['stato']} {a[1]}"); print(r["stato"],a[1])
+    elif a[0]=="settimane": settimane()
     elif a[0]=="spese":
         G={}; T=dt.timedelta(hours=1)
         for r in prese():

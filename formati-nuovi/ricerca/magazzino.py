@@ -8,11 +8,11 @@
 
 Storia LIBERA = confermata dalla verifica, nella zona della pagina (NOMI-E-ZONE.md), mai usata, presa o in lista altrove. Più le righe di storie.csv ancora da fare.
 Regola: una ricerca si ACCENDE quando almeno una pagina scende sotto «accendi»; si SPEGNE solo quando tutte sono arrivate a «spegni». Un reel a settimana per rubrica
-(due per Perché…?) vuol dire circa due mesi di scorta quando si spegne, uno quando si riaccende. Scritto qui ha numeri più bassi: i libri sono pochi."""
+(tre per Perché…?, regola fissa di Riccardo del 29/12) vuol dire circa due mesi di scorta quando si spegne, uno quando si riaccende. Scritto qui ha numeri più bassi: i libri sono pochi."""
 import csv,datetime as dt,glob,json,os,re,subprocess,sys
 Q=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(Q); sys.path[:0]=[Q,f"{F}/produzione"]
 import ricerca,turno
-SOGLIE={"perche":(8,16),"quizzone":(5,10),"chi-era":(5,10),"vip":(5,10),"scritto-qui":(1,3)}     # accendi sotto, spegni da
+SOGLIE={"perche":(12,24),"quizzone":(5,10),"chi-era":(5,10),"vip":(5,10),"scritto-qui":(1,3)}     # accendi sotto, spegni da
 RUBR={"perche":"perche","quizzone":"il-quizzone","chi-era":"chi-era","vip":"vip-del-quartiere","scritto-qui":"scritto-qui"}
 # le attività programmate: (id, nome, rubriche, quante pagine devono essere sotto soglia per accenderla)
 ATT=[("trig_01Ed2pi5BS3xjzEj6LBJ6KfP","Ricerca Perché…? · da vicino",["perche"],1),("trig_01WL7qpN6ww9NabxMNNKQJ3C","Ricerca Il Quizzone · da vicino",["quizzone"],1),("trig_017PBFuoRcrzQbRAbyXhhZtG","Ricerca Scritto qui · da vicino",["scritto-qui"],1),

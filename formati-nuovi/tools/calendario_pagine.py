@@ -19,6 +19,8 @@ Regole (decisione di Riccardo del 23/12, 23:51: «un unico flusso»):
 - **mai più di MASSIMO (3) reel della stessa rubrica nella stessa settimana**, da lunedì a domenica, doppie uscite comprese
   (Riccardo, 27/12, 10:07). È una regola che non si forza: se restano solo reel di una rubrica già a 3, il reel aspetta una
   settimana libera e il giorno resta vuoto finché non c'è un reel di un'altra rubrica;
+- **tre Perché…? a settimana per ogni pagina, tassativi** (Riccardo, 29/12, 19:01): si sistemano per primi, nella prima settimana che ne ha meno di 3
+  (da 4 giorni in poi: quelli più vicini sono già su Meta), prima in un giorno vuoto, poi come seconda uscita, mai in due giorni di fila se si può;
 - entrano solo le consegne con esito «si» e il video; ordine: quello della consegna (`quando`);
 - un reel già programmato a mano (per esempio la prima uscita del 24/12, in `programmazioni.json`) entra con la sua data;
 - il video non si scarica: la riga del pacco punta allo stesso file della consegna (stesso oggetto git), quindi il
@@ -99,6 +101,21 @@ for q in Q:
         l_ = lunedi(d); dentro = lambda s_: l_ <= dt.date.fromisoformat(s_) < l_ + dt.timedelta(7)
         return sum(1 for r in U if r["account"] == q and r["rubrica"] == R and dentro(r["data"])) + sum(1 for d2, c2 in righe if NOME(c2) == R and dentro(d2)) + sum(1 for d2, _, r2 in doppie if r2 == R and dentro(d2)) < MASSIMO
     def lontano(d, R): return all(G.get((d + dt.timedelta(k)).isoformat()) != R and (k == 0 or not any(x == (d + dt.timedelta(k)).isoformat() and r == R for x, _, r in doppie)) for k in (-1, 0, 1))
+    def metti_perche():   # i Perché…? prima di tutto il resto
+        for s_ in range(9):
+            lun = lunedi(primo) + dt.timedelta(7 * s_)
+            while posto(lun, "Perché…?"):
+                c = next((c for c in pronti if c["rubrica"] == "perche"), None)
+                if c is None: return
+                sett = [d for d in (lun + dt.timedelta(k) for k in (1, 3, 5, 6, 0, 2, 4)) if d >= max(primo, oggi + dt.timedelta(4))]
+                vuoto = lambda d: d.isoformat() not in G
+                seconda = lambda d: bool(adulta and SECONDA.get(q)) and not vuoto(d) and len(ORE.get(d.isoformat(), ())) < 2 and SECONDA[q] not in ORE.get(d.isoformat(), ())
+                scelta = next(((d, f is seconda) for f, stretto in ((vuoto, 1), (seconda, 1), (vuoto, 0), (seconda, 0)) for d in sett if f(d) and (not stretto or lontano(d, "Perché…?")) and G.get(d.isoformat()) != "Perché…?"), None)
+                if not scelta: break
+                d, due = scelta; pronti.remove(c)
+                if due: doppie.append((d.isoformat(), c, "Perché…?")); ORE.setdefault(d.isoformat(), set()).add(SECONDA[q])
+                else: righe.append((d.isoformat(), c)); G[d.isoformat()] = "Perché…?"; ORE.setdefault(d.isoformat(), set()).add(ORA(d.isoformat()))
+    metti_perche()
     while pronti:
         giorno = primo
         while giorno.isoformat() in G: giorno += dt.timedelta(1)
