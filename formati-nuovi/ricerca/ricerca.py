@@ -46,8 +46,19 @@ def gia(q):
         k=re.findall(r"\[(.*?)\]$",t); k=k[0] if k else t
         if k not in visti: visti.add(k); o.append((r,t))
     return sorted(o)
+VUOTE=set("viale piazza largo quartiere perche nella nelle della dello delle degli dalla dalle roma sotto sopra sono quale quali dove quando come cosa casa case strada strade nome anni anno ancora oggi tutti tutte solo dentro dietro davanti vicino hanno aveva erano stata stato state questa questo quel quella chiesa parco villa palazzo metro".split())
+parole=lambda s:{w for w in re.findall(r"[a-z]{4,}",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode())}-VUOTE
+ZONE_P=set().union(*(parole(z) for p in TUTTE for z in p["zone"]+p.get("luoghi",[])+p.get("alias",[])+[p["nome"]]))
+def usata(rub,x,G):
+    """il racconto gia' uscito, preso o in lista che somiglia a questa scheda, oppure «». G = titoli di gia(). I nomi dei quartieri non contano: «Tor Bella Monaca» non e' un doppione"""
+    if rub in("chi-era","vip","vip-del-quartiere"): k=parole((x.get("via") or "")+" "+re.sub(r"\(.*?\)","",x.get("persona") or "")); serve=max(1,min(2,len(k)))
+    else: k=parole((x.get("titolo") or "")+" "+(x.get("libro") or ""))-ZONE_P; serve=1 if len(k)<2 else max(2,round(.4*len(k)))
+    return next((t for t in G if k and len(k&parole(t))>=serve),"")
 def prossimo(G,rub):
-    c=CAMPO[rub]; D={d["id"]:d.get("data",d) for d in G}; O=PAG["ordine_primo_giro"][rub]
+    c=CAMPO[rub]; D={d["id"]:d.get("data",d) for d in G}; O=PAG["ordine_primo_giro"][rub]; f=f"{Q}/magazzino.json"
+    if os.path.exists(f):   # comanda il magazzino (magazzino.py): prima la pagina con meno storie libere; None = tutte piene, si chiude il giro
+        import magazzino; v=[(k,n,q) for k,(n,q) in enumerate(magazzino.scoperte(rub)) if D.get(q,{}).get(c+"_stato")!="esaurito" and str(D.get(q,{}).get(c+"_data",""))!=magazzino.oggi()]
+        return (min(v)[2],f"storie libere: {min(v)[1]}") if v else (None,"magazzino pieno: niente da cercare, chiudere il giro")
     for q in O:
         if D.get(q,{}).get(c+"_stato") not in("fatto","esaurito"): return q,"primo giro"
     v=[(D[q].get(c,0),D[q].get(c+"_data",""),q) for q in O if D.get(q,{}).get(c+"_stato")!="esaurito"]

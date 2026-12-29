@@ -4,6 +4,11 @@ Richiesta di Riccardo (27/12, 9:42): «deve esserci sempre nuovi contenuti dispo
 
 Un giro = **un quartiere e una rubrica** (per le pagine nuove, fino al 29/12: `../nuove/PIANO.md`, sezione 2). Non si fanno video. Le schede vanno nella pagina «Soggetti da vicino» (slug `105b9162-a76b-48a6-804d-ef11be241232`), file `dati/<account>-<rubrica>.json`, dove le prende il turno di produzione.
 
+## Quando si cerca: comanda il magazzino (Riccardo, 29/12/2026, 18:52)
+«Preoccupati tu di attivare e disattivare la ricerca delle storie a seconda del numero di storie che hai in magazzino per ogni quartiere.» Ogni sera l'attività «Magazzino storie · interruttore» conta le storie **libere** di ogni pagina (confermate, in zona, mai usate) e accende o spegne le ricerche: `magazzino.py`, con le soglie in cima al file; l'ultimo conteggio è in `magazzino.json`.
+- `ricerca.py prossimo` dà la pagina che esce con meno storie libere. **Se risponde «None», il magazzino è pieno: il giro si chiude subito**, senza ricerche e senza messaggi.
+- Contano solo le schede confermate: una scheda «da rivedere» non riempie il magazzino. Prima di cercarne di nuove, in un ripasso si provano a confermare quelle «da rivedere» già in pagina (di solito basta una seconda fonte).
+
 ## Regole dei fatti (valgono sempre)
 - Mai inventare nomi, date, numeri, legami. Ogni scheda ha **almeno due fonti aperte davvero** (indirizzo vero): una per il legame con il posto, una per il fatto che sorprende. Se una pagina non si apre (robots, blocco, abbonamento) non si aggira: si cerca un'altra fonte.
 - **Ogni anno si controlla due volte.** Leggenda e fatto si distinguono («si racconta che…»). Su un tema conteso si scrivono le due versioni.
