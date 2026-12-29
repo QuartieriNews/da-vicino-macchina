@@ -1,0 +1,29 @@
+A Torpignattara è arrivato uno squalo in bicicletta!
+È un palombo: uno squalo vero, lungo circa un metro.
+In sella c'è un ladro con il ciuffo biondo.
+L'ha rubato ai Mercati Generali, insieme a due merluzzi.
+Pedala forte, e in un quarto d'ora è alla Maranella.
+Ma lo squalo è andato a male: puzza di ammoniaca!
+E adesso, come fa a venderlo?
+Ma prima di scoprirlo, segui la nostra pagina!
+Un po' di sangue, e il colore torna bello. Due limoni, e la puzza sparisce!
+Un ragazzo gli presta un tavolino: in mezz'ora è tutto venduto.
+Sembra cronaca. Invece è un racconto: «Il palombo», di Pier Paolo Pasolini.
+Esce su un giornale nel 1950. Pasolini è a Roma da pochi mesi, senza lavoro e senza soldi.
+E la Maranella c'è ancora: oggi è piazza della Marranella.
+E tu, alla Marranella, che cosa ci andavi a comprare?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Uno squalo in bicicletta? A Torpignattara?» (la bici con lo squalo legato dietro si vede dal primo fotogramma e salta sopra i passanti)
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- D. Mulcahy, «The Representation of Place and Space in Pier Paolo Pasolini's Roman Prose 1950-1959», tesi, Università di Bristol, 2017, pp. 123-124 (https://core.ac.uk/download/376905798.pdf): Mercati Generali, palombo e merluzzi legati alla sella, bicicletta, un quarto d'ora fino alla Maranella, mezz'ora e il palombo e' tutto venduto, il ragazzo del tavolino, poi Trastevere; nota 254 su piazza della Marranella
+- E. Di Marco, «Luoghi e situazioni di quelle Storie della città di Dio», LaRecherche.it, 2008 (https://larecherche.it/testo.asp?Id=12&Tabella=Saggio): il pesce e' RUBATO («due merluzzi e, appunto, un palombo»), alla Maranella lo trova marcio, il colore con il sangue, l'odore di ammoniaca tolto con due limoni, il «bel ciuffo biondo»; Pasolini a Roma con la madre da gennaio 1950, «sono senza lavoro, non ho soldi»
+- Mangialibri, «Storie della città di Dio» (https://www.mangialibri.com/storie-della-citta-di-dio): «ruba due merluzzi e un palombo mezzo guasto ai Mercati Generali», «un banchetto preso in prestito alla Maranella»
+- G. Nisini, Centro Studi Pasolini di Casarsa (https://www.centrostudipierpaolopasolinicasarsa.it/approfondimenti/riflessioni-sulla-forma-breve-nella-narrativa-di-ppp-di-giorgio-nisini/): «La Libertà d'Italia», 20 settembre 1950; testo nato nel lavoro per Ragazzi di vita
+- Il palombo e' uno squalo, di solito pescato di circa 100 cm: My-personaltrainer (https://www.my-personaltrainer.it/alimentazione/palombo.html) e ISPRA (classe, ordine, famiglia)
+FATTO IN PIU' cercato oggi (non era nella scheda): il pesce rubato e guasto, il sangue e i due limoni
+NON DETTO: il nome del protagonista (Romolè o Romolé: le fonti non concordano sull'accento); perche' lo squalo puzza di ammoniaca (non trovato nelle fonti aperte); nessuna frase del racconto e' copiata
+ZONA: Torpignattara (ricerca.py dove), pagina Pigneto Torpignattara
+VOCE: Vindemiatrix (Gemini), una lettura (la seconda: nella prima «spesa» suonava «spisa»). Confine tra le righe 10 e 11 corretto a mano nel json: Whisper aveva saltato «Il palombo di Pier Paolo Pasolini».
+Montaggio: cut.py calma ; musica vip-swing-giocoso-01 ; crea_carta con C.nelLibro ; eventi.mjs + effetti.fx
+RIUSO nella scena: squalo (vivo, morto, con le macchie), merluzzo, bici con ciclista e carico, ciuffo, limone intero e mezzo, mosche, puzza, orologio dei minuti, bancarella con frutta, cassa di pesce, giornale, targa

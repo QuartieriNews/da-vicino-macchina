@@ -1,0 +1,40 @@
+{
+ "nome": "pt-palombo",
+ "rubrica": "scritto-qui",
+ "durata": 62.1,
+ "quando": "2026-12-29T16:40",
+ "movimento": 10.83,
+ "cambi": 61,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.3,
+ "inizio_movimento": 16.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.03,
+ "prima_frase": "A Torpignattara è arrivato uno squalo in bicicletta!",
+ "ultima_frase": "E tu, alla Marranella, che cosa ci andavi a comprare?",
+ "parole_al_minuto": 144,
+ "pausa_media_s": 0.65,
+ "segui": [
+  12.3,
+  0.2
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  25.5,
+  0.41
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Lo squalo legato alla bici si vede dal primo fotogramma e salta sopra i passanti; pesce rubato, marcio e rimesso a nuovo con sangue e limoni, una sorpresa ogni 5 secondi; il colpo di scena e' che e' un racconto di Pasolini. Punti meno forti: le case si somigliano da una scena all'altra; ritmo alto (movimento 10,8), abbassato due volte."
+}
