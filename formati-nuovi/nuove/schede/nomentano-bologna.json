@@ -943,5 +943,48 @@
   "punteggio": 9.0,
   "id": "nomentano-bologna--scritto-qui--mondo-di-carta-di-luigi-pirandello-via-nomentana-1",
   "account": "nomentano-bologna"
+ },
+ {
+  "titolo": "Perché a San Lorenzo c'è una strada che di notte chiude?",
+  "domanda": "Perché a San Lorenzo c'è una strada che ogni notte, alle undici, chiude?",
+  "gancio": "A San Lorenzo c'è una strada che di notte va a dormire. Alle undici chiude, alle sei riapre.",
+  "risposta": "Perché è la sopraelevata della Tangenziale Est, che passa a poca distanza dalle case: dalle 23 alle 6 le auto private non ci possono salire, così chi abita lì accanto dorme.",
+  "dettaglio": "È la stessa sopraelevata di Fantozzi: la scena dell'autobus preso al volo dal terrazzino fu girata quando la strada non era ancora aperta al traffico. Il film è del 1975, la strada aprì nel maggio 1975.",
+  "sotto": "Sotto la sopraelevata ci sono i binari: scavalca lo scalo merci di San Lorenzo e i treni che vanno verso Termini. Si può disegnare di giorno con le macchine in fila e di notte vuota, con le finestre accanto che si spengono.",
+  "storia": "La Tangenziale Est taglia Roma passando in mezzo alle case. A largo Passamonti, a San Lorenzo, la strada sale su un ponte lungo, scavalca i binari e scende a viale Castrense. Quel tratto apre nel maggio 1975. Qualche tempo prima, quando non ci passa ancora nessuno, ci girano la scena di Fantozzi che dal terrazzino salta sull'autobus. Poi arrivano le macchine vere, e le proteste di chi abita accanto. Negli anni Novanta il Comune comincia a vietarne alcuni tratti di notte. Oggi il divieto vale tutte le notti, dalle 23 alle 6, ed è confermato fino al 30 giugno 2027. Passano solo autobus, taxi, ncc, ambulanze e pochi altri, e ci sono le telecamere.",
+  "legame": "San Lorenzo: il tratto chiuso comincia a largo Settimio Passamonti, all'altezza di viale dello Scalo San Lorenzo, controllato sulla mappa.",
+  "luogo": "Largo Settimio Passamonti e viale dello Scalo San Lorenzo",
+  "S": 9,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "7Colli, Tangenziale Est chiusa ogni notte fino a giugno 2027 (20/8/2026)",
+    "url": "https://www.7colli.it/roma-tangenziale-est-chiusa-ogni-notte-fino-a-giugno-2027-stop-alle-auto-dalle-23-alle-6-tutte-le-informazioni-225915/",
+    "conferma": "legame e fatto: largo Passamonti - viale Castrense, 23-6, rumore, case a ridosso, 30 giugno 2027"
+   },
+   {
+    "titolo": "Roma Servizi per la Mobilità, divieto di transito notturno su due tratti della Tangenziale Est",
+    "url": "https://romamobilita.it/infomobilita/inquinamento-acustico-divieto-di-transito-notturno-su-due-tratti-della-tangenziale-est/",
+    "conferma": "fatto: motivo (inquinamento acustico), orario, chi può passare, telecamere"
+   },
+   {
+    "titolo": "Archivio Riccardi, Tangenziale Est di Roma",
+    "url": "https://www.archivioriccardi.it/tangenziale-est-di-roma/",
+    "conferma": "data: 1975, prova di chiusura notturna del 1994, San Lorenzo, a pochissima distanza dalle abitazioni"
+   },
+   {
+    "titolo": "Wikipedia, Tangenziale Est di Roma",
+    "url": "https://it.wikipedia.org/wiki/Tangenziale_Est_di_Roma",
+    "conferma": "data e dettaglio: apertura maggio 1975, scena di Fantozzi girata prima, binari dello scalo San Lorenzo"
+   }
+  ],
+  "immagini": "Nessuna foto necessaria: si disegna. Niente fotogrammi del film.",
+  "dubbi": "Il terrazzino di Fantozzi è in viale Castrense, all'altro capo della sopraelevata, fuori zona: dire «la stessa sopraelevata», mai «a San Lorenzo». Non dire da che anno il divieto è fisso: le fonti parlano solo di prove negli anni Novanta e poi di rinnovi. C'è un secondo tratto chiuso, sulla Salaria. Non dire che la chiusura è per sempre: viene rinnovata.",
+  "rubrica": "perche",
+  "verifica": "confermato dopo la correzione: nella storia tolto l'anno 1994 per la prima chiusura notturna. La pagina dell'Archivio Riccardi che lo riporta non è uscita da due ricerche e quindi non è stata riaperta; Wikipedia (Tangenziale Est di Roma) dice solo che negli anni Novanta, dopo le proteste, il Comune impone divieti notturni in alcuni tratti. Tolto anche «poco prima» per la scena di Fantozzi: Wikipedia dice «qualche tempo prima». Riscontrati: 7Colli (tratto sopraelevato largo Passamonti - viale Castrense, ogni notte 23-6 fino al 30 giugno 2027, per il rumore; passano mezzi pubblici, taxi, ncc, soccorso, ambulanze, mezzi per disabili e altri); Wikipedia (apertura maggio 1975, scena di Fantozzi girata prima con la strada ancora in lavorazione, sopraelevata sopra lo scalo merci di San Lorenzo e i binari per Termini, telecamere fisse a largo Passamonti). Il film esce il 27 marzo 1975 (Wikipedia, Fantozzi): prima dell'apertura della strada.",
+  "punteggio": 8.75,
+  "id": "nomentano-bologna--perche--perche-a-san-lorenzo-c-e-una-strada-che-di-notte-c",
+  "account": "nomentano-bologna"
  }
 ]
