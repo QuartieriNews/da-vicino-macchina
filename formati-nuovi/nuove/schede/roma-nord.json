@@ -742,5 +742,43 @@
   "punteggio": 8.0,
   "id": "roma-nord--scritto-qui--quella-notte-a-saxa-rubra-di-maurizio-mannoni",
   "account": "roma-nord"
+ },
+ {
+  "titolo": "Perché la Farnesina doveva stare accanto al Colosseo?",
+  "domanda": "Perché la Farnesina, il palazzo del Ministero degli Esteri, doveva stare accanto al Colosseo?",
+  "gancio": "Questo palazzo gigantesco, a Roma Nord, doveva stare accanto al Colosseo. E non doveva essere un ministero.",
+  "risposta": "Perché era nato come sede del partito fascista, su via dell'Impero, vicino al Colosseo. Arrivano le critiche e nel 1937 il posto diventa un altro: il Foro Italico. Nel 1940, a cantiere aperto, cambia anche il padrone di casa: ci andrà il Ministero degli Esteri.",
+  "dettaglio": "Dentro ci sono sei chilometri e mezzo di corridoi. Dal palazzo al Colosseo, in linea d'aria, sono quasi sei chilometri: se li metti in fila, i corridoi ci arrivano.",
+  "sotto": "Il palazzo che si stacca da via dell'Impero, accanto al Colosseo, e vola lungo il Tevere fino al Foro Italico. Poi il palazzo aperto come una casa di bambole: nove piani, 1.300 stanze, e i corridoi che si srotolano come un filo fino al Colosseo.",
+  "storia": "Alla fine del 1933 parte il concorso per il Palazzo del Littorio, la sede del partito fascista. Il posto scelto è via dell'Impero, oggi via dei Fori Imperiali, a ridosso del Colosseo. Arrivano più di cento progetti, ma le riviste di architettura criticano proprio il posto. Nel 1937 si cambia: il palazzo si farà in fondo al Foro Mussolini, oggi Foro Italico, tra Monte Mario e il Tevere. Nel 1940, a cantiere avviato, cambia anche l'uso: sarà il Ministero degli Esteri. Nel 1943 la guerra ferma i lavori, con i muri e il travertino già finiti. Il ministero si insedia nel 1959. Il palazzo è lungo 169 metri e alto 51, ed è uno dei più grandi d'Italia insieme alla Reggia di Caserta. Il nome viene dai terreni della famiglia Farnese.",
+  "legame": "Foro Italico, piazzale della Farnesina (quartiere Foro Italico, della pagina Roma Nord).",
+  "luogo": "Piazzale della Farnesina",
+  "S": 9,
+  "L": 8.5,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Ministero degli Affari Esteri, Il Palazzo della Farnesina",
+    "url": "https://www.esteri.it/it/ministero/farnesina/",
+    "conferma": "legame, fatto e date: Palazzo del Littorio su via dell'Impero, critiche per il posto vicino al Colosseo, Foro Mussolini nel 1937, ministero dal 1940, stop nel 1943, insediamento nel 1959, 169 x 51 x 132 metri, 6,5 km di corridoi"
+   },
+   {
+    "titolo": "Turismo Roma, Palazzo della Farnesina",
+    "url": "https://turismoroma.it/it/luoghi/palazzo-della-farnesina-ministero-degli-affari-esteri-e-della-cooperazione-internazionale",
+    "conferma": "fatto: previsto su via dell'Impero, 1.300 vani su nove piani, confronto con la Reggia di Caserta, nome dai Farnese"
+   },
+   {
+    "titolo": "Wikipedia, Palazzo della Farnesina",
+    "url": "https://it.wikipedia.org/wiki/Palazzo_della_Farnesina",
+    "conferma": "fatto: critiche all'idea di un edificio moderno a ridosso del Colosseo; 1.300 stanze; coordinate"
+   }
+  ],
+  "immagini": "Palazzo e Sfera grande di Pomodoro: opera recente, disegnare solo il palazzo. Coordinate 41.9368, 12.4584.",
+  "dubbi": "I 5,9 km dalla Farnesina al Colosseo in linea d'aria sono un calcolo nostro sulle coordinate: dire «quasi sei chilometri». Le fonti non dicono che si cambiò posto solo per le critiche: raccontare prima le critiche e poi il cambio, senza «per questo». Tono neutro sul fascismo: è storia di un palazzo. Oggi è un ministero in funzione: niente politica.",
+  "rubrica": "perche",
+  "verifica": "confermato",
+  "punteggio": 8.82,
+  "id": "roma-nord--perche--perche-la-farnesina-doveva-stare-accanto-al-coloss",
+  "account": "roma-nord"
  }
 ]
