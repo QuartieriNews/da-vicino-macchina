@@ -864,5 +864,38 @@
   "punteggio": 8.2,
   "id": "roma-nord--scritto-qui--gli-eroi-imperfetti-di-stefano-sgambati",
   "account": "roma-nord"
+ },
+ {
+  "titolo": "Perché a Prima Porta la pioggia ha bisogno delle pompe per andare via?",
+  "domanda": "Perché a Prima Porta la pioggia ha bisogno delle pompe per andare via?",
+  "gancio": "A Prima Porta hanno alzato gli argini contro l'acqua. E da allora, per mandare via la pioggia, ci vogliono le pompe.",
+  "risposta": "Perché gli argini della Marrana, costruiti dopo l'alluvione del 1965, hanno interrotto i piccoli corsi d'acqua della zona. Così la pioggia che scende dalle colline si raccoglie nei fossi e va a tre impianti di pompe, che la scaricano nella Marrana.",
+  "dettaglio": "Tutti guardano il Tevere. Ma secondo uno studio del 2014 di solito il guaio non sono i fossi che escono: è la fogna, troppo piccola, che porta alle stesse pompe l'acqua sporca e la pioggia.",
+  "sotto": "Le colline intorno, la pioggia che scende e i ruscelli che si fermano contro l'argine; sotto le strade i tubi della fogna che si riempiono; tre pompe che prendono tutta quell'acqua e la buttano nella Marrana, che va verso il Tevere.",
+  "storia": "La Marrana di Prima Porta nasce a circa un chilometro dal Tevere, dove si uniscono due fossi, la Torraccia e Pietra Pertusa. Nel 1965 piove tantissimo, i fossi escono e il quartiere va sott'acqua. Ci abitavano circa 6.000 persone. Dopo si costruiscono gli argini. Funzionano quasi sempre, ma tagliano la strada ai corsi d'acqua più piccoli. Allora la pioggia delle colline viene raccolta e portata a tre impianti di pompe, le idrovore: in via Frassineto, in via Ferloni e in via di Villa Livia. Poi arriva la fogna, e finisce alle stesse pompe. Il quartiere cresce, fino a circa 15.000 abitanti, e la fogna resta piccola. Il 31 gennaio 2014 Prima Porta va di nuovo sott'acqua. Nel 2021 la Regione ripulisce due chilometri di Marrana e toglie circa 27.000 metri cubi di materiale.",
+  "legame": "Prima Porta (quartiere Prima Porta, della pagina Roma Nord).",
+  "luogo": "Marrana di Prima Porta, via Frassineto",
+  "S": 8,
+  "L": 9.5,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Regione Lazio, Prima Porta: ripristinata la funzionalità idraulica della Marrana",
+    "url": "https://www.regione.lazio.it/notizie/giunta/prima-porta-ripristinata-funzionalita-idraulica-pulizia-marrana",
+    "conferma": "legame e fatto: i fossi che formano la Marrana, le tre idrovore con le vie, i lavori del 2021, l'alluvione del 31 gennaio 2014"
+   },
+   {
+    "titolo": "Benelli e Camerata, UrbanisTica Tre, Quaderni 5 (Università Roma Tre, 2014)",
+    "url": "https://urbanisticatre.uniroma3.it/wp-content/uploads/2015/01/U3_quaderni_05_benelli_camerata.pdf",
+    "conferma": "fatto (p. 86): alluvione del 1965, gli argini che interrompono i piccoli corsi d'acqua, la pioggia delle colline portata a tre idrovore, la fogna unica che arriva alle stesse pompe, abitanti"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Nel 1965 ci furono vittime: un accenno rispettoso, niente scene drammatiche né battute. Lo studio è del 2014 e i lavori sono andati avanti: dire «secondo uno studio del 2014». Non dire che il quartiere è più basso della Marrana né che è chiuso dentro gli argini: la fonte non lo dice. Nel 2021 la Regione annunciava pompe nuove in via Ferloni e via Frassineto: non sappiamo se sono pronte. Non dare colpe a nessuno e non fare previsioni.",
+  "rubrica": "perche",
+  "verifica": "confermato dopo la correzione: al primo controllo il legame fra argini e pompe non risultava; riletto lo studio di Roma Tre (p. 86), il motivo c'è ed è un altro: gli argini hanno interrotto i piccoli corsi d'acqua, e la pioggia delle colline va a tre idrovore che scaricano nella Marrana, con la fogna. Riscritti gancio, risposta, dettaglio, sotto e storia su questo. Corretto il punto dove si uniscono i fossi (Torraccia e Pietra Pertusa). Confermati 1965, le tre vie delle pompe, gli abitanti, il 31 gennaio 2014, i lavori del 2021.",
+  "punteggio": 8.28,
+  "id": "roma-nord--perche--perche-a-prima-porta-la-pioggia-ha-bisogno-delle-p",
+  "account": "roma-nord"
  }
 ]
