@@ -1,0 +1,40 @@
+{
+ "nome": "pt-caballini",
+ "rubrica": "chi-era",
+ "durata": 64.1,
+ "quando": "2026-12-29T10:43",
+ "movimento": 6.26,
+ "cambi": 35,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 9.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.6,
+ "prima_frase": "Vicino al Pigneto, un morto in un lenzuolo che non brucia.",
+ "ultima_frase": "Sotto casa tua, un pino c'è ancora?",
+ "parole_al_minuto": 143,
+ "pausa_media_s": 0.65,
+ "segui": [
+  30.7,
+  0.48
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  30.4,
+  0.47
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il teschio che esce dal lenzuolo in mezzo al fuoco ferma subito; il diario vero di Valesio, la domanda con la lente durante l'invito e il papa vero danno sostanza. Meno forte: l'apertura del coperchio, un secondo di marmo vuoto."
+}

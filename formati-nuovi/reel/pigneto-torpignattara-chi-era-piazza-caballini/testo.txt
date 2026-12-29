@@ -1,0 +1,32 @@
+Vicino al Pigneto, un morto in un lenzuolo che non brucia.
+È il giugno del 1702. Nella vigna dei Caballini scavano la pozzolana.
+E sotto terra spunta un sarcofago di marmo.
+Dentro c'è uno scheletro, con la testa annerita dal fuoco.
+E il lenzuolo? Lungo due metri, e lucido come la seta.
+Domenico Caballini se lo porta a casa, e un cronista va a vederlo.
+Ma di che cosa era fatto?
+Ma prima, segui la nostra pagina!
+Di amianto! Sì, proprio quello: una pietra che si fila come la lana.
+Gli antichi ci avvolgevano i nobili: sul rogo il corpo bruciava, il lenzuolo no.
+Il sarcofago lo vuole il papa, ed è ancora in Vaticano.
+Il lenzuolo, invece, è sparito.
+E i Caballini, chi erano? Guarda che cosa hanno piantato.
+Una fila di pini. E da quei pini viene il nome Pigneto.
+Sotto casa tua, un pino c'è ancora?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Un morto dentro un lenzuolo che non prende fuoco?» (le fiamme salgono, il lenzuolo si apre e spunta il teschio)
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- Marco Erpetti, «Gli scavi del 1861 lungo la via Prenestina», L'Erma di Bretschneider 2021, nota 22 (https://en.lerma.it/download/2745/e62930d0df99/pages-from-9788891322029.pdf): riporta il diario di Francesco Valesio, venerdi' 30 giugno 1702: vigna Caballini ad Acqua Bullicante, si cavava la pozzolana, «pilo di marmo» lungo 12 palmi e largo 4, coperchio liscio, due mezze figure ai lati, lenzuolo di amianto incombustibile lungo 9 palmi e largo 7, scheletro con la testa annerita dal fuoco, tessuto «lustro come fosse di seta», «hoggi sono stato a vederlo in casa del detto Caballini»; il lenzuolo e' andato disperso
+- Marco Erpetti, Bollettino dei Musei Vaticani XXXII, 2014, nota 1 (https://www.academia.edu/20297096/Mosaico_con_gorgoneion_dagli_scavi_di_Ignazio_Vescovali_a_Tor_Sapienza_nel_1818): vigna di Domenico Caballini, giugno 1702 (1703 per Nibby); sarcofago in Vaticano per volere di Clemente XI, oggi all'ingresso della Galleria Lapidaria, inv. 9261; il lenzuolo risulta disperso
+- Ecomuseo Casilino (https://www.ecomuseocasilino.it/site/loc/pigneto/page/3/) e gianophaps.it/pigneto: il nome Pigneto dalla fila di pini della famiglia Caballini, lungo il muro di villa Serventi
+- JSTOR Daily (https://daily.jstor.org/when-asbestos-was-a-gift-fit-for-a-king/): nobili cremati in lenzuoli di amianto, per non mescolare le ceneri
+FATTO IN PIU' cercato oggi: il diario di Valesio (misure, seta, visita in casa Caballini) e il lenzuolo perduto; la scheda aveva solo il ritrovamento
+CONTI: 9 palmi romani da 22,3 cm = 2 metri circa
+NON DETTO: chi era il morto (non si sa); che la piazza sia dedicata proprio a questa famiglia (delibera non trovata)
+ZONA: Acqua Bullicante e Pigneto (ricerca.py dove), pagina Pigneto Torpignattara
+IMMAGINI (magazzino, cartella immagini): chi-era-pigneto-torpignattara-clemente-xi.jpg e -galleria-lapidaria.jpg (nuove), Porta Maggiore di Dupérac, Biblioteca Vaticana di Anderson; i ritagli si rifanno con ritaglio.py
+SUONI dal magazzino, convertiti in kit/sfx/<nome>-01.wav: fuocoa = chi-era-incendio-mix-01 (primi 4,7 s con dissolvenza), luccichio, boato, sassi, sbam = esperimento-*-01, belato = formati-nuovi-belato-01, penna = chi-era-penna-d-oca-01
+VOCE: Umbriel (Gemini), una lettura
+Montaggio: cut.py calma ; musica chi-era-rinascimento-seicento-03 ; crea_carta ; eventi.mjs
+Pezzi riusabili: lingue di fuoco di carta, involto con il teschio, scheletro disteso, lenzuolo con pieghe e lampo, sarcofago strigilato con ruote, vite con grappoli, lente sulla trama, pietra con le fibre e fuso, pecora, cornice ovale con ritratto
