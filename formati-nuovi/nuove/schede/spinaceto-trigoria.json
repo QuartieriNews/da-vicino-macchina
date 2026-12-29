@@ -809,5 +809,49 @@
   "punteggio": 8.7,
   "id": "spinaceto-trigoria--perche--perche-a-vitinia-hanno-dedicato-una-targa-a-un-ven",
   "account": "spinaceto-trigoria"
+ },
+ {
+  "titolo": "Come si chiamava Vitinia prima di chiamarsi Vitinia?",
+  "domanda": "Come si chiamava Vitinia prima di chiamarsi Vitinia?",
+  "a": "Risaro",
+  "b": "Borgo Trilussa",
+  "c": "Nuova Rimini",
+  "giusta": "a",
+  "gancio": "Anni Sessanta: c'è chi racconta che, se dicevi «a Vitinia», il tassista non capiva. Dovevi usare il vecchio nome. Quale?",
+  "spiegazione": "Risaro! È il vecchio nome della zona, rimasto a una via e a una valle. Il quartiere è nato nel dopoguerra proprio con quel nome.",
+  "raddoppio": "Via Sarsina, largo Castel Bolognese, via Montescudo: da quale zona d'Italia vengono i nomi di queste strade di Vitinia?",
+  "raddoppio_risposta": "Dalla Romagna",
+  "epoca": "dopoguerra",
+  "tema": "nomi",
+  "storia": "Prima di Vitinia c'era il Risaro, una zona di campagna vicino al fosso di Malafede, che finisce nel Tevere. Nel dopoguerra, sui terreni di grandi proprietari, arrivano le prime case, e nel 1949 ci sono già i primi negozi. Il quartiere nasce come Risaro e poi diventa Vitinia, ma il vecchio nome resiste: un'abitante arrivata nel 1964 racconta che i tassisti non conoscevano Vitinia e bisognava chiedere di andare al Risaro. Oggi il nome resta a via del Risaro. Molte altre strade portano nomi di paesi della Romagna.",
+  "legame": "Vitinia, vicino a Spinaceto: è il vecchio nome del quartiere.",
+  "luogo": "Vitinia, via del Risaro",
+  "S": 8,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Vitinia",
+    "url": "https://it.wikipedia.org/wiki/Vitinia",
+    "conferma": "legame e fatto: nome Risaro, dopoguerra, via del Risaro, strade con i nomi della Romagna"
+   },
+   {
+    "titolo": "Vitinia e la memoria, post di A.M. Villari del 24/9/2015",
+    "url": "https://vitinia.wordpress.com/",
+    "conferma": "fatto: i tassisti capivano solo «al Risaro», vecchio nome dei luoghi"
+   },
+   {
+    "titolo": "Vitinia e la memoria, scheda del libro «Ritorno al Risaro» (2014)",
+    "url": "https://vitinia.wordpress.com/lofficina-del-racconto/ritorno-al-risaro-la-scheda-del-libro/",
+    "conferma": "legame e data: quartiere nato dal 1948, famiglie dalle altre regioni"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Anno di nascita: 1946 per Wikipedia, 1948 per il libro. Dire «nel dopoguerra». L'origine dei nomi Risaro e Vitinia non è nelle fonti lette: non dire che viene dal riso. Le risposte B e C sono inventate da noi.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: riaperto il sito Vitinia e la memoria e riletto il testo di Wikipedia. Tutti e due danno Risaro come vecchio nome: la risposta giusta è sicura, le altre due non compaiono in nessuna fonte (esiste un sentiero Trilussa, ma non è un nome del quartiere). L'aneddoto dei tassisti è il ricordo di una sola abitante e riguarda il 1964: tolto «per anni». Le tre strade del raddoppio sono davvero a Vitinia, ma la domanda va limitata a quelle: Wikipedia cita anche via Massa Fiscaglia, che è un paese del Ferrarese. Tolte le famiglie da tutte le regioni, l'edilizia e i terreni a poco prezzo: la scheda del libro che lo direbbe non è stata riaperta.",
+  "punteggio": 8.95,
+  "id": "spinaceto-trigoria--quizzone--come-si-chiamava-vitinia-prima-di-chiamarsi-vitini",
+  "account": "spinaceto-trigoria"
  }
 ]
