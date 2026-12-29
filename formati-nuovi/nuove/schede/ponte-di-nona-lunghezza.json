@@ -207,5 +207,162 @@
   "id": "torre-angela--chi-era--via-del-fosso-dell-osa",
   "account_prima": "torre-angela",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che forma avevano i 2.368 pezzi di terracotta di Ponte di Nona?",
+  "domanda": "A Ponte di Nona hanno trovato 2.368 pezzi di terracotta con la stessa forma. Quale?",
+  "a": "Un piede",
+  "b": "Un pesce",
+  "c": "Una barca",
+  "giusta": "a",
+  "gancio": "Sotto Ponte di Nona c'erano migliaia di pezzi di terracotta. E 2.368 avevano la stessa forma.",
+  "spiegazione": "Un piede! Erano regali a una divinità, di più di duemila anni fa: forse per guarire, forse per un viaggio. Gli studiosi ne discutono ancora.",
+  "raddoppio": "E insieme ai piedi, quante teste hanno trovato: 85 o 985?",
+  "raddoppio_risposta": "985. E c'erano anche mani, braccia e occhi.",
+  "epoca": "più di duemila anni fa",
+  "tema": "scavi",
+  "storia": "Tra il 1975 e il 1976 un gruppo di archeologi inglesi scava lungo la via Prenestina, a Ponte di Nona. Dalla terra escono 8.395 oggetti di terracotta. Quelli che si riconoscono ancora sono poco più di seimila, e quasi tutti sono parti del corpo umano: 2.368 piedi, 985 teste, e poi mani, braccia e occhi. Li lasciava in dono a una divinità la gente di più di duemila anni fa. Perché tanti piedi non lo sa nessuno con certezza: per qualcuno c'entrano i viaggi, per altri si chiedeva di guarire. Lì accanto c'è ancora il ponte romano, con le sue sette arcate.",
+  "legame": "Ponte di Nona, via Prenestina, vicino al ponte romano (sulla mappa cade a Prato Fiorito, nella zona della pagina).",
+  "luogo": "Via Prenestina, vicino al ponte romano",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia in inglese, Anatomical votives in ancient Italy",
+    "url": "https://en.wikipedia.org/wiki/Anatomical_votives_in_ancient_Italy",
+    "conferma": "fatto: 8.395 pezzi, 6.171 riconoscibili, 5.931 parti del corpo, 2.368 piedi, 985 teste; mani, braccia e occhi; santuario usato dal quarto al primo secolo avanti Cristo"
+   },
+   {
+    "titolo": "Wikipedia, Ponte di Nona",
+    "url": "https://it.wikipedia.org/wiki/Ponte_di_Nona",
+    "conferma": "legame: ponte romano a sette archi, a nove miglia sulla via Prenestina"
+   },
+   {
+    "titolo": "Atlas Obscura, Why Did Ancient Italians Bury Thousands of Clay Body Parts? (18 novembre 2016)",
+    "url": "https://atlasobscura.com/articles/why-did-ancient-italians-bury-thousands-of-clay-body-parts",
+    "conferma": "fatto: 8.395 pezzi, 2.368 piedi, 985 teste, occhi, le ipotesi (non riaperta in verifica)"
+   },
+   {
+    "titolo": "British School at Rome, archivio: Ponte di Nona 1975-1976",
+    "url": "https://archive.bsr.ac.uk/repositories/3/archival_objects/2476",
+    "conferma": "legame e data: scavo inglese del 1975-1976 lungo la via Prenestina (non riaperta in verifica)"
+   },
+   {
+    "titolo": "Romapedia, Ponte di Nona (16 novembre 2020)",
+    "url": "https://romapedia.blogspot.com/2020/11/ponte-di-nona.html",
+    "conferma": "legame: ponte romano a sette arcate al nono miglio della Prenestina (non riaperta in verifica)"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il perché dei piedi è un'ipotesi: dirlo. L'idea dei viaggi viene solo da Atlas Obscura, non riaperta in verifica: se si vuole andare sul sicuro, dire solo «per guarire». Non dire quanti erano gli occhi, le mani e le braccia: il numero non è controllato. Non dire che tutti gli 8.395 pezzi erano parti del corpo. Dove stanno oggi i pezzi non è scritto nelle fonti lette.",
+  "verifica": "confermato dopo la correzione: 8.395 oggetti, 2.368 piedi e 985 teste sono giusti. Era sbagliato «più di seimila sono pezzi di corpo umano»: i pezzi che si riconoscono sono 6.171, e le parti del corpo sono 5.931. Il gancio faceva pensare che i pezzi fossero 2.368 in tutto: corretto. Tolto «quasi altrettanti occhi»: gli occhi c'erano, ma il numero non l'ho potuto controllare. Letti i passaggi su Ponte di Nona nella voce di Wikipedia in inglese sugli ex voto, che per questi numeri cita uno studio del 2016. Non riaperte: Atlas Obscura (da lì viene l'ipotesi dei viaggi), British School at Rome (vista solo nei risultati, con gli anni 1975-1976) e Romapedia. Le sette arcate sono anche su Wikipedia.",
+  "punteggio": 8.65,
+  "id": "ponte-di-nona-lunghezza--quizzone--che-forma-avevano-i-2-368-pezzi-di-terracotta-di-p",
+  "account": "ponte-di-nona-lunghezza"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Come si chiamava Castelverde?",
+  "domanda": "Negli anni Sessanta Castelverde ha cambiato nome. Prima come si chiamava?",
+  "a": "Nuova Arcevia",
+  "b": "Castellaccio",
+  "c": "Borgata Grazioli",
+  "giusta": "b",
+  "gancio": "A Castelverde il nome nuovo del quartiere l'ha annunciato il Papa. Durante la messa.",
+  "spiegazione": "Castellaccio, per via di una fortezza in rovina. Il 5 marzo 1967 arriva Paolo Sesto, e nell'omelia lo dice a tutti: tra poco si chiamerà Castel Verde.",
+  "raddoppio": "Quel giorno il Papa disse che quasi tutte le famiglie venivano dalla stessa regione. Quale?",
+  "raddoppio_risposta": "Le Marche.",
+  "epoca": "anni Sessanta",
+  "tema": "nomi e chiesa",
+  "storia": "Dopo la guerra un gruppo di contadini marchigiani, molti di Arcevia, arriva sulle terre del duca Grazioli e le bonifica. Il posto si chiama Castellaccio, per una vecchia fortezza in rovina. Nel 1966 il parroco chiede al sindaco di cambiare il nome, e il 30 settembre il Comune dice di sì. Il 5 marzo 1967 viene in visita papa Paolo Sesto, e nell'omelia annuncia che il Castellaccio tra poco si chiamerà Castel Verde. Nel quartiere si racconta anche che l'idea del nome fu proprio sua: ma il Comune aveva deciso cinque mesi prima.",
+  "legame": "Castelverde, chiesa di Santa Maria di Loreto.",
+  "luogo": "Via Santa Maria di Loreto, Castelverde",
+  "S": 8.5,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Vaticano, omelia di Paolo VI del 5 marzo 1967",
+    "url": "https://www.vatican.va/content/paul-vi/it/homilies/1967/documents/hf_p-vi_hom_19670305.html",
+    "conferma": "fatto e data: il Castellaccio che tra poco si chiamerà Castel Verde, famiglie delle Marche"
+   },
+   {
+    "titolo": "Wikipedia, Castelverde (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Castelverde_(Roma)",
+    "conferma": "legame e fatto: delibera del 30 settembre 1966 chiesta dal parroco, Castellaccio dell'Osa dal nome del castello, marchigiani sulle terre del duca Grazioli, parrocchia di Santa Maria di Loreto"
+   },
+   {
+    "titolo": "Comitato di quartiere Castelverde, La storia di Castelverde",
+    "url": "https://cdqcastelverde.it/?page_id=66",
+    "conferma": "legame e fatto: fortezza in rovina, versione del Papa che suggerisce il nome (non riaperta in verifica)"
+   },
+   {
+    "titolo": "INpress Magazine, Castelverde tra passato e futuro (2 febbraio 2022)",
+    "url": "https://www.inpressmagazine.com/castelverde-tra-passato-e-futuro-storia-di-un-quartiere-della-periferia-romana-in-continua-evoluzione/",
+    "conferma": "fatto: 30 settembre 1966, il parroco e il sindaco, cooperativa di marchigiani di Arcevia (non riaperta in verifica)"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il Papa ha annunciato il nome, non l'ha deciso: la delibera del Comune è del 30 settembre 1966 (la numero 3064, secondo Wikipedia). Che l'idea fosse sua lo racconta il comitato di quartiere: dire «si racconta». «Molti di Arcevia» viene solo da INpress, non riaperta in verifica: nel dubbio dire solo «marchigiani». Il nome intero di prima era Castellaccio dell'Osa. Non nominare il parroco (Sipione o Scipione, Wikipedia scrive Scipione): dire solo «il parroco».",
+  "verifica": "confermato dopo la correzione: riaperta l'omelia del 5 marzo 1967 sul sito del Vaticano. Il Papa dice che il Castellaccio tra poco si chiamerà Castel Verde, e che quasi tutte le famiglie vengono dalle Marche. Alla storia mancava un passaggio: il Comune aveva già deciso il nome nuovo il 30 settembre 1966, con una delibera chiesta dal parroco. L'ho aggiunto, così la voce che l'idea fosse del Papa resta un racconto di quartiere. Non riaperte: il sito del comitato di quartiere (la voce sul Papa) e INpress («molti di Arcevia»).",
+  "punteggio": 9.15,
+  "id": "ponte-di-nona-lunghezza--quizzone--come-si-chiamava-castelverde",
+  "account": "ponte-di-nona-lunghezza"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "In che lingua è la scritta dell'Osteria dell'Osa?",
+  "domanda": "Osteria dell'Osa: su un vaso c'è una scritta di oltre 2.700 anni fa. In che lingua?",
+  "a": "Latino",
+  "b": "Etrusco",
+  "c": "Greco",
+  "giusta": "c",
+  "gancio": "Una delle scritte più antiche d'Italia era in una tomba, all'Osteria dell'Osa. E non è in latino.",
+  "spiegazione": "In greco! Sono poche lettere graffiate su un vaso, ed è una delle scritte più antiche mai ritrovate. Che cosa dica, gli studiosi lo discutono ancora.",
+  "raddoppio": "Secondo la leggenda, due bambini andarono a studiare lì vicino, a Gabii. Chi erano?",
+  "raddoppio_risposta": "Romolo e Remo: lo racconta Plutarco.",
+  "epoca": "ottavo secolo avanti Cristo",
+  "tema": "scavi e scuola",
+  "storia": "All'Osteria dell'Osa, vicino a Castelverde, tra gli anni Settanta e gli anni Ottanta gli archeologi scavano centinaia di tombe antichissime. In una c'è un vaso con poche lettere graffiate nell'ottavo secolo avanti Cristo, più o meno ai tempi della leggenda di Romolo. Non è latino: è greco, ed è una delle scritte più antiche mai ritrovate. C'è chi ci legge un grido di festa e chi un complimento al vaso, ben levigato. Lì accanto c'era la città di Gabii: Plutarco racconta che Romolo e Remo, da bambini, furono mandati lì a studiare.",
+  "legame": "Osteria dell'Osa, vicino a Castelverde, via Polense.",
+  "luogo": "Osteria dell'Osa, via Polense",
+  "S": 8,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Osa (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Osa_(Roma)",
+    "conferma": "legame e fatto: necropoli sulla via Polense vicino a Castelverde, scritta in greco dell'ottavo secolo avanti Cristo tra le più antiche mai ritrovate, le due letture, l'altra scritta in latino, Museo Nazionale Romano"
+   },
+   {
+    "titolo": "Wikipedia, Cultura laziale",
+    "url": "https://it.wikipedia.org/wiki/Cultura_laziale",
+    "conferma": "fatto: vaso con le lettere greche EULIN incise con una punta di metallo, tra gli oggetti delle tombe"
+   },
+   {
+    "titolo": "Wikipedia, Gabi (città antica)",
+    "url": "https://it.wikipedia.org/wiki/Gabi_(citt%C3%A0_antica)",
+    "conferma": "fatto: la leggenda di Romolo e Remo educati a Gabii, da Plutarco"
+   },
+   {
+    "titolo": "Treccani, Enciclopedia dell'Arte Antica, voce «Gabi» (1994)",
+    "url": "https://www.treccani.it/enciclopedia/gabi_%28Enciclopedia-dell%27-Arte-Antica%29/",
+    "conferma": "legame e fatto: la più antica scritta in greco trovata in Italia, tomba 482 dell'Osteria dell'Osa, VIII secolo a.C. (non riaperta in verifica)"
+   },
+   {
+    "titolo": "Plutarco, Vita di Romolo, 6 (traduzione inglese, Perseids)",
+    "url": "https://cts.perseids.org/read/greekLit/tlg0007/tlg002/perseus-eng2/6.1-6.3",
+    "conferma": "fatto: i gemelli mandati a Gabii a studiare (non riaperta in verifica)"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Nella stessa necropoli c'è un'altra scritta su un vaso, in latino, del settimo secolo avanti Cristo: dire sempre «di oltre 2.700 anni fa», se no la risposta giusta non è più una sola. «La più antica scritta in greco trovata in Italia» e la tomba 482 vengono dalla Treccani del 1994, non riaperta in verifica: non dirli. Il significato della scritta è discusso. Romolo e Remo a Gabii è leggenda. L'area di Gabii non è in nessuna pagina: la storia resta all'Osteria dell'Osa.",
+  "verifica": "confermato dopo la correzione: la scritta è in greco, è dell'ottavo secolo avanti Cristo ed era su un vaso della necropoli. Lo dicono due voci di Wikipedia, che citano studi diversi. Non ho potuto riaprire la Treccani: ho tolto «la più antica scritta in greco trovata in Italia» e il numero della tomba, e ho messo «una delle scritte più antiche mai ritrovate», che è confermato. Corretto il posto nel gancio: lo scavo è sulla via Polense, non sulla Prenestina. Corretti gli anni dello scavo: le fonti parlano di anni Settanta e Ottanta. Attenzione: nella stessa necropoli c'è anche una scritta in latino, più recente. Plutarco non riaperto: la leggenda di Romolo e Remo a Gabii è confermata da due voci di Wikipedia che lo citano.",
+  "punteggio": 8.0,
+  "id": "ponte-di-nona-lunghezza--quizzone--in-che-lingua-e-la-scritta-dell-osteria-dell-osa",
+  "account": "ponte-di-nona-lunghezza"
  }
 ]
