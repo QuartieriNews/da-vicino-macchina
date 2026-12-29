@@ -1,0 +1,36 @@
+{
+ "nome": "ip-marcuzzi",
+ "rubrica": "vip",
+ "durata": 54.5,
+ "quando": "2026-12-29T02:49",
+ "movimento": 8.01,
+ "cambi": 50,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.6,
+ "inizio_movimento": 6.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.47,
+ "prima_frase": "Alessia Marcuzzi ha un conto aperto con Nanni Moretti. Colpa di Casal Palocco.",
+ "ultima_frase": "E tu, che film ci hai visto, al drive-in?",
+ "parole_al_minuto": 146,
+ "pausa_media_s": 0.57,
+ "segui": [
+  27.2,
+  0.5
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
