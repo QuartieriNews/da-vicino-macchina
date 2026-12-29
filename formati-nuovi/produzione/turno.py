@@ -11,7 +11,13 @@ P=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(P); R=os.path.di
 import ricerca
 TETTO_NUOVE=65  # richieste di voce al giorno del turno delle pagine nuove (nuove/PIANO.md, 28-29/12)
 TETTO=40        # richieste di voce al giorno per tutti i turni (la chiave ne ha 100, divise con le altre chat)
-SCORTE=json.load(open(os.path.join(F,'piano','scorte.json'),encoding='utf8')); META=SCORTE['live']   # quanti reel tenere per ogni pagina che esce, programmati + pronti (Riccardo, 29/12: 10 + 10; prima erano 36 in 28 giorni)
+def scorte():
+    """i numeri di piano/scorte.json; durante una «spinta» (da-a, ora di Roma) valgono quelli della spinta. QN_ORA=AAAA-MM-GGTHH:MM per provare"""
+    S=json.load(open(os.path.join(F,'piano','scorte.json'),encoding='utf8')); t=os.environ.get("QN_ORA") or dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime("%Y-%m-%dT%H:%M")
+    for s in S.get("spinte",[]):
+        if s["da"]<=t<s["a"]: S.update({k:s[k] for k in("live","da_aprire","prossime") if k in s}); S["spinta"]=s["a"]
+    return S
+SCORTE=scorte(); META=SCORTE['live']   # quanti reel tenere per ogni pagina che esce, programmati + pronti (Riccardo, 29/12: 10 + 10; prima erano 36 in 28 giorni)
 SCADE=3         # ore: una prenotazione piu' vecchia e mai chiusa torna libera
 PESO={"perche":1.6,"il-quizzone":1.2,"chi-era":1.2,"vip-del-quartiere":1.0,"scritto-qui":.7,"una-e-falsa":.5}
 SCHEDE={"perche":"perche","il-quizzone":"quizzone","scritto-qui":"scritto-qui","chi-era":"chi-era","vip-del-quartiere":"vip"}

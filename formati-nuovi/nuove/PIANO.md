@@ -30,7 +30,7 @@ Ambiente: `../produzione/ISTRUZIONI.md`, sezione 0 (con `user.name` «Pagine nuo
 8. **Prima schermata:** titolo grande di 2-5 parole, un disegno che si muove già al primo fotogramma, niente pagina ferma con il solo nome del quartiere.
 9. **Varietà:** nello stesso turno i due reel non usano lo stesso modello, la stessa musica né gli stessi fondali; se un reel somiglia a uno già fatto (`ls ../reel | grep <rubrica>`), si cambia scena d'apertura.
 10. **L'esame** (sezione 3), poi `consegna.py … si` (senza esame passato si rifiuta), `salva.py`, `turno.py fatto`. `pacco.sh` non serve: le pagine non esistono ancora e i reel aspettano nel ramo `nuovo-<pagina>`.
-11. Il secondo reel, dal punto 1, se sono passati meno di 45 minuti dall'inizio del turno.
+11. Il secondo reel, dal punto 1, se sono passati meno di 100 minuti dall'inizio del turno (ritmo del 29/12: un reel ogni 90 minuti).
 
 **Dal controllo del laboratorio (28/12, 16:20, primi quattro reel: tutti approvati, sono il livello da tenere).** Modelli da guardare: `ponte-di-nona-lunghezza-perche-sassi-toto-peppino`, `san-giovanni-vip-marcello-mastroianni`, `roma-centro-chi-era-porta-pia`, `borghesiana-finocchio-perche-valle-della-morte`. Da migliorare nei prossimi:
 - **Nei primi 2-3 secondi succede qualcosa**, non solo il titolo sopra una scena quasi ferma: il vetro che si rompe dei sassi di Totò va bene; il biglietto della «Dolce vita» che si strappa al quinto secondo arriva tardi.

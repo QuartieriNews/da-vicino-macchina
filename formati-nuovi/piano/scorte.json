@@ -1,6 +1,9 @@
 {
- "regola": "Quanti reel tenere pronti (Riccardo, 29/12/2026, 17:35 e 17:41: «sempre 10 pronti» e una settimana programmata, per non rifarne troppi a ogni cambio). Pagine che escono: 10 pronti nel pacco + 10 programmati su Meta = 20 in tutto, weekend e partite compresi. Pagine da aprire: 10 pronti solo per quelle in «prossime», nell'ordine; le altre restano come sono e non si producono finche' Riccardo non le avvicina. Primavalle, Acilia e Roma Nord ne hanno gia' piu' di 10. Le pagine sospese (Aurelio) non si producono.",
+ "regola": "Quanti reel tenere pronti (Riccardo, 29/12/2026, 17:35 e 17:41: «sempre 10 pronti» e una settimana programmata, per non rifarne troppi a ogni cambio). Pagine che escono: 10 pronti nel pacco + 10 programmati su Meta = 20 in tutto, weekend e partite compresi. Pagine da aprire: 10 pronti solo per quelle in «prossime», nell'ordine; le altre restano come sono e non si producono finche' Riccardo non le avvicina. Primavalle, Acilia e Roma Nord ne hanno gia' piu' di 10. Le pagine sospese (Aurelio) non si producono. Ritmo dal 29/12 (Riccardo, 18:08): un reel ogni 90 minuti; dal 2 gennaio 0:01 al 5 gennaio 0:01 uno ogni 60 minuti e scorte piu' alte (vedi «spinte»: valgono da sole tra «da» e «a», ora di Roma); poi di nuovo il ritmo calmo.",
  "live": 20,
  "da_aprire": 10,
- "prossime": ["pigneto-torpignattara", "roma-centro", "ponte-di-nona-lunghezza", "balduina", "san-giovanni"]
+ "prossime": ["pigneto-torpignattara", "roma-centro", "ponte-di-nona-lunghezza", "balduina", "san-giovanni"],
+ "spinte": [
+  {"da": "2027-01-02T00:01", "a": "2027-01-05T00:01", "live": 23, "da_aprire": 10, "prossime": ["pigneto-torpignattara", "roma-centro", "ponte-di-nona-lunghezza", "balduina", "san-giovanni", "nomentano-bologna", "casalotti", "appio-latino", "parioli-flaminio"]}
+ ]
 }
