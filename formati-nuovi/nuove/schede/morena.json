@@ -246,5 +246,48 @@
   "punteggio": 8.35,
   "id": "morena--quizzone--perche-a-centroni-c-e-una-zona-che-si-chiama-comba",
   "account": "morena"
+ },
+ {
+  "titolo": "Perché Morena si chiama come un pesce?",
+  "domanda": "Perché Morena si chiama come un pesce?",
+  "gancio": "Morena, probabilmente, porta il nome di un pesce: la murena. E la colpa è di una famiglia romana che ne andava matta.",
+  "risposta": "Probabilmente perché qui, duemila anni fa, avevano terre i Murena, una famiglia romana. E i Murena si chiamavano così proprio per il pesce: lo allevavano nelle vasche e lo adoravano.",
+  "dettaglio": "Secondo Plinio fu proprio un Licinio Murena a inventare le vasche per tenere vivi i pesci. Diventò una moda da ricchi: si racconta che Crasso, un altro della famiglia dei Licini, metteva orecchini e collane alla sua murena, e che quando morì la pianse.",
+  "sotto": "Sotto via Anagnina i resti della villa romana con la vasca piena di murene (la vasca è un disegno di fantasia); sopra, la torre del Trecento e il casale; in cima la Morena di oggi.",
+  "storia": "Morena prende il nome da una torre del Trecento, Torre Morena. Ma la torre, a sua volta, prende il nome probabilmente dai Murena, che in età romana qui avevano terre. Lungo via Anagnina ci sono i resti di una villa attribuita a uno di loro, Lucio Licinio Murena. Murena non era un nome qualsiasi: era un soprannome, e viene dal pesce. Un autore antico, Macrobio, dice che le murene gli piacevano da morire. Plinio aggiunge che un Licinio Murena fu il primo a fare le vasche per i pesci. Dopo di lui le vollero altri romani ricchi. Di Crasso si racconta che la sua murena aveva gli orecchini, rispondeva quando la chiamava e nuotava fino a lui per mangiare quello che le dava.",
+  "legame": "Morena: Torre Morena sta in via di Torre Morena, i resti della villa romana in via Anagnina, tutti e due nel quartiere Morena.",
+  "luogo": "Via di Torre Morena e via Anagnina",
+  "S": 9,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Encyclopaedia Romana (University of Chicago), Murenae",
+    "url": "https://penelope.uchicago.edu/encyclopaedia_romana/wine/murenae.html",
+    "conferma": "fatto: il soprannome Murena viene dalle murene allevate, vasche inventate da Licinio Murena (Plinio IX, 170), Crasso con orecchini e collane"
+   },
+   {
+    "titolo": "UNRV, The Surnames of the Licinii",
+    "url": "https://unrv.com/culture/surnames-of-the-licinii.php",
+    "conferma": "fatto: i Murena si chiamavano così perché amavano quel pesce (Macrobio), prime vasche (Plinio)"
+   },
+   {
+    "titolo": "Wikipedia, Morena (zona di Roma)",
+    "url": "https://it.wikipedia.org/wiki/Morena_(zona_di_Roma)",
+    "conferma": "legame: Torre Morena, XIV secolo, nome probabilmente dai Murena proprietari del terreno"
+   },
+   {
+    "titolo": "Wikipedia, Casal Morena",
+    "url": "https://it.wikipedia.org/wiki/Casal_Morena",
+    "conferma": "legame: villa in via Anagnina attribuita a Lucio Licinio Murena, Torre Morena"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "L'origine del nome è «probabilmente»: dirlo. Per Wikipedia il proprietario del terreno era Aulo Terenzio Varrone Murena, la villa è attribuita a Lucio Licinio Murena: dire «i Murena», senza scegliere. UNRV traduce il pesce con «lampreda», l'altra fonte spiega che è la murena o un'anguilla. Le vasche a Morena non sono provate: solo disegno di fantasia. La murena è un animale, quindi può avere occhi e bocca. La pagina UNRV (Macrobio) è stata letta nella ricerca, non riaperta dal verificatore.",
+  "rubrica": "perche",
+  "verifica": "confermato dopo la correzione: l'origine del nome Morena è solo probabile (Wikipedia scrive «probabilmente») e gancio e risposta la davano per certa; la villa attribuita ai Murena è una sola, non «ville»; «mangiava dalla sua mano» non è nella fonte, che dice che la murena nuotava fino a Crasso per mangiare quello che le offriva; «tutti i ricchi» era un'esagerazione; l'episodio di Crasso va detto come racconto",
+  "punteggio": 8.75,
+  "id": "morena--perche--perche-morena-si-chiama-come-un-pesce",
+  "account": "morena"
  }
 ]
