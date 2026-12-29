@@ -1,0 +1,40 @@
+{
+ "nome": "manzi",
+ "rubrica": "vip-del-quartiere",
+ "durata": 66.0,
+ "quando": "2026-12-29T11:07",
+ "movimento": 9.97,
+ "cambi": 67,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.8,
+ "inizio_movimento": 12.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.77,
+ "prima_frase": "A piazza Bologna un maestro non voleva dare i voti!",
+ "ultima_frase": "E tu, quale maestro non hai mai dimenticato?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.66,
+ "segui": [
+  30.1,
+  0.46
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.7,
+  0.45
+ ],
+ "parole_capite": 0.99,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "I voti giganti cadono sui banchi e il maestro li spedisce via; il timbro e poi la penna sono due colpi di scena che si capiscono senza audio; finale con la biblioteca appena aperta. Rifatto una volta: raggi e folla piu' calmi, nome piu' leggibile sui televisori"
+}
