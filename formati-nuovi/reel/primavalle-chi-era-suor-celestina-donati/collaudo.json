@@ -1,0 +1,40 @@
+{
+ "nome": "pr-donati",
+ "rubrica": "chi-era",
+ "durata": 65.0,
+ "quando": "2026-12-29T14:48",
+ "movimento": 9.2,
+ "cambi": 60,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.2,
+ "inizio_movimento": 10.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.67,
+ "prima_frase": "A Primavalle c'è la via della suora col papà in convento!",
+ "ultima_frase": "E a te, da piccolo, chi ha fatto da seconda mamma?",
+ "parole_al_minuto": 128,
+ "pausa_media_s": 0.67,
+ "segui": [
+  33.1,
+  0.51
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  32.8,
+  0.5
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il baule che salta e il papa' che ne esce fermano subito; la porta chiusa resta sulla domanda e si apre sulla prigione. Tre immagini vere (Firenze, Livorno, Porta Furba). Corretti dopo il primo giro: velo, Firenze piu' grande, bambine non sorridenti sulla condanna."
+}
