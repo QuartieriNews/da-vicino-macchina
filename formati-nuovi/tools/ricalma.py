@@ -27,7 +27,7 @@ if c=="prepara":
             if b and not os.path.exists(f"{IMG}/{b}") and (k in r or (k.startswith(i.split("-"+p["quartiere"])[0]+"-"+p["quartiere"]))): open(f"{IMG}/{b}","wb").write(subprocess.run(["git","-C",G,"show","origin/main:"+nome],capture_output=True).stdout)
         open(f"/tmp/ritaglio-{n}.py","w").write(r); x=subprocess.run([sys.executable,f"/tmp/ritaglio-{n}.py"],capture_output=True,text=True,cwd=L)
         if x.returncode: print("RITAGLIO DA GUARDARE:",x.stderr[-600:])
-    mon="crea_quizzone" if qz else "crea_viaggio" if "VIAGGIO.fai" in s else "crea_carta"; m=M["musica"][0]
+    mon="crea_quizzone" if qz else "crea_viaggio" if "VIAGGIO" in s else "crea_carta"; m=M["musica"][0]
     env=dict(PAUSE=P,CODA=f"{max(1.6,M['dur']-T[-1][1]):.2f}",DA=str(m.get("da",0)))
     sh(sys.executable,"tools/nuovo.py",n,n,N.upper(),f"{N} da vicino",p["titolo"],m["f"],mon,env=env,zitto=True)
     # tempi scritti a mano nella scena
@@ -36,11 +36,23 @@ if c=="prepara":
     def sposta(z): v=f(float(z.group(2))); mani.append(z.group(0)+" -> "+str(v)); return z.group(1)+str(v)
     s=re.sub(r"(segui:)(\d+\.\d+)",sposta,s); s=re.sub(r"(seg\(t,\s*)(\d+\.\d+)(?=,)",sposta,s)
     if mani: open(f"{L}/nuovi/{n}.js","w").write(s); sh(sys.executable,"tools/nuovo.py",n,n,N.upper(),f"{N} da vicino",p["titolo"],m["f"],mon,env=env,zitto=True); print("TEMPI A MANO:",mani)
+    # suoni speciali del reel che nel kit non ci sono: stanno nel magazzino (effetti/formati-nuovi-<nome>.mp3 o simili)
+    LE=subprocess.run(["git","-C",G,"ls-tree","--name-only","origin/main","effetti/"],capture_output=True,text=True).stdout.split("\n")
+    nomi={re.sub(r"(?<=[a-z])([1-9])$",r"-0\1",r.split()[0]) for r in open(D+"/effetti.fx") if len(r.split())>2} if os.path.exists(D+"/effetti.fx") else set()
+    for k in sorted(nomi):
+        if glob.glob(f"{L}/kit/sfx/{k}.wav") or glob.glob(f"{L}/kit/sfx/{k}-01.wav"): continue
+        b=re.sub(r"-[0-9][0-9]$","",k); z=[e for e in LE if re.search(rf"[/-]{re.escape(k)}(-01)?\.(mp3|wav)$",e)] or [e for e in LE if re.search(rf"[/-]{re.escape(b)}[-.]",e)]
+        if not z: print("SUONO CHE MANCA:",k); continue
+        w=f"{L}/kit/sfx/{k if re.search(r'-[0-9][0-9]$',k) else k+'-01'}.wav"; subprocess.run(["ffmpeg","-v","error","-y","-i","-","-ar","48000",w],input=subprocess.run(["git","-C",G,"show","origin/main:"+z[0]],capture_output=True).stdout,check=True); print("suono",k,"da",z[0])
     if qz: sh(sys.executable,"tools/effetti_quiz_auto.py",n,zitto=True)
     else:
         ex=[]
         if os.path.exists(D+"/effetti.fx"): sh(sys.executable,"tools/calma.py","fx",cart,n,zitto=True); ex=[f"nuovi/{n}.fx"]
         sh("node","tools/eventi.mjs",n,*ex,zitto=True); sh(sys.executable,"tools/mix.py",n,zitto=True)
+        j=json.load(open(f"{L}/{n}/mix.json")); gia={x["f"] for x in j["sfx"]}; piu=[dict(x,t=f(x["t"])) for x in M["sfx"] if x["f"] not in gia]   # suoni messi a mano
+        if piu: j["sfx"]+=piu; json.dump(j,open(f"{L}/{n}/mix.json","w"),ensure_ascii=False); sh(sys.executable,"tools/mix.py",n,zitto=True); print("suoni a mano:",sorted({x["f"] for x in piu}))
+    vuole=set(re.findall(r"\bIM?\[?['\"\.]([a-zA-Z][\w-]{2,})",s)+re.findall(r"\bimg\('([\w-]+)'",s))-{"length","forEach","map"}; ha={os.path.splitext(x)[0] for x in os.listdir(f"{L}/{n}/assets/img")}
+    if vuole-ha: print("IMMAGINI DA CONTROLLARE:",sorted(vuole-ha))
     j=json.load(open(f"{L}/{n}/mix.json")); print("PRONTO",n,mon,"durata",M["dur"],"->",j["dur"],"immagini",len(os.listdir(f"{L}/{n}/assets/img")),"effetti",len(j["sfx"]))
 elif c=="video":
     n,ru=sys.argv[2:4]; sh("bash","tools/coda.sh",n,"3",zitto=True); o=sh(sys.executable,"tools/collaudo.py","misura",n,ru,"voce-pronta",zitto=True); r=json.load(open(f"{L}/{n}/collaudo.json")); print("VIDEO",n,r["durata"],"s",r["parole_al_minuto"],"par/min movimento",r["movimento"],"cambi",r["cambi"],"capite",r["parole_capite"],"DIFETTI",r["difetti"])
