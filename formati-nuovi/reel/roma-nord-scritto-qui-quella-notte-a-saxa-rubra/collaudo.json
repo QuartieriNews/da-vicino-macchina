@@ -1,0 +1,36 @@
+{
+ "nome": "rn-saxa",
+ "rubrica": "scritto-qui",
+ "durata": 50.9,
+ "quando": "2026-12-29T03:30",
+ "movimento": 9.43,
+ "cambi": 57,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.0,
+ "inizio_movimento": 11.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.01,
+ "prima_frase": "In un romanzo, a Saxa Rubra, c'è un ufficio dove nessuno entra da anni.",
+ "ultima_frase": "E a casa tua, a cena, che telegiornale si guardava?",
+ "parole_al_minuto": 149,
+ "pausa_media_s": 0.58,
+ "segui": [
+  25.1,
+  0.49
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
