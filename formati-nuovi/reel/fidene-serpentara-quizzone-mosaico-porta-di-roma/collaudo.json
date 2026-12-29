@@ -1,0 +1,40 @@
+{
+ "nome": "fs-mosaico",
+ "rubrica": "il-quizzone",
+ "durata": 65.1,
+ "quando": "2026-12-29T12:57",
+ "movimento": 4.04,
+ "cambi": 19,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 4.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.91,
+ "prima_frase": "A Porta di Roma, tra i negozi, c'è un mosaico antico!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.81,
+ "segui": [
+  19.2,
+  0.29
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  18.8,
+  0.29
+ ],
+ "parole_capite": 0.99,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il pavimento del centro commerciale che si alza e il mosaico a tessere che si muove fermano subito; la pompa del fieno spiega la risposta senza parole. Neo: durante l'invito la pillola copre per tre secondi le lettere A e B delle carte."
+}
