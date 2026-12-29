@@ -1,0 +1,40 @@
+{
+ "nome": "ip-drivein",
+ "rubrica": "perche",
+ "durata": 66.5,
+ "quando": "2026-12-29T11:44",
+ "movimento": 6.66,
+ "cambi": 39,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 11.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.78,
+ "prima_frase": "Perché tra l'Axa e Casal Palocco 700 macchine andavano al cinema?",
+ "ultima_frase": "E tu, al drive-in, con chi ci andavi?",
+ "parole_al_minuto": 119,
+ "pausa_media_s": 0.69,
+ "segui": [
+  38.9,
+  0.59
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  38.4,
+  0.58
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il conto dello schermo che arriva a 700 mentre le macchine entrano si capisce anche senza audio. Il viaggio scende dal 1957 al buio del 1986 e risale nel 2015. L'invito e' un po' oltre la meta' (58%), subito prima del perche'."
+}
