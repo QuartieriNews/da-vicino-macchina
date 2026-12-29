@@ -1,0 +1,12 @@
+botto 1.45 -11
+riser 0.45 -17
+tuffo 3.15 -10
+nota1 25.7 -14
+strappo 27.42 -12
+nota3 28.47,29.07 -14
+strappo3 34.21 -10
+nota4 38.93 -10
+botto 40.78 -12
+nota2 47.67 -13
+tuffo 54.71 -11
+nota3 59.08 -13

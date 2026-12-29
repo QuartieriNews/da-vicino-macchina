@@ -1,0 +1,40 @@
+{
+ "nome": "os-ward",
+ "rubrica": "vip-del-quartiere",
+ "durata": 60.4,
+ "quando": "2026-12-29T09:02",
+ "movimento": 10.64,
+ "cambi": 69,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.8,
+ "picco": -2.5,
+ "inizio_movimento": 14.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.13,
+ "prima_frase": "«Al mio segnale, scatenate l'inferno!» Questa voce è cresciuta a Ostia.",
+ "ultima_frase": "E tu, quale frase si dice solo a Ostia?",
+ "parole_al_minuto": 146,
+ "pausa_media_s": 0.77,
+ "segui": [
+  30.7,
+  0.51
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  30.2,
+  0.5
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La frase che tutti conoscono con le fiamme, poi l'onda che le spegne: si resta. La storia dei cani e quella di Crowe tengono fino in fondo"
+}
