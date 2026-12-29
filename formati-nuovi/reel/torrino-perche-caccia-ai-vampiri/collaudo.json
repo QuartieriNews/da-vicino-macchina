@@ -1,0 +1,36 @@
+{
+ "nome": "et-vampiri",
+ "rubrica": "perche",
+ "durata": 62.6,
+ "quando": "2026-12-29T19:40",
+ "movimento": 10.9,
+ "cambi": 62,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 7.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.73,
+ "prima_frase": "Perché all'Eur un uomo solo dava la caccia ai vampiri?",
+ "ultima_frase": "E tu, di notte all'Eur, dove ti nasconderesti?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.58,
+ "segui": [
+  29.6,
+  0.47
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "vampiri di carta davanti al Colosseo quadrato, il film del 1964, il Fungo"
+}
