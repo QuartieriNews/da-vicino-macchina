@@ -56,7 +56,9 @@ if c=="prepara":
     if vuole-ha: print("IMMAGINI DA CONTROLLARE:",sorted(vuole-ha))
     j=json.load(open(f"{L}/{n}/mix.json")); print("PRONTO",n,mon,"durata",M["dur"],"->",j["dur"],"immagini",len(os.listdir(f"{L}/{n}/assets/img")),"effetti",len(j["sfx"]))
 elif c=="video":
-    n,ru=sys.argv[2:4]; sh("bash","tools/coda.sh",n,"3",zitto=True); o=sh(sys.executable,"tools/collaudo.py","misura",n,ru,"voce-pronta",zitto=True); r=json.load(open(f"{L}/{n}/collaudo.json")); print("VIDEO",n,r["durata"],"s",r["parole_al_minuto"],"par/min movimento",r["movimento"],"cambi",r["cambi"],"capite",r["parole_capite"],"DIFETTI",r["difetti"])
+    n,ru=sys.argv[2:4]; sh("bash","tools/render.sh",n,n,zitto=True)
+    sh("ffmpeg","-v","error","-y","-i",f"out/{n}-grezzo.mp4","-c:v","libx264","-preset","veryfast","-crf","20","-maxrate","6M","-bufsize","12M","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart",f"out/{n}.mp4",zitto=True)   # una codifica sola: le altre le fa consegna.py
+    o=sh(sys.executable,"tools/collaudo.py","misura",n,ru,"voce-pronta",zitto=True); r=json.load(open(f"{L}/{n}/collaudo.json")); print("VIDEO",n,r["durata"],"s",r["parole_al_minuto"],"par/min movimento",r["movimento"],"cambi",r["cambi"],"capite",r["parole_capite"],"DIFETTI",r["difetti"])
     for x in ("-grezzo.mp4","-p.mp4"):
         if os.path.exists(f"{L}/out/{n}{x}"): os.remove(f"{L}/out/{n}{x}")
 elif c=="consegna":
