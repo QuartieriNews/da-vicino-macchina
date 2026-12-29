@@ -1,0 +1,36 @@
+{
+ "nome": "al-caffarella",
+ "rubrica": "chi-era",
+ "durata": 45.6,
+ "quando": "2026-12-29T02:53",
+ "movimento": 7.46,
+ "cambi": 48,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.6,
+ "inizio_movimento": 11.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.77,
+ "prima_frase": "Alla Caffarella, all'Appio Latino, c'è un giallo di 1.800 anni fa.",
+ "ultima_frase": "Secondo te, lui era innocente?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.61,
+ "segui": [
+  20.3,
+  0.44
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
