@@ -1,0 +1,40 @@
+{
+ "nome": "cs-sodo",
+ "rubrica": "perche",
+ "durata": 65.4,
+ "quando": "2026-12-29T20:43",
+ "movimento": 8.12,
+ "cambi": 51,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.1,
+ "inizio_movimento": 12.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.61,
+ "prima_frase": "Perché a Isola Farnese, lungo la Cassia, un fiume entra dentro una collina?",
+ "ultima_frase": "E tu, quale angolo nascosto di Veio conosci?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.67,
+ "segui": [
+  25.1,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  24.9,
+  0.38
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 5,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "il fiume entra nella collina, la curva tagliata con le forbici, i pozzi con il secchio"
+}
