@@ -1048,5 +1048,54 @@
   "punteggio": 8.35,
   "id": "roma-centro--perche--perche-a-sant-andrea-della-valle-c-e-un-angelo-sol",
   "account": "roma-centro"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa fecero dentro la pancia del cavallo dell'Altare della Patria?",
+  "domanda": "Che cosa fecero dentro la pancia del cavallo dell'Altare della Patria?",
+  "a": "Una messa",
+  "b": "Un pranzo",
+  "c": "Un concerto",
+  "giusta": "b",
+  "gancio": "Il cavallo dell'Altare della Patria è vuoto dentro. E una volta, nella sua pancia, si è infilata una ventina di persone. A fare che cosa?",
+  "spiegazione": "Un pranzo, per una ventina di persone, più di cent'anni fa. La statua è alta dodici metri, e di quella tavolata ci sono anche le foto.",
+  "raddoppio": "Per fare quella statua ci sono volute cinquanta tonnellate di bronzo. Da dove lo presero?",
+  "raddoppio_risposta": "Dai cannoni dell'esercito: li fusero.",
+  "epoca": "primo Novecento",
+  "tema": "monumenti e feste",
+  "storia": "Il re a cavallo dell'Altare della Patria è alto dodici metri e lungo dieci. Ogni baffo è lungo un metro. Lo disegna uno scultore friulano, Enrico Chiaradia, che muore nel 1901, prima di vederlo finito. Per il bronzo si fondono i cannoni dell'esercito: ce ne vogliono cinquanta tonnellate. Il cavallo dentro è vuoto, e nella pancia ci apparecchiano per una ventina di persone. Secondo una fonte ci sono il padrone della fonderia e gli operai. Il monumento viene inaugurato nel 1911, e il cavallo è ancora lì.",
+  "legame": "Il Vittoriano (Altare della Patria), piazza Venezia: rione Campitelli, nel centro di Roma.",
+  "luogo": "Piazza Venezia, statua a cavallo di Vittorio Emanuele II",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "VIVE (Ministero della Cultura), The statue of Victor Emmanuel II on horseback",
+    "url": "https://vive.cultura.gov.it/en/vittoriano/not-miss/statue-victor-emmanuel-ii-horseback",
+    "conferma": "fatto e date: pranzo per ventuno nella pancia, prima di metterla al suo posto; 10 metri per 12; bronzo dei cannoni; 1906 e 1910"
+   },
+   {
+    "titolo": "Turismo Roma, Monumento a Vittorio Emanuele II",
+    "url": "https://turismoroma.it/it/luoghi/monumento-vittorio-emanuele-ii-vittoriano",
+    "conferma": "legame e fatto: rinfresco per venti persone, foto d'epoca, 50 tonnellate, cannoni, baffi di un metro ciascuno, inaugurazione nel 1911"
+   },
+   {
+    "titolo": "Arte.it, Vittoriano",
+    "url": "https://arte.it/location/vittoriano-400",
+    "conferma": "fatto: banchetto nella pancia del cavallo, febbraio 1911, con il proprietario della fonderia Bastianelli e 21 operai (il nome del sindaco non torna: vedi dubbi)"
+   },
+   {
+    "titolo": "Wikipedia, Vittoriano (letta con l'API)",
+    "url": "https://it.wikipedia.org/wiki/Vittoriano",
+    "conferma": "fatto: rinfresco nel ventre del cavallo, più di venti persone, foto d'epoca; 12 metri per 10, 50 tonnellate; Chiaradia morto nel 1901, finita da Gallori"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Le fonti non sono d'accordo sul giorno: VIVE dice prima di mettere la statua al suo posto (montaggio finito nel 1910), Arte.it febbraio 1911, Wikipedia durante una visita del re Vittorio Emanuele III. Non dire una data precisa e non dire dove stava il cavallo durante il pranzo. Anche il numero cambia: venti (Turismo Roma), ventuno (VIVE), più di venti (Wikipedia), ventuno operai più gli altri (Arte.it): dire «una ventina». VIVE lo chiama pranzo, Arte.it banchetto, Turismo Roma e Wikipedia rinfresco. Non nominare il sindaco: Arte.it, letta in riassunto, sembra indicare Torlonia, ma nel 1911 il sindaco di Roma era Ernesto Nathan. Menu: nessuna fonte, non inventarlo. Stesso monumento della scheda «Fettuccine»: non farli uscire vicini.",
+  "verifica": "confermato dopo la correzione: gli invitati sono «una ventina» (20, 21 o più di 20 secondo la fonte), non «più di venti»; tolti il sindaco (Arte.it sembra indicare Torlonia, ma nel 1911 il sindaco era Nathan), il pranzo «nella fonderia» e «nessuno ci ha più mangiato», che non hanno una fonte",
+  "punteggio": 9.0,
+  "id": "roma-centro--quizzone--che-cosa-fecero-dentro-la-pancia-del-cavallo-dell-",
+  "account": "roma-centro"
  }
 ]
