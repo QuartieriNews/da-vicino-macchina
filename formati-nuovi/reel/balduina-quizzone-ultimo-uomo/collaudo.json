@@ -1,0 +1,40 @@
+{
+ "nome": "bal-ultimo",
+ "rubrica": "il-quizzone",
+ "durata": 66.6,
+ "quando": "2026-12-29T11:52",
+ "movimento": 4.85,
+ "cambi": 29,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 6.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.22,
+ "prima_frase": "Questa chiesa della Balduina è finita in un film dell'orrore!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 125,
+ "pausa_media_s": 0.8,
+ "segui": [
+  26.7,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  26.4,
+  0.4
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "L'ombra gigante cresce sulla facciata vera dal primo fotogramma; la chiesa si riconosce. Il titolo da indovinare con le caselle invita a rispondere. Le braccia dell'ombra alzate sono un po' rigide."
+}
