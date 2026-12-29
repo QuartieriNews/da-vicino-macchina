@@ -1,0 +1,40 @@
+{
+ "nome": "tt-cambio",
+ "rubrica": "perche",
+ "durata": 57.3,
+ "quando": "2026-12-29T04:53",
+ "movimento": 10.57,
+ "cambi": 64,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.4,
+ "inizio_movimento": 9.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.61,
+ "prima_frase": "«Sono stanco, datemi il cambio!» Perché qualcuno l'ha scritto, 8 metri sotto Trastevere?",
+ "ultima_frase": "E tu, in che lavoro l'avresti scritto?",
+ "parole_al_minuto": 133,
+ "pausa_media_s": 0.67,
+ "segui": [
+  21.9,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  21.5,
+  0.38
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
