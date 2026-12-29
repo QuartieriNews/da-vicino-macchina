@@ -14,7 +14,7 @@ def presa(i): return json.load(open(f"{F}/produzione/prese/{i}.json",encoding="u
 def pagina(q): return next(p for p in json.load(open(F+"/ricerca/pagine.json",encoding="utf8"))["pagine"] if p["id"]==q)
 c=sys.argv[1]
 if c=="prepara":
-    i,cart,n=sys.argv[2:5]; D=f"{F}/reel/{cart}"; p=presa(i); N=pagina(p["quartiere"])["nome"]; M=json.load(open(D+"/mix.json")); V=json.load(open(D+"/voce.json"))
+    i,cart,n=sys.argv[2:5]; D=f"{F}/reel/{cart}"; p=presa(i); PG=pagina(p["quartiere"]); N=PG["nome"]; H=f"{N} da vicino" if PG.get("campagna")=="nuove" else p["quartiere"].replace("-","")+"davicino"; M=json.load(open(D+"/mix.json")); V=json.load(open(D+"/voce.json"))
     sh(sys.executable,"tools/calma.py",cart,n,zitto=True)
     T=[(m["t"]+r["parole"][0][1],m["t"]+r["parole"][-1][2]) for r,m in zip(V,M["voce"])]; P=",".join(f"{k}:{T[k][0]-T[k-1][1]:.2f}" for k in range(1,len(T)))
     if os.path.exists(f"{L}/{n}/mix.json"): os.remove(f"{L}/{n}/mix.json")   # se si rilancia si riparte pulito
@@ -30,13 +30,13 @@ if c=="prepara":
         if x.returncode: print("RITAGLIO DA GUARDARE:",x.stderr[-600:])
     mon="crea_quizzone" if qz else "crea_viaggio" if "VIAGGIO" in s else "crea_carta"; m=M["musica"][0]
     env=dict(PAUSE=P,CODA=f"{max(1.6,M['dur']-T[-1][1]):.2f}",DA=str(m.get("da",0)))
-    sh(sys.executable,"tools/nuovo.py",n,n,N.upper(),f"{N} da vicino",p["titolo"],m["f"],mon,env=env,zitto=True)
+    sh(sys.executable,"tools/nuovo.py",n,n,N.upper(),H,p["titolo"],m["f"],mon,env=env,zitto=True)
     # tempi scritti a mano nella scena
     A=[0]+[t for r,m_ in zip(V,M["voce"]) for w in r["parole"] for t in (m_["t"]+w[1],m_["t"]+w[2])]; W=json.loads(re.search(r"window\.PAROLE=(\[.*?\]);",open(f"{L}/{n}/assets/parole.js").read()).group(1)); B=[0]+[t for w in W for t in w[1:3]]; assert len(A)==len(B); A=np.maximum.accumulate(A); B=np.maximum.accumulate(B)
     f=lambda x:round(float(np.interp(x,A,B)+max(0,x-A[-1])),2); mani=[]
     def sposta(z): v=f(float(z.group(2))); mani.append(z.group(0)+" -> "+str(v)); return z.group(1)+str(v)
     s=re.sub(r"(segui:)(\d+\.\d+)",sposta,s); s=re.sub(r"(seg\(t,\s*)(\d+\.\d+)(?=,)",sposta,s); s=re.sub(r"(\b[PT]\d+=)(\d+\.\d+)(?=[,;])",sposta,s)   # anche i passaggi di scena P2=5.30 (28/12: Elodie e Charlot)
-    if mani: open(f"{L}/nuovi/{n}.js","w").write(s); sh(sys.executable,"tools/nuovo.py",n,n,N.upper(),f"{N} da vicino",p["titolo"],m["f"],mon,env=env,zitto=True); print("TEMPI A MANO:",mani)
+    if mani: open(f"{L}/nuovi/{n}.js","w").write(s); sh(sys.executable,"tools/nuovo.py",n,n,N.upper(),H,p["titolo"],m["f"],mon,env=env,zitto=True); print("TEMPI A MANO:",mani)
     # suoni speciali del reel che nel kit non ci sono: stanno nel magazzino (effetti/formati-nuovi-<nome>.mp3 o simili)
     LE=subprocess.run(["git","-C",G,"ls-tree","--name-only","origin/main","effetti/"],capture_output=True,text=True).stdout.split("\n")
     nomi={re.sub(r"(?<=[a-z])([1-9])$",r"-0\1",r.split()[0]) for r in open(D+"/effetti.fx") if len(r.split())>2} if os.path.exists(D+"/effetti.fx") else set()
