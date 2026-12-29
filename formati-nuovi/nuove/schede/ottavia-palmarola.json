@@ -767,5 +767,48 @@
   "punteggio": 7.95,
   "id": "ottavia-palmarola--quizzone--che-cosa-si-produce-dal-2023-al-carcere-minorile-d",
   "account": "ottavia-palmarola"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Santa Maria di Galeria il Papa ha un terreno dieci volte più grande del Vaticano?",
+  "gancio": "Il Papa ha un terreno dieci volte più grande del Vaticano. È a Santa Maria di Galeria.",
+  "domanda": "Perché a Santa Maria di Galeria il Papa ha un terreno dieci volte più grande del Vaticano?",
+  "risposta": "Perché nel 1951 serviva tanto spazio per le antenne di Radio Vaticana. E adesso lì deve arrivare anche un grande impianto solare.",
+  "dettaglio": "Lo inaugurò Pio XII, il 27 ottobre 1957, arrivando da Castel Gandolfo. Secondo Vatican News fu il viaggio più lungo fuori Roma di tutto il suo pontificato.",
+  "sotto": "Il Vaticano intero disegnato dentro il terreno, dieci volte di fila; le antenne con la croce in cima; sotto, i campi coltivati e sopra i pannelli solari sollevati; il filo della corrente che arriva fino a San Pietro.",
+  "storia": "Santa Maria di Galeria è nella campagna a nord-ovest di Roma. L'8 ottobre 1951 l'Italia e la Santa Sede firmano un accordo su un'area di 424 ettari: serve per le antenne di Radio Vaticana. La Città del Vaticano è meno di mezzo chilometro quadrato, questo terreno poco più di quattro: circa dieci volte tanto. Il 27 ottobre 1957 Pio XII arriva da Castel Gandolfo per inaugurare il centro: secondo Vatican News è il suo viaggio più lungo fuori Roma da papa. Il terreno resta suolo italiano, ma è extraterritoriale. Dal 27 maggio 2026 è in vigore l'accordo con l'Italia per un impianto solare con i pannelli sollevati e i campi coltivati sotto: l'obiettivo è dare corrente alla radio e a tutto il Vaticano.",
+  "legame": "Santa Maria di Galeria: il posto si chiama ufficialmente Centro trasmittente di Santa Maria di Galeria.",
+  "luogo": "Centro trasmittente di Radio Vaticana, Santa Maria di Galeria",
+  "S": 9,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Il Post, Il Vaticano vuole produrre la sua energia elettrica (23/6/2026)",
+    "url": "https://www.ilpost.it/2026/06/23/citta-vaticano-stato-chiesa-energia-elettrica-agrivoltaico/",
+    "conferma": "fatto (4,2 km² contro meno di mezzo, dieci volte, pannelli sollevati)"
+   },
+   {
+    "titolo": "Vatican News, I Papi a Santa Maria di Galeria (20/6/2025)",
+    "url": "https://www.vaticannews.va/it/papa/news/2025-06/papi-visite-centro-trasmittente-santa-maria-galeria.print.html",
+    "conferma": "legame, data 27/10/1957, 27 km da Castel Gandolfo, viaggio più lungo"
+   },
+   {
+    "titolo": "Vatican News, Holy See and Italy renewable energy agreement enters into force (28/5/2026)",
+    "url": "https://www.vaticannews.va/en/vatican-city/news/2026-05/vatican-renewable-energy-santa-maria-di-galeria-laudato-si.print.html",
+    "conferma": "data (in vigore dal 27/5/2026), campi coltivati"
+   },
+   {
+    "titolo": "Wikipedia, Santa Maria di Galeria",
+    "url": "https://it.wikipedia.org/wiki/Santa_Maria_di_Galeria",
+    "conferma": "legame, 8/10/1951, 424 ettari, extraterritorialità"
+   }
+  ],
+  "immagini": "Si disegna.",
+  "dubbi": "Dire «terreno del Papa» o «extraterritoriale», mai «territorio del Vaticano»: è suolo italiano. Sulla mappa dei quartieri 2026 il centro è un quartiere a parte, «Radio Vaticana» (Municipio XV), che non è di nessuna pagina: il nome del posto è Santa Maria di Galeria, che è di questa. Le antenne sono già nominate in Chi era? Galeria: qui la storia è la grandezza e il sole. L'impianto non è ancora costruito: dire «arriva», «è previsto». Niente processi sulle onde.",
+  "verifica": "confermato dopo la correzione: tolti i «27 chilometri da Castel Gandolfo» (li scrive Vatican News, ma in linea d'aria sono più di 40); il «viaggio più lungo» va detto con la fonte; nel 1951 fu un accordo, non un regalo; il rapporto col Vaticano è «circa» dieci (4,24 contro 0,44 km²)",
+  "punteggio": 8.4,
+  "id": "ottavia-palmarola--perche--perche-a-santa-maria-di-galeria-il-papa-ha-un-terr",
+  "account": "ottavia-palmarola"
  }
 ]
