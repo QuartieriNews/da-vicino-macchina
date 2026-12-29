@@ -68,8 +68,8 @@ elif c=="consegna":
     t=f"/tmp/didascalia-{n}.txt"; open(t,"w").write(d["didascalia"]); sh(sys.executable,"tools/consegna.py",n,q,i,t,d["variante"],"si")
     NR={"perche":"Perché…?","vip":"I VIP del quartiere","chi-era":"Chi era?","il-quizzone":"Il Quizzone","quizzone":"Il Quizzone","scritto-qui":"Scritto qui"}
     if subprocess.run(["git","-C",G,"pull","-q","--rebase"],capture_output=True).returncode: subprocess.run(["git","-C",G,"rebase","--abort"]); sys.exit("magazzino non allineato: guardare")
-    sh(sys.executable,"tools/salva.py",n,cart,NR.get(p["rubrica"],p["rubrica"]),p["titolo"],"stessa lettura, ritmo calmo")
+    sh(sys.executable,"tools/salva.py",n,cart,NR.get(p["rubrica"],p["rubrica"]),p["titolo"],os.environ.get("NOTA_VOCE","stessa lettura, ritmo calmo"))
     import shutil
     for a,z in ((f"{L}/{n}/collaudo.json","collaudo.json"),(f"{L}/nuovi/{n}.fx","effetti.fx"),(t,"didascalia.txt")):
         if os.path.exists(a): shutil.copy(a,f"{F}/reel/{cart}/{z}")
-    g=lambda *a:subprocess.run(["git","-C",R,*a],capture_output=True,text=True); g("add","formati-nuovi/reel/"+cart); g("commit","-qm",f"ritmo calmo: {cart}"); g("pull","-q","--rebase"); print(g("push","-q").stderr or "salvato",i)
+    g=lambda *a:subprocess.run(["git","-C",R,*a],capture_output=True,text=True); g("add","formati-nuovi/reel/"+cart); g("commit","-qm",os.environ.get("NOTA_VOCE","ritmo calmo")+": "+cart); g("pull","-q","--rebase"); print(g("push","-q").stderr or "salvato",i)
