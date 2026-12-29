@@ -1,0 +1,40 @@
+{
+ "nome": "vip-ferracuti",
+ "rubrica": "vip-del-quartiere",
+ "durata": 64.8,
+ "quando": "2026-12-29T14:55",
+ "movimento": 9.7,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 7.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.16,
+ "prima_frase": "Alla Garbatella, a scuola, la chiamavano per ultima.",
+ "ultima_frase": "E tu, quando si facevano le squadre, ti chiamavano per primo o per ultimo?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.66,
+ "segui": [
+  30.7,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  30.3,
+  0.47
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "il rovesciamento ultima/campionessa si capisce anche senza audio; domanda facile per tutti"
+}
