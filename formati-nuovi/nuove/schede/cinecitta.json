@@ -1249,5 +1249,43 @@
   "punteggio": 9.1,
   "id": "cinecitta--scritto-qui--brucia-l-origine-di-daniele-mencarelli",
   "account": "cinecitta"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché nel Parco degli Acquedotti c'è una scala che scende sottoterra e nessuno può entrarci?",
+  "domanda": "Perché nel Parco degli Acquedotti c'è una scala che scende sottoterra, e non ci può entrare più nessuno?",
+  "risposta": "Perché porta a una tomba romana, quindici metri sotto il prato: la Tomba dei Cento Scalini. Per anni ci hanno buttato la spazzatura, poi l'hanno ripulita e chiusa.",
+  "dettaglio": "Si chiama dei Cento Scalini, ma gli scalini sono settantasei.",
+  "gancio": "Nel Parco degli Acquedotti c'è una grata sul cemento. Sotto, una scala scende per quindici metri. E si racconta che da lì qualcuno gridi ancora aiuto.",
+  "sotto": "La grata nel prato tra l'acquedotto Claudio e la ferrovia, la scala di 76 gradini che scende 15 metri, le tombe scavate lungo la scala, le due gallerie ai lati, la stanza in fondo con tre nicchie e i sarcofagi di marmo; e la spazzatura buttata lì sotto fino ai primi anni Novanta.",
+  "storia": "1876: il principe Alessandro Torlonia, padrone di questi campi, incarica Lorenzo Fortunati di scavare. Vicino al Casale di Roma Vecchia salta fuori una scala che va giù di quindici metri. In fondo c'è una stanza con i sarcofagi di una famiglia: quelli dei figli, Ilarino e Benerio, e uno grande di marmo, preparato per la madre, Mollicia, e per il marito. Lungo la scala ci sono altre tombe, con il simbolo dei cristiani. Più tardi, ai lati, scavano due gallerie. Nel 1903 costruiscono un ingresso in muratura, ma viene danneggiato più volte. Dopo la guerra è abbandonata, e fino ai primi anni Novanta la usano come discarica. Nel 1996 la Pontificia Commissione di Archeologia Sacra la ripulisce, la studia e la sigilla. Resta una leggenda: tre ragazzi scesi di notte a cercare un tesoro, legati a una corda, e qualcuno che la corda la taglia. Si racconta che le voci si sentano ancora.",
+  "legame": "Parco degli Acquedotti, tra l'acquedotto Claudio e la ferrovia, vicino al Casale di Roma Vecchia: quartiere Appio Claudio, pagina Cinecittà.",
+  "luogo": "Parco degli Acquedotti, vicino al Casale di Roma Vecchia",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Il Parco degli Acquedotti (gruppo Pons Iani), Ipogeo di Roma Vecchia",
+    "url": "https://parcodegliacquedotti.com/ipogeo-di-roma-vecchia/",
+    "conferma": "legame, fatto e date: scavi del 1876 per Torlonia, 76 scalini, 15 metri, sarcofagi, ingresso del 1903, sigillata nel 1996, leggenda dei tre ragazzi"
+   },
+   {
+    "titolo": "Comitato per il Parco della Caffarella, Mario Leigheb, Il Parco degli Acquedotti",
+    "url": "https://www.caffarella.it/SitoMario/storarc/lat_v.htm",
+    "conferma": "legame e fatto: tra l'acquedotto di Claudio e la ferrovia, piattaforma di cemento con una grata, immondezzaio fino ai primi anni Novanta, ingresso bloccato"
+   },
+   {
+    "titolo": "Wikipedia, Parco degli Acquedotti e Appio Claudio (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Parco_degli_Acquedotti",
+    "conferma": "legame: la tomba è nel parco, quartiere Appio Claudio"
+   }
+  ],
+  "immagini": "Parco degli Acquedotti e Casale di Roma Vecchia su Commons; l'interno si disegna.",
+  "dubbi": "Gli anni 1876, 1903 e 1996 stanno su una fonte sola (gruppo Pons Iani): a voce meglio «nell'Ottocento» e «negli anni Novanta». La leggenda va detta come leggenda («si racconta»). Un'origine possibile, secondo Pons Iani: due bambini persi nel 1948 nelle gallerie sotto il Quadraro e ritrovati dopo due giorni (è un'ipotesi). Non parlare di messe nere. Non invitare a cercare l'ingresso o a scendere.",
+  "verifica": "confermato dopo la correzione: nella leggenda le grida di aiuto si sentono «ancora oggi», non «di notte» (di notte è la discesa dei tre ragazzi); il sarcofago grande era destinato a Mollicia e al marito, non è detto che siano sepolti lì; le gallerie ai lati sono due e più tarde, il simbolo cristiano è sulle tombe lungo la scala; la discarica è confermata, non che riempisse tutto. L'anno 1876 è in una sola fonte (Pons Iani).",
+  "punteggio": 9.0,
+  "id": "cinecitta--perche--perche-nel-parco-degli-acquedotti-c-e-una-scala-ch",
+  "account": "cinecitta"
  }
 ]
