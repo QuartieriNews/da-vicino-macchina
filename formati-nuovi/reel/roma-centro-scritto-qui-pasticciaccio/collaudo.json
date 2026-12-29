@@ -1,28 +1,28 @@
 {
- "nome": "rc-gadda",
+ "nome": "rf-merulana",
  "rubrica": "scritto-qui",
- "durata": 65.0,
- "quando": "2026-12-29T09:26",
- "movimento": 10.24,
- "cambi": 62,
+ "durata": 66.4,
+ "quando": "2026-12-29T10:59",
+ "movimento": 10.09,
+ "cambi": 61,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
  "lufs": -14.6,
  "picco": -2.3,
- "inizio_movimento": 8.1,
+ "inizio_movimento": 7.9,
  "voce_da": 0.12,
- "prima_frase_fino_a": 4.1,
+ "prima_frase_fino_a": 4.13,
  "prima_frase": "Il giallo famoso di via Merulana non dice chi è l'assassino!",
  "ultima_frase": "E tu, quella targa, l'hai mai vista?",
- "parole_al_minuto": 135,
+ "parole_al_minuto": 133,
  "pausa_media_s": 0.67,
  "segui": [
-  25.6,
-  0.39
+  26.4,
+  0.4
  ],
  "segui_a_voce": [
   "Ma prima di scoprirlo, segui la nostra pagina!",
-  25.2,
+  25.9,
   0.39
  ],
  "parole_capite": 0.96,
@@ -32,9 +32,9 @@
   "gancio": 5,
   "chiarezza": 4,
   "disegno": 5,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 5,
   "finale": 4
  },
- "nota": "I sospettati senza faccia e la lente fermano subito; il filo rosso lega tutte le pagine; molte scene, ma ogni scritta resta il tempo di leggerla"
+ "nota": "Voce registrata di nuovo il 29/12 (una vocale suonava sbagliata), stesso testo e stessa scena, guardato di nuovo sui fotogrammi."
 }
