@@ -2,7 +2,7 @@
 (function(){
 var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,A=C.ancora,S=SOTTO,TAU=Math.PI*2,PI=Math.PI,g,B={},TT=0;
 var {tempo,CR,INK,GI,BO,RO,VE,BL,cerchio,rr,poli,forma,pieno,linea,scritta,con,et,titolo,coriandoli,pinoGrande}=AT;var {uccelli,ruota,lampione,cavallo,treno,binario}=PZ;
-var DUR=47.9,AZ='#2f7fb8';
+var DUR=53.2,AZ='#2f7fb8';
 var tLu=A('lupo'),tPi=A('pimpa'),tCa=A('calimero'),tSuc=A('succede'),tMez=A('mezzocammino'),tFu=A('fumetti'),tQui=A('qui'),tScu=A('scuole'),tPer=A('personaggi'),tE=A('e',2),tStr=A('strade'),tInv=A('inventati'),tHu=A('hugo'),tGi=A('gianluigi'),tCr=A('guido'),tIde=A("l'idea"),tUo=A('uomo'),tBa=A('bambino'),tImp=A('imparato'),tTe=A('tex'),tSi=A('si',1),tMau=A('maurizio'),tCon=A('consorzio'),t02=A('2002'),tRea=A('realizza'),tCol=A('colleziona'),tDi=A('dice'),tPiu=A('più'),tIta=A('italia'),tSce=A('scegliere'),tNo=A('nomi'),tFi=A('fino'),tMi=A('milano'),tSe=A('sergio'),tEd=A('editore'),tIn=A('in',2),tPz=A('piazza',1),tPaz=A('pazienza'),tFt=A('fumetto'),tGr=A('grandi',1),tPan=A('pannelli'),tSg=A('signor'),tBo=A('bonaventura'),tWi=A('winx'),tTu=A('tu,'),tVia=A('via',2),tAb=A('abitare');
 tE=A('le',1)-.10;tSi=A('chiama')-.12;tIn=tPz-.14;tVia=A('quale');
 var P2=tSuc-.16,P3=tQui-.14,P4=tE-.06,P5=tHu-.42,P6=tIde-.16,P7=tBa-.36,P8=tSi-.10,P9=tCol-.16,P10=tCol+3.52,P11=tSe-.34,P12=tIn-.06,P13=tFt-.36,P14=tSg-.30,P15=tTu-.30;
@@ -31,7 +31,7 @@ function s1(t){g.save();var v=vista(t,[[0,[1.05,540,930]],[1.0,[1.0,540,900]],[t
  insegna(540,980,'Lupo Alberto',t,tLu-.14,RO);insegna(1760,980,'La Pimpa',t,tPi-.12,AZ);insegna(2980,980,'Calimero',t,tCa-.12,'#c9731f');
  [[0,tLu],[1,tPi],[2,tCa]].forEach(function(q){polvere(SX[q[0]],1070,t,q[1]+.02,12)});
  for(i=0;i<16;i++){var x=((i*263+t*(60+i%3*10))%4100)-420,y=1640+(i%4)*76;C.attore(B.kid[i%4],x,y,430+(i%4)*24,{passo:t*3+i*1.7,b1:PI*.72+Math.sin(t*3+i)*.2,b2:i%3?-.75+Math.sin(t*3+i)*.16:.7,l:170})}g.restore();
- scoppio(218,1010,104,'DRIIIN!',62,E.back(seg(t,.02,.22))*(1-E.i(seg(t,1.7,1.95)))*(1+.06*Math.sin(t*26)),GI,CR,-.12);
+ scoppio(218,1010,104,'DRIIIN!',62,E.back(seg(t,.02,.22))*(1-E.i(seg(t,1.77,1.95)))*(1+.06*Math.sin(t*26)),GI,CR,-.12);
  titolo(tLu-.34,function(){C.strip('A scuola da',540,436,92,{bg:GI,r:-.02});C.lettere('LUPO',540,660,184,[RO,BL],{max:900,st:1,t:t,balla:1});C.lettere('ALBERTO!',540,838,172,[BL,RO],{max:960,st:1,t:t,balla:1})})}
 /* 2: la collina di Mezzocammino si riempie di nuvolette */
 var NU=[[200,990,230,150,'BANG!'],[530,900,250,160,'ciao!'],[856,1010,230,150,'SPLASH'],[350,720,220,140,'?!'],[720,700,230,150,'GULP'],[170,1330,210,140,'SOB'],[900,1340,220,140,'WOW!'],[540,1390,240,150,'eccì!'],[150,800,190,130,'zzz…'],[930,820,190,130,'OPS']];
