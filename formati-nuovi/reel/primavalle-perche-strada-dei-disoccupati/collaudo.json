@@ -1,0 +1,40 @@
+{
+ "nome": "pv-strada",
+ "rubrica": "perche",
+ "durata": 63.8,
+ "quando": "2026-12-29T02:45",
+ "movimento": 7.43,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -1.8,
+ "inizio_movimento": 6.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.35,
+ "prima_frase": "Perché a Primavalle una strada l'hanno cominciata i disoccupati, senza paga?",
+ "ultima_frase": "E tu, che nome daresti a una strada di Primavalle?",
+ "parole_al_minuto": 132,
+ "pausa_media_s": 0.67,
+ "segui": [
+  29.9,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.4,
+  0.46
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Si capisce anche senza audio: la busta da 0 lire, lo striscione SCIOPERO che si capovolge, il cartello che diventa targa. Movimento 7,4, nessun tratto fermo, 132 parole al minuto. Punto debole: per un secondo due punti interrogativi piccoli toccano la striscia gialla. I venti giorni hanno una fonte sola, per questo la voce dice «secondo una storica»."
+}
