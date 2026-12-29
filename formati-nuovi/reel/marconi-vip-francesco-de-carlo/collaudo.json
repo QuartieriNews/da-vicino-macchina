@@ -1,0 +1,40 @@
+{
+ "nome": "ma-decarlo",
+ "rubrica": "vip-del-quartiere",
+ "durata": 66.9,
+ "quando": "2026-12-29T11:20",
+ "movimento": 10.0,
+ "cambi": 64,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 22.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.13,
+ "prima_frase": "Uno del Portuense a far ridere l'America, da Jimmy Fallon!",
+ "ultima_frase": "E tu, dalla televisione americana, chi saluti nel quartiere?",
+ "parole_al_minuto": 131,
+ "pausa_media_s": 0.66,
+ "segui": [
+  26.4,
+  0.39
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  25.9,
+  0.39
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Gancio: uno del Portuense da Jimmy Fallon, dal primo secondo; corsa dal quartiere a New York. Ciao mamma e il papa' che non dice se ha riso sono i due momenti forti. Rifatto una volta: era troppo agitato."
+}
