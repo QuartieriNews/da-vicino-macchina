@@ -1,0 +1,26 @@
+A Spinaceto i pedoni dovevano camminare per aria!
+Su percorsi rialzati, dai servizi fino alle case.
+Il progetto è del 1965: una città tutta in fila, in mezzo alla campagna.
+Le prime case arrivano in pochi anni. Il primo palazzo dei servizi, solo nel 1981!
+E i passaggi per aria, che fine hanno fatto?
+Ma prima, segui la nostra pagina!
+Mai costruiti. Sono rimasti sulla carta!
+Sotto il viadotto, invece, spunta una villa romana, con i mosaici!
+Il futuro doveva stare per aria. Il passato era lì sotto.
+Nel 1983 una ricerca chiede agli abitanti: chi vuole andarsene? Solo uno su dieci!
+Dieci anni dopo ci arriva Nanni Moretti, in Vespa: «Spinaceto, pensavo peggio!»
+E tu, la prima volta a Spinaceto, che cosa hai pensato?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «A Spinaceto i pedoni dovevano camminare per aria!» (e a schermo tre persone e un cane passeggiano nel vuoto, tra le nuvole)
+
+FONTI (aperte il 29/12/2026)
+- Progetto del 1965, «città lineare immersa nella campagna», percorsi pedonali sopraelevati «per collegare la spina dei servizi con le residenze e le zone verdi», «questi non sono stati realizzati»; primi edifici 1966-1969, scuole 1968-1970; primo edificio dei servizi solo nel 1981; Censis 1983 (il 10% lascerebbe volentieri il quartiere); villa romana di 1.200 mq sotto il viadotto, mosaici interrati; «Spinaceto. Pensavo peggio»: Vediromainbici, scheda «Spinaceto» di Piero Tucci, https://www.vediromainbici.it/Storico/2012%20Schede/2012.01.08%20Spinaceto.pdf (cita la guida di Piero Ostilio Rossi)
+- Villa sotto il ponte di viale dei Caduti per la Resistenza, identificata con le indagini del 1982-1983, circa 1.200 mq, mosaici bianchi e neri a disegno geometrico (disegnati cosi' nel reel), ninfeo, sarcofagi: Il Fatto Quotidiano, 1/10/2013, https://www.ilfattoquotidiano.it/2013/10/01/spinaceto-villa-romana-e-parco-di-erbe-spontanee-e-immondizia/729105/
+- La battuta di «Caro diario»: Il Foglio, 2/4/2021, https://www.ilfoglio.it/cronaca/2021/04/02/news/a-spinaceto-sulle-tracce-di-biot-pochi-russi-e-molto-cemento-2121631/
+- Progetto 1965, realizzazione 1967-90: Vediromainbici, «Roma dopo l'Unità 4», https://www.vediromainbici.it/Storico/2011%20Schede/2011.06.12%20Roma%20dopo%20l%20Unita%204.pdf
+- FATTO IN PIU': la villa e' venuta fuori negli stessi anni in cui apriva il primo palazzo dei servizi (1981 e 1982-83)
+DUBBI: i passaggi mai costruiti stanno in una fonte sola (la scheda, che cita Rossi). Le scuole arrivarono prima dei servizi: per questo «il primo palazzo dei servizi». I palazzi e i colori sono inventati. Chi guida il motorino e' un burattino generico, senza copiare le scene del film
+ZONA: Spinaceto (ricerca.py dove)
+Un viaggio unico con S.vista: in alto la passeggiata (WY 40), la strada (GY 1470), la villa (VY 2230); in mezzo il foglio del progetto (carta), che si srotola e si riarrotola
+Montaggio: cut.py calma ; CODA=2.0 ; musica vip-pop-cool-01 ; crea_viaggio ; eventi.mjs con spi-aria.fx (anche belato: prima python3 tools/belato.py)
+RIUSO: pedoni con cane, palla e borsa della spesa (camminano, si stupiscono, cadono), percorso rialzato a pezzi, viadotto con le auto, mosaico in prospettiva scoperto dal pennello, palazzo con dieci finestre abitate, cartello del quartiere, foglio azzurro del progetto con le case che si alzano, pecore
