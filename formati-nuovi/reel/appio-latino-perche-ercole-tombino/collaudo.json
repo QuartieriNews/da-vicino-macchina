@@ -1,0 +1,40 @@
+{
+ "nome": "al-ercole",
+ "rubrica": "perche",
+ "durata": 65.0,
+ "quando": "2026-12-29T12:32",
+ "movimento": 8.64,
+ "cambi": 55,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.4,
+ "inizio_movimento": 5.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.27,
+ "prima_frase": "In via Latina, all'Appio Latino, sotto un tombino, c'è... Ercole!",
+ "ultima_frase": "E tu, ci sei mai passato sopra senza saperlo?",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.64,
+ "segui": [
+  8.5,
+  0.13
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  31.9,
+  0.49
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Le dita che spingono il tombino tengono dal primo fotogramma, poi esce Ercole; un mondo solo in sezione, con l'affresco vero nella sala. Meta' bassa dello schermo un po' vuota nelle scene del cantiere e del Vaticano."
+}
