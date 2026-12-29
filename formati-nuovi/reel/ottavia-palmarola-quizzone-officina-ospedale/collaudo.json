@@ -1,0 +1,40 @@
+{
+ "nome": "op-officina",
+ "rubrica": "il-quizzone",
+ "durata": 58.9,
+ "quando": "2026-12-29T04:48",
+ "movimento": 3.71,
+ "cambi": 20,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.5,
+ "inizio_movimento": 4.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.42,
+ "prima_frase": "A Santa Maria di Galeria, un'officina è diventata un ospedale!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 123,
+ "pausa_media_s": 0.85,
+ "segui": [
+  21.3,
+  0.36
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  20.9,
+  0.36
+ ],
+ "parole_capite": 0.99,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Il cartello che si gira da officina a ospedale fa la domanda gia' senza audio; il film lo conoscono tutti, la piazza quasi nessuno. Punto debole: sotto i bordi strappati della risposta si vede un resto della scritta della carta."
+}

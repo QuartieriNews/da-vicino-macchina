@@ -1,0 +1,32 @@
+A Santa Maria di Galeria, un'officina è diventata un ospedale!
+Stesso palazzo, stessa piazza: è il trucco di un film comico.
+Ma quale film?
+Mediterraneo, Il ciclone, o Tre uomini e una gamba?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+Tre uomini e una gamba!
+Nella storia vanno da Milano fino in Puglia. Ma quella piazza è qui, vicino a Ottavia.
+Prima è l'officina dove riparano la macchina. Poi, l'ospedale.
+E la fontana dove si siedono a parlare, di notte? È nella stessa piazza.
+Il cinema ha scelto questo borgo più volte, perché non ha costruzioni moderne.
+Raddoppi?
+Nel 1962, da quella piazza, passa di notte la macchina di un altro film famosissimo.
+Quale?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Officina o ospedale? Lo stesso palazzo che cambia cartello: ma dov'è?»
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- Il Davinotti, location verificate di «Tre uomini e una gamba» (davinotti.com/forum/location-verificate/tre-uomini-e-una-gamba/50003583 e /location/tre-uomini-e-una-gamba-1997): piazza di Santa Maria di Galeria, «dove siedon di notte sulla fontana e dove ci sono anche ospedale e officina»; commento di Iena, 9/6/2009: «è stato spacciato per ospedale lo stesso edificio che, poco prima, era stato utilizzato come officina»
+- Lazio Eventi, «Dove è stato girato Tre uomini e una gamba?»: l'officina e' a Santa Maria di Galeria
+- it.wikipedia.org «Santa Maria di Galeria»: borgo scelto «per la totale assenza di costruzioni moderne»; elenco dei film, tra cui Il sorpasso (1962) e Tre uomini e una gamba (1997); Municipio XIV
+- it.wikipedia.org «Tre uomini e una gamba»: 1997, viaggio da Milano alla Puglia (Gallipoli)
+- Il Davinotti, «Il sorpasso»: la piazza dove passano in auto di notte
+- Zona: ricerca.py dove «Santa Maria di Galeria» = Ottavia Palmarola
+FATTO IN PIU' cercato oggi: lo stesso edificio fa l'officina e l'ospedale (nella scheda c'era solo la piazza)
+RISPOSTE: C, Tre uomini e una gamba. Mediterraneo e Il ciclone non sono nell'elenco dei film girati nel borgo. Raddoppio: «Il sorpasso»
+DUBBI: che officina e ospedale siano lo stesso edificio lo dice un solo appassionato del Davinotti. Non detto: il video dei Depeche Mode (solo Wikipedia, non ritrovato altrove), il modello dell'auto del Sorpasso (Cinquecento o Seicento, fonti discordi), se la fontana c'e' ancora oggi
+DISEGNI: nessun attore, nessuna scena copiata: tre uomini uguali con cappello e baffi e una gamba da tavolo
+MONTAGGIO: cut.py calma; PAUSE="5:3.6,14:0.5"; musica vip-swing-giocoso-01; voce Umbriel; effetti_quiz_auto.py piu' i suoni di effetti.fx; ciak-01 (effetti/esperimento-ciak-01) e sirena-01 (effetti/formati-nuovi-sirena-lontana-01, primi 2,2 s) in kit/sfx
+ATTENZIONE: A('ma') trova anche «Maria» e «macchina»: per le parole corte usare eq(parola, da quale secondo)
+PEZZI RIUSABILI: palazzo con il cartello che si gira (palazzo), fontana di giorno e di notte, gazza con il berretto (mascotte), ciak, popcorn, cartina d'Italia con la Sardegna, piazza di notte (notteP), tromba d'aria con i girasoli, isola greca
