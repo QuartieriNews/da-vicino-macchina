@@ -1,0 +1,40 @@
+{
+ "nome": "ta-flaiano",
+ "rubrica": "scritto-qui",
+ "durata": 61.4,
+ "quando": "2026-12-29T08:15",
+ "movimento": 9.2,
+ "cambi": 57,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 4.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.01,
+ "prima_frase": "Nel quartiere Talenti, via Ugo Ojetti finisce in un fosso!",
+ "ultima_frase": "E tu, a Talenti, in quale scrittore abiti?",
+ "parole_al_minuto": 145,
+ "pausa_media_s": 0.66,
+ "segui": [
+  32.3,
+  0.53
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  31.9,
+  0.52
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "la macchina che cade nel fosso ferma subito chi scorre; una scena nuova ogni 4 secondi; il colpo di scena della targa per Flaiano e la domanda facile chiudono bene; corretti i cartelli troppo pieni e la scena delle targhe che copriva il volto"
+}
