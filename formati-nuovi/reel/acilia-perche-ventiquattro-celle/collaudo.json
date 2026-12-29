@@ -1,0 +1,40 @@
+{
+ "nome": "ac-celle",
+ "rubrica": "perche",
+ "durata": 64.2,
+ "quando": "2026-12-29T15:04",
+ "movimento": 7.99,
+ "cambi": 50,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.4,
+ "inizio_movimento": 23.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.03,
+ "prima_frase": "Sotto Dragoncello ci sono 24 celle, e nessuna ha una finestra!",
+ "ultima_frase": "Secondo te, a che cosa servivano quelle celle?",
+ "parole_al_minuto": 129,
+ "pausa_media_s": 0.66,
+ "segui": [
+  32.8,
+  0.51
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  32.9,
+  0.51
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il cane scava, si cade sotto e le 24 celle si accendono una a una: si capisce anche senza audio. L'ombra dietro la porta sembra una persona e invece e' un'anfora: la risposta si vede, subito dopo l'invito. La prigione resta un'ipotesi, tono sobrio. Finale: domanda da indovinare, non un ricordo."
+}
