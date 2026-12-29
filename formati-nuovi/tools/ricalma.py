@@ -17,6 +17,7 @@ if c=="prepara":
     i,cart,n=sys.argv[2:5]; D=f"{F}/reel/{cart}"; p=presa(i); N=pagina(p["quartiere"])["nome"]; M=json.load(open(D+"/mix.json")); V=json.load(open(D+"/voce.json"))
     sh(sys.executable,"tools/calma.py",cart,n,zitto=True)
     T=[(m["t"]+r["parole"][0][1],m["t"]+r["parole"][-1][2]) for r,m in zip(V,M["voce"])]; P=",".join(f"{k}:{T[k][0]-T[k-1][1]:.2f}" for k in range(1,len(T)))
+    if os.path.exists(f"{L}/{n}/mix.json"): os.remove(f"{L}/{n}/mix.json")   # se si rilancia si riparte pulito
     os.makedirs(f"{L}/{n}/assets/img",exist_ok=True); s=open(f"{L}/nuovi/{n}.js").read(); qz="QUIZ.quizzone" in s
     if os.path.exists(D+"/stile.css"): open(f"{L}/{n}/stile.css","w").write(open(D+"/stile.css").read())
     if os.path.exists(D+"/ritaglio.py"):

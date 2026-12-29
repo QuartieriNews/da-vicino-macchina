@@ -4,6 +4,10 @@ d=sys.argv[1]; L="/home/claude/lab"; s=open(f"{L}/{d}/scena.js").read(); w=re.se
 def A(x,n=0): return [q[1] for q in W if q[0].lower().startswith(x)][n]
 V={"DUR":dur}
 for k,q,x,n in re.findall(r"(t\w+)=A\((['\"])(.*?)\2(?:,(\d+))?\)",s): V[k]=A(x.replace("\\'","'"),int(n or 0))
+for k,e in re.findall(r"\b(t[A-Z]\w*)=([\w.+*/ -]+?)(?=[,;])",s):   # tempi ricavati da altri (tE=t92-.26)
+    if k not in V:
+        try: V[k]=eval(e,{},V)
+        except Exception: pass
 def ev(e): return eval(e,{},V)
 def pr(k): return re.search(r"[,{]"+k+r":(\[[^\]]*\]|[^,]+)",s[re.search(r"QUIZ\.(quizzone|falsa)\(\{",s).start():])[1]
 if "QUIZ.quizzone(" in s:
