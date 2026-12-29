@@ -1,0 +1,40 @@
+{
+ "nome": "ce-forte",
+ "rubrica": "il-quizzone",
+ "durata": 62.4,
+ "quando": "2026-12-29T08:16",
+ "movimento": 4.73,
+ "cambi": 24,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -1.6,
+ "inizio_movimento": 6.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.18,
+ "prima_frase": "A Centocelle una festa entra in un forte militare, e non esce più!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.85,
+ "segui": [
+  24.0,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  23.5,
+  0.38
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La festa che entra dal portone e la porta che si chiude fanno il gancio; il soldato che dorme accanto al cannone fiorito e' la sorpresa finale"
+}
