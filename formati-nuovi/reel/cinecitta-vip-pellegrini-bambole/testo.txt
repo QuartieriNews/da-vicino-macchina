@@ -1,0 +1,32 @@
+Nel quartiere Cinecittà, un bambino staccava la testa alle bambole!
+Non per cattiveria: gli serviva un pallone.
+E la sorella? Furiosa!
+Per lui tutto era un pallone: gli regalavano una macchinina, e giù calci.
+A otto anni, la Roma manda gli osservatori a vederlo.
+Lo provano per cinque mesi, con bambini più grandi di lui. Poi, bisogna aspettare una lettera.
+Ogni giorno lui controlla la posta.
+Arriverà, quella lettera?
+Ma prima di scoprirlo, segui la nostra pagina!
+Sì! Un giorno, a luglio, la lettera arriva. E lui è Lorenzo Pellegrini!
+Il suo mito è De Rossi. E da grande, in campo, ci gioca insieme.
+Poi diventa capitano. E nel 2022, a Tirana, alza la prima Conference League della storia!
+Chissà se la sorella l'ha perdonato.
+E tu, da piccolo, che cosa usavi come pallone?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Via la testa… alle bambole?!» (la testa di una bambola salta via e un bambino ci palleggia)
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- Le bambole, due testi diversi suoi: Romanews, maggio 2022, lettera con Edoardo Bove (https://www.romanews.eu/pellegrini-e-bove-raccontano-roma-e-una-questione-di-cuore-la-citta-e-immortale-bambini-parlano-con-i-supereroi-noi-con-totti/, anche su siamolaroma.it): «tra le bambole di mia sorella a cui staccavo la testa per utilizzarla come pallone»; asroma.com, 9/1/2020, intervista alla Gazzetta (https://asroma.com/en/news/56711/pellegrini-on-his-ambitions-his-earliest-memories-his-toughest-moments-and-more): «My sister used to hate me because she said I would break her dolls to use the heads as balls»
+- Macchinina, otto anni, osservatori, cinque mesi con i Pulcini, posta ogni giorno, lettera a luglio, «cresciuto a Cinecittà», De Rossi come riferimento: The Players' Tribune, 10/12/2021 (https://www.theplayerstribune.com/posts/lorenzo-pellegrini-roma-soccer-serie-a), in italiano su Romanews (https://www.romanews.eu/pellegrini-si-racconta-voglio-seguire-la-carriera-di-totti-non-esiste-una-squadra-piu-grande-della-roma/). La lettera della Roma anche in asroma.com 2020 e nel testo del 2022
+- Cinecittà: anche asroma.com 2020 («We lived in Cinecitta»), Corriere dello Sport 28/5/2026, Donna Glamour («cresciuto nel quartiere Cinecittà»)
+- De Rossi: Corriere dello Sport, 22/8/2017 («Cresciuto con il poster di De Rossi in camera»); compagni di squadra dal ritorno alla Roma nel 2017 al 2019
+- Capitano dal 2021: Corriere dello Sport 28/5/2026, romapress.net. Tirana, 25/5/2022: Sky Sport 27/5/2022 («a Tirana ha sollevato il trofeo», miglior giocatore della stagione), Wikipedia (prima edizione, 1-0 al Feyenoord). A fine 2026 gioca ancora nella Roma (Corriere dello Sport, 26/12/2026, solo titolo)
+DISCORDE: 8 anni (lettera del 2021) o 9 (Wikipedia, intervista del 2020) per l'ingresso: a voce si dicono gli 8 anni degli osservatori
+NON DETTO: lo stop per motivi di salute a 16 anni (nel reel vecchio c'era: tolto, niente malattie), la figurina di Totti mai trovata (una fonte sola), «Cinecittà Est» (nessuna delle fonti aperte lo dice), i contratti, i fischi
+ZONA: Cinecittà (ricerca.py dove)
+DISEGNO: cameretta, regalo, porta, osservatori, cassetta e lettera sono messe in scena; nessuno stemma, coppa generica (non è quella vera), burattini al posto dei volti
+FOTO (magazzino): immagini/vip-lo-stadio-olimpico-03.jpg (DoubleJack92, CC BY-SA 4.0), immagini/vip-tirana-l-arena-kombetare-01.jpg (MercedesBenz240, CC BY-SA 4.0): si preparano con ritaglio.sh
+VOCE: Umbriel (Gemini), una lettura
+Montaggio: cut.py calma ; CODA=1.9 ; musica vip-funk-scherzoso-01 ; crea_carta ; effetti.fx + eventi.mjs, più applausi (chi-era-applausi-all-opera-01 e 02) e timbro (perche-colpo) in mix.json
+RITMO: la prima versione era troppo agitata (movimento 12,7, cambi 81%): raggi quasi fermi, telecamera più corta e giorno/notte sfumato hanno portato a 9,1 e 59%
+RIUSO nella scena: bambola di pezza (testaB, corpoB), testa che diventa pallone, regalo che si apre, porta di casa, lattina, arancia, calze a palla, carta appallottolata, busta con le ali, cassetta della posta che si apre, foglio con timbro, poster che prende vita, foto incorniciata (foto), palazzi

@@ -1,0 +1,40 @@
+{
+ "nome": "cine-pelle",
+ "rubrica": "vip-del-quartiere",
+ "durata": 63.7,
+ "quando": "2026-12-29T19:54",
+ "movimento": 9.09,
+ "cambi": 59,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 4.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.77,
+ "prima_frase": "Nel quartiere Cinecittà, un bambino staccava la testa alle bambole!",
+ "ultima_frase": "E tu, da piccolo, che cosa usavi come pallone?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.65,
+ "segui": [
+  33.3,
+  0.52
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  32.9,
+  0.52
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Nel primo secondo la testa della bambola salta via e diventa un pallone: si capisce anche senza audio, e la sorella furiosa fa ridere. La cassetta della posta tiene la domanda fino all'invito. Punti meno forti: dopo il nome la parte Tirana è più nota, e dal minuto 45 le scene sono brevi."
+}
