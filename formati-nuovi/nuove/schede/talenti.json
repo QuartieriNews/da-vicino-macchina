@@ -694,5 +694,48 @@
   "punteggio": 9.0,
   "id": "talenti--quizzone--quale-di-questi-posti-starebbe-tutto-dentro-il-par",
   "account": "talenti"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Talenti c'erano i taxi di New York?",
+  "domanda": "Perché in via Ugo Ojetti, a Talenti, c'erano i taxi gialli di New York?",
+  "gancio": "In via Ugo Ojetti, a Talenti, un giorno sono comparsi i taxi gialli di New York.",
+  "risposta": "Perché per un film un grande negozio di moda di via Ugo Ojetti è diventato la boutique Gucci della Quinta Strada: Talenti ha fatto la parte di New York.",
+  "dettaglio": "Quel negozio era nato come piccola merceria di quartiere. Il suo sito racconta che il film ha occupato tutta la struttura, 2.500 metri quadri, per circa due mesi.",
+  "sotto": "Dietro la finta New York: i teli blu giganti al posto dei grattacieli di Manhattan e, dietro i teli, i palazzi di Talenti. Prima ancora: la piccola merceria da cui è cominciato tutto.",
+  "storia": "È la fine di marzo del 2021. In via Ugo Ojetti, verso via Renato Fucini, arrivano Chevrolet gialle anni Ottanta con la scritta «City Taxi». Si gira House of Gucci, di Ridley Scott, con Lady Gaga, Adam Driver e Al Pacino. Un grande negozio di moda della via diventa la boutique Gucci sulla Quinta Strada, e il panorama di Manhattan si ricrea con enormi teli blu. Le vetrine sono coperte da tendoni scuri, la zona è chiusa al traffico, i curiosi riempiono i marciapiedi e i vigili fanno fatica a tenerli. Il negozio si chiama Zita Fabiani: era cominciato con una piccola merceria a Talenti, ed è in via Ugo Ojetti dal 1984.",
+  "legame": "Talenti, via Ugo Ojetti, tra via Renato Fucini e largo Pugliese: il cuore del quartiere Talenti.",
+  "luogo": "via Ugo Ojetti (negozio Zita Fabiani, civico 183 secondo il sito)",
+  "S": 10,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Italy for Movies, A Roma Talenti rinasce la Fifth Avenue per The House of Gucci (31/3/2021)",
+    "url": "https://www.italyformovies.it/news/detail/673/a-roma-talenti-rinasce-la-fifth-avenue-per-the-house-of-gucci",
+    "conferma": "legame e fatto: boutique Gucci sulla Fifth Avenue, teli blu per Manhattan, taxi gialli, via Ugo Ojetti e via Fucini"
+   },
+   {
+    "titolo": "Agenzia Nova, Set super blindato per House of Gucci nel quartiere Talenti (30/3/2021)",
+    "url": "https://www.agenzianova.com/news/a-roma-set-super-blindato-per-house-of-gucci-nel-quartiere-talenti/",
+    "conferma": "legame e data: negozio Zita Fabiani, tendoni scuri, riprese fino al 3 aprile, vie chiuse"
+   },
+   {
+    "titolo": "Il Messaggero, Lady Gaga a Talenti nel set di via Ugo Ojetti",
+    "url": "https://www.ilmessaggero.it/roma/news/roma_lady_gaga_via_ugo_ojetti_film_gucci_ultimissime-5869540.html",
+    "conferma": "fatto: Chevrolet gialle anni Ottanta con la scritta City Taxi, curiosi e vigili"
+   },
+   {
+    "titolo": "Zita Fabiani, l'azienda",
+    "url": "https://www.zitafabiani.it/it/azienda",
+    "conferma": "fatto: dalla piccola merceria a Talenti a via Ugo Ojetti nel 1984; film in tutta la struttura, 2.500 mq, circa due mesi"
+   }
+  ],
+  "immagini": "Nessuna foto del film o delle attrici: si disegna tutto (taxi giallo, telo blu, vetrina). Niente marchi.",
+  "dubbi": "I taxi parcheggiati erano due e nella scena se ne usava uno solo: non disegnare una fila di taxi. Il negozio è Zita Fabiani; Insight, nome usato da una fonte, è il suo negozio nuovo. Le riprese in strada sono durate pochi giorni, fino al 3 aprile; i due mesi li dice il negozio e riguardano tutta la struttura. Non raccontare la trama del film (nasce da un fatto di cronaca nera): basta «un film su una famiglia della moda».",
+  "verifica": "confermato",
+  "punteggio": 9.75,
+  "id": "talenti--perche--perche-a-talenti-c-erano-i-taxi-di-new-york",
+  "account": "talenti"
  }
 ]
