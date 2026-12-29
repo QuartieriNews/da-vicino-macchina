@@ -1,0 +1,40 @@
+{
+ "nome": "sbpm-galline",
+ "rubrica": "il-quizzone",
+ "durata": 54.1,
+ "quando": "2026-12-29T06:05",
+ "movimento": 3.6,
+ "cambi": 17,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.8,
+ "picco": -2.3,
+ "inizio_movimento": 3.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.04,
+ "prima_frase": "Il carcere di Rebibbia fa un'asta. Ne vende centosessanta!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 139,
+ "pausa_media_s": 0.63,
+ "segui": [
+  14.7,
+  0.27
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  14.2,
+  0.26
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il banditore, il telo che si muove e il 160 fermano; le galline che saltano il muro sono il momento migliore. Nel raddoppio gli scaffali restano vuoti due secondi."
+}
