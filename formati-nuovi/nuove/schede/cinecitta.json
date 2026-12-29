@@ -1091,5 +1091,54 @@
   "punteggio": 9.35,
   "id": "cinecitta--perche--perche-nel-parco-degli-acquedotti-c-e-un-laghetto",
   "account": "cinecitta"
+ },
+ {
+  "titolo": "Di che colore era il tram che da Termini portava a Cinecittà?",
+  "domanda": "Di che colore era il tram che da Termini portava a Cinecittà?",
+  "a": "Azzurro",
+  "b": "Verde",
+  "c": "Rosso",
+  "giusta": "a",
+  "gancio": "Prima della metro, a Cinecittà si arrivava in tram. Uno di quei tram Fellini lo ha fatto tagliare a metà.",
+  "spiegazione": "Erano i tram azzurri della Stefer, la società dei tram dei Castelli Romani. L'ultimo servizio finisce il 15 febbraio 1980. Il giorno dopo apre la metro A, che fa lo stesso percorso sotto terra.",
+  "raddoppio": "Perché Fellini fece tagliare a metà uno di quei tram?",
+  "raddoppio_risposta": "Per girare il film «Intervista»: lo montò su un camion e diventò un set che camminava.",
+  "epoca": "1980 e 1987",
+  "tema": "trasporti",
+  "storia": "Per anni il tram della Stefer parte da Termini e arriva a Cinecittà. È azzurro. Il 15 febbraio 1980 fa l'ultima corsa, e la mattina dopo, alle cinque e mezza, parte la metro A da Ottaviano a Cinecittà. Nel 1987 esce «Intervista», il film in cui Fellini ricorda i suoi inizi. A Cinecittà la prima volta c'era andato da giovane giornalista, per un'intervista. Per il film vuole il tramvetto azzurro: ne fa tagliare uno a metà e lo fa montare su un camion. Un altro tram di quelli, la vettura 312 del 1935, è stato rimesso a nuovo, e nel 2010 è tornato in strada: a Torino.",
+  "legame": "Cinecittà, il capolinea del tram sulla Tuscolana davanti agli studi (quartiere Cinecittà, della pagina Cinecittà).",
+  "luogo": "Piazzale di Cinecittà, via Tuscolana",
+  "S": 8,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "CinemaItaliano.info, Fellini e il tram: «Intervista», a bordo del 312 per Cinecittà",
+    "url": "https://www.cinemaitaliano.info/news/19179/favicon.ico?V=2",
+    "conferma": "legame e fatto: il tram azzurro per Cinecittà, il deposito dell'Alberone, il tram tagliato a metà e montato su un camion, la 312 a Torino"
+   },
+   {
+    "titolo": "Ferrovie.it, articolo di David Campione sulla motrice Stefer 404",
+    "url": "https://www.ferrovie.it/portale/articoli/1020/pdf",
+    "conferma": "data: fine del servizio Termini-Cinecittà il 15 febbraio 1980"
+   },
+   {
+    "titolo": "Panorama, La storia e le immagini della tramvia dei Castelli Romani",
+    "url": "https://www.panorama.it/lifestyle/la-storia-e-le-immagini-della-tramvia-dei-castelli-romani-foto",
+    "conferma": "fatto: la livrea blu delle vetture Stefer"
+   },
+   {
+    "titolo": "Wikipedia, Linea A della metropolitana di Roma",
+    "url": "https://it.wikipedia.org/wiki/Linea_A_(metropolitana_di_Roma)",
+    "conferma": "data: apertura il 16 febbraio 1980 alle 5:30, da Ottaviano a Cinecittà"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Panorama parla di livrea blu, CinemaItaliano di tram azzurri: per la domanda va bene «azzurro», e verde e rosso sono sbagliati in ogni caso. CinemaItaliano scrive che il tram fu sostituito dalla linea B: è un errore, è la A. Il tram tagliato non è la 312. Non ridisegnare gli attori né le scene del film.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione. Domanda, risposta giusta, spiegazione e raddoppio sono confermati (CinemaItaliano: tram azzurri della Stefer da Termini a Cinecittà, tram tagliato a metà e montato su un camion per «Intervista»; Wikipedia: ultima corsa il 15 febbraio 1980, metro A il 16 febbraio alle 5:30 da Ottaviano a Cinecittà, percorso che ricalca sotto terra quello del tram). Verde e rosso: nessuna fonte riaperta li dà per questi tram. Corretta solo la storia: la fonte riaperta lega il deposito dell'Alberone alla vettura 312, non al tram scelto da Fellini; e che la 312 «gira ancora» viene da un articolo del 2013, quindi si dice solo che è tornata in strada nel 2010. «Davanti agli studi» non riscontrato alla lettera: nella storia diventa «arriva a Cinecittà». Nota: dal novembre 1976 il servizio era passato dalla Stefer all'Acotral, quindi non dire che nel 1980 era ancora della Stefer. Non riaperte: Ferrovie.it e Panorama.",
+  "punteggio": 8.6,
+  "id": "cinecitta--quizzone--di-che-colore-era-il-tram-che-da-termini-portava-a",
+  "account": "cinecitta"
  }
 ]
