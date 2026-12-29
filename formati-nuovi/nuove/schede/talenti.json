@@ -870,5 +870,53 @@
   "punteggio": 8.85,
   "id": "talenti--scritto-qui--la-solitudine-del-satiro-di-ennio-flaiano-la-passe",
   "account": "talenti"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Talenti le case si scaldano con la terra a 150 metri di profondità?",
+  "domanda": "Perché a Talenti ci sono centonovanta buchi profondi centocinquanta metri?",
+  "risposta": "Perché là sotto la terra ha sempre la stessa temperatura: più calda dell'aria d'inverno, più fresca d'estate. D'inverno le sonde portano su quel calore, d'estate ci scaricano quello delle case. Così aiutano a scaldare e a rinfrescare il Rinascimento.",
+  "dettaglio": "Sono più profondi di quanto è alta la cupola di San Pietro. E nel 2014 una delegazione cinese è venuta fin qui per vedere come funziona.",
+  "gancio": "A Talenti hanno fatto centonovanta buchi nella terra, più profondi di quanto è alto San Pietro. E non cercavano il petrolio.",
+  "sotto": "I palazzi del Rinascimento accanto al Parco Talenti e, sotto, 190 tubi che scendono per 150 metri: d'inverno portano su il calore della terra, d'estate ci scaricano quello delle case.",
+  "storia": "Accanto al Parco Talenti il gruppo Mezzaroma costruisce un quartiere nuovo, il Rinascimento. Per scaldare le case si guarda in basso: 190 sonde che scendono fino a 150 metri, senza disturbare l'acqua della falda. Laggiù la temperatura non cambia mai: d'inverno la terra dà calore alle case, d'estate se lo riprende. Insieme alle sonde lavora un impianto a olio vegetale. Alla fine del 2013 gli appartamenti già collegati sono 266, il progetto intero ne prevede circa 950. I giornali la chiamano la centrale geotermica per abitazioni più grande d'Europa, e scrivono di bollette più basse del 40 per cento nei primi due anni. Nell'ottobre del 2014 arriva a vederla una delegazione cinese di Zhenjiang.",
+  "legame": "Il complesso Rinascimento Terzo si affaccia sul Parco Talenti, nel quartiere Talenti.",
+  "luogo": "Rinascimento, Parco Talenti",
+  "S": 8,
+  "L": 9,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "MeteoWeb, Roma: entra in funzione a Talenti la grande centrale geotermica d'Europa (12 dicembre 2013)",
+    "url": "https://www.meteoweb.eu/2013/12/roma-entra-in-funzione-a-talenti-la-grande-centrale-geotermica-deuropa-foto/246225/",
+    "conferma": "legame e fatto: Parco Talenti, 190 sonde, 150 metri, 266 appartamenti, 950 previsti, 40% in meno"
+   },
+   {
+    "titolo": "Infobuild Energia, A Roma la centrale geotermica per uso residenziale più grande d'Europa (17 dicembre 2013)",
+    "url": "https://www.infobuildenergia.it/a-roma-la-centrale-geotermica-per-uso-residenziale-piu-grande-deuropa/",
+    "conferma": "fatto e date"
+   },
+   {
+    "titolo": "MeteoWeb, Roma, i cinesi alla scoperta dell'eccellenza italiana nel geotermico (14 ottobre 2014)",
+    "url": "https://www.meteoweb.eu/2014/10/roma-i-cinesi-scoperta-delleccellenza-italiana-nel-geotermico/336571/",
+    "conferma": "fatto: la delegazione di Zhenjiang al Rione Rinascimento"
+   },
+   {
+    "titolo": "Ecoblog, Nasce a Roma la più grande centrale geotermica d'Europa (13 dicembre 2013)",
+    "url": "https://www.ecoblog.it/?p=26561",
+    "conferma": "legame e fatto, con le critiche al consumo di suolo"
+   },
+   {
+    "titolo": "Wikipedia, Basilica di San Pietro in Vaticano",
+    "url": "https://it.wikipedia.org/wiki/Basilica_di_San_Pietro_in_Vaticano",
+    "conferma": "fatto: alta fino alla cupola 136,5 metri, meno delle sonde"
+   }
+  ],
+  "immagini": "Palazzi e parco si disegnano.",
+  "dubbi": "I numeri vengono dai giornali del 2013-2014, che non dicono chi li ha calcolati: dire «nel 2013» e «i giornali scrivono». Che funzioni ancora allo stesso modo non è stato verificato: parlare al passato. Avvenire (2021) descrive un impianto Mezzaroma con 48 sonde per 145 appartamenti: forse un altro lotto. Non dire che le sonde sono proprio sotto i palazzi.",
+  "verifica": "confermato dopo la correzione: tolto «invece delle solite caldaie» (nessuna fonte parla di caldaie); la falda non viene «disturbata» (le fonti dicono «senza interferire», non «senza toccarla»); le sonde scambiano calore, non portano su la temperatura; accanto alle sonde c'è un impianto a olio vegetale, quindi «aiutano» a scaldare; il 40 per cento in meno lo scrivono i giornali, senza dire chi l'ha calcolato.",
+  "punteggio": 8.1,
+  "id": "talenti--perche--perche-a-talenti-le-case-si-scaldano-con-la-terra-",
+  "account": "talenti"
  }
 ]
