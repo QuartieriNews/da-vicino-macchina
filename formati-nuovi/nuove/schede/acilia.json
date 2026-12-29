@@ -526,5 +526,98 @@
   "punteggio": 8.3,
   "id": "acilia--quizzone--che-forma-ha-piazza-segantini-ad-acilia",
   "account": "acilia"
+ },
+ {
+  "titolo": "Quale cantante nato in aereo viveva ad Acilia?",
+  "gancio": "È nato su un aereo in volo. E la sua ultima casa era ad Acilia.",
+  "domanda": "È nato su un aereo in volo e viveva ad Acilia. Quale cantante era?",
+  "a": "Rino Gaetano",
+  "b": "Lucio Battisti",
+  "c": "Franco Califano",
+  "giusta": "c",
+  "spiegazione": "Franco Califano. Nasce il 14 settembre 1938 su un aereo che vola sopra Tripoli. Nel 2013 muore nella sua casa di Acilia.",
+  "raddoppio": "Che frase c'è scritta sulla sua tomba?",
+  "raddoppio_risposta": "«Non escludo il ritorno». È anche il titolo di una sua canzone, portata a Sanremo nel 2005.",
+  "epoca": "dal 1938 al 2013",
+  "tema": "musica",
+  "storia": "Il 14 settembre 1938 una donna italiana è su un aereo che vola sopra Tripoli, e lì nasce suo figlio: è Franco Califano. Diventa il Califfo, la voce di «Tutto il resto è noia». Il 18 marzo 2013 canta ancora al Teatro Sistina. Dodici giorni dopo muore nella sua casa di Acilia. È sepolto ad Ardea, e sulla tomba c'è scritto «Non escludo il ritorno».",
+  "legame": "Acilia: qui aveva la sua casa, dove è morto il 30 marzo 2013.",
+  "luogo": "Acilia",
+  "S": 8.5,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Il Post, «È morto Franco Califano» (30/3/2013)",
+    "url": "https://www.ilpost.it/2013/03/30/e-morto-franco-califano/",
+    "conferma": "legame: morto nella sua casa di Acilia; ultima apparizione al Sistina il 18 marzo"
+   },
+   {
+    "titolo": "Panorama, «Franco Califano, biografia» (13/9/2018)",
+    "url": "https://www.panorama.it/franco-califano-biografia-chi-era-il-cantautore-romano-di-tutto-il-resto-e-noia",
+    "conferma": "fatto e data: nato il 14 settembre 1938 a bordo di un aereo in volo su Tripoli; frase sulla lapide"
+   },
+   {
+    "titolo": "Fanpage, «Franco Califano ha sfidato anche la morte» (13/8/2020)",
+    "url": "https://www.fanpage.it/roma/franco-califano-ha-sfidato-anche-la-morte-lepitaffio-sulla-tomba-non-escludo-il-ritorno/",
+    "conferma": "fatto: tomba ad Ardea, frase «Non escludo il ritorno», Sanremo 2005"
+   },
+   {
+    "titolo": "Wikipedia, Franco Califano",
+    "url": "https://it.wikipedia.org/wiki/Franco_Califano",
+    "conferma": "fatto e legame: nascita in volo, villa di Acilia"
+   },
+   {
+    "titolo": "Blitz Quotidiano, «Franco Califano morto ad Acilia»",
+    "url": "https://archivio.blitzquotidiano.it/musica-showblitz/franco-califano-morto-acilia-malato-1518541",
+    "conferma": "legame e data: morto nella casa di Acilia; nascita in volo sopra Tripoli"
+   }
+  ],
+  "immagini": "Foto libere di Califano da cercare su Commons.",
+  "dubbi": "La via della casa non è nelle fonti: dire solo «ad Acilia». Il volto di Califano è già nel reel di Primavalle (primavalle-13-califano): qui si racconta altro. Tono leggero: la morte si dice in una frase sola. Non dire che il Sistina fu l'ultima serata: per Wikipedia tre giorni dopo cantò ancora.",
+  "verifica": "confermato dopo la correzione: il Sistina del 18 marzo 2013 non fu di sicuro l'ultima serata. Per Panorama sì, ma Wikipedia dice che tre giorni dopo cantò ancora a Gioia del Colle. Ho tolto «ultima». Il resto regge: nascita in volo sopra Tripoli il 14 settembre 1938 (Panorama, Wikipedia, Blitz), morte nella casa di Acilia il 30 marzo 2013 (Blitz, Wikipedia), frase sulla tomba (Panorama, Wikipedia), Ardea e Sanremo 2005 con quella canzone (Wikipedia). Il Post e Fanpage non sono stati riaperti.",
+  "rubrica": "quizzone",
+  "punteggio": 8.45,
+  "id": "acilia--quizzone--quale-cantante-nato-in-aereo-viveva-ad-acilia",
+  "account": "acilia"
+ },
+ {
+  "titolo": "Quanto è grande la fattoria di Dragona?",
+  "gancio": "Ad Acilia, dietro i palazzi di Dragona, ci sono le mucche. Quelle vere.",
+  "domanda": "A Dragona c'è ancora una fattoria. Quanti campi di calcio ci stanno?",
+  "a": "Circa 10",
+  "b": "Circa 60",
+  "c": "Circa 280",
+  "giusta": "c",
+  "spiegazione": "Circa 280: sono duecento ettari, tra le case e il Tevere. Ci sono le mucche, e un viale con quattrocento pini.",
+  "raddoppio": "Secondo chi la gestisce, a Dragona manca una cosa. Che cosa?",
+  "raddoppio_risposta": "Una piazza. E vorrebbe che lo diventasse proprio la fattoria.",
+  "epoca": "dall'Ottocento a oggi",
+  "tema": "natura e lavoro",
+  "storia": "Alla fine dell'Ottocento Antonio Corsetti compra la tenuta di Dragone dai principi Altieri. Una parte viene venduta a lotti a braccianti e pastori, e così nasce Dragona. L'altra parte, verso il Tevere, è ancora una fattoria: circa duecento ettari, con le mucche da carne, un viale di quattrocento pini e uno spaccio con carne, frutta e verdura. Il cancello c'è, ma resta aperto. Chi la gestisce dice che Dragona non ha una piazza, e che vorrebbe diventare quella piazza.",
+  "legame": "Dragona, vicino ad Acilia: la Tenuta di Dragone, in via di Dragone.",
+  "luogo": "Via di Dragone",
+  "S": 7.5,
+  "L": 9.5,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Gambero Rosso, «A due passi dal Tevere» (25/10/2025)",
+    "url": "https://www.gamberorosso.it/notizie/rubriche/storie/azienda-agricola-tenuta-dragona/",
+    "conferma": "fatto e legame: circa 200 ettari, 400 pini, mucche Limousine, lotti venduti da cui nasce Dragona, la frase sulla piazza"
+   },
+   {
+    "titolo": "Wikipedia, Dragona (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Dragona_(Roma)",
+    "conferma": "legame e fatto: tenuta di Dragone in via di Dragone, Antonio Corsetti, lotti venduti a braccianti e pastori"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "I 200 ettari, i pini e la piazza stanno solo sul Gambero Rosso. 280 campi = 200 ettari diviso 0,714 (campo da 105 x 68 metri). Il nome del gestore non si dice. Non deve sembrare pubblicità: niente nome del negozio, niente prezzi. Sulla vendita dei lotti: per il Gambero Rosso è dopo la guerra. Antonio Corsetti e la nascita di Dragona sono già nel reel «Chi era?» di Dragona: qui bastano mezza riga.",
+  "verifica": "confermato dopo la correzione: il Gambero Rosso non parla di un orto, ma di frutta e verdura in vendita: ho tolto «l'orto» e lo spaccio resta con quello che vende. Il resto regge: circa 200 ettari (280 campi da calcio), 400 pini, vacche da carne, cancello sempre accessibile, frase sulla piazza (tutto solo sul Gambero Rosso); Antonio Corsetti, gli Altieri, i lotti a braccianti e pastori, la parte verso il Tevere e via di Dragone (Wikipedia).",
+  "rubrica": "quizzone",
+  "punteggio": 8.32,
+  "id": "acilia--quizzone--quanto-e-grande-la-fattoria-di-dragona",
+  "account": "acilia"
  }
 ]
