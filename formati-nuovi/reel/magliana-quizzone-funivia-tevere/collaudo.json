@@ -1,0 +1,40 @@
+{
+ "nome": "mg-funivia",
+ "rubrica": "il-quizzone",
+ "durata": 59.0,
+ "quando": "2026-12-29T04:58",
+ "movimento": 3.73,
+ "cambi": 19,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 3.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.66,
+ "prima_frase": "Dalla Magliana alla metro, sopra il Tevere, in 2 minuti!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 121,
+ "pausa_media_s": 0.94,
+ "segui": [
+  19.5,
+  0.33
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  19.1,
+  0.32
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
