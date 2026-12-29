@@ -409,5 +409,69 @@
   "punteggio": 8.65,
   "id": "ponte-di-nona-lunghezza--scritto-qui--nativita-a-lunghezza-corcolle-il-presepe-nell-hang",
   "account": "ponte-di-nona-lunghezza"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Quale negozio aprì a Roma Est prima che a Parigi e Berlino?",
+  "domanda": "Nel 2007 a Roma Est aprì il primo negozio dell'Europa continentale. Di che marca?",
+  "a": "Zara",
+  "b": "Apple",
+  "c": "Ikea",
+  "giusta": "b",
+  "gancio": "Prima di Parigi, prima di Berlino: il primo negozio di tutta l'Europa continentale aprì a Ponte di Nona. Di che marca?",
+  "spiegazione": "Era un Apple Store. Aprì il 31 marzo 2007, lo stesso giorno del centro commerciale Roma Est. Il primo in Europa era stato quello di Londra, nel 2004.",
+  "raddoppio": "Quante magliette ricordo erano pronte per i primi clienti: 100, 1.000 o 10.000?",
+  "raddoppio_risposta": "Mille magliette.",
+  "epoca": "anni Duemila",
+  "tema": "negozi e centri commerciali",
+  "storia": "Il 31 marzo 2007 apre il centro commerciale Roma Est, a Ponte di Nona. Quel giorno apre anche il primo Apple Store d'Italia. Ed è il primo di tutta l'Europa continentale: prima di Parigi, prima di Berlino. Alle nove si aprono i cancelli del centro commerciale, e per il negozio c'è la fila. Per i primi clienti ci sono mille magliette ricordo. Nel centro di Roma, in via del Corso, un Apple Store arriva solo nel 2021, quattordici anni dopo.",
+  "legame": "Centro commerciale Roma Est: quartiere Nuova Ponte di Nona.",
+  "luogo": "Centro commerciale Roma Est, via Collatina",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Macitynet, The first «continental» european Apple Store will open in Rome, March 31 (20 marzo 2007)",
+    "url": "https://macitynet.it/the_first_continental_european_apple_store_will_open_in_rome_march_31",
+    "conferma": "legame e fatto: primo Apple Store dell'Europa continentale, Roma Est, 1.000 magliette"
+   },
+   {
+    "titolo": "Panorama, Apple a Roma in via del Corso (26 maggio 2021)",
+    "url": "https://www.panorama.it/tempo-libero/tecnologia/apple-roma-corso-cosa-dentro",
+    "conferma": "fatto e data: 31 marzo 2007, primo negozio nell'Europa continentale; via del Corso nel 2021"
+   },
+   {
+    "titolo": "Macitynet, Apple Store a Roma, cronaca di un'emozione (1 aprile 2007)",
+    "url": "https://www.macitynet.it/apple_store_a_roma_cronaca_di_unemozione/",
+    "conferma": "fatto: i cancelli del centro commerciale aperti alle 9, la fila, la maglietta ricordo"
+   },
+   {
+    "titolo": "Wikipedia, Apple Store",
+    "url": "https://it.wikipedia.org/wiki/Apple_Store",
+    "conferma": "fatto e data: primo in Italia il 31 marzo 2007 a Roma Est; primo in Europa a Londra, Regent Street, novembre 2004"
+   },
+   {
+    "titolo": "Wikipedia, Ponte di Nona",
+    "url": "https://it.wikipedia.org/wiki/Ponte_di_Nona",
+    "conferma": "legame e data: centro commerciale Roma Est inaugurato il 31 marzo 2007"
+   },
+   {
+    "titolo": "Wikipedia, Zara (azienda)",
+    "url": "https://it.wikipedia.org/wiki/Zara_(azienda)",
+    "conferma": "risposta sbagliata: primo negozio a La Coruña nel 1975"
+   },
+   {
+    "titolo": "Wikipedia, IKEA",
+    "url": "https://it.wikipedia.org/wiki/IKEA",
+    "conferma": "risposta sbagliata: primo negozio in Svezia nel 1958, in Italia nel 1989"
+   }
+  ],
+  "immagini": "Mai il logo della mela né prodotti riconoscibili: una fila di gente, una vetrina vuota, le magliette senza scritte.",
+  "dubbi": "Dire «Europa continentale»: a Londra c'era già dal 2004. Non dire che il negozio c'è ancora oggi. Le nove sono l'ora dei cancelli del centro commerciale. Zara e Ikea sono sicuramente sbagliate (controllato). Non è pubblicità: il fatto è il primato del quartiere, e il marchio non si disegna.",
+  "verifica": "confermato dopo la correzione: reggono 31 marzo 2007, primo Apple Store dell'Europa continentale, mille magliette per i primi clienti e via del Corso (27 maggio 2021). «Solo nel Regno Unito» non è scritto in nessuna fonte aperta: ora si dice che il primo in Europa era a Londra, dal 2004. Le nove sono l'ora dei cancelli del centro commerciale, non del negozio: precisato. Zara (primo negozio a La Coruña nel 1975) e Ikea (primo negozio in Svezia nel 1958, in Italia dal 1989) sono sicuramente false. Tolta la fonte Engadget, non aperta. Non dire che il negozio c'è ancora: nell'elenco 2025 di Wikipedia Roma Est non compare.",
+  "punteggio": 8.65,
+  "id": "ponte-di-nona-lunghezza--quizzone--quale-negozio-apri-a-roma-est-prima-che-a-parigi-e",
+  "account": "ponte-di-nona-lunghezza"
  }
 ]
