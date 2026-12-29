@@ -1,0 +1,36 @@
+{
+ "nome": "tt-storia",
+ "rubrica": "scritto-qui",
+ "durata": 50.3,
+ "quando": "2026-12-29T03:06",
+ "movimento": 7.49,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 11.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.23,
+ "prima_frase": "A Testaccio c'è un bambino che ha un cane per mamma.",
+ "ultima_frase": "E tu, da bambino, che cane avevi?",
+ "parole_al_minuto": 147,
+ "pausa_media_s": 0.58,
+ "segui": [
+  24.5,
+  0.49
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
