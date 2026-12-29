@@ -854,5 +854,43 @@
   "punteggio": 8.22,
   "id": "primavalle--quizzone--che-cosa-si-nasconde-dietro-i-palazzi-di-via-pietr",
   "account": "primavalle"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché nella biblioteca di Primavalle una volta si andava a dormire?",
+  "domanda": "Perché nella biblioteca di Primavalle una volta si andava a dormire?",
+  "gancio": "È la biblioteca di Primavalle. Ma fino al 1970, in questo posto, non si veniva a leggere: si veniva a dormire.",
+  "risposta": "Perché prima della biblioteca lì c'era un dormitorio pubblico, costruito dal Governatorato di Roma prima ancora che nascesse la borgata.",
+  "dettaglio": "Il dormitorio è venuto prima delle case popolari: la borgata comincia nel 1936 e si inaugura nel 1939, e il dormitorio era già lì, accanto alle casette che la gente si era costruita da sola.",
+  "sotto": "Lo stesso posto in due tempi: sopra gli scaffali e i tavoli di lettura, sotto le file di letti del dormitorio; fuori, le casette fatte con materiali di fortuna.",
+  "storia": "In via Federico Borromeo 67, a Primavalle, c'è la biblioteca Franco Basaglia. Ma prima dei libri c'erano i letti. Prima del 1936, quando la borgata ufficiale non esiste ancora, il Governatorato di Roma costruisce qui un dormitorio pubblico. Intorno ci sono casette costruite dagli abitanti con materiali di fortuna, senza servizi. Poi arrivano le case popolari: i lavori cominciano nel 1936, la borgata si inaugura nel 1939. Il dormitorio resta attivo fino al 1970. Oggi la biblioteca porta il nome di Franco Basaglia, lo psichiatra a cui si deve la chiusura dei manicomi. In questo momento è chiusa per lavori.",
+  "legame": "Primavalle: la biblioteca è in via Federico Borromeo 67, la strada centrale della vecchia borgata.",
+  "luogo": "Biblioteca Franco Basaglia, via Federico Borromeo 67",
+  "S": 8,
+  "L": 10,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Biblioteca Franco Basaglia",
+    "url": "https://turismoroma.it/it/luoghi/biblioteca-franco-basaglia",
+    "conferma": "legame e data: via Federico Borromeo 67, ex dormitorio attivo fino al 1970, nome di Basaglia, chiusa per lavori"
+   },
+   {
+    "titolo": "Wikipedia, Primavalle",
+    "url": "https://it.wikipedia.org/wiki/Primavalle",
+    "conferma": "fatto: dormitorio pubblico del Governatorato, prima del 1936, oggi biblioteca comunale; casette costruite dagli abitanti; 1936 e 1939"
+   },
+   {
+    "titolo": "Roma si trasforma, Redevelopment of the Franco Basaglia Library",
+    "url": "https://www.romasitrasforma.it/en/intervento/culture/redevelopment-franco-basaglia-library",
+    "conferma": "data: lavori, fine prevista nel primo trimestre 2027"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non si sa l'anno di apertura del dormitorio: dire «prima del 1936» o «prima della borgata», mai «negli anni Trenta». Non dire «lo stesso edificio»: le fonti non sono d'accordo. La biblioteca è chiusa per lavori: ricontrollare prima di pubblicare. La fine prevista nel 2027 (Roma si trasforma) non è stata ricontrollata: se si usa, va detta come previsione.",
+  "verifica": "confermato dopo la correzione: «anni Trenta» non è confermato, si può dire solo «prima del 1936». Turismo Roma conferma via Federico Borromeo 67, l'ex dormitorio attivo fino al 1970 e la chiusura per lavori. Wikipedia (Primavalle) conferma il dormitorio del Governatorato, le casette costruite dagli abitanti, il 1936 e il 1939; Wikipedia (Basaglia) conferma la chiusura dei manicomi. Per Wikipedia il dormitorio «ospita» oggi la biblioteca, per Turismo Roma la biblioteca sorge sul posto dell'ex dormitorio: si dice «nello stesso posto», non «lo stesso edificio». La fine dei lavori nel 2027 non è stata ricontrollata, quindi è tolta; e il gancio diceva «oggi ci vai a leggere», ma la biblioteca è chiusa.",
+  "punteggio": 8.45,
+  "id": "primavalle--perche--perche-nella-biblioteca-di-primavalle-una-volta-si",
+  "account": "primavalle"
  }
 ]
