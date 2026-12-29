@@ -1,0 +1,112 @@
+{
+ "id": "notizie-ostia-2026-12-29",
+ "quartiere": "ostia",
+ "scritta": "2026-12-29",
+ "vale_fino": "2027-01-12",
+ "stato": "testo pronto",
+ "gancio": "A Ostia cercano vecchie bombe in fondo al mare. Per rifare la spiaggia.",
+ "gancio_schermo": [
+  "A OSTIA",
+  "SI CERCANO BOMBE",
+  "IN FONDO AL MARE."
+ ],
+ "notizie": [
+  {
+   "titolo": "I controlli sul fondo del mare prima di riportare la sabbia a Levante",
+   "fatto": "Con un'ordinanza pubblicata il 17 dicembre 2026 la Capitaneria di porto di Roma ha autorizzato, fino al 30 gennaio 2027, i controlli sul fondo del mare a Ostia Levante, tra il Canale dei Pescatori e lo stabilimento Mariposa. Servono a sapere se ci sono ordigni rimasti dalla guerra prima del ripascimento, cioè prima di riportare la sabbia sulla spiaggia. Li fanno due motobarche, dalla superficie, con i magnetometri, strumenti che sentono il metallo; nessuno si immerge. Le altre barche devono rallentare e stare ad almeno mezzo miglio nautico. Al 27 dicembre le fonti non parlano di ordigni trovati e non è certo se i controlli in mare siano già cominciati; per chi va in spiaggia non risultava un nuovo divieto generale.",
+   "quartiere": "Ostia Levante",
+   "luogo": "il mare tra il Canale dei Pescatori e lo stabilimento Mariposa",
+   "lat": null,
+   "lon": null,
+   "quando": "ordinanza del 17 dicembre 2026; controlli autorizzati fino al 30 gennaio 2027",
+   "numeri": [
+    {
+     "grande": "30 GENNAIO",
+     "piccolo": "fino a quando sono autorizzati i controlli"
+    },
+    {
+     "grande": "2 BARCHE",
+     "piccolo": "con strumenti che sentono il metallo"
+    },
+    {
+     "grande": "MEZZO MIGLIO",
+     "piccolo": "la distanza per le altre barche"
+    }
+   ],
+   "che_cambia": "È il passo che viene prima della sabbia nuova sulla spiaggia di Levante; intanto le barche devono girare al largo.",
+   "fonti": [
+    {
+     "nome": "Il Faro Online",
+     "url": "https://www.ilfaroonline.it/2026/12/27/ostia-levante-verifiche-fondali-rischio-bellico-ripascimento-ordinanza/665490",
+     "data": "2026-12-27",
+     "tipo": "giornale di zona",
+     "conferma": "ordinanza del 17 dicembre, fino al 30 gennaio, tratto di mare, due motobarche, magnetometri, mezzo miglio di distanza"
+    },
+    {
+     "nome": "Canale Dieci",
+     "url": "https://canaledieci.it/2026/12/27/ordigni-inesplosi-e-rischio-bellico-controlli-sui-fondali-prima-del-ripascimento-a-ostia/",
+     "data": "2026-12-27",
+     "tipo": "giornale di zona",
+     "conferma": "stesso tratto, fino al 30 gennaio, a che cosa servono; l'ordinanza non vuol dire che siano stati trovati ordigni; nessun nuovo divieto generale in spiaggia"
+    }
+   ],
+   "dubbi": "La data di inizio dei controlli in mare non è certa: ricontrollare prima di produrre, e guardare se nel frattempo è stato trovato qualcosa. Le coordinate scritte da Il Faro Online cadono davanti al porto, a Ponente, e non a Levante: non si usano. Il costo del ripascimento sta su una fonte sola: non si dice. Quando arriva la sabbia non è stato detto."
+  },
+  {
+   "titolo": "I vigili del fuoco sono tornati a Ostia, nella vecchia colonia",
+   "fatto": "Il 29 maggio 2026 nella caserma dei vigili del fuoco di via Angelo Celli ha ceduto un pezzo di solaio e l'edificio è stato dichiarato inagibile. Uomini e mezzi sono stati ospitati per mesi altrove, da ultimo in spazi della Guardia di Finanza, fuori da Ostia. A dicembre (il 18, secondo Fiumicino Online) sono tornati a Ostia, in una sede provvisoria dove restano lavori da finire: l'ex ostello Litus, dentro la vecchia colonia marina Vittorio Emanuele III, tra lungomare Paolo Toscanelli e via Adolfo Cozza.",
+   "quartiere": "Ostia Ponente",
+   "luogo": "ex colonia Vittorio Emanuele III, tra lungomare Paolo Toscanelli e via Adolfo Cozza",
+   "lat": 41.732077,
+   "lon": 12.27076,
+   "quando": "dicembre 2026 (il 18, secondo Fiumicino Online)",
+   "numeri": [
+    {
+     "grande": "29 MAGGIO",
+     "piccolo": "cede un pezzo di solaio in via Celli"
+    },
+    {
+     "grande": "DICEMBRE",
+     "piccolo": "di nuovo a Ostia, sede provvisoria"
+    }
+   ],
+   "che_cambia": "I vigili del fuoco ripartono di nuovo da Ostia.",
+   "fonti": [
+    {
+     "nome": "Fiumicino Online",
+     "url": "https://www.fiumicino-online.it/articoli/cronaca-2/vigili-del-fuoco-il-distaccamento-di-ostia-torna-operativo-aperta-la-sede-provvisoria-allex-ostello-litus",
+     "data": "2026-12-19",
+     "tipo": "giornale di zona",
+     "conferma": "29 maggio, 18 dicembre, ex ostello Litus, sede provvisoria, via Adolfo Cozza"
+    },
+    {
+     "nome": "Il Faro Online",
+     "url": "https://www.ilfaroonline.it/2026/12/28/ostia-fuga-di-gas-e-tegole-cadute-nella-nuova-sede-dei-vigili-del-fuoco-pompieri-senza-riscaldamento/665611/",
+     "data": "2026-12-28",
+     "tipo": "giornale di zona",
+     "conferma": "29 maggio, via Celli, ex colonia tra lungomare Toscanelli e via Cozza, già trasferiti al 28 dicembre"
+    },
+    {
+     "nome": "Ostia TV",
+     "url": "https://www.ostiatv.it/addio-alla-caserma-di-via-celli-i-vigili-del-fuoco-abbandonano-la-storica-sede-video.html",
+     "data": "2026-07-28",
+     "tipo": "giornale di zona",
+     "conferma": "a luglio l'addio a via Celli e il passaggio negli spazi della Guardia di Finanza"
+    },
+    {
+     "nome": "Wikipedia (API), Colonia marina Vittorio Emanuele III",
+     "url": "https://it.wikipedia.org/wiki/Colonia_marina_Vittorio_Emanuele_III",
+     "data": "",
+     "tipo": "posizione",
+     "conferma": "coordinate"
+    }
+   ],
+   "dubbi": "Il 26 dicembre nella sede nuova è stata trovata una perdita nel tubo del gas dell'impianto termico: riscaldamento spento e tegole cadute nel piazzale (Il Faro Online, 28 dicembre). Per questo la voce dice «ancora da sistemare». Prima di produrre il reel controllare che i pompieri siano ancora lì e che cosa è stato riparato. Il giorno 18 sta su una fonte sola: a voce si dice «a dicembre». Sulle tappe dei mesi in mezzo le fonti non sono d'accordo (Infernetto o Castel Porziano): a voce non si nominano."
+  }
+ ],
+ "testo": "A Ostia cercano vecchie bombe in fondo al mare. Per rifare la spiaggia. Prima di riportare la sabbia a Levante, bisogna sapere che cosa c'è là sotto. Così, fino al trenta gennaio, due barche possono controllare il fondo tra il Canale dei Pescatori e lo stabilimento Mariposa. Hanno strumenti che sentono il metallo. Se è uscito qualcosa ve lo diciamo subito, ma prima segui la nostra pagina. È un controllo: finora non risultano ritrovamenti, né divieti nuovi in spiaggia. E a dicembre è tornato chi mancava da mesi: i vigili del fuoco. A maggio, nella caserma di via Celli, aveva ceduto un pezzo di solaio. Ora sono di nuovo a Ostia, in una sede provvisoria, ancora da sistemare: la vecchia colonia sul lungomare Toscanelli. E da voi, a Ostia, che cosa è cambiato a dicembre?",
+ "domanda": "E da voi, a Ostia, che cosa è cambiato a dicembre?",
+ "didascalia": "A Ostia cercano vecchie bombe in fondo al mare. Per rifare la spiaggia.\n\nFino al 30 gennaio due barche possono controllare il fondo a Levante, tra il Canale dei Pescatori e il Mariposa, prima di riportare la sabbia. Finora non risultano ritrovamenti.\nE a dicembre i vigili del fuoco sono tornati a Ostia: stanno nella vecchia colonia sul lungomare Toscanelli, una sede provvisoria ancora da sistemare.\n\nE da voi, a Ostia, che cosa è cambiato a dicembre?\nScrivilo nei commenti.\n\nFonti: Il Faro Online, Canale Dieci, Fiumicino Online, Ostia TV, Wikipedia.\nDisegni: Quartieri News.\n\n#Ostia #OstiaLido #Roma #OstiaDaVicino #litorale",
+ "verifica": "confermato dopo la correzione: tolto «0 bombe» (nessuna fonte dà un risultato dei controlli), «un pezzo di solaio», sede «ancora da sistemare», tolto l'Infernetto, il giorno 18 dicembre solo nella scheda. Non riaperta nella verifica: Ostia TV, letta in ricerca",
+ "cercato": "Lasciate da parte: Lùmina e l'ingresso gratis agli Scavi di Ostia Antica il 3 gennaio (scade subito, sta meglio nel weekend); le strade chiuse per il Parco del Mare in via Geraldini e via Isabella di Castiglia fino al 30 aprile (una fonte sola, il Parco del Mare è già in un Perché…?); le date nuove dei cantieri della Metromare (stazioni fuori dalla zona); piazza della Gentilezza (solo una proposta); la biblioteca Elsa Morante (niente di nuovo); il Castello Chigi aperto (evento passato)."
+}
