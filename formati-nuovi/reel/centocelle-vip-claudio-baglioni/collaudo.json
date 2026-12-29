@@ -1,0 +1,40 @@
+{
+ "nome": "ce-baglioni",
+ "rubrica": "vip-del-quartiere",
+ "durata": 63.0,
+ "quando": "2026-12-29T09:49",
+ "movimento": 10.83,
+ "cambi": 75,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 7.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.47,
+ "prima_frase": "Baglioni cantava da un balcone di Centocelle, e nessuno si fermava!",
+ "ultima_frase": "E tu, quale canzone gli chiederesti, sotto quel balcone?",
+ "parole_al_minuto": 127,
+ "pausa_media_s": 0.67,
+ "segui": [
+  26.1,
+  0.41
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  25.6,
+  0.41
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Nome noto e assurdo subito: canta e nessuno si ferma. Il ritorno del 2007 con la via piena chiude il cerchio, la domanda e' facile"
+}
