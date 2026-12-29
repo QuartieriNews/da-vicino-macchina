@@ -1,0 +1,40 @@
+{
+ "nome": "ci-nesta",
+ "rubrica": "vip-del-quartiere",
+ "durata": 66.1,
+ "quando": "2026-12-29T14:34",
+ "movimento": 10.95,
+ "cambi": 62,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.4,
+ "inizio_movimento": 5.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.57,
+ "prima_frase": "Nel quartiere Cinecittà, un papà disse no alla Roma.",
+ "ultima_frase": "E nel tuo palazzo, chi vince: Roma o Lazio?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.65,
+ "segui": [
+  30.9,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  30.5,
+  0.46
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Il no e i due colori si capiscono anche senza audio; la domanda finale accende il derby. Fatti 4: molti dettagli vengono dalla stessa intervista del 2025, confermati da Goal e Corriere 2020. La striscia «affiliata… alla Roma!» e' un po' larga."
+}
