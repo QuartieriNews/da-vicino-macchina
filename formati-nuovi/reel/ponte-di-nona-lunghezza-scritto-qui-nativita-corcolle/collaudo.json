@@ -1,0 +1,40 @@
+{
+ "nome": "pn-presepe",
+ "rubrica": "scritto-qui",
+ "durata": 64.9,
+ "quando": "2026-12-29T03:21",
+ "movimento": 5.99,
+ "cambi": 38,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 6.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.65,
+ "prima_frase": "A Corcolle, quattro carabinieri cercano un ladro. E trovano un presepe.",
+ "ultima_frase": "E tu, i Re Magi, quando li metti nel presepe?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.65,
+ "segui": [
+  32.5,
+  0.5
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  32.2,
+  0.5
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Primi 5 secondi forti (la catena salta, le torce trovano il presepe), domanda di stagione facile. Punto meno vivo: dal 47 al 54, il titolo del racconto."
+}
