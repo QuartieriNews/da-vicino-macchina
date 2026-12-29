@@ -1234,5 +1234,88 @@
   "punteggio": 9.35,
   "id": "balduina--perche--perche-gandhi-ha-dormito-alla-balduina",
   "account": "balduina"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Negli anni Trenta che cosa si doveva mettere al riparo nel Forte Trionfale?",
+  "domanda": "Negli anni Trenta che cosa si doveva mettere al riparo nel Forte Trionfale?",
+  "a": "I tram di notte",
+  "b": "I dirigibili",
+  "c": "Gli elefanti dello zoo",
+  "giusta": "b",
+  "gancio": "In via Trionfale c'è un forte. Negli anni Trenta ci preparano un garage speciale. Non per le macchine.",
+  "spiegazione": "Negli anni Trenta nel Forte Trionfale preparano un hangar per i dirigibili. Nel 2024 una visita guidata del forte finiva proprio in un hangar, con la storia del Genio Aerostieri.",
+  "raddoppio": "La caserma del forte prende il nome da un capitano. Con che cosa volava?",
+  "raddoppio_risposta": "Con un aerostato: il capitano Arnaldo Ulivelli morì nel 1907, quando il suo pallone cadde sulla via Cassia.",
+  "epoca": "anni Trenta",
+  "tema": "aviazione",
+  "storia": "Il Forte Trionfale nasce tra il 1882 e il 1888 per difendere la via Trionfale. Dal 1921 è una caserma, e prende il nome del capitano Arnaldo Ulivelli, caduto nel 1907 con il suo aerostato. Negli anni Trenta dentro il forte preparano un hangar per i dirigibili. All'inizio degli anni Duemila il Ministero della Difesa lo lascia. Nel 2015 lo compra il Comune, per farci la sede del municipio. A settembre 2024 una visita guidata portava nei locali sotterranei e, alla fine, in un hangar.",
+  "legame": "Igea Trionfale, vicino alla Balduina: il forte è in via Trionfale 7400.",
+  "luogo": "Forte Trionfale, via Trionfale 7400",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Forte Trionfale",
+    "url": "https://turismoroma.it/it/luoghi/forte-trionfale",
+    "conferma": "fatto e legame: 1882-1888, hangar per dirigibili negli anni Trenta, Ulivelli, acquisto del 2015"
+   },
+   {
+    "titolo": "Ministero della Cultura, Forte Trionfale: ritorno al futuro (2024)",
+    "url": "https://cultura.gov.it/evento/forte-trionfale-ritorno-al-futuro-gep-2024",
+    "conferma": "fatto: visita con l'hangar e la storia del Genio Aerostieri, via Trionfale 7400"
+   },
+   {
+    "titolo": "Wikipedia, Forte Trionfale",
+    "url": "https://it.wikipedia.org/wiki/Forte_Trionfale",
+    "conferma": "fatto: hangar per dirigibili, Ulivelli"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Ulivelli morì in un incidente di volo: dirlo in modo asciutto. Le fonti dicono che l'hangar fu preparato per i dirigibili, non che ci siano entrati davvero. Che l'hangar della visita del 2024 sia lo stesso è probabile, ma nessuna fonte aperta lo dice. Non dire che il forte si visita sempre.",
+  "verifica": "confermato dopo la correzione: la risposta giusta è certa e le altre due sono false. Turismo Roma e Wikipedia confermano 1882-1888, la caserma dal 1921, Ulivelli caduto il 2 giugno 1907 con l'aerostato sulla via Cassia, l'hangar per dirigibili degli anni Trenta e l'acquisto di Roma Capitale nel 2015 per il Municipio XIV. Il Ministero della Cultura conferma la visita del 28 settembre 2024, che finiva in un hangar, ma non dice che è quello dei dirigibili. Le fonti dicono che l'hangar fu preparato, non che i dirigibili ci entrarono: ritoccata la domanda. Tolti «gigante» e «oggi si visitano».",
+  "punteggio": 8.35,
+  "id": "balduina--quizzone--negli-anni-trenta-che-cosa-si-doveva-mettere-al-ri",
+  "account": "balduina"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "In un catasto del 1660 l'Insugherata ha un nome da pasticceria. Quale?",
+  "domanda": "In un catasto del 1660 l'Insugherata ha un nome da pasticceria. Quale?",
+  "a": "Marzapanata",
+  "b": "Incioccolatata",
+  "c": "Inzuccherata",
+  "giusta": "c",
+  "gancio": "Dietro via Trionfale c'è una riserva piena di alberi. In una carta del Seicento ha un nome da pasticceria.",
+  "spiegazione": "Nel Catasto Alessandrino, del 1660, la tenuta è scritta «Inzuccherata». Il nome di oggi, Insugherata, viene dalle sughere, le querce del sughero.",
+  "raddoppio": "Perché all'Insugherata sono cresciute così tante sughere?",
+  "raddoppio_risposta": "Anche perché resistono bene al fuoco: qui si bruciava il terreno per aprire i pascoli.",
+  "epoca": "1660",
+  "tema": "natura",
+  "storia": "Tra via Trionfale e via Cassia c'è la riserva dell'Insugherata: 740 ettari. Il nome viene dalla sughera, la quercia che fa il sughero. Qui è cresciuta bene anche perché resiste al fuoco, e il fuoco si usava per aprire i pascoli. Ma nel Catasto Alessandrino, del 1660, la tenuta è scritta «Inzuccherata». Oggi nella riserva sono state contate più di 630 specie di piante.",
+  "legame": "Insugherata, vicino alla Balduina: la riserva è tra la via Trionfale e la via Cassia.",
+  "luogo": "Riserva naturale dell'Insugherata",
+  "S": 8,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Riserva Naturale dell'Insugherata",
+    "url": "https://www.turismoroma.it/it/luoghi/riserva-naturale-dellinsugherata",
+    "conferma": "fatto e data: Catasto Alessandrino 1660, «Inzuccherata»; sughere e fuoco"
+   },
+   {
+    "titolo": "Wikipedia, Riserva naturale dell'Insugherata",
+    "url": "https://it.wikipedia.org/wiki/Riserva_naturale_dell%27Insugherata",
+    "conferma": "legame e fatto: posizione, nome dalle sughere, 630 specie"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non è detto perché nel catasto sia scritto così: dire «è scritta Inzuccherata», senza spiegare l'errore.",
+  "verifica": "confermato dopo la correzione: grafia «Inzuccherata», Catasto Alessandrino del 1660, sughere e fuoco sono confermati da Turismo Roma. Wikipedia (Catasto Alessandrino) conferma il 1660, e Wikipedia (Insugherata) conferma il nome dalle sughere, la posizione, i 740 ettari e le oltre 630 specie. Nessuna fonte spiega perché nel catasto è scritto così: tolto «lo zucchero non c'entra». Il gancio diceva «zucchero» e svelava la risposta: riscritto.",
+  "punteggio": 8.0,
+  "id": "balduina--quizzone--in-un-catasto-del-1660-l-insugherata-ha-un-nome-da",
+  "account": "balduina"
  }
 ]
