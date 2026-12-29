@@ -9,5 +9,5 @@
   i.style.cssText = 'position:fixed;top:0;left:400px;z-index:9999;width:200px;height:20px';
   i.addEventListener('change', () => { for (const f of i.files) window.__p[f.name] = f; });
   document.body.appendChild(i);
-  window.__pag = (document.body.innerText.match(/\w+ da vicino and \S+/) || ['?'])[0];
+  window.__pag = (document.body.innerText.match(/[\p{L}]+ da vicino and \S+/u) || ['?'])[0];
 })();
