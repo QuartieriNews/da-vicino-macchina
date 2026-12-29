@@ -1042,5 +1042,98 @@
   "punteggio": 8.7,
   "id": "pigneto-torpignattara--perche--perche-il-cannone-di-torpignattara-poggia-su-un-pe",
   "account": "pigneto-torpignattara"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Fin dove arrivava il trenino di Torpignattara?",
+  "domanda": "Nel 1917, fin dove arrivava il trenino che passava a Torpignattara?",
+  "a": "Ostia",
+  "b": "Frosinone",
+  "c": "Viterbo",
+  "giusta": "b",
+  "gancio": "Il trenino della Casilina è fermo da mesi. Ma lo sapevi fin dove ti portava, una volta?",
+  "spiegazione": "Fino a Frosinone, passando per Fiuggi: con tutti i suoi rami la ferrovia arrivò a quasi 140 chilometri. Quello che passava a Torpignattara era l'ultimo pezzo rimasto.",
+  "raddoppio": "Quanto erano larghi i binari del trenino: 95 centimetri o un metro e mezzo?",
+  "raddoppio_risposta": "95 centimetri: quasi mezzo metro in meno di quelli dei tram di Roma.",
+  "epoca": "dal 1916 a oggi",
+  "tema": "trasporti",
+  "storia": "La ferrovia nasce nel 1916, da Roma verso Genazzano, lungo la Casilina. Nel maggio del 1917 arriva a Fiuggi, dove si va per le acque. Il 14 luglio 1917 arriva a Frosinone. Con tutti i rami fa quasi 140 chilometri. I binari sono stretti, 95 centimetri, come in molte ferrovie di paese di allora. Poi la linea si accorcia, un pezzo alla volta: nel 1983 chiude la parte verso Fiuggi, nel 2015 si ferma a Centocelle. Alla fine restano 6 chilometri, da Termini a Centocelle, in mezzo al Pigneto e a Torpignattara. Dal 4 marzo 2026 è fermo anche quello. Al suo posto è previsto un tram, con binari larghi come gli altri: i cantieri sono annunciati per il 2027.",
+  "legame": "Tor Pignattara: il trenino passava in mezzo a via Casilina, con la fermata Tor Pignattara; prima attraversava il Pigneto.",
+  "luogo": "via Casilina, fermata Tor Pignattara",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Ferrovie.it, la ferrovia Roma-Fiuggi (O. Cugini, 9/9/1999)",
+    "url": "https://www.ferrovie.it/portale/articoli/83/pdf",
+    "conferma": "fatto e date: 12 luglio 1916, Fiuggi 6 maggio 1917, Frosinone 14 luglio 1917, 140 km, binari da 950 mm, chiusure"
+   },
+   {
+    "titolo": "Ferrovie.Info, Tranvia Termini-Tor Vergata, vince Salcef (2/9/2026)",
+    "url": "https://ferrovie.info/tram/tranvia-termini-tor-vergata-vince-salcef-lavori-al-via-nel-2027.html",
+    "conferma": "data: linea ferma dal 4 marzo e poi soppressa, cantieri entro la prima metà del 2027"
+   },
+   {
+    "titolo": "Urban Transport Magazine, Closure of the narrow-gauge tram in Rome (21/3/2026)",
+    "url": "https://www.urban-transport-magazine.com/en/closure-of-the-narrow-gauge-tram-in-rome/",
+    "conferma": "fatto: servizio sospeso, circa 6 km fino a Centocelle dal 2015, tram di Roma a 1.445 mm"
+   },
+   {
+    "titolo": "Wikipedia, Ferrovia Roma-Giardinetti",
+    "url": "https://it.wikipedia.org/wiki/Ferrovia_Roma-Giardinetti",
+    "conferma": "legame e fatto: fermata Tor Pignattara, 950 mm, chiusure 2015 e 2026, passaggio ai binari larghi"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non parlare dell'incidente del 4 marzo. Le date del nuovo tram sono previsioni: dire «annunciati». Il tratto per Frosinone chiude già nel 1935. Centocelle ha già un reel sul trenino: qui l'angolo è fin dove arrivava.",
+  "verifica": "confermato dopo la correzione: riaperti Ferrovie.it e Wikipedia (Roma-Giardinetti, Roma-Fiuggi-Alatri-Frosinone, Fiuggi, Scartamento ridotto). Frosinone, 14 luglio 1917, è sicuro in due fonti. Tolto il giorno di nascita della linea: Ferrovie.it dice 12 luglio 1916, Wikipedia 12 giugno 1916, quindi si dice solo «nel 1916». I chilometri sono «quasi 140» (Ferrovie.it 140, Wikipedia 137,4 con tutti i rami). «Una volta» al posto di «all'inizio», perché nel 1916 il primo capolinea era Genazzano. Mezzo metro di differenza con i tram è «quasi»: sono 49 centimetri circa. In una fonte sola (Wikipedia): i cantieri del tram nel 2027.",
+  "punteggio": 8.7,
+  "id": "pigneto-torpignattara--quizzone--fin-dove-arrivava-il-trenino-di-torpignattara",
+  "account": "pigneto-torpignattara"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Di che cosa sono fatti i muri di una casa al Quadraro Vecchio?",
+  "domanda": "Di che cosa sono fatti i muri di una casa in via Columella, al Quadraro?",
+  "a": "Bottiglie di vetro",
+  "b": "Vecchi container",
+  "c": "Balle di paglia",
+  "giusta": "c",
+  "gancio": "Al Quadraro Vecchio c'è una casa come quella dei tre porcellini. E dentro ci abita davvero una famiglia.",
+  "spiegazione": "Di paglia: balle coperte di intonaco, con una struttura di legno che regge la casa. È del 2012, ed è la prima casa di paglia costruita in città a Roma.",
+  "raddoppio": "Quante balle di paglia ci sono volute: 40, 400 o 4.000?",
+  "raddoppio_risposta": "Circa 400, da 25 chili l'una.",
+  "epoca": "2012",
+  "tema": "case",
+  "storia": "In via Columella c'era una vecchia locanda, «Il Galletto»: per anni il ritrovo del quartiere, poi rimasta vuota per una trentina d'anni. Nel 2012 al suo posto nasce una casa di 180 metri quadri, con i muri di paglia. Servono circa 400 balle da 25 chili, che costano più o meno due euro l'una. Ci lavorano anche una ventina di giovani architetti, gratis, per imparare. In circa nove mesi è finita. E il fuoco? Un muro di paglia ben pressata e intonacata resiste un'ora e mezza a più di mille gradi. D'inverno dentro ci sono 18-20 gradi e le bollette sono meno della metà. Da fuori è una casa gialla.",
+  "legame": "Quadraro Vecchio, vicino a Torpignattara: via Columella cade dentro il quartiere (controllato sulla mappa).",
+  "luogo": "via Columella",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "AppiOH, Quella «casa di paglia» al Quadraro… (3/3/2016)",
+    "url": "https://appiohblog.altervista.org/quella-casa-di-paglia-al-quadraro/",
+    "conferma": "legame e fatto: via Columella, 2012, nove mesi, 400 balle da 25 kg, 180 mq, locanda Il Galletto, fuoco, bollette"
+   },
+   {
+    "titolo": "Il Cambiamento, A Roma la prima casa di paglia costruita in città (11/4/2012)",
+    "url": "https://www.ilcambiamento.it/articoli/roma_prima_casa_paglia_urbana",
+    "conferma": "fatto e data: lavori da fine gennaio 2012, prima casa di paglia in città"
+   },
+   {
+    "titolo": "Lazio Innova, Casa in legno e paglia, quartiere Quadraro",
+    "url": "https://www.lazioinnova.it/innovazione-aperta/casi-studio/casa-in-legno-e-paglia-quartiere-quadraro-roma/",
+    "conferma": "fatto: circa 180 mq, 2011-2012, intonaco, 90 minuti a 1100 gradi, primo edificio cittadino in paglia"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "È una casa privata: non dire il numero civico né il nome di chi ci abita. «Da fuori non si direbbe» da controllare con una foto. Nei documenti del 2013 di un'associazione c'è scritto maggio 2013: le altre fonti dicono 2012.",
+  "verifica": "confermato dopo la correzione: riaperte AppiOH (tutta) e Infobuild (si leggono solo titolo e date: «A Roma il primo edificio cittadino costruito utilizzando balle di paglia», 11 aprile 2012). La risposta è sicura. Tolto «da fuori non si direbbe: sembra una casa come le altre», che non è nelle fonti: AppiOH dice solo che è una casa gialla. La struttura di legno regge la casa: detto così. In una fonte sola (AppiOH): via Columella, Il Galletto, 180 metri quadri, 400 balle da 25 chili, due euro l'una, nove mesi, i venti giovani, fuoco, temperatura, bollette, la famiglia.",
+  "punteggio": 8.65,
+  "id": "pigneto-torpignattara--quizzone--di-che-cosa-sono-fatti-i-muri-di-una-casa-al-quadr",
+  "account": "pigneto-torpignattara"
  }
 ]
