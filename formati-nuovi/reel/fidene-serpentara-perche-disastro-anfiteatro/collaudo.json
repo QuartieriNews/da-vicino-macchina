@@ -1,38 +1,40 @@
 {
- "nome": "fid-guinness",
+ "nome": "fs-anfiteatro",
  "rubrica": "perche",
- "durata": 50.0,
- "quando": "2026-12-29T00:36",
- "movimento": 9.2,
- "cambi": 59,
+ "durata": 60.7,
+ "quando": "2026-12-29T01:47",
+ "movimento": 8.01,
+ "cambi": 50,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
  "lufs": -14.7,
- "picco": -1.5,
- "inizio_movimento": 8.3,
+ "picco": -2.1,
+ "inizio_movimento": 8.2,
  "voce_da": 0.12,
- "prima_frase_fino_a": 5.54,
+ "prima_frase_fino_a": 6.44,
  "prima_frase": "Perché Fidene è nel Guinness dei primati? Per il peggior disastro sportivo di sempre.",
  "ultima_frase": "A te, questa storia, l'aveva mai raccontata qualcuno?",
+ "parole_al_minuto": 122,
+ "pausa_media_s": 0.72,
  "segui": [
-  20.0,
+  24.3,
   0.4
  ],
  "segui_a_voce": [
   "Ma prima, segui la nostra pagina!",
-  19.7,
+  23.8,
   0.39
  ],
- "parole_capite": 0.9,
+ "parole_capite": 0.91,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 5,
   "chiarezza": 5,
   "disegno": 4,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 4,
   "finale": 4
  },
- "nota": "La medaglia N. 1 cade al primo fotogramma e si spacca su «il peggior disastro»; le fondamenta corte viste in sezione sono la risposta; crollo senza vittime disegnate, notte sobria, due cifre dette con la loro fonte. Rifatto una volta: la tavola della legge spariva prima di poterla leggere."
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
 }
