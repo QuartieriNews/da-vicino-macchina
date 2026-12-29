@@ -1,0 +1,40 @@
+{
+ "nome": "rn-farnesina",
+ "rubrica": "perche",
+ "durata": 64.7,
+ "quando": "2026-12-29T08:42",
+ "movimento": 9.19,
+ "cambi": 56,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 4.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.03,
+ "prima_frase": "Perché la Farnesina, a Roma Nord, doveva stare accanto al Colosseo?",
+ "ultima_frase": "E tu, sul piazzale della Farnesina, che cosa ci hai fatto?",
+ "parole_al_minuto": 133,
+ "pausa_media_s": 0.69,
+ "segui": [
+  34.9,
+  0.54
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  34.3,
+  0.53
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "il palazzo appeso alla gru accanto al Colosseo ferma chi scorre; il contadino che semina durante l'invito prepara il grano; i corridoi che escono al Colosseo chiudono il cerchio; rifatto una volta per far partire la pillola con la voce, tolta una riga di date per il ritmo"
+}
