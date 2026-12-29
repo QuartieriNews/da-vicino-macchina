@@ -1,0 +1,40 @@
+{
+ "nome": "ta-motel",
+ "rubrica": "perche",
+ "durata": 59.5,
+ "quando": "2026-12-29T12:25",
+ "movimento": 7.82,
+ "cambi": 48,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.6,
+ "inizio_movimento": 7.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.47,
+ "prima_frase": "Perché l'università di Tor Vergata è nata in un motel?",
+ "ultima_frase": "E tu, qual è il posto più strano dove hai studiato?",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.68,
+ "segui": [
+  14.9,
+  0.25
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  28.3,
+  0.47
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Il tocco che cade sul motel dice tutto anche senza audio; le porte che si aprono sui gabinetti sono la risposta dopo l'invito. Il bar passa in fretta, il cartello dei mattoni resta vuoto per un secondo."
+}
