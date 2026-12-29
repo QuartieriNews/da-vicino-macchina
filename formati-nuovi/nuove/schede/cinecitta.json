@@ -1140,5 +1140,64 @@
   "punteggio": 8.6,
   "id": "cinecitta--quizzone--di-che-colore-era-il-tram-che-da-termini-portava-a",
   "account": "cinecitta"
+ },
+ {
+  "titolo": "Nel 1988 a Cinecittà apre una novità per tutta Roma. Che cosa?",
+  "domanda": "Nel 1988 a Cinecittà apre una novità per tutta Roma. Che cosa?",
+  "a": "Un centro commerciale",
+  "b": "Una stazione della metro",
+  "c": "Un McDonald's",
+  "giusta": "a",
+  "gancio": "1988, a Cinecittà. Aprono le porte, e sotto una piramide di vetro c'è una novità per tutta Roma.",
+  "spiegazione": "È Cinecittà Due: più di 120 negozi, su più piani, tutti sotto lo stesso tetto. Chi l'ha costruito lo racconta così: è stato il primo centro commerciale della capitale.",
+  "raddoppio": "Quanti negozi c'erano, più o meno, là dentro?",
+  "raddoppio_risposta": "Più di centoventi.",
+  "epoca": "1988",
+  "tema": "vita di tutti i giorni",
+  "storia": "Il progetto parte nel 1984, accanto alla metro e a due passi dagli studi del cinema. Quattro anni dopo, nel 1988, apre Cinecittà Due, in viale Palmiro Togliatti: oltre 120 negozi e più di 20.000 metri quadrati, in cemento, acciaio e vetro. Sopra la piazza al centro c'è una grande piramide di vetro che fa entrare la luce. Oggi di centri commerciali Roma è piena. Allora era una novità. La metro a Cinecittà c'era già dal 1980, e un McDonald's a Roma c'era dal 1986, a piazza di Spagna.",
+  "legame": "Viale Palmiro Togliatti 2 (quartiere Cinecittà, della pagina Cinecittà).",
+  "luogo": "Cinecittà Due, viale Palmiro Togliatti",
+  "S": 7.5,
+  "L": 9.5,
+  "E": 8.5,
+  "fonti": [
+   {
+    "titolo": "Lamaro Appalti, Centro commerciale di CinecittàDue",
+    "url": "https://www.lamaroappalti.it/it/progetti/centro-commerciale-di-cinecittadue/",
+    "conferma": "legame e fatto: progetto del 1984, inaugurato nel 1988, primo centro commerciale della capitale, oltre 120 negozi, 20.600 metri quadrati, la piramide di vetro"
+   },
+   {
+    "titolo": "Chapman Taylor, 10 million euro regeneration for the CinecittàDue shopping centre",
+    "url": "https://www.chapmantaylor.com/news/10-million-euro-regeneration-for-the-cinecittadue-shopping-centre",
+    "conferma": "fatto e data: aperto nel 1988, primo centro commerciale di Roma e uno dei primi in Italia"
+   },
+   {
+    "titolo": "Turismo Roma, Centro commerciale CinecittàDue",
+    "url": "https://turismoroma.it/it/node/2358",
+    "conferma": "legame: viale Palmiro Togliatti 2"
+   },
+   {
+    "titolo": "Roma Economia Urbana, CinecittàDue, il primo centro commerciale di Roma (maggio 2026)",
+    "url": "https://www.romaeconomiaurbana.it/articolo/cinecittadue-il-primo-centro-commerciale-di-roma-il-caso-che-racconta-la-crisi-dei-grandi-mall-urbani",
+    "conferma": "fatto e data: progetto del 1984, apertura nel 1988, il primo di Roma, oltre 120 negozi"
+   },
+   {
+    "titolo": "Wikipedia, Linea A della metropolitana di Roma",
+    "url": "https://it.wikipedia.org/wiki/Linea_A_(metropolitana_di_Roma)",
+    "conferma": "risposta sbagliata b: la metro a Cinecittà c'è dal 16 febbraio 1980"
+   },
+   {
+    "titolo": "Wikipedia, Movimento Slow",
+    "url": "https://it.wikipedia.org/wiki/Movimento_Slow",
+    "conferma": "risposta sbagliata c: il McDonald's di piazza di Spagna a Roma è del 1986"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "«Il primo di Roma» lo dicono il costruttore e un giornale di economia: attribuirlo («chi l'ha costruito dice…»). Il centro oggi ha difficoltà economiche e una procedura in tribunale: non parlarne. Non fare pubblicità ai negozi: è un ricordo del quartiere. Una rivista del 1971 parla già di un centro commerciale con uffici a Roma, vicino a Poggio Ameno: per questo la domanda dice «una novità» e il primato si attribuisce sempre.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: riscontrati apertura nel 1988 e «primo centro commerciale» (Lamaro Appalti che l'ha costruito, studio di architetti Chapman Taylor), indirizzo (Turismo Roma), oltre 120 negozi, più livelli, 20.600 metri quadrati, progetto del 1984 e piramide di vetro sulla piazza centrale (solo Lamaro). Risposte sbagliate false: metro a Cinecittà dal 1980, McDonald's a Roma dal 1986 a piazza di Spagna. «Mai vista» diventa «una novità», perché il primato va attribuito.",
+  "punteggio": 8.45,
+  "id": "cinecitta--quizzone--nel-1988-a-cinecitta-apre-una-novita-per-tutta-rom",
+  "account": "cinecitta"
  }
 ]
