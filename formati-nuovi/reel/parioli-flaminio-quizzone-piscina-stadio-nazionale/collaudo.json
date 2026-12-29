@@ -1,0 +1,36 @@
+{
+ "nome": "pf-stadio",
+ "rubrica": "il-quizzone",
+ "durata": 49.7,
+ "quando": "2026-12-29T04:38",
+ "movimento": 4.05,
+ "cambi": 20,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -2.1,
+ "inizio_movimento": 3.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.63,
+ "prima_frase": "Dove oggi c'è lo Stadio Flaminio, l'Italia è diventata campione del mondo!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 124,
+ "pausa_media_s": 0.88,
+ "segui": [
+  24.3,
+  0.49
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
