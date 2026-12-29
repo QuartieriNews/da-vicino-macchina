@@ -1,0 +1,40 @@
+{
+ "nome": "pc-tana",
+ "rubrica": "Scritto qui",
+ "durata": 56.6,
+ "quando": "2026-12-29T14:11",
+ "movimento": 9.11,
+ "cambi": 57,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.8,
+ "picco": -2.3,
+ "inizio_movimento": 8.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.8,
+ "prima_frase": "A Corviale c'è uno che non sopporta il suo vicino!",
+ "ultima_frase": "E il tuo vicino di casa, che tipo è?",
+ "parole_al_minuto": 139,
+ "pausa_media_s": 0.67,
+ "segui": [
+  28.5,
+  0.5
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  28.3,
+  0.5
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La porta sbattuta in faccia a 1,7 s si capisce anche senza audio; il serpente-palazzo che si raddrizza e' il momento piu' bello; parte del dolore con tono sobrio e musica calda. La copertina disegnata e' un po' fitta."
+}
