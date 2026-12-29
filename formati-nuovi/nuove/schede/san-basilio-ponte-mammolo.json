@@ -909,5 +909,53 @@
   "punteggio": 8.5,
   "id": "san-basilio-ponte-mammolo--quizzone--l-attrezzo-gigante-dipinto-a-san-basilio",
   "account": "san-basilio-ponte-mammolo"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Ponte Mammolo il ponte è saltato in aria due volte?",
+  "domanda": "Perché a Ponte Mammolo hanno fatto saltare in aria il ponte due volte?",
+  "gancio": "A Ponte Mammolo il ponte è saltato in aria due volte, in diciotto anni.",
+  "risposta": "Perché di lì passa la Tiburtina, una strada per entrare a Roma, e tutte e due le volte c'era la guerra. Nel 1867 lo fecero saltare apposta per non far entrare Garibaldi.",
+  "dettaglio": "Il ponte antico non è sparito: i suoi resti sono in via degli Alberini, e sui suoi piloni oggi passa un acquedotto, quello dell'Acqua Marcia. Il ponte di adesso è 400 metri più a valle: hanno spostato anche la Tiburtina.",
+  "sotto": "L'Aniene con i due ponti: quello romano in rovina, mezzo nascosto dalle piante, con l'acquedotto che passa sui suoi piloni e una banchina antica di lato, e più a valle quello nuovo con le macchine della Tiburtina.",
+  "storia": "Il ponte che dà il nome al quartiere è romano, di tufo e travertino. Nel Medioevo lo difendevano dei torrioni. Nel 1849, durante l'assedio della Repubblica Romana, lo fanno saltare: di solito si dice i francesi, ma c'è chi dà la colpa a Garibaldi. Aggiustarlo costa troppo, e papa Pio IX ne fa costruire uno nuovo circa 400 metri più a valle, spostando anche la Tiburtina. Nel 1867, nei giorni della battaglia di Mentana, salta in aria pure quello: lo fanno apposta, per non far entrare Garibaldi a Roma. Poi lo rifanno, e negli anni Novanta gliene costruiscono accanto un altro, per l'altro senso di marcia. I resti del vecchio sono ancora in via degli Alberini, e sui suoi piloni passa l'acquedotto dell'Acqua Marcia.",
+  "legame": "Ponte Mammolo: è il ponte della via Tiburtina sull'Aniene, quello che dà il nome al quartiere.",
+  "luogo": "Via Tiburtina e via degli Alberini, sull'Aniene",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Ponte Mammolo (ponte)",
+    "url": "https://it.wikipedia.org/wiki/Ponte_Mammolo_(ponte)",
+    "conferma": "1849 (francesi o Garibaldi), 1867 Mentana, 400 metri più a valle, resti in via degli Alberini con l'acquedotto dell'Acqua Marcia sui piloni, torrioni, banchina, ponte gemello negli anni Novanta; anche il 1871, che sta solo qui"
+   },
+   {
+    "titolo": "Rome Art Lover, Ponte Mammolo (Vasi, tavola 81)",
+    "url": "https://romeartlover.it/Vasi81.htm",
+    "conferma": "ponte antico rovinato nel 1849 durante la difesa della Repubblica Romana, ponte nuovo di Pio IX qualche centinaio di metri più a valle, danneggiato apposta nel 1867 per non far entrare Garibaldi a Roma, rovine nascoste dalle piante, tufo e travertino"
+   },
+   {
+    "titolo": "Wikipedia, Ponte Mammolo (quartiere)",
+    "url": "https://it.wikipedia.org/wiki/Ponte_Mammolo",
+    "conferma": "il ponte dà il nome al quartiere, distrutto dai francesi nel 1849, restauro troppo caro, via degli Alberini è il vecchio tracciato della Tiburtina"
+   },
+   {
+    "titolo": "Cippi & Co., Ponte Mammolo / Fiume Aniene",
+    "url": "https://www.cippiandco.it/cippo/ponte-mammolo-fiume-aniene/",
+    "conferma": "1849 (francesi o Garibaldi), costo del restauro, ponte nuovo 400 metri più a valle, 1867 Mentana, 1871, resti in via degli Alberini, torri (non riaperta nel controllo)"
+   },
+   {
+    "titolo": "Rerum Romanarum, Quartiere Ponte Mammolo",
+    "url": "https://www.rerumromanarum.com/2015/09/quartiere-ponte-mammolo.html",
+    "conferma": "il ponte dà il nome al quartiere, distrutto nel 1849, ponte degli anni Novanta (non riaperta nel controllo)"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "I ponti saltati sono due: quello antico nel 1849 e quello nuovo nel 1867. Chi fu nel 1849 è conteso: dare le due versioni. Il motivo è scritto solo per il 1867 (non far entrare Garibaldi); chi lo fece materialmente non è scritto. Rome Art Lover dice «danneggiato», Wikipedia «fatto saltare». La data del 1871 e l'acquedotto dell'Acqua Marcia sui piloni, nel controllo, stanno solo su Wikipedia: il 1871 non dirlo. I resti antichi stanno sul fiume, dentro la Riserva della Valle dell'Aniene: parlare sempre del ponte che dà il nome al quartiere. Le date dell'inizio dei lavori non coincidono (1853 o 1854): non dirle.",
+  "verifica": "confermato dopo la correzione: il motivo è scritto solo per il 1867 (fermare Garibaldi), quindi la risposta ora lo dice così; tolto il 1871, che in questo controllo sta in una fonte sola; tolte le barche alla banchina; corretto il legame. L'acquedotto dell'Acqua Marcia sui piloni l'ho ritrovato solo su Wikipedia",
+  "punteggio": 8.65,
+  "id": "san-basilio-ponte-mammolo--perche--perche-a-ponte-mammolo-il-ponte-e-saltato-in-aria-",
+  "account": "san-basilio-ponte-mammolo"
  }
 ]
