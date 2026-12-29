@@ -1,0 +1,40 @@
+{
+ "nome": "fs-castel",
+ "rubrica": "chi-era",
+ "durata": 67.9,
+ "quando": "2026-12-29T06:50",
+ "movimento": 6.56,
+ "cambi": 40,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 6.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.55,
+ "prima_frase": "Da Castel Giubileo, Garibaldi beffa i cannoni del papa!",
+ "ultima_frase": "E a casa tua, chi faceva la pasta a mano?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.65,
+ "segui": [
+  29.9,
+  0.44
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  29.4,
+  0.43
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il ritratto vero di Garibaldi tra le granate ferma subito; il trucco dei fuochi si capisce anche senza audio. Il castello è disegnato, non è una foto: il nome ha due spiegazioni e lo diciamo."
+}
