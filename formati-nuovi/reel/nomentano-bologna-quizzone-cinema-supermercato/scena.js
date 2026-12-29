@@ -4,7 +4,7 @@ var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,A=C.
 var {cerchio,rr,poli,forma,pieno,linea,scritta,pop,con,via}=AT,{suG,T,sca,testo,carta,mNo,M,NE,GG,RR,CC,WW,HH}=QUIZ,{cinepresa}=PZ;
 var INK='#1c1016',GI='#f3b73b',RO='#d42a1e',BO='#fdf6e6',COL=['#d42a1e','#2f8a78','#f3b73b','#3f6fa8','#e07a4a','#7a3e6d','#5c9a4a','#fbf1da'];
 QUIZ.lega(function(x){g=x});QUIZ.nomi('NOMENTANO BOLOGNA','DEL NOMENTANO');
-var DUR=45.8,tUnV=A('volta'),tEnt=A('entravano'),tMil=A('1.600'),tIns=A('insieme'),tChe=A('che'),tSia=A('siamo'),tVia=A('viale'),tF1=A('un',2),tF2=A('una',1),tF3=A('una',2),tCin=A('cinque'),tR=A('un',5),tFac=A('faceva'),tVar=A('variet'),tSi=A('si',1),tPal=A('palco'),tGio=A('giovane'),t68=A('1968'),tPol=A('poltrone'),tArr=A('arrivano'),t95=A('1995'),tRit=A('ritrova'),tFil=A('film'),tRad=A('raddoppi'),t77=A('1977'),tCor=A('cortili'),tGi2=A('giorno'),tMar=A('marcello'),tCom=A('come'),tRis=A('rispondi');
+var DUR=53.5,tUnV=A('volta'),tEnt=A('entravano'),tMil=A('1.600'),tIns=A('insieme'),tChe=A('che'),tSia=A('siamo'),tVia=A('viale'),tF1=A('un',2),tF2=A('una',1),tF3=A('una',2),tCin=A('cinque'),tR=A('un',5),tFac=A('faceva'),tVar=A('variet'),tSi=A('si',1),tPal=A('palco'),tGio=A('giovane'),t68=A('1968'),tPol=A('poltrone'),tArr=A('arrivano'),t95=A('1995'),tRit=A('ritrova'),tFil=A('film'),tRad=A('raddoppi'),t77=A('1977'),tCor=A('cortili'),tGi2=A('giorno'),tMar=A('marcello'),tCom=A('come'),tRis=A('rispondi');
 function cl(x,y,w,h){g.beginPath();g.rect(x,y,w,h);g.clip()}
 function h1(n){var v=Math.sin(n*127.1+3.7)*43758.5453;return v-Math.floor(v)}
 /* scaffale del supermercato: origine in basso al centro */
