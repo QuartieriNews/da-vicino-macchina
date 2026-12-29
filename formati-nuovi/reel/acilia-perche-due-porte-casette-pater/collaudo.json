@@ -1,0 +1,40 @@
+{
+ "nome": "acilia-due-porte",
+ "rubrica": "perche",
+ "durata": 65.3,
+ "quando": "2026-12-29T09:25",
+ "movimento": 9.06,
+ "cambi": 52,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 9.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.43,
+ "prima_frase": "Ad Acilia, una famiglia sola aveva due porte di casa!",
+ "ultima_frase": "E a casa tua, da piccolo, in quanti eravate?",
+ "parole_al_minuto": 122,
+ "pausa_media_s": 0.65,
+ "segui": [
+  26.4,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  26.1,
+  0.4
+ ],
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il postino suona al 12 e al 13 e apre sempre la stessa signora: si capisce anche senza audio. Rifatta una volta la telecamera (movimento da 4,7 a 9,1). Il 1944 e' lento e serio. La domanda finale torna sulle due porte, da cui escono in undici."
+}
