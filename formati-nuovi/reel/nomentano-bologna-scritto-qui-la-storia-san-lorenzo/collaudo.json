@@ -1,33 +1,36 @@
 {
- "nome": "scritto-sl",
+ "nome": "nb-storia",
  "rubrica": "scritto-qui",
- "durata": 44.5,
- "quando": "2026-12-28T23:43",
- "movimento": 7.74,
- "cambi": 49,
+ "durata": 50.6,
+ "quando": "2026-12-29T02:03",
+ "movimento": 6.75,
+ "cambi": 43,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
  "lufs": -14.6,
- "picco": -2.4,
- "inizio_movimento": 11.0,
+ "picco": -2.0,
+ "inizio_movimento": 10.6,
  "voce_da": 0.12,
- "prima_frase_fino_a": 4.06,
+ "prima_frase_fino_a": 4.59,
  "prima_frase": "A San Lorenzo, la spesa salva la vita a una mamma e al suo bambino.",
  "ultima_frase": "E a te, quel giorno, chi l'ha raccontato?",
+ "parole_al_minuto": 151,
+ "pausa_media_s": 0.75,
  "segui": [
-  23.7,
-  0.53
+  27.2,
+  0.54
  ],
- "parole_capite": 0.96,
+ "segui_a_voce": null,
+ "parole_capite": 0.97,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 4,
   "chiarezza": 4,
   "disegno": 5,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 5,
   "finale": 4
  },
- "nota": "La sporta che si rovescia e copre mamma e bambino spiega il gancio anche senza audio; i peperoni a colori nel grigio tengono il filo; tono sobrio, nessun effetto comico. Allungati il muro rimasto e la copertina rispetto alla prima versione."
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
 }
