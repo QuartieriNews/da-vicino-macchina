@@ -1,0 +1,29 @@
+Al quartiere Trieste cinque pini hanno l'ancora, come le navi!
+Sono in mezzo a corso Trieste, e l'ancora sta tutta sottoterra.
+Perché? Il 9 dicembre 2021 un pino cade davanti al liceo Giulio Cesare.
+Poco dopo ne tagliano altri tre.
+Ma alcuni hanno più di 90 anni, e un comitato si batte per salvarli.
+E allora, come si tiene fermo un pino da sotto?
+Ma prima, segui la nostra pagina!
+Con l'aria! Un getto fortissimo toglie la terra, senza rovinare le radici.
+Così si scoprono quelle più importanti, che reggono tutto l'albero.
+Lì si attaccano dei tiranti, e si fissano nel terreno.
+Quando tira vento, lo sforzo si divide meglio.
+Comincia tutto il 24 febbraio 2026: sui pini di Roma è la prima volta.
+E l'idea? Un comitato del quartiere la proponeva già nel 2021!
+E tu, quale albero del quartiere salveresti?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: cinque pini con l'ancora, come le navi. A schermo i pini galleggiano e le ancore scendono in acqua
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- RomaToday, 25/2/2026, ripreso da https://www.rodolfobosi.it/approfondimenti/corso-trieste-il-comune-cambia-idea-e-non-abbatte-i-pini-adesso-i-piu-pericolosi-vengono-ancorati/ (dal 24 febbraio 2026; cinque pini storici; il pino caduto davanti al Giulio Cesare il 9 dicembre 2021 e i tre tagliati meno di un mese dopo; Air-Spade, radici portanti, tiranti, «le sollecitazioni del vento vengono meglio distribuite»; «per la prima volta sui pini della Capitale»)
+- Abitare a Roma, febbraio 2026 https://abitarearoma.it/corso-trieste-pini-ancorati-per-evitare-il-taglio-al-via-la-sperimentazione-hi-tech/ (cinque esemplari nello spartitraffico centrale; getto d'aria compressa «senza danneggiare l'apparato radicale»; ancoraggio sotterraneo; «e' la prima volta che eseguiamo un ancoraggio radicale sui pini di Roma»)
+- Radio Colonna, 11/12/2021 https://www.radiocolonna.it/green-city/verde-pini-troppo-pericolosi-corso-trieste-off-limits/ (alcuni pini hanno 90 anni; il comitato «Salviamo i pini di Corso Trieste»: «I pini piu' delicati potrebbero essere ancorati con dei moderni ed efficaci sistemi»)
+- RomaToday, 2021 https://www.romatoday.it/zone/nomentano/nomentano/pini-corso-trieste-salvi-agronomi.html (185 pini, l'ancoraggio tra le possibilita', l'associazione e i flash mob)
+VERSIONI DIVERSE: l'eta' dei pini (90 anni nel 2021 per Radio Colonna, qualcuno oltre il secolo; piantati nel 1930 per Wikipedia nella scheda della ricerca): «alcuni hanno piu' di 90 anni».
+UNA FONTE SOLA: l'idea del comitato gia' nel 2021 (Radio Colonna, parole del comitato).
+NON DETTO: i nomi degli assessori; quanti sono i pini nuovi (non riaperta la fonte); se i cinque erano pericolosi (classe C/D, «problemi non particolarmente gravi»); quanto costa.
+ZONA: corso Trieste, quartiere Trieste (ricerca.py dove). «Come le navi» e' un paragone nostro.
+DISEGNI: il liceo e' un palazzo generico con la scritta; la forma dei tiranti e' semplificata. Nessuna foto.
+MONTAGGIO: voce Gemini Vindemiatrix, una lettura; l'allineamento aveva saltato la riga 10, tempi rimessi a mano prima di cut.py calma; CODA=1.05; musica vip-marimba-curioso-01; crea_viaggio, ma la scena usa SOTTO.vista e una telecamera sola (CAM) invece di VIAGGIO.fai; effetti.fx e, dal magazzino, mare e gabbiani, bufera (in mix.json). Render lungo (6 minuti e mezzo): lanciare render.sh e finisci.sh in due chiamate.
+Pezzi riusabili nella scena: mare di carta con pesci e bolle, ancora e catena, pino con radici in sezione (radici), buca che si apre, tiranti, tecnici con la lancia ad aria, liceo, cartello, vento.

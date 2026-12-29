@@ -1,0 +1,40 @@
+{
+ "nome": "ts-pini",
+ "rubrica": "perche",
+ "durata": 67.8,
+ "quando": "2026-12-29T11:48",
+ "movimento": 10.27,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 4.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.1,
+ "prima_frase": "Al quartiere Trieste cinque pini hanno l'ancora, come le navi!",
+ "ultima_frase": "E tu, quale albero del quartiere salveresti?",
+ "parole_al_minuto": 128,
+ "pausa_media_s": 0.65,
+ "segui": [
+  29.6,
+  0.44
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.1,
+  0.43
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Pini che galleggiano come navi, poi il mare se ne va e sotto c'e' corso Trieste: si capisce senza audio. Un viaggio solo, dalla strada alle radici. Il colpo di scena finale e' l'idea del comitato del 2021."
+}
