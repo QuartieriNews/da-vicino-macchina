@@ -757,5 +757,93 @@
   "punteggio": 8.6,
   "id": "infernetto-palocco--perche--perche-l-ultima-notte-di-massimo-troisi-fu-all-inf",
   "account": "infernetto-palocco"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa arrivò a Casal Palocco prima delle ville?",
+  "gancio": "A Casal Palocco una cosa è arrivata prima delle ville. Ci passi davanti tutti i giorni.",
+  "domanda": "Che cosa arrivò a Casal Palocco prima delle ville?",
+  "a": "Tremila pini",
+  "b": "Il centro commerciale",
+  "c": "La chiesa di San Timoteo",
+  "giusta": "a",
+  "spiegazione": "Nel 1952 qui era campagna quasi senza alberi: ne piantarono circa tremila, pini da pinoli. Le ville del quartiere arrivarono solo dalla fine degli anni Cinquanta.",
+  "raddoppio": "Alcune «isole» di case portano nomi di piante. Che cosa misero nei giardini dell'isola degli Aranci?",
+  "raddoppio_risposta": "I melangoli, cioè gli aranci amari. E ai Lauri, gli allori.",
+  "epoca": "1952",
+  "tema": "natura",
+  "storia": "Prima di Casal Palocco c'era campagna aperta, con pochissimi alberi: cereali, foraggio e pecore. Nel 1952 si comincia dal verde: circa tremila pini domestici. Tra il 1955 e il 1957 arrivano anche tremila eucalipti. Le ville arrivano dopo, dalla fine degli anni Cinquanta. Alcune isole prendono il nome di piante, e nei giardini si mettono quelle giuste: allori ai Lauri, melangoli agli Aranci, rose al Roseto. Il secondo nome del quartiere è «Pianeta Verde».",
+  "legame": "Casal Palocco, il cuore della pagina: i pini delle strade e le isole con i nomi delle piante.",
+  "luogo": "Casal Palocco, le strade alberate",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Palocconline, Casalpalocco un quartiere attorno agli alberi (30/4/2020, dai Quaderni SO.GE.NE. del 1973)",
+    "url": "https://www.palocconline.it/casalpalocco-quartiere-nato-intorno-agli-alberi/",
+    "conferma": "legame e fatto: 3.000 pini nel 1952, campagna quasi senza alberi, isole con nomi di piante"
+   },
+   {
+    "titolo": "Wikipedia, Casal Palocco",
+    "url": "https://it.wikipedia.org/wiki/Casal_Palocco",
+    "conferma": "data: quartiere realizzato dal 1961, San Timoteo 1968-70"
+   },
+   {
+    "titolo": "Wikipedia, Centro commerciale Le Terrazze",
+    "url": "https://it.wikipedia.org/wiki/Centro_commerciale_Le_Terrazze",
+    "conferma": "data: fine anni '60, inizio '70 (risposta b falsa)"
+   }
+  ],
+  "immagini": "Si disegna.",
+  "dubbi": "Dire «le ville», non «la prima casa in assoluto»: qualche casale c'era già. Il drive-in è degli anni Cinquanta: non metterlo tra le risposte.",
+  "verifica": "confermato dopo la correzione: i pini del 1952 sono giusti e vengono prima delle ville, ma le ville non cominciano nel 1961 (ci sono villini del 1959); «cereali» al posto di «grano», come dice la fonte; i nomi di piante sono di alcune isole, le altre hanno un numero",
+  "punteggio": 8.35,
+  "id": "infernetto-palocco--quizzone--che-cosa-arrivo-a-casal-palocco-prima-delle-ville",
+  "account": "infernetto-palocco"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa si compra Alberto Sordi nel film girato alle Terrazze?",
+  "gancio": "Alberto Sordi è venuto a girare a Casal Palocco. E nel film si compra una cosa che nel 1980 sembrava fantascienza.",
+  "domanda": "Alberto Sordi girò un film anche alle Terrazze. Che cosa si compra nel film?",
+  "a": "Un robot per le faccende di casa",
+  "b": "Un'automobile volante",
+  "c": "Un maggiordomo inglese",
+  "giusta": "a",
+  "spiegazione": "Il film è «Io e Caterina», del 1980, diretto da Sordi stesso. Caterina è un robot con l'aspetto di una donna: sbriga le faccende di casa, ma poi si ribella.",
+  "raddoppio": "Che cosa vuole il robot Caterina per continuare a lavorare?",
+  "raddoppio_risposta": "Essere trattata con rispetto, come una donna vera.",
+  "epoca": "1980",
+  "tema": "cinema",
+  "storia": "Nel 1980 Alberto Sordi dirige e interpreta «Io e Caterina». Fa la parte di un uomo d'affari convinto che le donne debbano solo servirlo: litiga con tutte e si compra un robot che sbriga le faccende. All'inizio va tutto bene, poi il robot diventa geloso e mette a soqquadro la casa. Alla fine Caterina lavorerà solo se lui la tratta con rispetto. Nel film si vede anche la piazza delle Terrazze, il centro commerciale di Casal Palocco.",
+  "legame": "Casal Palocco: la piazza del centro commerciale Le Terrazze, tra i luoghi del film.",
+  "luogo": "Centro commerciale Le Terrazze, Casal Palocco",
+  "S": 8,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "FilmTV, Dizionario del Turismo Cinematografico: Le Terrazze di Casal Palocco",
+    "url": "https://www.filmtv.it/post/18423/dizionario-del-turismo-cinematografico-il-centro-commerciale/",
+    "conferma": "legame: Io e Caterina (1980) girato alle Terrazze"
+   },
+   {
+    "titolo": "Wikipedia, Io e Caterina",
+    "url": "https://it.wikipedia.org/wiki/Io_e_Caterina",
+    "conferma": "fatto: regia di Sordi, 1980, il robot, il finale"
+   },
+   {
+    "titolo": "Wikipedia, Casal Palocco",
+    "url": "https://it.wikipedia.org/wiki/Casal_Palocco",
+    "conferma": "legame: scena nella piazza delle Terrazze"
+   }
+  ],
+  "immagini": "Si disegna: un robot inventato da noi, non quello del film.",
+  "dubbi": "C'è già un Quizzone su «Tenebre» alle Terrazze: distanziarli. Non nominare le attrici viventi.",
+  "verifica": "confermato",
+  "punteggio": 8.0,
+  "id": "infernetto-palocco--quizzone--che-cosa-si-compra-alberto-sordi-nel-film-girato-a",
+  "account": "infernetto-palocco"
  }
 ]
