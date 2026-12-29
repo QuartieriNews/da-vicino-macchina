@@ -1,0 +1,40 @@
+{
+ "nome": "vip-cinecitta-eros",
+ "rubrica": "vip-del-quartiere",
+ "durata": 54.1,
+ "quando": "2026-12-29T01:56",
+ "movimento": 10.65,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.2,
+ "inizio_movimento": 11.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.18,
+ "prima_frase": "A Lamaro, un ragazzino di 12 anni annuncia che vincerà Sanremo.",
+ "ultima_frase": "E tu, da ragazzino, che cosa sognavi sotto casa?",
+ "parole_al_minuto": 124,
+ "pausa_media_s": 0.66,
+ "segui": [
+  22.4,
+  0.41
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  22.5,
+  0.42
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "La panchina diventa un palco a mezzo secondo e la profezia si chiude da sola: striscioni immaginati, scritta vera, murale. Le scarpe che battono sotto il sipario tengono viva la pausa dell'invito. Panchina e scritta hanno un testimone ciascuna, detto in didascalia"
+}
