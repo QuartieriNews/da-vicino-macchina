@@ -1,0 +1,40 @@
+{
+ "nome": "et-paralimpiadi",
+ "rubrica": "il-quizzone",
+ "durata": 62.9,
+ "quando": "2026-12-29T16:37",
+ "movimento": 3.16,
+ "cambi": 13,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.7,
+ "picco": -2.4,
+ "inizio_movimento": 4.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.92,
+ "prima_frase": "Dei Giochi famosi in tutto il mondo sono nati all'Eur!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 116,
+ "pausa_media_s": 0.99,
+ "segui": [
+  27.5,
+  0.44
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  27.1,
+  0.43
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il mondo che rimbalza e la puntina sull'Eur si capiscono senza audio; le rampe con i soldati sono la scena piu' bella, tono rispettoso. Atleti in carrozzina disegnati bene. Nella carta «Allora si chiamano» lo striscione resta bianco per mezzo secondo prima che compaia il nome."
+}
