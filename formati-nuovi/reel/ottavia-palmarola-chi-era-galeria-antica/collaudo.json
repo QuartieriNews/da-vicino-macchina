@@ -1,0 +1,36 @@
+{
+ "nome": "op-galeria",
+ "rubrica": "chi-era",
+ "durata": 50.0,
+ "quando": "2026-12-29T04:12",
+ "movimento": 6.86,
+ "cambi": 41,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 10.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.2,
+ "prima_frase": "A Santa Maria di Galeria, vicino a Ottavia, c'è una città fantasma.",
+ "ultima_frase": "E tu, ci sei mai stato, a Galeria?",
+ "parole_al_minuto": 151,
+ "pausa_media_s": 0.57,
+ "segui": [
+  25.3,
+  0.51
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
