@@ -12,7 +12,7 @@ for r in L:
     i,q=r["id"],r["quartiere"]; m=f"{V}/{i}.mp4"
     if not os.path.exists(m) or "tutti" in sys.argv: subprocess.run(["bash",f"{V}/r.sh",q,i],check=True,stdout=subprocess.DEVNULL)
     h=hashlib.sha256(open(m,"rb").read()).hexdigest()[:10]; v=f"{G}/v/{h}.mp4"; p=f"{G}/p/{h}.jpg"
-    if not os.path.exists(v): subprocess.run(["ffmpeg","-v","error","-y","-i",m,"-vf","scale=496:-2","-c:v","libx264","-preset","slow","-tune","animation","-crf","30","-maxrate","330k","-bufsize","1000k","-pix_fmt","yuv420p","-c:a","aac","-b:a","64k","-movflags","+faststart",v+".tmp.mp4"],check=True); os.rename(v+".tmp.mp4",v)
+    if not os.path.exists(v): subprocess.run(["ffmpeg","-v","error","-y","-i",m,"-vf","scale=496:-2","-c:v","libx264","-preset","slow","-tune","animation","-crf","30","-maxrate","290k","-bufsize","900k","-pix_fmt","yuv420p","-c:a","aac","-b:a","56k","-movflags","+faststart",v+".tmp.mp4"],check=True); os.rename(v+".tmp.mp4",v)
     if not os.path.exists(p): subprocess.run(["ffmpeg","-v","error","-y","-ss","2.6","-i",m,"-frames:v","1","-vf","scale=360:-2","-q:v","5",p],check=True)
     d=json.load(open(f"{V}/{i}.json")); s=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",m],capture_output=True,text=True).stdout)
     out.append(dict(id=i,pagina=P[q],rubrica=RUB[r["rubrica"]],titolo=r["titolo"],file=h,sec=round(s),fatto=(dt.datetime.fromisoformat(r["chiusa"])+dt.timedelta(hours=1)).strftime("%Y-%m-%d %H:%M"),ok=i in buoni,testo=d.get("didascalia","")))
