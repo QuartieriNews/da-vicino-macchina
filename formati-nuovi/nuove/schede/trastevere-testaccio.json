@@ -886,5 +886,93 @@
   "punteggio": 8.75,
   "id": "trastevere-testaccio--perche--perche-in-una-chiesa-di-trastevere-c-e-scritto-fon",
   "account": "trastevere-testaccio"
+ },
+ {
+  "domanda": "Nel Medioevo, a Carnevale, che cosa si lanciava giù dal Monte dei Cocci?",
+  "a": "Carretti con sopra dei maiali",
+  "b": "Botti piene di vino",
+  "c": "Ceste di pomodori",
+  "giusta": "a",
+  "gancio": "Oggi intorno al Monte dei Cocci si va a ballare. Nel Medioevo ci si andava a litigare per un maiale.",
+  "spiegazione": "Dalla cima del monte lanciavano giù dei carretti con sopra i maiali. Sotto, la gente si azzuffava per prenderseli.",
+  "raddoppio": "Come si chiamava quel gioco?",
+  "raddoppio_risposta": "La «ruzzica de li porci».",
+  "epoca": "Medioevo",
+  "tema": "feste e cibo",
+  "storia": "Il Monte dei Cocci è la collina di Testaccio fatta di anfore rotte. Nel Medioevo qui si fa festa a Carnevale: nel dodicesimo secolo ci arriva anche il papa, a cavallo. Uno dei giochi ha un nome che è già una scena: la «ruzzica de li porci». In cima preparano dei carretti con sopra i maiali e li lanciano giù per la discesa. In fondo c'è la folla, che si azzuffa per prenderseli.",
+  "legame": "Monte Testaccio, detto Monte dei Cocci: rione Testaccio, controllato sulla mappa.",
+  "luogo": "Monte Testaccio (Monte dei Cocci), via Galvani",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, L'antico Carnevale romano",
+    "url": "https://turismoroma.it/it/page/l%E2%80%99antico-carnevale-romano",
+    "conferma": "legame e fatto: ruzzica de li porci, carretti con i maiali, zuffa, XII secolo, il papa a cavallo"
+   },
+   {
+    "titolo": "Carleton College, Monte Testaccio: A Place of Memory and Festivity",
+    "url": "https://cgmr.carleton.edu/items/show/443",
+    "conferma": "fatto: tori e maiali fatti correre giù dalla collina a Carnevale"
+   },
+   {
+    "titolo": "Italy Rome Tour, The Testaccio Carnival has medieval origin",
+    "url": "https://www.italyrometour.com/?p=11774",
+    "conferma": "fatto: carretti spinti giù da Testaccio con i maiali"
+   }
+  ],
+  "immagini": "Si disegna.",
+  "dubbi": "In altre fonti ci sono anche i tori. Le date della fine non sono sicure: non darle. Niente particolari sugli animali feriti: la scena si racconta con leggerezza. Le risposte sbagliate (botti, formaggio) non compaiono in nessuna delle fonti aperte.",
+  "titolo": "Nel Medioevo, a Carnevale, che cosa si lanciava giù dal Monte dei Cocci?",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: tolto «il gioco più atteso», che non ho ritrovato. L'epoca diventa solo Medioevo: Turismo Roma lega il dodicesimo secolo al papa a cavallo, non alla ruzzica. Risposta c cambiata per prudenza: nel Lazio «ruzzica» è anche un gioco con le forme di formaggio (lo so a memoria, non l'ho riaperto), mentre i pomodori nel Medioevo in Europa non c'erano: falsa di sicuro. Confermati: ruzzica de li porci, carretti con i maiali, folla che se li contende (Turismo Roma; carretti anche su Wikipedia inglese). Botti lanciate: nessuna traccia nelle due fonti riaperte. Gancio: i locali stanno intorno al monte; che ci si vada a ballare non l'ho riscontrato in una fonte, è cosa nota.",
+  "punteggio": 9.0,
+  "id": "trastevere-testaccio--quizzone--nel-medioevo-a-carnevale-che-cosa-si-lanciava-giu-",
+  "account": "trastevere-testaccio"
+ },
+ {
+  "domanda": "Che cosa manca sulla tomba del poeta John Keats, a Testaccio?",
+  "a": "Il suo nome",
+  "b": "La data della morte",
+  "c": "La parola «poeta»",
+  "giusta": "a",
+  "gancio": "A Testaccio c'è una tomba che viene a vedere gente da tutto il mondo. Ma se cerchi il nome, non c'è.",
+  "spiegazione": "Keats voleva una frase sola: qui giace uno il cui nome fu scritto nell'acqua. Gli amici aggiunsero il resto, ma il nome non ce lo misero.",
+  "raddoppio": "Quanti anni aveva Keats quando morì a Roma?",
+  "raddoppio_risposta": "Venticinque.",
+  "epoca": "1821",
+  "tema": "letteratura e luoghi",
+  "storia": "John Keats, poeta inglese, muore a Roma di tubercolosi nel febbraio del 1821. Ha venticinque anni. È sepolto nel cimitero acattolico, dietro la Piramide. Per la lapide aveva chiesto una frase sola, senza nome: qui giace uno il cui nome fu scritto nell'acqua. Gli amici Severn e Brown aggiungono qualche riga: parlano di un giovane poeta inglese, amareggiato dalla cattiveria dei suoi nemici. Il nome però non c'è. Un aiuto arriva dalla tomba accanto: è di Severn, e lì Keats è nominato. Un'altra sorpresa: la data sulla pietra è il 24 febbraio, ma Keats era morto la sera del 23. A Roma il giorno nuovo cominciava dopo il tramonto.",
+  "legame": "Cimitero acattolico, accanto alla Piramide: rione Testaccio, controllato sulla mappa.",
+  "luogo": "Cimitero acattolico, via Caio Cestio",
+  "S": 8,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Fanpage, John Keats: ecco cosa c'è scritto sulla sua tomba",
+    "url": "https://www.fanpage.it/roma/john-keats-scritta-tomba/",
+    "conferma": "legame e fatto: nome mancante, frase, amici pentiti, 23 e 24 febbraio"
+   },
+   {
+    "titolo": "Keats-Shelley House, The grave of John Keats (dicembre 2020)",
+    "url": "https://keats-shelley.org/youngromanticsblog/the_grave_of_john_keats",
+    "conferma": "fatto: nome mancante, la tomba di Severn accanto, venticinque anni"
+   },
+   {
+    "titolo": "Wikipedia, Cimitero acattolico di Roma",
+    "url": "https://it.wikipedia.org/wiki/Cimitero_acattolico_di_Roma",
+    "conferma": "legame e data: epitaffio senza nome, 24 febbraio 1821, il giorno che cominciava dopo il tramonto"
+   }
+  ],
+  "immagini": "Foto libere della tomba su Commons.",
+  "dubbi": "La frase è una traduzione: in inglese «Here lies One Whose Name was writ in Water». Tono delicato, è una tomba.",
+  "titolo": "Che cosa manca sulla tomba del poeta John Keats, a Testaccio?",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: «trattato male dai suoi» era sbagliato, sulla pietra si parla della cattiveria dei suoi nemici. Tolto il pentimento degli amici, che non ho potuto ricontrollare (la scheda cita Fanpage, non riaperta): si può rimettere solo se confermato. «Bisogna guardare quella accanto» era troppo: vicino c'è anche una lastra di marmo che risponde all'epitaffio (Wikipedia italiana). Confermati: nome assente, «Young English Poet» e «Feb 24th 1821» sulla pietra, quindi b e c false; tubercolosi, morte il 23 febbraio 1821 verso le undici di sera, giorno nuovo dopo il tramonto; nato nel 1795, 25 anni (Wikipedia italiana e inglese). Severn sepolto accanto: confermato (Wikipedia italiana). Che sulla sua lapide ci sia il nome di Keats non l'ho riaperto.",
+  "punteggio": 8.6,
+  "id": "trastevere-testaccio--quizzone--che-cosa-manca-sulla-tomba-del-poeta-john-keats-a-",
+  "account": "trastevere-testaccio"
  }
 ]
