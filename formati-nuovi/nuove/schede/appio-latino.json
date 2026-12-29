@@ -981,5 +981,108 @@
   "punteggio": 9.35,
   "id": "appio-latino--perche--perche-a-colli-albani-c-e-una-via-del-velodromo-se",
   "account": "appio-latino"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Il calcio strano del velodromo di Colli Albani",
+  "domanda": "In un vecchio filmato, a Colli Albani si gioca a calcio in modo strano. Come?",
+  "a": "A cavallo",
+  "b": "In motocicletta",
+  "c": "Sui pattini a rotelle",
+  "giusta": "b",
+  "gancio": "A Colli Albani una volta si giocava a pallone in motocicletta.",
+  "spiegazione": "Si chiamava motocalcio: era il calcio in sella alle moto. Si giocava al Motovelodromo Appio, una pista per bici e moto del 1910 dietro largo dei Colli Albani, e c'è un filmato dell'Istituto Luce.",
+  "raddoppio": "Quella pista è rimasta nel nome di una strada. Quale?",
+  "raddoppio_risposta": "Via del Velodromo",
+  "epoca": "1910 - 1960 circa",
+  "tema": "sport",
+  "storia": "Dal 1910, dietro l'attuale largo dei Colli Albani, c'è una pista rialzata per biciclette e moto, con un campo di terra nel mezzo. Ci si fa di tutto: corse, calcio, rugby, pugilato. E anche il motocalcio, cioè il calcio in motocicletta: una partita finisce in un filmato dell'Istituto Luce, che la chiama «curiosa». L'impianto poteva tenere circa 10.000 persone. Resta attivo fino alla fine degli anni Cinquanta; per le Olimpiadi del 1960 il velodromo nuovo si fa all'Eur. Oggi lì c'è piazza dei Castelli Romani, e una strada che si chiama via del Velodromo.",
+  "legame": "Colli Albani, vicino all'Appio Latino: il Motovelodromo Appio era dietro largo dei Colli Albani, dove oggi c'è via del Velodromo.",
+  "luogo": "Via del Velodromo, Colli Albani",
+  "S": 9,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Archivio storico Istituto Luce, Roma: una curiosa partita di motocalcio al Velodromo Appio",
+    "url": "https://patrimonio.archivioluce.com/luce-web/detail/IL5000035273/2/roma-curiosa-partita-motocalcio-al-velodromo-appio.html&jsonVal=",
+    "conferma": "il filmato della partita (il titolo; la pagina non si è aperta)"
+   },
+   {
+    "titolo": "YouTube, Istituto Luce, stesso filmato",
+    "url": "https://www.youtube.com/watch?v=7t7OGwjIBcI",
+    "conferma": "il filmato della partita"
+   },
+   {
+    "titolo": "AS Roma Ultras, Storia del Velodromo Appio (PDF)",
+    "url": "https://www.asromaultras.org/Storia_Velodromo_Appio.pdf",
+    "conferma": "tra Colli Albani e Arco di Travertino, 1910, calcio, motocalcio, rugby e pugilato, prime partite della Roma, polvere e pozzanghere"
+   },
+   {
+    "titolo": "Wikipedia, Motovelodromo Appio",
+    "url": "https://it.wikipedia.org/wiki/Motovelodromo_Appio",
+    "conferma": "largo dei Colli Albani, 1910, pista sopraelevata, ciclismo, moto e motocalcio, Roma 1927, via del Velodromo unica traccia"
+   },
+   {
+    "titolo": "Appioh blog, I ricordi legati al Motovelodromo Appio",
+    "url": "https://appiohblog.altervista.org/ricordi-legati-al-motovelodromo-appio/",
+    "conferma": "piazza dei Castelli Romani, via Albano, chiesa di San Gaspare, via del Velodromo, il polverone, Fausto Coppi, motocalcio"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La data del filmato non l'abbiamo: dire «un vecchio filmato». Come si giocava di preciso non lo dice nessuna fonte: non inventare regole. Se nella stessa settimana esce il Perché di via del Velodromo, distanziarli.",
+  "verifica": "confermato dopo la correzione: tolta la frase su come si giocava (nessuna fonte aperta lo descrive); tolto «solo» nel raddoppio; tolte «le case»",
+  "punteggio": 9.35,
+  "id": "appio-latino--quizzone--il-calcio-strano-del-velodromo-di-colli-albani",
+  "account": "appio-latino"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa cresceva al buio sotto la Caffarella?",
+  "domanda": "Che cosa si coltivava nelle gallerie buie sotto la Caffarella?",
+  "a": "Le fragole",
+  "b": "I pomodori",
+  "c": "I funghi",
+  "giusta": "c",
+  "gancio": "Sotto la Caffarella ci sono chilometri di gallerie. E al buio ci cresceva qualcosa da mangiare.",
+  "spiegazione": "Le gallerie sono cave scavate dagli antichi Romani. Molto più tardi sono diventate fungaie: ci coltivavano gli champignon.",
+  "raddoppio": "Ma quando le hanno scavate, che cosa cercavano i Romani?",
+  "raddoppio_risposta": "La pozzolana, la terra vulcanica per fare la malta",
+  "epoca": "età romana - Novecento",
+  "tema": "cibo e sottosuolo",
+  "storia": "Sotto il parco della Caffarella ci sono chilometri di gallerie. Le hanno cominciate i Romani per tirare fuori la pozzolana, la terra vulcanica che serviva alle costruzioni. Molto più tardi quelle cave diventano fungaie: ci si coltivano gli champignon. In una cava romana dello stesso tipo, sotto l'Appia Antica, si comincia alla fine dell'Ottocento, perché là sotto la temperatura è sempre la stessa. Durante la guerra quella cava serve anche da rifugio contro le bombe.",
+  "legame": "Caffarella, vicino all'Appio Latino: le cave sotto il parco della Caffarella.",
+  "luogo": "Parco della Caffarella",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Parco della Caffarella",
+    "url": "https://www.turismoroma.it/it/luoghi/parco-della-caffarella",
+    "conferma": "cave romane di pozzolana per molti chilometri sotto il parco, usate come fungaie (Pleus e champignon)"
+   },
+   {
+    "titolo": "Italia.it, Parco della Caffarella",
+    "url": "https://www.italia.it/it/lazio/roma/parco-della-caffarella",
+    "conferma": "antiche cave di pozzolana con coltivazioni di champignon"
+   },
+   {
+    "titolo": "Turismo Roma, Cava romana dell'Appia Antica",
+    "url": "https://www.turismoroma.it/it/luoghi/cava-romana-dellappia-antica",
+    "conferma": "funghi in cava dalla fine dell'Ottocento, temperatura costante, rifugio antiaereo, fungaia usata fino a tempi recentissimi"
+   },
+   {
+    "titolo": "Vediromainbici, Caffarella (2014)",
+    "url": "https://www.vediromainbici.it/Storico/2014%20Schede/2014-10-05%20Caffarella.pdf",
+    "conferma": "grotte e fungaie nella valle"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Turismo Roma e Italia.it scrivono che le cave sono fungaie «oggi»; la Cava romana dell'Appia Antica parla di «tempi recentissimi». A voce usare il passato, ma non dire che le fungaie non ci sono più. Temperatura costante, fine Ottocento e rifugio di guerra sono scritti per la cava dell'Appia Antica, non per la Caffarella. La Cava che si visita è sul lato dell'Appia Antica: non dire che è all'Appio Latino e non invitare a entrare nelle gallerie.",
+  "verifica": "confermato dopo la correzione: tolti i «sacchi»; fine Ottocento, temperatura e rifugio di guerra riferiti alla cava romana dell'Appia Antica, come dice la fonte",
+  "punteggio": 8.35,
+  "id": "appio-latino--quizzone--che-cosa-cresceva-al-buio-sotto-la-caffarella",
+  "account": "appio-latino"
  }
 ]
