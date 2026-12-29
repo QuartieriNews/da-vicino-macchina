@@ -1,0 +1,40 @@
+{
+ "nome": "arbore",
+ "rubrica": "vip-del-quartiere",
+ "durata": 65.7,
+ "quando": "2026-12-29T14:33",
+ "movimento": 10.77,
+ "cambi": 74,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 10.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.6,
+ "prima_frase": "Un'idea nata a Vigna Clara fa arrabbiare un colonnello vero!",
+ "ultima_frase": "E tu, da ragazzo, che cosa ascoltavi alla radio?",
+ "parole_al_minuto": 117,
+ "pausa_media_s": 0.67,
+ "segui": [
+  33.9,
+  0.52
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  33.4,
+  0.51
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "il colonnello rosso di rabbia ferma subito e si capisce senza audio; botola, generale e damigiane sono il pezzo migliore; molti cambi (74%), vicino al limite ma le scritte restano ferme"
+}
