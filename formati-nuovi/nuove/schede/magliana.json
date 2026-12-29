@@ -586,5 +586,49 @@
   "punteggio": 8.75,
   "id": "magliana--perche--perche-sotto-i-prati-di-ponte-galeria-c-e-una-spia",
   "account": "magliana"
+ },
+ {
+  "titolo": "Come si chiamava il Trullo appena costruito, nel 1940?",
+  "domanda": "Come si chiamava il Trullo quando fu inaugurato, nel 1940?",
+  "a": "Nuova Tripoli",
+  "b": "Borgata Costanzo Ciano",
+  "c": "Borgata Arvalia",
+  "giusta": "b",
+  "gancio": "Il Trullo non è sempre stato il Trullo. Quando l'hanno inaugurato aveva un altro nome. Quale?",
+  "spiegazione": "Si chiamava Costanzo Ciano, come un militare e politico di Livorno morto nel 1939. Le case erano per le famiglie italiane che tornavano dall'estero, molte dall'Africa.",
+  "raddoppio": "E dopo Costanzo Ciano, prima di diventare Trullo, che nome prese per un po' la borgata?",
+  "raddoppio_risposta": "Duca d'Aosta",
+  "epoca": "1940",
+  "tema": "case",
+  "storia": "La borgata nasce tra il 1939 e il 1940, con le case popolari. Serve a dare un tetto agli italiani emigrati che rientrano, molti dall'Africa. La inaugurano nel 1940 e la chiamano Costanzo Ciano. Negli anni della fine della guerra quel nome sparisce: per un po' diventa Duca d'Aosta, poi vince quello che la gente usava da secoli per la zona, il Trullo, dalla tomba romana rotonda sulla riva del Tevere. Anche la chiesa ricorda quell'arrivo: è dedicata a San Raffaele, protettore di viandanti ed emigrati.",
+  "legame": "Trullo, vicino alla Magliana: è il primo nome della borgata.",
+  "luogo": "Il Trullo",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Vediromainbici, scheda «Trullo» (2014)",
+    "url": "https://www.vediromainbici.it/Storico/2014%20Schede/2014-09-28%20Trullo.pdf",
+    "conferma": "legame e fatto"
+   },
+   {
+    "titolo": "Rome the Second Time, Trullo (ottobre 2013)",
+    "url": "https://www.romethesecondtime.com/2013/10/trullo.html",
+    "conferma": "fatto: 1939-1940, nome Costanzo Ciano, poi Duca d'Aosta, rimpatriati dal Nord Africa"
+   },
+   {
+    "titolo": "Wikipedia, Trullo (Roma)",
+    "url": "https://it.wikipedia.org/wiki/Trullo_(Roma)",
+    "conferma": "legame, date e nome: 1939-1940, Costanzo Ciano, italiani rimpatriati, delibera del 2/2/1945"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "L'anno del nome «Trullo» non è lo stesso: delibera del 2 febbraio 1945 per Wikipedia, 1946 per Vediromainbici. Non dare l'anno né il giorno dell'inaugurazione. Nessuna battuta politica: è solo la storia di un nome. «Arvalia» è un nome vero, usato per il municipio, ma non era quello della borgata. «Nuova Tripoli» è inventata da noi.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: riaperta la scheda di Vediromainbici e riletto il testo di Wikipedia. Tutte e due danno la costruzione nel 1939-1940 e il nome Costanzo Ciano: la risposta giusta è sicura, le altre due non risultano in nessuna fonte per il 1940 (attenzione: «Arvalia» è un nome vero, usato per il municipio, ma non era quello della borgata). Duca d'Aosta c'è solo in Vediromainbici, fra le fonti riaperte, e Wikipedia mette il nome Trullo già al 2 febbraio 1945: tolto «subito dopo la guerra». Tolti anche il giorno 28 ottobre (una sola fonte, che parla della presenza del duce: a mia memoria quel giorno Mussolini era a Firenze con Hitler), le «centinaia di alloggi» e i tre Paesi, che non sono nelle fonti riaperte. Livorno e il 1939 per la morte di Ciano sono giusti a mia conoscenza, ma non li ho riaperti.",
+  "punteggio": 8.7,
+  "id": "magliana--quizzone--come-si-chiamava-il-trullo-appena-costruito-nel-19",
+  "account": "magliana"
  }
 ]
