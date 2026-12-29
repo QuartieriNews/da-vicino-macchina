@@ -1,0 +1,40 @@
+{
+ "nome": "pf-ammaniti",
+ "rubrica": "vip-del-quartiere",
+ "durata": 65.4,
+ "quando": "2026-12-29T13:38",
+ "movimento": 10.55,
+ "cambi": 65,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.1,
+ "inizio_movimento": 15.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.94,
+ "prima_frase": "Ai Parioli c'era una strega: mangiava i bambini che non leggevano!",
+ "ultima_frase": "E tu, da bambino, di quale posto del quartiere avevi paura?",
+ "parole_al_minuto": 141,
+ "pausa_media_s": 0.65,
+ "segui": [
+  27.2,
+  0.42
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  26.7,
+  0.41
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La strega che si alza dal pentolone ferma subito; Villa Ada nelle foto vere a due tinte, la voce che urla i cognomi e la mano che pesca lo scrittore tengono vivo il racconto. Calmato dopo la prima misura (da 14,5 a 10,6)."
+}
