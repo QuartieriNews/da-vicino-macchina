@@ -14,7 +14,7 @@ def presa(i): return json.load(open(f"{F}/produzione/prese/{i}.json",encoding="u
 def pagina(q): return next(p for p in json.load(open(F+"/ricerca/pagine.json",encoding="utf8"))["pagine"] if p["id"]==q)
 c=sys.argv[1]
 if c=="prepara":
-    i,cart,n=sys.argv[2:5]; D=f"{F}/reel/{cart}"; p=presa(i); PG=pagina(p["quartiere"]); N=PG["nome"]; H=f"{N} da vicino" if PG.get("campagna")=="nuove" else p["quartiere"].replace("-","")+"davicino"; M=json.load(open(D+"/mix.json")); V=json.load(open(D+"/voce.json"))
+    i,cart,n=sys.argv[2:5]; D=f"{F}/reel/{cart}"; p=presa(i); PG=pagina(p["quartiere"]); N=PG["nome"]; H=f"{N} da vicino" if PG.get("campagna")=="nuove" else {"torrino":"eurtorrino"}.get(p["quartiere"],p["quartiere"].replace("-",""))+"davicino"; M=json.load(open(D+"/mix.json")); V=json.load(open(D+"/voce.json"))
     sh(sys.executable,"tools/calma.py",cart,n,zitto=True)
     T=[(m["t"]+r["parole"][0][1],m["t"]+r["parole"][-1][2]) for r,m in zip(V,M["voce"])]; P=",".join(f"{k}:{T[k][0]-T[k-1][1]:.2f}" for k in range(1,len(T)))
     if os.path.exists(f"{L}/{n}/mix.json"): os.remove(f"{L}/{n}/mix.json")   # se si rilancia si riparte pulito
