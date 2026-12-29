@@ -2,7 +2,7 @@
 (function(){
 var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,S=SOTTO,TAU=Math.PI*2,PI=Math.PI,g,B={},TT=0;
 var {tempo,CR,INK,GI,BO,RO,VE,BL,cerchio,rr,poli,forma,pieno,linea,scritta,con,et,coriandoli}=AT;
-var DUR=54.2;
+var DUR=62.6;
 function X(w,n){n=n||0;for(var i=0;i<PAROLE.length;i++)if(PAROLE[i][0].toLowerCase().replace(/[.,:;?!«»"]/g,'')===w&&n--===0)return PAROLE[i][1];throw new Error('parola '+w)}
 var tUom=X('uomo'),tCac=X('caccia'),tVam=X('vampiri'),tGio=X('giorno'),tGir=X('girava'),tPal=X('paletti'),tNot=X('notte'),tChi=X('chiudeva'),tCas=X('casa'),tAgl=X("l'aglio"),tSpe=X('specchi'),tTen=X('tenerli'),tLon=X('lontani'),tCap=X('capirlo'),tSce=X('scendere'),tBui=X('buio'),tCin=X('cinema'),tSia=X('siamo'),t64=X('1964'),tEsc=X('esce'),tUlt=X("l'ultimo"),tTer=X('terra'),tEpi=X("un'epidemia"),tTra=X('trasformato'),tTut=X('tutti'),tVa2=X('vampiri',1),tTu2=X('tutti',1),tTran=X('tranne'),tVin=X('vincent'),tSte=X('stella'),tHor=X("dell'horror"),tSto=X('storia'),tLos=X('los'),tMa=X('ma'),tSol=X('soldi'),tPoc=X('pochi'),tGira=X('gira'),tRom=X('roma'),tSer=X('serve'),tMod=X('moderna'),tSen=X('senza'),tNes=X('nessuno'),tEcc=X('ecco'),tEur=X("l'eur"),tIns=X('insegue'),tCan=X('cane'),tFin=X('fino'),tSca=X('scalinata'),tCol=X('colosseo'),tQua=X('quadrato'),tPoi=X('poi'),tSpu=X('spunta'),tFun=X('fungo'),tPrm=X('primo'),tRoz=X('romanzo'),tIo=X('io'),tLeg=X('leggenda'),tQue=X('quello'),tWil=X('will'),t43=X('43'),tLen=X('lenti'),tIsp=X('ispirano'),tNoM=X('notte',1),tMor=X('morti'),tViv=X('viventi'),tTu=X('tu'),tNo3=X('notte',2),tDov=X('dove'),tNas=X('nasconderesti');
 var T1=tSce-.45,T2=tEpi-.12,T3=tSto-.62,T4=tEcc-.18,T5=tPrm-.75,T6=tTu-.42,THALF=tLen-.72;
