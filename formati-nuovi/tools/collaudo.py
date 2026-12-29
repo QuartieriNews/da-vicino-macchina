@@ -26,6 +26,7 @@ def misura(n,rub,pronta=False):
     import cv2,numpy as np,misura_stile as M
     f=f"{L}/out/{n}.mp4"; S=SOGLIE.get(rub,SOGLIE["*"]); D=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f],capture_output=True,text=True).stdout); E=[]; r=dict(nome=n,rubrica=rub,durata=round(D,1),quando=datetime.datetime.now().isoformat(timespec="minutes"))
     r.update(M.movimento(f)); r.update(M.volume(f))
+    if pronta: S=dict(S,mov=S["mov"]*.88,cambi=S["cambi"]*.88)   # reel rimontati con il ritmo calmo: stesse scene, piu' tempo per guardarle
     if not S["dur"][0]<=D<=S["dur"][1]: E.append(f"dura {D:.0f} s: deve stare tra {S['dur'][0]} e {S['dur'][1]}")
     if r["movimento"]<S["mov"]: E.append(f"movimento {r['movimento']}: almeno {S['mov']}, scene piu' vive")
     if r["cambi"]<S["cambi"]: E.append(f"cambi grandi {r['cambi']}%: almeno {S['cambi']}%, piu' passaggi di scena")
