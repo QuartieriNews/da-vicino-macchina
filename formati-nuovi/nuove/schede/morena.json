@@ -289,5 +289,49 @@
   "punteggio": 8.75,
   "id": "morena--perche--perche-morena-si-chiama-come-un-pesce",
   "account": "morena"
+ },
+ {
+  "titolo": "Quale animale fu sepolto senza testa a Osteria del Curato?",
+  "domanda": "Osteria del Curato, circa 4.500 anni fa: quale animale fu sepolto senza testa?",
+  "a": "Un cavallo",
+  "b": "Un cinghiale",
+  "c": "Un cane",
+  "giusta": "c",
+  "gancio": "Vicino al capolinea Anagnina, circa 4.500 anni fa, c'era un villaggio. E gli archeologi ci hanno trovato una tomba molto strana.",
+  "spiegazione": "Nel villaggio di via Cinquefrondi gli archeologi hanno trovato due cani sepolti. Uno era girato sul fianco sinistro, all'altro mancava la testa.",
+  "raddoppio": "Che forma avevano le capanne del villaggio?",
+  "raddoppio_risposta": "Ovale: erano ellittiche, fatte con materiali che non durano nel tempo.",
+  "epoca": "preistoria",
+  "tema": "scavi",
+  "storia": "Prima della metro, del Raccordo e della Tuscolana, a Osteria del Curato c'era un villaggio dell'età del rame. Gli archeologi l'hanno scavato in via Cinquefrondi. Le date dei resti vanno, più o meno, dal 2900 al 2200 avanti Cristo. Le capanne erano ovali e c'erano un silo e un forno. Due pozzi avevano dentro ossa di capre e pecore e pezzi di vasi: probabilmente servivano per un rito. E poi due cani, sepolti anche loro: uno era girato sul fianco sinistro, all'altro mancava la testa.",
+  "legame": "Osteria del Curato, via Cinquefrondi, vicino al capolinea Anagnina (sulla mappa cade nel quartiere Osteria del Curato, della pagina Morena).",
+  "luogo": "Via Cinquefrondi",
+  "S": 9,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Minniti e Tagliacozzo, Faithful unto death (2023), p. 178",
+    "url": "https://iris.uniroma1.it/retrieve/2ecc9fd7-6d8a-4bee-b898-f51ba086c5a5/De-Grossi-Mazzorin_Faithful-unto-death_2023.pdf",
+    "conferma": "fatto e legame: due tombe di cani a Osteria del Curato-via Cinquefrondi, una senza testa, una sul fianco sinistro"
+   },
+   {
+    "titolo": "XRONOS, Osteria del Curato-via Cinquefrondi",
+    "url": "https://xronos.ch/sites/60936",
+    "conferma": "date e posizione: datazioni tra circa 2900 e 2200 a.C., coordinate"
+   },
+   {
+    "titolo": "Wikipedia, Civiltà eneolitica di Laterza",
+    "url": "https://it.wikipedia.org/wiki/Civiltà_eneolitica_di_Laterza",
+    "conferma": "fatto: villaggio, capanne ellittiche, silo, forno, due pozzi con ossa di capre e pecore"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "I cani non sono datati uno per uno: è il villaggio ad avere circa 4.500 anni. «Forse un rito» è un'ipotesi. Il cane si disegna vivo o come sagoma nella fossa, senza dettagli brutti. Lo studio nomina solo cani; la relazione di scavo completa (Anzidei e altri, 2007) non è stata letta.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: i due cani, uno senza testa e uno sul fianco sinistro, sono confermati; tolto quello che non risulta dalle fonti riaperte: il confronto con Pantano Borghese (nel testo dello studio che si è aperto non è nominato), le «due fosse» (lo studio parla solo di sepolture), «nessuno lo spiega con certezza» e la distanza «meno di un chilometro»; aggiunto «circa» ai 4.500 anni, perché i cani non sono datati uno per uno",
+  "punteggio": 8.4,
+  "id": "morena--quizzone--quale-animale-fu-sepolto-senza-testa-a-osteria-del",
+  "account": "morena"
  }
 ]
