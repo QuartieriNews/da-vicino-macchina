@@ -1,0 +1,40 @@
+{
+ "nome": "pt-generale",
+ "rubrica": "perche",
+ "durata": 65.2,
+ "quando": "2026-12-29T05:27",
+ "movimento": 7.8,
+ "cambi": 49,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 9.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.24,
+ "prima_frase": "Perché il generale trovato a Pietralata non ha la faccia?",
+ "ultima_frase": "E tu, la faccia di chi ci metteresti?",
+ "parole_al_minuto": 147,
+ "pausa_media_s": 0.96,
+ "segui": [
+  33.3,
+  0.51
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  33.1,
+  0.51
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il sarcofago vero dentro il viaggio: il viso di marmo grezzo si vede benissimo, e alla fine le facce provate nell'ovale fanno venire voglia di rispondere. Voce fitta: allungate le pause (PIU=0.3)."
+}

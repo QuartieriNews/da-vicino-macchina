@@ -1,0 +1,30 @@
+Perché il generale trovato a Pietralata non ha la faccia?
+È il 1931, in via delle Cave di Pietralata.
+Da sotto terra esce un sarcofago di marmo, lungo più di due metri.
+Sul davanti c'è una battaglia: i Romani travolgono i barbari.
+E al centro c'è lui, il generale, a cavallo.
+Ma al posto del viso ha un ovale di marmo grezzo.
+Sul coperchio si sposa, e la faccia manca pure alla sposa!
+Tanta fatica, e niente faccia. Come mai?
+La risposta arriva: ma prima, segui la nostra pagina!
+Forse il viso si faceva per ultimo, e nessuno l'ha mai finito.
+O forse il sarcofago era già pronto in bottega, in attesa di un cliente.
+Nemmeno il nome è sicuro: forse è Aulo Giulio Pompilio, comandante di Marco Aurelio.
+Oggi sta a Palazzo Massimo, vicino a Termini.
+E aspetta la sua faccia da più di 1800 anni.
+E tu, la faccia di chi ci metteresti?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Un generale senza faccia? A Pietralata?»
+
+FONTI (aperte il 29/12/2026; le prime quattro gia' lette il 28/12, produzione/pronte/pt-generale.md)
+- Elena Calandra, dalla guida Electa del Museo Nazionale Romano, su ancientrome.ru, scheda 4752: trovato nel 1931 in via delle Cave di Pietralata; marmo bianco, 239 cm; il comandante a cavallo nella mischia; volto non finito nella battaglia, nel matrimonio e nella clemenza, e anche quello della sposa; i ritratti lasciati per ultimi; Aulo Giulio Pompilio; 180-200 d.C.
+- Antigone, 7/2025: «a rough marble oval» al posto del viso; fatto su commissione o «on spec»; «some scholars think» Pompilio, comandante di Marco Aurelio
+- Wikipedia in inglese, «Portonaccio sarcophagus»: due ipotesi (si aspettava il modello, oppure nessun committente), Palazzo Massimo, verso il 180
+- Judaism and Rome, scheda 48: via delle Cave di Pietralata, 239 cm, Pompilio con il punto interrogativo
+CAMBIATO rispetto al testo pronto: tolti «tre sarcofagi» (una fonte sola); aggiunti l'invito a voce e la domanda «Come mai?»
+NON DETTO: di che cosa sono fatti gli altri sarcofagi, che il generale e' di sicuro Pompilio, che il motivo del volto e' certo
+IMMAGINI: due foto del magazzino (immagini/catalogo-perche.csv), in due tinte con nuovi/pt-generale-immagini.py (qui: immagini.py); credito CC BY 4.0 in didascalia
+ZONA: Pietralata (ricerca.py dove)
+Voce: Ste (ElevenLabs), una lettura (Gemini fermo per il 429 del giorno)
+Montaggio: cut.py calma ; PIU=0.3 ; CODA=1.6 ; musica vip-archi-misterioso-01 (58 s: ripresa da capo a 53,6 s, in mix.json) ; crea_viaggio ; suoni in effetti.fx + eventi.mjs
+Pezzi riusabili nella scena: genMarmo (statua a cavallo senza volto), martello, scalpello, ragnatela, giro (lettere che girano e si fermano), facce nell'ovale (FA)
