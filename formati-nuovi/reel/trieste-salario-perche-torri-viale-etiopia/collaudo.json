@@ -1,0 +1,40 @@
+{
+ "nome": "ts-torri",
+ "rubrica": "perche",
+ "durata": 66.7,
+ "quando": "2026-12-29T16:20",
+ "movimento": 12.18,
+ "cambi": 71,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 12.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.67,
+ "prima_frase": "Al quartiere Africano otto palazzi portano il cappello!",
+ "ultima_frase": "E nel tuo palazzo, i panni dove si stendono?",
+ "parole_al_minuto": 132,
+ "pausa_media_s": 0.66,
+ "segui": [
+  32.3,
+  0.48
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  31.9,
+  0.48
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "I tetti che cadono sulle torri fermano subito; il doppio colpo (il bucato sotto il cappello, il film che si chiama Il tetto) tiene fino in fondo. Ritmo vivo, vicino al limite; nella scena della rivista il cielo sotto resta un po' vuoto; le torri nel film stanno in una fonte sola, scientifica."
+}
