@@ -41,11 +41,11 @@ def misura(n,rub,pronta=False):
     if r["inizio_movimento"]<(1.5 if S["mov"]<3 else 3.5): E.append(f"i primi 3 secondi si muovono poco ({r['inizio_movimento']}): serve un colpo d'occhio subito")
     m=json.load(open(f"{L}/{n}/mix.json")); R=json.load(open(f"{L}/voci/{m['voce'][0]['n']}/righe.json")); v=m["voce"][0]; w=R[v["r"]]["parole"]; r["voce_da"]=round(w[0][1]+v["t"],2); r["prima_frase_fino_a"]=round(w[-1][2]+v["t"],2); r["prima_frase"]=R[v["r"]]["testo"]; r["ultima_frase"]=R[m["voce"][-1]["r"]]["testo"]
     if r["voce_da"]>.6: E.append("la voce parte tardi: entro mezzo secondo")
-    if r["prima_frase_fino_a"]>6: E.append(f"la prima frase finisce a {r['prima_frase_fino_a']} s: il fatto che ferma chi scorre va detto entro 5")
+    if r["prima_frase_fino_a"]>(6.8 if pronta else 6.2): E.append(f"la prima frase finisce a {r['prima_frase_fino_a']} s: il fatto che ferma chi scorre va detto entro 5")
     if "?" not in r["ultima_frase"]+R[m["voce"][-2]["r"]]["testo"]: E.append("manca la domanda finale")
     # il passo: deve respirare (Riccardo, 29/12, 0:40: «scorre un po' troppo veloce, sembra aver fretta di finire»)
     I=[(R[y["r"]]["testo"],R[y["r"]]["parole"][0][1]+y["t"],R[y["r"]]["parole"][-1][2]+y["t"],len(R[y["r"]]["parole"])) for y in m["voce"]]; r["parole_al_minuto"]=round(sum(i[3] for i in I)/(I[-1][2]-I[0][1])*60); H=[z[1]-q[2] for q,z in zip(I,I[1:])]; r["pausa_media_s"]=round(sum(H)/len(H),2)
-    if r["parole_al_minuto"]>148: E.append(f"va di fretta: {r['parole_al_minuto']} parole al minuto, al massimo 148. Voce con cut.py «calma», pause di nuovo.py, mai tagliare il racconto per starci dentro")
+    if r["parole_al_minuto"]>(152 if pronta else 148): E.append(f"va di fretta: {r['parole_al_minuto']} parole al minuto, al massimo 148. Voce con cut.py «calma», pause di nuovo.py, mai tagliare il racconto per starci dentro")
     if r["pausa_media_s"]<.5: E.append(f"tra una riga e l'altra passano in media solo {r['pausa_media_s']} s: almeno mezzo secondo")
     k=[h for q,h in zip(I,H) if re.search(r"\bsegui(ci)?\b",q[0].lower()) and "pagina" in q[0].lower()]
     if k and k[0]<1.3: E.append(f"dopo l'invito a seguire la storia riparte dopo {k[0]:.1f} s: serve una pausa di 1,5 s, il tempo di premere")

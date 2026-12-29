@@ -11,7 +11,7 @@ def respiro(i):
     if b.endswith("?"): z=max(z,.70)
     if i==len(R)-1 or (i==len(R)-2 and "?" not in R[-1]["testo"]): z=max(z,.80)
     if re.search(r"\bsegui(ci)?\b",b.lower()) and "pagina" in b.lower(): z=1.50
-    return max(z,P.get(i,0))
+    return max(z,P.get(i,0))+float(os.environ.get("PIU","0"))   # PIU=0.2: ancora piu' respiro, per le voci fitte di parole corte
 for i,r in enumerate(R):
     a,b=r["parole"][0][1],r["parole"][-1][2]
     if i: x+=respiro(i)
