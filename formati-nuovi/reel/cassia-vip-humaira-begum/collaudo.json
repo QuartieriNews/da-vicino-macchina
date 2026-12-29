@@ -1,0 +1,40 @@
+{
+ "nome": "cs-humaira",
+ "rubrica": "vip",
+ "durata": 64.7,
+ "quando": "2026-12-29T05:16",
+ "movimento": 7.88,
+ "cambi": 50,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.0,
+ "inizio_movimento": 4.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.94,
+ "prima_frase": "All'Olgiata, lungo la Cassia, ha abitato una regina.",
+ "ultima_frase": "E tu, l'hai mai incrociata, la regina dell'Olgiata?",
+ "parole_al_minuto": 128,
+ "pausa_media_s": 0.65,
+ "segui": [
+  29.6,
+  0.46
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.1,
+  0.45
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
