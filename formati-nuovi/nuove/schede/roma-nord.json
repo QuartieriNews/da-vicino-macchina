@@ -780,5 +780,49 @@
   "punteggio": 8.82,
   "id": "roma-nord--perche--perche-la-farnesina-doveva-stare-accanto-al-coloss",
   "account": "roma-nord"
+ },
+ {
+  "titolo": "Alle Olimpiadi del 1960, quale sport si giocava allo Stadio dei Marmi?",
+  "domanda": "Alle Olimpiadi del 1960, quale sport si giocava allo Stadio dei Marmi?",
+  "a": "L'hockey su prato",
+  "b": "La pallavolo",
+  "c": "Il tiro con l'arco",
+  "giusta": "a",
+  "gancio": "Una sessantina di giganti di marmo guarda una partita. Ma a che cosa stanno giocando?",
+  "spiegazione": "Nell'estate del 1960 lo Stadio dei Marmi ospita le partite eliminatorie dell'hockey su prato. E dopo le Olimpiadi, fino alla metà degli anni Settanta, l'hockey resta di casa lì.",
+  "raddoppio": "Chi vinse quell'oro, battendo l'India che vinceva da sei Olimpiadi di fila?",
+  "raddoppio_risposta": "Il Pakistan, 1 a 0. La finale però si giocò all'Eur.",
+  "epoca": "1960",
+  "tema": "sport",
+  "storia": "Roma, estate 1960. Allo Stadio dei Marmi, tra le statue degli atleti, si giocano le eliminatorie dell'hockey su prato. Sedici squadre in tutto. L'India è la più forte del mondo: ha vinto gli ultimi sei ori, dal 1928 al 1956, e arriva in finale con trenta vittorie di fila. La finale si gioca al Velodromo Olimpico, all'Eur, e vince il Pakistan, 1 a 0. Per anni, dopo, allo Stadio dei Marmi si è continuato a giocare a hockey, anche in Serie A. La pallavolo alle Olimpiadi arriva solo nel 1964, il tiro con l'arco mancava dal 1920 e torna nel 1972.",
+  "legame": "Foro Italico, Stadio dei Marmi (quartiere Foro Italico, della pagina Roma Nord).",
+  "luogo": "Stadio dei Marmi, Foro Italico",
+  "S": 8,
+  "L": 8.5,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Comitato Olimpico Internazionale, Rome 1960: Olympic venues overview",
+    "url": "https://www.olympics.com/ioc/news/rome-1960-olympic-venues-overview",
+    "conferma": "legame e fatto: allo Stadio dei Marmi le eliminatorie dell'hockey, e il riscaldamento per l'atletica"
+   },
+   {
+    "titolo": "Olympedia, Hockey at the 1960 Summer Olympics",
+    "url": "https://www.olympedia.org/editions/15/sports/HOC",
+    "conferma": "fatto: sedi, 16 squadre, Pakistan-India 1-0, sei ori dell'India dal 1928 al 1956, trenta vittorie di fila"
+   },
+   {
+    "titolo": "Wikipedia, Stadio dei Marmi",
+    "url": "https://it.wikipedia.org/wiki/Stadio_dei_Marmi_Pietro_Mennea",
+    "conferma": "fatto: hockey su prato fino alla metà degli anni Settanta, 60 statue"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La finale NON si giocò lì: Velodromo Olimpico, Eur (il velodromo non c'è più). Statue: 60 per Wikipedia, 59 per il CIO: dire «una sessantina» se serve. La pagina ha già una domanda sulle statue dei Marmi: qui si parla solo della partita.",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: risposta giusta certa (Wikipedia e Olympedia: hockey allo Stadio dei Marmi, 16 squadre, Pakistan-India 1-0, sei ori dell'India dal 1928 al 1956, 30 vittorie di fila; finale al Velodromo Olimpico, all'Eur). Le due sbagliate sono false: pallavolo alle Olimpiadi dal 1964, tiro con l'arco assente dopo il 1920 e tornato nel 1972. Gancio: il numero esatto delle statue e' incerto (60 per Wikipedia, 59 per il CIO secondo la scheda), quindi «una sessantina». Storia: tolta la frase sul riscaldamento degli atleti, che stava solo nella pagina del CIO, non riaperta per il tetto.",
+  "punteggio": 8.18,
+  "id": "roma-nord--quizzone--alle-olimpiadi-del-1960-quale-sport-si-giocava-all",
+  "account": "roma-nord"
  }
 ]
