@@ -36,6 +36,7 @@ Marta (Leda), Dario (Fenrir), Ilaria (Aoede) si registrano **una volta sola**: `
 - `intermezzo` + `risposta`: un amico interrompe («Quanto costa?») e la pagina risponde. `prima`: un amico introduce l'evento («E domenica?»). `dopo` (della scheda): l'ultima battuta di Ilaria.
 
 ## Gli eventi: regole
+- **Varietà (dal 29/12):** al massimo uno tra teatro e mostra, almeno una cosa da fare, mai lo stesso posto due volte in 30 giorni. Regola intera in `../produzione/DATATI.md`, parte A; la controlla `varieta.py`.
 - 2 o 3 eventi **veri** del sabato e della domenica dopo, nel quartiere o a pochi minuti. Giorno, ora, luogo, indirizzo e prezzo letti sulla pagina della fonte: turismoroma.it (060608), RomaToday eventi, siti e pagine dei teatri, delle biblioteche, dei parchi. Con Crawl4AI o WebSearch, mai a pagamento senza chiedere.
 - Niente eventi cari, su invito, politici o religiosi di parte. Non due eventi nello stesso posto (se è lo stesso posto, una scheda sola con `righe`).
 - Se sono tutti dello stesso giorno non dire «sabato e domenica».
