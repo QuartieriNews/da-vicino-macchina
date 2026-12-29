@@ -1,7 +1,7 @@
 (function(){
 var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,A=C.ancora,S=SOTTO,TAU=Math.PI*2,PI=Math.PI,g,B={},TT=0,IMG=null;
 var {tempo,CR,INK,GI,BO,RO,VE,BL,cerchio,rr,poli,forma,pieno,linea,scritta,pop,con,et,titolo,pinoGrande}=AT;var {uccelli,lucchetto}=PZ;
-var DUR=53.8,RS='#f7b9c9',RC='#fde3e8',RM='#e9849f',COR='#5b3a3c';
+var DUR=61.6,RS='#f7b9c9',RC='#fde3e8',RM='#e9849f',COR='#5b3a3c';
 var tFos=A('fossero'),tAlb=A('albero',0),tSol=A('solo?'),tOgn=A('ogni',0),tVes=A('vestono'),tRos=A('rosa,'),tTut=A('tutti'),tChi=A('chi',0),tPor=A('portati'),tGia=A('giappone?'),tSce=A('scendere'),tRad=A('radici'),tQue=A('questo',0),tPen=A('pensato'),tEsp=A('esposizione'),t42=A('1942'),tPoi=A('poi'),tGue=A('guerra'),tAcq=A("l'acqua"),tAsp=A('aspettare'),tOli=A('olimpiadi'),t60=A('1960'),tAnn=A('anno'),t59=A('1959'),tVie=A('viene'),tPri=A('primo'),tMin=A('ministro'),tGi2=A('giapponese.'),tCit=A('città'),tTok=A('tokyo',0),tReg=A('regala'),tRom=A('roma'),tCil=A('ciliegi,'),tAmi=A('amicizia'),tSon=A('sono'),tYos=A('yoshino'),tSeg=A('segreto'),tNon=A('non'),tNas=A('nascono'),tSem=A('seme'),tRam=A('ramo,',0),tInn=A('innestato'),tPia=A('pianta'),tCos=A('così'),tOg2=A('ogni',1),tCop=A('copia'),tAlt=A('altro'),tInd=A('indietro'),tArr=A('arriva',1),tUno=A('uno'),tVec=A('vecchia'),tTo2=A('tokyo',1),tQu2=A('questo',1),tSbo=A('sbocciano'),tSte=A('stessi'),tGio=A('giorni'),tTu=A('tu,'),tPo2=A('porteresti'),tLag=A('laghetto?');
 var T1=tRad+.12,T2=tPoi-.32,T3=tAnn-.42,T4=tCit-.36,T5=tSon-.32,T6=tNon-.28,T7=tCos-.28,T8=tInd-.38,T9=tQu2-.12;
 function cam(t,K,py,f){var c=key(K,t);g.save();g.translate(540,py);g.scale(c[2],c[2]);g.rotate(Math.sin(t*.7)*.004);g.translate(-c[0]+Math.sin(t*.9)*8,-c[1]+Math.sin(t*1.25)*6);f(t);g.restore()}
