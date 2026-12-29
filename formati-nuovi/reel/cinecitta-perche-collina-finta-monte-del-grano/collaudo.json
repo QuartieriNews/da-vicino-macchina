@@ -1,0 +1,40 @@
+{
+ "nome": "ci-montegrano",
+ "rubrica": "perche",
+ "durata": 61.5,
+ "quando": "2026-12-29T07:41",
+ "movimento": 9.94,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -3.0,
+ "inizio_movimento": 8.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.63,
+ "prima_frase": "Al Quadraro, vicino a Cinecittà, c'è una collina finta!",
+ "ultima_frase": "E tu, su quella collina, che ricordi hai?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.65,
+ "segui": [
+  29.3,
+  0.48
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  28.8,
+  0.47
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "la collina si solleva come un coperchio; un viaggio solo fino a Londra e ritorno; per mezzo secondo le etichette di Adriano e Augusto entrano dai bordi mentre la telecamera si allarga"
+}
