@@ -6,7 +6,7 @@
  "riga": "",
  "scheda": "trieste-salario--vip--niccolo-ammaniti-1966",
  "campagna": "nuove",
- "stato": "presa",
+ "stato": "fatto",
  "quando": "2026-12-29T11:56:38+00:00",
  "voci": [
   {
@@ -18,5 +18,7 @@
    "token": 1905
   }
  ],
- "rifatto": 0
+ "rifatto": 0,
+ "chiusa": "2026-12-29T12:45:11+00:00",
+ "motivo": ""
 }
