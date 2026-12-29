@@ -1,0 +1,40 @@
+{
+ "nome": "quiz-eur-luneur",
+ "rubrica": "il-quizzone",
+ "durata": 55.5,
+ "quando": "2026-12-29T05:57",
+ "movimento": 4.37,
+ "cambi": 19,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.6,
+ "picco": -2.6,
+ "inizio_movimento": 4.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.74,
+ "prima_frase": "Il Luneur, all'Eur, doveva sparire dopo una fiera!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 122,
+ "pausa_media_s": 0.99,
+ "segui": [
+  8.5,
+  0.15
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  22.5,
+  0.41
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La ruota che scappa dal cavalletto si capisce anche senza audio e torna con la coccarda; la mucca sulla giostra e' la risposta; finale di memoria comune (chiuso e riaperto). Allungata la scena della mucca, che spariva troppo presto"
+}
