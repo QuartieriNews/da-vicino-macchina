@@ -1,0 +1,40 @@
+{
+ "nome": "pis-tubi",
+ "rubrica": "il-quizzone",
+ "durata": 52.6,
+ "quando": "2026-12-29T02:06",
+ "movimento": 3.57,
+ "cambi": 18,
+ "fermo": 3,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 4.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.29,
+ "prima_frase": "A Corviale c'è un palazzo lungo quasi un chilometro!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 115,
+ "pausa_media_s": 0.94,
+ "segui": [
+  22.4,
+  0.43
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  22.0,
+  0.42
+ ],
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Il corridore e il palazzo che non finisce, con i metri che salgono fino a 986; poi il muro si apre sui tubi; il grattacielo sdraiato che si alza e' l'immagine piu' forte. Rifatto una volta: una scritta copriva il viso dell'idraulico e la fascia restava vuota mentre il palazzo si alzava. L'elettrodotto (solo in didascalia) sta in una fonte sola, citata."
+}

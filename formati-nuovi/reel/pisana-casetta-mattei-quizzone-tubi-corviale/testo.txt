@@ -1,0 +1,28 @@
+A Corviale c'è un palazzo lungo quasi un chilometro!
+Ma dentro si nasconde una cosa molto più lunga: i tubi del riscaldamento.
+Quanti chilometri di tubi, per scaldarlo tutto?
+Cinque, quindici o cinquanta?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+Cinquanta chilometri!
+Più o meno come da Roma al mare di Anzio.
+E partono tutti da un solo impianto, per 1200 appartamenti.
+C'è chi l'ha chiamato il grattacielo sdraiato. In piedi, supererebbe il più alto del mondo!
+Raddoppi?
+Per arrivare a un chilometro tondo mancano solo 14 metri.
+Perché si sono fermati prima?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «A Corviale c'è un palazzo lungo quasi un chilometro!» (e a schermo uno che corre davanti al palazzo che non finisce mai, con i metri che salgono)
+
+FONTI (aperte il 29/12/2026)
+- «50 chilometri di tubi per il riscaldamento alimentati da un unico impianto», 986 metri, 1.200 appartamenti, 9 piani: Il Post, 15/6/2025, https://www.ilpost.it/2025/06/15/corviale-riqualificazione-regione-comune/
+- «50 chilometri di condutture di riscaldamento», 986 metri, 1.200 appartamenti, prima pietra il 12 maggio 1975: L'Espresso, 15/5/2025, https://lespresso.it/c/cultura/2025/5/15/corviale-risveglio-serpentone-quartiere-periferia-roma-nuova-fierezza/54245
+- FATTO IN PIU' (raddoppio): il chilometro non fu raggiunto «per evitare di spostare un elettrodotto»: Internazionale, Francesco Erbani, 28/10/2019, https://www.internazionale.it/reportage/francesco-erbani/2019/10/28/corviale-roma
+- «grattacielo sdraiato» (parole di Andrea Baffigo), prime case assegnate nell'ottobre 1982: Vediromainbici, scheda «Corviale» di Piero Tucci, https://www.vediromainbici.it/Storico/2012%20Schede/2012.03.04%20Corviale.pdf
+- Anzio e' a circa 51 km da Roma: Wikipedia, letta su https://wikiwand.com/en/articles/Anzio
+- Burj Khalifa 828 metri, ancora il piu' alto del mondo (la Jeddah Tower e' in costruzione): IBTimes, 17/12/2026, https://www.ibtimes.com.au/burj-khalifa-jeddah-tower-tallest-building-1880783
+DUBBI: Internazionale scrive 950 metri, Il Post e L'Espresso 986: usati i 986. L'elettrodotto sta in una fonte sola, citata in didascalia. Ascensori 75 o 73 secondo la fonte: per questo il raddoppio della scheda e' cambiato. Il confronto con il grattacielo piu' alto e' un conto nostro (986 contro 828). NON DETTO: occupazioni, degrado, leggenda del ponentino, morte dell'architetto
+ZONA: Corviale = pagina Pisana Casetta Mattei (ricerca.py dove)
+Montaggio: cut.py calma ; PAUSE="5:4.3" ; CODA=1.9 ; musica vip-funk-gioioso-01 ; crea_quizzone ; effetti_quiz_auto.py con i suoni in piu' (stanno in mix.json)
+RIUSO: serpentone (palazzo lunghissimo che scorre), tubo (con l'acqua che corre), matassa, valvola, chiave inglese, caldaia, merlo con la sciarpa (al posto del pappagallo), corridore, sca() con il tempo della scena, cosi' le scritte restano sul foglio che si strappa. Nei fogli «dentro» il bordo strappato copre i primi 40 px in alto e gli ultimi 60 in basso: scritte tra y 60 e 690
