@@ -928,5 +928,58 @@
   "punteggio": 8.0,
   "id": "appio-latino--scritto-qui--l-editor-di-massimiliano-governi",
   "account": "appio-latino"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Colli Albani c'è una via del Velodromo senza velodromo?",
+  "domanda": "Perché a Colli Albani c'è una via del Velodromo, se non c'è nessun velodromo?",
+  "gancio": "La Roma ha giocato la sua prima partita a Colli Albani. E quello stadio è sparito.",
+  "risposta": "Perché lì c'era davvero una pista per biciclette e moto, con un campo in terra nel mezzo: nel 1927 fu il primo stadio della Roma, e oggi al suo posto c'è piazza dei Castelli Romani.",
+  "dettaglio": "Alla prima partita di campionato, con il Livorno, si cominciò molto in ritardo per un guaio con l'autobotte che bagnava il campo: era tutto di terra, e con il vento le squadre sparivano nella polvere.",
+  "sotto": "Piazza dei Castelli Romani e via Albano sopra; sotto, la pista rialzata di circa 400 metri con le moto e le bici, il campo di terra nel mezzo, la nuvola di polvere e i giocatori che ci spariscono dentro.",
+  "storia": "Nel 1910, dietro l'attuale largo dei Colli Albani, si inaugura una pista rialzata per biciclette e moto, con un campo di terra nel mezzo. Nel 1927 nasce la Roma e comincia a giocare proprio lì. Il 16 luglio 1927 le riserve pareggiano con gli ungheresi dell'Ujpest; il giorno dopo tocca alla prima squadra, che vince 2-1. Le maglie nuove non sono pronte e si gioca con quelle del Roman. Il 25 settembre arriva la prima partita di campionato, 2-0 al Livorno, e comincia in ritardo per un guaio con l'autobotte che bagna il campo. Con il vento le squadre spariscono nella polvere, con la pioggia il campo diventa una pozzanghera. Chi vuole andarci, dal capolinea di San Giovanni fa quattro chilometri a piedi. La Roma poi cambia campo e per le Olimpiadi del 1960 il velodromo nuovo si fa all'Eur. La vecchia pista viene abbattuta e oggi al suo posto c'è piazza dei Castelli Romani. Resta il nome della strada: via del Velodromo, lungo il lato più lungo dell'impianto.",
+  "legame": "Colli Albani, vicino all'Appio Latino: via del Velodromo, piazza dei Castelli Romani, via Albano, dietro largo dei Colli Albani.",
+  "luogo": "Via del Velodromo, dietro largo dei Colli Albani",
+  "S": 9,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Motovelodromo Appio",
+    "url": "https://it.wikipedia.org/wiki/Motovelodromo_Appio",
+    "conferma": "largo dei Colli Albani, 1910, pista sopraelevata, ciclismo, moto e motocalcio, Roma 1927, via del Velodromo unica traccia"
+   },
+   {
+    "titolo": "AS Roma Ultras, Storia del Velodromo Appio (PDF)",
+    "url": "https://www.asromaultras.org/Storia_Velodromo_Appio.pdf",
+    "conferma": "tra Colli Albani e Arco di Travertino, 1910, calcio, motocalcio, rugby e pugilato, prime partite della Roma, polvere e pozzanghere"
+   },
+   {
+    "titolo": "Appioh blog, Quando la Roma giocava al Motovelodromo Appio",
+    "url": "https://appiohblog.altervista.org/la-roma-giocava-al-motovelodromo-appio/",
+    "conferma": "vicino alla metro Colli Albani, 1910, 10.000 posti, 25 settembre 1927 Roma-Livorno 2-0, autobotti rotte, quattro chilometri a piedi"
+   },
+   {
+    "titolo": "Appioh blog, I ricordi legati al Motovelodromo Appio",
+    "url": "https://appiohblog.altervista.org/ricordi-legati-al-motovelodromo-appio/",
+    "conferma": "piazza dei Castelli Romani, via Albano, chiesa di San Gaspare, via del Velodromo, il polverone, Fausto Coppi, motocalcio"
+   },
+   {
+    "titolo": "Storia della Roma, Motovelodromo Appio",
+    "url": "https://www.storiadellaroma.it/luoghi/motovelodromo-appio/",
+    "conferma": "primo stadio della Roma, stagione 1927-28, inaugurato il 23 ottobre 1910, demolito nel 1962, piccolo edificio in via Albano"
+   },
+   {
+    "titolo": "AS Roma, On this day in 1927: Roma win first game",
+    "url": "https://asroma.com/en/news/41822/on-this-day-in-1927-as-roma-win-first-game",
+    "conferma": "17 luglio 1927, Roma-Ujpest 2-1, maglie del Roman perché le nuove non erano pronte"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Le fonti non sono d'accordo su: una o due stagioni della Roma (dire solo «nel 1927»), lunghezza della pista (400 o 377 metri: «circa 400 metri»), minuti di ritardo (45 minuti o più di un'ora: «molto in ritardo»). L'anno della demolizione (1962) e il piccolo edificio rimasto in via Albano stanno in una fonte sola: non dirli come certi. Niente stemma né maglie ufficiali della squadra nel disegno. La nuvola di polvere e il campo di terra stanno in due fonti, si possono disegnare.",
+  "verifica": "confermato dopo la correzione: autobotte al posto di «botti d'acqua»; tolte «le case» (nelle fonti c'è piazza dei Castelli Romani); aggiunta la partita delle riserve del 16 luglio; pista di circa 400 metri",
+  "punteggio": 9.35,
+  "id": "appio-latino--perche--perche-a-colli-albani-c-e-una-via-del-velodromo-se",
+  "account": "appio-latino"
  }
 ]
