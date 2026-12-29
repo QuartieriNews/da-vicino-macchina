@@ -1,0 +1,31 @@
+Dalla Magliana alla metro, sopra il Tevere, in 2 minuti!
+Nel 2007 c'era un progetto. Con che cosa?
+Un traghetto, una funivia o una scala mobile?
+Cinque secondi!
+Ma prima di scoprirlo, segui la nostra pagina!
+Una funivia!
+Cabine appese a un filo, sopra il fiume, come in montagna.
+Si partiva dalla Magliana, si scendeva alla fermata Eur Magliana, sull'altra riva.
+Ma i soldi non arrivano, e non se ne fa niente.
+Anni dopo la rilanciano, più lunga: fino a Villa Bonelli, con 50 cabine. E dentro, pure la bici!
+Ma a fine 2026 è ancora sulla carta.
+Raddoppi?
+Fino agli anni Novanta la fermata Eur Magliana aveva un altro nome.
+Quale?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Dalla Magliana alla metro, sopra il Tevere, in 2 minuti? E come?»
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- Progetto del 2007, 650 metri «in due minuti», 32 cabine da 8 posti; mozione del 2014: Il Sole 24 Ore, 30/3/2018, http://www.ilsole24ore.com/art/notizie/2018-03-30/da-veltroni-raggi-progetto-funivia-mai-realizzata-roma-110701.shtml?uuid=AESEqUQE
+- 2 minuti e 5 secondi; stop nel 2012; nel 2014 mancanza di finanziamenti; 2017-2019 due tratte fino a Villa Bonelli: Arvalia, http://www.arvalia.it/si-torna-a-parlare-della-cabinovia-del-tevere-da-villa-bonelli-alleur-sospesi-su-funi/
+- Partenza dalla Magliana (via dell'Impruneta), arrivo a Eur Magliana: Roma Metropolitane, https://www.romametropolitane.it/articolo.asp?CodMenu=4&CodArt=572
+- Versione lunga: 916 metri, fermata in piazza Certaldo, Villa Bonelli, circa 50 cabine da 10 posti, bici e passeggini: Roma Metropolitane, https://www.romametropolitane.it/articolo.asp?CodMenu=10721&CodArt=10739 ; RomaToday, https://www.romatoday.it/politica/funivia-eur-magliana-villa-bonelli.html
+- FATTO IN PIU' (a che punto e' oggi, che la scheda non aveva): «resta ferma tra progetto e cantiere»: Milano Città Stato, 17/11/2026, https://www.milanocittastato.it/evergreen/per-l-italia/la-metro-volante-di-roma-i-due-progetti-per-sorvolare-il-traffico/
+- Nome «Magliana» fino al 1996: Wikipedia, https://it.wikipedia.org/wiki/EUR_Magliana (una sola fonte: per questo nel reel si dice «fino agli anni Novanta»)
+DUBBI: Roma Metropolitane in un'altra scheda dice 3 minuti e 2 cabine da 140 posti (versione successiva): nel reel i 2 minuti sono quelli del progetto del 2007. Nessun nome di sindaci
+ZONA: Magliana (ricerca.py dove)
+Risposta del raddoppio: solo «Magliana»
+Montaggio: cut.py 1.12 0.24 ; PAUSE="1:.30,2:.45,3:.32,4:4.55,5:.34,6:.50,7:.42,8:.52,9:.52,10:.52,11:.50,12:.36,13:.32,14:.34" CODA=1.5 ; musica vip-pop-cool-01 ; crea_quizzone ; tCF e prima:1 per l'invito a voce
+ATTREZZI: effetti_quiz.py e effetti_quiz_auto.py ora fermano i tic del conto all'inizio dell'invito (tCF)
+RIUSO: cabina di funivia con gente e bici, pilone, riva con il Tevere, fermata METRO, cronometro, gabbiano con il berretto, traghetto, scala mobile, foglio di progetto, cartello che si gira

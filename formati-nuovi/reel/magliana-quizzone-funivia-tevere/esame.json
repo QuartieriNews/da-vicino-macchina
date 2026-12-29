@@ -1,0 +1,38 @@
+{
+ "nome": "mag-funivia",
+ "rubrica": "il-quizzone",
+ "durata": 49.9,
+ "quando": "2026-12-29T01:28",
+ "movimento": 3.86,
+ "cambi": 19,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.5,
+ "inizio_movimento": 3.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.18,
+ "prima_frase": "Dalla Magliana alla metro, sopra il Tevere, in 2 minuti!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "segui": [
+  16.8,
+  0.34
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  16.5,
+  0.33
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Un punto interrogativo che salta il Tevere con il cronometro: la domanda si capisce anche senza audio. Rifatto una volta: tolti gli sci in mano al pubblico (suggerivano la risposta) e riempita la scena delle tre fermate."
+}
