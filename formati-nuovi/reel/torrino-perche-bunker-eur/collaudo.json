@@ -1,33 +1,36 @@
 {
  "nome": "et-bunker",
  "rubrica": "perche",
- "durata": 52.3,
- "quando": "2026-12-28T21:13",
- "movimento": 10.2,
- "cambi": 63,
+ "durata": 62.4,
+ "quando": "2026-12-29T19:31",
+ "movimento": 8.55,
+ "cambi": 52,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
  "lufs": -14.6,
- "picco": -2.2,
- "inizio_movimento": 16.9,
+ "picco": -2.0,
+ "inizio_movimento": 16.1,
  "voce_da": 0.12,
- "prima_frase_fino_a": 5.01,
+ "prima_frase_fino_a": 5.68,
  "prima_frase": "Perché sotto un palazzo dell'Eur ci sono due biciclette che non vanno da nessuna parte?",
  "ultima_frase": "E tu, per quattro mesi là sotto, con chi pedaleresti?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.61,
  "segui": [
-  24.8,
-  0.47
+  4.3,
+  0.07
  ],
- "parole_capite": 0.96,
+ "segui_a_voce": null,
+ "parole_capite": 0.95,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 5,
   "chiarezza": 5,
-  "disegno": 4,
-  "ritmo": 5,
+  "disegno": 5,
+  "ritmo": 4,
   "fatti": 5,
   "finale": 5
  },
- "nota": "La sezione palazzo-bunker con i due tandem si capisce dal primo fotogramma, anche senza audio. Vuoto di 1,25 m, 300 persone, porte e dinamo leggibili; finale sopra/sotto e sella vuota. Bici e intercapedine su due fonti (Grassi, Vistanet)."
+ "nota": "due tandem sotto il palazzo, il bunker staccato, 4 mesi, la dinamo"
 }
