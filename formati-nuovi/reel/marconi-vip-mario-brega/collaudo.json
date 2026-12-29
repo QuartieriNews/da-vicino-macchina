@@ -1,0 +1,40 @@
+{
+ "nome": "mc-brega",
+ "rubrica": "vip",
+ "durata": 60.7,
+ "quando": "2026-12-29T05:04",
+ "movimento": 11.63,
+ "cambi": 69,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 8.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.42,
+ "prima_frase": "Nel quartiere Marconi abitava un uomo che raccontava di aver rotto il naso a Tarzan.",
+ "ultima_frase": "E tu, ce l'hai un ricordo di Mario Brega?",
+ "parole_al_minuto": 148,
+ "pausa_media_s": 0.65,
+ "segui": [
+  33.3,
+  0.55
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  32.9,
+  0.54
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
