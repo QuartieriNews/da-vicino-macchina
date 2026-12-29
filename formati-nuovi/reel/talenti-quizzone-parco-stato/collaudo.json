@@ -1,0 +1,40 @@
+{
+ "nome": "quiz-talenti-stato",
+ "rubrica": "il-quizzone",
+ "durata": 52.8,
+ "quando": "2026-12-29T01:19",
+ "movimento": 3.69,
+ "cambi": 15,
+ "fermo": 3,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 4.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.97,
+ "prima_frase": "A Talenti c'è un parco più grande di uno Stato intero!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 125,
+ "pausa_media_s": 0.9,
+ "segui": [
+  22.7,
+  0.43
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  22.3,
+  0.42
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Lo Stato cade nel prato a mezzo secondo, il cane fa da filo dall'inizio alla fine; il confronto dall'alto con i 12 campi fa capire quanto avanza anche senza audio"
+}
