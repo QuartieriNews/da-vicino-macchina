@@ -11,10 +11,10 @@ function ombra(x,y,w,h){pieno(cerchio(x,y,w,h||w*.13),'rgba(40,16,24,.28)')}
 /* ---------- il finocchio ---------- */
 function ciuffo(t,k,gira){[[-30,-60,-46,-118],[0,-64,2,-140],[30,-60,48,-118]].forEach(function(q,i){var w=Math.sin(t*3+i)*6;linea([q[0],q[1],q[2]*k+w,q[3]],BO,30);});[[-30,-60,-46,-118],[0,-64,2,-140],[30,-60,48,-118]].forEach(function(q,i){var w=Math.sin(t*3+i)*6,X=q[2]*k+w,Y=q[3];linea([q[0],q[1],X,Y],'#bcd98c',18);for(var j=0;j<9;j++){var a=-PI/2+(j-4)*.34+Math.sin(t*4+j+i)*.06,l=44+((j*17+i*7)%22);linea([X,Y,X+Math.cos(a)*l*k,Y+Math.sin(a)*l],['#4f9a45','#6bb155','#3f8a3f'][j%3],6)}})}
 function finocchio(x,y,s,o){o=o||{};var t=o.t===undefined?TT:o.t;con(x,y,{k:s,r:o.r||0},function(){var k=o.vola?Math.cos(t*22):1;
- if(o.gambe!==0)[-20,20].forEach(function(X,i){var p=o.vola?.4:Math.sin(t*5+i*PI)*.18;linea([X,58,X+Math.sin(p)*34,96],BO,20);linea([X,58,X+Math.sin(p)*34,96],'#8fae5a',10);pieno(cerchio(X+Math.sin(p)*34+(i?7:-7),98,14,8),'#5a3a24')});
+ if(o.gambe===2)[-20,20].forEach(function(X,i){var p=o.vola?.4:Math.sin(t*5+i*PI)*.18;linea([X,58,X+Math.sin(p)*34,96],BO,20);linea([X,58,X+Math.sin(p)*34,96],'#8fae5a',10);pieno(cerchio(X+Math.sin(p)*34+(i?7:-7),98,14,8),'#5a3a24')});
  ciuffo(t,k);forma(P('M-60 8 C-72 -42 -32 -70 0 -70 C32 -70 72 -42 60 8 C54 52 26 72 0 72 C-26 72 -54 52 -60 8 Z'),'#f6f5e2',11);
  [[-1,'M-14 -66 C-52 -40 -58 20 -30 62'],[1,'M14 -66 C52 -40 58 20 30 62']].forEach(function(q){g.strokeStyle='#c4d49a';g.lineWidth=6;g.lineCap='round';g.stroke(P(q[1]))});pieno(P('M-60 8 C-58 48 -28 72 0 72 C28 72 58 48 60 8 C40 44 -40 44 -60 8 Z'),'rgba(150,180,90,.22)');
- var ap=o.parla?Math.abs(Math.sin(t*15))*11:0,bl=((t*.41)%1)>.95?.15:1;[-18,18].forEach(function(X){pieno(cerchio(X,-14,8,10*bl),INK);pieno(cerchio(X+2,-18,3,3*bl),'#fff')});pieno(cerchio(-33,6,9,6),'rgba(226,110,90,.45)');pieno(cerchio(33,6,9,6),'rgba(226,110,90,.45)');if(ap>1.5)pieno(P('M-15 8 Q0 '+(16+ap*1.9)+' 15 8 Z'),'#7a2a22');else{g.strokeStyle='#7a2a22';g.lineWidth=5;g.beginPath();g.arc(0,2,14,.2*PI,.8*PI);g.stroke()}})}
+})}
 /* ---------- l'edificio misterioso, la palla e le macerie ---------- */
 var PEZ=[[-170,-260,120,110],[-50,-260,110,120],[60,-260,110,100],[-170,-150,100,154],[-70,-140,130,144],[60,-160,110,164],[-196,-300,130,60],[-66,-370,140,100],[74,-300,124,60]];
 function crolla(c,cols){PEZ.forEach(function(q,i){var d=(q[0]+q[2]/2)/170,f=clamp(c*1.3-(q[1]>-200?.12:0)),y=Math.min(-10-(i%3)*16-q[3]/2,q[1]+q[3]/2+f*f*420-f*90);con(q[0]+q[2]/2+d*f*150+(i%2?1:-1)*f*24,y,{r:d*f*(1.1+i%3*.4),k:1-f*.12},function(){forma(poli([-q[2]/2,-q[3]/2,q[2]/2,-q[3]/2+12,q[2]/2-8,q[3]/2,-q[2]/2+10,q[3]/2-8]),cols[i%cols.length],9,0)})})}
@@ -91,7 +91,7 @@ function sRad(t){TT=t;T(function(){cl(0,206,WW,408);g.fillStyle=grad('#7fb0c8','
   if(t>tGra-.15&&t<tReg+.1)con(560,330+Math.sin(t*5)*8,{k:E.back(seg(t,tGra-.15,tGra+.15)),r:-.05},function(){forma(rr(-170,-62,340,116,50),CC,12);forma(poli([110,40,160,40,206,104]),CC,8,0);testo(g,'GRAZIE!',0,26,76,'Bow',RR,{w:270})});
   sca('BORGHESIANA',tAnc+.35,480,270,74,'Bow',CC,{bg:NE,w:440,r:-.015,b:tGra-.25});
   if(t>tPer-.1)[[400,440,170],[620,420,190],[510,330,150]].forEach(function(q,i){var z=E.back(seg(t,tPer-.1+i*.1,tPer+.25+i*.1));testo(g,'?',q[0],q[1]+Math.sin(t*5+i)*12,q[2]*z+1,'Bow',i%2?CC:GG,{r:Math.sin(t*3+i)*.14,bordo:NE,lb:20})})})}
-QUIZ.quizzone({DUR:DUR,TT:[tSta-.38,tChe-.42],tQ:tF1-.3,tO:[tF1,tF2,tF3],giusta:2,tCO:tCin+.72,tCF:tInv,segui:tInv,prima:1,parla:2.4,tR:tR,tRad:tRad,tCTA:tRis,TN:DUR-1.2,domanda:'CHE COS’ERA?',uccello:mascotte,
+QUIZ.quizzone({DUR:DUR,TT:[tSta-.38,tChe-.42],tQ:tF1-.3,tO:[tF1,tF2,tF3],giusta:2,tCO:tCin+.72,tCF:tInv,segui:tInv,prima:1,parla:2.4,tR:tR,tRad:tRad,tCTA:tRis,TN:DUR-1.2,domanda:'CHE COS’ERA?',
  manif:[function(x){fermo(fGiu,tSta-.38)(x)},function(x){fermo(fNome,tChe-.42)(x)},function(x){fermo(fCosa,tF1-.5)(x)},mRad],sopra:[function(t){TT=t;fGiu(t)},function(t){TT=t;fNome(t)},function(t){TT=t;fCosa(t)},sRad],
  carte:CA,retro:[mNo('e niente campane','#5a4a6a','#685778'),mNo('e niente farina','#3a5a6a','#47687a'),null],dentro:dentro,terra:['#7a8f3e','#566f2c'],
  muro:{c:'#c9a27a',seme:17,mac:.08,bw:110,bh:50,mattoni:['#cfa980','#c0966c','#d8b48c','#c59e74'],sopra:function(x,R){}},

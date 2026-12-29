@@ -33,6 +33,8 @@ Ambiente: `../produzione/ISTRUZIONI.md`, sezione 0 (con `user.name` «Pagine nuo
 
 **Dal controllo del laboratorio (28/12, 16:20, primi quattro reel: tutti approvati, sono il livello da tenere).** Modelli da guardare: `ponte-di-nona-lunghezza-perche-sassi-toto-peppino`, `san-giovanni-vip-marcello-mastroianni`, `roma-centro-chi-era-porta-pia`, `borghesiana-finocchio-perche-valle-della-morte`. Da migliorare nei prossimi:
 - **Nei primi 2-3 secondi succede qualcosa**, non solo il titolo sopra una scena quasi ferma: il vetro che si rompe dei sassi di Totò va bene; il biglietto della «Dolce vita» che si strappa al quinto secondo arriva tardi.
+- **Niente facce sulle cose** (29/12: il finocchio con gli occhi, rifatto): occhi e bocca solo a persone e animali. Nel Quizzone l'uccello resta un uccello.
+- **Foto e ritagli si salvano sempre:** `ritaglio.py` nella cartella del reel e gli originali nel magazzino; anche i suoni speciali, con il nome del magazzino scritto in `testo.txt`. Senza, il reel non si può rimontare.
 - **La striscia dei sottotitoli (y 1150-1250) non copre i volti:** i burattini si mettono più in alto o più in basso.
 - Le strisce dei titoli lasciano almeno 60 px per lato: se toccano i bordi si accorcia la frase.
 - La scena mostra la cosa mentre la voce la dice, non dopo che la telecamera è già partita.
