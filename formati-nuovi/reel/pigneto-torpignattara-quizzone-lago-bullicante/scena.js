@@ -4,7 +4,7 @@ var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,A=C.
 var {cerchio,rr,poli,forma,pieno,linea,scritta,pop,con,via}=AT,{suG,T,sca,testo,carta,mNo,M,NE,GG,RR,CC,WW,HH}=QUIZ;
 var INK='#1c1016',GI='#f3b73b',RO='#d42a1e',BO='#fdf6e6',AC='#4fb3cf',AC2='#2a86ae',AC3='#1f6a90',SCH='#dff4fa',CEM='#c9c4b8',CEM2='#a39d90',TE=['#b97a45','#9a5f38','#7d4a32','#663a2c'];
 QUIZ.lega(function(x){g=x});QUIZ.nomi('PIGNETO','DEL PIGNETO');
-var DUR=47.1,tLag=A('lago'),tNat=A('nato'),tSba=A('sbaglio'),tCan=A('cantiere'),t92=A('1992'),tE=t92-.26,tRus=A('ruspe'),tSca=A('scavano'),tBuc=A('bucano'),tFal=A('falda'),tAcq=A("l'acqua"),tSal=A('sale'),tNes=A('nessuno'),tFer=A('fermarla'),tMa=A('ma',0),tCos=A('costruire'),tF1=A('uno'),tF2=A('stazione')-.28,tF3=A('centro')-.16,tCin=A('cinque'),tR=A('centro',1)-.14,tSch=A('scheletro'),tSpu=A('spunta'),tPen=A('pensare'),tZon=A('zona'),tBul=A('bullicante'),tRib=A('ribolle'),tOgg=A('oggi'),tAir=A("l'airone"),tMar=A('martin'),tNov=A('90'),tUcc=A('uccelli'),tRad=A('raddoppi'),tAll=A("all'inizio"),tPom=A('pomparono'),tFog=A('fogne'),tSiA=A('allagò'),tPia=A('piazza'),tDov=A('quale'),tRis=A('rispondi');
+var DUR=54.2,tLag=A('lago'),tNat=A('nato'),tSba=A('sbaglio'),tCan=A('cantiere'),t92=A('1992'),tE=t92-.26,tRus=A('ruspe'),tSca=A('scavano'),tBuc=A('bucano'),tFal=A('falda'),tAcq=A("l'acqua"),tSal=A('sale'),tNes=A('nessuno'),tFer=A('fermarla'),tMa=A('ma',0),tCos=A('costruire'),tF1=A('uno'),tF2=A('stazione')-.28,tF3=A('centro')-.16,tCin=A('cinque'),tR=A('centro',1)-.14,tSch=A('scheletro'),tSpu=A('spunta'),tPen=A('pensare'),tZon=A('zona'),tBul=A('bullicante'),tRib=A('ribolle'),tOgg=A('oggi'),tAir=A("l'airone"),tMar=A('martin'),tNov=A('90'),tUcc=A('uccelli'),tRad=A('raddoppi'),tAll=A("all'inizio"),tPom=A('pomparono'),tFog=A('fogne'),tSiA=A('allagò'),tPia=A('piazza'),tDov=A('quale'),tRis=A('rispondi');
 function cl(x,y,w,h){g.beginPath();g.rect(x,y,w,h);g.clip()}
 function h1(n){var v=Math.sin(n*127.1+3.7)*43758.5453;return v-Math.floor(v)}
 function cielo(c1,c2,h){var q=g.createLinearGradient(0,0,0,h||560);q.addColorStop(0,c1);q.addColorStop(1,c2);g.fillStyle=q;g.fillRect(-160,-160,WW+320,HH+320)}
@@ -63,7 +63,7 @@ function fLag(t){var col=.44,u=Math.max(0,t-col),liv=key([[0,980],[col+.15,860],
   pieno(rr(-160,514,1300,60),'#e0b070');C.striscia(-160,1120,552,400,'#c98a4e',C.ondina(140,8,1),{om:.16});
   forma(P('M-160 860 L-160 594 L330 594 L382 706 L900 706 L940 574 L1120 574 L1120 860 Z'),TE[1],12);pieno(P('M382 706 L330 594 L300 594 L356 726 L910 726 L952 574 L940 574 L900 706 Z'),TE[3]);
   for(var i=0;i<16;i++)pieno(cerchio(20+h1(i)*290,626+h1(i*3)*130,7+h1(i*5)*9,6),TE[2+(i%2)]);
-  var bb=key([[0,-1.18],[col,-.36,'i'],[.8,-.62],[1.6,-.5],[5,-.58]],t),ss=key([[0,.55],[col,1.30,'i'],[.8,.9],[5,1.05]],t),gal=E.io(seg(t,1.3,3.4));
+  var bb=key([[0,-1.18],[col,-.36,'i'],[.8,-.62],[1.6,-.5],[5,-.58]],t),ss=key([[0,.55],[col,1.30,'i'],[.8,.9],[5,1.05]],t),gal=E.io(seg(t,1.42,3.4));
   if(u>0){for(i=0;i<9;i++){var a=-PI/2+(i-4)*.16;linea([600+(i-4)*16,706,600+(i-4)*34+Math.sin(i*7)*10,724+Math.min(1,u*8)*44],'#3a2018',8)}}
   T(function(){if(u>0)getto(600,724,Math.max(0,hz),104,t,3)});
   con(0,-18*gal+Math.sin(t*3.2)*6*gal,{},function(){ruspa(206,600,.80,bb,ss,.25+.3*Math.sin(t*2)*(t>1?1:0),{r:-.05*Math.exp(-u*3)*(u>0?1:0)+.05*gal*Math.sin(t*2.2),terra:t<col,guida:function(){pieno(cerchio(18,-268,20,23),'#efc39b');pieno(P('M-8 -274 C-8 -304 44 -304 44 -274 Z'),RO);pieno(cerchio(10,-266,3.4),INK);pieno(cerchio(26,-266,3.4),INK);pieno(cerchio(18,-254,6,u>0?8:3),'#7a2a22')}})});
@@ -72,7 +72,7 @@ function fLag(t){var col=.44,u=Math.max(0,t-col),liv=key([[0,980],[col+.15,860],
   /* l'operaio in cima al getto */
   var ly=724-hz-16,op=u<=0?0:1;if(t<col+.02)C.attore(B.op[0],742,706,214,{b1:PI*.62,b2:-PI*.35+Math.sin(t*16)*.2,l:170,mir:true});else{var s=seg(t,col,col+.35);C.attore(B.opO,lerp(742,600,E.o(s)),lerp(706,ly,E.back(s)),214,{b1:-PI*.75+Math.sin(t*17)*.35,b2:-PI*.25-Math.sin(t*17+1)*.35,l:190,r:Math.sin(t*6)*.16})}
   acqua(liv,t,AC,null,1.2);
-  if(t>1.9){var k=E.back(seg(t,1.9,2.3));papera(410+Math.sin(t*.9)*26,liv+6,.62*k,t)}
+  if(t>1.9){var k=E.back(seg(t,2.08,2.3));papera(410+Math.sin(t*.9)*26,liv+6,.62*k,t)}
   if(t>tCan-.3){k=E.back(seg(t,tCan-.12,tCan+.22));con(800,liv+44+Math.sin(t*4)*6,{k:k,r:-.16+Math.sin(t*2.6)*.07},function(){cartello(0,70,.92)})}
   acqua2(liv+58,t)});
  titolo('UN LAGO NATO',480,124,96,CC,undefined,{w:660,r:-.010});titolo('PER SBAGLIO!',480,226,122,GG,undefined,{w:790,r:.014+(t>tSba&&t<tSba+.5?Math.sin(t*50)*.012:0)});
