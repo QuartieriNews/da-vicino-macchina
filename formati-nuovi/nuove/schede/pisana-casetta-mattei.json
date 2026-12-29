@@ -625,5 +625,98 @@
   "id": "pisana-casetta-mattei--scritto-qui--corviale-una-favola-romana-di-antonio-manzini",
   "account": "pisana-casetta-mattei",
   "scartata": "gia' fatto: stesso racconto uscito per Marconi il 28/12 (scritto-qui-marconi-02)"
+ },
+ {
+  "titolo": "In un film Netflix, che cosa diventa il Buon Pastore di Bravetta?",
+  "gancio": "Questo palazzo di Bravetta è finito in un film Netflix. Ma lì dentro nessuno vorrebbe viverci.",
+  "domanda": "In un film Netflix del 2024, il Buon Pastore di Bravetta che cosa diventa?",
+  "a": "Una prigione",
+  "b": "Un orfanotrofio",
+  "c": "Un castello stregato",
+  "giusta": "b",
+  "spiegazione": "Un orfanotrofio. È quello di «Fabbricante di lacrime», il film uscito su Netflix nel 2024, e nella storia si chiama Grave.",
+  "raddoppio": "E durante la guerra, il Buon Pastore che cosa era davvero?",
+  "raddoppio_risposta": "Un ospedale militare con 1.500 letti: prima per gli italiani, poi per i tedeschi, poi per gli americani.",
+  "epoca": "2024 e seconda guerra mondiale",
+  "tema": "cinema",
+  "storia": "Il Buon Pastore è il grande complesso di via di Bravetta 383, disegnato dall'architetto Armando Brasini. I lavori cominciano nel 1929, apre nel 1933 come casa di suore e si finisce nel 1943. Durante la guerra è un ospedale militare con 1.500 letti: per gli italiani, poi per i tedeschi, poi per gli americani. Dal 1969 ci sono delle scuole. Nel 2024 è l'orfanotrofio Grave del film Netflix «Fabbricante di lacrime», girato nel 2023.",
+  "legame": "Bravetta: il Buon Pastore è in via di Bravetta 383.",
+  "luogo": "Via di Bravetta 383",
+  "S": 8.5,
+  "L": 9,
+  "E": 8.5,
+  "fonti": [
+   {
+    "titolo": "SiViaggia, «Le bellissime location del film Fabbricante di lacrime» (8/4/2024)",
+    "url": "https://siviaggia.it/luoghi-da-film/location-film-fabbricante-di-lacrime/439596/amp/",
+    "conferma": "fatto e legame: l'orfanotrofio Grave ricostruito al Buon Pastore, via di Bravetta; riprese nel 2023"
+   },
+   {
+    "titolo": "Cinefilos, «Fabbricante di lacrime: le location dove è stato girato il film Netflix» (9/4/2024)",
+    "url": "https://www.cinefilos.it/tutto-film/approfondimenti/fabbricante-di-lacrime-libro-trama-cast-location-netflix-617347",
+    "conferma": "fatto e legame: orfanotrofio Grave al complesso del Buon Pastore, via di Bravetta"
+   },
+   {
+    "titolo": "Rome the Second Time, «Buon Pastore: Armando Brasini's complex Convent» (3/1/2019)",
+    "url": "https://www.romethesecondtime.com/search/label/Buon%20Pastore?m=0",
+    "conferma": "fatto: ospedale militare con 1.500 letti per italiani, tedeschi e, nel 1944, americani; 1929, 1933, 1943"
+   },
+   {
+    "titolo": "Wikipedia, Complesso del Buon Pastore",
+    "url": "https://it.wikipedia.org/wiki/Complesso_del_Buon_Pastore",
+    "conferma": "legame e date: via di Bravetta 383, 1929, 1933, ospedale militare, scuole dal 1969, elenco dei film"
+   }
+  ],
+  "immagini": "Da cercare su Commons: Complesso del Buon Pastore (Roma). Niente locandina né immagini del film.",
+  "dubbi": "I 1.500 letti e l'ordine italiani-tedeschi-americani stanno solo su Rome the Second Time. Non nominare attori e regista: sono viventi. Oggi dentro ci sono scuole: non dire che si può entrare liberamente.",
+  "verifica": "confermato dopo la correzione: nella domanda ho aggiunto «del 2024». Al Buon Pastore hanno girato molti film, e senza l'anno non si può essere sicuri che le due risposte sbagliate siano false per tutti. Il resto regge: orfanotrofio Grave al Buon Pastore (SiViaggia, Cinefilos, Wikipedia), riprese in primavera e estate 2023 (SiViaggia), su Netflix dal 4 aprile 2024, date 1929, 1933 e 1943, scuole dal 1969. I 1.500 letti e l'ordine italiani, tedeschi, americani (questi per poco, nel 1944) stanno solo su Rome the Second Time.",
+  "rubrica": "quizzone",
+  "punteggio": 8.68,
+  "id": "pisana-casetta-mattei--quizzone--in-un-film-netflix-che-cosa-diventa-il-buon-pastor",
+  "account": "pisana-casetta-mattei"
+ },
+ {
+  "titolo": "Di quali alberi è il grande bosco della Pisana?",
+  "gancio": "Dietro la Pisana c'è un bosco grande come 56 campi di calcio. E non è una pineta.",
+  "domanda": "Alla Pisana c'è uno dei boschi più fitti di Roma. Che alberi sono?",
+  "a": "Querce da sughero",
+  "b": "Eucalipti",
+  "c": "Castagni",
+  "giusta": "a",
+  "spiegazione": "Sono sughere, le querce da cui si fanno i tappi. È la sughereta della Pisana, nella Tenuta dei Massimi: quaranta ettari.",
+  "raddoppio": "Nella stessa riserva vive un animale pieno di aculei, più grande del riccio. Quale?",
+  "raddoppio_risposta": "L'istrice.",
+  "epoca": "oggi",
+  "tema": "natura",
+  "storia": "Nella riserva naturale della Tenuta dei Massimi c'è la sughereta della Pisana. È un bosco di querce da sughero di quaranta ettari, come 56 campi di calcio. Per Turismo Roma è il bosco più fitto ed esteso di tutta la città. Nella riserva vivono l'istrice, la volpe, il picchio rosso, il barbagianni e il gruccione.",
+  "legame": "La Pisana, dentro la riserva naturale Tenuta dei Massimi.",
+  "luogo": "Riserva naturale Tenuta dei Massimi, via della Pisana",
+  "S": 7.5,
+  "L": 9,
+  "E": 7.5,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Riserva Naturale Tenuta dei Massimi",
+    "url": "https://www.turismoroma.it/it/luoghi/riserva-naturale-tenuta-dei-massimi",
+    "conferma": "fatto e legame: sughereta della Pisana, 40 ettari, «il bosco più fitto ed esteso di tutta la città»; istrice, volpe e altri animali"
+   },
+   {
+    "titolo": "Città dell'Olio, scheda dell'ente RomaNatura",
+    "url": "https://cittadellolio.it/citta/parco-ente-regionale-roma-natura/?pdf=15026",
+    "conferma": "legame: la Sughereta della Pisana è nella Tenuta dei Massimi"
+   },
+   {
+    "titolo": "Wikipedia, Riserva naturale della Tenuta dei Massimi",
+    "url": "https://it.wikipedia.org/wiki/Riserva_naturale_della_Tenuta_dei_Massimi",
+    "conferma": "legame: riserva nella zona La Pisana, con sughere"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "«Il più fitto ed esteso di tutta la città» lo dice Turismo Roma: nel testo si dice «uno dei più fitti» o si cita la fonte. 56 campi = 40 ettari diviso 0,714 (campo da 105 x 68 metri). I 40 ettari stanno in una sola fonte.",
+  "verifica": "confermato: Turismo Roma dice che la sughereta della Pisana è il bosco più fitto ed esteso di tutta la città, 40 ettari, e cita istrice, volpe, gruccione, barbagianni e picchio rosso maggiore. Wikipedia conferma la riserva alla Pisana e la presenza di sughere, ma parla di piccoli boschi di cerro e non nomina la sughereta. Quindi i 40 ettari e il primato stanno in una fonte sola: a voce dire «uno dei più fitti» o citare Turismo Roma. 40 ettari fanno 56 campi da calcio. La scheda di Città dell'Olio non è stata riaperta.",
+  "rubrica": "quizzone",
+  "punteggio": 8.03,
+  "id": "pisana-casetta-mattei--quizzone--di-quali-alberi-e-il-grande-bosco-della-pisana",
+  "account": "pisana-casetta-mattei"
  }
 ]
