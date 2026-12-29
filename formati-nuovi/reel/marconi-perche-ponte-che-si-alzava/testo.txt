@@ -1,0 +1,29 @@
+A Marconi c'era un ponte che si alzava, come a Londra!
+È il Ponte di Ferro. Quello di Londra arriva 31 anni dopo!
+È il 1863. Lo costruiscono in Inghilterra, e arriva a pezzi.
+Sopra ci passa il treno. All'inaugurazione c'è il papa, Pio IX!
+E perché si alza in mezzo?
+Ma prima di scoprirlo, segui la nostra pagina!
+Per le navi! Velieri e piroscafi, diretti al porto di Ripa Grande.
+Con l'albero alto, lì sotto non ci passano. Allora si alzano i binari!
+Nel 1911 il treno cambia ponte. E qui arrivano le auto.
+Nel 2021 un incendio lo rovina.
+Quello nuovo lo calano dall'alto: 20 centimetri al giorno!
+Nel fiume, le colonne vanno giù fino a 59 metri. Come un palazzo di 20 piani!
+E tu, come lo chiami: Ponte di Ferro, o Ponte dell'Industria?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «un ponte che si alza, a Marconi?» (il ponte si apre dal primo fotogramma e una nave ci passa in mezzo)
+
+FONTI (aperte il 29/12/2026)
+- Turismo Roma https://www.turismoroma.it/it/luoghi/ponte-dellindustria : parte centrale mobile per le imbarcazioni con gli alberi, pezzi fatti in Inghilterra e montati da una societa' belga, inaugurato nel 1863 con Pio IX, treni fino al 1911
+- Sky TG24, 3/10/2021 https://tg24.sky.it/cronaca/2021/10/03/ponte-ferro-roma : si sollevava al centro per piroscafi e bastimenti, 24 settembre 1863, incendio del 2-3 ottobre 2021
+- Wikipedia (API), Ponte dell'Industria: binario basculante, piroscafi e bastimenti diretti a Ripa Grande, 1911, riapertura del 20 marzo 2025
+- Affaritaliani, Artribune: parte centrale mobile, Ripa Grande, 24 settembre 1863
+- Anas, 20/3/2025 https://stradeanas.it/it/print/109065 e Ferrovie.it https://www.ferrovie.it/portale/articoli/16260/pdf : impalcato montato 2,5 metri sopra e abbassato di circa 20 cm al giorno, colonne fino a 59 metri «pari a un palazzo di circa 20 piani» (anche Automoto)
+- London Museum https://www.londonmuseum.org.uk/collections/london-stories/tower-bridge/ : Tower Bridge aperto il 30 giugno 1894 (1894 - 1863 = 31)
+NON DETTO: come si alzava (nessuna fonte lo spiega: nel disegno due ali), fino a quando si e' alzato, i due treni del collaudo (solo Sky), l'episodio del 7 aprile 1944 (gli storici ne discutono e serve un altro tono), la causa dell'incendio. Sky dice 1910 per l'ultimo treno, le altre fonti 1911.
+ZONA: da via Pacinotti (Portuense, pagina Marconi) a via del Porto Fluviale.
+
+VOCE: Umbriel (Gemini), seconda lettura (nella prima «Tevere» e «scendono» suonavano con la i), cut.py calma.
+MONTAGGIO: CODA=1.6; musica vip-pianoforte-avventuroso-01; crea_viaggio; eventi.mjs con suoni.fx (qui salvato), poi a mano in mix.json i nomi veri del magazzino (esperimento-treno-01.mp3, chi-era-mare-e-gabbiani-01.mp3).
+RIUSO: ponte(x, angolo) con le due ali che si alzano, pile a tubi, spalle; velaFronte e vaporeFronte = navi viste di fronte che crescono e passano sotto (passa(u)); Londra di carta; officina con i fabbri; papa sul palco; auto del 1911; ponte in muratura; gazometro; colonne con i metri e palazzo di 20 piani (B.p20); Ripa Grande.

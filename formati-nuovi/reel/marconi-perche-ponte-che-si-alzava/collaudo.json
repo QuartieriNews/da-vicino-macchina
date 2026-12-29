@@ -1,0 +1,40 @@
+{
+ "nome": "ma-ponte",
+ "rubrica": "perche",
+ "durata": 61.1,
+ "quando": "2026-12-29T22:32",
+ "movimento": 7.46,
+ "cambi": 46,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -1.5,
+ "inizio_movimento": 9.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.31,
+ "prima_frase": "A Marconi c'era un ponte che si alzava, come a Londra!",
+ "ultima_frase": "E tu, come lo chiami: Ponte di Ferro, o Ponte dell'Industria?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.66,
+ "segui": [
+  8.8,
+  0.14
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  23.2,
+  0.38
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il ponte si apre e la nave viene verso chi guarda nel primo secondo; paragone con Londra; finale con i due nomi, facile da commentare"
+}
