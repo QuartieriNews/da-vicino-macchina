@@ -1,40 +1,40 @@
 {
  "nome": "et-fungo",
  "rubrica": "il-quizzone",
- "durata": 57.5,
- "quando": "2026-12-29T04:59",
- "movimento": 3.19,
- "cambi": 18,
+ "durata": 57.0,
+ "quando": "2026-12-29T20:05",
+ "movimento": 3.13,
+ "cambi": 16,
  "fermo": 2,
  "fermo_piu_lungo_s": 0.5,
  "lufs": -14.6,
- "picco": -2.5,
- "inizio_movimento": 2.6,
+ "picco": -2.7,
+ "inizio_movimento": 2.7,
  "voce_da": 0.12,
- "prima_frase_fino_a": 6.18,
+ "prima_frase_fino_a": 6.1,
  "prima_frase": "All'Eur hanno costruito un ristorante in cima a un fungo alto 50 metri!",
  "ultima_frase": "Rispondi nei commenti!",
- "parole_al_minuto": 124,
+ "parole_al_minuto": 125,
  "pausa_media_s": 0.89,
  "segui": [
-  28.0,
+  27.7,
   0.49
  ],
  "segui_a_voce": [
   "Ma prima, segui la nostra pagina!",
-  27.7,
+  27.4,
   0.48
  ],
- "parole_capite": 0.98,
+ "parole_capite": 0.99,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 5,
-  "chiarezza": 4,
+  "chiarezza": 5,
   "disegno": 4,
-  "ritmo": 5,
+  "ritmo": 4,
   "fatti": 5,
-  "finale": 4
+  "finale": 5
  },
- "nota": "Il fungo rosso apparecchiato che diventa torre si capisce senza audio. Il ristorante oggi risulta chiuso: il testo parla dell'apertura del 1964, non invita ad andarci."
+ "nota": "il ristorante in cima al Fungo, chi l'ha voluto, il raddoppio dei pilastri"
 }
