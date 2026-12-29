@@ -1,0 +1,40 @@
+{
+ "nome": "ca-proietti",
+ "rubrica": "vip-del-quartiere",
+ "durata": 62.9,
+ "quando": "2026-12-29T18:05",
+ "movimento": 9.53,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 10.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.02,
+ "prima_frase": "La voce di Rocky abitava lungo la Cassia!",
+ "ultima_frase": "E tu, l'hai mai incontrato sulla Cassia?",
+ "parole_al_minuto": 139,
+ "pausa_media_s": 0.65,
+ "segui": [
+  25.1,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  24.6,
+  0.39
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La voce di Rocky lungo la Cassia: nome noto e fatto strano in 3 secondi; ogni frase ha la sua scena; tre fonti sulla casa, il resto con due. Rifatta la scena di Eduardo: ora si vede che bacia la mano"
+}
