@@ -2,7 +2,7 @@
 (function(){
 var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,S=SOTTO,TAU=Math.PI*2,PI=Math.PI,g,B={},TT=0;
 var {tempo,CR,INK,GI,BO,RO,VE,BL,cerchio,rr,poli,forma,pieno,linea,scritta,con,et,coriandoli}=AT;var {uccelli}=PZ;
-var DUR=52.3,CEM='#a9b3ae',CE2='#8b9792',CE3='#c6cec8';
+var DUR=62.4,CEM='#a9b3ae',CE2='#8b9792',CE3='#c6cec8';
 function X(w,n){n=n||0;for(var i=0;i<PAROLE.length;i++)if(PAROLE[i][0].toLowerCase().replace(/[.,:;?!«»"]/g,'')===w&&n--===0)return PAROLE[i][1];throw new Error('parola '+w)}
 var tPa0=X('palazzo'),tDue=X('due'),tBic=X('biciclette'),tVan=X('vanno'),tNes=X('nessuna'),tSon=X('sono',1),tTan=X('tandem'),tDen=X('dentro'),tBun=X('bunker'),tSia=X('siamo'),t37=X('1937'),tPre=X('prepara'),tFes=X('festa'),tEsp=X("l'esposizione"),tUni=X('universale'),t42=X('1942'),tMa=X('ma'),tPal=X('palazzo',1),tUff=X('uffici'),tCos=X('costruiscono'),tRif=X('rifugio'),tBom=X('bombe'),tSca=X('scatola'),tCem=X('cemento'),tSta=X('staccata'),tTut=X('tutto'),tVuo=X('vuoto'),tPiu=X('più'),tMet=X('metro'),tLi=X('lì'),t300=X('trecento'),tRes=X('resistere'),tQ0=X('quattro'),tQ1=X('quattro',1),tPor=X('porte'),tChi=X('chiuse'),tGas=X('gas'),tAri=X("l'aria"),tEcc=X('ecco'),tBas=X('bastava'),tPed=X('pedalare'),tDin=X('dinamo'),tAcc=X('accendeva'),tLuc=X('luce'),tFac=X('faceva'),tGir=X('girare'),tPoi=X('poi'),tGue=X('guerra'),tDav=X('davvero'),tEs2=X("l'esposizione",1),tNon=X('non',1),tAll=X('allora'),tPe1=X('perché',1),tB3=X('biciclette',2),tPe2=X('perché',2),tSop=X('sopra'),tFe2=X('festa',1),tSot=X('sotto',2),tPrp=X('preparava',1),tGu2=X('guerra',1),tTu=X('tu'),tPeQ=X('per'),tCon=X('con',1),tPq=X('pedaleresti');
 var T1=tSia-.02,T2=tMa-.02,T3=tLi-.04,T4=tEcc-.08,T5=tPoi-.06,T6=tPe2-.16;
