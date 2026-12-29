@@ -1,0 +1,40 @@
+{
+ "nome": "scemo",
+ "rubrica": "scritto-qui",
+ "durata": 62.5,
+ "quando": "2026-12-29T14:15",
+ "movimento": 9.1,
+ "cambi": 59,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 6.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.01,
+ "prima_frase": "Un bambino del Quadraro rischia la vita per una cipolla!",
+ "ultima_frase": "E tuo nonno, della guerra, che cosa ti raccontava?",
+ "parole_al_minuto": 132,
+ "pausa_media_s": 0.66,
+ "segui": [
+  29.1,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  28.6,
+  0.46
+ ],
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "sparo e ciuffo che vola leggibili anche senza audio; la risposta (il reduce alla finestra) arriva subito dopo l'invito; il quadro dei primi 3,5 secondi e' quasi fermo, ma la canna spunta entro il primo secondo"
+}
