@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T18:54+01:00",
+ "quando": "2026-12-29T23:39+01:00",
  "pagine": {
   "prati": {
    "esce": true,
@@ -301,9 +301,9 @@
   "marconi": {
    "esce": true,
    "perche": {
-    "schede": 11,
+    "schede": 10,
     "lista": 0,
-    "libere": 11,
+    "libere": 10,
     "fuori_zona": 1
    },
    "quizzone": {
@@ -319,9 +319,9 @@
     "fuori_zona": 27
    },
    "vip": {
-    "schede": 2,
+    "schede": 7,
     "lista": 0,
-    "libere": 2,
+    "libere": 7,
     "fuori_zona": 7
    },
    "scritto-qui": {
@@ -386,8 +386,8 @@
    },
    "vip": {
     "schede": 12,
-    "lista": 2,
-    "libere": 14,
+    "lista": 1,
+    "libere": 13,
     "fuori_zona": 11
    },
    "scritto-qui": {
@@ -424,9 +424,9 @@
     "fuori_zona": 21
    },
    "scritto-qui": {
-    "schede": 0,
+    "schede": 5,
     "lista": 0,
-    "libere": 0,
+    "libere": 5,
     "fuori_zona": 0
    }
   },
@@ -439,9 +439,9 @@
     "fuori_zona": 0
    },
    "quizzone": {
-    "schede": 11,
+    "schede": 10,
     "lista": 0,
-    "libere": 11,
+    "libere": 10,
     "fuori_zona": 0
    },
    "chi-era": {
