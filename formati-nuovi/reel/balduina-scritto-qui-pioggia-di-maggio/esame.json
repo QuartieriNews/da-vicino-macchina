@@ -1,0 +1,40 @@
+{
+ "nome": "ba-pioggia",
+ "rubrica": "scritto-qui",
+ "durata": 60.1,
+ "quando": "2026-12-29T05:07",
+ "movimento": 6.26,
+ "cambi": 40,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.1,
+ "inizio_movimento": 11.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.33,
+ "prima_frase": "A Monte Mario, una figlia vuole far sparire suo padre.",
+ "ultima_frase": "E tu, da bambino, in che osteria andavi la domenica?",
+ "parole_al_minuto": 146,
+ "pausa_media_s": 0.65,
+ "segui": [
+  33.3,
+  0.55
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  33.2,
+  0.55
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "la tovaglia che fa sparire l'oste e' il gancio e torna alla fine senza risposta; sagoma dietro la porta durante l'invito, poi il carrettiere; pioggia e tram chiudono bene; a meta' il titolo del libro sta fermo qualche secondo"
+}
