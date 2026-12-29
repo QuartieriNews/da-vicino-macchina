@@ -1,33 +1,36 @@
 {
- "nome": "pc-bravetta",
+ "nome": "pm-bravetta",
  "rubrica": "chi-era",
- "durata": 42.8,
- "quando": "2026-12-28T20:15",
- "movimento": 6.77,
- "cambi": 41,
+ "durata": 48.5,
+ "quando": "2026-12-29T03:26",
+ "movimento": 6.23,
+ "cambi": 37,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
  "lufs": -14.7,
- "picco": -2.2,
- "inizio_movimento": 6.3,
+ "picco": -2.1,
+ "inizio_movimento": 6.0,
  "voce_da": 0.12,
- "prima_frase_fino_a": 4.51,
+ "prima_frase_fino_a": 4.87,
  "prima_frase": "Sotto la collina di Bravetta, i romani hanno nascosto una macchina per l'acqua.",
  "ultima_frase": "E i tuoi nonni, l'acqua, dove andavano a prenderla?",
+ "parole_al_minuto": 144,
+ "pausa_media_s": 0.58,
  "segui": [
-  19.5,
+  21.9,
   0.45
  ],
- "parole_capite": 0.97,
+ "segui_a_voce": null,
+ "parole_capite": 0.95,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 4,
   "chiarezza": 5,
   "disegno": 5,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 4,
   "finale": 5
  },
- "nota": "La terra si strappa subito e sotto scorre l'acqua: si capisce anche senza audio. Collina in sezione con il tufo vero, ritratto d'epoca dello scienziato, la telecamera segue la goccia. Fatti dal libro del 1886 riaperto oggi; che i pozzi servissero ad animali e orti e' la spiegazione dello scienziato (scritto in didascalia), il nome dai Bravi e' detto con forse. Rifatto una volta: suoni dell'acqua mancanti, mano sul viso, agganci sbagliati."
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
 }
