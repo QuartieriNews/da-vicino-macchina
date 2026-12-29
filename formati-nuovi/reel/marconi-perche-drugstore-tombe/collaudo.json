@@ -1,0 +1,40 @@
+{
+ "nome": "ma-drugstore",
+ "rubrica": "perche",
+ "durata": 59.5,
+ "quando": "2026-12-29T17:24",
+ "movimento": 8.24,
+ "cambi": 53,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -1.6,
+ "inizio_movimento": 6.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.86,
+ "prima_frase": "Al Portuense facevi la spesa di notte accanto a una tomba romana!",
+ "ultima_frase": "E tu, te lo ricordi aperto di notte?",
+ "parole_al_minuto": 132,
+ "pausa_media_s": 0.76,
+ "segui": [
+  12.3,
+  0.21
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  26.1,
+  0.44
+ ],
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Un solo spaccato (strada, insegna, seminterrato) in cui cambiano le epoche e le tombe restano ferme; il romano che sbircia nei primi 2 secondi; gag degli occhi al buio. Tolte due righe della lettura (il mosaico) perche' «re» suonava «ri»"
+}

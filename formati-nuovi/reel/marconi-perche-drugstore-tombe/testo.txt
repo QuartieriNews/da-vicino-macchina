@@ -1,0 +1,29 @@
+Al Portuense facevi la spesa di notte accanto a una tomba romana!
+Vicino a Marconi, negli anni 80, apre il Drugstore.
+Un supermercato all'americana, aperto 24 ore su 24: si dice il primo d'Italia.
+Di qua i surgelati. Di là i sepolcri, dietro un vetro.
+E come ci sono finiti, gli antichi romani, tra gli scaffali?
+Ma prima di scoprirlo, segui la nostra pagina!
+Erano lì da quasi 2000 anni!
+Negli anni 60 scavano per fare un palazzo. E la ruspa trova cinque tombe!
+Il palazzo si fa lo stesso. Loro restano giù, nel seminterrato.
+Negli anni 90 il negozio fallisce. E laggiù si spegne la luce.
+Oggi è un museo. Ma il nome è rimasto quello: Drugstore Museum!
+E tu, te lo ricordi aperto di notte?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «La spesa di notte accanto a una tomba?» (il romano sbircia dall'arco mentre passa il carrello)
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- Turismo Roma, «Drugstore Museum e Circuito Necropoli Portuense» https://www.turismoroma.it/it/luoghi/drugstore-museum-e-circuito-necropoli-portuense (palazzo del 1967, sepolcri inglobati nel seminterrato, «il primo drugstore d'Italia» negli anni Ottanta, fallito negli anni Novanta, necropoli inaccessibile fino al 2005)
+- Archivio Storico Portuense, «Drugstore» https://www.arvaliastoria.it/public/post/drugstore-449.asp (cinque ambienti funerari negli scantinati, scansie affollate intorno, vetrate di protezione volute dalla Soprintendenza, I-IV secolo)
+- Arvalia, «Un luogo insolito: il Drugstore Museum» https://www.arvalia.it/un-luogo-insolito-il-drugstore-museum/ (14 aprile 1966, le benne trovano la necropoli; supermercato h24; bancone dei surgelati; il mito di Licurgo e Ambrosia)
+- idealista/news, 17/11/2022 https://www.idealista.it/news/speciali/reportage/2022/11/17/170165-alla-scoperta-del-drugstore-un-museo-gratuito-allinterno-di-una-necropoli-romana («il primo supermercato aperto 24 ore al giorno», anni 80, fallito negli anni 90; il nome tenuto apposta)
+- Museionline, «Necropoli di via Portuense» https://www.museionline.info/roma-musei-e-monumenti/necropoli-di-via-portuense (cinque tombe, dal I al IV secolo, il mosaico)
+- Ministero della Cultura https://cultura.gov.it/luogo/drugstore-museum-e-circuito-necropoli-portuense (museo aperto al pubblico, tomba A con Licurgo e Ambrosia); Archeostorie https://www.archeostorie.it/drugstore-museum-rivelazione/
+VERSIONI DIVERSE: la scoperta e' del 1966 (Arvalia, Museionline) o del 1967 (Turismo Roma): «anni 60». Il drugstore e' degli anni 80 per tutti tranne Arvalia, che lo mette negli anni 90. «Primo d'Italia» solo come «si dice».
+NON DETTO: orari e prezzo del museo, autosalone, ristorante, senza dimora, tomba della Muratella.
+ZONA: Portuense, pagina Marconi (ricerca.py dove).
+
+VOCE: Vindemiatrix (Gemini), una lettura, cut.py calma. Dalla lettura sono state tolte due righe («Una ha il pavimento a mosaico: un re assale una ninfa.» «E lei, per salvarsi, diventa una vite!»): «re» suonava «ri» in tutti i riascolti (vocali.py controlla solo parole di almeno 4 lettere). Il mosaico resta nel disegno e nella didascalia.
+MONTAGGIO: CODA=1.5 PAUSE="10:1.55"; musica vip-funk-retro-01; crea_viaggio; eventi.mjs con suoni.fx (qui salvato). Non usa VIAGGIO.fai ma un mondo unico con SOTTO.vista: strada a quota 0, pavimento a F=540.
+RIUSO: mondo(epoca,t) con il cerchio di carta che cambia epoca (EP, velo); palazzo a moduli con i piani che cadono uno sull'altro; insegna al neon lettera per lettera (neon); scaffali, freezer, cassa, carrello; banco di tufo con cinque tombe a nicchie; vetrate; ruspa col braccio che scava (ruspa); orologio giorno e notte; coccarda; buio con gli occhi e la lucerna (buio); mosaico in prospettiva; deriva della telecamera ridotta in un colpo solo (dopo CAM).
