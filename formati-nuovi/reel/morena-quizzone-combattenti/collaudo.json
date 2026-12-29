@@ -1,0 +1,40 @@
+{
+ "nome": "mo-comb",
+ "rubrica": "il-quizzone",
+ "durata": 58.3,
+ "quando": "2026-12-29T16:47",
+ "movimento": 4.59,
+ "cambi": 26,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.6,
+ "inizio_movimento": 7.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.17,
+ "prima_frase": "A Centroni, vicino a Morena, c'è una zona chiamata i Combattenti!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 119,
+ "pausa_media_s": 0.9,
+ "segui": [
+  23.5,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  23.1,
+  0.4
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "La zuffa da cartone parte dal primo fotogramma e poi si scopre che i Combattenti zappavano; una scena nuova ogni 4 secondi (elmetti che diventano cappelli di paglia, terre che passano di mano, asino, piscina che si compone). Punti meno forti: la prima frase dura 5 secondi e la risposta del raddoppio e' facile."
+}

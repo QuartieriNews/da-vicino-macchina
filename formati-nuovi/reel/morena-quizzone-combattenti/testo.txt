@@ -1,0 +1,28 @@
+A Centroni, vicino a Morena, c'è una zona chiamata i Combattenti!
+Però quei Combattenti, lì, non combattevano: lavoravano.
+E tutti i giorni avevano in mano una cosa. Quale?
+Una spada, un guantone o una zappa?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+Una zappa! Erano soldati, tornati dalla Prima guerra mondiale.
+Lo Stato toglie gran parte delle terre ai grandi proprietari, e le dà a loro.
+E così, ai Centroni, nascono le prime vigne.
+I vignaioli arrivano da Grottaferrata, con gli asini e i carretti.
+E lì vicino è spuntata pure una piscina, con i mosaici tutti colorati!
+Raddoppi?
+Quanti anni ha quella piscina? Cento, mille o duemila?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Chi si sta azzuffando?» (una zuffa da cartone, con spada, guantoni, zappa ed elmetto che spuntano dalla nuvola, dal primo fotogramma)
+
+FONTI (aperte il 29/12/2026)
+- Carte in Regola, «Morena» (https://www.carteinregola.it/wp-content/uploads/2013/10/morena.pdf): dopo la guerra 1915-1918 le terre dei grandi proprietari (Colonna, Lavaggi e Senni) «furono per buona parte espropriati dallo Stato per essere cedute agli ex combattenti. Così sorsero a Morena i primi vigneti», anche nella zona dei Centroni; i «piccoli vignaioli di Grottaferrata che scendevano ai combattenti» con asini e carretti
+- Wikipedia, «Centroni», letta con le API ufficiali e la firma del progetto: la zona e' nota come «combattenti» o «zona combattenti»; vigne assegnate ai reduci della Grande Guerra, molti di Grottaferrata; lapide in via Anagnina vicino a vicolo Anagnino
+- FATTO IN PIU' (non era nella scheda): University of Sussex, archivio dei mosaici, «Natatio, Villa dei Centroni», via Anagnina, I secolo a.C., oltre 70 frammenti di mosaico in vetro verde, giallo, nero, azzurro, blu e rosso (https://www.sussex.ac.uk/byzantine/mosaic/view/structure/id/505)
+- Eta' della villa: C. Cicone, Sapienza 2024, tra fine Repubblica e inizio Impero (https://iris.uniroma1.it/handle/11573/1750765)
+RISPOSTE: C, una zappa (erano vignaioli: la zappa e' l'attrezzo che li rappresenta). Raddoppio: circa duemila anni.
+NON DETTO: la cerimonia con il re (solo su Wikipedia); che li' non si sia mai combattuto (nel giugno 1944 a Morena ci furono scontri); dove stessero i mosaici nella piscina (la scheda dice «sconosciuto»)
+ZONA: Centroni (ricerca.py dove), pagina Morena
+VOCE: Umbriel (Gemini), una lettura (la seconda: nella prima «vetro» suonava «vitro»). In «pagina» la chiusura della «p» e' stata resa muta per 0,1 s: ora la capiscono bene tutti i modelli.
+Montaggio: cut.py calma ; PAUSE="5:4.0" ; CODA=1.8 ; musica vip-mandolino-giocoso-01 ; crea_quizzone ; effetti_quiz_auto.py con le righe in piu' che sono in mix.json (i tempi della scena devono chiamarsi t + maiuscola, tTA e tTB, se no lo strumento non li legge)
+RIUSO nella scena: zuffa da cartone, spada, guantone, zappa, vite che cresce, grappolo, lotti di terra che passano di mano, elmetto che diventa cappello, asino, carretto con le botti, piscina con mosaico che si compone, merlo
