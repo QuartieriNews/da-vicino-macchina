@@ -1,0 +1,40 @@
+{
+ "nome": "pn-castel",
+ "rubrica": "il-quizzone",
+ "durata": 62.6,
+ "quando": "2026-12-29T09:10",
+ "movimento": 4.28,
+ "cambi": 20,
+ "fermo": 1,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.6,
+ "picco": -2.8,
+ "inizio_movimento": 6.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.01,
+ "prima_frase": "A Castelverde il nome nuovo l'ha annunciato il Papa, a messa!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 124,
+ "pausa_media_s": 0.83,
+ "segui": [
+  24.8,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  24.5,
+  0.39
+ ],
+ "parole_capite": 0.89,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il telo che vola via dal cartello e il Papa che annuncia fanno il gancio; la risposta sbagliata, l'Ovile, torna come sorpresa vera"
+}
