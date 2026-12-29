@@ -1317,5 +1317,48 @@
   "punteggio": 8.0,
   "id": "balduina--quizzone--in-un-catasto-del-1660-l-insugherata-ha-un-nome-da",
   "account": "balduina"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché dietro la Trionfale ci sono i lupi?",
+  "domanda": "Perché all'Insugherata, dietro via Trionfale, ci sono i lupi?",
+  "gancio": "A Roma ci sono i lupi. Anche in un bosco dietro via Trionfale: l'Insugherata.",
+  "risposta": "Forse per i cinghiali. Secondo un'intervista del 2022, i lupi si starebbero spostando dietro di loro: dove va la preda, va anche il cacciatore. E all'Insugherata i cinghiali ci sono.",
+  "dettaglio": "A dicembre 2026 lo zoologo Paolo Ciucci, della Sapienza, ha detto che ci sono cuccioli di lupo dentro il Raccordo, a due chilometri in linea d'aria dal Foro Italico. Non sappiamo se sono all'Insugherata.",
+  "sotto": "La mappa vista di lato: i palazzi lungo via Trionfale, poi un bosco di sughere con istrici, civette e salamandrine, e una striscia verde verso Veio. In fondo, due occhi nel buio (di un lupo).",
+  "storia": "Tra via Trionfale e via Cassia c'è la riserva dell'Insugherata: 740 ettari. Ci vivono istrici, tassi, civette, cinghiali e la salamandrina dagli occhiali. E anche i lupi. Lo racconta nel 2022 un'intervista a Paolo Ciucci, zoologo della Sapienza: i lupi sono già dentro alcuni boschi della città, come l'Insugherata. Perché? Forse per i cinghiali: i lupi si starebbero spostando dietro di loro, e li cacciano in branco. A dicembre 2026 Ciucci dà un'altra notizia: ci sono cuccioli dentro il Raccordo, a due chilometri in linea d'aria dal Foro Italico. Non sappiamo se sono gli stessi lupi. Però niente paura: già nell'intervista del 2022 si leggeva che non dobbiamo aspettarci di trovarli in centro.",
+  "legame": "Insugherata, vicino alla Balduina: la riserva comincia dietro la via Trionfale, e ci si entra da via Paolo Emilio Castagnola.",
+  "luogo": "Riserva naturale dell'Insugherata, ingresso da via Paolo Emilio Castagnola",
+  "S": 9,
+  "L": 8,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "AGI, Lupi, contenimento dei cinghiali e rifiuti a Roma (3 luglio 2022)",
+    "url": "https://www.agi.it/cronaca/news/2022-07-03/lupi-contenimento-cinghiali-rifiuti-roma-17316783/",
+    "conferma": "fatto e legame: Ciucci, lupi già nel Parco dell'Insugherata; cinghiali cacciati in branco; in centro mai"
+   },
+   {
+    "titolo": "Notizie.it, Lupi in città (21 dicembre 2026)",
+    "url": "https://www.notizie.it/lupi-citta-tane-chilometri-foro-italico-dove-stati-avvistati/",
+    "conferma": "data e fatto: cuccioli dentro il Raccordo, a due chilometri dal Foro Italico"
+   },
+   {
+    "titolo": "Turismo Roma, Riserva Naturale dell'Insugherata",
+    "url": "https://www.turismoroma.it/it/luoghi/riserva-naturale-dellinsugherata",
+    "conferma": "legame: tra Cassia e Trionfale, 740 ettari, istrice, salamandrina, ingresso"
+   },
+   {
+    "titolo": "Wikipedia, Riserva naturale dell'Insugherata",
+    "url": "https://it.wikipedia.org/wiki/Riserva_naturale_dell%27Insugherata",
+    "conferma": "fatto: corridoio naturalistico verso Veio, animali, accessi da via Trionfale"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La presenza dei lupi all'Insugherata è una dichiarazione del 2022: non dire che è stata ricontata oggi. I cuccioli del 2026 sono «dentro il Raccordo, a due chilometri dal Foro Italico»: la fonte non nomina l'Insugherata. Il corridoio verde verso Veio è vero (Wikipedia), ma nessuna fonte lo collega ai lupi: si può disegnare, non dire che sono arrivati da lì. Niente allarme. Il legame con i cinghiali è al condizionale (AGI 2022) e riguarda Roma in generale: tenere sempre il «forse».",
+  "verifica": "confermato dopo la correzione: i lupi all'Insugherata sono nell'intervista AGI a Paolo Ciucci del 3 luglio 2022; la stessa intervista dice, al condizionale e per Roma in generale, che i lupi si spostano dietro ai cinghiali e li cacciano in branco, quindi il motivo si dà con il «forse». Che all'Insugherata ci siano i cinghiali è in Wikipedia. I cuccioli dentro il Raccordo, a due chilometri in linea d'aria dal Foro Italico, sono in Notizie.it del 21 dicembre 2026, che non nomina l'Insugherata. Tolti «nessuno li ha portati», «rara» e «Monte Mario», che non sono nelle fonti aperte.",
+  "punteggio": 8.15,
+  "id": "balduina--perche--perche-dietro-la-trionfale-ci-sono-i-lupi",
+  "account": "balduina"
  }
 ]
