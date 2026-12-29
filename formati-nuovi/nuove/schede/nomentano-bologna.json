@@ -986,5 +986,49 @@
   "punteggio": 8.75,
   "id": "nomentano-bologna--perche--perche-a-san-lorenzo-c-e-una-strada-che-di-notte-c",
   "account": "nomentano-bologna"
+ },
+ {
+  "domanda": "Che cosa c'è scritto sulla tomba di Alberto Sordi, al Verano?",
+  "a": "«Sor Marchese, è l'ora»",
+  "b": "«Maccarone, m'hai provocato»",
+  "c": "«Un americano a Roma»",
+  "giusta": "a",
+  "gancio": "Alberto Sordi fa sorridere anche al Verano: sulla sua tomba c'è la battuta di un suo film.",
+  "spiegazione": "Sulla lapide della cappella di famiglia c'è «Sor Marchese, è l'ora». È una battuta del Marchese del Grillo, il film di Mario Monicelli del 1981.",
+  "raddoppio": "Quale altro grande attore, al Verano, ha una lastra a forma di libro?",
+  "raddoppio_risposta": "Vittorio Gassman.",
+  "epoca": "2003",
+  "tema": "cinema e memoria del quartiere",
+  "storia": "Alberto Sordi muore a Roma il 24 febbraio 2003. Ai funerali, a San Giovanni, ci sono circa 250 mila persone. Lo portano al Verano, nella cappella di famiglia. Sulla lapide, fatta come una pergamena, c'è una battuta: «Sor Marchese, è l'ora». Viene dal Marchese del Grillo, il film di Monicelli del 1981 in cui Sordi è un nobile romano che passa le giornate a fare scherzi. La sua è una delle cappelle più visitate. Al Verano c'è anche Vittorio Gassman: per lui una piccola lastra a forma di libro.",
+  "legame": "Cimitero del Verano, accanto a San Lorenzo: quartiere Verano, nella zona della pagina, controllato sulla mappa.",
+  "luogo": "Cimitero del Verano, piazzale del Verano",
+  "S": 8,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Fanpage, L'epitaffio sulla tomba di Alberto Sordi (13/8/2020)",
+    "url": "https://www.fanpage.it/roma/lepitaffio-sulla-tomba-di-alberto-sordi-a-roma-sor-marchese-e-lora/",
+    "conferma": "legame e fatto: epitaffio, film, data di morte, funerali"
+   },
+   {
+    "titolo": "Blitz Quotidiano, Quelle tombe vip al Verano (16/11/2013)",
+    "url": "https://archivio.blitzquotidiano.it/rassegna-stampa/da-gassman-a-rino-gaetano-quelle-tombe-vip-nelloblio-verano-1720356",
+    "conferma": "fatto: la cappella di Sordi tra le più visitate, la lastra a libro di Gassman"
+   },
+   {
+    "titolo": "Wikipedia, Alberto Sordi e Vittorio Gassman",
+    "url": "https://it.wikipedia.org/wiki/Alberto_Sordi",
+    "conferma": "fatto: lapide a pergamena, epitaffio di Sordi; nella voce di Gassman l'epitaffio voluto da lui"
+   }
+  ],
+  "immagini": "Foto libere di Sordi su Commons: da cercare con le API.",
+  "dubbi": "Chi abbia scelto la frase non lo dice nessuna fonte: non dire «l'ha scelta lui». Non usare la frase sulla lastra di Gassman: è solo su Wikipedia. Tono affettuoso, è una tomba. Non dire l'età: Fanpage scrive 83, ma era nato il 15 giugno 1920. Fanpage trascrive l'epitaffio senza virgola, Wikipedia con la virgola.",
+  "titolo": "Che cosa c'è scritto sulla tomba di Alberto Sordi, al Verano?",
+  "rubrica": "quizzone",
+  "verifica": "confermato dopo la correzione: epitaffio di Sordi, film di Monicelli del 1981, morte il 24 febbraio 2003, funerali a San Giovanni con circa 250 mila persone (stima del Comune) e cappella di famiglia riscontrati su Fanpage e Wikipedia; Fanpage trascrive la frase senza virgola, Wikipedia con la virgola. Le due risposte sbagliate sono false. Raddoppio cambiato: la frase sulla lastra di Vittorio Gassman la riportano solo Wikipedia e Wikiquote, quindi non si usa. Ora la domanda è sulla lastra a forma di libro, che è sia su Blitz Quotidiano sia su Wikipedia.",
+  "punteggio": 8.25,
+  "id": "nomentano-bologna--quizzone--che-cosa-c-e-scritto-sulla-tomba-di-alberto-sordi-",
+  "account": "nomentano-bologna"
  }
 ]
