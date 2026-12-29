@@ -1,0 +1,40 @@
+{
+ "nome": "au-gregorio",
+ "rubrica": "chi-era",
+ "durata": 60.1,
+ "quando": "2026-12-29T04:21",
+ "movimento": 10.21,
+ "cambi": 68,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.1,
+ "inizio_movimento": 10.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.44,
+ "prima_frase": "Nel quartiere Aurelio c'è la via di un papa rapito a Natale.",
+ "ultima_frase": "E tu, da chi dovresti andare a Canossa?",
+ "parole_al_minuto": 142,
+ "pausa_media_s": 0.68,
+ "segui": [
+  33.6,
+  0.56
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  33.3,
+  0.55
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "il papa che grida sul cavallo al galoppo ferma subito; la domanda chi lo tira fuori tiene l'attesa; figure d'archivio vere per il papa e per il re a Canossa"
+}
