@@ -1,0 +1,31 @@
+Perché a Pietralata il primo piano è diventato il pianterreno?
+Succede in certe case di via di Pietralata: stanno più in basso della strada. E pure qualche negozio!
+Per capirlo, torniamo alla vecchia borgata: casette da 7 lire, senza bagno e senza acqua corrente.
+L'acqua, però, arrivava da sola: dall'Aniene!
+La strada stava più in basso del fiume. L'Aniene si gonfiava, e la borgata finiva a mollo.
+C'era pure una canzoncina: «Pietralata s'è allagata!»
+E allora, chi si è mosso: le case o la strada?
+La risposta arriva: ma prima, segui la nostra pagina!
+La strada! Nel dicembre del 1979 la rialzano, per fermare gli allagamenti.
+Le case restano dov'erano, e il marciapiede arriva al primo piano.
+E il vecchio pianterreno? È rimasto giù.
+Se passi tra via Sacco e largo di Pietralata, guarda in basso: se ne vedono ancora.
+E tu, te la ricordi Pietralata allagata?
+
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: un primo piano diventato pianterreno (e una casa che scende di un piano sotto gli occhi di un cane)
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- Vedi Roma in bici, scheda IV Municipio, P. Tucci, 16/3/2014 https://www.vediromainbici.it/Storico/2014%20Schede/2014-03-16%20IV%20Municipio.pdf («con la giunta Petroselli viene rialzato il manto stradale di via di Pietralata (dicembre 1979)»; «alcuni esercizi commerciali sono al di sotto di via di Pietralata»; «Nel tratto tra via Sacco e largo di Pietralata si notano numerose case al di sotto del livello della strada»; casette «da sette lire», senza bagni e acqua corrente; allagamenti del 1946, 27/8/1953, 1965)
+- Rerum Romanarum, 5/2015 https://www.rerumromanarum.com/2015/05/quartiere-pietralata.html («Nel 1979 fu alzato il piano stradale al di sopra del livello dell'Aniene per porre fine al problema delle piene»)
+- Borgate di Roma, 29/5/2011 https://borgatediroma.wordpress.com/2011/05/29/pietralata/ (piano stradale costruito «al di sotto del livello del vicino fiume Aniene»; «i primi piani delle case sono divenuti pian terreni»; casette da sette lire prive di bagni, cucine e acqua corrente)
+- Wikipedia, Pietralata (API ufficiale): dicembre 1979, primi piani divenuti pianterreni, la «brevissima canzoncina popolare»
+- Slowcult, intervista a Claudio Orlandi dei Pane, 16/11/2021 https://www.slowcult.com/letteratura/claudio-orlandi-il-mare-a-pietralata («un testo della tradizione popolare di Pietralata», singolo «Pietralata s'è allagata»)
+- pietralata.roma.it/storia (casette senza bagni, cucine e acqua corrente; allagamenti frequenti); L. Villani, Le borgate del fascismo, p. 80 (allagamenti gia' nel 1935)
+ATTENZIONE: Vedi Roma in bici, Borgate di Roma e Wikipedia hanno frasi quasi uguali, forse da un testo comune. Rerum Romanarum e' scritto con parole sue.
+NON DETTO: le date e i numeri delle alluvioni (1937, 1953, 1965: una fonte sola fra quelle aperte oggi), il nome del sindaco, di quanto e' salita la strada
+ZONA: Pietralata (ricerca.py dove)
+DISEGNO: la casa che «scende» nei primi secondi e' il falso indizio, la risposta la corregge; il forno, le persone, l'argine, il geometra, la nonna alla finestra e la foto ricordo sono messe in scena. Nessun marchio.
+VOCE: prima lettura Umbriel scartata («pianterrino», «casitte», «vidono»: vocali.py l'aveva passata, l'ha vista medium sul brano intero); seconda Vindemiatrix (Gemini), quella usata
+Montaggio: cut.py calma con CALMA=15.2 (velocita' 0,94: con 14.2 il reel passava i 68 s) ; CODA=1.6 ; musica vip-basso-giocoso-01 ripresa da capo a 56,8 s e quattro spruzzi del magazzino (in mix.json) ; crea_viaggio ; effetti.fx + eventi.mjs
+Pezzi riusabili nella scena: casa di due piani con targhe e gente alla finestra (casa, fin, targa), terra in sezione (terra), strada in sezione (strada), acqua e fango (acqua), casetta bassa (cas7), forno con serranda (forno), camion ribaltabile, rullo, vasca, rubinetto, divieto, nasone, gallina, cane, papera (AN), barchetta di carta, nota musicale

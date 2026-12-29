@@ -1,0 +1,40 @@
+{
+ "nome": "pt-rialzo",
+ "rubrica": "perche",
+ "durata": 66.8,
+ "quando": "2026-12-29T13:27",
+ "movimento": 6.26,
+ "cambi": 36,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -1.8,
+ "inizio_movimento": 6.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.27,
+ "prima_frase": "Perché a Pietralata il primo piano è diventato il pianterreno?",
+ "ultima_frase": "E tu, te la ricordi Pietralata allagata?",
+ "parole_al_minuto": 136,
+ "pausa_media_s": 0.67,
+ "segui": [
+  38.1,
+  0.57
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  37.8,
+  0.57
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "La casa che scende di un piano ferma subito e si capisce senza audio; la risposta ribalta l'indizio. Fatti 4: tre fonti su quattro si somigliano, le date delle alluvioni sono rimaste fuori."
+}
