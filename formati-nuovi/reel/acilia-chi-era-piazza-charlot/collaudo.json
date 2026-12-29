@@ -1,33 +1,36 @@
 {
- "nome": "chi-charlot",
+ "nome": "ac-charlot",
  "rubrica": "chi-era",
- "durata": 47.9,
- "quando": "2026-12-28T21:21",
- "movimento": 7.79,
- "cambi": 47,
+ "durata": 51.5,
+ "quando": "2026-12-29T02:35",
+ "movimento": 7.81,
+ "cambi": 49,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
- "lufs": -14.6,
- "picco": -2.6,
+ "lufs": -14.7,
+ "picco": -2.4,
  "inizio_movimento": 9.2,
  "voce_da": 0.12,
- "prima_frase_fino_a": 4.75,
+ "prima_frase_fino_a": 4.77,
  "prima_frase": "Ad Acilia c'è una piazza dedicata a un uomo che non è mai esistito.",
  "ultima_frase": "E la tua via, a chi è dedicata?",
+ "parole_al_minuto": 142,
+ "pausa_media_s": 0.58,
  "segui": [
-  20.8,
+  22.1,
   0.43
  ],
- "parole_capite": 0.97,
+ "segui_a_voce": null,
+ "parole_capite": 0.95,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 4,
   "chiarezza": 4,
   "disegno": 4,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 4,
   "finale": 4
  },
- "nota": "Si scopre il monumento e sotto non c'e' nessuno; rifatto l'inizio (piu' vivo: movimento da 5,8 a 7,8). Personaggio mai disegnato. Gara di sosia detta come leggenda"
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
 }
