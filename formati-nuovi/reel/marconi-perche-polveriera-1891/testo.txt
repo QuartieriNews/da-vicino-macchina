@@ -1,0 +1,27 @@
+Una mattina, per colpa del Portuense, Roma resta senza vetri!
+È il 1891. Vicino a Marconi c'è un deposito dell'esercito.
+La sentinella sente uno scricchiolio. Viene da dentro.
+Arriva il capitano, Pio Spaccamela. Ma la chiave non si trova!
+E che cosa c'è, dietro quella porta?
+Ma prima di scoprirlo, segui la nostra pagina!
+Più di 200 tonnellate di polvere da sparo!
+Lui non scappa. Manda i soldati nei campi, a fermare i contadini.
+E si allontana per ultimo. Alle 7 e 11, lo scoppio!
+Lo sentono fino ai Castelli. E il sismografo segna un terremoto!
+I morti sono 4. Senza di lui, potevano essere molti di più.
+Il capitano è ferito, ma si salva. E riceve la medaglia d'oro!
+E a te, quale storia del Portuense raccontavano i nonni?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Roma resta senza vetri? Per colpa del Portuense?» (i vetri si spaccano dal primo fotogramma)
+
+FONTI (aperte il 29/12/2026)
+- Emma Perodi, «Roma italiana, 1870-1895», capitolo «Il 1891», Wikisource (API): 23 aprile, scricchiolio alle 6 e mezza, scoppio alle 7 e 11, chiave cercata e non trovata, bersaglieri mandati nella campagna, il capitano si allontana per ultimo, «udito fino nei castelli», vetri in frantumi in tutte le case, Spaccamela ferito alla testa
+- Wikipedia (API): Portuense (sismografo del Collegio Romano: come un terremoto; 285.000 kg contro 233.000 consentiti; 4 morti accertati, oltre 200 feriti; causa mai accertata, forse un razzo per il tremolio di un treno), Pio Spaccamela (salvo, medaglia d'oro, poi generale), Arma del genio (motivazione della medaglia: chiavi mancanti, ultimo a ritirarsi, ferito al capo)
+- Gazzetta Ufficiale, 22 maggio 1891 https://www.gazzettaufficiale.it/eli/gu/1891/05/22/119/sg/pdf (relazione della commissione, letta in parte: polveriera costruita per 233.000 kg, razzi e fuochi nel sotterraneo, vetri infranti a Roma, ipotesi del razzo)
+VERSIONI DIVERSE: 265.000 kg (Perodi) o 285.000 (commissione): «più di 200 tonnellate». La motivazione della medaglia su Wikipedia porta «13 aprile»: vale il 23.
+NON DETTO: il punto esatto (piazza Puricelli, solo Wikipedia), i nomi dei morti, l'ipotesi degli anarchici, la visita del re.
+ZONA: Portuense, pagina Marconi (ricerca.py dove).
+
+VOCE: Umbriel (Gemini), seconda lettura (nella prima «Spaccamela» suonava «Spaccamila»), cut.py calma. Tolta la riga «La causa? Forse un razzo, acceso dal tremore di un treno.»: «acceso» e «tremore» suonavano con la i. La causa sta nella didascalia.
+MONTAGGIO: CODA=1.6; musica vip-archi-cinematografico-05; crea_viaggio; eventi.mjs con suoni.fx (qui salvato). Nei suoni «vetro» = esperimento-vetro-01.mp3 e «campana» = chi-era-campane-di-chiesa-01.mp3 del magazzino (in mix.json ci sono gia' i nomi veri).
+RIUSO: un mondo solo lungo la terra (Roma, vigne, polveriera, campi, Castelli) con una telecamera per scena (SC); vetro() e schegge() per i vetri che si spaccano; scoppio() a stelle di carta; sismografo con la traccia (onda); quattro candele sul muretto; medaglia; porta con serratura; bersagliere (piume), chepi' (kepi), fasciatura (benda).

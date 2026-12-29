@@ -1,0 +1,40 @@
+{
+ "nome": "polveriera",
+ "rubrica": "perche",
+ "durata": 61.3,
+ "quando": "2026-12-29T18:07",
+ "movimento": 8.23,
+ "cambi": 52,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 14.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.5,
+ "prima_frase": "Una mattina, per colpa del Portuense, Roma resta senza vetri!",
+ "ultima_frase": "E a te, quale storia del Portuense raccontavano i nonni?",
+ "parole_al_minuto": 131,
+ "pausa_media_s": 0.66,
+ "segui": [
+  24.5,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  24.2,
+  0.39
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "I vetri che cadono fermano dal primo fotogramma; la porta chiusa tiene fino all'invito; tono sobrio sui morti"
+}
