@@ -15,8 +15,9 @@ if sys.argv[1]=="fx":   # dopo nuovo.py: i tempi del file .fx passano dalla line
         out.append(" ".join(q))
     open(f"{L}/nuovi/{n}.fx","w").write("\n".join(out)+"\n"); print("effetti spostati:",len(out)); sys.exit()
 c,n=sys.argv[1:3]; R,M,_=vecchi(c); os.makedirs(V,exist_ok=True); os.makedirs(L+"/nuovi",exist_ok=True)
-b=subprocess.run(["git","-C",G,"show",f"origin/main:voci/formati-nuovi-{c}.mp3"],capture_output=True,check=True).stdout
-subprocess.run(["ffmpeg","-v","error","-y","-i","-","-ac","1","-ar","48000",f"{V}/{n}.wav"],input=b,check=True)
-json.dump([dict(r=i,w=w[0],s=round(r["da"]+w[1],3),e=round(r["da"]+w[2],3)) for i,r in enumerate(R) for w in r["parole"]],open(f"{V}/{n}.json","w"),ensure_ascii=False); open(f"{V}/{n}.txt","w").write("\n".join(r["testo"] for r in R)+"\n")
-subprocess.run([sys.executable,L+"/tools/cut.py",n,"calma"],check=True)
+if not os.environ.get("VOCE_NUOVA"):   # VOCE_NUOVA=1: voci/<n>.wav e .json sono gia' una lettura nuova dello stesso testo (tts, align, stacca): 29/12, «vidova», «scindi»
+    b=subprocess.run(["git","-C",G,"show",f"origin/main:voci/formati-nuovi-{c}.mp3"],capture_output=True,check=True).stdout
+    subprocess.run(["ffmpeg","-v","error","-y","-i","-","-ac","1","-ar","48000",f"{V}/{n}.wav"],input=b,check=True)
+    json.dump([dict(r=i,w=w[0],s=round(r["da"]+w[1],3),e=round(r["da"]+w[2],3)) for i,r in enumerate(R) for w in r["parole"]],open(f"{V}/{n}.json","w"),ensure_ascii=False); open(f"{V}/{n}.txt","w").write("\n".join(r["testo"] for r in R)+"\n")
+subprocess.run([sys.executable,L+"/tools/cut.py",n,*os.environ.get("TAGLIO","calma").split()],check=True)
 d=json.load(open(f"{F}/reel/{c}/mix.json"))["dur"]; s=open(f"{F}/reel/{c}/scena.js").read(); k=re.sub(r"\bDUR\s*=\s*"+re.escape(str(d))+r"\b","DUR=window.DURATA",s); open(f"{L}/nuovi/{n}.js","w").write(k); print("durata legata alla voce" if k!=s else "ATTENZIONE: la durata va corretta a mano nella scena")
