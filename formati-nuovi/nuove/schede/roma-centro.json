@@ -957,5 +957,96 @@
   "punteggio": 8.7,
   "id": "roma-centro--scritto-qui--scontro-di-civilta-per-un-ascensore-a-piazza-vitto",
   "account": "roma-centro"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché sotto l'Altare della Patria c'è scritto «Fettuccine»?",
+  "domanda": "Perché sotto l'Altare della Patria, a piazza Venezia, qualcuno ha scritto su un muro «Fettuccine»?",
+  "gancio": "Sotto l'Altare della Patria, a piazza Venezia, c'è un muro con una parola scritta a mano: «Fettuccine».",
+  "risposta": "Perché durante la guerra lì sotto c'era un rifugio antiaereo. La gente aspettava la fine degli allarmi, e probabilmente aveva fame: sui muri ci sono anche «Fame da lupo» e «Doppia fame».",
+  "dettaglio": "Lì sotto stavano anche i «Gatti Neri», una squadra veloce dei vigili del fuoco: partivano in trenta secondi. E su un muro c'è scritto: «I gatti neri sono velocissimi».",
+  "sotto": "Sopra il monumento bianco e i turisti; poi si scende: una cava di tufo dei Romani, con i segni degli attrezzi, e dentro la cava il rifugio con le panche, i bagni, l'infermeria e le scritte sui muri.",
+  "storia": "Quando cominciano a costruire l'Altare della Patria, sotto la collina trovano gallerie e vecchie cave di tufo dei Romani. L'architetto deve cambiare il progetto e fare grandi fondamenta. C'è perfino un punto dove, a quanto pare, due squadre di operai antichi, scavando dalle due parti, non si sono incontrate. Con la Seconda guerra mondiale una parte di quei sotterranei diventa un rifugio per la gente della zona: panche, acqua, bagni, pronto soccorso, uscite di emergenza. Durante gli allarmi si aspetta, e si scrive sui muri: «Fame da lupo», «Doppia fame», «Fettuccine». Una scritta ha il giorno e l'ora: 19 luglio 1943, 11 e 10, la mattina delle bombe su San Lorenzo. Un'altra dice: «I gatti neri sono velocissimi». Erano i Gatti Neri, la squadra veloce dei vigili del fuoco, che stava lì sotto dall'aprile del 1941.",
+  "legame": "Il Vittoriano (Altare della Patria), piazza Venezia: rione Campitelli, nel centro di Roma.",
+  "luogo": "Sotterranei del Vittoriano, piazza Venezia",
+  "S": 10,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "VIVE (Ministero della Cultura), The underground areas",
+    "url": "https://vive.cultura.gov.it/_cms/en/vittoriano/what-see/underground-areas",
+    "conferma": "legame e fatto: cava di tufo dall'epoca di Traiano, fondamenta, rifugio con panche, acqua, bagni, pronto soccorso, scritte"
+   },
+   {
+    "titolo": "VIVE, The fascist period and the Second World War (1922-1945)",
+    "url": "https://vive.cultura.gov.it/en/vittoriano/history/fascist-period-and-second-world-war-1922-1945",
+    "conferma": "fatto: le scritte dei cittadini, con «Doppia fame» e «Fettuccine»"
+   },
+   {
+    "titolo": "Lorenzo Grassi, Guida ai rifugi antiaerei di Roma (2012), pp. 10-11",
+    "url": "https://www.lorenzograssi.it/storia/20120619guidabunker.pdf",
+    "conferma": "fatto e date: «Fame da lupo», scritta del 19 luglio 1943 ore 11,10, i Gatti Neri"
+   },
+   {
+    "titolo": "Wanted in Rome, Underground discovery at the Vittoriano (2005)",
+    "url": "https://www.wantedinrome.com/news/underground-discovery-at-the-vittoriano.html",
+    "conferma": "fatto: cave romane, segni degli attrezzi, le due squadre che non si incontrano, scritta sui gatti neri"
+   },
+   {
+    "titolo": "Wikipedia, Vittoriano (letta con l'API)",
+    "url": "https://it.wikipedia.org/wiki/Vittoriano",
+    "conferma": "fatto: scavi del 1887, caverne e antiche cave, progetto cambiato, rifugio antiaereo"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Nessuna fonte spiega perché proprio «Fettuccine»: il legame con la fame viene dalle altre scritte, dirlo come cosa probabile. Non si sa chi ha scritto «I gatti neri sono velocissimi»: non dire che è la firma dei pompieri. Sul nome Gatti Neri le fonti non sono d'accordo: per Grassi viene dalla mascotte, un gatto nero dipinto nella caserma di via Genova; per Wanted in Rome dalle divise nere. Le due squadre che non si incontrano sono una deduzione di Wanted in Rome: dire «a quanto pare». VIVE parla di centinaia di persone che correvano lì al suono delle sirene; la capienza precisa non c'è. Non dire che oggi si visita: non è verificato. Delle bombe su San Lorenzo dire solo l'ora, senza immagini di dolore.",
+  "verifica": "confermato dopo la correzione: i Gatti Neri non erano «i più veloci di Roma» e nessuna fonte dice che hanno firmato il muro: la scritta è «I gatti neri sono velocissimi»; il legame tra «Fettuccine» e la fame ora è detto come probabile",
+  "punteggio": 9.4,
+  "id": "roma-centro--perche--perche-sotto-l-altare-della-patria-c-e-scritto-fet",
+  "account": "roma-centro"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché a Sant'Andrea della Valle c'è un angelo solo?",
+  "domanda": "Perché sulla facciata di Sant'Andrea della Valle, a corso Vittorio, c'è un angelo solo?",
+  "gancio": "A corso Vittorio c'è una chiesa enorme con un angelo solo. L'altro, dall'altra parte, non è mai arrivato.",
+  "risposta": "Perché, si racconta, il primo angelo non piacque. Lo criticarono così tanto che lo scultore, Ercole Ferrata, si rifiutò di fare il secondo.",
+  "dettaglio": "In un'incisione del 1756 gli angeli sono due. Forse il secondo era finto: una statua provvisoria, di cartone o di gesso.",
+  "sotto": "La facciata vista di fronte: a sinistra l'angelo con l'ala alzata, a destra il vuoto; poi il primo disegno, con i due riccioli di pietra che diventano due angeli; poi l'incisione del 1756 con due angeli.",
+  "storia": "La facciata di Sant'Andrea della Valle si fa a metà del Seicento. Il primo disegno, di Carlo Maderno, ha ai lati due grandi riccioli di pietra. L'architetto che la finisce, Carlo Rainaldi, cambia idea: al posto dei riccioli vuole due angeli. Il primo lo scolpisce Ercole Ferrata, lo stesso di un angelo di ponte Sant'Angelo. Lo mettono su, a sinistra, e non piace. Da qui i racconti sono due: per uno arrivano così tante critiche che è Ferrata a rifiutare il secondo; per l'altro l'angelo non piace al cardinale che paga, e il secondo non si fa. A destra il posto è rimasto vuoto. Eppure, quasi cent'anni dopo, in un'incisione di Giuseppe Vasi gli angeli sono due: forse, per un po', lì c'era una statua di cartone o di gesso. E dietro c'è una delle cupole più alte di Roma: la seconda, dopo San Pietro.",
+  "legame": "Sant'Andrea della Valle, corso Vittorio Emanuele II: rione Sant'Eustachio, nel centro di Roma.",
+  "luogo": "Piazza Sant'Andrea della Valle, corso Vittorio Emanuele II",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "A Rome Art Lover's Web Page, S. Andrea della Valle (Vasi, tavola 134)",
+    "url": "https://www.romeartlover.it/Vasi134.htm",
+    "conferma": "fatto: due statue di angeli al posto dei riccioli di Maderno, critiche, Ferrata che rifiuta la seconda; l'incisione di Vasi del 1756 con due angeli e l'ipotesi delle statue provvisorie di cartone o gesso"
+   },
+   {
+    "titolo": "ilsussidiario.net, E riappare l'angelone di Sant'Andrea della Valle (14 marzo 2011)",
+    "url": "https://www.ilsussidiario.net/news/roma/2011/3/14/chiese-di-roma-e-riappare-l-angelone-di-sant-andrea-della-valle/158320/",
+    "conferma": "fatto e legame: l'angelo solo, a sinistra; l'altra versione: al cardinale che pagava il primo non piace, e il secondo non si fa"
+   },
+   {
+    "titolo": "Sito dei Teatini di Sant'Andrea della Valle, Facade",
+    "url": "https://santandrea.teatinos.org/en/?p=79",
+    "conferma": "fatto: a sinistra la «Fama» di Ferrata, a destra manca l'angelo; facciata 1661-1667"
+   },
+   {
+    "titolo": "Wikipedia, Basilica di Sant'Andrea della Valle (letta con l'API)",
+    "url": "https://it.wikipedia.org/wiki/Basilica_di_Sant%27Andrea_della_Valle",
+    "conferma": "legame e fatto: angelo con l'ala alzata di Ferrata, anche quello di ponte Sant'Angelo; seconda cupola di Roma"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La storia del rifiuto è un racconto tradizionale, senza un documento: dire «si racconta». La statua di cartone o di gesso è un'ipotesi del sito A Rome Art Lover, per spiegare l'incisione di Vasi: dire «forse». Il cardinale: per ilsussidiario.net è un nipote di Sisto V, per Wikipedia la facciata la paga Francesco Peretti di Montalto, nipote di quel nipote: non dire il nome. La battuta al papa Alessandro VII («se lo faccia da solo»), molto ripetuta, non è in nessuna fonte letta: non usarla. Gli anni della facciata cambiano da fonte a fonte (1655-1663, 1655-1665, 1661-1667): dire «a metà del Seicento». Per il sito dei Teatini (non riaperto nella verifica) la statua è la Fama, non proprio un angelo.",
+  "verifica": "confermato dopo la correzione: il secondo angelo dell'incisione del 1756 per la fonte poteva essere una statua provvisoria, non un'invenzione del disegnatore; tolti il blocco di marmo «mai toccato» e gli angeli che «reggono» il piano di sopra, che non sono in nessuna fonte riletta",
+  "punteggio": 8.35,
+  "id": "roma-centro--perche--perche-a-sant-andrea-della-valle-c-e-un-angelo-sol",
+  "account": "roma-centro"
  }
 ]
