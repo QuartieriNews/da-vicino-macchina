@@ -1,0 +1,40 @@
+{
+ "nome": "ta-caimani",
+ "rubrica": "chi-era",
+ "durata": 66.0,
+ "quando": "2026-12-29T14:17",
+ "movimento": 6.45,
+ "cambi": 36,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 5.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.64,
+ "prima_frase": "A Talenti c'è un largo dedicato ai caimani!",
+ "ultima_frase": "E la tua via, di chi porta il nome?",
+ "parole_al_minuto": 131,
+ "pausa_media_s": 0.66,
+ "segui": [
+  24.8,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  24.6,
+  0.37
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il caimano che morde la targa incuriosisce, poi la storia cambia tono con rispetto; Ponte Nomentano e l'Aniene nelle foto vere a due tinte. Strisce accorciate e biglietto spostato sotto il viso dopo il primo render."
+}
