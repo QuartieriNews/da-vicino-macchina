@@ -753,5 +753,38 @@
   "punteggio": 8.53,
   "id": "pisana-casetta-mattei--scritto-qui--nella-tana-del-serpente-di-michele-navarra",
   "account": "pisana-casetta-mattei"
+ },
+ {
+  "titolo": "Perché al Buon Pastore di Bravetta mancano le punte?",
+  "domanda": "Perché il Buon Pastore, a Bravetta, ha perso le sue punte di pietra?",
+  "gancio": "A Bravetta c'è un palazzo che una volta era più alto. Le punte gliele hanno tolte.",
+  "risposta": "Perché nel 1975 le guglie erano pericolanti, e invece di restaurarle le buttarono giù.",
+  "dettaglio": "Anche la croce di bronzo in cima alla cupola non c'è più: la danneggiò un fulmine, e la tolsero negli anni Novanta.",
+  "sotto": "Il palazzo com'era e com'è: le guglie di pietra che prima ci sono e poi spariscono, il fulmine sulla croce. Dentro, i cortili uno dietro l'altro e le file di letti dell'ospedale di guerra.",
+  "storia": "In via di Bravetta c'è il Buon Pastore, il grande complesso disegnato da Armando Brasini. Si comincia nel 1929, apre nel 1933 come casa di suore, si finisce nel 1943. In guerra diventa un ospedale con 1.500 letti: ci passano gli italiani, poi i tedeschi, poi gli americani. In alto aveva guglie di pietra alte diversi metri. Nell'autunno del 1975 sono pericolanti, e invece di restaurarle le buttano giù. Negli anni Novanta sparisce anche la croce di bronzo sulla cupola, danneggiata da un fulmine. I cittadini hanno chiesto di rimetterle, ma non è mai successo. Intanto il cinema non si è fermato: qui hanno girato anche alcune scene di «Fantozzi alla riscossa».",
+  "legame": "Bravetta: il Buon Pastore è in via di Bravetta 383.",
+  "luogo": "Via di Bravetta 383",
+  "S": 8,
+  "L": 9.5,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Complesso del Buon Pastore",
+    "url": "https://it.wikipedia.org/wiki/Complesso_del_Buon_Pastore",
+    "conferma": "fatto e legame: guglie tolte nell'autunno del 1975 perché pericolanti, croce tolta negli anni Novanta dopo un fulmine, richiesta dei cittadini, film"
+   },
+   {
+    "titolo": "Rome the Second Time, «Buon Pastore: Armando Brasini's complex Convent» (3/1/2019)",
+    "url": "https://www.romethesecondtime.com/search/label/Buon%20Pastore?m=0",
+    "conferma": "fatto: guglie di pietra buttate giù negli anni Settanta; ospedale con 1.500 letti; 1929, 1933, 1943"
+   }
+  ],
+  "immagini": "Da cercare su Commons: Complesso del Buon Pastore (Roma).",
+  "dubbi": "L'anno 1975, il fulmine e «Fantozzi alla riscossa» stanno solo su Wikipedia; l'altra fonte dice «anni Settanta».",
+  "verifica": "confermato dopo la correzione: 1) le guglie non furono «smontate»: Wikipedia parla di demolire, Rome the Second Time di guglie buttate giù; 2) nel campo «sotto» le guglie scendevano tutte dalla cupola e una alla volta: nessuna fonte lo dice; 3) per «Fantozzi alla riscossa» Wikipedia dice «alcune scene», non una. L'autunno 1975, il pericolo di crollo, la croce tolta dopo il fulmine e la richiesta dei cittadini stanno solo su Wikipedia; Rome the Second Time conferma le guglie buttate giù negli anni Settanta, l'ospedale e le date 1929, 1933 e 1943.",
+  "rubrica": "perche",
+  "punteggio": 8.53,
+  "id": "pisana-casetta-mattei--perche--perche-al-buon-pastore-di-bravetta-mancano-le-punt",
+  "account": "pisana-casetta-mattei"
  }
 ]
