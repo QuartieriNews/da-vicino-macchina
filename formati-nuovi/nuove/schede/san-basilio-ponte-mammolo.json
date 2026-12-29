@@ -855,5 +855,59 @@
   "punteggio": 8.3,
   "id": "san-basilio-ponte-mammolo--quizzone--di-chi-era-la-casa-museo-di-rebibbia",
   "account": "san-basilio-ponte-mammolo"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "L'attrezzo gigante dipinto a San Basilio",
+  "domanda": "Nel 2014 su un palazzo di San Basilio dipingono un attrezzo gigante. Quale?",
+  "a": "Un martello",
+  "b": "Un rastrello",
+  "c": "Una forbice",
+  "giusta": "b",
+  "gancio": "A San Basilio, su un palazzo, è comparso un rastrello gigante.",
+  "spiegazione": "L'ha dipinto lo spagnolo Liqen: il rastrello ara la città, porta via i resti delle fabbriche e fa tornare la terra buona. Fa parte di SanBa, i murales fatti sulle case popolari dopo aver parlato con chi ci abita.",
+  "raddoppio": "E su un altro muro lì vicino, che cosa fa il vecchio con la barba bianca?",
+  "raddoppio_risposta": "Annaffia il giardino",
+  "epoca": "2014-2015",
+  "tema": "arte di strada",
+  "storia": "Nel 2014 a San Basilio arrivano gli artisti di strada, con un progetto che si chiama SanBa. Prima di dipingere ci sono riunioni di condominio e incontri con gli abitanti. In via Fabriano lo spagnolo Liqen dipinge un rastrello rosso enorme, che ara la città e riporta su la terra buona. Su un altro muro lì vicino Agostino Iacurci dipinge un vecchio con la barba bianca e l'annaffiatoio, in un giardino sotto le stelle. L'anno dopo il romano Hitnes riempie altre facciate di animali e piante fuori misura. Gli abitanti chiedevano più parchi, più alberi, più uccelli e più sogni.",
+  "legame": "San Basilio: le case popolari di via Fabriano e via Recanati.",
+  "luogo": "Via Fabriano, San Basilio",
+  "S": 7.5,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Artribune, SanBa: il nuovo volto del quartiere San Basilio (28/5/2014)",
+    "url": "https://www.artribune.com/?p=203588",
+    "conferma": "maggio 2014, lo spagnolo Liqen, El Renacer, il rastrello che ara la città, toglie i resti dell'era industriale e scopre la terra fertile, riunioni di condominio, quattro edifici Ater in via Fabriano e via Recanati"
+   },
+   {
+    "titolo": "Wanted in Rome, From crime to culture",
+    "url": "https://www.wantedinrome.com/news/from-crime-to-culture.html",
+    "conferma": "El Renacer con il rastrello rosso in via Fabriano, Iacurci e il vecchio con la barba bianca e l'annaffiatoio all'angolo di via Fabriano, edifici Ater, incontri con gli abitanti, Hitnes nel febbraio dopo"
+   },
+   {
+    "titolo": "Artribune, Hitnes a San Basilio (15/6/2015)",
+    "url": "https://www.artribune.com/?p=264569",
+    "conferma": "2015, facciate di palazzine popolari, piante e animali fuori misura, gli abitanti che chiedono più parchi, alberi, uccelli e sogni"
+   },
+   {
+    "titolo": "Blocal, Round up Rome street art",
+    "url": "https://www.blocal-travel.com/street-art/round-up-rome-street-art/",
+    "conferma": "Liqen e Iacurci a San Basilio, l'uomo che annaffia, Hitnes (non riaperta nel controllo)"
+   },
+   {
+    "titolo": "Urbankultur, Street art tour of Rome: San Basilio",
+    "url": "https://urbankulturblog.com/2017/02/28/street-art-tour-of-rome-san-basilio/",
+    "conferma": "via Fabriano, via Osimo, l'uomo che annaffia (non riaperta nel controllo)"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Non sappiamo se i murales si vedano ancora oggi: parlare al passato («nel 2014 dipingono»). La via dell'uomo di Iacurci è incerta (via Fabriano per Wanted in Rome, via Osimo per Urbankultur): non dirla. Il numero delle facciate di Hitnes cambia (cinque o sei): non dirlo. Non copiare i disegni dei murales: un rastrello e un uomo nostri.",
+  "verifica": "confermato dopo la correzione: il rastrello di Liqen in via Fabriano nel 2014 è giusto; tolta via Osimo per l'uomo di Iacurci (Wanted in Rome lo mette all'angolo di via Fabriano) e precisato chi è: un vecchio con la barba bianca e l'annaffiatoio; tolto «grande come la facciata»",
+  "punteggio": 8.5,
+  "id": "san-basilio-ponte-mammolo--quizzone--l-attrezzo-gigante-dipinto-a-san-basilio",
+  "account": "san-basilio-ponte-mammolo"
  }
 ]
