@@ -1,0 +1,40 @@
+{
+ "nome": "ts-piper-palco",
+ "rubrica": "perche",
+ "durata": 56.1,
+ "quando": "2026-12-29T06:19",
+ "movimento": 7.69,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.9,
+ "inizio_movimento": 6.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.71,
+ "prima_frase": "Al Piper, nel quartiere Trieste, il palco era a pezzi!",
+ "ultima_frase": "E tu, al Piper, chi hai visto suonare?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.72,
+ "segui": [
+  32.3,
+  0.58
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  32.0,
+  0.57
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il palco si rompe un pezzo alla volta dal primo secondo, la barriera che vola via e' la risposta vista e non solo detta; domanda finale di memoria personale. Corretti: attacco troppo tranquillo e teste coperte dalle strisce"
+}
