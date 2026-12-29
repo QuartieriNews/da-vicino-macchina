@@ -1,0 +1,40 @@
+{
+ "nome": "ce-sabani",
+ "rubrica": "vip",
+ "durata": 62.0,
+ "quando": "2026-12-29T05:11",
+ "movimento": 8.2,
+ "cambi": 52,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 4.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.55,
+ "prima_frase": "Al Quarticciolo, vicino a Centocelle, un bambino faceva il tram con la bocca.",
+ "ultima_frase": "E tu, qual era il muretto della tua comitiva?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.65,
+ "segui": [
+  20.8,
+  0.34
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  20.5,
+  0.33
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
