@@ -974,5 +974,45 @@
   "punteggio": 8.6,
   "id": "trastevere-testaccio--quizzone--che-cosa-manca-sulla-tomba-del-poeta-john-keats-a-",
   "account": "trastevere-testaccio"
+ },
+ {
+  "titolo": "Voci, di Dacia Maraini: le scarpe azzurre di via Santa Cecilia",
+  "libro": "Voci",
+  "autore": "Dacia Maraini",
+  "anno": "1994",
+  "gancio": "Un paio di scarpe da tennis azzurre, messe in fila con cura. Dietro la porta aperta della vicina. Un romanzo comincia così, a Trastevere.",
+  "cosa_strana": "Michela lavora alla radio e vive di voci. Ma della sua vicina di casa non sa quasi niente. Se ne accorge quando trova la porta spalancata e lei non c'è più.",
+  "scena": "È mattina. Un taxi si ferma davanti al cancello di via Santa Cecilia. Michela torna a casa e sente un forte odore di disinfettante. C'è una porta spalancata: è quella della vicina. E ci sono delle scarpe da tennis azzurre, messe vicine con cura. Angela, la vicina, è stata uccisa mentre lei era via.",
+  "luogo": "Via Santa Cecilia 22",
+  "pagina": "Prime pagine del romanzo; la via è nella prima frase (incipit su Incipitmania), il numero 22 nella recensione di Mangialibri",
+  "storia": "Dacia Maraini pubblica «Voci» nel 1994, con Rizzoli. La protagonista, Michela Canova, fa la giornalista in una radio privata. Il direttore le affida un'inchiesta sulle violenze contro le donne, e intanto lei non riesce a togliersi dalla testa quelle scarpe azzurre. Gira per Roma con il registratore e raccoglie le voci di chi conosceva Angela: la madre, la sorella, gli uomini che le stavano intorno. Ognuno racconta un'Angela diversa. Lei che ascolta per mestiere si chiede come mai non aveva mai ascoltato la donna della porta accanto.",
+  "legame": "Via di Santa Cecilia, accanto alla basilica: rione Trastevere.",
+  "S": 8,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Mangialibri, Voci (recensione di Alessandra Farinola)",
+    "url": "https://www.mangialibri.com/voci",
+    "conferma": "legame e scena: via Santa Cecilia 22, scarpe, portiera, radio"
+   },
+   {
+    "titolo": "Incipitmania, Voci, Dacia Maraini",
+    "url": "https://www.incipitmania.com/aut-m/maraini-dacia/voci-dacia-maraini/",
+    "conferma": "legame e scena: il taxi davanti al cancello di via Santa Cecilia; le scarpe azzurre nella quarta di copertina"
+   },
+   {
+    "titolo": "SoloLibri, Voci di Dacia Maraini",
+    "url": "https://www.sololibri.net/Voci-Dacia-Maraini.html",
+    "conferma": "fatto: radio privata, la vicina, Rizzoli"
+   }
+  ],
+  "immagini": "Si disegna: palazzo di Trastevere, cancello, scarpe azzurre, registratore.",
+  "dubbi": "È un romanzo, non un fatto vero: dirlo subito. Il tema è la violenza sulle donne: tono serio, nessun particolare sul delitto e niente finale svelato. Che il palazzo sia a Trastevere non è scritto nelle recensioni: lo dice la via. Citare solo il titolo.",
+  "rubrica": "scritto-qui",
+  "verifica": "confermato dopo la correzione: nella pagina di Incipitmania che ho riaperto non risultano giugno, Marsiglia, le chiavi, il sole e la portiera: tolti dalla scena. Il direttore affida a Michela un'inchiesta, non un programma. Tolto «solo qualche buongiorno», non ritrovato. Confermati: taxi davanti al cancello di via Santa Cecilia, mattina, odore di disinfettante, porta spalancata, scarpe da tennis azzurre appaiate con cura, Angela uccisa, radio privata, Rizzoli (Incipitmania); 1994 (Wikipedia). Non ricontrollati: il numero 22 (per la scheda viene da Mangialibri, che non ho aperto), registratore, madre e sorella. Che via di Santa Cecilia sia nel rione Trastevere è cosa nota, non l'ho riscontrato in una fonte.",
+  "punteggio": 8.0,
+  "id": "trastevere-testaccio--scritto-qui--voci-di-dacia-maraini-le-scarpe-azzurre-di-via-san",
+  "account": "trastevere-testaccio"
  }
 ]
