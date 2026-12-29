@@ -1,0 +1,36 @@
+{
+ "nome": "sg-leone",
+ "rubrica": "perche",
+ "durata": 54.8,
+ "quando": "2026-12-29T01:53",
+ "movimento": 7.11,
+ "cambi": 44,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 5.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.35,
+ "prima_frase": "Perché a Furio Camillo, di notte, si sentiva ruggire un leone?",
+ "ultima_frase": "E tu, qual è l'animale più strano che hai visto in un cortile?",
+ "parole_al_minuto": 149,
+ "pausa_media_s": 0.78,
+ "segui": [
+  20.5,
+  0.37
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
