@@ -72,6 +72,7 @@ for q in Q:
     for f in sorted(T):
         if f.endswith(".json") and "/" not in f:
             c = json.loads(g("show", f"origin/nuovo-{q}:{f}", text=True))
+            if (c.get("quando") or "") < p.get("solo_dopo", ""): continue   # reel fatti prima di un cambio (Eur Torrino: nome utente vecchio): entrano solo dopo il rimontaggio
             c["_video"] = f[:-5] + ".mp4"
             C.append(c)
     if os.environ.get("ANTICIPA"):   # i Perché…? già nel pacco ma non ancora su Meta si rimettono in fila dalla prima settimana che non li ha

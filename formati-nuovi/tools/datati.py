@@ -30,6 +30,7 @@ for r in R:
     v,j=r["id"]+".mp4",r["id"]+".json"
     if j not in T[q] or v not in T[q]: manca.append((r["data"],q,r["rubrica"])); continue
     c=json.loads(g("show",f"origin/nuovo-{q}:{j}",text=True))
+    if (c.get("quando") or "")<PAG.get(q,{}).get("solo_dopo",""): print("da rimontare, non entra:",r["data"],q,r["id"]); continue
     if c.get("voce_provvisoria"): print("voce provvisoria, non entra:",r["data"],q,r["id"]); continue
     if c["esito"]!="si" and not (c["esito"]=="attesa" and c.get("variante") in APPR): print("aspetta il si':",r["data"],q,r["id"]); continue
     if r["data"]<oggi: print("SCADUTO, non entra:",r["data"],q,r["id"]); continue
