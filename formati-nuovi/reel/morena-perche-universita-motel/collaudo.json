@@ -1,0 +1,36 @@
+{
+ "nome": "mo-motel",
+ "rubrica": "perche",
+ "durata": 57.2,
+ "quando": "2026-12-29T04:03",
+ "movimento": 6.11,
+ "cambi": 37,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.0,
+ "inizio_movimento": 8.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.26,
+ "prima_frase": "Alla Romanina, vicino a Morena, la seconda università di Roma è nata in un motel.",
+ "ultima_frase": "E tu, qual è il posto più strano dove hai fatto lezione?",
+ "parole_al_minuto": 142,
+ "pausa_media_s": 0.57,
+ "segui": [
+  7.2,
+  0.13
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
