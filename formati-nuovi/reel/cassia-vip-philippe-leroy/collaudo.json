@@ -1,0 +1,40 @@
+{
+ "nome": "ca-leroy",
+ "rubrica": "vip-del-quartiere",
+ "durata": 67.3,
+ "quando": "2026-12-29T12:07",
+ "movimento": 7.39,
+ "cambi": 45,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 9.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.67,
+ "prima_frase": "Yanez, l'amico di Sandokan, viveva a Isola Farnese, lungo la Cassia!",
+ "ultima_frase": "E tu, che cosa hai costruito in casa con le tue mani?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.65,
+ "segui": [
+  16.3,
+  0.24
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  38.0,
+  0.56
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Yanez che esce dalla tv e si ritrova a Isola Farnese ferma subito; la rivelazione del paracadute arriva dopo l'invito. La striscia «che cosa comincia a fare?» e' larga, al limite dei bordi."
+}
