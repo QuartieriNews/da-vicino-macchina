@@ -1,23 +1,26 @@
 {
  "nome": "bf-jacova",
  "rubrica": "chi-era",
- "durata": 49.3,
- "quando": "2026-12-28T23:06",
- "movimento": 7.84,
- "cambi": 48,
+ "durata": 53.3,
+ "quando": "2026-12-29T02:13",
+ "movimento": 7.65,
+ "cambi": 45,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
- "lufs": -14.6,
- "picco": -2.5,
- "inizio_movimento": 4.3,
+ "lufs": -14.5,
+ "picco": -2.8,
+ "inizio_movimento": 4.2,
  "voce_da": 0.12,
- "prima_frase_fino_a": 5.18,
+ "prima_frase_fino_a": 5.27,
  "prima_frase": "A Finocchio c'è un grattacielo del Medioevo, con il nome di una donna.",
  "ultima_frase": "Tu ci sei mai arrivato sotto?",
+ "parole_al_minuto": 136,
+ "pausa_media_s": 0.59,
  "segui": [
-  23.5,
+  25.6,
   0.48
  ],
+ "segui_a_voce": null,
  "parole_capite": 0.95,
  "difetti": [],
  "passa": true,
@@ -25,9 +28,9 @@
   "gancio": 4,
   "chiarezza": 4,
   "disegno": 5,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 4,
   "finale": 4
  },
- "nota": "La torre cresce piano su piano dal primo fotogramma; miniature del Codex Manesse nel collage; sorpresa locale con via del Colle della Lite e la torre che si allontana. Rifatto una volta: margini delle strisce e frecce sui volti."
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
 }
