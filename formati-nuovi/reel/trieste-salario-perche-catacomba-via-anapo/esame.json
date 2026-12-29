@@ -1,0 +1,40 @@
+{
+ "nome": "ts-anapo",
+ "rubrica": "perche",
+ "durata": 64.6,
+ "quando": "2026-12-29T01:54",
+ "movimento": 7.26,
+ "cambi": 45,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 5.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.77,
+ "prima_frase": "Perché sotto via Ànapo, al quartiere Trieste, trovarono una città?",
+ "ultima_frase": "E tu, nelle catacombe del quartiere, ci sei mai sceso?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.67,
+ "segui": [
+  6.9,
+  0.11
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  32.7,
+  0.51
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "la città immaginata sotto la strada torna tre volte e diventa la catacomba; viaggio unico sopra/sotto, le due frane si vedono; le scritte si danno il cambio svelte solo a 11 secondi"
+}
