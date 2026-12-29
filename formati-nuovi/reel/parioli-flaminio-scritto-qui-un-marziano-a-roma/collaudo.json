@@ -1,0 +1,40 @@
+{
+ "nome": "pf-marziano",
+ "rubrica": "scritto-qui",
+ "durata": 60.2,
+ "quando": "2026-12-29T07:30",
+ "movimento": 10.9,
+ "cambi": 66,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 8.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.83,
+ "prima_frase": "A Villa Borghese, vicino ai Parioli, è atterrata un'astronave!",
+ "ultima_frase": "E tu, a Villa Borghese, che incontro strano hai fatto?",
+ "parole_al_minuto": 137,
+ "pausa_media_s": 0.65,
+ "segui": [
+  24.5,
+  0.41
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  24.1,
+  0.4
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "gancio strano e subito in movimento; una scena nuova ogni 4 secondi; il volto del marziano svelato dopo l'invito; strisce larghe corrette e rimontato una volta"
+}
