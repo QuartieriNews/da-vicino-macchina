@@ -1,0 +1,40 @@
+{
+ "nome": "casetta-leopardi",
+ "rubrica": "perche",
+ "durata": 60.0,
+ "quando": "2026-12-29T08:23",
+ "movimento": 9.32,
+ "cambi": 58,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.2,
+ "inizio_movimento": 5.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.48,
+ "prima_frase": "Il papà di Leopardi, a Casetta Mattei, crede di diventare ricco!",
+ "ultima_frase": "Tu l'hai mai visto?",
+ "parole_al_minuto": 145,
+ "pausa_media_s": 0.65,
+ "segui": [
+  29.1,
+  0.48
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  28.8,
+  0.48
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Nome noto e fatto strano subito: gli scudi crescono nei campi dal primo fotogramma e sotto c'e' gia' l'acqua. La buca buia regge la pausa dell'invito. Rifatta una volta: la prima versione si muoveva poco (4,99). I quindici morti raccontati con i cappelli di paglia, senza effetti. Nella scena del papa il cartello esce un po' di lato."
+}

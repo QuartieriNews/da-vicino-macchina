@@ -1,0 +1,31 @@
+Il papà di Leopardi, a Casetta Mattei, crede di diventare ricco!
+Monaldo ha 25 anni, e il piccolo Giacomo ne ha 3.
+A Roma parla di campi, e tutti lo ascoltano a bocca aperta.
+Scrive alla moglie: qui sono ciechi, beato chi ha un occhio!
+Nel gennaio del 1802 prende la tenuta dei Mattei.
+Secondo lui può valere mezzo milione di scudi. Gliene costa 20 mila!
+E dov'è la fregatura?
+Ma prima, segui la nostra pagina!
+La malaria! Qui l'acqua ristagna dappertutto.
+Monaldo fa venire dalle Marche 70 contadini, con gli animali.
+In poco tempo ne muoiono quindici. Gli altri vanno via, malati.
+E il grande affare salta.
+Anni dopo ci prova papa Pio IX, con una scuola agricola. Due esperti lo fermano!
+Il casale dei Mattei c'è ancora, con la torre. Dà il nome al quartiere.
+Tu l'hai mai visto?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Il papa' di Leopardi? A Casetta Mattei? E perche' le monete crescono come il grano?»
+
+FONTI (aperte il 29/12/2026)
+- Wikisource, «Autobiografia di Monaldo Leopardi», appendice di A. Avoli, pp. 210-212 (pagine 224-226 del PDF), lette con le API ufficiali. Lettera alla moglie Adelaide del 18 dicembre 1801: «beato chi ha un'occhio in terra de' ciechi, e qui a Roma sono tutti veramente ciechi in questo punto», «le mie parole son sembrate oracoli», la sua parte «valerebbe cinquecento mila scudi, se fosse bonificato», «vengo a pagarlo poco piu' di ventimila scudi». Contratto «sui primi di gennaio del 1802» con l'avv. Pio Ciampelletti; la mal'aria; «In breve tempo perirono quindici coloni»; gli altri, malati, ricoverati altrove; il contratto sciolto; niuno li rifece delle spese https://it.wikisource.org/wiki/Pagina:Autobiografia_di_Monaldo_Leopardi.pdf/226
+- Wikipedia, «Casetta Mattei (tenuta)» (API): settanta contadini, acquitrini e malaria, tre arcate di acquedotto oggi perdute, casale con torre, sopralluogo di Pio IX per la scuola agricola per orfani, parere contrario di Cappello (medico) e Carpi (scienze naturali), scuola a Vigna Pia, nome passato al quartiere, casale ristrutturato negli anni 2010 https://it.wikipedia.org/wiki/Casetta_Mattei_(tenuta)
+- Parchi Lazio, «La Casetta Mattei»: due corpi a due e tre piani, torre merlata (il disegno e' fatto cosi'), proprieta' privata https://www.parchilazio.it/schede-272-la_casetta_mattei
+- Wikipedia in inglese, «Monaldo Leopardi»: nato il 16/8/1776 (25 anni nel dicembre del 1801); il tentativo fallito nella campagna romana. Giacomo e' nato il 29/6/1798 (3 anni).
+FATTO IN PIU' cercato oggi: la lettera del 18/12/1801 con i «ciechi» e i conti sbagliati (nella scheda non c'era).
+VERSIONI DIVERSE: Parchi Lazio data il casale al 1700 circa, Wikipedia parla di un casale con torre del Duecento ingrandito fino al Settecento: nel reel nessuna data. I settanta contadini sono solo in Wikipedia, i quindici morti solo in Avoli.
+NON DETTO: l'enfiteusi (a voce «prende la tenuta»), il socio (in didascalia), l'anno della visita di Pio IX (solo Wikipedia, 1846), la tassa sull'incolto, l'articolo di Arvalia (la pagina non si e' aperta). Il casale e' privato: scritto in didascalia, mai detto che si visita.
+ZONA: Casetta Mattei (ricerca.py dove).
+SCARTATA PRIMA: «Corviale, una favola romana» (Scritto qui): lo stesso racconto e' uscito per Marconi il 28/12.
+Voce: Chiara (ElevenLabs), una lettura: Gemini aveva finito le richieste del giorno (429). Nel prompt «Pio Nono», nel testo «Pio IX».
+Montaggio: cut.py calma ; CODA=1.7 ; musica chi-era-ottocento-01 ; crea_viaggio con un mondo unico (SOTTO.vista) ; eventi.mjs con suoni.fx (qui salvato) ; rana e moneta dal magazzino, zanzara nuova (effetti/formati-nuovi-zanzara-01.mp3).
+RIUSO: casale con torre merlata (vecchio e di oggi), acquedotto in rovina, scudi che crescono come spighe, bilancia, zanzara, canne e rana, massa d'acqua dai bordi morbidi (acqua), salotto con lampadario e nobili bendati, lente, carro con contadini, mucca e galline, cappelli di paglia, Pio IX, esperti con il cilindro, autobus. movimento.mjs vuole la durata come secondo argomento.
