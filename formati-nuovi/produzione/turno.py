@@ -11,7 +11,8 @@ import csv,datetime as dt,glob,json,os,re,subprocess,sys,unicodedata,urllib.requ
 P=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(P); R=os.path.dirname(F); sys.path.insert(0,f"{F}/ricerca")
 import ricerca
 TETTO_NUOVE=65  # richieste di voce al giorno del turno delle pagine nuove (nuove/PIANO.md, 28-29/12)
-TETTO=40        # richieste di voce al giorno per tutti i turni (la chiave ne ha 100, divise con le altre chat)
+TETTO=70        # (era 40; dal 29/12 sera i Perché…? hanno la precedenza e le pagine nuove non registrano piu')
+# richieste di voce al giorno per tutti i turni (la chiave ne ha 100, divise con le altre chat)
 def scorte():
     """i numeri di piano/scorte.json; durante una «spinta» (da-a, ora di Roma) valgono quelli della spinta. QN_ORA=AAAA-MM-GGTHH:MM per provare"""
     S=json.load(open(os.path.join(F,'piano','scorte.json'),encoding='utf8')); t=os.environ.get("QN_ORA") or dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime("%Y-%m-%dT%H:%M")
@@ -45,14 +46,25 @@ def consegne(q):
             except Exception: pass
     return o
 SETT=SCORTE.get("settimana",{}); PERCHE=SETT.get("perche",3)
-def lunedi_utili(oggi,n=2):
-    """i primi n lunedi' delle settimane ancora da riempire: dalla prossima, mai prima dell'inizio della regola"""
-    l=max(oggi+dt.timedelta(7-oggi.weekday()),dt.date.fromisoformat(SETT.get("dal","2027-01-11"))); return [l+dt.timedelta(7*i) for i in range(n)]
+def finestre(oggi,n=3):
+    """le prossime n settimane (da venerdi' a giovedi', dall'1/1/2027) con quanti Perché…? servono: 2 nella prima, 3 nelle altre (tassativi, Riccardo 29/12). Quella in corso conta se mancano almeno 3 giorni"""
+    d=dt.date.fromisoformat(SETT.get("dal","2027-01-01")); O=[]; i=0
+    while len(O)<n:
+        a=d+dt.timedelta(7*i); z=a+dt.timedelta(6)
+        if z>=oggi+dt.timedelta(3): O.append((a,z,SETT.get("perche_prima",2) if i==0 else PERCHE))
+        i+=1
+    return O
 def perche_mancanti(oggi,mie,attesa,mp):
-    """quanti Perché…? mancano perché le prossime 2 settimane utili ne abbiano 3 ciascuna (tassativi, Riccardo 29/12): contano quelli in calendario, consegnati e in lavoro"""
-    L=lunedi_utili(oggi); manca=0
-    for l in L: manca+=max(0,PERCHE-sum(1 for u in mie if u["rubrica"]=="Perché…?" and l.isoformat()<=u["data"]<=(l+dt.timedelta(6)).isoformat()))
+    """quanti Perché…? mancano nelle prossime 3 settimane: contano quelli in calendario, consegnati e in lavoro"""
+    manca=sum(max(0,k-sum(1 for u in mie if u["rubrica"]=="Perché…?" and a.isoformat()<=u["data"]<=z.isoformat())) for a,z,k in finestre(oggi))
     return max(0,manca-sum(1 for c in attesa if c.get("rubrica")=="perche")-sum(1 for r in mp if r["rubrica"]=="perche"))
+def urgenza(oggi,mie,attesa,mp):
+    """1 se manca gia' nella prima settimana, 2 nella seconda, 3 nella terza, 9 se non manca"""
+    c=sum(1 for c in attesa if c.get("rubrica")=="perche")+sum(1 for r in mp if r["rubrica"]=="perche")
+    for i,(a,z,k) in enumerate(finestre(oggi),1):
+        c-=max(0,k-sum(1 for u in mie if u["rubrica"]=="Perché…?" and a.isoformat()<=u["data"]<=z.isoformat()))
+        if c<0: return i
+    return 9
 def scegli(G):
     U=raw("uscite.json"); PM=raw("programmazioni.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); PR=[r for r in prese() if viva(r)]; giri={}; [giri.setdefault(d["id"],{}).update(d.get("data",d)) for d in G]; ST=list(csv.DictReader(open(f"{P}/storie.csv",encoding="utf8"))); usate={str(r.get("riga")) for r in PR}; out=[]
     datate=("Il weekend","Tutti al campo","La schedina del quartiere"); giorni=[(oggi+dt.timedelta(i)).isoformat() for i in range(1,29)]
@@ -78,9 +90,9 @@ def scegli(G):
             if k=="una-e-falsa": s=[r for r in s if r["stato"].startswith("pronta")]
             if not s and not sch: continue
             bonus=(2.5 if s and s[0]["stato"].startswith("pronta") else 1.0)*(1 if on else .4)   # prima le pagine che escono gia'; quelle da aprire intanto si riempiono piu' piano
-            out.append((round((manca+urg)*w*bonus/(n[k]+1.5),2)+(1000+10*pm if k=="perche" and pm else 0),q,k,n[k],cop,vuoto,s[0] if s else None,sch))
+            out.append((round((manca+urg)*w*bonus/(n[k]+1.5),2)+(1000*(4-urgenza(oggi,mie,attesa,mp))+10*pm if k=="perche" and pm else 0),q,k,n[k],cop,vuoto,s[0] if s else None,sch))
     out.sort(key=lambda x:-x[0]); print("voci registrate oggi dai turni:",voci_oggi(),"su",TETTO)
-    if any(x[0]>=1000 for x in out): print("PRIMA I PERCHÉ (3 a settimana per ogni pagina, tassativi): le righe da 1000 in su")
+    if any(x[0]>=1000 for x in out): print("PRIMA I PERCHÉ (2 a settimana dall'1 al 7/1, poi 3, tassativi): le righe da 3000 mancano gia' alla prima settimana, da 2000 alla seconda, da 1000 alla terza")
     for x in out[:12]:
         st=x[6]; print(f"{x[0]:6} {x[1]:16} {x[2]:18} gia' {x[3]:2} · scorta {x[4]:2}/{META} · primo giorno vuoto {x[5] or '-'} · "+(f"riga {st['n']}: {st['storia']} ({st['stato']}; {st['serve']}){' id '+st['id_vecchio'] if st['id_vecchio'] else ''}" if st else f"{x[7]} schede: dati/{x[1]}-{SCHEDE[x[2]]}.json"))
     D=datati(PG,U,PR,oggi); vic=[x for x in D if (dt.date.fromisoformat(x[0]["data"])-oggi).days<=10]; lon=[x for x in D if x not in vic]
@@ -89,13 +101,13 @@ def scegli(G):
     if not out: print(f"PAGINE CHE ESCONO: scorta piena ({META} reel ciascuna) o storie finite.")
     print("\nPAGINE DA APRIRE (solo quando qui sopra non c'e' piu' niente da fare): cd ../nuove && python3 nuove.py prossima P")
 def settimane():
-    U=raw("uscite.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); l0=oggi-dt.timedelta(oggi.weekday()); L=[l0+dt.timedelta(7*i) for i in range(1,5)]
-    print(f"{'':16}"+"".join(f"{l.strftime('dal %d/%m'):>22}" for l in L)+"     (reel in tutto, Perché…?)")
+    U=raw("uscite.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); L=finestre(oggi,4)
+    print(f"{'':16}"+"".join(f"{a.strftime('%d/%m')+'-'+z.strftime('%d/%m'):>18}" for a,z,k in L)+"     (reel in tutto · Perché…?)")
     for q,p in PG.items():
         if not p.get("asset_id") or q=="aurelio" and p.get("sospesa"): continue
         r=[]
-        for l in L: S=[u for u in U if u["account"]==q and l.isoformat()<=u["data"]<=(l+dt.timedelta(6)).isoformat()]; k=sum(u["rubrica"]=="Perché…?" for u in S); r.append(f"{len(S)} e {k}"+(" ok" if len(S)>=SETT.get("almeno",10) and k>=PERCHE else "  !"))
-        print(f"{q:16}"+"".join(f"{x:>22}" for x in r))
+        for a,z,k in L: S=[u for u in U if u["account"]==q and a.isoformat()<=u["data"]<=z.isoformat()]; n=sum(u["rubrica"]=="Perché…?" for u in S); r.append(f"{len(S)} · {n}/{k}"+(" ok" if n>=k else "  !"))
+        print(f"{q:16}"+"".join(f"{x:>18}" for x in r))
 def datati(PG,U,PR,oggi):
     """reel del weekend e delle partite con la scheda pronta e il video che manca, prossimi 21 giorni"""
     o=[]; ids={u["id"] for u in U}; vive={r["id"] for r in PR}; C={}

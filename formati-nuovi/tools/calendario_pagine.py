@@ -19,14 +19,16 @@ Regole (decisione di Riccardo del 23/12, 23:51: «un unico flusso»):
 - **mai più di MASSIMO (3) reel della stessa rubrica nella stessa settimana**, da lunedì a domenica, doppie uscite comprese
   (Riccardo, 27/12, 10:07). È una regola che non si forza: se restano solo reel di una rubrica già a 3, il reel aspetta una
   settimana libera e il giorno resta vuoto finché non c'è un reel di un'altra rubrica;
-- **tre Perché…? a settimana per ogni pagina, tassativi** (Riccardo, 29/12, 19:01): si sistemano per primi, nella prima settimana che ne ha meno di 3
-  (da 4 giorni in poi: quelli più vicini sono già su Meta), prima in un giorno vuoto, poi come seconda uscita, mai in due giorni di fila se si può;
+- **Perché…? tassativi** (Riccardo, 29/12, 19:01 e 19:16): 2 per pagina dall'1 al 7/1, 3 in ogni settimana dopo. Si sistemano per primi, nella prima
+  settimana che non li ha, in un giorno vuoto o come secondo post del giorno (anche nelle pagine giovani), mai in due giorni di fila se si può;
 - entrano solo le consegne con esito «si» e il video; ordine: quello della consegna (`quando`);
 - un reel già programmato a mano (per esempio la prima uscita del 24/12, in `programmazioni.json`) entra con la sua data;
 - il video non si scarica: la riga del pacco punta allo stesso file della consegna (stesso oggetto git), quindi il
   repository non cresce. Una versione nuova dello stesso reel (rilavorazione) la porta raccogli.py come per le sei pagine.
 """
 import datetime as dt, json, os, subprocess, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "produzione"))
+import turno
 
 RUBRICHE = {"chi-era": "Chi era?", "scritto-qui": "Scritto qui", "una-e-falsa": "Una è falsa", "il-quizzone": "Il Quizzone",
             "vip-del-quartiere": "I VIP del quartiere", "perche": "Perché…?", "dipinto-qui": "Dipinto qui", "il-weekend": "Il weekend"}
@@ -72,6 +74,12 @@ for q in Q:
             c = json.loads(g("show", f"origin/nuovo-{q}:{f}", text=True))
             c["_video"] = f[:-5] + ".mp4"
             C.append(c)
+    if os.environ.get("ANTICIPA"):   # i Perché…? già nel pacco ma non ancora su Meta si rimettono in fila dalla prima settimana che non li ha
+        su = {k.split("|")[0] for k, v in PROG.items() if k.endswith("|" + q) and v.get("stato") == "programmato"}
+        togli = [r for r in U if r["account"] == q and r["rubrica"] == "Perché…?" and r["id"] not in su and r["data"] > oggi.isoformat() and r["id"] + ".json" in T]
+        for r in togli:
+            U.remove(r); print("tolto dal", r["data"], q, r["id"])
+            if not secco: g("update-index", "--force-remove", r["file"])
     gia = {r["id"] for r in U if r["account"] == q}
     pronti = sorted([c for c in C if c.get("esito") == "si" and c["_video"] in T and c["id"] not in gia and c["id"] not in DATATI], key=lambda c: c.get("quando", ""))
     righe = []
@@ -101,16 +109,17 @@ for q in Q:
         l_ = lunedi(d); dentro = lambda s_: l_ <= dt.date.fromisoformat(s_) < l_ + dt.timedelta(7)
         return sum(1 for r in U if r["account"] == q and r["rubrica"] == R and dentro(r["data"])) + sum(1 for d2, c2 in righe if NOME(c2) == R and dentro(d2)) + sum(1 for d2, _, r2 in doppie if r2 == R and dentro(d2)) < MASSIMO
     def lontano(d, R): return all(G.get((d + dt.timedelta(k)).isoformat()) != R and (k == 0 or not any(x == (d + dt.timedelta(k)).isoformat() and r == R for x, _, r in doppie)) for k in (-1, 0, 1))
-    def metti_perche():   # i Perché…? prima di tutto il resto
-        for s_ in range(9):
-            lun = lunedi(primo) + dt.timedelta(7 * s_)
-            while posto(lun, "Perché…?"):
+    def metti_perche():   # i Perché…? prima di tutto il resto: 2 dall'1 al 7/1, poi 3 a settimana (da venerdì a giovedì), anche come secondo post del giorno
+        QUANDO = lambda r: r["data"] if isinstance(r, dict) else r
+        def quanti(a, z): return sum(1 for r in U if r["account"] == q and r["rubrica"] == "Perché…?" and a <= r["data"] <= z) + sum(1 for d, c in righe if c["rubrica"] == "perche" and a <= d <= z) + sum(1 for d, _, r in doppie if r == "Perché…?" and a <= d <= z)
+        for a_, z_, serve in turno.finestre(oggi, 9):
+            giorni = [d for d in (a_ + dt.timedelta(k) for k in (4, 1, 6, 2, 5, 3, 0)) if d >= max(primo, oggi + dt.timedelta(1))]   # martedì, sabato, giovedì, domenica, mercoledì, lunedì, venerdì
+            while quanti(a_.isoformat(), z_.isoformat()) < serve:
                 c = next((c for c in pronti if c["rubrica"] == "perche"), None)
                 if c is None: return
-                sett = [d for d in (lun + dt.timedelta(k) for k in (1, 3, 5, 6, 0, 2, 4)) if d >= max(primo, oggi + dt.timedelta(4))]
                 vuoto = lambda d: d.isoformat() not in G
-                seconda = lambda d: bool(adulta and SECONDA.get(q)) and not vuoto(d) and len(ORE.get(d.isoformat(), ())) < 2 and SECONDA[q] not in ORE.get(d.isoformat(), ())
-                scelta = next(((d, f is seconda) for f, stretto in ((vuoto, 1), (seconda, 1), (vuoto, 0), (seconda, 0)) for d in sett if f(d) and (not stretto or lontano(d, "Perché…?")) and G.get(d.isoformat()) != "Perché…?"), None)
+                seconda = lambda d: bool(SECONDA.get(q)) and not vuoto(d) and len(ORE.get(d.isoformat(), ())) < 2 and SECONDA[q] not in ORE.get(d.isoformat(), ())
+                scelta = next(((d, f is seconda) for f, stretto in ((vuoto, 1), (seconda, 1), (vuoto, 0), (seconda, 0)) for d in giorni if f(d) and G.get(d.isoformat()) != "Perché…?" and posto(d, "Perché…?") and (not stretto or lontano(d, "Perché…?"))), None)
                 if not scelta: break
                 d, due = scelta; pronti.remove(c)
                 if due: doppie.append((d.isoformat(), c, "Perché…?")); ORE.setdefault(d.isoformat(), set()).add(SECONDA[q])

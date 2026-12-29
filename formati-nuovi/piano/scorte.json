@@ -29,13 +29,15 @@
   }
  ],
  "settimana": {
-  "regola": "La settimana di ogni pagina che esce (Riccardo, 29/12/2026, 19:01: «i Perché… dovrebbero uscire 3 volte a settimana… sono tassativi. Aggiungiamo una notizia, i weekend e riusciamo ad averne almeno 10 per quartiere»). Vale per intero dalla settimana dell'11 gennaio 2027.",
+  "regola": "La settimana di ogni pagina che esce (Riccardo, 29/12/2026, 19:01 e 19:16): almeno 2 Perché…? già dall'1 al 7 gennaio, 3 dalla settimana dopo, tassativi, anche come secondo post del giorno; in tutto almeno 10 uscite. Le settimane vanno dal venerdì al giovedì, a partire dall'1 gennaio.",
   "almeno": 10,
   "perche": 3,
-  "notizie": 1,
+  "notizie": 0,
   "il-weekend": 1,
   "tutti-al-campo": 1,
-  "altre": 4,
-  "dal": "2027-01-11"
+  "altre": 5,
+  "dal": "2027-01-01",
+  "perche_prima": 2,
+  "nota_notizie": "ferme: nessuno dei due stili del 29/12 è piaciuto"
  }
 }
