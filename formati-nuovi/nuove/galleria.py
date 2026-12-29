@@ -7,9 +7,10 @@ P={p["id"]:p["nome"] for p in json.load(open(f"{F}/ricerca/pagine.json"))["pagin
 RUB={"chi-era":"Chi era?","scritto-qui":"Scritto qui","il-quizzone":"Il Quizzone","vip-del-quartiere":"I VIP del quartiere","perche":"Perché…?"}
 buoni={r["id"] for r in csv.DictReader(open(f"{F}/nuove/ricontrollati.csv")) if r["esito"]=="buono"}
 L=[json.load(open(f)) for f in glob.glob(f"{F}/produzione/prese/*.json")]; L=[r for r in L if r.get("campagna")=="nuove" and r["stato"]=="fatto"]; L.sort(key=lambda r:r["chiusa"])
-out=[]
+out=[]; VEC={x["id"]:x for x in json.load(open(f"{G}/reel.json",encoding="utf8"))} if os.path.exists(f"{G}/reel.json") and "tutti" not in sys.argv else {}
 for r in L:
     i,q=r["id"],r["quartiere"]; m=f"{V}/{i}.mp4"
+    if i in VEC and not os.path.exists(m) and os.path.exists(f"{G}/v/{VEC[i]['file']}.mp4") and VEC[i]["fatto"]==(dt.datetime.fromisoformat(r["chiusa"])+dt.timedelta(hours=1)).strftime("%Y-%m-%d %H:%M"): out.append(dict(VEC[i],ok=i in buoni)); continue   # gia' in galleria e non cambiato: non si riscarica
     if not os.path.exists(m) or "tutti" in sys.argv: subprocess.run(["bash",f"{V}/r.sh",q,i],check=True,stdout=subprocess.DEVNULL)
     h=hashlib.sha256(open(m,"rb").read()).hexdigest()[:10]; v=f"{G}/v/{h}.mp4"; p=f"{G}/p/{h}.jpg"
     if not os.path.exists(v): subprocess.run(["ffmpeg","-v","error","-y","-i",m,"-vf","scale=496:-2","-c:v","libx264","-preset","slow","-tune","animation","-crf","30","-maxrate","290k","-bufsize","900k","-pix_fmt","yuv420p","-c:a","aac","-b:a","56k","-movflags","+faststart",v+".tmp.mp4"],check=True); os.rename(v+".tmp.mp4",v)
