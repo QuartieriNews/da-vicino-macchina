@@ -1,0 +1,30 @@
+Perché un giorno, nel quartiere Cinecittà, sparì la via Tuscolana?
+Siamo alla fine del 1963. Arrivano le ruspe, e la strada diventa una trincea.
+Le macchine? Da un'altra parte. E il tram? Spostano anche quello!
+Binari compresi: tutto nelle strade accanto.
+Ma che cosa c'era, in fondo a quella buca?
+La risposta arriva: ma prima, segui la nostra pagina!
+La metro A! Solo che la scavano dall'alto, a cielo aperto.
+Nel 1967 hanno scavato appena mille metri.
+Allora, verso il centro, arriva la talpa: una macchina che scava al buio.
+Ma fa tremare le case, e circa cinquemila persone devono andare via.
+In tutto passano 16 anni.
+Il 15 febbraio 1980 il vecchio tram fa l'ultima corsa.
+E la mattina dopo, alle 5 e 30, parte la prima metro.
+E a casa tua, chi se lo ricorda, il tram di Cinecittà?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «La Tuscolana, un giorno, è sparita?»
+
+FONTI (aperte il 29/12/2026)
+- l'Unità, 17/2/1985, p. 12, «Ha cinque anni: quanti ne dimostra?»: legge del 24/12/1959, scavi da Cinecittà dal 1964, nel 1967 mille metri, circa cinquemila persone sgomberate all'Appio-Tuscolano per le vibrazioni della talpa, prima corsa il 16/2/1980
+- Wikipedia (API), «Linea A (metropolitana di Roma)»: lavori dal dicembre 1963, scavo a cielo aperto, Tuscolana interrotta, tram STEFER Termini-Cinecittà deviato, apertura alle 5.30 di sabato 16/2/1980, Ottaviano-Cinecittà
+- Stazioni del Mondo, «linea A»: cantieri su tutta la sede stradale, tranvia ricostruita sulle strade parallele, talpa da Arco di Travertino verso il centro
+- Metro e Ferrovie Romane: inizio 1963, talpa circa cinque anni dopo, edifici danneggiati, prima corsa 5.30
+- RomaToday (testo letto nei risultati di ricerca): dal 1963 il tram non passò più da via Tuscolana
+- Ferrovie.it, due articoli: il tram 404 fece l'ultima corsa la tarda mattina del 15/2/1980
+DETTO CON PRUDENZA: «alla fine del 1963» (l'Unità dice 1964), «circa cinquemila persone» (una fonte per il numero, tre per i danni)
+NON DETTO: polemiche politiche, l'attentato citato dall'Unità
+ZONA: Cinecittà, Don Bosco = pagina Cinecittà (ricerca.py dove)
+VOCE: Umbriel (Gemini), una lettura, cut.py calma
+MONTAGGIO: CODA=1.2; musica vip-archi-curioso-01; crea_viaggio; suoni in nuovi/ci-metro.fx più motore, treno, folla e campane del magazzino
+RIUSO: tram bianco e azzurro n. 404, ruspe, transenne, strada che crolla a pezzi, buca con la metro, talpa meccanica, lumaca, calendario che corre, stazione con l'orologio, funzione cam()

@@ -1,0 +1,40 @@
+{
+ "nome": "ci-metro",
+ "rubrica": "perche",
+ "durata": 66.9,
+ "quando": "2026-12-29T21:06",
+ "movimento": 9.73,
+ "cambi": 60,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 15.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.99,
+ "prima_frase": "Perché un giorno, nel quartiere Cinecittà, sparì la via Tuscolana?",
+ "ultima_frase": "E a casa tua, chi se lo ricorda, il tram di Cinecittà?",
+ "parole_al_minuto": 129,
+ "pausa_media_s": 0.67,
+ "segui": [
+  25.6,
+  0.38
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  25.0,
+  0.37
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "la strada che crolla, il tram portato via con la gru, la talpa, l'ultima corsa e la prima metro"
+}
