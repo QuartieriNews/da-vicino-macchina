@@ -443,5 +443,88 @@
   "punteggio": 8.1,
   "id": "acilia--perche--perche-in-un-parco-di-acilia-c-e-un-torchio-degli-",
   "account": "acilia"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa spuntò negli anni Novanta vicino alla stazione di Acilia?",
+  "domanda": "Che cosa spuntò negli anni Novanta a circa 400 metri dalla stazione di Acilia?",
+  "a": "Una nave romana",
+  "b": "Un viadotto romano",
+  "c": "Un circo per le bighe",
+  "giusta": "b",
+  "gancio": "Acilia, anni Novanta. Scavano vicino alla stazione, e sotto terra c'è una cosa lunga quattrocento metri. Che cosa?",
+  "spiegazione": "Un viadotto romano: era l'antica via Ostiense, che lì passava sollevata tra due muri di tufo. La strada era larga circa cinque metri, con i basoli, e intorno c'erano le tombe.",
+  "raddoppio": "Un pezzo di quel viadotto è stato rimontato sopra una cosa moderna. Quale?",
+  "raddoppio_risposta": "Una galleria di oggi, tra la strada e la ferrovia.",
+  "epoca": "Roma antica e anni Novanta",
+  "tema": "scavi e strade",
+  "storia": "Negli anni Novanta, a circa 400 metri dalla stazione di Acilia, si scava lungo la via Ostiense. Viene fuori la strada degli antichi romani, quella che andava da Roma a Ostia. Ma non è una strada normale: è un viadotto, tra due muri fatti con grossi blocchi di tufo. Serviva a passare sopra una pendenza e alcuni piccoli corsi d'acqua. Era largo circa cinque metri, coperto di basoli, con le tombe ai lati. Se n'erano salvati 400 metri. Un pezzetto è stato ricostruito sopra una galleria moderna, tra la strada e la ferrovia.",
+  "legame": "Acilia, lungo la via Ostiense, a circa 400 metri dalla stazione di Acilia, verso ovest.",
+  "luogo": "Via Ostiense, a ovest della stazione di Acilia",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Ostia-antica.org, Via Ostiensis, sezione Acilia viaduct (J. T. Bakker, 2020)",
+    "url": "https://ostia-antica.org/vie/vie2.htm",
+    "conferma": "fatto: scavo intorno al 1994, 400 metri conservati, due muri di tufo, strada di circa 5 metri con basoli, tombe, pezzo ricostruito sopra una galleria"
+   },
+   {
+    "titolo": "Wikipedia, Acilia Sud",
+    "url": "https://it.wikipedia.org/wiki/Acilia_Sud",
+    "conferma": "legame: viadotto dell'antica via Ostiensis, ponte di età repubblicana, su via Ostiense"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Dire «negli anni Novanta», non l'anno preciso. La data del viadotto non è sicura: dire «romano» e basta. Con le coordinate di Wikipedia, sulla mappa dei quartieri cade nel Villaggio San Giorgio di Acilia.",
+  "verifica": "confermato dopo la correzione: «Negli anni Novanta» al posto di «Intorno al 1994» (l'anno ha una sola fonte, letta in riassunto); i 400 metri sono il tratto che si è conservato, non per forza tutto quello scavato; la distanza dalla stazione è «circa»; nel legame tolto Villaggio San Giorgio, che era dedotto dalla mappa e non scritto nelle fonti",
+  "punteggio": 8.35,
+  "id": "acilia--quizzone--che-cosa-spunto-negli-anni-novanta-vicino-alla-sta",
+  "account": "acilia"
+ },
+ {
+  "rubrica": "quizzone",
+  "legame": "Villaggio San Giorgio di Acilia, piazza Giovanni Segantini.",
+  "luogo": "Piazza Giovanni Segantini",
+  "titolo": "Che forma ha piazza Segantini ad Acilia?",
+  "domanda": "Piazza Segantini, ad Acilia: vista dall'alto che forma ha?",
+  "a": "Un esagono",
+  "b": "Un cerchio",
+  "c": "Una stella",
+  "giusta": "a",
+  "gancio": "Ad Acilia c'è una piazza che dall'alto sembra la cella di un alveare. Chi ci abita se n'è accorto?",
+  "spiegazione": "Un esagono: sei lati, con le case popolari tutte intorno e il giardino al centro. Siamo a San Giorgio di Acilia, nato nel 1955.",
+  "raddoppio": "San Giorgio all'inizio aveva un altro nome. Quale?",
+  "raddoppio_risposta": "Villaggio Giuliano. Ma a Roma ce n'era già un altro, e nel 1965 gli cambiarono nome.",
+  "epoca": "anni Cinquanta e Sessanta",
+  "tema": "case e piazze",
+  "storia": "A San Giorgio di Acilia le case popolari stanno intorno a una piazza, e insieme disegnano un esagono. In mezzo c'è piazza Segantini, con il giardino. Il quartiere nasce nel 1955 e si chiama Villaggio Giuliano. C'è un problema: a Roma un Villaggio Giuliano esiste già, dal 1948, dalle parti della Laurentina. Così nel 1965 quello di Acilia cambia nome, e diventa San Giorgio, come la sua parrocchia.",
+  "S": 7,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Vedi Roma in bici, scheda Acilia - Casal Palocco - Ostia (5 giugno 2011)",
+    "url": "https://www.vediromainbici.it/Storico/2011%20Schede/2011.06.05%20Acilia-CasalPalocco-Ostia.pdf",
+    "conferma": "legame e fatto: piazza Segantini a forma esagonale, giardino al centro, complesso INA-Casa San Giorgio, palazzine di tre piani"
+   },
+   {
+    "titolo": "Wikipedia, San Giorgio di Acilia",
+    "url": "https://it.wikipedia.org/wiki/San_Giorgio_di_Acilia",
+    "conferma": "legame, fatto e date: perimetro esagonale delle case popolari, Villaggio Giuliano nel 1955, nome San Giorgio nel 1965"
+   },
+   {
+    "titolo": "Wikipedia, Giuliano-Dalmata",
+    "url": "https://it.wikipedia.org/wiki/Giuliano-Dalmata",
+    "conferma": "fatto: l'altro Villaggio Giuliano di Roma, alla Laurentina, inaugurato nel 1948"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il 1955 e il 1965 di San Giorgio stanno solo su Wikipedia. Che il progetto sia di Enrico Del Debbio, l'architetto dello Stadio dei Marmi, lo dice una sola fonte: non usarlo.",
+  "verifica": "confermato dopo la correzione: l'esagono ha due fonti (Vedi Roma in bici e Wikipedia); tolto «messe in cerchio», che non sta nelle fonti e confonde con la risposta sbagliata «Un cerchio»; tolto «è il cuore di San Giorgio», che nessuna fonte dice. Attenzione: 1955 e 1965 per San Giorgio stanno solo su Wikipedia",
+  "punteggio": 8.3,
+  "id": "acilia--quizzone--che-forma-ha-piazza-segantini-ad-acilia",
+  "account": "acilia"
  }
 ]
