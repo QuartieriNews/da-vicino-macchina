@@ -58,6 +58,7 @@ Stesse regole di `REGOLE-AGENTI.md` della pagina «Soggetti da vicino» (leggerl
 `S` sorpresa, `L` legame con il posto, `E` episodio (o, per il Quizzone, quanto è giocabile); `punteggio` = media pesata 0,4·S + 0,35·L + 0,25·E. Sotto 7 non si consegna. Italiano semplice, frasi brevi.
 
 ## I passi del giro
+0. Guardare `piste.md`: storie già trovate per questa pagina, da finire per prime.
 1. `ricerca.py gia <account>` e, se c'è, il file della pagina `dati/<account>-<rubrica>.json` (non rifare quelle schede). Le `scelte` di Riccardo con una nota sono esempi da seguire.
 2. Si cerca e si scrivono le schede in `nuove.jsonl`: il 30% in più del minimo.
 3. **Verifica separata**: un agente nuovo, che non ha cercato, riceve solo le schede e riapre le fonti. Per ognuna scrive in `verifiche.jsonl` `{"titolo":"…","verifica":"confermato"}` oppure `"confermato dopo la correzione: …"` (con i campi corretti in `correzioni`), `"da rivedere: …"`, `"sbagliato: …"`.
