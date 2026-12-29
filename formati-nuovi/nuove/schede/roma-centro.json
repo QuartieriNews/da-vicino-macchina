@@ -1097,5 +1097,58 @@
   "punteggio": 9.0,
   "id": "roma-centro--quizzone--che-cosa-fecero-dentro-la-pancia-del-cavallo-dell-",
   "account": "roma-centro"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché il vigile di piazza Venezia spuntava da sotto terra?",
+  "domanda": "Perché a piazza Venezia la pedana del vigile spuntava da sotto terra?",
+  "gancio": "A piazza Venezia le macchine sono andate addosso alla pedana del vigile dodici volte in dieci anni. Così l'hanno fatta sparire sotto terra.",
+  "risposta": "Perché quella di prima era un blocco di cemento, fisso in mezzo all'incrocio. Di notte, senza il vigile sopra, i guidatori distratti non lo vedevano: dodici botte in dieci anni. Così nel 2006 ne hanno messa una che sale dal selciato solo quando serve.",
+  "dettaglio": "Prima avevano provato con le lampade a olio, con le barriere e con le strisce bianche e nere. Sembrava non servire a niente.",
+  "sotto": "Il traffico di piazza Venezia di notte e il blocco di cemento, tondo, alto quaranta centimetri, vuoto in mezzo all'incrocio; poi si vede sotto la strada: i pistoni spingono su la pedana con il vigile sopra, e la riportano giù quando non serve.",
+  "storia": "Una volta la pedana era di legno: a ogni turno il vigile se la portava in piazza a mano. Poi ne hanno fatta una fissa, tonda, di cemento, alta quaranta centimetri. Ma di notte, quando il vigile non c'è, chi guida distratto non la vede e ci sbatte contro: dodici volte in dieci anni. Provano con le lampade a olio, con le barriere, con le strisce bianche e nere: sembra non servire a niente. Nel 2006 arriva la soluzione: dei pistoni sotto la pedana, che la fanno salire e poi sparire nella strada. Nel 2012 Woody Allen la mette in un film, e il vigile sulla pedana è un vigile vero. Ma anche quella nuova si ferma: all'inizio del 2017 è fuori uso da un anno. Più tardi resta ferma un altro anno, mentre rifanno il selciato della piazza. Torna a marzo del 2021, e un giornale americano scrive che è l'ultima rimasta in città. I gesti sono un codice: due braccia tese con i palmi verso le macchine valgono un semaforo rosso.",
+  "legame": "Piazza Venezia, all'incrocio con via del Corso: al confine tra i rioni Pigna, Trevi e Campitelli, nel centro di Roma.",
+  "luogo": "Piazza Venezia, incrocio con via del Corso",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Italy Magazine, Traffic cops get vanishing pedestal (23 marzo 2006)",
+    "url": "https://www.italymagazine.com/featured-story/traffic-cops-get-vanishing-pedestal",
+    "conferma": "fatto e data: pedana tonda di cemento, 40 centimetri, colpita 12 volte in dieci anni; di notte e nelle ore tranquille i guidatori distratti non la vedono; lampade a olio, barriere e strisce senza effetto; pistoni idraulici sotto la pedana, in funzione prevista ad aprile 2006"
+   },
+   {
+    "titolo": "The Mercury News, Return of traffic cops to landmark brings joy (21 marzo 2021)",
+    "url": "https://www.pressreader.com/usa/the-mercury-news/20210321/281702617483917",
+    "conferma": "fatto: legno, poi cemento con un faretto su un palazzo vicino, gli automobilisti che ci sbattono, dal 2006 meccanica; ferma un anno per i lavori; ultima in città; gesto del rosso; Woody Allen e il vigile vero"
+   },
+   {
+    "titolo": "Roma.com, È tornato er Pizzardone (20 marzo 2021)",
+    "url": "https://www.roma.com/e-tornato-er-pizzardone-la-pedana-di-piazza-venezia-di-nuovo-in-funzione/",
+    "conferma": "fatto: il pulsante nella cassetta di un bar; fino al 2006 di legno e rimovibile, portata sul posto dal vigile; ferma da un anno"
+   },
+   {
+    "titolo": "Virgilio InItalia, A Roma torna la celebre pedana del pizzardone (17 marzo 2021)",
+    "url": "https://initalia.virgilio.it/pizzardone-piazza-venezia-roma-46400",
+    "conferma": "data e legame: fine anni Venti, legno, 2006, piazza Venezia, Woody Allen"
+   },
+   {
+    "titolo": "Wikipedia, Piazza Venezia (letta con l'API)",
+    "url": "https://it.wikipedia.org/wiki/Piazza_Venezia",
+    "conferma": "legame: la pedana all'incrocio con via del Corso, il confine dei tre rioni; fatto: Woody Allen e il vigile vero"
+   },
+   {
+    "titolo": "Wanted in Rome, No traffic podium in Piazza Venezia for one year (28 febbraio 2017)",
+    "url": "https://wantedinrome.com/news/broken-podium-leaves-piazza-venezia-without-traffic-director.html",
+    "conferma": "fatto e date: di legno e portata a mano, automatica dal 2006, fuori uso da un anno nel febbraio 2017"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Le dodici botte in dieci anni, i quaranta centimetri, le lampade a olio, le barriere e le strisce sono solo in Italy Magazine (23 marzo 2006); cemento e urti sono anche nel Mercury News (2021). Italy Magazine non dice se le botte sono venute prima o dopo lampade e strisce: non legarle in ordine. Non dire che la pedana era al buio: per il Mercury News la notte la illuminava un faretto. Per Roma.com fino al 2006 era di legno e si toglieva: contrasta con il cemento, ma la fonte del 2006 è di allora e pesa di più. L'articolo di Italy Magazine è uscito prima che la pedana nuova entrasse in funzione (prevista per aprile 2006); che sia del 2006 lo dicono anche Mercury News e Wanted in Rome. Il comando: per Italy Magazine doveva stare nella stazione di polizia che guarda la piazza, per Roma.com (2021) era un pulsante nella cassetta di un bar: non dirlo, o dire che le fonti non sono d'accordo. Quando è nata: per Italy Magazine quella di cemento era lì dal 1898, per Virgilio e Wanted in Rome la pedana è di fine anni Venti, per Blitz Quotidiano di metà anni Quaranta: non dire una data. Non si sa se la pedana è in funzione adesso, con il cantiere della metro C: usare il passato e non dire «oggi c'è» né «l'hanno tolta». Non citare il film di Sordi: le fonti si contraddicono. La domanda finale può essere: «Tu te lo ricordi?».",
+  "verifica": "confermato dopo la correzione: tolto l'ordine «prima lampade e strisce, poi dodici botte», che la fonte non dà; tolti «provato di tutto», «di giorno la vedono tutti» e la pedana «al buio» (per il Mercury News c'era un faretto); non la vedevano i guidatori distratti, non chiunque; nel 2017 era «fuori uso»",
+  "punteggio": 9.0,
+  "id": "roma-centro--perche--perche-il-vigile-di-piazza-venezia-spuntava-da-sot",
+  "account": "roma-centro"
  }
 ]
