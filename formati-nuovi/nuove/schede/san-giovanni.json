@@ -501,5 +501,58 @@
   "punteggio": 9.35,
   "id": "san-giovanni--scritto-qui--la-rissa-per-una-fetta-di-gruviera-in-ragazzi-di-v",
   "account": "san-giovanni"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché in via Magna Grecia c'è una spirale come al Guggenheim?",
+  "domanda": "Perché in via Magna Grecia c'è una spirale come quella del Guggenheim di New York?",
+  "gancio": "A San Giovanni c'è una spirale come quella del Guggenheim di New York. Ma qui non saliva la gente: salivano le macchine.",
+  "risposta": "Perché al piano terra c'era il mercato e sopra un garage, fino al tetto: le macchine salivano e scendevano su una doppia spirale.",
+  "dettaglio": "Quella di San Giovanni è stata aperta prima: il mercato e il garage aprirono il 16 novembre 1957, il Guggenheim il 21 ottobre 1959. E le finestre a denti di sega hanno un motivo: seguono le macchine, che erano parcheggiate di sbieco.",
+  "sotto": "Uno spaccato dell'edificio: in basso i banchi del mercato, sopra due piani di macchine messe di sbieco e altre sul tetto; di lato la doppia spirale con le macchine degli anni Cinquanta che salgono e quelle che scendono, senza incontrarsi. A sinistra, piccola, la spirale di New York per il confronto.",
+  "storia": "In via Magna Grecia c'è un edificio a triangolo con le finestre a denti di sega e una rampa rotonda. È il mercato Metronio. Al piano terra c'era posto per 190 banchi. Sopra c'era un garage di due piani, e si parcheggiava anche sul tetto. Le macchine giravano su una doppia spirale: una strada per chi entrava e una per chi usciva. L'edificio ha aperto il 16 novembre 1957, quasi due anni prima del museo Guggenheim di New York, famoso per la sua rampa a spirale. Lo ha realizzato l'ingegnere Riccardo Morandi. Anche la forma strana delle finestre viene dalle macchine: i posti erano in obliquo, e il muro li segue. Il garage è chiuso da anni. C'è un progetto per rimettere a posto tutto, con la fine dei lavori prevista per l'inizio del 2028.",
+  "legame": "Mercato Metronio, via Magna Grecia: sulla mappa cade nell'Appio San Giovanni, nel cuore della pagina.",
+  "luogo": "Mercato Metronio, via Magna Grecia",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Rome the Second Time, Riccardo Morandi's Metronio Market (22 luglio 2012)",
+    "url": "https://www.romethesecondtime.com/2012/07/riccardo-morandis-metronio-market.html",
+    "conferma": "legame e fatto: via Magna Grecia, 1957, la rampa rotonda del parcheggio, il confronto con il Guggenheim"
+   },
+   {
+    "titolo": "Wikipedia, Mercato Metronio",
+    "url": "https://it.wikipedia.org/wiki/Mercato_Metronio",
+    "conferma": "date e fatto: aperto il 16 novembre 1957, doppia spirale, prospetti a denti di sega per i posti in obliquo, autorimessa chiusa da anni"
+   },
+   {
+    "titolo": "Roma si trasforma, Redevelopment of the Metronio Market",
+    "url": "https://romasitrasforma.it/en/intervento/sustainability/redevelopment-metronio-market-magnagrecia-50",
+    "conferma": "attualità: progetto per il mercato e il parcheggio, fine lavori prevista nel primo trimestre 2028"
+   },
+   {
+    "titolo": "Wikipedia in inglese, Solomon R. Guggenheim Museum",
+    "url": "https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum",
+    "conferma": "data: anteprima per la stampa il 20 ottobre 1959, inaugurazione il giorno dopo, 21 ottobre"
+   },
+   {
+    "titolo": "Architectuul, Metronio Market (4 marzo 2018)",
+    "url": "https://architectuul.com/architecture/metronio-market",
+    "conferma": "fatto: mercato al piano terra con 190 banchi, garage nei due piani sopra, sul tetto e in parte nel sotterraneo, doppia elica con entrata e uscita separate"
+   },
+   {
+    "titolo": "Abitare a Roma, Parcheggio Metronio, al via la bonifica",
+    "url": "https://abitarearoma.it/parcheggio-metronio-al-via-la-bonifica-dopo-anni-di-abbandono-e-degrado-pronta-la-riqualificazione/",
+    "conferma": "fatto: 415 posti auto nel progetto di Morandi, anni di abbandono, la riqualificazione"
+   }
+  ],
+  "immagini": "Si disegna. Se serve una foto, cercare «Mercato Metronio» su Commons.",
+  "dubbi": "Dire «ha aperto prima», non «è stata inventata prima»: il Guggenheim era in progetto da anni. Per Wikipedia il disegno è di Florestano Di Fausto e la costruzione di Morandi; le altre fonti nominano solo Morandi: dire «l'ingegnere Riccardo Morandi». Non nominare Genova. I denti di sega e il giorno esatto vengono solo da Wikipedia. La fine dei lavori è una previsione: dire «prevista».",
+  "verifica": "confermato dopo la correzione: reggono le due date (16 novembre 1957 e 21 ottobre 1959), la doppia spirale, il garage chiuso da anni e la fine lavori prevista per il primo trimestre 2028. Dopo la verifica una quinta fonte (Architectuul) ha confermato il mercato al piano terra e il garage sopra, fino al tetto. I denti di sega e il giorno esatto vengono solo da Wikipedia.",
+  "punteggio": 8.7,
+  "id": "san-giovanni--perche--perche-in-via-magna-grecia-c-e-una-spirale-come-al",
+  "account": "san-giovanni"
  }
 ]
