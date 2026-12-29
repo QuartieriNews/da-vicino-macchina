@@ -594,5 +594,48 @@
   "punteggio": 8.65,
   "id": "casalotti--quizzone--che-cosa-concesse-un-papa-ai-maiali-di-casalotti",
   "account": "casalotti"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché la funivia di Casalotti non è mai partita?",
+  "domanda": "Perché a Casalotti la funivia sopra il Raccordo non è mai partita?",
+  "gancio": "Da Casalotti alla metro volando, sopra il Raccordo, con duecento cabine. Il progetto c'era già. E poi?",
+  "risposta": "Perché il Comune l'ha giudicata troppo piccola per tutta la gente che si sposta, e i soldi del ministero sono stati tolti: ora al suo posto si progetta una corsia per bus veloci.",
+  "dettaglio": "La funivia ci avrebbe messo 17 minuti e 34 secondi. I bus veloci che dovrebbero prenderne il posto? 17 minuti.",
+  "sotto": "Di profilo: in basso via di Boccea piena di macchine e il Raccordo; sopra, 41 piloni alti da 15 a 36 metri e le cabine da dieci posti che passano ogni dieci secondi; poi i piloni si cancellano e in basso si disegna la corsia dei bus.",
+  "storia": "A Casalotti il traffico è un problema da decenni. Allora qualcuno pensa di passarci sopra. Una funivia: quasi 4 chilometri, 7 stazioni, 41 piloni, alti da 15 a 36 metri. Circa 200 cabine da dieci posti, una ogni dieci secondi, sopra il Grande Raccordo Anulare. Da Casalotti a Battistini in 17 minuti e 34 secondi. Costo stimato: quasi 110 milioni di euro. Ma per il Comune trasporta troppo poca gente, e il progetto finisce in soffitta. Nel 2026 si passa a un'altra idea: 400 mila euro per disegnare una corsia tutta per i bus, lunga circa 5 chilometri. Per ora è solo un progetto, e i cantieri non ci sono.",
+  "legame": "Casalotti: il capolinea era previsto a Casalotti, vicino al Raccordo; tra le fermate anche Montespaccato e Collina delle Muse.",
+  "luogo": "via di Boccea, vicino al Raccordo",
+  "S": 8,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Roma Metropolitane, Funivia Battistini-Casalotti",
+    "url": "https://www.romametropolitane.it/articolo.asp?CodMenu=10721&CodArt=10740",
+    "conferma": "legame e fatto: 3,85 km, 7 stazioni, 41 piloni da 15 a 36 metri, 200 cabine da 10, 17 minuti e 34 secondi, 109,6 milioni, sopra il Raccordo"
+   },
+   {
+    "titolo": "Odissea Quotidiana, BALS Casalotti-Battistini (7/7/2026)",
+    "url": "https://www.odisseaquotidiana.com/2026/07/bals-casalotti-battistini-la-regione-lazio-finanzia-400mila-euro-per-la-progettazione.html",
+    "conferma": "fatto e data: 400 mila euro per il progetto dei bus al posto della funivia"
+   },
+   {
+    "titolo": "Abitare a Roma, Casalotti-Battistini, addio funivia",
+    "url": "https://abitarearoma.it/casalotti-battistini-addio-funivia-pronti-400mila-euro-per-progettare-il-bus-rapid-transit/",
+    "conferma": "fatto: funivia bocciata perché troppo piccola, 5,3 km di corsia per i bus, niente cantieri subito"
+   },
+   {
+    "titolo": "Carmen Pernicola, Dalla filovia della Laurentina a Casalotti-Battistini (5/8/2026)",
+    "url": "https://carmenpernicola.substack.com/p/dalla-filovia-della-laurentina-a",
+    "conferma": "fatto: soldi tolti nel dicembre 2025, bus in 17 minuti ogni 4"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Tema discusso: nessun nome di politico o di giunta, solo i fatti. I 17 minuti dei bus e il taglio dei soldi nel dicembre 2025 stanno in una fonte sola. Il progetto dei bus è una previsione: dire «si progetta». Le fermate dei bus sono 8 o 10 a seconda della fonte: non dirle.",
+  "verifica": "confermato dopo la correzione: tutti i numeri della funivia reggono (Roma Metropolitane: 3,85 km, 7 stazioni, 41 piloni da 15 a 36 metri, circa 200 cabine da 10, una ogni 10 secondi, 17 minuti e 34 secondi, 109,6 milioni); bocciatura per la capienza e corsia di 5,3 km reggono (Abitare a Roma). Corretto il gancio: le duecento cabine sono in tutto, non sopra il Raccordo, e c'era un progetto di fattibilità, non «tutto disegnato». Tolto «luglio» 2026: il mese non è nelle pagine aperte, e una fonte dice che la gara per il progetto dei bus è partita già nel giugno 2026. Tolto «via di Boccea è ferma»: Wikipedia parla di grossi problemi di traffico per decenni. In una fonte sola (Carmen Pernicola): i 17 minuti dei bus e i soldi del ministero tolti nel dicembre 2025. «I cantieri non ci sono» vale per le fonti dell'estate 2026: da ricontrollare prima di pubblicare.",
+  "punteggio": 8.7,
+  "id": "casalotti--perche--perche-la-funivia-di-casalotti-non-e-mai-partita",
+  "account": "casalotti"
  }
 ]
