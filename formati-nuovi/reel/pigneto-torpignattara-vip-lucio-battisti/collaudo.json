@@ -1,0 +1,36 @@
+{
+ "nome": "pt-battisti",
+ "rubrica": "vip",
+ "durata": 53.6,
+ "quando": "2026-12-29T03:53",
+ "movimento": 7.65,
+ "cambi": 48,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 7.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.47,
+ "prima_frase": "Al Pigneto, Lucio Battisti suonava in terrazza, per i vicini di casa.",
+ "ultima_frase": "E nel tuo palazzo, chi suonava?",
+ "parole_al_minuto": 135,
+ "pausa_media_s": 0.58,
+ "segui": [
+  27.2,
+  0.51
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
