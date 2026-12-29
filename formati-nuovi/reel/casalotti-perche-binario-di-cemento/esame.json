@@ -1,0 +1,40 @@
+{
+ "nome": "ca-binario",
+ "rubrica": "perche",
+ "durata": 58.9,
+ "quando": "2026-12-29T04:55",
+ "movimento": 10.5,
+ "cambi": 60,
+ "fermo": 1,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 11.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.44,
+ "prima_frase": "A Montespaccato c'è un binario. Ma è di cemento!",
+ "ultima_frase": "E tu, quel cemento, l'avevi mai notato?",
+ "parole_al_minuto": 143,
+ "pausa_media_s": 0.66,
+ "segui": [
+  30.7,
+  0.52
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  30.4,
+  0.52
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "la locomotiva di carta si strappa e sotto resta il binario di cemento; viaggio unico oggi/1937/fronte/sotto il camion; ruotine e sterzo si capiscono anche senza voce; i cartelli dei rimorchi si danno il cambio svelti"
+}
