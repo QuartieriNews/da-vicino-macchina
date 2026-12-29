@@ -1,0 +1,40 @@
+{
+ "nome": "cine-bugia",
+ "rubrica": "il-quizzone",
+ "durata": 65.0,
+ "quando": "2026-12-29T19:13",
+ "movimento": 3.8,
+ "cambi": 20,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -1.4,
+ "inizio_movimento": 3.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.99,
+ "prima_frase": "Nel quartiere Cinecittà, una mamma ha detto una bugia enorme a Hollywood!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 111,
+ "pausa_media_s": 0.93,
+ "segui": [
+  16.3,
+  0.25
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  33.3,
+  0.51
+ ],
+ "parole_capite": 0.87,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "La nuvoletta della mamma che si gonfia fino a spingere via il regista parte dal primo fotogramma; la storia si segue anche senza audio (macché, 15 anni, chi è?, bluff scoperto, eccola là dietro). Punti meno forti: chi conosce Sophia Loren indovina presto, e il conto alla rovescia è fermo come negli altri Quizzoni."
+}
