@@ -1,5 +1,8 @@
 # «Che è successo?» · le notizie del quartiere (dal 29/12/2026)
 
+> **FERMO dal 29/12/2026, 19:16.** Riccardo ha visto i due stili («Dall'alto» e «La palina») e non gli piace nessuno dei due: «per il formato notizie aspetta». Nessun reel di notizie e nessuna attività di raccolta finché non sceglie uno stile nuovo con lui. I due stili restano qui solo come archivio: non si usano.
+
+
 Riccardo, 29/12, 18:19 e 18:27: un reel che racconti **un paio di notizie della settimana del quartiere**; si parte con **tutte le pagine che escono**; un'attività programmata trova le notizie e scrive i testi.
 **A che punto siamo:** la grafica è in attesa del sì di Riccardo. Finché non c'è, si scrivono **solo i testi**: nessuna voce, nessun video, niente nel pacco.
 

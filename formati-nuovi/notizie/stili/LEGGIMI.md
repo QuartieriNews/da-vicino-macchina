@@ -1,4 +1,7 @@
 # Le due prove di grafica per «Che è successo?» (29/12/2026, in attesa della scelta di Riccardo)
+
+> **FERMO dal 29/12/2026, 19:16.** Riccardo ha visto i due stili («Dall'alto» e «La palina») e non gli piace nessuno dei due: «per il formato notizie aspetta». Nessun reel di notizie e nessuna attività di raccolta finché non sceglie uno stile nuovo con lui. I due stili restano qui solo come archivio: non si usano.
+
 - `alto/` «Dall'alto»: il quartiere vero in 3D (motore della cartella `roma` del repository pubblico quartierinews.it: palazzi del 2020, Geoportale di Roma Capitale, e OpenStreetMap: vanno nei crediti). Un raggio accende il posto della notizia, il tram è una linea che si accende. Serve la posizione giusta di ogni notizia. Circa 1 secondo e mezzo per fotogramma: 20 secondi di video = 15 minuti di lavoro.
 - `palina/` «La palina»: il display luminoso di una fermata inventata (nessun marchio), chi aspetta di spalle, un mezzo che passa e cambia notizia. I caratteri a punti funzionano solo alle misure di `TAG` in scena.js; una riga regge 130 punti (la console scrive «LARGO» se non ci sta). 20 secondi di video = 2 minuti e mezzo.
 - Per vederle: copiare la cartella con i font in `f/` (bebas, inter, instrument serif, jersey 10, 15 e 20, barlow condensed, da fontsource) e, per `alto`, `motore.js`, `earcut.js`, `lab.js`, `dati.json` e la cartella `roma` del sito; `python3 -m http.server 8137` (palina 8138), poi `node rendi.mjs scena.html uscita.mp4`, oppure `… scena.html out/p 0,2,5` per i fotogrammi. `mix.py` mette musica ed effetti del magazzino.
