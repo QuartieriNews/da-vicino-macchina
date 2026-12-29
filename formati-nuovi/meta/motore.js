@@ -1,6 +1,6 @@
 // motore.js: carica e programma un reel nel composer di Business Suite. Dati in cap.json: {c,pag,d:'25/12/2026',dl:'25 December 2026',h,m,n,peso}
 window.__w=ms=>new Promise(r=>setTimeout(r,ms));
-window.__b=(t,giu)=>[...document.querySelectorAll('[role=button],button,[role=radio]')].find(e=>e.innerText.trim()===t&&(!giu||e.getBoundingClientRect().top>500));
+window.__b=(t,giu)=>[...document.querySelectorAll('[role=button],button,[role=radio]')].find(e=>e.innerText.trim()===t&&(!giu||e.getBoundingClientRect().top>innerHeight*.6));
 window.__leggi=()=>[...document.querySelectorAll('input')].filter(i=>/\d\d\/\d\d\/\d{4}|\d Jan|\d Dec/.test(i.value)).map(i=>i.value).join(' ')+' | '+[...document.querySelectorAll('[role=spinbutton]')].map(e=>e.getAttribute('aria-valuenow')).join(' ');
 window.__carica=async()=>{ window.__cok=false; window.__atteso='-'; try{
   window.__q=JSON.parse(await __p['cap.json'].text()); const q=__q;
