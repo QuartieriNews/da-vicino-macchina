@@ -1,0 +1,40 @@
+{
+ "nome": "sg-cavallo",
+ "rubrica": "il-quizzone",
+ "durata": 67.8,
+ "quando": "2026-12-29T16:17",
+ "movimento": 4.64,
+ "cambi": 24,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 6.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.98,
+ "prima_frase": "A San Giovanni si fermò un uomo inseguito da quattro eserciti!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 115,
+ "pausa_media_s": 0.84,
+ "segui": [
+  6.1,
+  0.09
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  26.4,
+  0.39
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Il cavaliere nero al galoppo e i quattro eserciti con le bandiere arrivano al secondo 2; ritratto vero nella risposta, Porta San Giovanni e carta d'Italia chiare anche senza audio. Punto debole: nel conto e nell'invito la scena resta ferma sulle carte; movimento 4,6 come gli altri Quizzoni"
+}
