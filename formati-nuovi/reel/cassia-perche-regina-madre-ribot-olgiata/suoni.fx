@@ -1,0 +1,14 @@
+scricchio 5.35 -11
+botto 6.1 -11
+raggio 11.1 -12
+blocco 25.0,25.2,25.4,25.6,25.8 -14
+riser 28.2 -16
+botto 32.45 -8
+raggio 34.6 -10
+nota4 34.75 -11
+vento 43.4 -11
+nota1 45.2 -13
+nota2 45.5 -13
+nota3 45.8 -13
+raggio 50.9 -12
+tic 60.4 -10

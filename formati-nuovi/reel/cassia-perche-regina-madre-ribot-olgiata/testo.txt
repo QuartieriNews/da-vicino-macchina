@@ -1,0 +1,29 @@
+Perché la regina madre d'Inghilterra venne fino all'Olgiata, per entrare in una stalla?
+È l'aprile del 1959. Dopo giorni di pioggia esce il sole, e un'auto sale sulla Cassia.
+Le ville e il golf non ci sono ancora. Qui ci sono prati, e cavalli.
+E in quella stalla c'è lui: Ribot.
+Ha corso 16 volte. Indovina quante ne ha perse?
+Ma prima, segui la nostra pagina!
+Nessuna! 16 corse, 16 vittorie.
+Una volta, in Inghilterra, davanti c'era il cavallo di sua figlia: la regina Elisabetta.
+Ribot lo supera, e vince con 5 lunghezze!
+E perché un campione così stava proprio all'Olgiata?
+Per l'erba! Qui a metà febbraio è già verde, e i puledri ci passavano l'inverno.
+Poi Ribot parte per l'America. E su quei prati arriva il golf.
+E tu, dei cavalli dell'Olgiata, avevi mai sentito parlare?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «La regina madre d'Inghilterra, all'Olgiata, in una stalla?»
+
+FONTI (aperte o lette il 29/12/2026)
+- Daily Racing Form, 1/5/1959, «Royalty Charmed By Ribot, Braque» (D. McGowan, da Roma; testo letto nei risultati di ricerca dell'archivio dell'Università del Kentucky, la pagina oggi rimanda ad archive.org): dopo quattro giorni di tempo brutto esce il sole per la visita della regina madre ai cavalli Ribot e Braque, all'Olgiata del marchese Incisa, «alle porte di Roma»; quindici minuti nei box; l'erba e i puledri che prima arrivavano d'inverno. Il giornale scrive «Princess Elizabeth»: è un errore, la principessa in viaggio era Margaret
+- Icharta, fotografia del 1959 «Principessa Margaret, Regina Madre visitano allevamento marchesi Incisa»; British Pathé e Archivio Luce (arrivo a Ciampino sotto la pioggia il 20/4/1959)
+- Cavallo Magazine, «Razza Dormello-Olgiata, la casa dei campioni»: puledri da Dormello da ottobre ad aprile-maggio, 20-30 giorni di freddo l'anno, pascoli verdi a metà febbraio, Ribot stallone all'Olgiata, proprietà poi venduta
+- Ippodromo di San Rossore, «Ribot»: Ascot 21/7/1956, High Veldt della regina Elisabetta davanti fino agli ultimi 400 metri, Ribot vince con 5 lunghezze; 16 vittorie, imbattuto. Sky Sport: 16 su 16, 1954-1956
+- Wikipedia (API) «Olgiata»: ai Chigi, poi 1930 agli Incisa; urbanizzata dopo la convenzione del 1968. 1golf.eu, GolfPass: campo inaugurato nel 1961
+- Thoroughbred Daily News e Wikipedia: accordo del 1959 con J. Galbreath, Kentucky
+DETTO CON PRUDENZA: «Le ville e il golf non ci sono ancora» (golf 1961, ville dagli anni Sessanta)
+NON DETTO: il delitto dell'Olgiata (cronaca nera), la cifra dell'accordo
+ZONA: Olgiata = pagina Cassia (ricerca.py dove)
+VOCE: Vindemiatrix (Gemini), una lettura, cut.py calma; tolta la riga «A bordo ci sono la regina madre e la principessa Margaret» (lo dice già il gancio, lo mostra il disegno); accorciata di 0,15 s la pausa nella prima riga
+MONTAGGIO: CODA=1.2; musica vip-archi-elegante-01; crea_viaggio; suoni in nuovi/cs-ribot.fx più pioggia, motore, galoppo e applausi del magazzino
+RIUSO: scuderia con le porte, testa di cavallo che esce, auto nera con i passeggeri, fantini con le casacche, tribuna di Ascot, ferri di cavallo, funzione cam()

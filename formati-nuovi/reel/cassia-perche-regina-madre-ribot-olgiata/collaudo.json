@@ -1,0 +1,40 @@
+{
+ "nome": "cs-ribot",
+ "rubrica": "perche",
+ "durata": 67.0,
+ "quando": "2026-12-29T20:31",
+ "movimento": 7.47,
+ "cambi": 45,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.5,
+ "inizio_movimento": 12.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.15,
+ "prima_frase": "Perché la regina madre d'Inghilterra venne fino all'Olgiata, per entrare in una stalla?",
+ "ultima_frase": "E tu, dei cavalli dell'Olgiata, avevi mai sentito parlare?",
+ "parole_al_minuto": 125,
+ "pausa_media_s": 0.69,
+ "segui": [
+  22.4,
+  0.33
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  28.8,
+  0.43
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "la regina madre e Ribot nella stalla dell'Olgiata, Ascot, l'erba d'inverno, il golf"
+}
