@@ -1,0 +1,40 @@
+{
+ "nome": "ma-piani",
+ "rubrica": "perche",
+ "durata": 55.1,
+ "quando": "2026-12-29T07:16",
+ "movimento": 7.79,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 4.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.97,
+ "prima_frase": "Alla Magliana i primi due piani dei palazzi dovevano finire sottoterra!",
+ "ultima_frase": "E tu, a che piano sei cresciuto?",
+ "parole_al_minuto": 144,
+ "pausa_media_s": 0.65,
+ "segui": [
+  20.8,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  20.3,
+  0.37
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La terra sale e copre due piani dal primo fotogramma; un mondo solo in sezione, dal fiume al campo di carciofi sotto terra; l'attesa del camion regge la pausa dell'invito. I palazzi si somigliano un po' tra una scena e l'altra."
+}
