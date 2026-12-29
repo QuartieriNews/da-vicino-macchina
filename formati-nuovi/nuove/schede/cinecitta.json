@@ -1043,5 +1043,53 @@
   "punteggio": 7.65,
   "id": "cinecitta--scritto-qui--storie-di-uno-scemo-di-guerra-di-ascanio-celestini",
   "account": "cinecitta"
+ },
+ {
+  "titolo": "Perché nel Parco degli Acquedotti c'è un laghetto?",
+  "domanda": "Perché nel Parco degli Acquedotti c'è un laghetto?",
+  "gancio": "Nel Parco degli Acquedotti c'è un laghetto con le tartarughe. E quell'acqua la manda un papa di quattro secoli fa.",
+  "risposta": "Perché l'acquedotto Felice, quello di papa Sisto V, funziona ancora: porta acqua soprattutto per irrigare. Un suo ramo arriva nel parco e riempie il laghetto.",
+  "dettaglio": "Quando lo costruirono, l'acqua tornava indietro. L'architetto aveva sbagliato la pendenza: il papa aveva già speso 100.000 scudi per niente, e affidò tutto a Giovanni Fontana.",
+  "sotto": "Il condotto del papa tagliato a metà, con l'acqua che ci corre dentro ancora oggi; un ramo che esce di lato e riempie il laghetto; prima ancora, l'acqua che arriva a metà strada, si ferma e torna indietro, con il papa che ha già speso 100.000 scudi per niente.",
+  "storia": "1585: Felice Peretti diventa papa Sisto V. A fine maggio compra le sorgenti e fa partire i lavori per un acquedotto, che prende il suo nome, Felice. Il primo architetto sbaglia la pendenza: l'acqua torna indietro. Il papa ha già speso 100.000 scudi per niente. Arriva Giovanni Fontana, cerca sorgenti più alte e nel 1586 l'acqua arriva a Roma. Nel 1587 l'opera è finita. Per costruirla buttano giù pezzi degli acquedotti antichi. Oggi il Felice serve ancora, soprattutto per irrigare, e un suo ramo riempie il laghetto del parco. Il corso d'acqua che parte dal laghetto segue un fosso ancora più vecchio: la marrana dell'Acqua Mariana, scavata nel 1122 per ordine di papa Callisto II. Per un periodo l'acqua si è fermata e il laghetto ha sofferto. Nel 2024 oltre 17.000 persone lo hanno votato tra i Luoghi del Cuore del FAI: il più votato di Roma.",
+  "legame": "Parco degli Acquedotti, via Lemonia (quartiere Appio Claudio, della pagina Cinecittà).",
+  "luogo": "Parco degli Acquedotti, via Lemonia",
+  "S": 9,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "FAI, Il laghetto del Parco degli Acquedotti",
+    "url": "https://fondoambiente.it/luoghi/parco-degli-acquedotti-roma",
+    "conferma": "legame e fatto: il Felice in funzione per l'irrigazione, il ramo che alimenta il laghetto, il corso d'acqua sulla marrana, pesci e tartarughe, la lunga interruzione dell'acqua"
+   },
+   {
+    "titolo": "Finestre sull'Arte, Parco degli Acquedotti, 8 luoghi",
+    "url": "https://www.finestresullarte.info/viaggi/parco-degli-acquedotti-roma-cosa-vedere-8-luoghi",
+    "conferma": "fatto e data: Felice 1585-1587, gli errori corretti da Fontana, i piloni dell'Acqua Marcia, la marrana del 1122 di Callisto II"
+   },
+   {
+    "titolo": "Andrea Pollett, Roman Monographies, Aqueducts",
+    "url": "https://www.oocities.org/it/mp_pollett/roma-aq4.htm",
+    "conferma": "fatto: l'acqua che torna indietro, il papa infuriato, Fontana e le sorgenti più alte"
+   },
+   {
+    "titolo": "GreenMe, Il Parco degli Acquedotti Luogo del Cuore (gennaio 2026)",
+    "url": "https://www.greenme.it/?p=1343349",
+    "conferma": "fatto: 17.251 voti, 24° posto in Italia, il più votato di Roma, 106 mila euro per il recupero"
+   },
+   {
+    "titolo": "Wikipedia, Acquedotto Felice",
+    "url": "https://it.wikipedia.org/wiki/Acquedotto_Felice",
+    "conferma": "fatto e data: 1585-1587, gravi errori di progetto, Bartolini sostituito da Fontana"
+   }
+  ],
+  "immagini": "Coordinate 41.848, 12.559.",
+  "dubbi": "Il nome del primo architetto cambia da una fonte all'altra (Bartolani, Bortolani, Bartolini): meglio dire «il primo architetto». L'errore riguarda tutto l'acquedotto, non un punto del parco. A che punto sono i lavori del recupero non si sa: non dirlo. Quando è stato fatto il laghetto non si sa.",
+  "rubrica": "perche",
+  "verifica": "confermato dopo la correzione. Riscontrato (FAI, GreenMe, Wikipedia: Acquedotto Felice, Fontana dell'Acqua Felice, Parco degli Acquedotti, Acquedotti di Roma): un ramo del Felice, ancora in funzione soprattutto per irrigare, riempie il laghetto; pesci e tartarughe; l'acqua che tornava indietro; Fontana e le sorgenti più alte; il fosso del 1122 di Callisto II; 17.251 voti nel censimento 2024, il più votato di Roma. Sbagliato: l'acqua arriva a Roma già nel 1586 (il 1587 è l'anno in cui l'opera è finita). Non trovato nelle fonti riaperte, quindi tolto: il papa «furioso» (la fonte dice che aveva speso invano 100.000 scudi) e i piloni dell'Acqua Marcia che fanno da base. Incerto, quindi tolto dalla risposta: l'acqua che oggi scende a cascata nel ruscello (il FAI dice che «dovrebbe» farlo e che il sistema va recuperato). Tolto anche il nome del primo architetto, che cambia da fonte a fonte. Non riaperte: Finestre sull'Arte e Pollett.",
+  "punteggio": 9.35,
+  "id": "cinecitta--perche--perche-nel-parco-degli-acquedotti-c-e-un-laghetto",
+  "account": "cinecitta"
  }
 ]
