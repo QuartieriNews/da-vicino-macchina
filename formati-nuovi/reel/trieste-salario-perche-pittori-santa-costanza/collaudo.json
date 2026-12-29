@@ -1,0 +1,40 @@
+{
+ "nome": "ts-pittori",
+ "rubrica": "perche",
+ "durata": 64.5,
+ "quando": "2026-12-29T03:00",
+ "movimento": 9.43,
+ "cambi": 58,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.3,
+ "inizio_movimento": 4.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.04,
+ "prima_frase": "Perché, al quartiere Trieste, i pittori brindavano davanti a una tomba?",
+ "ultima_frase": "E tu, che soprannome hai tra i tuoi amici?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.67,
+ "segui": [
+  25.1,
+  0.39
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  30.0,
+  0.46
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Fatto strano subito a voce e a schermo; un mondo solo in sezione (osteria, cantina, chiesa, dentro il sarcofago, la strada dei buoi); la risposta (Bacco) arriva dopo l'invito e poi si ribalta (Costantina). La scritta «rosso» riascoltata: e' giusta."
+}
