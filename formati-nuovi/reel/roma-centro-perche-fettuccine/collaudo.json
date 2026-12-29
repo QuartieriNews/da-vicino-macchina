@@ -1,0 +1,40 @@
+{
+ "nome": "roma-centro-perche-fettuccine",
+ "rubrica": "perche",
+ "durata": 66.9,
+ "quando": "2026-12-29T15:50",
+ "movimento": 10.92,
+ "cambi": 64,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 15.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.45,
+ "prima_frase": "Nel centro di Roma, sotto l'Altare della Patria, c'è scritto: Fettuccine.",
+ "ultima_frase": "E tu, che piatto scriveresti su quel muro?",
+ "parole_al_minuto": 123,
+ "pausa_media_s": 0.65,
+ "segui": [
+  32.3,
+  0.48
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  31.9,
+  0.48
+ ],
+ "parole_capite": 0.99,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "La fettuccina che scende sotto l'Altare della Patria si capisce anche senza audio e guida tutto il viaggio; il piatto sognato, il lupo e il gatto sono i momenti migliori; mezzo secondo di gatto fermo accanto al palo dei pompieri nel passaggio; la fame e' detta come probabile"
+}
