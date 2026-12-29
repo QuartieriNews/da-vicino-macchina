@@ -1,0 +1,36 @@
+{
+ "nome": "mg-morandi",
+ "rubrica": "chi-era",
+ "durata": 54.6,
+ "quando": "2026-12-29T03:18",
+ "movimento": 5.55,
+ "cambi": 33,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 5.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.15,
+ "prima_frase": "Alla Magliana c'è un ponte Morandi, e forse ci passi sopra.",
+ "ultima_frase": "E tu, al Maestoso, che film hai visto?",
+ "parole_al_minuto": 149,
+ "pausa_media_s": 0.59,
+ "segui": [
+  17.9,
+  0.33
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
