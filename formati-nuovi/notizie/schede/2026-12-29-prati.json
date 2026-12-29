@@ -1,0 +1,100 @@
+{
+ "id": "notizie-prati-2026-12-29",
+ "quartiere": "prati",
+ "scritta": "2026-12-29",
+ "vale_fino": "2027-01-12",
+ "stato": "testo pronto",
+ "gancio": "Vicino a Prati c'è una piazza che vuole diventare viola. Senza una goccia di vernice.",
+ "gancio_schermo": [
+  "VICINO A PRATI",
+  "UNA PIAZZA VUOLE",
+  "DIVENTARE VIOLA."
+ ],
+ "notizie": [
+  {
+   "titolo": "Un viale di jacarande nel progetto per piazza dei Prati degli Strozzi",
+   "fatto": "A dicembre 2026 il Municipio I ha presentato in un incontro pubblico il progetto per rifare piazza dei Prati degli Strozzi, nel quartiere Della Vittoria, nato da un percorso con i residenti. Sono previsti 26 alberi nuovi, tra cui un viale di jacarande, 58 aiuole fiorite, tre aree gioco rinnovate con pavimento morbido e luci a LED. Sono previsti anche la conservazione degli alberi che ci sono già e il recupero della fila storica di pioppi lungo il bordo della piazza. L'inizio dei lavori è previsto tra gennaio e febbraio 2027; la data della fine e il costo non ci sono nelle fonti lette. La jacaranda è un albero del Sud America con i fiori viola-blu.",
+   "quartiere": "Della Vittoria",
+   "luogo": "piazza dei Prati degli Strozzi",
+   "lat": 41.91522,
+   "lon": 12.45548,
+   "quando": "notizia del 15 dicembre 2026; inizio dei lavori previsto tra gennaio e febbraio 2027",
+   "numeri": [
+    {
+     "grande": "26 ALBERI",
+     "piccolo": "nuovi, con un viale di jacarande"
+    },
+    {
+     "grande": "58 AIUOLE",
+     "piccolo": "fiorite"
+    },
+    {
+     "grande": "3 AREE GIOCO",
+     "piccolo": "rinnovate"
+    },
+    {
+     "grande": "GEN-FEB 2027",
+     "piccolo": "l'inizio dei lavori previsto dal Municipio"
+    }
+   ],
+   "che_cambia": "Tra gennaio e febbraio dovrebbe aprire il cantiere; il progetto prevede alberi nuovi, aiuole fiorite e giochi rinnovati.",
+   "fonti": [
+    {
+     "nome": "Abitare a Roma",
+     "url": "https://abitarearoma.it/piazza-dei-prati-degli-strozzi-presentato-il-piano-di-riqualificazione-26-alberi-58-aiuole-e-tre-aree-giochi/",
+     "data": "2026-12-15",
+     "tipo": "giornale di zona",
+     "conferma": "26 alberi nuovi, viale di jacarande, 58 aiuole, 3 aree gioco rinnovate, percorso con i residenti, inizio dei lavori tra gennaio e febbraio 2027"
+    },
+    {
+     "nome": "Dimensione Suono Roma",
+     "url": "https://www.dimensionesuonoroma.it/news/le-notizie-dalla-capitale/riqualificazione-piazza-dei-prati-degli-strozzi-roma-progetto-lavori-2027/",
+     "data": "2026-12-15",
+     "tipo": "giornale",
+     "conferma": "stessi numeri e stesse date"
+    },
+    {
+     "nome": "Il Quotidiano del Sud (Adnkronos)",
+     "url": "https://www.quotidianodelsud.it/2026/12/15/municipio-i-centro-presentato-nuovo-progetto-riqualificazione-di-piazza-dei-prati-degli-strozzi",
+     "data": "2026-12-15",
+     "tipo": "agenzia",
+     "conferma": "stessi numeri e stesse date, dal Municipio I; conservazione degli alberi e recupero dei pioppi"
+    },
+    {
+     "nome": "Vivere Roma",
+     "url": "https://www.vivereroma.org/2026/12/18/notizie-dal-comune-e-dai-municipi-di-roma-18-22-dicembre/222533",
+     "data": "2026-12-28",
+     "tipo": "giornale",
+     "conferma": "raccolta di notizie aggiornata il 28 dicembre: 26 alberi, viale di jacarande, lavori tra gennaio e febbraio 2027"
+    },
+    {
+     "nome": "Regione Emilia-Romagna, scheda della jacaranda",
+     "url": "https://serviziambiente.regione.emilia-romagna.it/abalberi/jacaranda_mimosifolia/jacaranda_mimosifolia.pdf",
+     "data": "",
+     "tipo": "diretta",
+     "conferma": "la jacaranda viene da Bolivia e Argentina"
+    },
+    {
+     "nome": "greenMe",
+     "url": "https://www.greenme.it/casa-e-giardino/coltivare/jacaranda-come-coltivare-e-prendersi-cura-dellalbero-dei-fiori-blu-e-viola/",
+     "data": "",
+     "tipo": "giornale",
+     "conferma": "albero del Sud America, fiori viola-blu"
+    },
+    {
+     "nome": "Wikipedia (API), Pietre d'inciampo nel centro storico di Roma",
+     "url": "https://it.wikipedia.org/wiki/Pietre_d%27inciampo_nel_centro_storico_di_Roma",
+     "data": "2026-11-11",
+     "tipo": "posizione",
+     "conferma": "coordinate del civico 23 della piazza"
+    }
+   ],
+   "dubbi": "I giornali riprendono tutti il comunicato del Municipio: quante jacarande, dove di preciso e il giorno dell'incontro pubblico non sono detti. Prima di produrre il reel guardare se il cantiere è già partito."
+  }
+ ],
+ "testo": "Vicino a Prati c'è una piazza che vuole diventare viola. Senza una goccia di vernice. Siamo nel quartiere Della Vittoria, in piazza dei Prati degli Strozzi. A dicembre è stato presentato il progetto per rifarla, nato insieme a chi ci abita. Sono previsti ventisei alberi nuovi, cinquantotto aiuole fiorite e tre aree gioco rinnovate. La vecchia fila di pioppi, lungo il bordo, sarà recuperata. Da dove viene il viola ve lo diciamo subito, ma prima segui la nostra pagina. Viene da un albero del Sud America, la jacaranda: quando fiorisce sembra una nuvola viola. Il progetto ne prevede un viale intero. I lavori, dice il Municipio, dovrebbero cominciare tra gennaio e febbraio. Per i fiori ci vorrà un po' di pazienza. E nella vostra piazza, a Prati, che cosa è cambiato di recente?",
+ "domanda": "E nella vostra piazza, a Prati, che cosa è cambiato di recente?",
+ "didascalia": "Vicino a Prati c'è una piazza che vuole diventare viola. Senza una goccia di vernice.\n\nIn piazza dei Prati degli Strozzi, nel quartiere Della Vittoria, il progetto prevede 26 alberi nuovi, 58 aiuole fiorite e tre aree gioco rinnovate. E un viale di jacarande.\nI lavori dovrebbero cominciare tra gennaio e febbraio 2027, dice il Municipio.\n\nE nella vostra piazza, a Prati, che cosa è cambiato di recente?\nScrivilo nei commenti.\n\nFonti: Abitare a Roma, Dimensione Suono Roma, Il Quotidiano del Sud (Adnkronos), Vivere Roma, Regione Emilia-Romagna, greenMe, Wikipedia.\nDisegni: Quartieri News.\n\n#Prati #DellaVittoria #Roma #PratiDaVicino #jacaranda",
+ "verifica": "confermato dopo la correzione: i pioppi saranno recuperati (non «restano»), le aree gioco sono rinnovate, il viale e il cantiere detti come previsioni, tolta l'ombra. Non riaperte nella verifica: Dimensione Suono Roma e Regione Emilia-Romagna, lette in ricerca",
+ "cercato": "Lasciate da parte: il Mercato dell'Unità (banchi assegnati a ottobre, riapertura annunciata entro fine anno ma nessuna fonte di dicembre dice se è successo: da ricontrollare a gennaio); il capolinea del tram 19 in viale delle Milizie (già raccontato in un Perché…?, e le fonti non sono d'accordo su come va il cantiere); la visita del Papa a Santa Lucia, circonvallazione Clodia, il 13 dicembre (bella ma passata, non cambia niente nel quartiere); i lavori nel palazzo Rai di viale Mazzini fino al 2031 (già raccontato, notizia di novembre); l'ex rimessa Atac di piazza Bainsizza (ferma ad agosto); Monte Mario; metro C."
+}
