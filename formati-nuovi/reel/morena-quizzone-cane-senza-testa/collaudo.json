@@ -1,0 +1,40 @@
+{
+ "nome": "mo-cane",
+ "rubrica": "il-quizzone",
+ "durata": 63.1,
+ "quando": "2026-12-29T10:52",
+ "movimento": 4.28,
+ "cambi": 17,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.6,
+ "inizio_movimento": 4.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.64,
+ "prima_frase": "A Osteria del Curato qualcuno fu sepolto senza testa!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 109,
+ "pausa_media_s": 0.88,
+ "segui": [
+  29.9,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.5,
+  0.47
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Il pennello che scopre lo scheletro fino al punto interrogativo fa il gancio; due cani, vasi rotti e argento dalla Sardegna danno una sorpresa ogni pochi secondi. Punti meno forti: fondo e terra sono tutti marroni; i due cani sepolti vengono da un solo studio, citato da altri."
+}
