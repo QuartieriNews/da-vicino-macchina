@@ -810,5 +810,83 @@
   "punteggio": 8.4,
   "id": "ottavia-palmarola--perche--perche-a-santa-maria-di-galeria-il-papa-ha-un-terr",
   "account": "ottavia-palmarola"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Quando ha chiuso davvero il manicomio di Santa Maria della Pietà?",
+  "gancio": "La legge che chiude i manicomi è del 1978. Ma a Santa Maria della Pietà non andò proprio così.",
+  "domanda": "La legge è del 1978. Santa Maria della Pietà quando ha chiuso davvero?",
+  "a": "Nel 1978",
+  "b": "Nel 1985",
+  "c": "Nel 2000",
+  "giusta": "c",
+  "spiegazione": "La chiusura definitiva è del 14 gennaio 2000, quasi ventidue anni dopo la legge Basaglia. Dentro era rimasta appena una decina di pazienti.",
+  "raddoppio": "Nel 2015 arrivarono qui ventotto artisti. Per fare che cosa?",
+  "raddoppio_risposta": "Per dipingere le facciate di alcuni padiglioni abbandonati: sono i murales che si vedono nel parco.",
+  "epoca": "1978-2000",
+  "tema": "vita del quartiere",
+  "storia": "Il manicomio di Santa Maria della Pietà viene inaugurato nel 1914 come un villaggio di padiglioni. La legge Basaglia, nel 1978, dice che i manicomi vanno chiusi. Qui ci vogliono quasi ventidue anni: la chiusura definitiva è del 14 gennaio 2000, con appena una decina di pazienti rimasti. Nel 2015 ventotto artisti di strada del gruppo Muracci Nostri dipingono le facciate di alcuni padiglioni abbandonati.",
+  "legame": "Santa Maria della Pietà, quartiere della pagina: è il parco dell'ex manicomio.",
+  "luogo": "Parco di Santa Maria della Pietà",
+  "S": 8,
+  "L": 9,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Il Post, Il recupero dell'ex manicomio più grande d'Europa (20/1/2024)",
+    "url": "https://www.ilpost.it/2024/01/20/santa-maria-pieta-ex-manicomio/",
+    "conferma": "legame, 14/1/2000, una decina di pazienti, 22 anni, 28 artisti nel 2015"
+   },
+   {
+    "titolo": "Doppiozero, Il manicomio sulla collina (8/1/2023)",
+    "url": "https://doppiozero.com/print/pdf/node/200711",
+    "conferma": "data: legge 1978, chiusura definitiva 14/1/2000"
+   }
+  ],
+  "immagini": "Si disegna.",
+  "dubbi": "Non dare il numero dei padiglioni: Il Post dice 37, Doppiozero 40. Il Perché…? su Santa Maria della Pietà racconta il villaggio con la stalla: qui solo la chiusura. Tono rispettoso, mai «matti».",
+  "verifica": "confermato dopo la correzione: gli anni dalla legge alla chiusura sono quasi ventidue (maggio 1978 - gennaio 2000); i murales sono sulle facciate di alcuni padiglioni abbandonati, non di tutti; tolti i «27 ettari», perché le fonti non sono d'accordo (Il Post 27, Wikipedia circa 130)",
+  "punteggio": 8.35,
+  "id": "ottavia-palmarola--quizzone--quando-ha-chiuso-davvero-il-manicomio-di-santa-mar",
+  "account": "ottavia-palmarola"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Dove andò papa Francesco a lavare i piedi, nel suo primo Giovedì Santo da papa?",
+  "gancio": "Papa da pochi giorni, Francesco spiazza tutti: nel suo primo Giovedì Santo va a lavare i piedi dove nessuno se lo aspetta.",
+  "domanda": "Dove andò papa Francesco a lavare i piedi, nel suo primo Giovedì Santo da papa?",
+  "a": "A San Pietro",
+  "b": "A San Giovanni in Laterano",
+  "c": "Al carcere minorile di Casal del Marmo",
+  "giusta": "c",
+  "spiegazione": "Era il 28 marzo 2013, papa Francesco era stato eletto da pochi giorni. Celebrò la messa della sera e lavò i piedi ai ragazzi del carcere minorile di Casal del Marmo.",
+  "raddoppio": "Dopo quanti anni è tornato a Casal del Marmo per lo stesso gesto?",
+  "raddoppio_risposta": "Dopo dieci: il 6 aprile 2023, in sedia a rotelle. Lavò i piedi a dieci ragazzi e due ragazze.",
+  "epoca": "2013-2023",
+  "tema": "feste",
+  "storia": "Il 28 marzo 2013, pochi giorni dopo l'elezione, papa Francesco celebra la messa della Cena del Signore, quella della lavanda dei piedi, al carcere minorile di Casal del Marmo e lava i piedi ai ragazzi detenuti. Dice loro di aiutarsi gli uni con gli altri. Dieci anni dopo, il 6 aprile 2023, torna nello stesso posto in sedia a rotelle e lava i piedi a dieci ragazzi e due ragazze. I ragazzi gli regalano una croce fatta nella falegnameria del carcere, dei biscotti e un pacco di pasta; lui porta rosari e uova di cioccolato.",
+  "legame": "Casal del Marmo, luogo della zona della pagina: il carcere minorile porta il nome del quartiere.",
+  "luogo": "Istituto penale per minorenni di Casal del Marmo",
+  "S": 8,
+  "L": 8,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Vatican.va, omelia della messa in Coena Domini (28/3/2013)",
+    "url": "https://www.vatican.va/content/francesco/en/homilies/2013/documents/papa-francesco_20130328_coena-domini.html",
+    "conferma": "legame, data 28/3/2013"
+   },
+   {
+    "titolo": "Avvenire, Il Papa lava i piedi ai giovani detenuti (6/4/2023)",
+    "url": "https://www.avvenire.it/papa/pagine/papa-francesco-messa-coena-domini-carcere-casal-del-marmo",
+    "conferma": "data 2023, dieci anni dopo, sedia a rotelle, dieci ragazzi e due ragazze, regali"
+   }
+  ],
+  "immagini": "Si disegna (il papa di spalle o le mani con la brocca).",
+  "dubbi": "C'è già un quiz sulla pasta «Futuro» dello stesso carcere: distanziarli. Papa Francesco è morto nel 2025: si parla al passato.",
+  "verifica": "confermato dopo la correzione: la domanda era ambigua, perché la mattina dello stesso Giovedì Santo il papa celebra a San Pietro la messa crismale e la risposta A poteva sembrare giusta; ora si chiede della lavanda dei piedi. Tolto «si mise in ginocchio», che non sta nelle fonti",
+  "punteggio": 8.0,
+  "id": "ottavia-palmarola--quizzone--dove-ando-papa-francesco-a-lavare-i-piedi-nel-suo-",
+  "account": "ottavia-palmarola"
  }
 ]
