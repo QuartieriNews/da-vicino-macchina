@@ -1,28 +1,28 @@
 {
  "nome": "bf-osteria",
  "rubrica": "il-quizzone",
- "durata": 65.7,
- "quando": "2026-12-29T04:00",
- "movimento": 2.98,
- "cambi": 16,
+ "durata": 65.1,
+ "quando": "2026-12-29T05:21",
+ "movimento": 2.88,
+ "cambi": 14,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
  "lufs": -14.7,
- "picco": -2.1,
- "inizio_movimento": 3.3,
+ "picco": -2.4,
+ "inizio_movimento": 3.2,
  "voce_da": 0.12,
- "prima_frase_fino_a": 4.74,
+ "prima_frase_fino_a": 4.66,
  "prima_frase": "A Finocchio c'era un edificio di trecento anni. L'hanno buttato giù!",
  "ultima_frase": "Rispondi nei commenti!",
- "parole_al_minuto": 122,
+ "parole_al_minuto": 124,
  "pausa_media_s": 0.86,
  "segui": [
-  22.1,
+  21.9,
   0.34
  ],
  "segui_a_voce": [
   "Ma prima di scoprirlo, segui la nostra pagina!",
-  21.7,
+  21.4,
   0.33
  ],
  "parole_capite": 0.94,
@@ -32,9 +32,9 @@
   "gancio": 4,
   "chiarezza": 4,
   "disegno": 5,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 4,
   "finale": 4
  },
- "nota": "Palla demolitrice dal primo fotogramma e crollo al quarto secondo; il finocchio con i ciuffi è una mascotte simpatica e la dinamite è detta come racconto. Punto meno vivo: i reduci, dal 36 al 41."
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
 }
