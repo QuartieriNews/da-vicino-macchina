@@ -1,0 +1,40 @@
+{
+ "nome": "ac-viadotto",
+ "rubrica": "il-quizzone",
+ "durata": 51.5,
+ "quando": "2026-12-29T03:01",
+ "movimento": 3.93,
+ "cambi": 17,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -1.9,
+ "inizio_movimento": 4.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.08,
+ "prima_frase": "Ad Acilia scavano, e spunta una cosa lunga 400 metri!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 122,
+ "pausa_media_s": 0.85,
+ "segui": [
+  20.0,
+  0.39
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  19.5,
+  0.38
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Il metro che si srotola fino a 400 e la cosa coperta di punti interrogativi si capiscono senza audio; la strada che sale sui muri di tufo e la via del Mare che si allarga raccontano la risposta. Punto debole: negli ultimi 5 secondi il raddoppio si muove meno del resto. I due archi vengono da una fonte sola (Rome Art Guide), i 400 metri sono «circa»: scritto in didascalia."
+}
