@@ -675,5 +675,91 @@
   "punteggio": 8.2,
   "id": "trastevere-testaccio--scritto-qui--la-figlia-di-trastevere-di-elisabetta-fiorito",
   "account": "trastevere-testaccio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché Ponte Sisto ha un buco al centro?",
+  "domanda": "Perché a Trastevere Ponte Sisto ha un buco tondo proprio al centro?",
+  "gancio": "Ponte Sisto ha un buco in mezzo. Per i romani era un allarme.",
+  "risposta": "Serve quando il Tevere è in piena: l'acqua passa anche da lì e spinge meno sul ponte. E se il fiume arrivava all'«occhialone», i romani sapevano che era piena.",
+  "dettaglio": "Prima del 1473 si chiamava Ponte Rotto: era crollato con una piena ed è rimasto rotto per quasi settecento anni. Non è il Ponte Rotto di oggi, quello con un arco solo in mezzo al fiume: quello è un altro. E per più di un secolo Ponte Sisto ha avuto due marciapiedi di ferro e ghisa appesi ai lati: li hanno tolti solo per il 2000.",
+  "sotto": "Il ponte tagliato a metà: il Tevere in piena che sale sul pilone centrale fino al buco tondo, e l'acqua che ci passa dentro.",
+  "storia": "Qui c'era un ponte romano. Più di 1.200 anni fa una piena lo butta giù, e per quasi sette secoli resta il Ponte Rotto. Nel 1473 papa Sisto IV lo fa ricostruire: vuole che i pellegrini del Giubileo del 1475 arrivino a San Pietro senza ammassarsi tutti su Ponte Sant'Angelo, dove nel 1450 la folla aveva fatto cedere le balaustre. Sul pilone centrale c'è un buco tondo, l'occhialone. All'inizio del ponte il papa fa mettere due lapidi: una chiede a chi passa di pregare per lui. Oggi al loro posto c'è il testo ricopiato. Nel 1877 il ponte viene allargato con due passerelle di ferro e ghisa. Per il Giubileo del 2000 si tolgono, tra le polemiche.",
+  "legame": "Trastevere: il ponte arriva in piazza Trilussa (l'altra riva è il rione Regola).",
+  "luogo": "Ponte Sisto, piazza Trilussa",
+  "S": 8,
+  "L": 9.5,
+  "E": 8.5,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Ponte Sisto",
+    "url": "https://turismoroma.it/it/luoghi/ponte-sisto",
+    "conferma": "legame e data: piazza Trilussa, Trastevere, piena del 792, Ponte Rotto fino al 1473, passerelle del 1877 tolte nel 2000, lapidi"
+   },
+   {
+    "titolo": "Wanted in Rome, Bridging the Tiber over the centuries",
+    "url": "https://www.wantedinrome.com/news/bridging-the-tiber-over-the-centuries.html",
+    "conferma": "fatto: l'occhialone come allarme per le piene"
+   },
+   {
+    "titolo": "Wikipedia, Ponte Sisto (letta con l'API)",
+    "url": "https://it.wikipedia.org/wiki/Ponte_Sisto",
+    "conferma": "fatto: il foro tondo sul pilone centrale diminuisce la pressione dell'acqua; il livello all'occhialone era segno di piena; la lapide; le polemiche del 2000"
+   },
+   {
+    "titolo": "Rome Art Lover, Ponte Sisto",
+    "url": "https://www.romeartlover.it/Vasi89.htm",
+    "conferma": "fatto: Giubileo del 1450 e Ponte Sant'Angelo, la scritta che chiede di pregare per il papa"
+   }
+  ],
+  "immagini": "Ponte Sisto: foto libere su Commons.",
+  "dubbi": "Anno del crollo: 791 per Wikipedia, 792 per Turismo Roma: dire «più di 1.200 anni fa». Il vecchio Ponte Rotto di cui si parla qui non è il «Ponte Rotto» che si vede oggi vicino all'Isola Tiberina: se si usa, spiegarlo. L'architetto è incerto: non nominarlo.",
+  "verifica": "confermato dopo la correzione: funzione del foro, piena del 791/792, 1473, Giubileo del 1475, balaustre del 1450, passerelle 1877-2000 e lapide tornano. Corretti: (1) sotto: i resti visibili nel fiume non sono del ponte romano, per Wikipedia sono probabilmente di una fortificazione tarda; (2) storia: «il ponte diventa stretto» diceva il contrario, nel 1877 fu allargato; «torna com'era» era troppo, i parapetti sono nuovi; le lapidi sono due e oggi al loro posto c'è la trascrizione; (3) dettaglio: spiegato che non è il Ponte Rotto di oggi. Rome Art Lover non riaperta: quei fatti stanno su Wikipedia.",
+  "punteggio": 8.65,
+  "id": "trastevere-testaccio--perche--perche-ponte-sisto-ha-un-buco-al-centro",
+  "account": "trastevere-testaccio"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché un imprenditore giapponese ha ripulito la Piramide?",
+  "domanda": "Perché a Testaccio la Piramide l'ha fatta tornare bianca un imprenditore giapponese?",
+  "gancio": "La Piramide era diventata grigia. A farla tornare bianca è stato un signore giapponese che vende vestiti italiani.",
+  "risposta": "Per ringraziare l'Italia del suo successo. Yuzo Yagi vende moda italiana in Giappone: nel 2015, alla festa per la Piramide pulita, lo faceva già da circa quarant'anni. Ha dato due milioni di euro.",
+  "dettaglio": "In cambio ha chiesto solo una targa discreta, vicino alla Piramide e non sopra. E quando è entrato nella camera della tomba, racconta l'agenzia AFP, ha fatto la domanda che farebbero tutti: dov'è il tesoro?",
+  "sotto": "La Piramide tagliata a metà: piena quasi tutta di muro, con in mezzo una stanzetta affrescata e vuota; fuori, metà grigia e metà bianca.",
+  "storia": "La Piramide ha circa duemila anni ed è alta 36 metri. Il marmo era macchiato di grigio e di marrone, tra le lastre entrava l'acqua e sui lati crescevano le piante. Yuzo Yagi offre un milione di euro; poi, nel dicembre del 2013, ne aggiunge un altro. I lavori partono nel marzo del 2013, la prima parte finisce con cinque mesi di anticipo, e il 20 aprile del 2015 la Piramide si inaugura, di nuovo bianca. Sul cantiere niente pubblicità gigante: il nome dell'azienda sta in poche righe, sui pannelli informativi a terra.",
+  "legame": "Testaccio, piazzale Ostiense: la Piramide Cestia.",
+  "luogo": "Piramide Cestia",
+  "S": 9,
+  "L": 9,
+  "E": 8.5,
+  "fonti": [
+   {
+    "titolo": "The History Blog (16 luglio 2014)",
+    "url": "https://www.thehistoryblog.com/?p=31486",
+    "conferma": "fatto: uno più uno milioni, targa discreta vicino e non sopra, smog, infiltrazioni e piante, anticipo sui tempi"
+   },
+   {
+    "titolo": "Wanted in Rome, Rome's pyramid inaugurated after restoration (21 aprile 2015)",
+    "url": "https://www.wantedinrome.com/news/romes-pyramid-inaugurated-after-restoration.html",
+    "conferma": "legame, fatto e data: due milioni, ringraziare l'Italia, da circa quarant'anni nella moda italiana, lavori dal marzo 2013, inaugurazione il 20 aprile 2015"
+   },
+   {
+    "titolo": "GMA News / AFP (16 luglio 2014)",
+    "url": "https://gmanetwork.com/news/lifestyle/artandculture/370513/japanese-businessman-thanks-italy-with-pyramid/story",
+    "conferma": "fatto: la frase sul tesoro, il motivo del dono, 36 metri"
+   },
+   {
+    "titolo": "Artribune (15 marzo 2013)",
+    "url": "https://www.artribune.com/?p=125753",
+    "conferma": "fatto: il primo milione, il nome dell'azienda in poche righe sui pannelli"
+   }
+  ],
+  "immagini": "La Piramide: foto libere su Commons.",
+  "dubbi": "Persona vivente: solo il dono, niente altro. Non usarla vicino al Quizzone sui 330 giorni della Piramide. Anno della prima offerta: dicembre 2010 per Wikipedia, dicembre 2011 per The History Blog: non dirlo. Smog: non è nelle pagine riaperte, non dirlo. La frase sul tesoro sta solo su GMA/AFP, non ricontrollata: se si vuole andare sul sicuro, toglierla. Sulla mappa dei quartieri della pagina la Piramide cade a Testaccio (nuove.py dove 41.8765 12.4808).",
+  "verifica": "confermato dopo la correzione: due milioni, motivo del dono, targa vicino e non sopra, 36 metri, marzo 2013, prima parte finita cinque mesi prima, inaugurazione del 20 aprile 2015 tornano. Corretti: (1) «da circa quarant'anni» era vero nel 2015, non oggi; (2) «Nel 2011» tolto: per Wikipedia l'offerta è del dicembre 2010, per The History Blog del dicembre 2011; il secondo milione è del dicembre 2013 per tutti e due; (3) lo smog non è nelle pagine riaperte: Wanted in Rome dice solo macchie grigie e marroni; (4) il nome dell'azienda stava su pannelli informativi a terra, non sui teli. ATTENZIONE: la frase sul tesoro non è in nessuna pagina riaperta; la scheda la attribuisce a GMA/AFP, che non ho riaperto: lasciata solo con il nome della fonte. Che la Piramide sia nel rione Testaccio non è scritto nei passi letti (Wikipedia: tra Porta San Paolo e il cimitero acattolico, cancello su piazzale Ostiense).",
+  "punteggio": 8.88,
+  "id": "trastevere-testaccio--perche--perche-un-imprenditore-giapponese-ha-ripulito-la-p",
+  "account": "trastevere-testaccio"
  }
 ]
