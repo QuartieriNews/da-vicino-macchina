@@ -1,0 +1,29 @@
+Il Luneur, all'Eur, doveva sparire dopo una fiera!
+E invece è il luna park più antico d'Italia.
+Le giostre arrivano qui nel 1953, proprio per quella fiera.
+Ma era una fiera di che cosa?
+Di automobili, di agricoltura o di cinema?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+Di agricoltura!
+Le giostre piacciono così tanto che ogni anno riaprono, per qualche mese.
+Poi, nel 1960, arrivano le Olimpiadi: e il luna park diventa fisso.
+Le giostre di una volta? Ci sono ancora: i cavalli, il Brucomela, e la ruota con 28 gondole!
+Raddoppi?
+Nel 2008 il Luneur chiude i cancelli.
+Dopo quanti anni li riapre?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Il Luneur doveva sparire?» (e la ruota scappa via)
+
+FONTI (aperte il 29/12/2026)
+- Turismo Roma, «Luneur Park»: realizzato nel 1953 per la Fiera dell'Agricoltura; reso permanente con le Olimpiadi del 1960; «il piu' antico lunapark italiano»; chiuso nel 2008, riaperto nel 2016; giostre storiche rinnovate, tra cui Brucomela, giostra con i cavalli, ruota panoramica con 28 gondole
+- The Local, 28/10/2016: giostre montate per la fiera agricola del 1953, «never intended to be permanent», cosi' amate che si riapriva qualche mese ogni anno; dopo le Olimpiadi del 1960 aperto tutto l'anno
+- ANSA (inglese), 26/10/2016: aperto nel 1953 per la fiera agricola, il piu' antico d'Italia, riapre il 27 ottobre 2016 dopo otto anni di chiusura
+- Wikipedia (inglese), «LunEur»: 1953, il piu' antico ancora aperto in Italia, riaperto il 27 ottobre 2016
+RISPOSTE: B, agricoltura. Raddoppio: otto anni (2008-2016)
+NON DETTO: i motivi della chiusura (le fonti non sono d'accordo) e il numero di giostre di oggi (21 o 25 secondo la fonte)
+ZONA: Eur (ricerca.py dove)
+Voce: Ste (ElevenLabs), una lettura (Gemini fermo per il 429 del giorno)
+Montaggio: cut.py calma ; PAUSE="6:4.3,8:1.15,9:.7,10:.7" ; CODA=1.7 ; musica vip-swing-swing-01 ; crea_quizzone ; effetti_quiz_auto.py con le righe in piu' che sono in mix.json ; suono mucca-01.wav = effetti/chi-era-mucche-nella-stalla-01.mp3 da 0,9 a 2,3 secondi
+Pezzi riusabili nella scena: ruota (panoramica, n gondole), gambe, giostra (dei cavalli, anche con altri animali), cavallino, mucca, camion, tenda, fascioGrano, bruco (il Brucomela), calendario, fiamma, archi (palazzo dell'Eur), anta (cancello)
