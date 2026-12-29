@@ -2,7 +2,7 @@
 (function(){
 var L=LAB,E=L.E,seg=L.seg,key=L.key,clamp=L.clamp,lerp=L.lerp,C=CARTA,P=C.P,A=C.ancora,S=SOTTO,TAU=Math.PI*2,PI=Math.PI,g,B={},IM={},TT=0;
 var {tempo,CR,INK,GI,BO,RO,VE,BL,cerchio,rr,poli,forma,pieno,linea,scritta,con,et,titolo,coriandoli,pinoGrande}=AT;var {uccelli,ruota,brocca,cavallo}=PZ;
-var DUR=42.8,AC='#3fa9cc',AC2='#c4eef8';
+var DUR=48.5,AC='#3fa9cc',AC2='#c4eef8';
 var tSot=A('sotto'),tCol=A('collina'),tBra=A('bravetta'),tRom=A('romani'),tNas=A('nascosto'),tMac=A('macchina'),tAcq=A("l'acqua"),tTre=A('tre'),tPia=A('piani'),tUno=A('uno'),tQua=A('quassù'),tNon=A('non'),tRub=A('rubavano'),tTuf=A('tufo'),tGoc=A('goccia'),tGo2=A('goccia',1),tDal=A('dal'),tPri=A('primo'),tSec=A('secondo'),tFon=A('fondo'),tLi=A('lì'),tLas=A('lastra'),tBuc=A('bucherellata'),tFil=A('filtro'),tDue=A('due'),tPoz=A('pozzi'),tTir=A('tiravano'),tAni=A('animali'),tOrt=A('orti'),tPoi=A('poi',1),tSeco=A('secoli'),tBui=A('buio'),tNel=A('nell'),tSci=A('scienziato'),tFa=A('fa',1),tRip=A('ripulire'),tGal=A('gallerie',1),tMa2=A('macchina',1),tRie=A('riparte'),tSol=A('sola'),tPi2=A('piano',1),tRiem=A('riempie'),tMa=A('ma',2),tBr2=A('bravetta',1),tChi=A('chi'),tFor=A('forse'),tFam=A('famiglia'),tBrv=A('bravi'),tPad=A('padroni'),tNon2=A('nonni'),tDov=A('dove'),tAnd=A('andavano'),tPre=A('prenderla');
 var P2=tTre-.24,P3=tQua-.26,P4=tRub-.62,P5=tDal-.26,P6=tLi-.26,P7=tDue-.44,P8=tPoi-.30,P9=tNel-.32,P10=tMa2-.5,P11=tMa-.30,P12=tFor-.26,P13=tNon2-.62,SG=tFil+.42;
 function img(n,x,y,w,o){o=o||{};var i=IM[n],h=w*i.naturalHeight/i.naturalWidth;con(x,y,o,function(){g.save();g.shadowColor='rgba(28,10,30,.42)';g.shadowBlur=20;g.shadowOffsetX=9;g.shadowOffsetY=13;g.drawImage(i,-w/2,-h,w,h);g.restore()})}
