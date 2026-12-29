@@ -1,0 +1,36 @@
+{
+ "nome": "et-ciliegi",
+ "rubrica": "perche",
+ "durata": 61.6,
+ "quando": "2026-12-29T18:10",
+ "movimento": 7.72,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.8,
+ "inizio_movimento": 3.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.22,
+ "prima_frase": "E se i ciliegi del laghetto dell'Eur fossero un albero solo?",
+ "ultima_frase": "E tu, chi porteresti sotto i ciliegi del laghetto?",
+ "parole_al_minuto": 149,
+ "pausa_media_s": 0.59,
+ "segui": [
+  28.8,
+  0.47
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "rimontato: nome della pagina e bottone Segui"
+}
