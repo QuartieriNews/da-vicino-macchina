@@ -1,0 +1,40 @@
+{
+ "nome": "nb-bunker",
+ "rubrica": "perche",
+ "durata": 56.4,
+ "quando": "2026-12-29T05:55",
+ "movimento": 8.3,
+ "cambi": 53,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.8,
+ "inizio_movimento": 10.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.69,
+ "prima_frase": "Perché Mussolini non usò mai il suo bunker a Villa Torlonia?",
+ "ultima_frase": "E i tuoi nonni, sotto le bombe, dove si rifugiavano?",
+ "parole_al_minuto": 141,
+ "pausa_media_s": 0.68,
+ "segui": [
+  20.3,
+  0.36
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  19.8,
+  0.35
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "In un secondo si scende dal palazzo di notte al bunker: poltrona vuota, topo che ci sale, «mai usato: perché?». Un solo viaggio: cantina sotto il laghetto, mirino dall'alto, lui che resta sulla porta, i vigili del fuoco che scavano fino a 6,5 metri, anfore e scheletro, 25 luglio, porta che manca, il quartiere, la visita di oggi che trema. Due domande con due risposte diverse. Il laghetto prosciugato (una fonte sola) non è detto."
+}
