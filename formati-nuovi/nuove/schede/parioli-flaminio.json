@@ -942,5 +942,54 @@
   "punteggio": 8.57,
   "id": "parioli-flaminio--perche--perche-corso-francia-passa-sopra-il-villaggio-olim",
   "account": "parioli-flaminio"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Chi fece togliere il nome alla «Casa di Topolino» di Villa Borghese?",
+  "domanda": "Chi fece togliere il nome alla «Casa di Topolino» di Villa Borghese?",
+  "a": "Il Comune di Roma",
+  "b": "La Disney",
+  "c": "Lo zoo lì accanto",
+  "giusta": "b",
+  "gancio": "A Villa Borghese c'era la «Casa di Topolino». E a qualcuno, in America, non è piaciuto.",
+  "spiegazione": "È il Cinema dei Piccoli, nato nel 1934. Sul tetto c'era un Topolino di legno con la cinepresa: la Disney fece cancellare il nome, ma il Topolino restò lassù fino agli anni Settanta.",
+  "raddoppio": "È nel Guinness come cinema più piccolo del mondo: quanti posti ha?",
+  "raddoppio_risposta": "63 posti, in 71 metri quadri e mezzo.",
+  "epoca": "1934-oggi",
+  "tema": "cinema",
+  "storia": "Nel 1934 Alfredo Annibali apre una sala minuscola a Villa Borghese, in viale della Pineta. La chiama Casa di Topolino, e sul tetto c'è la sagoma di legno del topo con la cinepresa. La Disney non vuole che si usi quel nome, e la scritta sparisce. Il Topolino no: resta fino ai primi anni Settanta. Nel 2005 il Cinema dei Piccoli entra nel Guinness: è l'edificio più piccolo del mondo usato come cinema. È ancora aperto.",
+  "legame": "Villa Borghese, viale della Pineta 15: nella zona di Parioli Flaminio.",
+  "luogo": "Cinema dei Piccoli, viale della Pineta 15",
+  "S": 9,
+  "L": 9,
+  "E": 10,
+  "fonti": [
+   {
+    "titolo": "Turismo Roma, Cinema dei Piccoli",
+    "url": "https://turismoroma.it/it/node/2866",
+    "conferma": "legame e fatto: viale della Pineta 15, sagoma di Topolino con la cinepresa, diffida della Disney, scritta cancellata, sagoma fino ai primi anni Settanta, Guinness"
+   },
+   {
+    "titolo": "Wikipedia, Cinema dei Piccoli (letta con l'API)",
+    "url": "https://it.wikipedia.org/wiki/Cinema_dei_Piccoli",
+    "conferma": "fatto e data: 1934, Alfredo Annibali, Casa di Topolino, 71,52 mq, 63 posti, Guinness 2005"
+   },
+   {
+    "titolo": "Secret Roma, il cinema più piccolo del mondo",
+    "url": "https://secretroma.com/en/worlds-smallest-cinema/",
+    "conferma": "data: 1934, Annibali, 63 posti, Guinness 2005"
+   },
+   {
+    "titolo": "Cinema Treasures, Cinema dei Piccoli",
+    "url": "https://cinematreasures.org/theaters/11073",
+    "conferma": "fatto: il lenzuolo come schermo, 63 posti, aperto"
+   }
+  ],
+  "immagini": "Mai disegnare Topolino: solo il nome a voce e una sagoma coperta o un punto interrogativo.",
+  "dubbi": "L'anno in cui la Disney intervenne non è nelle fonti: non dirlo. Topolino è un personaggio protetto: non si disegna.",
+  "verifica": "confermato dopo la correzione: domanda, risposta giusta, spiegazione e raddoppio sono confermati (diffida della Disney, scritta cancellata, sagoma di legno sul tetto fino ai primi anni Settanta, 63 posti, 71,52 mq, Guinness 2005). Dalla storia tolti «tra i pini», che nessuna fonte letta dice, e il lenzuolo come schermo: è solo su Cinema Treasures, pagina che non era tra quelle da riaprire. Non è smentito, è non ricontrollato.",
+  "punteggio": 9.25,
+  "id": "parioli-flaminio--quizzone--chi-fece-togliere-il-nome-alla-casa-di-topolino-di",
+  "account": "parioli-flaminio"
  }
 ]
