@@ -462,5 +462,137 @@
   "punteggio": 8.0,
   "id": "casalotti--quizzone--chi-manda-avanti-la-fattoria-di-mucche-maremmane-a",
   "account": "casalotti"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Nel 2009 che cosa volevano costruire alla Massimina?",
+  "domanda": "Nel 2009 che cosa volevano costruire alla Massimina?",
+  "a": "Un aeroporto",
+  "b": "Lo stadio della Roma",
+  "c": "Un circuito di Formula 1",
+  "giusta": "b",
+  "gancio": "Alla Massimina, vicino all'Aurelia, dovevano arrivare 55 mila persone tutte insieme. Per che cosa?",
+  "spiegazione": "Lo stadio della Roma: 55 mila posti, intitolato a Franco Sensi. Lo presentarono nel settembre 2009, ma non è mai cominciato.",
+  "raddoppio": "Tra gli ostacoli c'era anche qualcosa di molto antico. Che cosa?",
+  "raddoppio_risposta": "Una villa dell'antica Roma.",
+  "epoca": "2009",
+  "tema": "sport",
+  "storia": "Settembre 2009. La Roma presenta il suo stadio nuovo. Non sarà all'Olimpico: sarà alla Massimina, vicino all'Aurelia. 55 mila posti. Il nome è già scelto: Franco Sensi, il presidente dello scudetto del 2001. Ma i dubbi partono subito. Vicino al posto scelto, scrive un giornale, ci sono una villa e una necropoli dell'antica Roma. E dal ministero dei Beni culturali avvertono: senza il nostro via libera lo stadio non si fa. Il progetto cade. Nel 2011 la società cambia padrone. Poi si parlerà di Tor di Valle, poi di Pietralata. Alla Massimina lo stadio non l'ha mai visto nessuno.",
+  "legame": "Massimina, vicino a Casalotti: lo stadio era previsto sull'Aurelia, in zona Massimina.",
+  "luogo": "Massimina, via Aurelia",
+  "S": 9,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Social Media Soccer, Cronistoria dei progetti per il nuovo stadio della Roma (8/7/2022)",
+    "url": "https://www.socialmediasoccer.com/it/articolo/cronistoria-dei-progetti-presentati-per-il-nuovo-stadio-della-roma.html",
+    "conferma": "legame, fatto e data: settembre 2009, Aurelia zona Massimina, 55.000 posti, 68 metri, vincoli, villa patrizia, cessione nel 2011"
+   },
+   {
+    "titolo": "StadiumDB, Nuovo Stadio Roma",
+    "url": "https://stadiumdb.com/designs/ita/nuovo_stadio_roma",
+    "conferma": "legame e data: 29 settembre 2009, Massimina, 55.000 posti, mai fatto"
+   },
+   {
+    "titolo": "Wikipedia, Massimina",
+    "url": "https://it.wikipedia.org/wiki/Massimina",
+    "conferma": "legame: nel 2009 l'ipotesi dello stadio della Roma, poi caduta"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Perché non si fece: una fonte parla di vincoli e polemiche, l'altra di problemi di soldi: dire entrambe o nessuna. Non nominare politici né persone viventi. Wikipedia dice maggio 2009, le altre due settembre 2009. «Scudetto del 2001» e «presidente» non sono nelle fonti aperte: sono fatti notissimi, ma da controllare. Social Media Soccer, aperta nella ricerca ma non riaperta nella verifica, racconta anche: due anelli, il posto più lontano a 68 metri dal campo, 24 in meno dell'Olimpico, vincoli sul paesaggio, proteste degli ambientalisti. Della villa antica parla anche Blitz quotidiano (29/9/2009).",
+  "verifica": "confermato dopo la correzione: fatto, data, posti, nome e villa romana reggono (StadiumDB, Blitz quotidiano del 29/9/2009, Wikipedia). Tolti dalla storia i dettagli che stanno solo in Social Media Soccer, pagina non ritrovata e non aperta: Trigoria, i due anelli, i 68 e 24 metri, i vincoli sul paesaggio, gli ambientalisti. Tolto dal gancio «ogni domenica» (in casa non si gioca ogni domenica) e «tra i palazzi». Cambiata la risposta c: in quella zona di Roma un parco acquatico c'è già (Hydromania; indirizzo a memoria, non controllato), quindi non era una risposta sicuramente falsa per chi è di zona; il circuito di Formula 1 nel 2009 era previsto all'EUR (Wikipedia, Gran Premio di Roma). In una fonte sola: i 55 mila posti (StadiumDB) e la villa con la necropoli vicino al posto dello stadio (Blitz, che cita la Repubblica). Sul perché non si fece StadiumDB parla di problemi di soldi: nel testo non si dice.",
+  "punteggio": 9.0,
+  "id": "casalotti--quizzone--nel-2009-che-cosa-volevano-costruire-alla-massimin",
+  "account": "casalotti"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa taglia in due via di Casalotti?",
+  "domanda": "Via di Casalotti, vicino a via Borgo Ticino, che cosa taglia in due?",
+  "a": "Una villa romana",
+  "b": "Un lago prosciugato",
+  "c": "Una vecchia pista d'aerei",
+  "giusta": "a",
+  "gancio": "Ogni giorno, a Casalotti, le macchine passano in mezzo a una villa di quasi duemila anni fa. Lo sapevi?",
+  "spiegazione": "Una villa romana: metà sta da una parte della strada, metà dall'altra. Aveva le terme con il pavimento riscaldato e un mosaico pieno di mostri marini.",
+  "raddoppio": "Come si è scoperto il nome della probabile padrona di casa?",
+  "raddoppio_risposta": "Dai tubi dell'acqua: sul piombo c'era il nome di Calpurnia Caeia Marcellina.",
+  "epoca": "Roma antica",
+  "tema": "scavi",
+  "storia": "Nel 1930, durante dei lavori nei campi, a Casalotti vengono fuori i resti di una villa romana. C'è un mosaico bianco e nero: sei metri per cinque, con tritoni e ninfe del mare. Probabilmente era nelle terme della villa. Lo portano al Museo Nazionale Romano. Nel 1933 si trova anche una statuetta di Bacco alta 52 centimetri. Nel 1983 una foto dall'alto fa vedere dei muri appena sotto terra: si torna a scavare. In tutto, dagli scavi escono otto vasi enormi, alti un metro e sessanta, le terme riscaldate, le tracce di un forno per il vetro. Nel 2000, sui tubi di piombo, si legge un nome di donna. E via di Casalotti ci passa proprio in mezzo.",
+  "legame": "Casalotti: via di Casalotti, angolo via Borgo Ticino, dentro il quartiere (controllato sulla mappa).",
+  "luogo": "via di Casalotti, angolo via Borgo Ticino",
+  "S": 9,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Soprintendenza Speciale di Roma, intervento 149, Villa romana di Casalotti (PDF, marzo 2026)",
+    "url": "https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/03/id-149-Villa-romana-di-Casalotti_completamento-degli-scavi-restauro-delle-murature-e-degli-apparati-decorativi-dellinterno-valorizzazione-e-divulgazione.pdf",
+    "conferma": "legame e fatto: via di Casalotti angolo via Borgo Ticino, scoperta nel 1930, area nord e area sud divise dalla strada, terme, ipocausto, vetro"
+   },
+   {
+    "titolo": "Abitare a Roma, La villa romana di Casalotti",
+    "url": "https://abitarearoma.it/la-villa-romana-di-casalotti/",
+    "conferma": "fatto: villa divisa da via di Casalotti, mosaico 6x5, Bacco di 52 cm, foto del 1983, otto dolia, tubi con il nome di Calpurnia Caeia Marcellina"
+   },
+   {
+    "titolo": "Wikipedia, Casalotti",
+    "url": "https://it.wikipedia.org/wiki/Casalotti",
+    "conferma": "legame e data: 1930, lavori agricoli, tritoni e nereidi"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "La data della villa: II secolo dopo Cristo per la Soprintendenza, II secolo avanti Cristo per Abitare a Roma, con una prima fase più antica per Wikipedia: dire «quasi duemila anni fa». La padrona di casa è «probabile». Le ninfe del mare sono le Nereidi.",
+  "verifica": "confermato dopo la correzione: villa divisa dalla strada, scoperta nel 1930, terme, mosaico, vasi, vetro e nome sui tubi reggono (Soprintendenza Speciale di Roma, Abitare a Roma, Wikipedia). La domanda si poteva capire al contrario (che cosa taglia la via): girata. Tolto «quasi nessuno lo sa» e «quasi tutti se la dimenticano»: non sono nelle fonti. La statuetta di Bacco è del 1933, non del 1930. Il mosaico era «probabilmente» delle terme. Sui tubi il cognome è abbreviato, «M(arcellina)»: tolto «c'era scritto». Gli otto vasi non sono legati agli scavi del 1983: per Wikipedia il deposito era già uscito negli anni Trenta. In una fonte sola (Abitare a Roma): misure del mosaico, statuetta di 52 cm, foto del 1983, otto vasi alti 160 cm, nome sui tubi nel 2000. Data della villa: II secolo dopo Cristo per la Soprintendenza e Wikipedia, avanti Cristo per Abitare a Roma: «quasi duemila anni fa» va bene.",
+  "punteggio": 9.1,
+  "id": "casalotti--quizzone--che-cosa-taglia-in-due-via-di-casalotti",
+  "account": "casalotti"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Che cosa concesse un papa ai maiali di Casalotti?",
+  "domanda": "Nel 1362 che cosa permise un papa ai maiali di Casalotti?",
+  "a": "Pascolare dappertutto",
+  "b": "Entrare in chiesa",
+  "c": "Riposare la domenica",
+  "giusta": "a",
+  "gancio": "A Casalotti c'è un castello che si chiama Porcareccia. E i maiali avevano un permesso speciale del papa.",
+  "spiegazione": "Potevano pascolare su qualsiasi terreno: lo scrisse papa Urbano V nel 1362. E chi li fermava rischiava pene severissime.",
+  "raddoppio": "Che cosa avevano alle orecchie i maiali, per farsi sentire da lontano?",
+  "raddoppio_risposta": "Delle campanelle.",
+  "epoca": "Medioevo",
+  "tema": "animali",
+  "storia": "Il castello di Casalotti sta su uno sperone di roccia, vicino a via di Boccea. Si chiama Porcareccia da «porcaritia», il posto dove si allevavano i maiali: intorno c'erano boschi di querce. Nel Medioevo passa all'ordine ospedaliero di Santo Spirito, che alleva maiali per i poveri e i malati. Nel 1362 papa Urbano V dà ai maiali un permesso speciale: possono pascolare su qualsiasi terreno. Alle orecchie portano delle campanelle, così si sente che arrivano. Chi li blocca rischia pene severissime. Nel 1481 un altro papa, Sisto IV, conferma tutto. Il suo stemma è ancora sul portale. Oggi il castello è di una famiglia, che lo possiede dal 1932.",
+  "legame": "Casalotti: il castello di Porcareccia è dentro il quartiere (controllato sulla mappa con le coordinate).",
+  "luogo": "piazza Castello di Porcareccia",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "La Notizia, Municipio XIII: il Castello della Porcareccia (F. Leggeri, 6/10/2024)",
+    "url": "https://www.la-notizia.net/2024/10/06/roma-municipio-xiii-associazione-cornelia-antiqua-il-castello-della-porcareccia/",
+    "conferma": "legame, fatto e data: bolla di Urbano V del 1362, campanelli, pene, Sisto IV 1481, stemma sul portale"
+   },
+   {
+    "titolo": "Wikipedia, Castello di Porcareccia",
+    "url": "https://it.wikipedia.org/wiki/Castello_di_Porcareccia",
+    "conferma": "legame e fatto: Santo Spirito, maiali per poveri e malati, 1362, campanelle, 1481"
+   },
+   {
+    "titolo": "Ma che bella città, Castello della Porcareccia (B. Panieri)",
+    "url": "https://www.machebellacitta.it/castello_della_porcareccia-p25249",
+    "conferma": "legame e fatto: querce e maiali, 1362, abitato da privati"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il permesso valeva per i maiali in generale, non solo per quelli del castello. Il castello di oggi è in gran parte del Cinquecento. Non parlare del fantasma come di un fatto.",
+  "verifica": "confermato dopo la correzione: 1362 e Urbano V, pascolo libero, campanelle, pene, Sisto IV nel 1481 stanno in due fonti (La Notizia e Wikipedia). Tolto «e a Roma» dalla domanda e «firmato» dal gancio: non sono nelle fonti. Il nome viene da «porcaritia», il posto dove si allevavano i maiali; le ghiande non sono nelle fonti aperte. Santo Spirito è un ordine ospedaliero, le fonti non dicono «frati». Oggi il castello è di una sola famiglia dal 1932 (due fonti), non «ci abitano delle famiglie». In una fonte sola (La Notizia): «in qualsiasi terreno», i boschi di querce, lo stemma di Sisto IV sul portale.",
+  "punteggio": 8.65,
+  "id": "casalotti--quizzone--che-cosa-concesse-un-papa-ai-maiali-di-casalotti",
+  "account": "casalotti"
  }
 ]
