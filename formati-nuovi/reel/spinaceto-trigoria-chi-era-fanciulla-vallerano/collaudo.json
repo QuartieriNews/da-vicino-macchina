@@ -1,0 +1,40 @@
+{
+ "nome": "st-vallerano",
+ "rubrica": "Chi era?",
+ "durata": 64.6,
+ "quando": "2026-12-29T14:04",
+ "movimento": 8.71,
+ "cambi": 53,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 10.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.77,
+ "prima_frase": "A Vallerano, sotto terra, c'era una ragazza con un diamante.",
+ "ultima_frase": "E tu ce l'hai ancora, il giocattolo di quando eri piccolo?",
+ "parole_al_minuto": 133,
+ "pausa_media_s": 0.65,
+ "segui": [
+  33.6,
+  0.52
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  33.2,
+  0.51
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il sarcofago si apre nel primo secondo e il diamante brilla a 4,1 s; foto vere del corredo ritagliate come carta; rifatta una volta la mappa India-Roma (scritte tagliate). La scena del sarcofago di marmo resta la piu' ferma."
+}
