@@ -737,5 +737,103 @@
   "punteggio": 9.75,
   "id": "talenti--perche--perche-a-talenti-c-erano-i-taxi-di-new-york",
   "account": "talenti"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Quale grande attore abitava a Talenti, in via Nomentana 761?",
+  "domanda": "Quale grande attore abitava a Talenti, in via Nomentana 761?",
+  "a": "Totò",
+  "b": "Peppino De Filippo",
+  "c": "Alberto Sordi",
+  "giusta": "b",
+  "gancio": "«Ecquequà!» Chi lo diceva in tv abitava a Talenti. Ma chi era?",
+  "spiegazione": "In via Nomentana 761 ha vissuto Peppino De Filippo, fino al 1980, l'anno in cui è morto. A poche centinaia di metri c'erano gli studi del cinema, la Dear: quasi casa e bottega.",
+  "raddoppio": "E come si chiamava il suo personaggio della tv che diceva «ecquequà»?",
+  "raddoppio_risposta": "Pappagone, il servitore del «Cummendatore» Peppino De Filippo, nella trasmissione Scala reale.",
+  "storia": "Peppino De Filippo, napoletano, ha passato i suoi ultimi anni a Talenti, in un palazzo di via Nomentana, al 761, vicino agli studi del cinema. In tv aveva inventato Pappagone, un servitore che parlava una lingua tutta sua: «ecquequà», «piriché». Quelle parole sono entrate nel modo di parlare di tutti. È morto a Roma nel gennaio del 1980. Alcuni anni dopo il municipio ha messo una targa sul palazzo.",
+  "legame": "Talenti, via Nomentana 761: la casa è nel quartiere Monte Sacro Alto, cioè Talenti.",
+  "luogo": "via Nomentana 761",
+  "epoca": "anni Settanta",
+  "tema": "cinema e tv",
+  "S": 8,
+  "L": 9,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wayglo Roma, Artisti a Montesacro: 5 luoghi da conoscere",
+    "url": "https://roma.wayglo.it/scheda/artisti-a-montesacro-5-luoghi-da-conoscere/",
+    "conferma": "legame: civico 761, fino al 1980, studi Dear a poche centinaia di metri"
+   },
+   {
+    "titolo": "Rerum Romanarum, Targa in memoria di Peppino De Filippo",
+    "url": "https://www.rerumromanarum.com/2023/05/targa-in-memoria-di-peppino-de-filippo.html",
+    "conferma": "targa sull'edificio; pagina non ritrovata con la ricerca nel secondo controllo: l'anno 2000 della targa resta da confermare"
+   },
+   {
+    "titolo": "Wikipedia, Peppino De Filippo",
+    "url": "https://it.wikipedia.org/wiki/Peppino_De_Filippo",
+    "conferma": "fatto: targa del municipio al civico 761 di via Nomentana dove aveva vissuto, morte a Roma il 27 gennaio 1980, Pappagone, Scala reale, ecquequà e piriché"
+   },
+   {
+    "titolo": "Wikipedia, Monte Sacro Alto",
+    "url": "https://it.wikipedia.org/wiki/Monte_Sacro_Alto",
+    "conferma": "legame: la casa di Peppino De Filippo è nel quartiere Monte Sacro Alto, cioè Talenti"
+   },
+   {
+    "titolo": "Wikipedia, Totò e Alberto Sordi",
+    "url": "https://it.wikipedia.org/wiki/Tot%C3%B2",
+    "conferma": "risposte sbagliate: Totò in viale dei Parioli e in via dei Monti Parioli 4, dove morì nel 1967; Sordi in via San Cosimato, via Venezia, via dei Pettinari e dal 1958 in via Druso"
+   }
+  ],
+  "immagini": "Disegnare il palazzo e un servitore buffo inventato da noi, senza copiare Pappagone.",
+  "dubbi": "Totò abitava ai Parioli (viale dei Parioli, poi via dei Monti Parioli 4) ed è morto nel 1967, Sordi dal 1958 stava in via Druso, vicino alle Terme di Caracalla: risposte sbagliate controllate. L'anno della targa (2000) non è confermato da una seconda fonte: non dirlo.",
+  "verifica": "confermato dopo la correzione: tolto l'anno 2000 della targa, che non ho potuto riconfermare; «fino al 1980» al posto di «fino alla fine», perché è morto in clinica; risposte sbagliate controllate (Totò ai Parioli, Sordi in via Druso)",
+  "punteggio": 8.6,
+  "id": "talenti--quizzone--quale-grande-attore-abitava-a-talenti-in-via-nomen",
+  "account": "talenti"
+ },
+ {
+  "rubrica": "quizzone",
+  "titolo": "Da dove viene «Dear», il nome degli studi tv di Talenti?",
+  "domanda": "Da dove viene «Dear», il nome degli studi tv di Talenti?",
+  "a": "Dalla parola inglese per «caro»",
+  "b": "Da tre cognomi messi insieme",
+  "c": "Dal nome della via, al contrario",
+  "giusta": "b",
+  "gancio": "A Talenti tutti dicono «la Dear». Quasi nessuno sa che dentro quel nome ci sono tre persone.",
+  "spiegazione": "Dear è fatto con De Sica, Amato e Rizzoli, un tempo soci della casa di cinema. Vittorio De Sica, il produttore Amato e l'editore Rizzoli: DE, A, R.",
+  "raddoppio": "E oggi a quale presentatore sono intitolati quegli studi?",
+  "raddoppio_risposta": "A Fabrizio Frizzi, dal luglio del 2018.",
+  "storia": "In via Ettore Romagnoli, all'angolo con la Nomentana, ci sono gli studi dove si fanno L'eredità e Domenica in. Prima erano della Incom, quella dei cinegiornali. Poi arrivò la Dear Film di Angelo Rizzoli: il nome mette insieme De Sica, Amato e Rizzoli. La Rai li ha presi in affitto nel 1984 e più tardi li ha comprati. Dal 2018 portano il nome di Fabrizio Frizzi, ma nel quartiere restano «la Dear».",
+  "legame": "Talenti, via Ettore Romagnoli 30, angolo via Nomentana.",
+  "luogo": "via Ettore Romagnoli 30",
+  "epoca": "anni Cinquanta",
+  "tema": "cinema e tv",
+  "S": 8,
+  "L": 9,
+  "E": 7,
+  "fonti": [
+   {
+    "titolo": "Minima et Moralia, Michele Masneri, Natale a casa De Sica (2014)",
+    "url": "https://minimaetmoralia.it/cinema/natale-a-casa-de-sica/",
+    "conferma": "fatto: Dear sta per De Sica-Amato-Rizzoli, un tempo comproprietari"
+   },
+   {
+    "titolo": "Wikipedia, Studi televisivi Fabrizio Frizzi",
+    "url": "https://it.wikipedia.org/wiki/Studi_televisivi_Fabrizio_Frizzi",
+    "conferma": "legame, fatto e date: via Ettore Romagnoli 30, sigla, 1984, 2009, 2018"
+   },
+   {
+    "titolo": "Wikipedia, La Settimana Incom",
+    "url": "https://it.wikipedia.org/wiki/La_Settimana_Incom",
+    "conferma": "fatto e legame: gli studi Incom passati alla Dear, De Sica-Amato-Rizzoli, fondata nel 1951; ingresso all'incrocio tra via Nomentana e via Ettore Romagnoli; acquisto della Rai nel 2010 (l'altra voce scrive 2009)"
+   }
+  ],
+  "immagini": "Tre cognomi che si incastrano come pezzi di un puzzle: DE, A, R.",
+  "dubbi": "Le fonti non concordano sull'anno in cui la Rai ha comprato gli studi (2009 o 2010): non dirlo. Lo stesso particolare sta anche nel «dettaglio» della scheda Perché L'eredità si fa a Talenti: se si fa quel reel, non usare questa scheda subito dopo.",
+  "verifica": "confermato dopo la correzione: la domanda era ambigua, perché «dear» in inglese vuol dire davvero «caro»: ora chiede da dove viene il nome, e la risposta giusta è una sola; tolto l'anno 2009 dell'acquisto, perché le fonti dicono 2009 o 2010; epoca, la Dear nasce nel 1951",
+  "punteggio": 8.1,
+  "id": "talenti--quizzone--da-dove-viene-dear-il-nome-degli-studi-tv-di-talen",
+  "account": "talenti"
  }
 ]
