@@ -1,0 +1,38 @@
+{
+ "nome": "tra-cambio",
+ "rubrica": "perche",
+ "durata": 48.7,
+ "quando": "2026-12-29T01:09",
+ "movimento": 11.63,
+ "cambi": 73,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.4,
+ "inizio_movimento": 9.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.83,
+ "prima_frase": "«Sono stanco, datemi il cambio!» Perché qualcuno l'ha scritto, 8 metri sotto Trastevere?",
+ "ultima_frase": "E tu, in che lavoro l'avresti scritto?",
+ "segui": [
+  18.4,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  18.0,
+  0.37
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Un vigile romano graffia sul muro «Sono stanco, datemi il cambio!», poi si sale di 8 metri fino ai motorini: si capisce anche senza audio. Rifatta la telecamera dopo la prima misura (13,9 e 78%): ora 11,6 e 73%."
+}
