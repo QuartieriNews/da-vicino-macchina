@@ -11,7 +11,7 @@ P=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(P); R=os.path.di
 import ricerca
 TETTO_NUOVE=65  # richieste di voce al giorno del turno delle pagine nuove (nuove/PIANO.md, 28-29/12)
 TETTO=40        # richieste di voce al giorno per tutti i turni (la chiave ne ha 100, divise con le altre chat)
-META=36         # reel per pagina nei prossimi 28 giorni: 28 giorni pieni piu' 2 doppie uscite a settimana (weekend e partite ne fanno altre 2; Riccardo, 27/12)
+SCORTE=json.load(open(os.path.join(F,'piano','scorte.json'),encoding='utf8')); META=SCORTE['live']   # quanti reel tenere per ogni pagina che esce, programmati + pronti (Riccardo, 29/12: 10 + 10; prima erano 36 in 28 giorni)
 SCADE=3         # ore: una prenotazione piu' vecchia e mai chiusa torna libera
 PESO={"perche":1.6,"il-quizzone":1.2,"chi-era":1.2,"vip-del-quartiere":1.0,"scritto-qui":.7,"una-e-falsa":.5}
 SCHEDE={"perche":"perche","il-quizzone":"quizzone","scritto-qui":"scritto-qui","chi-era":"chi-era","vip-del-quartiere":"vip"}
@@ -38,19 +38,21 @@ def consegne(q):
             except Exception: pass
     return o
 def scegli(G):
-    U=raw("uscite.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); PR=[r for r in prese() if viva(r)]; giri={}; [giri.setdefault(d["id"],{}).update(d.get("data",d)) for d in G]; ST=list(csv.DictReader(open(f"{P}/storie.csv",encoding="utf8"))); usate={str(r.get("riga")) for r in PR}; out=[]
+    U=raw("uscite.json"); PM=raw("programmazioni.json"); PG=raw("pagine.json")["pagine"]; oggi=dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).date(); PR=[r for r in prese() if viva(r)]; giri={}; [giri.setdefault(d["id"],{}).update(d.get("data",d)) for d in G]; ST=list(csv.DictReader(open(f"{P}/storie.csv",encoding="utf8"))); usate={str(r.get("riga")) for r in PR}; out=[]
     datate=("Il weekend","Tutti al campo","La schedina del quartiere"); giorni=[(oggi+dt.timedelta(i)).isoformat() for i in range(1,29)]
     for q,p in PG.items():
-        mie=[u for u in U if u["account"]==q]; C=consegne(q); ids={u["id"] for u in mie}; attesa=[c for c in C if c["id"] not in ids and c.get("rubrica") not in("il-weekend","tutti-al-campo") and c.get("esito")!="no"]; mp=[r for r in PR if r["quartiere"]==q and r["id"] not in ids and r["id"] not in{c["id"] for c in attesa}]
-        pieni={u["data"] for u in mie if u["rubrica"] not in datate}; cop=sum(g in pieni for g in giorni)+sum(1 for u in mie if u["data"] in giorni and u["rubrica"] not in datate and sum(z["data"]==u["data"] and z["rubrica"] not in datate for z in mie)>1)//2+len(attesa)+len(mp); vuoto=next((g for g in giorni if g not in pieni),"")
+        if q=="aurelio" and p.get("sospesa") or not (p.get("asset_id") or p.get("creata")): continue   # pagina ferma o ancora da aprire (vedi «PAGINE DA APRIRE» in fondo)
+        mie=[u for u in U if u["account"]==q]; su={k.split("|")[0]:k.split("|")[1] for k in PM if k.endswith("|"+q)}; C=consegne(q); ids={u["id"] for u in mie}|set(su); attesa=[c for c in C if c["id"] not in ids and c.get("rubrica") not in("il-weekend","tutti-al-campo") and c.get("esito")!="no"]; mp=[r for r in PR if r["quartiere"]==q and r["id"] not in ids and r["id"] not in{c["id"] for c in attesa}]
+        pieni={u["data"] for u in mie if u["rubrica"] not in datate}|{d for x,d in su.items() if not x.startswith(("weekend","tutti-al-campo"))}; vuoto=next((g for g in giorni if g not in pieni),"")
+        futuri={u["id"] for u in mie if u["data"]>oggi.isoformat()}|{x for x,d in su.items() if d>oggi.isoformat()}; cop=len(futuri)+len(attesa)+len(mp)   # programmati + nel pacco + consegnati + in lavoro, weekend e partite compresi
         n={k:0 for k in PESO}
         for x in [RUB.get(u["rubrica"]) for u in mie]+[c.get("rubrica") for c in attesa]+[r["rubrica"] for r in mp]:
             if x in n: n[x]+=1
         manca=META-cop
-        if manca<=0: continue
         on=bool(p.get("asset_id") or p.get("creata"));   # «creata»: la pagina c'e', manca solo il collegamento
         vv=[(dt.date.fromisoformat(g)-oggi).days for g in giorni[:14] if g not in pieni][len(attesa)+len(mp):]   # giorni vuoti vicini, tolti quelli gia' coperti da reel in arrivo
-        urg=(8+(60 if vv and vv[0]<=7 else 25 if vv and vv[0]<=9 else 12 if vv else 0)) if on else 0
+        if manca<=0 and not (vv and vv[0]<=9): continue   # scorta piena e nessun giorno vuoto vicino
+        manca=max(manca,1); urg=(8+(60 if vv and vv[0]<=7 else 25 if vv and vv[0]<=9 else 12 if vv else 0)) if on else 0
         for k,w in PESO.items():
             s=[r for r in ST if r["quartiere"]==q and r["rubrica"]==k and r["n"] not in usate and not r["stato"].startswith(("laboratorio","altra pagina"))]; s.sort(key=lambda r:("pronta","manca","testo da c","testo da s").index(next(z for z in("pronta","manca","testo da c","testo da s") if r["stato"].startswith(z))))
             c=ricerca.CAMPO.get(SCHEDE.get(k,""),""); sch=giri.get(q,{}).get(c,0) if c else 0
@@ -60,11 +62,12 @@ def scegli(G):
             out.append((round((manca+urg)*w*bonus/(n[k]+1.5),2),q,k,n[k],cop,vuoto,s[0] if s else None,sch))
     out.sort(key=lambda x:-x[0]); print("voci registrate oggi dai turni:",voci_oggi(),"su",TETTO)
     for x in out[:12]:
-        st=x[6]; print(f"{x[0]:6} {x[1]:16} {x[2]:18} gia' {x[3]:2} · pronti {x[4]:2}/36 · primo giorno vuoto {x[5] or '-'} · "+(f"riga {st['n']}: {st['storia']} ({st['stato']}; {st['serve']}){' id '+st['id_vecchio'] if st['id_vecchio'] else ''}" if st else f"{x[7]} schede: dati/{x[1]}-{SCHEDE[x[2]]}.json"))
+        st=x[6]; print(f"{x[0]:6} {x[1]:16} {x[2]:18} gia' {x[3]:2} · scorta {x[4]:2}/{META} · primo giorno vuoto {x[5] or '-'} · "+(f"riga {st['n']}: {st['storia']} ({st['stato']}; {st['serve']}){' id '+st['id_vecchio'] if st['id_vecchio'] else ''}" if st else f"{x[7]} schede: dati/{x[1]}-{SCHEDE[x[2]]}.json"))
     D=datati(PG,U,PR,oggi); vic=[x for x in D if (dt.date.fromisoformat(x[0]["data"])-oggi).days<=10]; lon=[x for x in D if x not in vic]
     for T_,L_ in(("\nCON IL LORO GIORNO, entro 10 giorni: da fare PRIMA degli altri (kit gia' pronto, DATATI.md):",vic),("\nCON IL LORO GIORNO, piu' avanti: UNO per turno, dopo il primo reel dell'elenco qui sopra:",lon)):
         if L_: print(T_); [print("  ",d["data"],d["ora"],d["quartiere"],d["rubrica"],d["id"],"·",d["scheda"],"·",m) for d,m in L_[:12]]
-    if not out: print("NIENTE DA FARE: tutte le pagine hanno i reel per 28 giorni, doppie uscite comprese, o mancano le storie")
+    if not out: print(f"PAGINE CHE ESCONO: scorta piena ({META} reel ciascuna) o storie finite.")
+    print("\nPAGINE DA APRIRE (solo quando qui sopra non c'e' piu' niente da fare): cd ../nuove && python3 nuove.py prossima P")
 def datati(PG,U,PR,oggi):
     """reel del weekend e delle partite con la scheda pronta e il video che manca, prossimi 21 giorni"""
     o=[]; ids={u["id"] for u in U}; vive={r["id"] for r in PR}; C={}

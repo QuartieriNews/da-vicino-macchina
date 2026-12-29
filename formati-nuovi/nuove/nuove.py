@@ -1,5 +1,5 @@
 """nuove.py : la macchina delle pagine nuove (PIANO.md). Un reel ogni 30 minuti, ogni volta un'altra pagina e un'altra rubrica.
-  prossima [A|B]                                    i prossimi 3 reel da fare, dal primo, con la scheda della storia (A e B = le due meta' delle pagine, una per turno)
+  prossima P                                        i prossimi 3 reel da fare per le prossime pagine da aprire (piano/scorte.json: 10 reel ciascuna), dal primo, con la scheda della storia
   scheda <pagina> <id scheda>                       la scheda intera (storia, legame, fonti)
   prenota <pagina> <rubrica> <id reel> "<titolo>" <id scheda>     la blocca per questo turno (push su main); poi «../produzione/turno.py voce|fatto|lascia» come sempre
   scarta <pagina> <id scheda> "<motivo>"            la scheda non va (posto fuori zona, fatto non confermato): non si propone piu'
@@ -30,7 +30,9 @@ def usate(): return {r.get("scheda") for r in turno.prese() if r.get("campagna")
 def buone(q,rub,U): return sorted([x for x in schede(q) if x["rubrica"]==CORTA[rub] and str(x.get("verifica","")).startswith("confermato") and not x.get("scartata") and x["id"] not in U],key=lambda x:-x.get("punteggio",0))
 def gruppo(g):
     """le pagine del turno A (posti dispari di coda.csv) o B (posti pari)"""
-    C=[c["pagina"] for c in csv.DictReader(open(f"{Q}/coda.csv",encoding="utf8"))]; return C if g not in("A","B") else C[0::2] if g=="A" else C[1::2]
+    C=[c["pagina"] for c in csv.DictReader(open(f"{Q}/coda.csv",encoding="utf8"))]
+    if g=="P": return [q for q in turno.SCORTE["prossime"] if sum(r["quartiere"]==q for r in mie())<turno.SCORTE["da_aprire"]]   # le prossime pagine da aprire, finche' non hanno la loro scorta (piano/scorte.json, 29/12)
+    return C if g not in("A","B") else C[0::2] if g=="A" else C[1::2]
 def scelte(n=3,g=""):
     ID=gruppo(g); M=[r for r in mie() if r["quartiere"] in ID]; U=usate(); fatte={q:[r["rubrica"] for r in M if r["quartiere"]==q] for q in ID}; ult=[r["rubrica"] for r in M][-1:]; O=[]
     coda=[c for c in csv.DictReader(open(f"{Q}/coda.csv",encoding="utf8")) if c["pagina"] in ID]; pos={c["pagina"]:i for i,c in enumerate(coda)}; giro=min(len(v) for v in fatte.values())
@@ -69,7 +71,8 @@ if __name__=="__main__":
     a=sys.argv[1:] or ["stato"]
     if a[0]=="prossima":
         aggiorna()
-        if turno.ora()>=FINE: sys.exit("FINE: sono passate le 17:00 del 29/12. Non si comincia niente.")
+        if (a+[""])[1]!="P": sys.exit("La campagna e' chiusa (29/12, 17:00). Adesso si usa «prossima P»: solo le prossime pagine da aprire (piano/scorte.json).")
+        if not gruppo("P"): sys.exit(f"NIENTE DA FARE: le prossime pagine da aprire hanno gia' {turno.SCORTE['da_aprire']} reel ciascuna.")
         O,g=scelte(3,(a+[""])[1]); print(f"giro {g} · voci di oggi {turno.voci_oggi('nuove')} su {turno.TETTO_NUOVE}\n")
         for x in [x for x in turno.prese() if x["stato"]=="rifare" and x["quartiere"] in gruppo((a+[""])[1])]: print(f"PRIMA DI TUTTO, DA RIFARE (bocciato dal laboratorio): {x['id']} · {NOME[x['quartiere']]} · {turno.NOMI[x['rubrica']]} · scheda {x['scheda']}\n   che cosa non va: {x['motivo']}\n   scena di prima: ../reel/ (cartella con questo titolo); la voce e' nel magazzino: se il testo va bene non si registra di nuovo. Prenotare con lo stesso id e la stessa scheda.\n")
         for i,o in enumerate(O): print(f"{i+1}. "+riassunto(*o[2:])+"\n")

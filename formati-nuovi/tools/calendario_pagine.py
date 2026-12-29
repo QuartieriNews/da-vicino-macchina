@@ -14,6 +14,8 @@ Regole (decisione di Riccardo del 23/12, 23:51: «un unico flusso»):
   un buon vantaggio (almeno VANTAGGIO reel tra quelli già in calendario e quelli pronti) escono anche a pranzo, finché ogni
   settimana ha DOPPI giorni con due uscite (Il weekend del giovedì e le partite del venerdì contano già). Se le scorte non
   bastano non si raddoppia niente: ogni reel va prima nei giorni vuoti. Le pagine aperte da meno di 14 giorni aspettano;
+- **dal 29/12 (Riccardo): almeno 10 uscite a settimana** per le pagine aperte da 14 giorni o più: 7 giorni + DOPPI (3) giorni con due uscite, weekend
+  e partite compresi; la scorta è di 20 reel per pagina (piano/scorte.json), quindi si raddoppia già con PRIMA (8) giorni coperti;
 - **mai più di MASSIMO (3) reel della stessa rubrica nella stessa settimana**, da lunedì a domenica, doppie uscite comprese
   (Riccardo, 27/12, 10:07). È una regola che non si forza: se restano solo reel di una rubrica già a 3, il reel aspetta una
   settimana libera e il giorno resta vuoto finché non c'è un reel di un'altra rubrica;
@@ -27,7 +29,7 @@ import datetime as dt, json, os, subprocess, sys
 RUBRICHE = {"chi-era": "Chi era?", "scritto-qui": "Scritto qui", "una-e-falsa": "Una è falsa", "il-quizzone": "Il Quizzone",
             "vip-del-quartiere": "I VIP del quartiere", "perche": "Perché…?", "dipinto-qui": "Dipinto qui", "il-weekend": "Il weekend"}
 secco = os.environ.get("SECCO")
-PRIMA, VANTAGGIO, DOPPI, MASSIMO = 14, 4, 4, 3   # giorni coperti prima di raddoppiare; reel di scorta per rubrica; giorni doppi a settimana
+PRIMA, VANTAGGIO, DOPPI, MASSIMO = 8, 2, 3, 3   # giorni coperti prima di raddoppiare; reel di scorta per rubrica; giorni doppi a settimana
 GIORNI_DOPPI = [1, 6, 2, 5, 0, 3, 4]        # martedì, domenica, mercoledì, sabato, lunedì, poi giovedì e venerdì (già doppi con weekend e partite)
 SECONDA = {"acilia": "14:15", "roma-nord": "14:20"}   # ora della seconda uscita: quella del weekend in datati.csv
 
