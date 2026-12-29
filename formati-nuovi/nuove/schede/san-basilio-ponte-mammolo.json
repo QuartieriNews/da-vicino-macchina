@@ -701,5 +701,76 @@
   "id": "pietralata--vip--luigi-cherubini-tivoli-2004",
   "account_prima": "pietralata",
   "zona_da_controllare": "scelta con le zone vecchie: prima di prenotare controllare in quale quartiere cade"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché la metro B si ferma a Rebibbia?",
+  "domanda": "Perché la metro B si ferma a Rebibbia, e a San Basilio non è mai arrivata?",
+  "gancio": "Roma paga 16 milioni per un pezzo di metro che non ha mai costruito. Doveva arrivare a San Basilio.",
+  "risposta": "Perché una grossa parte dei soldi per allungarla doveva arrivare dai palazzi: 207 milioni su 508. Poi una parte delle aree dove costruirli è venuta meno, per una serie di vincoli. Il piano è saltato, e la metro è rimasta a Rebibbia.",
+  "dettaglio": "I lavori dovevano finire a giugno del 2017. Adesso i primi cantieri sono previsti per il 2029. La stazione di San Basilio, nel progetto nuovo, sta nello spartitraffico tra via Recanati e via Morrovalle.",
+  "sotto": "Sotto Rebibbia la linea finisce. Più avanti, tratteggiata, la metro che non c'è, con una stazione disegnata tra via Recanati e via Morrovalle.",
+  "storia": "La metro B finisce a Rebibbia. Doveva andare avanti: San Basilio, e poi Casal Monastero, vicino al Raccordo. Il piano costava 508 milioni, e 207 dovevano arrivare dai palazzi da costruire su altre aree, tra cui Pietralata, il Tiburtino e Casal Monastero. Nel programma ufficiale del 2011 i lavori finivano a giugno del 2017. Ma una parte delle aree viene meno, per una serie di vincoli, e il piano dei soldi salta. Comincia una lunga lite: le imprese chiedono 374 milioni di danni. A dicembre del 2026 arriva l'accordo: il Comune ne paga 16. Adesso c'è un progetto nuovo, con sei fermate, e la prima è San Basilio. Il Comune ha già stanziato 42 milioni, compresi i 16 dell'accordo, e c'è una richiesta di 87 milioni al Ministero per studiare il secondo tratto. I primi cantieri sono previsti per il 2029.",
+  "legame": "San Basilio, spartitraffico tra via Recanati e via Morrovalle; il capolinea di oggi è Rebibbia.",
+  "luogo": "Via Recanati, San Basilio; stazione Rebibbia",
+  "S": 9,
+  "L": 10,
+  "E": 8,
+  "fonti": [
+   {
+    "titolo": "Odissea Quotidiana, Metro B: chiusa la transazione da 16 milioni (16 dicembre 2026)",
+    "url": "https://www.odisseaquotidiana.com/2026/12/metro-b-chiusa-la-transazione-da-16-milioni-via-alliter-per-il-prolungamento-rebibbia-casal-monastero-setteville.html",
+    "conferma": "legame e fatto: accordo da 16 milioni, richiesta di 374, sei fermate nuove, San Basilio tra via Recanati e via Morrovalle, 42 milioni già stanziati, richiesta di 87 al Ministero, primi cantieri nel 2029"
+   },
+   {
+    "titolo": "Comitato MetroXRoma, Linea B a Casal Monastero (3 aprile 2017)",
+    "url": "https://www.metroxroma.it/2017/04/linea-b-casal-monastero-la-nostra-previsione-niente-cantieri-si-finira-tribunale/",
+    "conferma": "fatto: 508 milioni di costo, 207 dai palazzi, aree di Pietralata, Tiburtino e Casal Monastero, fine lavori prevista a giugno 2017 nel programma del 2011, aree venute meno per i vincoli"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Il motivo dello stop viene da un comitato di cittadini, in un articolo del 2017 che mescola fatti e opinioni: usare solo i fatti (207 milioni su 508, aree venute meno per i vincoli). Odissea conferma che il modo di pagare l'opera è fallito, senza parlare di palazzi. Non dire che la metro si pagava tutta con i palazzi, che i terreni erano del Comune o che i permessi non sono mai arrivati. I cantieri nel 2029 sono una previsione: dirlo così. Non fare nomi di sindaci, assessori o imprese: basta «il Comune» e «le imprese».",
+  "verifica": "confermato dopo la correzione: ho riaperto due fonti, Odissea Quotidiana (16 dicembre 2026) e Comitato MetroXRoma (3 aprile 2017). Il cuore regge: una parte dei soldi doveva arrivare dai palazzi, quel piano è saltato e la metro è rimasta a Rebibbia. Corretta la risposta: dai palazzi dovevano arrivare 207 milioni su 508, non tutto; e la fonte dice che sono venute meno le aree, per una serie di vincoli, non che mancavano i permessi. Corretta la frase sui soldi: il Comune ha già stanziato 42 milioni, compresi i 16 dell'accordo, e c'è una richiesta di 87 milioni al Ministero. Tolto quello che le due pagine non dicono: terreni del Comune, permessi mai approvati, contratto di fine 2011 (MetroXRoma parla solo di un programma ufficiale del 2011), 8 dicembre 1990, «mai partito un solo cantiere». Tolti anche i 567 mila metri cubi: il numero c'è, ma non è chiaro se valga per le tre aree o per tutte quelle del piano di partenza. I 374 milioni li ho visti solo su Odissea. Non ho riaperto Canale Dieci, Carteinregola e La Discussione: le ho tolte dalle fonti, perché le frasi che reggevano non ci sono più o stanno già su Odissea.",
+  "punteggio": 9.1,
+  "id": "san-basilio-ponte-mammolo--perche--perche-la-metro-b-si-ferma-a-rebibbia",
+  "account": "san-basilio-ponte-mammolo"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché Renzo Piano ha voluto una casetta rossa dentro il carcere di Rebibbia?",
+  "domanda": "Perché dentro il carcere di Rebibbia c'è una casetta rossa voluta da Renzo Piano?",
+  "gancio": "Renzo Piano ha voluto una casa di 28 metri quadri. Per entrarci, però, bisogna passare i cancelli di un carcere.",
+  "risposta": "Perché lì una mamma detenuta può stare con i suoi figli come a casa: cucinare, mangiare insieme, sedersi sul divano, invece di vedersi nella sala dei colloqui.",
+  "dettaglio": "È di legno, e nessun pezzo pesa più di 50 chili: così bastano due persone per portarlo. A costruirla hanno lavorato anche le detenute.",
+  "sotto": "Dietro il muro del carcere: un boschetto, una casetta rossa con il tetto a punta come nei disegni dei bambini, gli alberi da frutto; poi la casetta si apre e si vedono cucina, angolo per mangiare e divano.",
+  "storia": "Dal 2021, dietro le mura del carcere femminile di Rebibbia, in mezzo a un boschetto, c'è una casetta rossa. Ha il tetto a due falde, come la disegnerebbe un bambino. È grande 28 metri quadri, il minimo per una casa. L'hanno progettata tre giovani architetti del gruppo di Renzo Piano, con una professoressa della Sapienza. Il legno è stato lavorato nella falegnameria di un carcere, e nel cantiere hanno lavorato anche le detenute. Dentro ci sono una piccola cucina, un angolo per mangiare, un piccolo bagno e un divano. Serve a chi è in carcere e vuole stare con i figli in un posto che somiglia a una casa. Si chiama M.A.MA.: Modulo per l'affettività e la maternità.",
+  "legame": "Rebibbia, carcere femminile di via Bartolo Longo.",
+  "luogo": "Via Bartolo Longo, Rebibbia",
+  "S": 9,
+  "L": 8,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Domus, La casetta rossa di Renzo Piano per le detenute di Rebibbia (21 ottobre 2021)",
+    "url": "https://www.domusweb.it/it/notizie/gallery/2021/10/21/il-g124-di-renzo-piano-ha-concluso-a-rebibbia-la-casa-per-laffettivit-e-la-maternit.html",
+    "conferma": "legame e fatto: 28 metri quadri, casetta rossa di legno, boschetto, detenute, nomi degli architetti"
+   },
+   {
+    "titolo": "Designboom, Renzo Piano's little red house (22 ottobre 2021)",
+    "url": "https://www.designboom.com/architecture/renzo-piano-ma-ma-little-red-house-for-rebibbia-womens-prison-rome-10-22-2021/",
+    "conferma": "fatto: tetto a due falde, colore rosso, cucina e zona pranzo, legno"
+   },
+   {
+    "titolo": "Lampoon Magazine, M.A.MA. (14 dicembre 2021)",
+    "url": "https://lampoonmagazine.com/mama-renzo-piano-rebibbia/",
+    "conferma": "fatto: 50 chili al massimo, falegnameria, alberi da frutto, divano, superficie minima"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Le fonti non dicono allo stesso modo quanto hanno costruito le detenute: per Domus l'hanno costruita loro, per Designboom e Lampoon hanno aiutato. Dire «hanno lavorato anche le detenute». Il progetto è dei tre giovani del suo gruppo, non un disegno di Piano: dire «voluta da». Non dire quante mamme la usano oggi: non c'è nelle fonti. Tono rispettoso, niente reati.",
+  "verifica": "confermato dopo la correzione: tolto «un tavolo», perché la fonte riaperta parla di una zona per mangiare e non di un tavolo. Riaperta Lampoon: 28 metri quadri come misura minima, pezzi da 50 chili al massimo portati da due persone, falegnameria con detenuti, detenute al lavoro nel cantiere, tre architetti e una professoressa, cucina, piccolo bagno, divano, piante da frutto, nome M.A.MA., scopo (stare con i figli fuori dalla sala colloqui). L'indirizzo del carcere femminile, via Bartolo Longo 92, torna in un bando del Ministero della Giustizia. Non ho riaperto Domus e Designboom: il colore rosso l'ho visto solo nel titolo di Domus; il tetto a due falde e il boschetto non li ho ricontrollati, e in Lampoon non ci sono.",
+  "punteggio": 8.65,
+  "id": "san-basilio-ponte-mammolo--perche--perche-renzo-piano-ha-voluto-una-casetta-rossa-den",
+  "account": "san-basilio-ponte-mammolo"
  }
 ]
