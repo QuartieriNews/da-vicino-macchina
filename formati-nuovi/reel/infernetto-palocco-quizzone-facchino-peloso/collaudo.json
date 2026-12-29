@@ -1,33 +1,36 @@
 {
- "nome": "infernetto-orso",
+ "nome": "ip-facchino",
  "rubrica": "il-quizzone",
- "durata": 47.5,
- "quando": "2026-12-28T23:42",
- "movimento": 4.36,
- "cambi": 21,
- "fermo": 1,
+ "durata": 48.6,
+ "quando": "2026-12-29T04:25",
+ "movimento": 4.31,
+ "cambi": 19,
+ "fermo": 3,
  "fermo_piu_lungo_s": 0.5,
  "lufs": -14.7,
- "picco": -2.2,
+ "picco": -2.5,
  "inizio_movimento": 3.7,
  "voce_da": 0.12,
- "prima_frase_fino_a": 5.02,
+ "prima_frase_fino_a": 4.82,
  "prima_frase": "All'Infernetto c'è la chiesa di un santo con un facchino molto peloso!",
  "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.87,
  "segui": [
-  27.7,
+  28.0,
   0.58
  ],
- "parole_capite": 0.96,
+ "segui_a_voce": null,
+ "parole_capite": 0.93,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 4,
   "chiarezza": 4,
   "disegno": 4,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 5,
   "finale": 4
  },
- "nota": "la montagna di bauli con le zampe pelose incuriosisce dal primo secondo; l'orso liberato e lo stemma del papa danno due sorprese dopo la risposta. Rifatto l'inizio (occhi subito, pila che oscilla) e il calendario tagliato"
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
 }
