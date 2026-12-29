@@ -1,0 +1,40 @@
+{
+ "nome": "ts-rinascente",
+ "rubrica": "perche",
+ "durata": 63.8,
+ "quando": "2026-12-29T04:06",
+ "movimento": 10.21,
+ "cambi": 64,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.6,
+ "inizio_movimento": 6.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.56,
+ "prima_frase": "Al quartiere Salario c'è un palazzo che respira dai muri.",
+ "ultima_frase": "E a te, questo palazzo, piace o no?",
+ "parole_al_minuto": 127,
+ "pausa_media_s": 0.65,
+ "segui": [
+  14.9,
+  0.23
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  35.9,
+  0.56
+ ],
+ "parole_capite": 0.99,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "il cappello che vola e i muri che si gonfiano fermano subito; la discesa dentro i tubi spiega il perché; domanda facile, piace o no"
+}
