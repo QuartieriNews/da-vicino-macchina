@@ -1,0 +1,31 @@
+A Trastevere c'è un poeta che fu incoronato da morto!
+È Torquato Tasso, quello della Gerusalemme liberata.
+A Ferrara lo avevano tenuto chiuso 7 anni, in un ospedale per pazzi.
+Poi il papa lo chiama a Roma: lo vuole incoronare in Campidoglio, come Petrarca.
+Ma Tasso è malato, e sale sul Gianicolo, al convento di Sant'Onofrio.
+Muore nell'aprile del 1595, poco prima della cerimonia.
+La corona gliela mettono al funerale: c'è scritto in chiesa, sul suo monumento.
+E sai chi venne quassù, a piangere sulla sua tomba?
+Ma prima, segui la nostra pagina!
+Giacomo Leopardi. Aveva 24 anni.
+Trovò solo una pietra, larga un palmo e mezzo.
+E scrisse: «Questo è il primo e l'unico piacere che ho provato in Roma».
+C'è ancora la quercia dove Tasso, si racconta, riposava: un fulmine la colpì nel 1843.
+Tu ci sei mai stato, alla quercia del Tasso?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Una corona cade in testa a uno che dorme… no, è morto. Incoronato da morto?»
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026)
+- Catalogo generale dei Beni Culturali, scheda ICCD8117327 (rilievo di Giuseppe De Fabris in Sant'Onofrio): iscrizione «TORQVATO TASSO / CORONATO / NELLA POMPA FVNEBRE / LI 26 APRILE 1595» https://sigecweb.beniculturali.it/sigec/item/print/ICCD8117327
+- Stesso catalogo, ICCD8116974: morto nel convento di Sant'Onofrio il 25 aprile 1595; monumento del 1608 https://sigecweb.beniculturali.it/sigec/item/print/ICCD8116974
+- Wikipedia in inglese, Torquato Tasso: Sant'Anna a Ferrara da marzo 1579 a luglio 1586; Clemente VIII e il cardinale Aldobrandini; corona in Campidoglio «as Petrarch»; morto pochi giorni prima https://en.wikipedia.org/wiki/Torquato_Tasso
+- Catholic Encyclopedia: morto il giorno prima dell'incoronazione https://www.newadvent.org/cathen/14463d.htm
+- Lettera di Leopardi a Carlo, 20/2/1823 (visita il 15 febbraio): «fui a visitare il sepolcro del Tasso e ci piansi», «il primo e l'unico piacere che ho provato in Roma», pietra «larga e lunga circa un palmo e mezzo» https://wips.plug.it/cips/virgilio.sapere.it/cms/2023/06/lettera-di-leopardi-sulla-visita-alla-tomba-di-tasso.pdf
+- Turismo Roma, Museo del Tasso: «secondo la tradizione» Tasso stava sotto la quercia https://turismoroma.it/it/node/181 ; Atlas Obscura: fulmine del 1843, resti bruciati https://atlasobscura.com/places/torquato-tassos-oak-tree
+DUBBI: «pochi giorni prima» (Wikipedia) o «il giorno prima» (Catholic Encyclopedia): a voce «poco prima della cerimonia». La quercia come rifugio di Tasso e' tradizione: «si racconta».
+NON DETTO: la data d'arrivo al convento (novembre 1594 o 1 aprile 1595, le fonti non concordano); San Filippo Neri.
+ZONA: Sant'Onofrio = rione Trastevere (nuove.py dove 41.8983 12.4611)
+IMMAGINI (magazzino, immagini/chi-era-trastevere-testaccio-*.jpg): tasso, leopardi, terrazza (Eichhorn), quercia (Sonse, CC BY 2.0); i ritagli si rifanno con ritaglio.py
+SUONI campane, penna, sbam, tuono = effetti/chi-era-campane-di-chiesa-01, chi-era-penna-d-oca-01, esperimento-sbam-01, formati-nuovi-tuono-01, convertiti in kit/sfx/<nome>-01.wav
+MONTAGGIO: voce Gemini Umbriel, una lettura, cut.py calma; musica chi-era-rinascimento-seicento-04; crea_carta con C.teatro; telecamera sulle scene (funzione cam) con i titoli fermi. Provato senza la riga della pietra: l'invito cadeva al 62%, con la riga sta al 59%.
+RIUSO: corona d'alloro (corona, davanti e dietro la testa), candela, portantina, mausoleo, convento, tronco dopo il fulmine, telecamera cam

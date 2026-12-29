@@ -1,0 +1,40 @@
+{
+ "nome": "tt-tasso",
+ "rubrica": "chi-era",
+ "durata": 67.7,
+ "quando": "2026-12-29T13:13",
+ "movimento": 8.04,
+ "cambi": 50,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.3,
+ "inizio_movimento": 7.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.75,
+ "prima_frase": "A Trastevere c'è un poeta che fu incoronato da morto!",
+ "ultima_frase": "Tu ci sei mai stato, alla quercia del Tasso?",
+ "parole_al_minuto": 131,
+ "pausa_media_s": 0.65,
+ "segui": [
+  40.3,
+  0.59
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  39.9,
+  0.59
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Corona che cade in testa al poeta nel primo secondo; quadri veri di Tasso, Leopardi e Sant'Onofrio, foto della quercia; invito al 59%, un po' tardi ma tra domanda vera e risposta vera; durata al limite (67,7 s)."
+}
