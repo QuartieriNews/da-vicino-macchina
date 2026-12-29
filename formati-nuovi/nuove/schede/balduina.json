@@ -1181,5 +1181,58 @@
   "punteggio": 9.65,
   "id": "balduina--perche--perche-alla-pineta-sacchetti-c-era-il-mausoleo-di-",
   "account": "balduina"
+ },
+ {
+  "rubrica": "perche",
+  "titolo": "Perché Gandhi ha dormito alla Balduina?",
+  "domanda": "Perché Gandhi, nel 1931, ha dormito alla Balduina?",
+  "gancio": "Gandhi ha dormito alla Balduina. In un casale di via Massimi, in mezzo agli ulivi.",
+  "risposta": "Perché lo ospitò il generale Maurizio Moris, pioniere dell'aviazione, che alla Balduina aveva un casale di campagna: era amico dello scrittore Romain Rolland, da cui Gandhi era appena passato in Svizzera.",
+  "dettaglio": "Sul muro, accanto al portale, in via Massimi 103, c'è una lapide messa il 12 dicembre 1981, cinquant'anni dopo. Ricorda il lungo viale d'ingresso della villa, e chiama gli ulivi «muti testimoni».",
+  "sotto": "La Balduina di prima: un lungo viale tra gli ulivi e un casale in fondo. Poi la strada è stata abbassata, e del casale si vede un pezzo delle fondamenta.",
+  "storia": "Dicembre 1931. Gandhi torna da Londra e si ferma in Svizzera dallo scrittore Romain Rolland, che lo avverte: a Roma ti isoleranno. Gandhi ci va lo stesso. Il 12 e il 13 dicembre è a Roma. Vorrebbe incontrare il Papa, ma Pio XI non lo riceve. Vede Mussolini, per venti minuti. Nella Cappella Sistina lo colpisce il crocifisso dell'altare, più degli affreschi di Michelangelo. E per dormire va alla Balduina, nel casale del generale Maurizio Moris, amico di Rolland e pioniere dell'aviazione. Il casale è ancora lì, in via Massimi 103. Poi Gandhi va a Brindisi e si imbarca per tornare in India.",
+  "legame": "Balduina: il casale del generale Moris è in via Massimi 103, con la lapide dell'associazione Amici di Monte Mario.",
+  "luogo": "Via Massimi 103",
+  "S": 9,
+  "L": 10,
+  "E": 9,
+  "fonti": [
+   {
+    "titolo": "Wikipedia, Balduina",
+    "url": "https://it.wikipedia.org/wiki/Balduina",
+    "conferma": "legame: casale di via Massimi 103, testo della lapide del 12 dicembre 1981, ulivi, fondamenta a vista per la strada abbassata"
+   },
+   {
+    "titolo": "Wikipedia, Maurizio Mario Moris",
+    "url": "https://it.wikipedia.org/wiki/Maurizio_Mario_Moris",
+    "conferma": "legame: Moris ospita Gandhi nel suo casale di via Massimi 103, dicembre 1931"
+   },
+   {
+    "titolo": "Andrew Cusack, Gandhi in Fascist Rome",
+    "url": "https://andrewcusack.com/?p=24135",
+    "conferma": "fatto: ospite del generale Moris, pioniere dell'aviazione; Pio XI non lo riceve"
+   },
+   {
+    "titolo": "The Sunday Guardian, How Mussolini used Tagore and Gandhi",
+    "url": "https://www.pressreader.com/india/the-sunday-guardian/20190224/281818580114890",
+    "conferma": "fatto: a Roma ospite del generale Moris, amico di Rolland; l'avvertimento di Rolland; venti minuti con Mussolini"
+   },
+   {
+    "titolo": "Gandhi Heritage Portal, Rest of Europe",
+    "url": "https://gandhiheritageportal.org/rest-of-europe",
+    "conferma": "data: 11 dicembre partenza da Villeneuve, 12 e 13 a Roma, 14 a Brindisi"
+   },
+   {
+    "titolo": "Wikipedia, Mahatma Gandhi",
+    "url": "https://it.wikipedia.org/wiki/Mahatma_Gandhi",
+    "conferma": "data e fatto: a Roma il 12 e 13 dicembre 1931; Cappella Sistina, il crocifisso più degli affreschi; il Papa non lo riceve, motivi discussi"
+   }
+  ],
+  "immagini": "Non serve una foto: figura di spalle con lo scialle bianco e il bastone, viale di ulivi, casale.",
+  "dubbi": "L'amicizia tra Moris e Rolland, l'avvertimento e i venti minuti con Mussolini hanno una sola fonte aperta (Sunday Guardian, che scrive il nome «Moris Monte»). Perché il Papa non lo riceve è discusso: non dare un motivo. Moris fu poi senatore durante il fascismo: non farne un eroe. Niente albergo e niente capra: nessuna fonte li conferma. Il 14 dicembre a Brindisi non è stato ricontrollato: non dirlo.",
+  "verifica": "confermato dopo la correzione: tolti l'albergo e il 14 dicembre a Brindisi, corretto il senso della lapide. Il casale di via Massimi 103, il generale Moris, la lapide del 12 dicembre 1981 e la fondazione a vista sono confermati da Wikipedia (Balduina e Moris). Le date a Roma, 12 e 13 dicembre, il crocifisso della Sistina e il Papa che non lo riceve sono in Wikipedia (Mahatma Gandhi); Cusack conferma Moris pioniere dell'aviazione, il Papa e l'imbarco a Brindisi, ma senza date. L'avvertimento di Rolland, i venti minuti con Mussolini e l'amicizia tra Moris e Rolland stanno solo nel Sunday Guardian. «Non va in un albergo» non è in nessuna fonte aperta.",
+  "punteggio": 9.35,
+  "id": "balduina--perche--perche-gandhi-ha-dormito-alla-balduina",
+  "account": "balduina"
  }
 ]
