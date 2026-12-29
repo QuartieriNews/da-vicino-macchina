@@ -1,0 +1,36 @@
+{
+ "nome": "ci-piazza",
+ "rubrica": "il-quizzone",
+ "durata": 51.2,
+ "quando": "2026-12-29T04:42",
+ "movimento": 4.35,
+ "cambi": 21,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.4,
+ "inizio_movimento": 4.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.67,
+ "prima_frase": "A Don Bosco una piazza ha recitato ne «La dolce vita»… sotto falso nome!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 131,
+ "pausa_media_s": 0.88,
+ "segui": [
+  26.7,
+  0.52
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
