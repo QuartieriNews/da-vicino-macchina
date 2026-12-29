@@ -1,0 +1,33 @@
+Al quartiere Africano otto palazzi portano il cappello!
+Nove, dieci piani di cemento, e in cima un tetto da casa di campagna. Perché?
+Sono le torri di viale Etiopia, dei primi anni Cinquanta.
+E i pilastri, salendo, dimagriscono: 5 centimetri a ogni piano.
+Una rivista spagnola, nel 1958, quei tetti li chiama «cappellini».
+E allora, che cosa c'è sotto il cappello?
+Ma prima, segui la nostra pagina!
+Il bucato!
+Lassù ci sono i lavatoi, e il posto per stendere i panni.
+E giù, davanti alle torri? Le baracche.
+Proprio lì Vittorio De Sica gira un film, uscito nel 1956.
+Due sposi si fanno la casa in una notte, di nascosto.
+Se all'alba c'è il tetto, non li possono più cacciare.
+Dietro di loro si vedono le torri. E il film si chiama proprio «Il tetto»!
+E nel tuo palazzo, i panni dove si stendono?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: otto palazzi che portano il cappello. A schermo i tetti cadono dal cielo sulle torri, uno alla volta
+
+FONTI (trovate con WebSearch e aperte il 29/12/2026; Wikipedia con le API ufficiali)
+- Ministero della Cultura, Atlante architettura contemporanea https://atlantearchitetturacontemporanea.cultura.gov.it/en/case-a-torre-in-viale-etiopia/ (INA-Assicurazioni, Ridolfi e Frankl, 1949-1955; «the inclined shape of the roof houses laundries and drying racks»; pilastri che si stringono di 5 cm a ogni piano; davanzali di ceramica in 14 combinazioni; logge al quinto e al decimo piano)
+- Informes de la Construccion, vol. 11, n. 103, agosto-settembre 1958 https://informesdelaconstruccion.revistas.csic.es/index.php/informesdelaconstruccion/article/download/5510/6362/9570 (otto torri di dieci piani; «las clasicas cubiertas "sombreretes Ridolfi"»; sotto il tetto: macchine degli ascensori, serbatoi, lavatoi e stenditoi)
+- D. Escudero, «Roma, c. 1955», ZARCH 14, 2020 https://dialnet.unirioja.es/descarga/articulo/7638210.pdf (le baracche davanti alle torri; «Il tetto» girato nel Fosso di Sant'Agnese, «frente a las torres de Ridolfi y Frankl»; le torri «aparecen como fondo en varias escenas»)
+- Castiglione e D'Urso, EdA 2017 https://boa.unimib.it/retrieve/e39773b4-3ef2-35a3-e053-3a05fe0aac26/EDA_2017_CASTIGLIONE_DURSO.pdf (il fosso di Sant'Agnese come luogo del film)
+- Wikipedia (inglese), «The Roof (1956 film)» https://en.wikipedia.org/wiki/The_Roof_(1956_film) e Humanities Institute (scheda del film): due sposi, la casa costruita di notte, con la porta e il tetto non si puo' essere cacciati; uscita il 6/10/1956
+- Wikipedia, «Torri INA»: 1951-1954, 9 o 10 piani, pilastro che si restringe di 5 cm per piano, tetto spiovente, lavatoi e terrazze per il bucato, tutela del 2011
+VERSIONI DIVERSE: anni 1949-55 (Ministero), 1951-54 (Wikipedia), 1950-51 (Vedi Roma in bici): «primi anni Cinquanta». Piani: 9, 10 o «9 o 10»: «nove, dieci».
+UNA FONTE SOLA: le torri che si vedono nel film (Escudero, articolo scientifico, citazione letterale); il nome «sombreretes» (la rivista del 1958).
+NOSTRO: «cappello» e «casa di campagna» sono paragoni; «cappellini» e' la traduzione di «sombreretes».
+NON DETTO: «I soliti ignoti» e «Il rossetto» (solo Wikipedia); se i lavatoi si usano ancora; la tutela del 2011.
+ZONA: viale Etiopia, quartiere Africano, pagina Trieste-Salario (ricerca.py dove).
+DISEGNI: colori e forma delle torri semplificati; la torre in sezione ha il pilastro molto piu' largo del vero; la rivista e' inventata, con le sole parole 1958 e sombreretes; De Sica in burattino; nessuna foto e niente locandina del film.
+MONTAGGIO: voce Gemini Vindemiatrix, due letture (nella prima «torri» suonava «turri»): stile con la riga sulla «o»; musica vip-mandolino-giocoso-01; crea_viaggio con SOTTO.vista e una telecamera sola (CAM); suoni da effetti.fx e eventi.mjs. Render 6 minuti e mezzo.
+Pezzi riusabili nella scena: torre (piani, colori, maioliche, versione in ombra), cappello (tetto spiovente), panno e filo (bucato), soffitta con i lavatoi, scheletro con le cinture, rivista aperta, baracca, cinepresa, ciak, casa che cresce mattone per mattone, notte e alba, pellicola ai lati.
