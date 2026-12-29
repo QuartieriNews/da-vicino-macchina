@@ -1,0 +1,40 @@
+{
+ "nome": "et-arco",
+ "rubrica": "perche",
+ "durata": 65.9,
+ "quando": "2026-12-29T14:17",
+ "movimento": 6.54,
+ "cambi": 39,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.1,
+ "inizio_movimento": 4.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.62,
+ "prima_frase": "Perché l'arco più famoso d'America assomiglia a quello dell'Eur?",
+ "ultima_frase": "E tu, l'arco dell'Eur, oggi, lo costruiresti?",
+ "parole_al_minuto": 124,
+ "pausa_media_s": 0.67,
+ "segui": [
+  29.1,
+  0.44
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  28.6,
+  0.43
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il foglio dell'Eur che combacia con l'arco americano ferma subito; un colpo di scena ogni 5-6 secondi. Chiarezza 4: senza audio il passaggio Libera-America va letto nelle strisce."
+}
