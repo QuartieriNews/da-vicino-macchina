@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf8>
+<style>
+@font-face{font-family:Bebas;src:url(f/bebas.woff2)}@font-face{font-family:Inter;src:url(f/inter.woff2);font-weight:100 900}@font-face{font-family:Ser;src:url(f/iserif.woff2);font-style:italic}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#0b1430;position:relative;font-family:Inter;color:#fff}
+.ab{position:absolute}#cielo,#stelle{inset:0;width:1080px;height:1920px}#c{left:0;top:0;width:1080px;height:1920px}
+svg{left:0;top:0;width:1080px;height:1920px;overflow:visible}
+#dietro{left:0;width:1080px;text-align:center;font-family:Bebas;line-height:.84;color:#fff6e4}
+#su{left:0;width:1080px;text-align:center;font-family:Bebas;line-height:.9;color:#fff8ea;filter:drop-shadow(0 4px 22px #0b143099)}
+.riga{display:block;overflow:hidden}.riga b{display:inline-block;font-weight:400;padding:.06em .04em 0}
+.oro{color:#ffcf4d}
+#pil{left:50%;top:300px;transform:translateX(-50%);display:flex;align-items:center;gap:0;height:58px;border-radius:29px;overflow:hidden;font-weight:800;font-size:27px;letter-spacing:.4px;white-space:nowrap;box-shadow:0 8px 30px #0006}
+#pil i{font:italic 400 36px/1 Ser;letter-spacing:0;margin-left:9px;position:relative;top:-1px}#pil .a{background:#101a3a;padding:0 20px 0 26px;height:58px;display:flex;align-items:center}#pil .b{background:#ffcf4d;color:#101a3a;padding:0 26px 0 20px;height:58px;display:flex;align-items:center}
+.fatto{left:0;width:1080px;text-align:center}
+.fatto .n{font:400 210px/.82 Bebas;color:#ffcf4d;text-shadow:0 4px 30px #0b143099}.fatto .t{font-weight:700;font-size:48px;line-height:1.16;margin-top:14px;letter-spacing:-.6px;text-shadow:0 3px 18px #0b1430,0 0 50px #0b1430}
+#velo{left:0;top:1240px;width:1080px;height:680px;background:linear-gradient(#0b143000,#0b143099 55%,#0b1430d0)}
+#alto2{left:0;top:0;width:1080px;height:760px;background:linear-gradient(#0b1430b0,#0b143066 60%,#0b143000)}svg{mix-blend-mode:screen}
+.eti{transform:translate(-50%,-100%);background:#fff8ea;color:#101a3a;font-weight:800;font-size:30px;letter-spacing:-.2px;padding:11px 20px 12px;border-radius:12px;white-space:nowrap;box-shadow:0 10px 30px #0007}
+.eti small{display:block;font-weight:600;font-size:23px;opacity:.72;margin-top:1px}
+</style>
+<div class=ab id=cielo></div><canvas class=ab id=stelle width=1080 height=1920></canvas><div class=ab id=dietro></div><canvas class=ab id=c></canvas>
+<div class=ab id=alto2></div><div class=ab id=velo></div><svg class=ab id=sv viewBox="0 0 1080 1920"></svg><div id=eti></div><div class=ab id=su></div><div id=fatti></div>
+<div class=ab id=pil><div class=a>CENTOCELLE<i>da vicino</i></div><div class=b>CHE È SUCCESSO?</div></div>
+<script src=lab.js></script><script src=earcut.js></script><script src=motore.js></script><script src=scena.js></script>
