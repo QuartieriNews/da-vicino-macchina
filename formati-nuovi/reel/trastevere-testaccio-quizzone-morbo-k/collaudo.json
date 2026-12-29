@@ -1,0 +1,40 @@
+{
+ "nome": "tt-morbo",
+ "rubrica": "il-quizzone",
+ "durata": 60.6,
+ "quando": "2026-12-29T06:44",
+ "movimento": 3.19,
+ "cambi": 15,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.4,
+ "inizio_movimento": 4.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.04,
+ "prima_frase": "Una malattia inventata, all'Isola Tiberina, spaventò i nazisti!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 127,
+ "pausa_media_s": 0.87,
+ "segui": [
+  21.6,
+  0.36
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  21.3,
+  0.35
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Corsia, tosse e soldati che scappano dal primo secondo; isola di notte, cinque scene nuove dentro la risposta; pubblico composto, con le lanterne, durante il racconto della retata. Il raddoppio parte con la sola K per un paio di secondi."
+}
