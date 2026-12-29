@@ -1,0 +1,40 @@
+{
+ "nome": "trigoria-bandiera",
+ "rubrica": "il-quizzone",
+ "durata": 67.1,
+ "quando": "2026-12-29T07:43",
+ "movimento": 4.17,
+ "cambi": 23,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 5.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.43,
+ "prima_frase": "Qualcuno taglia la bandiera di una nazionale, a Trigoria!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 119,
+ "pausa_media_s": 0.79,
+ "segui": [
+  22.4,
+  0.33
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  22.1,
+  0.33
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La bandiera si taglia davvero nei primi due secondi e le forbici fanno da personaggio: strappano i manifesti. Le tre bandiere tornano alla fine con l'asta vuota. Dura 67 secondi: e' il massimo, il ritmo regge perche' ogni riga ha la sua scena."
+}
