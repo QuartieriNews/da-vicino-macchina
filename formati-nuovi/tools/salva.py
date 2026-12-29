@@ -15,6 +15,7 @@ c=f"{G}/voci/catalogo-formati-nuovi.csv"; R=list(csv.reader(open(c,encoding="utf
 if not any(r and r[0]==mp for r in R):
     s=open(c,encoding="utf8").read(); w=open(c,"a",encoding="utf8",newline=""); w.write("" if s.endswith("\n") else "\n"); csv.writer(w,lineterminator="\n").writerow([mp,rub,tit,nota,"Gemini TTS (voci dei reel precedenti)",datetime.date.today().isoformat()][:len(R[0])] ); w.close()
 def git(d,*a): return subprocess.run(["git","-C",d,*a],capture_output=True,text=True)
+for d in (M,G): os.makedirs(f"{d}/.git/info",exist_ok=True); open(f"{d}/.git/info/attributes","w").write("*.csv merge=union\n")   # 29/12: due turni aggiungono una riga in fondo allo stesso catalogo, si tengono tutte e due (prima: conflitto e «NON SALVATO»)
 for d,p in ((M,["formati-nuovi"]),(G,["voci"])):
     git(d,"add","--sparse",*p); git(d,"commit","-q","-m",f"Reel {cart}")
     for k in range(8):   # 28/12: due turni salvano insieme; prima dopo 4 tentativi si arrendeva in silenzio e una voce e' rimasta fuori dal magazzino
