@@ -1,40 +1,40 @@
 {
- "nome": "sg-pesche",
+ "nome": "rf-pesche",
  "rubrica": "il-quizzone",
- "durata": 61.7,
- "quando": "2026-12-29T09:46",
- "movimento": 4.81,
+ "durata": 61.1,
+ "quando": "2026-12-29T10:48",
+ "movimento": 4.64,
  "cambi": 25,
  "fermo": 2,
  "fermo_piu_lungo_s": 0.5,
  "lufs": -14.6,
  "picco": -2.3,
- "inizio_movimento": 9.4,
+ "inizio_movimento": 8.4,
  "voce_da": 0.12,
- "prima_frase_fino_a": 3.65,
+ "prima_frase_fino_a": 3.74,
  "prima_frase": "Sotto la metro San Giovanni si coltivava un cibo da ricchi!",
  "ultima_frase": "Rispondi nei commenti!",
- "parole_al_minuto": 127,
+ "parole_al_minuto": 129,
  "pausa_media_s": 0.83,
  "segui": [
-  21.3,
-  0.35
- ],
- "segui_a_voce": [
-  "Ma prima, segui la nostra pagina!",
   21.1,
   0.34
  ],
- "parole_capite": 0.94,
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  20.7,
+  0.34
+ ],
+ "parole_capite": 0.95,
  "difetti": [],
  "passa": true,
  "voti": {
   "gancio": 4,
   "chiarezza": 5,
   "disegno": 5,
-  "ritmo": 4,
+  "ritmo": 5,
   "fatti": 5,
   "finale": 4
  },
- "nota": "La campana d'argento che trema sotto i binari e si alza sul punto interrogativo fa il gancio; il Romano con la barba che cresce spiega i mille anni senza audio"
+ "nota": "Voce registrata di nuovo il 29/12 (una vocale suonava sbagliata), stesso testo e stessa scena, guardato di nuovo sui fotogrammi."
 }
