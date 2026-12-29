@@ -590,5 +590,90 @@
   "verifica": "confermato dopo la correzione: spiegazione, raddoppio, storia e dubbi non si contraddicono, e la spiegazione non brucia più la risposta del raddoppio. Paga in parte con gli scarti: Turismo Roma e Great Italian Chefs. Tre ritocchi: 1) nel raddoppio coda, trippa e interiora sono esempi di «quinto quarto», non l'elenco esatto della paga; 2) nella «conferma» delle fonti c'era ancora «chiusura nel 1975», ma la fonte dice che nel 1975 il mattatoio si era spostato in periferia, e «magnacode», che la scheda non usa più; 3) nei dubbi aggiunto che la storia contiene la risposta del raddoppio.",
   "id": "trastevere-testaccio--quizzone--chi-erano-gli-scortichini-di-testaccio",
   "account": "trastevere-testaccio"
+ },
+ {
+  "rubrica": "scritto-qui",
+  "titolo": "La ciociara, di Alberto Moravia",
+  "libro": "La ciociara",
+  "autore": "Alberto Moravia",
+  "anno": "1957",
+  "gancio": "Il film con Sophia Loren viene da un romanzo. E nel romanzo tutto comincia in un negozietto di Trastevere.",
+  "cosa_strana": "Cesira ha un negozio di alimentari in vicolo del Cinque. E con la guerra si mette a vendere alla borsa nera.",
+  "scena": "Cesira è vedova, vive a Trastevere con la figlia Rosetta e ha un negozio di alimentari in vicolo del Cinque. Della politica non le importa niente. Con la guerra si arrangia con la borsa nera: compra dai contadini fuori Roma e rivende di nascosto. Poi la paura arriva anche lì. Cesira cuce i risparmi dentro il vestito, prende Rosetta e scappa verso il suo paese.",
+  "luogo": "Vicolo del Cinque, Trastevere",
+  "pagina": "L'inizio del romanzo, prima della fuga da Roma. Negozio in vicolo del Cinque: lo confermano Sandra Petrignani (convegno di Fondi, 2014) ed EBSCO, scheda sui luoghi del romanzo.",
+  "storia": "Moravia pubblica «La ciociara» nel 1957. Conosce bene quella storia: nel 1943 si era nascosto con Elsa Morante sopra Fondi. La sua Cesira viene dalla Ciociaria e a Roma ha messo radici a Trastevere, con un negozio e una figlia da crescere. Quando scappa, cuce i soldi nel vestito. Per nove mesi resta sfollata, tra fame e freddo, ad aspettare gli Alleati. Nel 1960 Vittorio De Sica ne fa un film, e Sophia Loren vince l'Oscar.",
+  "legame": "Trastevere, vicolo del Cinque: il negozio e la casa di Cesira.",
+  "S": 8,
+  "L": 9,
+  "E": 8.5,
+  "fonti": [
+   {
+    "titolo": "Sandra Petrignani, Divagazioni su La ciociara (Fondi, 9 maggio 2014)",
+    "url": "http://www.sandrapetrignani.it/?p=4419",
+    "conferma": "legame e scena: negozio di alimentari in vicolo del Cinque, borsa nera, disinteresse per la politica, Rosetta"
+   },
+   {
+    "titolo": "EBSCO, Two Women: Analysis of Setting",
+    "url": "https://www.ebsco.com/research-starters/literature-and-writing/two-women-analysis-setting/",
+    "conferma": "legame e scena: casa a Trastevere in vicolo del Cinque, borsa nera con merce comprata dai contadini"
+   },
+   {
+    "titolo": "Wikipedia, La ciociara (romanzo) (letta con l'API)",
+    "url": "https://it.wikipedia.org/wiki/La_ciociara_(romanzo)",
+    "conferma": "scena e data: 1957, risparmi cuciti nel vestito, nove mesi, film del 1960 e Oscar"
+   },
+   {
+    "titolo": "Studenti.it, La ciociara",
+    "url": "https://www.studenti.it/la-ciociara-moravia.html",
+    "conferma": "data: Moravia ed Elsa Morante nascosti a Fondi dopo l'8 settembre 1943"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Mai copiare frasi del romanzo. Il romanzo contiene una violenza: non raccontarla e non accennarla; fermarsi alla fuga. La durata prevista del viaggio non è nelle fonti: non dire «credeva di tornare dopo due settimane».",
+  "verifica": "confermato dopo la correzione: negozio di alimentari in vicolo del Cinque (Petrignani ed EBSCO), casa nello stesso vicolo (EBSCO), borsa nera con merce dei contadini, disinteresse per la politica, 1957, Fondi 1943, film del 1960 e Oscar tornano; i soldi cuciti nel vestito sono solo su Wikipedia. Corretti: (1) «fa affari» e «lei guadagna»: le pagine riaperte parlano di borsa nera ma non di guadagni, e Petrignani la lega al sopravvivere; (2) i nove mesi sono quelli passati da sfollate ad aspettare gli Alleati, non tutto il tempo lontano da Roma. Studenti.it non riaperta: Moravia e Morante a Fondi lo conferma Petrignani.",
+  "punteggio": 8.47,
+  "id": "trastevere-testaccio--scritto-qui--la-ciociara-di-alberto-moravia",
+  "account": "trastevere-testaccio"
+ },
+ {
+  "rubrica": "scritto-qui",
+  "titolo": "La figlia di Trastevere, di Elisabetta Fiorito",
+  "libro": "La figlia di Trastevere",
+  "autore": "Elisabetta Fiorito",
+  "anno": "2026",
+  "gancio": "Una donna di Trastevere sta per partorire. E pensa alle fragole.",
+  "cosa_strana": "Le fragole le ha promesse il giorno prima a un ristoratore: lei fa la fruttivendola. Il libro è dedicato alla donna vera: la bisnonna dell'autrice.",
+  "scena": "Vincenza Gagliardi, detta la Rossa, vende frutta. Abita a Trastevere, vicino alla chiesetta di San Benedetto, famosa per il campanile più piccolo di Roma. Dalle finestre vede il palazzo dei Mattei. Proprio accanto, in via in Piscinula, il marito Umberto, piemontese, ha la bottega da ebanista. Il libro si apre l'8 marzo 1912: il sole spunta su piazza in Piscinula e il primo figlio, Giovanni, è nato da poco. E il giorno del parto lei a che cosa pensava? Alle fragole promesse a un ristoratore.",
+  "luogo": "Piazza in Piscinula, Trastevere",
+  "pagina": "L'inizio del romanzo, p. 15: piazza in Piscinula, la casa vicino a San Benedetto, la bottega di Umberto (recensioni di SoloLibri e CriticaLetteraria). Le fragole nel giorno del parto: CriticaLetteraria, senza numero di pagina.",
+  "storia": "Il romanzo esce nel 2026 da Salani. Si apre l'8 marzo 1912, poi torna al 1911: Roma festeggia i cinquant'anni dell'Italia unita, e a Vincenza il Vittoriano sembra una gigantesca meringa. Nel libro ci sono l'amore con Umberto, il primo figlio, la Grande Guerra, la Spagnola, il fascismo. Lei li attraversa tra il banco della frutta in via del Lavatore, dall'altra parte del Tevere, e la casa di Trastevere, di fronte all'Isola Tiberina. La Vincenza del libro ha il nome di quella vera, la bisnonna dell'autrice.",
+  "legame": "Trastevere, intorno a piazza in Piscinula: la casa di Vincenza, vicino a San Benedetto, e accanto la bottega di Umberto, in via in Piscinula.",
+  "S": 7.5,
+  "L": 9.5,
+  "E": 7.5,
+  "fonti": [
+   {
+    "titolo": "CriticaLetteraria, La figlia di Trastevere (novembre 2026)",
+    "url": "https://www.criticaletteraria.org/2026/11/la-figlia-di-trastevere-elisabetta-fiorito-salani-2026.html",
+    "conferma": "legame e scena: piazza in Piscinula, San Benedetto, bottega in via in Piscinula, fragole promesse, meringa, bisnonna"
+   },
+   {
+    "titolo": "SoloLibri, La figlia di Trastevere (19 ottobre 2026)",
+    "url": "https://www.sololibri.net/La-figlia-di-Trastevere-Elisabetta-Fiorito.html",
+    "conferma": "legame e data: 8 marzo 1912, nascita di Giovanni, casa vicino a San Benedetto, Salani 2026"
+   },
+   {
+    "titolo": "Shalom, La figlia di Trastevere",
+    "url": "https://www.shalom.it/roma-ebraica/la-figlia-di-trastevere-di-elisabetta-fiorito-una-saga-familiare-nella-roma-del-novecento/",
+    "conferma": "fatto: la bisnonna Vincenza, gli anni attraversati dal libro"
+   }
+  ],
+  "immagini": "",
+  "dubbi": "Autrice vivente: solo il romanzo. Il banco di via del Lavatore è al rione Trevi, non a Trastevere: non dire che il banco del libro è in piazza in Piscinula. Mai copiare frasi del libro.",
+  "verifica": "confermato dopo la correzione: fragole, bisnonna, campanile, palazzo dei Mattei, bottega di Umberto e Salani 2026 tornano. Corretti: (1) la scena univa cose separate: casa e bottega sono a p. 15, le fragole nel giorno del parto le racconta CriticaLetteraria senza dire dove né quando; (2) l'8 marzo 1912 è la data della scena d'apertura, con Giovanni nato da poco: non è la data di nascita; dove avviene il parto non lo dice nessuna fonte, quindi via «A Trastevere» riferito al parto; (3) la casa è «vicino» a San Benedetto: nessuna fonte dice che è in piazza in Piscinula; (4) il libro non comincia nel 1911: apre l'8 marzo 1912 e il 1911 arriva a p. 53; (5) il banco è in via del Lavatore, non a Trastevere; (6) tolta «una parola data si mantiene», che non è nelle fonti. Shalom non riaperta.",
+  "punteggio": 8.2,
+  "id": "trastevere-testaccio--scritto-qui--la-figlia-di-trastevere-di-elisabetta-fiorito",
+  "account": "trastevere-testaccio"
  }
 ]
