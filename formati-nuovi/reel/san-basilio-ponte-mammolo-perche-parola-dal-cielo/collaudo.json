@@ -1,0 +1,36 @@
+{
+ "nome": "sb-parola",
+ "rubrica": "perche",
+ "durata": 53.0,
+ "quando": "2026-12-29T02:58",
+ "movimento": 6.71,
+ "cambi": 40,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 10.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.11,
+ "prima_frase": "Perché a San Basilio, visti dall'aereo, i tetti scrivevano una parola?",
+ "ultima_frase": "A casa tua, qualcuno si ricorda le casette?",
+ "parole_al_minuto": 143,
+ "pausa_media_s": 0.59,
+ "segui": [
+  15.2,
+  0.29
+ ],
+ "segui_a_voce": null,
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 5,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Rimontato con il ritmo calmo (Riccardo, 29/12): stessa voce, stesso testo, guardato di nuovo sui fotogrammi."
+}
