@@ -1,0 +1,123 @@
+{
+ "id": "notizie-cinecitta-2026-12-30",
+ "quartiere": "cinecitta",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-12",
+ "stato": "testo pronto",
+ "gancio": "Su per un acquedotto romano, con il montacarichi. Nel quartiere Cinecittà.",
+ "gancio_schermo": [
+  "SU PER",
+  "L'ACQUEDOTTO",
+  "IN MONTACARICHI."
+ ],
+ "notizie": [
+  {
+   "titolo": "Il cantiere di prova sull'Acquedotto Claudio, aperto per due giorni",
+   "fatto": "Nel Parco degli Acquedotti è stato montato un cantiere pilota attorno a due arcate dell'Acquedotto Claudio. Sabato 12 e domenica 13 dicembre 2026 il Parco archeologico dell'Appia Antica lo ha aperto a piccoli gruppi: casco in testa, montacarichi fino all'altezza dell'arcata e poi, per chi voleva, a piedi fino all'ultimo piano del ponteggio, con la vista sul canale dove correva l'acqua. Su quelle due arcate si studiano pietre, malte e vecchi restauri e si provano i materiali, per scegliere come restaurare poi le altre arcate.",
+   "quartiere": "Parco degli Acquedotti (Appio Claudio)",
+   "luogo": "Parco degli Acquedotti, cantiere pilota sull'Acquedotto Claudio",
+   "lat": null,
+   "lon": null,
+   "quando": "visite il 12 e 13 dicembre 2026; restauro delle altre arcate ancora da fare",
+   "numeri": [
+    {
+     "grande": "2 ARCATE",
+     "piccolo": "il cantiere di prova"
+    },
+    {
+     "grande": "28 METRI",
+     "piccolo": "le arcate più alte dell'acquedotto"
+    },
+    {
+     "grande": "12-13 DIC",
+     "piccolo": "i due giorni di apertura"
+    }
+   ],
+   "che_cambia": "Chi passeggia nel parco sa a che cosa serve quel ponteggio: è la prova prima del restauro delle altre arcate.",
+   "fonti": [
+    {
+     "nome": "Parco Archeologico dell'Appia Antica",
+     "url": "https://www.parcoarcheologicoappiaantica.it/eventi/sopra-le-arcate-il-restauro-dellacquedotto-claudio/",
+     "data": "2026-11-30",
+     "tipo": "diretta",
+     "conferma": "cantiere pilota su due arcate, 12 e 13 dicembre 9-16, montacarichi, ultimo livello del ponteggio, vista sullo speco, casco, a che cosa serve la prova"
+    },
+    {
+     "nome": "Radio Globo",
+     "url": "https://radioglobo.it/192322/il-parco-archeologico-dellappia-antica-apre-le-porte-del-cantiere-di-restauro-dellacquedotto-claudio",
+     "data": "2026-12-02",
+     "tipo": "giornale",
+     "conferma": "stesse date, gruppi ristretti, montacarichi e poi a piedi, si analizzano murature, malte e vecchi interventi; arcate alte fino a 28 metri"
+    },
+    {
+     "nome": "Travel And Tour World",
+     "url": "https://www.travelandtourworld.com/news/article/rome-opens-claudius-aqueduct-restoration-site-for-rare-views-above-ancient-arches/",
+     "data": "2026-12-12",
+     "tipo": "giornale",
+     "conferma": "due arcate, prova dei materiali, apertura sperimentale e non permanente"
+    },
+    {
+     "nome": "Prensa Mercosur",
+     "url": "https://prensamercosur.org/2026/12/13/italia-italia-visitantes-podem-subir-ao-topo-do-aqueduto-de-claudio-durante-obras-de-restauro-em-roma/",
+     "data": "2026-12-13",
+     "tipo": "giornale",
+     "conferma": "racconta al passato l'apertura del 12 e 13 dicembre; dal ponteggio si vede l'interno del canale"
+    }
+   ],
+   "dubbi": "Che le visite ci siano state davvero lo scrive al passato solo Prensa Mercosur (13/12); non c'è un racconto del giorno dopo: a voce «ha aperto il cantiere», senza dire quante persone. Nessuna nuova data trovata. Se il ponteggio sia ancora montato al 30/12 non si sa: niente presente. Inizio e fine del restauro grande non confermati. Punto preciso del cantiere non trovato: l'acquedotto nel parco, su OpenStreetMap, è circa a 41.8490, 12.5565."
+  },
+  {
+   "titolo": "A Torre Spaccata sono partiti i lavori nel centro sportivo abbandonato",
+   "fatto": "Il 18 dicembre 2026 sono partiti i lavori nell'impianto sportivo comunale di via Bruno Pelizzi 65, a Torre Spaccata, abbandonato da più di dieci anni. Sono previsti un campo da calcetto, due da tennis, tre da padel, uno spazio all'aperto per basket e pallavolo, una palestra al chiuso, un'area per il parkour e gli spogliatoi nuovi. Si rimette a posto anche il parco intorno. La spesa è di circa 3,4 milioni di euro.",
+   "quartiere": "Torre Spaccata",
+   "luogo": "via Bruno Pelizzi 65",
+   "lat": null,
+   "lon": null,
+   "quando": "lavori partiti il 18 dicembre 2026",
+   "numeri": [
+    {
+     "grande": "18 DICEMBRE",
+     "piccolo": "partono i lavori"
+    },
+    {
+     "grande": "10 ANNI",
+     "piccolo": "e più, di abbandono"
+    },
+    {
+     "grande": "3,4 MILIONI",
+     "piccolo": "di euro, la spesa prevista"
+    }
+   ],
+   "che_cambia": "Al posto di un impianto abbandonato, Torre Spaccata avrà campi, palestra e un parco rimesso a posto.",
+   "fonti": [
+    {
+     "nome": "Abitare a Roma",
+     "url": "https://abitarearoma.it/torre-spaccata-34-milioni-di-euro-per-recuperare-le-piscine-comunali-il-campidoglio-punta-su-un-nuovo-polo-sportivo/",
+     "data": "senza data (dicembre 2026)",
+     "tipo": "giornale di zona",
+     "conferma": "lavori ufficialmente iniziati in via Bruno Pelizzi 65, elenco dei campi, 3,4 milioni, parco"
+    },
+    {
+     "nome": "RomaToday (letto su HeadTopics)",
+     "url": "https://it.headtopics.com/news/torre-spaccata-partono-i-lavori-per-riqualificare-l-ex-90854721",
+     "data": "2026-12-18",
+     "tipo": "giornale",
+     "conferma": "lavori al via venerdì 18 dicembre 2026, abbandonato da oltre dodici anni, 3,4 milioni"
+    },
+    {
+     "nome": "Vivere Roma",
+     "url": "https://www.vivereroma.org/2026/12/28/notizie-dal-comune-e-dai-municipi-di-roma-28-dicembre-3-gennaio/222533",
+     "data": "2026-12-28",
+     "tipo": "giornale",
+     "conferma": "lavori partiti, via Bruno Pelizzi 65, elenco dei campi, nessuna data di fine"
+    }
+   ],
+   "dubbi": "Anni di abbandono: «oltre dieci» o «oltre dodici» secondo le fonti, quindi «più di dieci anni». Via o viale Pelizzi: a voce solo Torre Spaccata. Fine lavori: non indicata alla partenza; un articolo precedente, sul progetto, parlava della fine del 2027: non si dice. Il giorno 18 viene da RomaToday; Abitare a Roma e Vivere Roma confermano che i lavori sono partiti. In zona il posto si chiama «le Piscine», ma nell'elenco dei lavori non c'è una piscina: non si dice che torna."
+  }
+ ],
+ "testo": "Su per un acquedotto romano, con il montacarichi. Nel quartiere Cinecittà. A dicembre, per due giorni, al Parco degli Acquedotti hanno aperto un cantiere speciale, il ponteggio attorno a due arcate dell'Acquedotto Claudio. Casco in testa, e su: prima il montacarichi, poi a piedi, fino a vedere il canale dove una volta correva l'acqua. Ma perché soltanto due arcate? Ve lo diciamo, ma prima segui la nostra pagina. Perché sono una prova. Lì si studiano le pietre, le malte e i vecchi restauri, per decidere come curare le altre. E a Torre Spaccata, vicino a Cinecittà, il diciotto dicembre sono partiti i lavori nel centro sportivo abbandonato da più di dieci anni. Sono previsti tennis, calcetto, basket, e un'area per il parkour. E dalle vostre parti, a Cinecittà, che cosa è cambiato a dicembre?",
+ "domanda": "E dalle vostre parti, a Cinecittà, che cosa è cambiato a dicembre?",
+ "didascalia": "Su per un acquedotto romano, con il montacarichi. Nel quartiere Cinecittà.\n\nIl 12 e 13 dicembre, al Parco degli Acquedotti, il Parco dell'Appia Antica ha aperto il cantiere di prova su due arcate dell'Acquedotto Claudio: serve a decidere come restaurare le altre.\nA Torre Spaccata, il 18 dicembre, sono partiti i lavori nel centro sportivo di via Bruno Pelizzi 65, abbandonato da più di dieci anni.\n\nE dalle vostre parti, a Cinecittà, che cosa è cambiato a dicembre?\nScrivilo nei commenti.\n\nFonti: Parco Archeologico dell'Appia Antica, Radio Globo, Travel And Tour World, Prensa Mercosur, Abitare a Roma, RomaToday, Vivere Roma.\nDisegni: Quartieri News.\n\n#Cinecittà #ParcoDegliAcquedotti #TorreSpaccata #Roma #CinecittàDaVicino",
+ "verifica": "confermato dopo la correzione: il montacarichi arriva all'altezza dell'arcata e l'ultimo pezzo si fa a piedi, quindi «su per» e non «in cima»; i 28 metri sono delle arcate più alte dell'acquedotto, non di queste due. Torre Spaccata confermata senza correzioni. Travel And Tour World e Vivere Roma aperti nella ricerca, non riaperti nella verifica",
+ "cercato": "Lasciate da parte: la tramvia Togliatti (la parte verso Don Bosco e Subaugusta è attesa entro la fine del 2027, da riprendere quando ci sono i binari; l'ha già sfiorata Centocelle); «Cinecittà Aperta», tre serate gratis agli Studi il 18-20 dicembre (finite; da riprendere nel 2027 per i 90 anni degli Studi e il parco d'ingresso nuovo); il laghetto del Parco degli Acquedotti (progetto di marzo 2026, nessuna conferma che i lavori siano finiti: da riprendere); il mercato di Torre Spaccata (degrado, polemiche); gli alberi di viale Appio Claudio (vecchio e discusso)."
+}
