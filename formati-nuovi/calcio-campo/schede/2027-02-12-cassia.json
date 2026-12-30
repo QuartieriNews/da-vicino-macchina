@@ -1,0 +1,65 @@
+{
+ "nome": "cm-cassia-02-12",
+ "id": "tutti-al-campo-cassia-2027-02-12",
+ "quartiere": "cassia",
+ "esce": "2027-02-12",
+ "apertura": "stadio",
+ "voce": "cm-cassia-02-12",
+ "data": "sabato 13 e domenica 14 febbraio",
+ "partite": [
+  {
+   "giorno": "sabato 13",
+   "ore": "18:00",
+   "casa": "Real Flamenco",
+   "ospite": "Real Santa Marinella",
+   "via": "via Vittorio Trucchi 15",
+   "via_detta": "Via Vittorio Trucchi",
+   "_": {
+    "categoria": "Seconda categoria",
+    "campo": "Campo Gentili",
+    "zona": "La Giustiniana",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Seconda_Categoria",
+    "data": "2027-02-13"
+   }
+  },
+  {
+   "giorno": "domenica 14",
+   "ore": "11:00",
+   "casa": "Fogaccia",
+   "ospite": "Santa Lucia Calcio",
+   "via": "via Vittorio Trucchi 15",
+   "via_detta": "Via Vittorio Trucchi",
+   "_": {
+    "categoria": "Seconda categoria",
+    "campo": "Campo Gentili",
+    "zona": "La Giustiniana",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Seconda_Categoria",
+    "data": "2027-02-14"
+   }
+  },
+  {
+   "giorno": "domenica 14",
+   "ore": "15:00",
+   "casa": "Tusker Roma",
+   "ospite": "Black Lions",
+   "via": "via Vittorio Trucchi 15",
+   "via_detta": "Via Vittorio Trucchi",
+   "casa_detta": "Tasker Roma",
+   "ospite_detto": "Blek Làions",
+   "_": {
+    "categoria": "Terza categoria",
+    "campo": "Campo Gentili",
+    "zona": "La Giustiniana",
+    "stato": "calendario",
+    "fonte": "Roma-Provinciali-5-Calendari_Terza_Categoria",
+    "data": "2027-02-14"
+   }
+  }
+ ],
+ "tag": [],
+ "didascalia": "Dove si gioca questo fine settimana lungo la Cassia? Tre partite in casa, sotto casa tua.\n\n⚽ sabato 13 febbraio, ore 18 · Seconda categoria\nReal Flamenco - Real Santa Marinella\nCampo Gentili, via Vittorio Trucchi 15 (La Giustiniana)\n\n⚽ domenica 14 febbraio, ore 11 · Seconda categoria\nFogaccia - Santa Lucia Calcio\nCampo Gentili, via Vittorio Trucchi 15 (La Giustiniana)\n\n⚽ domenica 14 febbraio, ore 15 · Terza categoria\nTusker Roma - Black Lions\nCampo Gentili, via Vittorio Trucchi 15 (La Giustiniana)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #cassiadavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

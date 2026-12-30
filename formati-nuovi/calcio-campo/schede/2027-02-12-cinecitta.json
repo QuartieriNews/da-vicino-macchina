@@ -1,0 +1,68 @@
+{
+ "nome": "cm-cinecitta-02-12",
+ "id": "tutti-al-campo-cinecitta-2027-02-12",
+ "quartiere": "cinecitta",
+ "esce": "2027-02-12",
+ "apertura": "stadio",
+ "voce": "cm-cinecitta-02-12",
+ "data": "venerdì 12 e sabato 13 febbraio",
+ "categoria": "di calcio a 5",
+ "partite": [
+  {
+   "giorno": "venerdì 12",
+   "ore": "20:30",
+   "casa": "New Team RC5",
+   "ospite": "Polisportiva Cavese",
+   "via": "viale Appio Claudio 115",
+   "via_detta": "Viale Appio Claudio",
+   "casa_detta": "Niu Tim",
+   "_": {
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Campo Appio Claudio",
+    "zona": "Appio",
+    "stato": "calendario",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-02-12"
+   }
+  },
+  {
+   "giorno": "venerdì 12",
+   "ore": "21:30",
+   "casa": "Project Don Bosco",
+   "ospite": "Virtus Prenestino",
+   "via": "piazza dei Decemviri",
+   "via_detta": "Piazza dei Decemviri",
+   "casa_detta": "Pròject Don Bosco",
+   "_": {
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Oratorio Salesiano Don Bosco",
+    "zona": "Don Bosco",
+    "stato": "calendario",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-02-12"
+   }
+  },
+  {
+   "giorno": "sabato 13",
+   "ore": "11:00",
+   "casa": "Roma C5",
+   "ospite": "United San Lorenzo",
+   "via": "via Ranuccio Banditelli 48",
+   "via_detta": "Via Ranuccio Banditelli",
+   "casa_detta": "Roma Calcio a cinque",
+   "ospite_detto": "Iunàited San Lorenzo",
+   "_": {
+    "categoria": "Calcio a 5 femminile, Serie D",
+    "campo": "Campo Red Padel",
+    "zona": "",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-52",
+    "data": "2027-02-13"
+   }
+  }
+ ],
+ "tag": [],
+ "didascalia": "Dove si gioca questo fine settimana nel quartiere Cinecittà? Tre partite in casa, sotto casa tua.\n\n⚽ venerdì 12 febbraio, ore 20:30 · Calcio a 5, Serie D\nNew Team RC5 - Polisportiva Cavese\nCampo Appio Claudio, viale Appio Claudio 115 (Appio)\n\n⚽ venerdì 12 febbraio, ore 21:30 · Calcio a 5, Serie D\nProject Don Bosco - Virtus Prenestino\nOratorio Salesiano Don Bosco, piazza dei Decemviri (Don Bosco)\n\n⚽ sabato 13 febbraio, ore 11 · Calcio a 5 femminile, Serie D\nRoma C5 - United San Lorenzo\nCampo Red Padel, via Ranuccio Banditelli 48\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #cinecittadavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

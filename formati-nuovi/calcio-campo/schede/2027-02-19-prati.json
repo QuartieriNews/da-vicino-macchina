@@ -1,0 +1,50 @@
+{
+ "nome": "cm-prati-02-19",
+ "id": "tutti-al-campo-prati-2027-02-19",
+ "quartiere": "prati",
+ "esce": "2027-02-19",
+ "apertura": "buco",
+ "voce": "cm-prati-02-19",
+ "data": "sabato 20 febbraio",
+ "categoria": "di calcio a 5",
+ "partite": [
+  {
+   "giorno": "sabato 20",
+   "ore": "15:00",
+   "casa": "Virtus Santa Maria",
+   "ospite": "Evolution Roma",
+   "via": "via Matteo Boiardo 28",
+   "via_detta": "Via Matteo Boiardo",
+   "ospite_detto": "Evolùscion Roma",
+   "_": {
+    "categoria": "Calcio a 5, Under 17",
+    "campo": "Campo Virtus Santa Maria",
+    "zona": "Esquilino",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-39",
+    "data": "2027-02-20"
+   }
+  },
+  {
+   "giorno": "sabato 20",
+   "ore": "17:30",
+   "casa": "Roma Uno",
+   "ospite": "Hapoel Roma",
+   "via": "largo Ascianghi 4",
+   "via_detta": "Largo Ascianghi",
+   "ospite_detto": "Àpoel Roma",
+   "_": {
+    "categoria": "Calcio a 5, Under 19",
+    "campo": "Centro sportivo Roma Uno",
+    "zona": "Trastevere",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-25",
+    "data": "2027-02-20"
+   }
+  }
+ ],
+ "tag": [],
+ "didascalia": "Dove si gioca questo fine settimana nel quartiere Prati? Due partite in casa, sotto casa tua.\n\n⚽ sabato 20 febbraio, ore 15 · Calcio a 5, Under 17\nVirtus Santa Maria - Evolution Roma\nCampo Virtus Santa Maria, via Matteo Boiardo 28 (Esquilino)\n\n⚽ sabato 20 febbraio, ore 17:30 · Calcio a 5, Under 19\nRoma Uno - Hapoel Roma\nCentro sportivo Roma Uno, largo Ascianghi 4 (Trastevere)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #pratidavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

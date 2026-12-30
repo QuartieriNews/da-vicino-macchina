@@ -1,0 +1,67 @@
+{
+ "nome": "cm-cinecitta-02-26",
+ "id": "tutti-al-campo-cinecitta-2027-02-26",
+ "quartiere": "cinecitta",
+ "esce": "2027-02-26",
+ "apertura": "stadio",
+ "voce": "cm-cinecitta-02-26",
+ "data": "venerdì 26 e sabato 27 febbraio",
+ "partite": [
+  {
+   "giorno": "venerdì 26",
+   "ore": "20:30",
+   "casa": "New Team RC5",
+   "ospite": "Libero Sport",
+   "via": "viale Appio Claudio 115",
+   "via_detta": "Viale Appio Claudio",
+   "casa_detta": "Niu Tim",
+   "_": {
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Campo Appio Claudio",
+    "zona": "Appio",
+    "stato": "calendario",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-02-26"
+   }
+  },
+  {
+   "giorno": "venerdì 26",
+   "ore": "21:30",
+   "casa": "Project Don Bosco",
+   "ospite": "Don Orione",
+   "via": "piazza dei Decemviri",
+   "via_detta": "Piazza dei Decemviri",
+   "casa_detta": "Pròject Don Bosco",
+   "_": {
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Oratorio Salesiano Don Bosco",
+    "zona": "Don Bosco",
+    "stato": "calendario",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-02-26"
+   }
+  },
+  {
+   "giorno": "sabato 27",
+   "ore": "18:00",
+   "casa": "Cinecittà Bettini",
+   "ospite": "Sport Artena",
+   "via": "via Quinto Publicio 39",
+   "via_detta": "Via Quinto Publicio",
+   "_": {
+    "categoria": "Terza categoria",
+    "campo": "Campo Cinecittà Due",
+    "zona": "Cinecittà",
+    "stato": "calendario",
+    "fonte": "Roma-Provinciali-5-Calendari_Terza_Categoria",
+    "data": "2027-02-27"
+   }
+  }
+ ],
+ "tag": [
+  "@asdliberosport"
+ ],
+ "didascalia": "Dove si gioca questo fine settimana nel quartiere Cinecittà? Tre partite in casa, sotto casa tua.\n\n⚽ venerdì 26 febbraio, ore 20:30 · Calcio a 5, Serie D\nNew Team RC5 - Libero Sport\nCampo Appio Claudio, viale Appio Claudio 115 (Appio)\n\n⚽ venerdì 26 febbraio, ore 21:30 · Calcio a 5, Serie D\nProject Don Bosco - Don Orione\nOratorio Salesiano Don Bosco, piazza dei Decemviri (Don Bosco)\n\n⚽ sabato 27 febbraio, ore 18 · Terza categoria\nCinecittà Bettini - Sport Artena\nCampo Cinecittà Due, via Quinto Publicio 39 (Cinecittà)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n@asdliberosport\n\n#TuttiAlCampo #CalcioDilettanti #Roma #cinecittadavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

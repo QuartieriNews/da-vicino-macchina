@@ -1,0 +1,65 @@
+{
+ "nome": "cm-torrino-02-05",
+ "id": "tutti-al-campo-torrino-2027-02-05",
+ "quartiere": "torrino",
+ "esce": "2027-02-05",
+ "apertura": "stadio",
+ "voce": "cm-torrino-02-05",
+ "data": "sabato 6 e domenica 7 febbraio",
+ "partite": [
+  {
+   "giorno": "sabato 6",
+   "ore": "16:15",
+   "casa": "Eur Dabliu",
+   "ospite": "Circolo Canottieri Roma",
+   "via": "viale Egeo 98",
+   "via_detta": "Viale Egeo",
+   "casa_detta": "Èur Dàbliu",
+   "_": {
+    "categoria": "Under 16 regionale",
+    "campo": "Campo Dabliu",
+    "zona": "Eur",
+    "stato": "calendario",
+    "fonte": "Regionali-SGS-17",
+    "data": "2027-02-06"
+   }
+  },
+  {
+   "giorno": "domenica 7",
+   "ore": "12:45",
+   "casa": "Atletico",
+   "ospite": "Tevere Roma",
+   "via": "via Cina 91",
+   "via_detta": "Via Cina",
+   "_": {
+    "categoria": "Under 19 provinciale",
+    "campo": "Campo Maurizio Melli",
+    "zona": "Torrino",
+    "stato": "calendario",
+    "fonte": "Roma-Provinciali-5-Calendari_Under_19",
+    "data": "2027-02-07"
+   }
+  },
+  {
+   "giorno": "domenica 7",
+   "ore": "15:00",
+   "casa": "Stella Polare de La Salle",
+   "ospite": "Akkademy Aprilia",
+   "via": "via Cina 91",
+   "via_detta": "Via Cina",
+   "ospite_detto": "Àcademi Aprilia",
+   "_": {
+    "categoria": "Under 18 regionale",
+    "campo": "Campo Maurizio Melli",
+    "zona": "Torrino",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-77",
+    "data": "2027-02-07"
+   }
+  }
+ ],
+ "tag": [],
+ "didascalia": "Dove si gioca questo fine settimana nei quartieri Eur e Torrino? Tre partite in casa, sotto casa tua.\n\n⚽ sabato 6 febbraio, ore 16:15 · Under 16 regionale\nEur Dabliu - Circolo Canottieri Roma\nCampo Dabliu, viale Egeo 98 (Eur)\n\n⚽ domenica 7 febbraio, ore 12:45 · Under 19 provinciale\nAtletico - Tevere Roma\nCampo Maurizio Melli, via Cina 91 (Torrino)\n\n⚽ domenica 7 febbraio, ore 15 · Under 18 regionale\nStella Polare de La Salle - Akkademy Aprilia\nCampo Maurizio Melli, via Cina 91 (Torrino)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #eurtorrinodavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

@@ -18,5 +18,5 @@ python3 schede_campo.py            # schede in formati-nuovi/calcio-campo/schede
 ```
 **Il martedì sera e il venerdì mattina:** `python3 scarica.py && python3 calcio.py && python3 controlla.py 2027-01-15 correggi` dice quali reel vanno rifatti e corregge le loro schede.
 
-Per un altro mese: cambiare i weekend (`W` in `scelte.py`, `VEN` in `schede_campo.py`). Squadre nuove: nome scritto e nome detto in `nomi_belli.py`.
-Regole: prima le società del municipio, su un campo del municipio; una partita per società; categorie dalla più alta; niente bambini (sotto l'Under 14).
+Per un altro mese: cambiare i weekend (`W` in `scelte.py`, `VEN` in `schede_campo.py`, quattro alla volta). `schede_campo.py` scrive solo le schede che mancano: quelle già fatte non le tocca. Se il programma di un weekend è già uscito, vale quello al posto del calendario. Fatto fino al 26 febbraio 2027 (30/12/2026). Squadre nuove: nome scritto e nome detto in `nomi_belli.py`. Il nome scritto di una squadra che è già in una scheda non si cambia: `controlla.py` confronta i nomi.
+Regole: prima le società del municipio, su un campo del municipio (dal 30/12 i campi nella zona di un'altra pagina, `NOMI-E-ZONE.md`, vengono per ultimi); una partita per società; categorie dalla più alta; niente bambini (sotto l'Under 14).

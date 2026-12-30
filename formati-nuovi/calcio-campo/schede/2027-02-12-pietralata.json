@@ -1,0 +1,64 @@
+{
+ "nome": "cm-pietralata-02-12",
+ "id": "tutti-al-campo-pietralata-2027-02-12",
+ "quartiere": "pietralata",
+ "esce": "2027-02-12",
+ "apertura": "buco",
+ "voce": "cm-pietralata-02-12",
+ "data": "sabato 13 e domenica 14 febbraio",
+ "partite": [
+  {
+   "giorno": "sabato 13",
+   "ore": "15:00",
+   "casa": "Lositana",
+   "ospite": "Atletico Civitavecchia",
+   "via": "via Raffaello Nasini",
+   "via_detta": "Via Raffaello Nasini",
+   "_": {
+    "categoria": "Calcio a 5, Serie C2",
+    "campo": "Campo G-sportvillage",
+    "zona": "Tiburtina",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-8",
+    "data": "2027-02-13"
+   }
+  },
+  {
+   "giorno": "domenica 14",
+   "ore": "11:00",
+   "casa": "Accademia Sporting Roma",
+   "ospite": "JFC Civita Castellana",
+   "via": "via dell'Acqua Marcia 51",
+   "via_detta": "Via dell'Acqua Marcia",
+   "ospite_detto": "Civita Castellana",
+   "_": {
+    "categoria": "Prima categoria",
+    "campo": "Campo Fulvio Bernardini",
+    "zona": "Pietralata",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Prima_Categoria",
+    "data": "2027-02-14"
+   }
+  },
+  {
+   "giorno": "domenica 14",
+   "ore": "11:00",
+   "casa": "Dinamo Roma",
+   "ospite": "Sangiovannella",
+   "via": "via Carlo Alberto Cortina",
+   "via_detta": "Via Carlo Alberto Cortina",
+   "_": {
+    "categoria": "Seconda categoria",
+    "campo": "Campo Elis",
+    "zona": "Casal Bruciato",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Seconda_Categoria",
+    "data": "2027-02-14"
+   }
+  }
+ ],
+ "tag": [],
+ "didascalia": "Dove si gioca questo fine settimana a Pietralata? Tre partite in casa, sotto casa tua.\n\n⚽ sabato 13 febbraio, ore 15 · Calcio a 5, Serie C2\nLositana - Atletico Civitavecchia\nCampo G-sportvillage, via Raffaello Nasini (Tiburtina)\n\n⚽ domenica 14 febbraio, ore 11 · Prima categoria\nAccademia Sporting Roma - JFC Civita Castellana\nCampo Fulvio Bernardini, via dell'Acqua Marcia 51 (Pietralata)\n\n⚽ domenica 14 febbraio, ore 11 · Seconda categoria\nDinamo Roma - Sangiovannella\nCampo Elis, via Carlo Alberto Cortina (Casal Bruciato)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #pietralatadavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

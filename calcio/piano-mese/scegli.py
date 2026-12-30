@@ -1,4 +1,4 @@
-import json,re,sys,collections
+import json,re,sys,collections,os
 sys.path.insert(0,'/home/claude/da-vicino-macchina/calcio')
 import lnd
 from calcio import sq,N
@@ -10,7 +10,16 @@ AC={'I':'prati','II':'trieste-salario','III':'montesacro','IV':'pietralata','V':
 MAN={'VIA TENUTA DI TORRENOVA 90':'VI','VIA EVODIA 36':'VIII','VIA PORTUENSE 974':'XI','VIA GIULIO VINCENZO BONA 103':'IV'}
 SQ={N(r['Società'])[:14]:r for r in json.load(open('/home/claude/da-vicino-macchina/calcio/dati/societa-quartieri.json'))}
 def bello(n): b=_b(n); return NOMI2.get(b,b)
-P=json.load(open('partite.json')); D=collections.defaultdict(list); viste=set()
+# zone delle pagine (Riccardo, 28/12: NOMI-E-ZONE.md vale anche per le partite): i campi nella zona di un'altra pagina vengono per ultimi
+sys.path.insert(0,'/home/claude/da-vicino-macchina/formati-nuovi/ricerca')
+import ricerca
+LZ={'VALMELAINA':'Val Melaina','TORBELLAMONACA':'Tor Bella Monaca','CASAL BERNOCCHI-ACILIA':'Casal Bernocchi','CASTELVERDE-LUNGHEZZA':'Lunghezza','PONTE MARCONI':'Marconi','LARGO PRENESTE':'Prenestino','OSTIA LIDO':'Ostia','ACQUACETOSA':'Acqua Acetosa'}
+def zona(q,citta):
+    m=re.search(r'\((.*?)\)',citta); c=m[1] if m else '' if citta=='ROMA' else citta; n=LZ.get(c,c.title())
+    if not n: return 1
+    p=[x[1].get('id') for x in ricerca.dove(n)]
+    return 0 if q in p else 2 if p else 1
+P=json.load(open('partite.json')) if os.path.exists('partite.json') else []; D=collections.defaultdict(list); viste=set()
 for p in P:
     m=MAN.get(p['ind']) or lnd.mun(p['ind']+', ROMA (RM)')
     if m not in AC or not p['ora']: continue
@@ -21,12 +30,12 @@ for p in P:
 out={}
 for a in AC.values():
     for w in range(4):
-        L=sorted(D[(a,w)],key=lambda p:(not p['suo'] and p['rank']>7, p['rank'],p['data'],p['ora'])); S=[]; u=set()
+        L=sorted(D[(a,w)],key=lambda p:(zona(a,p['citta'])==2,not p['suo'] and p['rank']>7, p['rank'],zona(a,p['citta']),p['data'],p['ora'])); S=[]; u=set()
         # prima le società del municipio, poi le altre che giocano qui
         for giro in(1,0):
             for p in L:
-                if p['club'] in u or len(S)==3 or p['suo']!=bool(giro): continue
-                S.append(p); u.add(p['club'])
+                if p['club'][:14] in u or len(S)==3 or p['suo']!=bool(giro): continue
+                S.append(p); u.add(p['club'][:14])
         # se una società di fuori municipio ha una categoria da adulti e le nostre solo giovanili, si preferisce comunque la nostra
         S.sort(key=lambda p:(p['data'],p['ora'])); out[f'{a}|{w}']=S
 if __name__=='__main__':

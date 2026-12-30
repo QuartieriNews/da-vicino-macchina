@@ -1,0 +1,66 @@
+{
+ "nome": "cm-primavalle-02-05",
+ "id": "tutti-al-campo-primavalle-2027-02-05",
+ "quartiere": "primavalle",
+ "esce": "2027-02-05",
+ "apertura": "stadio",
+ "voce": "cm-primavalle-02-05",
+ "data": "sabato 6 e domenica 7 febbraio",
+ "partite": [
+  {
+   "giorno": "sabato 6",
+   "ore": "16:00",
+   "casa": "Bravetta",
+   "ospite": "Sparta Velletri",
+   "via": "via San Vitaliano 30",
+   "via_detta": "Via San Vitaliano",
+   "_": {
+    "categoria": "Seconda categoria",
+    "campo": "Campo Don Calabria",
+    "zona": "Primavalle",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Seconda_Categoria",
+    "data": "2027-02-06"
+   }
+  },
+  {
+   "giorno": "sabato 6",
+   "ore": "18:00",
+   "casa": "Palmarola Club",
+   "ospite": "Palla al Centro",
+   "via": "via San Vitaliano 30",
+   "via_detta": "Via San Vitaliano",
+   "casa_detta": "Palmarola Clab",
+   "_": {
+    "categoria": "Terza categoria",
+    "campo": "Campo Don Calabria",
+    "zona": "Primavalle",
+    "stato": "calendario",
+    "fonte": "Roma-Provinciali-5-Calendari_Terza_Categoria",
+    "data": "2027-02-06"
+   }
+  },
+  {
+   "giorno": "domenica 7",
+   "ore": "16:30",
+   "casa": "World Sportservice",
+   "ospite": "Athletic Soccer Academy",
+   "via": "via San Vitaliano 30",
+   "via_detta": "Via San Vitaliano",
+   "casa_detta": "Uorld Sport Sèrvis",
+   "ospite_detto": "Atlètic Sòccher Àcademi",
+   "_": {
+    "categoria": "Prima categoria",
+    "campo": "Campo Don Calabria",
+    "zona": "Primavalle",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-45-Nuovi_Calendari_Prima_Categoria_gironi_A_-_B_-_E",
+    "data": "2027-02-07"
+   }
+  }
+ ],
+ "tag": [],
+ "didascalia": "Dove si gioca questo fine settimana a Primavalle? Tre partite in casa, sotto casa tua.\n\n⚽ sabato 6 febbraio, ore 16 · Seconda categoria\nBravetta - Sparta Velletri\nCampo Don Calabria, via San Vitaliano 30 (Primavalle)\n\n⚽ sabato 6 febbraio, ore 18 · Terza categoria\nPalmarola Club - Palla al Centro\nCampo Don Calabria, via San Vitaliano 30 (Primavalle)\n\n⚽ domenica 7 febbraio, ore 16:30 · Prima categoria\nWorld Sportservice - Athletic Soccer Academy\nCampo Don Calabria, via San Vitaliano 30 (Primavalle)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #primavalledavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

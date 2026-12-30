@@ -1,0 +1,68 @@
+{
+ "nome": "cm-montesacro-02-19",
+ "id": "tutti-al-campo-montesacro-2027-02-19",
+ "quartiere": "montesacro",
+ "esce": "2027-02-19",
+ "apertura": "buco",
+ "voce": "cm-montesacro-02-19",
+ "data": "venerdì 19 e domenica 21 febbraio",
+ "partite": [
+  {
+   "giorno": "venerdì 19",
+   "ore": "21:30",
+   "casa": "T-Calcio",
+   "ospite": "Olimpus Tiburtina Roma",
+   "via": "via dell'Ateneo Salesiano 82",
+   "via_detta": "Via dell'Ateneo Salesiano",
+   "casa_detta": "Ti Calcio",
+   "_": {
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Campo Spes",
+    "zona": "Montesacro",
+    "stato": "calendario",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-02-19"
+   }
+  },
+  {
+   "giorno": "domenica 21",
+   "ore": "11:00",
+   "casa": "Futbol Talenti",
+   "ospite": "Atletico San Lorenzo",
+   "via": "via dell'Ateneo Salesiano 82",
+   "via_detta": "Via dell'Ateneo Salesiano",
+   "_": {
+    "categoria": "Seconda categoria",
+    "campo": "Campo Spes",
+    "zona": "Montesacro",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Seconda_Categoria",
+    "data": "2027-02-21"
+   }
+  },
+  {
+   "giorno": "domenica 21",
+   "ore": "11:15",
+   "casa": "Tirreno Sansa",
+   "ospite": "Athletic Soccer Academy",
+   "via": "via del Gran Paradiso 51",
+   "via_detta": "Via del Gran Paradiso",
+   "ospite_detto": "Atlètic Sòccher Àcademi",
+   "_": {
+    "categoria": "Prima categoria",
+    "campo": "Campo Barbieri Bruno",
+    "zona": "Val Melaina",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Prima_Categoria",
+    "data": "2027-02-21"
+   }
+  }
+ ],
+ "tag": [
+  "@official_futboltalenti",
+  "@tirrenosansa_"
+ ],
+ "didascalia": "Dove si gioca questo fine settimana a Montesacro? Tre partite in casa, sotto casa tua.\n\n⚽ venerdì 19 febbraio, ore 21:30 · Calcio a 5, Serie D\nT-Calcio - Olimpus Tiburtina Roma\nCampo Spes, via dell'Ateneo Salesiano 82 (Montesacro)\n\n⚽ domenica 21 febbraio, ore 11 · Seconda categoria\nFutbol Talenti - Atletico San Lorenzo\nCampo Spes, via dell'Ateneo Salesiano 82 (Montesacro)\n\n⚽ domenica 21 febbraio, ore 11:15 · Prima categoria\nTirreno Sansa - Athletic Soccer Academy\nCampo Barbieri Bruno, via del Gran Paradiso 51 (Val Melaina)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n@official_futboltalenti @tirrenosansa_\n\n#TuttiAlCampo #CalcioDilettanti #Roma #montesacrodavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

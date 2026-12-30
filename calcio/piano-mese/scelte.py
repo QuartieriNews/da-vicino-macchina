@@ -1,9 +1,9 @@
-import json,re,collections,datetime as dt,sys
+import json,re,collections,datetime as dt,os,sys
 from calcio import sq
 import lnd
 from nomi import bello as _b
 sys.argv=['x']
-Q=json.load(open('programmi.json')); C=json.load(open('calendari.json'))
+Q=json.load(open('programmi.json')); C=json.load(open('calendari.json')) if os.path.exists('calendari.json') else {}   # a controlla.py bastano i programmi
 def cat(s):
     s=re.sub(r'\s+',' ',s.upper()); c5=bool(re.search(r'\bC5\b|CALCIO A 5|CALCIO 5',s)) or bool(re.search(r'SERIE C[12]|SERIE C FEMM|UNDER 21|UNDER 19 (FASCIA B|ECCELLENZA|FEMMINILE)$|UNDER 1[57] (REGIONALI|ECCELLENZA)$',re.sub(r'\s+[–-]\s+\d+°.*$','',s)))
     s=re.sub(r'\s+[–-]\s+\d+°.*$','',s); f='FEMM' in s; m=re.search(r'UNDER (\d\d)',s)
@@ -24,7 +24,8 @@ def cat(s):
     b=.5 if re.search(r'FASCIA B|UNDER 19 B|REGIONALE B$',s) else 0
     lab=(f"Calcio a 5{' femminile' if f else ''}, Under {eta}" if c5 else f"Under {eta}{' femminile' if f else ' '+liv[0]}")
     return lab,20+(21-eta)*10+(5 if c5 else 0)+(7 if f else 0)+liv[1]+b
-W=[('2027-01-08','2027-01-11'),('2027-01-15','2027-01-18'),('2027-01-22','2027-01-25'),('2027-01-29','2027-02-01')]
+W=[('2027-02-05','2027-02-08'),('2027-02-12','2027-02-15'),('2027-02-19','2027-02-22'),('2027-02-26','2027-03-01')]   # da venerdì a lunedì; allungato il 30/12/2026 (prima: 8, 15, 22 e 29 gennaio)
+UFF={i for i,(x,y) in enumerate(W) if sum(x<=r['data']<=y for r in Q)>300}   # weekend con il programma gare già uscito: lì valgono solo le partite ufficiali
 RM={'OSTIA','MAGLIANA','PORTUENSE','PISANA','PAVONA','TOR DI QUINTO','TRASTEVERE','TIBURTINA','LAURENTINO','EUR MAGLIANA','CASALOTTI','TORRENOVA','OSTIANTICA','VILLAGGIO OLIMPICO','APPIO','COLLI ANIENE'}-{'PAVONA'}
 roma=lambda c:c.startswith('ROMA') or c in RM or c.startswith('XXX')
 K=lambda n:(sq(n)[0][:14],sq(n)[1])
@@ -39,13 +40,14 @@ def partite():
     out=[]
     for r in Q:
         c=cat(r['sezione'])
-        if c and W[0][0]<=r['data']<=W[0][1] and roma(r['citta']): out.append(dict(w=0,cat=c[0],rank=c[1],data=r['data'],ora=(r['ora']or'')[:5],casa=r['home'],ospite=r['away'],campo=r['campo'],ind=r['indirizzo'],citta=r['citta'],fonte=r['f'],stato='ufficiale'))
+        w=next((i for i in UFF if W[i][0]<=r['data']<=W[i][1]),None)
+        if c and w is not None and roma(r['citta']): out.append(dict(w=w,cat=c[0],rank=c[1],data=r['data'],ora=(r['ora']or'')[:5],casa=r['home'],ospite=r['away'],campo=r['campo'],ind=r['indirizzo'],citta=r['citta'],fonte=r['f'],stato='ufficiale'))
     for k,v in C.items():
         c=cat(k.split('|')[0])
         if not c: continue
         for D,h,a in v['gare']:
             for i,(x,y) in enumerate(W):
-                if i==0 or not x<=D<=y: continue
+                if i in UFF or not x<=D<=y: continue
                 L=CASA.get((c[0],K(h)))
                 if not L or K(a) not in VISTE[c[0]]: continue
                 L=[z for z in L if not z['citta'].startswith('XXX')] or L

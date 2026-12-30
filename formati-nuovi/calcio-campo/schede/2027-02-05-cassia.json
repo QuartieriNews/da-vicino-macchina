@@ -1,0 +1,65 @@
+{
+ "nome": "cm-cassia-02-05",
+ "id": "tutti-al-campo-cassia-2027-02-05",
+ "quartiere": "cassia",
+ "esce": "2027-02-05",
+ "apertura": "buco",
+ "voce": "cm-cassia-02-05",
+ "data": "sabato 6 e domenica 7 febbraio",
+ "partite": [
+  {
+   "giorno": "sabato 6",
+   "ore": "16:30",
+   "casa": "Sport Project",
+   "ospite": "Real Guidonia",
+   "via": "via Martiri de La Storta 40",
+   "via_detta": "Via Martiri de La Storta",
+   "casa_detta": "Sport Pròject",
+   "_": {
+    "categoria": "Calcio a 5, Under 17",
+    "campo": "Campo Casetta Bianca N°3",
+    "zona": "Giustiniana",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-39",
+    "data": "2027-02-06"
+   }
+  },
+  {
+   "giorno": "sabato 6",
+   "ore": "18:00",
+   "casa": "Imperium Roma",
+   "ospite": "Miracoli",
+   "via": "via Vittorio Trucchi 15",
+   "via_detta": "Via Vittorio Trucchi",
+   "_": {
+    "categoria": "Seconda categoria",
+    "campo": "Campo Gentili",
+    "zona": "La Giustiniana",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Seconda_Categoria",
+    "data": "2027-02-06"
+   }
+  },
+  {
+   "giorno": "domenica 7",
+   "ore": "15:00",
+   "casa": "Tusker Roma",
+   "ospite": "Corriere dello Sport",
+   "via": "via Vittorio Trucchi 15",
+   "via_detta": "Via Vittorio Trucchi",
+   "casa_detta": "Tasker Roma",
+   "_": {
+    "categoria": "Terza categoria",
+    "campo": "Campo Gentili",
+    "zona": "La Giustiniana",
+    "stato": "calendario",
+    "fonte": "Roma-Provinciali-5-Calendari_Terza_Categoria",
+    "data": "2027-02-07"
+   }
+  }
+ ],
+ "tag": [],
+ "didascalia": "Dove si gioca questo fine settimana lungo la Cassia? Tre partite in casa, sotto casa tua.\n\n⚽ sabato 6 febbraio, ore 16:30 · Calcio a 5, Under 17\nSport Project - Real Guidonia\nCampo Casetta Bianca N°3, via Martiri de La Storta 40 (Giustiniana)\n\n⚽ sabato 6 febbraio, ore 18 · Seconda categoria\nImperium Roma - Miracoli\nCampo Gentili, via Vittorio Trucchi 15 (La Giustiniana)\n\n⚽ domenica 7 febbraio, ore 15 · Terza categoria\nTusker Roma - Corriere dello Sport\nCampo Gentili, via Vittorio Trucchi 15 (La Giustiniana)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #cassiadavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

@@ -1,0 +1,67 @@
+{
+ "nome": "cm-montesacro-02-12",
+ "id": "tutti-al-campo-montesacro-2027-02-12",
+ "quartiere": "montesacro",
+ "esce": "2027-02-12",
+ "apertura": "stadio",
+ "voce": "cm-montesacro-02-12",
+ "data": "venerdì 12 e domenica 14 febbraio",
+ "partite": [
+  {
+   "giorno": "venerdì 12",
+   "ore": "21:00",
+   "casa": "Fidene",
+   "ospite": "Academy Giovanni Castello",
+   "via": "via Monte Resegone",
+   "via_detta": "Via Monte Resegone",
+   "ospite_detto": "Àcademi Giovanni Castello",
+   "_": {
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Campo Tufello",
+    "zona": "Tufello",
+    "stato": "calendario",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-02-12"
+   }
+  },
+  {
+   "giorno": "domenica 14",
+   "ore": "11:00",
+   "casa": "Castel Giubileo",
+   "ospite": "Riofreddo",
+   "via": "via del Gran Paradiso 51",
+   "via_detta": "Via del Gran Paradiso",
+   "_": {
+    "categoria": "Seconda categoria",
+    "campo": "Campo Barbieri Bruno",
+    "zona": "Val Melaina",
+    "stato": "calendario",
+    "fonte": "Regionali-Dilettanti-33-Calendari_Campionato_Seconda_Categoria",
+    "data": "2027-02-14"
+   }
+  },
+  {
+   "giorno": "domenica 14",
+   "ore": "14:30",
+   "casa": "La Sbofarda",
+   "ospite": "Sport Lab 75",
+   "via": "via dell'Ateneo Salesiano 82",
+   "via_detta": "Via dell'Ateneo Salesiano",
+   "ospite_detto": "Sport Lab settantacinque",
+   "_": {
+    "categoria": "Terza categoria",
+    "campo": "Campo Spes",
+    "zona": "Montesacro",
+    "stato": "calendario",
+    "fonte": "Roma-Provinciali-5-Calendari_Terza_Categoria",
+    "data": "2027-02-14"
+   }
+  }
+ ],
+ "tag": [
+  "@asd.fidene"
+ ],
+ "didascalia": "Dove si gioca questo fine settimana a Montesacro? Tre partite in casa, sotto casa tua.\n\n⚽ venerdì 12 febbraio, ore 21 · Calcio a 5, Serie D\nFidene - Academy Giovanni Castello\nCampo Tufello, via Monte Resegone (Tufello)\n\n⚽ domenica 14 febbraio, ore 11 · Seconda categoria\nCastel Giubileo - Riofreddo\nCampo Barbieri Bruno, via del Gran Paradiso 51 (Val Melaina)\n\n⚽ domenica 14 febbraio, ore 14:30 · Terza categoria\nLa Sbofarda - Sport Lab 75\nCampo Spes, via dell'Ateneo Salesiano 82 (Montesacro)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n@asd.fidene\n\n#TuttiAlCampo #CalcioDilettanti #Roma #montesacrodavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

@@ -1,0 +1,66 @@
+{
+ "nome": "cm-cinecitta-02-05",
+ "id": "tutti-al-campo-cinecitta-2027-02-05",
+ "quartiere": "cinecitta",
+ "esce": "2027-02-05",
+ "apertura": "buco",
+ "voce": "cm-cinecitta-02-05",
+ "data": "venerdì 5 e domenica 7 febbraio",
+ "categoria": "di calcio a 5",
+ "partite": [
+  {
+   "giorno": "venerdì 5",
+   "ore": "21:15",
+   "casa": "Don Orione",
+   "ospite": "Grotte Celoni",
+   "via": "via Appia Nuova 254",
+   "via_detta": "Via Appia Nuova",
+   "_": {
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Campo San Luigi Orione",
+    "zona": "",
+    "stato": "calendario",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-02-05"
+   }
+  },
+  {
+   "giorno": "venerdì 5",
+   "ore": "21:30",
+   "casa": "Don Bosco Cinecittà",
+   "ospite": "Futsal Valmontone",
+   "via": "piazza dei Decemviri",
+   "via_detta": "Piazza dei Decemviri",
+   "_": {
+    "categoria": "Calcio a 5, Serie C2",
+    "campo": "Oratorio Salesiano Don Bosco",
+    "zona": "Don Bosco",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-10",
+    "data": "2027-02-05"
+   }
+  },
+  {
+   "giorno": "domenica 7",
+   "ore": "10:00",
+   "casa": "Roma C5",
+   "ospite": "Accademia Lazio C5",
+   "via": "via Ranuccio Banditelli 48",
+   "via_detta": "Via Ranuccio Banditelli",
+   "casa_detta": "Roma Calcio a cinque",
+   "ospite_detto": "Accademia Lazio",
+   "_": {
+    "categoria": "Calcio a 5, Under 17",
+    "campo": "Campo Red Padel",
+    "zona": "",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-14",
+    "data": "2027-02-07"
+   }
+  }
+ ],
+ "tag": [],
+ "didascalia": "Dove si gioca questo fine settimana nel quartiere Cinecittà? Tre partite in casa, sotto casa tua.\n\n⚽ venerdì 5 febbraio, ore 21:15 · Calcio a 5, Serie D\nDon Orione - Grotte Celoni\nCampo San Luigi Orione, via Appia Nuova 254\n\n⚽ venerdì 5 febbraio, ore 21:30 · Calcio a 5, Serie C2\nDon Bosco Cinecittà - Futsal Valmontone\nOratorio Salesiano Don Bosco, piazza dei Decemviri (Don Bosco)\n\n⚽ domenica 7 febbraio, ore 10 · Calcio a 5, Under 17\nRoma C5 - Accademia Lazio C5\nCampo Red Padel, via Ranuccio Banditelli 48\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #cinecittadavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}

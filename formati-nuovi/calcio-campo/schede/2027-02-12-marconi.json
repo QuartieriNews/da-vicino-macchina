@@ -1,0 +1,67 @@
+{
+ "nome": "cm-marconi-02-12",
+ "id": "tutti-al-campo-marconi-2027-02-12",
+ "quartiere": "marconi",
+ "esce": "2027-02-12",
+ "apertura": "stadio",
+ "voce": "cm-marconi-02-12",
+ "data": "venerdì 12 e sabato 13 febbraio",
+ "categoria": "di calcio a 5",
+ "partite": [
+  {
+   "giorno": "venerdì 12",
+   "ore": "20:30",
+   "casa": "San Giovanni Evangelista",
+   "ospite": "Circolo Canottieri Aniene",
+   "via": "via Cesare Giulio Viola 13/15",
+   "via_detta": "Via Cesare Giulio Viola",
+   "_": {
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Parco dei Medici Sporting Club",
+    "zona": "Magliana",
+    "stato": "calendario",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-02-12"
+   }
+  },
+  {
+   "giorno": "sabato 13",
+   "ore": "15:00",
+   "casa": "Futsal Tevere",
+   "ospite": "Active Network",
+   "via": "via dell'Imbrecciato 181",
+   "via_detta": "Via dell'Imbrecciato",
+   "ospite_detto": "Èctiv Nètuork",
+   "_": {
+    "categoria": "Calcio a 5, Under 15",
+    "campo": "Campo Elite Calcio",
+    "zona": "Portuense",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-41",
+    "data": "2027-02-13"
+   }
+  },
+  {
+   "giorno": "sabato 13",
+   "ore": "15:00",
+   "casa": "Città Eterna",
+   "ospite": "Futsal Settecamini",
+   "via": "largo Domus de Maria",
+   "via_detta": "Largo Domus de Maria",
+   "_": {
+    "categoria": "Calcio a 5, Serie C2",
+    "campo": "Centro sportivo Nino Esposito",
+    "zona": "Ponte Galeria",
+    "stato": "calendario",
+    "fonte": "Regionali-Calcio_a_5-8",
+    "data": "2027-02-13"
+   }
+  }
+ ],
+ "tag": [
+  "@activenetworkfutsal"
+ ],
+ "didascalia": "Dove si gioca questo fine settimana nel quartiere Marconi? Tre partite in casa, sotto casa tua.\n\n⚽ venerdì 12 febbraio, ore 20:30 · Calcio a 5, Serie D\nSan Giovanni Evangelista - Circolo Canottieri Aniene\nParco dei Medici Sporting Club, via Cesare Giulio Viola 13/15 (Magliana)\n\n⚽ sabato 13 febbraio, ore 15 · Calcio a 5, Under 15\nFutsal Tevere - Active Network\nCampo Elite Calcio, via dell'Imbrecciato 181 (Portuense)\n\n⚽ sabato 13 febbraio, ore 15 · Calcio a 5, Serie C2\nCittà Eterna - Futsal Settecamini\nCentro sportivo Nino Esposito, largo Domus de Maria (Ponte Galeria)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n@activenetworkfutsal\n\n#TuttiAlCampo #CalcioDilettanti #Roma #marconidavicino",
+ "pronta": "2026-12-30 07:47",
+ "_calendario": "fatta sul calendario di stagione (30/12): si ricontrolla con il programma ufficiale prima di uscire"
+}
