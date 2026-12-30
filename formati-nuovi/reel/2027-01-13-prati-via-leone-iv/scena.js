@@ -102,7 +102,7 @@ function strada(t){PR.cielo('#7fc4dc','#c4e6e4','#fbeec4');PR.sole(900,400,56,t)
  g.fillStyle=C.BO;g.beginPath();g.moveTo(400,1290);g.lineTo(680,1290);g.lineTo(1300,1960);g.lineTo(-220,1960);g.fill();g.fillStyle='#a89ca8';g.beginPath();g.moveTo(412,1296);g.lineTo(668,1296);g.lineTo(1270,1960);g.lineTo(-190,1960);g.fill();g.fillStyle='rgba(60,40,60,.16)';for(var j=0;j<11;j++){var u=j/11,y=1300+u*u*640;for(var i=0;i<9;i++)if((i+j)%2){var w=lerp(256,1460,u*u)/9;g.fillRect(540-w*4.5+i*w,y,w-4,6+u*46)}}}
 function s1(t){strada(t);var sp=t>tE;S.ge.forEach(function(q,i){var x=[150,930][i];C.attore(q[sp?1:0],x+(sp?0:Math.sin(t*16+i)*5),1880,540,{sy:C.alza(t,.15+i*.12,.4),b1:sp?1.9:-2.4+Math.sin(t*12+i)*.12,b2:sp?-.8+Math.sin(t*5+i)*.15:-.7-Math.sin(t*12+i)*.12})});
  leo(540,1880,1.0,t,{sy:C.alza(t,0.02,.45),v:t>tLe-.05?'g':(t>1.1&&t<2.3?'o':0),salta:t>tLe-.05&&t<tLe+.8});
- PR.titolo(t,tE-.05,'Quartiere Prati',['CHI ERA','IL LEONE?'],{sz:150});
+ PR.titolo(t,tE-.05,'Rione Prati',['CHI ERA','IL LEONE?'],{sz:150});
  if(t>tE-.15){var b=E.back(seg(t,tE-.12,tE+.25));PR.targa(540,lerp(-300,470,b),1.0,['VIA','LEONE IV'],{r:-.012})}}
 function s2(t){PR.cielo('#8fd0dc','#d9e9cf','#fbe6b0');C.raggi('rgba(0,0,0,0)','rgba(255,246,200,.28)',540,900,t*.08,18);PR.nuvole(t,[[150,600,.7],[930,640,.6]]);C.put(basilica(),540,1180,{k:1.06});prato(1170,'#b8b86a','#98a04a');
  C.attore(S.pg,400,1840,980,{sy:C.alza(t,T1+.1,.45),b1:-2.5+Math.sin(t*4)*.08,b2:-.62-Math.sin(t*4)*.08});leo(800,1860,.9,t,{sy:C.alza(t,T1+.3,.4),v:'g'});
