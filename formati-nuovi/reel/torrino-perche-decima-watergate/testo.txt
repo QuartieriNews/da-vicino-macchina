@@ -1,0 +1,33 @@
+Il Watergate ha un parente a Decima, vicino al Torrino!
+È il palazzo dello scandalo che fece cadere un presidente americano.
+A Washington, nel 1972, cinque uomini ci entrano di notte. E li arrestano!
+Ma guarda la forma: quel palazzo è tutto curve.
+Adesso guarda Decima. Anche qui, i palazzi curvano!
+E allora, che cosa c'entra Washington con Roma?
+Ma prima, segui la nostra pagina!
+Un architetto romano: Luigi Moretti. Ha lavorato a tutti e due!
+A Decima coordina il gruppo: case per gli impiegati dello Stato.
+I palazzi stanno sui pilastri. E curvano: a ogni passo, la vista cambia!
+Dovevano esserci anche sette torri. Mai costruite!
+Negli stessi anni, disegna il Watergate. Per una società di Roma!
+Insomma: lo scandalo è americano. Ma la matita era romana!
+E tu, tra le curve di Decima, ti sei mai perso?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Il Watergate ha un parente a Decima?» (Washington di notte, due uomini con la torcia e le luci della polizia; il quadro si gira come una cartolina e dietro c'è Decima)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Ministero della Cultura, Censimento delle architetture italiane dal 1945 a oggi https://censimentoarchitetturecontemporanee.cultura.gov.it/scheda-opera?id=3612 (Moretti, Libera, Cafiero, Guidi; INCIS, case per gli impiegati dello Stato; 1960-1966; case di 4-5 piani su pilotis; andamento sinuoso che dinamizza le prospettive; mai fatta la spina di torri lungo via Camillo Sabatini)
+- Open City Roma, «Abitare per Decima» (2021) https://creativitacontemporanea.cultura.gov.it/wp-content/uploads/2021/05/Abitare_Per_Decima.pdf (gruppo «guidato da Luigi Moretti»; 7 torri mai realizzate; pilotis, concavo e convesso; inaugurato nel 1965)
+- Vedi Roma in bici, scheda di P. Tucci (2011) https://www.vediromainbici.it/Storico/2011%20Schede/2011.11.06%20Decima.pdf («con il coordinamento di Luigi Moretti»; sette torri mai fatte; inaugurazione 18/11/1965)
+- Sette torri anche in Reale https://reale.medium.com/quartiere-incis-a-decima-roma-moretti-95fbdbc88086 e Secondamano https://www.secondamanoitalia.it/vivere/il-quartiere-incis-decima-nella-periferia-romana/
+- Il Post, 17/6/2012 https://www.ilpost.it/2012/06/17/moretti-watergate/ (Moretti e il Watergate, Società Generale Immobiliare, terreno comprato nel 1960, cantiere dal 1963, profili curvi, cinque arrestati la notte del 17 giugno 1972)
+- SAH Archipedia https://sah-archipedia.org/node/9944 (edifici curvilinei di Moretti; la SGI di Roma finanziò il progetto)
+- Wikipedia (API), «Scandalo Watergate» (dimissioni di Nixon), «Luigi Moretti (architetto)» (nato a Roma nel 1906), «Quartiere INCIS Decima»
+DETTO CON PRUDENZA: «parente» è un modo di dire nostro: nessuna fonte paragona Decima e il Watergate, le fonti confermano la stessa firma, gli stessi anni e le curve di tutti e due. A Decima Moretti «coordina il gruppo», non è l'unico autore. In didascalia: al centro ci sono anche palazzi dritti.
+VERSIONI DIVERSE: cantiere di Decima 1960-61 (Vedi Roma in bici) o 1960-66 (Ministero, Open City); inaugurazione 1965. Fine lavori del Watergate 1965, 1967 o 1971: a voce solo «negli stessi anni».
+NON DETTO: Nixon a voce (solo in didascalia), i legami tra Società Generale Immobiliare e Vaticano, gli alloggi (808 o 766 secondo la fonte). Nessuna persona vera disegnata a parte Moretti, in burattino.
+ZONA: Decima = pagina Eur Torrino (ricerca.py dove); a voce «a Decima, vicino al Torrino».
+
+VOCE: Vindemiatrix (Gemini), seconda lettura (nella prima, con Umbriel, «dovevano» suonava «dovivano» e «Decima» «vecima»); cut.py calma. «Moretti» e «torri» controllati anche sulle formanti: vocali chiuse giuste.
+MONTAGGIO: CODA=1.2; musica vip-noir-misterioso-01; crea_viaggio; eventi.mjs con suoni.fx (qui salvato). In kit/sfx, convertiti dal magazzino effetti: sirena-01 = formati-nuovi-sirena-lontana-01 (primi 2,1 s, sfumata), moneta-01 = chi-era-moneta-nel-sacco-01, timbro-01 = quiz-timbro-01, ding-01 = vip-ding-01, type-01 = vip-type-01.
+RIUSO: palC(), palazzo che curva a nastro (usa o roma, con pilastri, luci, fase f che si muove); onda() per la curva rossa; matita() giallorossa; bandiera() americana che sventola; giornale(); poltrona che cade; cinque uomini con la torcia; manette; oceano con le due sponde e l'aereo di carta; tavola() da disegno; squadra(); bici; sette torri tratteggiate e gomma; matita che scopre il palazzo; quadro che si gira (s0).
