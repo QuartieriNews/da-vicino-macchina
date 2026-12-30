@@ -92,7 +92,7 @@ function nastro(t,x,y,ti,ye){g.lineCap='round';g.lineJoin='round';var p=new Path
 function s1(t){PR.cielo('#8fd0dc','#d9e9cf','#fbe6b0');PR.sole(190,460,58,t);PR.nuvole(t,[[800,560,.8]]);[[80,1230,320],[330,1250,260]].forEach(function(m){C.striscia(-200,1300,1300,10,'#7a9a5a',function(){return 0},{om:0,bordo:.1})});C.put(PR.cupolone(),-400,0,{});C.striscia(-200,1300,1240,900,'#8ab85a',function(x){return -Math.max(0,Math.cos((x-60)/210))*120*(x<400?1:0)});C.striscia(-200,1300,1330,900,'#a8cc6a',C.ondina(240,9,1));
  var ti=1,tir=Math.sin(t*3.2)*.5+.5,x0=560,yF=1840,h=1130,k=h/900;C.attore(t>tPia-.1?S.ce:S.cg,400-tir*16,yF,h,{sy:C.alza(t,-.1,.5),r:-.05-tir*.04,b1:t>tPia-.2?-2.2:.5,b2:.10-tir*.06});nastro(t,400-tir*22+78*k+Math.cos(.1)*215*k,yF-556*k+20-tir*10,1);
  C.striscia(-200,1300,1600,900,'#8ab85a',C.ondina(200,9,3));for(var i=0;i<16;i++){var R=L.rng(i+9),X=R()*1080,Y=1660+R()*230;g.strokeStyle='#5a8a3a';g.lineWidth=7;g.lineCap='round';[-9,0,9].forEach(function(d){g.beginPath();g.moveTo(X+d,Y);g.lineTo(X+d*.4+Math.sin(t*2+i)*4,Y-30-Math.abs(d?0:12));g.stroke()})}
- PR.titolo(t,tFam+.35,'Quartiere Prati',['SPOSTATE','IL TEVERE!'],{sz:160});
+ PR.titolo(t,tFam+.35,'Rione Prati',['SPOSTATE','IL TEVERE!'],{sz:160});
  if(t>tE-.15&&t<tSec+.2){var b=E.back(seg(t,tE-.05,tE+.35))*(1-E.i(seg(t,tSec-.35,tSec-.05)));PR.targa(540,lerp(-300,480,b),1.0,['VIALE','GIULIO CESARE'],{r:-.012,w:700})}
  PR.e(t,'questa piana…',540,455,124,tPia-.4,tCam-.45,{r:-.02});PR.e(t,'voleva cambiarla!',540,455,116,tCam-.4,T1+.1,PR.o(PR.rosso,{r:.015}))}
 /* 2: la data, incisa nel marmo */
