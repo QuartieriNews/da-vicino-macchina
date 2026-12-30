@@ -1,0 +1,130 @@
+{
+ "id": "notizie-marconi-2026-12-30",
+ "quartiere": "marconi",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-07",
+ "stato": "testo pronto",
+ "gancio": "Al Portuense, vicino a Marconi, per un giorno è arrivata una giostra a pedali.",
+ "gancio_schermo": [
+  "AL PORTUENSE",
+  "PER UN GIORNO",
+  "GIOSTRA A PEDALI."
+ ],
+ "notizie": [
+  {
+   "titolo": "La giostra a pedali di Casa Vittoria, che una volta era una fabbrica",
+   "fatto": "Prima di Natale 2026 a Casa Vittoria, in via Portuense 220, per un giorno c'è stata una festa per circa mille persone: bambini, ragazzi, anziani e ospiti dei servizi di accoglienza. C'erano una giostra che si muove pedalando, giochi di legno, circo e musica. L'edificio era una fabbrica; negli anni Venti diventò un ricovero per i poveri, poi una residenza sanitaria. Oggi ci sono alloggi per anziani. Da marzo 2026 ci sono anche uno spazio per ragazzi e un posto che aiuta chi vive in strada, con sei letti.",
+   "quartiere": "Portuense",
+   "luogo": "Casa Vittoria, via Portuense 220",
+   "lat": null,
+   "lon": null,
+   "quando": "un giorno solo, prima di Natale 2026 (il 23 dicembre era già passata; il giorno preciso non c'è)",
+   "numeri": [
+    {
+     "grande": "1.000",
+     "piccolo": "persone alla festa, circa"
+    },
+    {
+     "grande": "220",
+     "piccolo": "il civico di via Portuense"
+    },
+    {
+     "grande": "40 POSTI",
+     "piccolo": "in tutto, a Casa Vittoria"
+    }
+   ],
+   "che_cambia": "Chi abita al Portuense sa che cosa c'è oggi dentro l'ex fabbrica: alloggi per anziani, uno spazio per ragazzi e un aiuto per chi vive in strada.",
+   "fonti": [
+    {
+     "nome": "Abitare a Roma",
+     "url": "https://abitarearoma.it/natale-solidale-a-casa-vittoria-mille-persone-tra-giochi-e-inclusione/",
+     "data": "2026-12-23",
+     "tipo": "giornale di zona",
+     "conferma": "circa mille persone, giostra azionata con la pedalata, via Portuense 220, tre cohousing, una casa alloggio, nove miniappartamenti, 40 posti"
+    },
+    {
+     "nome": "Radio Colonna",
+     "url": "https://www.radiocolonna.it/cultura-e-spettacolo/casa-vittoria-diventa-il-villaggio-di-babbo-natale-festa-per-mille/",
+     "data": "2026-12-23",
+     "tipo": "giornale",
+     "conferma": "circa mille persone, giostra a pedali, giochi in legno, circo"
+    },
+    {
+     "nome": "The Parallel Vision",
+     "url": "https://theparallelvision.com/2026/12/26/casa-vittoria/",
+     "data": "2026-12-26",
+     "tipo": "giornale",
+     "conferma": "giostra a pedali, 40 posti, Stazione di Posta, accoglienza nei periodi di freddo"
+    },
+    {
+     "nome": "Urlo",
+     "url": "https://urloweb.com/municipi/municipio-xi/la-nuova-vita-di-casa-vittoria-apre-la-prima-stazione-di-posta-del-municipio-xi/",
+     "data": "2026-04-17",
+     "tipo": "giornale di zona",
+     "conferma": "prima stabilimento industriale, negli anni Venti mendicicomio, poi residenza sanitaria; Stazione di Posta dal 20 marzo 2026, alloggi per anziani, centro per ragazzi"
+    }
+   ],
+   "dubbi": "Il giorno della festa non c'è: si dice «prima di Natale». Chi pedalava sulla giostra non si sa. La storia dell'edificio è spiegata solo da Urlo (RomaToday lo chiama «ex fabbrica» nel titolo, visto nei risultati e non aperto): per questo niente anni a voce, e non si dice che cosa produceva («Società Anonima delle Oliere»). Quando hanno aperto gli alloggi per anziani non è chiaro: nessuna data. «Alla festa c'era chi vive in strada» non lo dice nessuna fonte. Coordinate del civico non trovate."
+  },
+  {
+   "titolo": "Piazza della Radio: si scava per i lampioni, e la piazza nuova è attesa nel 2027",
+   "fatto": "Dal 28 dicembre 2026 in piazza della Radio si scava per rimettere a posto la rete dell'illuminazione pubblica: la strada è più stretta, anche a gennaio. Nella stessa piazza va avanti il cantiere del parcheggio sotto terra, da 456 posti auto, con sopra una piazza nuova grande circa un ettaro. Il rapporto del Comune del 30 novembre 2026 la prevede nel 2027; a settembre si parlava della prossima primavera.",
+   "quartiere": "Marconi",
+   "luogo": "piazza della Radio",
+   "lat": 41.8700237,
+   "lon": 12.4672248,
+   "quando": "scavi dal 28 dicembre 2026; piazza nuova prevista nel 2027",
+   "numeri": [
+    {
+     "grande": "28 DICEMBRE",
+     "piccolo": "il primo giorno degli scavi"
+    },
+    {
+     "grande": "UN ETTARO",
+     "piccolo": "la piazza nuova, circa"
+    },
+    {
+     "grande": "2027",
+     "piccolo": "l'anno previsto dal Comune"
+    }
+   ],
+   "che_cambia": "Chi passa da piazza della Radio trova la strada più stretta anche a gennaio.",
+   "fonti": [
+    {
+     "nome": "Roma Mobilità",
+     "url": "https://romamobilita.it/infomobilita/piazza-della-radio-lavori-dal-28-dicembre/",
+     "data": "2026-12-28",
+     "tipo": "diretta",
+     "conferma": "scavi per la rete dell'illuminazione pubblica dal 28 dicembre, restringimenti"
+    },
+    {
+     "nome": "Canale Dieci",
+     "url": "https://canaledieci.it/2026/12/28/al-via-i-lavori-per-ripristino-illuminazione-pubblica-a-marconi-restringimenti-di-carreggiata-fino-a-gennaio-inoltrato/",
+     "data": "2026-12-28",
+     "tipo": "giornale",
+     "conferma": "stessi lavori, fine prevista il 27 gennaio"
+    },
+    {
+     "nome": "Urlo",
+     "url": "https://urloweb.com/municipi/municipio-xi/pup-piazza-della-radio-si-guarda-a-primavera-per-la-nuova-piazza/",
+     "data": "2026-09-18",
+     "tipo": "giornale di zona",
+     "conferma": "cantiere ancora aperto, piazza di circa un ettaro, fine prevista nella prossima primavera"
+    },
+    {
+     "nome": "Il Marforio",
+     "url": "https://www.ilmarforio.it/roma-pup-di-piazza-della-radio-palma-ipotizza-risarcimenti-per-residenti-e-commercianti/",
+     "data": "2026-12-14",
+     "tipo": "giornale di zona",
+     "conferma": "cantiere ancora in corso, 456 posti auto, completamento nel 2027 secondo il rapporto del Comune del 30 novembre"
+    }
+   ],
+   "dubbi": "Roma Mobilità scrive «fino al 27 gennaio» nel testo e 7 gennaio nell'intestazione, Canale Dieci 27 gennaio: a voce solo «anche a gennaio». La fine del cantiere è già slittata: a voce solo la previsione del 2027, senza polemica. Il rapporto del Comune è letto attraverso Il Marforio."
+  }
+ ],
+ "testo": "Al Portuense, vicino a Marconi, per un giorno è arrivata una giostra a pedali. È successo prima di Natale, a Casa Vittoria, in via Portuense. Una festa per circa mille persone: bambini, ragazzi, anziani, e chi è ospite dei servizi di accoglienza. Ma quell'edificio, una volta, che cos'era? Ve lo diciamo, ma prima segui la nostra pagina. Era una fabbrica. Poi diventò un ricovero per i poveri. Oggi ci sono alloggi per anziani, e da marzo un posto che aiuta chi vive in strada. Intanto, in piazza della Radio, dal ventotto dicembre si scava per rimettere a posto la rete dei lampioni: anche a gennaio si passa più stretti. La piazza nuova, grande circa un ettaro, il Comune la prevede nel duemilaventisette. E dalle vostre parti, a Marconi, che cosa è cambiato a dicembre?",
+ "domanda": "E dalle vostre parti, a Marconi, che cosa è cambiato a dicembre?",
+ "didascalia": "Al Portuense, vicino a Marconi, per un giorno è arrivata una giostra a pedali.\n\nEra alla festa di Natale di Casa Vittoria, in via Portuense 220: una ex fabbrica che oggi ha alloggi per anziani e aiuta chi vive in strada.\nIn piazza della Radio, dal 28 dicembre, si scava per l'illuminazione: strada più stretta anche a gennaio. La piazza nuova è prevista nel 2027.\n\nE dalle vostre parti, a Marconi, che cosa è cambiato a dicembre?\nScrivilo nei commenti.\n\nFonti: Abitare a Roma, Radio Colonna, The Parallel Vision, Urlo, Roma Mobilità, Canale Dieci, Il Marforio, OpenStreetMap.\nDisegni: Quartieri News.\n\n#Marconi #Portuense #PiazzaDellaRadio #Roma #MarconiDaVicino",
+ "verifica": "confermato dopo la correzione: la giostra c'è stata «per un giorno»; alla festa «chi è ospite dei servizi di accoglienza»; di quest'anno è sicuro solo il posto che aiuta chi vive in strada (20 marzo), non gli alloggi per anziani; gli scavi «anche a gennaio», senza durata; vale fino al 7 gennaio. The Parallel Vision e Canale Dieci aperti nella ricerca, non riaperti nella verifica",
+ "cercato": "Lasciate da parte: il nuovo ingresso della stazione Trastevere da via del Fornetto (bellissimo, ma è del 17 novembre: da riprendere quando parte la scala da via Portuense); il parcheggio della stazione Villa Bonelli (71 posti in più, fine prevista entro dicembre, nessuna conferma: da riprendere); l'ex Mira Lanza ripulita (7 novembre) e il Parco Papareschi (nessuna novità di dicembre); il sottopasso di via Baffi (chiuso a fine novembre, disagi e polemiche); il Magico Natale del Municipio (finito il 27 dicembre)."
+}
