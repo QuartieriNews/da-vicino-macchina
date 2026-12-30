@@ -1,0 +1,32 @@
+Nel quartiere Marconi c'è l'India! E ci arrivi senza passaporto.
+È un teatro. Ma con l'India non c'entra niente!
+Una volta, qui dentro, si facevano sapone e candele.
+Poi è diventato un magazzino di oggetti per il cinema.
+Nel 1999 il Comune lo compra. E in pochi mesi, è un teatro!
+E allora, perché l'hanno chiamato India?
+Ma prima di scoprirlo, segui la nostra pagina!
+Per colpa dell'Argentina!
+In centro c'era già il Teatro Argentina, dal 1732. Questo è il suo fratello minore.
+Il primo si chiama come un Paese? E allora, anche il secondo!
+Ma nemmeno l'Argentina c'entra con l'Argentina!
+Quel nome viene da Strasburgo. In latino, Argentoratum.
+Da lì veniva un cerimoniere del Papa. E la torre di casa sua, la chiamò Argentina.
+Insomma, l'India viene dall'Argentina. E l'Argentina, da Strasburgo!
+E tu, al Teatro India, che spettacolo hai visto?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «L'India nel quartiere Marconi?» (un elefante con la valigia cammina davanti al teatro e mostra il passaporto)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Turismo Roma, Teatro India https://turismoroma.it/it/luoghi/teatro-di-roma-teatro-india (ex fabbrica Mira Lanza; anni Cinquanta magazzini Rancati, attrezzistica per teatro e cinema; comprata dal Comune nella primavera del 1999, inaugurata il 7/9/1999; «Il nome del teatro fu scelto come suggestivo richiamo al Teatro Argentina»; mattoni scuri, tre navate)
+- Ezrome https://www.ezrome.it/roma-da-vivere/teatri-roma/1966-teatro-india-quando-larcheologia-industriale-indossa-la-cultura («legato al Teatro Argentina, sia nel nome (di una nazione) che in chi ne ha curato la nascita»)
+- M. Spesso, «Teatro India, Roma: hortus conclusus in terrain vague», Università di Genova 2020 https://iris.unige.it/handle/11567/1032581 (fabbrica del 1899, dal 1918 saponi e candele dei Fratelli Lanza, attività ferma dal 1952, il Comune compra due edifici nel 1999)
+- Turismo Roma, Teatro Argentina https://turismoroma.it/it/luoghi/teatro-di-roma-teatro-argentina (13/1/1732); Il Post https://www.ilpost.it/2016/02/20/barbiere-siviglia-rossini/ (1732); Ministero della Cultura https://cultura.gov.it/luogo/museo-del-teatro-argentina (1732)
+- Turismo Roma, Largo di Torre Argentina https://turismoroma.it/it/luoghi/largo-di-torre-argentina e HMDB, targa sul posto https://www.hmdb.org/m.asp?m=266642 (Argentina da Argentoratum, Strasburgo; Burckardt, cerimoniere di Alessandro VI, chiamo' Argentina la torre del suo palazzo in via del Sudario; un pezzo si vede ancora nel cortile)
+DETTO CON PRUDENZA: «fratello minore» e «per colpa dell'Argentina» sono modi di dire nostri, spiegati subito.
+VERSIONI DIVERSE: inaugurazione dell'Argentina 13 o 31 gennaio 1732: detto solo l'anno. Torre «in parte visibile» (HMDB) o «irriconoscibile» (Turismo Roma): in didascalia «un pezzo c'e' ancora».
+NON DETTO: chi scelse il nome (Mario Martone solo in fonti non riaperte parola per parola), gli attrezzi Rancati per nome, il ponte dell'Industria e il 1944.
+ZONA: lungotevere Vittorio Gassman = Marconi (ricerca.py dove).
+
+VOCE: Vindemiatrix (Gemini), terza lettura: nelle prime due, con Umbriel, «torre» suonava «turre» e una «India» suonava «innia». cut.py calma, nessuna riga tolta.
+MONTAGGIO: CODA=1.2; musica vip-archi-giocoso-02; crea_viaggio; eventi.mjs con suoni.fx (qui salvato) piu' barrito, bolle, moneta e applausi del magazzino (in mix.json); render con 4 processi.
+RIUSO: elefante(), pinguino(), cicogna(), valigia(); Teatro India di mattoni con l'insegna a lampadine (india(), vecchia fabbrica o teatro); gazometro(); colonna di stanze sotto terra (stanza(), scaletta()); pentolone del sapone, saponi e candele; magazzino di scena (elmo, scudo, spada, trono, colonna finta, ciak); facciata del Teatro Argentina (B.arg); tende() del sipario, anche come passaggio (velo); globo() che gira con i continenti e gli spilli; case a graticcio, guglia, pietra romana con le lettere; torre con il cartello; platea().

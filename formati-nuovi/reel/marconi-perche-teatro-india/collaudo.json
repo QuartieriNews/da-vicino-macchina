@@ -1,0 +1,40 @@
+{
+ "nome": "mc-india",
+ "rubrica": "perche",
+ "durata": 67.2,
+ "quando": "2026-12-30T07:44",
+ "movimento": 8.65,
+ "cambi": 58,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 6.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.88,
+ "prima_frase": "Nel quartiere Marconi c'è l'India! E ci arrivi senza passaporto.",
+ "ultima_frase": "E tu, al Teatro India, che spettacolo hai visto?",
+ "parole_al_minuto": 129,
+ "pausa_media_s": 0.65,
+ "segui": [
+  25.6,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  25.3,
+  0.38
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "un elefante con la valigia davanti al teatro dal primo fotogramma; una catena di nomi (India, Argentina, Strasburgo) che scende stanza dopo stanza; domanda che chiede un ricordo"
+}
