@@ -1,0 +1,40 @@
+{
+ "nome": "cs-benza",
+ "rubrica": "perche",
+ "durata": 62.3,
+ "quando": "2026-12-30T04:15",
+ "movimento": 8.39,
+ "cambi": 54,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.5,
+ "inizio_movimento": 6.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.98,
+ "prima_frase": "Lungo la Cassia c'è un benzinaio con una tomba etrusca!",
+ "ultima_frase": "E tu, ci hai mai fatto benzina?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.65,
+ "segui": [
+  28.3,
+  0.45
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  27.9,
+  0.45
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "tubo della benzina che finisce nella tomba dal primo fotogramma; la mansio ha la stessa sagoma del distributore; domanda facile per chi abita in zona"
+}

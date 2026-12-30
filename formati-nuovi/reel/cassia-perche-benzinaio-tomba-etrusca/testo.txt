@@ -1,0 +1,28 @@
+Lungo la Cassia c'è un benzinaio con una tomba etrusca!
+È poco oltre il Raccordo. Qui volevano solo fare un distributore nuovo.
+Ma prima di costruire, si scava. E dalla collina esce di tutto!
+Una tomba etrusca, con più di 60 vasi.
+E a 3 metri di profondità, una strada romana, ancora con le sue pietre.
+E ai tempi dei Romani, sai che cosa c'era qui?
+Ma prima, segui la nostra pagina!
+Un'altra area di servizio!
+Una stazione di sosta: chi viaggiava si fermava a riposare.
+C'erano le terme. E c'era pure il bagno!
+L'acqua arrivava da gallerie sotto la collina.
+Poi il distributore l'hanno fatto davvero. Ma la storia non l'hanno coperta.
+Oggi dal parcheggio c'è un sentiero: ti porta alla tomba e alla strada romana.
+Dopo tanti secoli, qui ci si ferma ancora!
+E tu, ci hai mai fatto benzina?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Un benzinaio con una tomba etrusca?» (il tubo della pompa scende in un tombino e riempie il vaso di un etrusco)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Soprintendenza Speciale di Roma, cartella stampa dell'apertura (12/11/2024) https://soprintendenzaspecialeroma.it/wp-content/uploads/2025/10/Car_sta-Cassia-open-dayR.pdf (Cassia km 11,700 poco oltre il GRA; nuova stazione di servizio, archeologia preventiva, febbraio 2020-2022; tomba a camera del VII-VI secolo a.C. con oltre 60 vasi, per lo piu' buccheri; strada basolata di 22 metri a circa 3 metri di profondita'; piccola mansio privata, impianto termale e latrina; cisterna e cunicoli sotto la collina retrostante; percorso pedonale dall'area dei parcheggi ai resti, «fruibile in modo permanente»; tetto di legno sulla tomba)
+- Finestre sull'Arte, 13/11/2024 https://www.finestresullarte.info/archeologia/roma-apre-al-pubblico-sito-etrusco-scoperto-nel-2020 (stesso posto, scavo 2020-2022, stazione di posta, terme, gallerie, percorso dentro la stazione di servizio, prima apertura)
+- VisitLazio https://www.visitlazio.com/en/?p=109802 (stazione di posta con terme, oltre sessanta vasi)
+NON DETTO: la data della mansio (le fonti non la danno: a voce «ai tempi dei Romani», «dopo tanti secoli»), le sepolture di eta' imperiale, il gestore del distributore, orari del percorso. «Area di servizio» per la mansio e' un paragone nostro, spiegato subito dopo.
+ZONA: km 11,700, La Giustiniana = pagina Cassia (ricerca.py dove); a voce «lungo la Cassia».
+
+VOCE: Vindemiatrix (Gemini), seconda lettura (nella prima «tomba» a fine riga suonava «tumba»), cut.py calma. Dalla riga 11 tolta la parola «scavate» (suonava «scavati»), taglio nella pausa.
+MONTAGGIO: CODA=1.4; musica perche-tema-02; crea_viaggio; eventi.mjs con suoni.fx (qui salvato) piu' vino versato, zoccoli, spruzzo e tappo del magazzino (in mix.json); render con 4 processi, 6 minuti.
+RIUSO: mondo unico in spaccato con epoche (EP) e foglio strappato che scende nel passato o risale a oggi (velo in scena); pensilina, pompa col contatore, tubo; camera etrusca con 62 vasi (vaso, camera); scavo che scende con l'asta dei metri (strada); telo con il punto interrogativo; mansio con la stessa sagoma del distributore; carro; locanda con i letti; terme con il vapore; latrina con il papiro; cunicoli con l'acqua; mappa Raccordo-Cassia; cartello ALT; tettoia di legno.
