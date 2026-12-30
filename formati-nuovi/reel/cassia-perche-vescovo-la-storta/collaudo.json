@@ -1,0 +1,40 @@
+{
+ "nome": "cs-vescovo",
+ "rubrica": "perche",
+ "durata": 66.0,
+ "quando": "2026-12-30T06:59",
+ "movimento": 6.46,
+ "cambi": 42,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -1.9,
+ "inizio_movimento": 5.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.58,
+ "prima_frase": "A La Storta, il vescovo non è il Papa!",
+ "ultima_frase": "E tu, abiti dentro o fuori dal Raccordo?",
+ "parole_al_minuto": 135,
+ "pausa_media_s": 0.7,
+ "segui": [
+  22.7,
+  0.34
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  22.2,
+  0.34
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "il pastorale del vescovo fa da sbarra alla papamobile entro il secondo 3; la mappa sotto la collina spiega il confine; domanda dentro o fuori dal Raccordo, facile da rispondere"
+}

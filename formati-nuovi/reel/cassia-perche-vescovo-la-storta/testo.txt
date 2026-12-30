@@ -1,0 +1,32 @@
+A La Storta, il vescovo non è il Papa!
+Eppure sei a Roma. E il vescovo di Roma è proprio lui!
+Qui invece ce n'è un altro. E ha perfino la sua cattedrale!
+Mattoni rossi, e un campanile di 45 metri, proprio sopra la Cassia.
+E allora, dove finisce la Roma del Papa?
+Ma prima di scoprirlo, segui la nostra pagina!
+Sul Raccordo!
+Da queste parti il confine è quello. Fuori, comincia la diocesi di Porto e Santa Rufina.
+Prende l'Olgiata. Poi Fiumicino, Ladispoli, Santa Marinella. E arriva al mare!
+Nel 1926, a La Storta, si comincia una chiesa nuova. Poi, finiscono i soldi!
+E per una ventina d'anni resta così, a metà.
+E nel 1950, la chiesa rimasta a metà diventa una cattedrale!
+Il Papa, certo, resta il Papa. Ma qui, il vescovo è un altro!
+E tu, abiti dentro o fuori dal Raccordo?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «A La Storta il vescovo non è il Papa? Ma non siamo a Roma?» (la papamobile corre sulla Cassia e il pastorale del vescovo si abbassa come una sbarra)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- BeWeB, Chiesa dei Sacri Cuori di Gesù e Maria, La Storta https://www.beweb.chiesacattolica.it/cattedrali/cattedrale/304/Chiesa+dei+Sacri+Cuori+di+Ges%C3%B9+e+Maria (comitato guidato dal gesuita Leopold Fonck, costruzione dal 1926, interrotta per mancanza di fondi, ripresa dopo la guerra dal cardinale Tisserant, compiuta e cattedrale nel 1950, almeno cinque cattedrali prima, campanile di 45 metri)
+- BeWeB, Diocesi di Porto-Santa Rufina https://www.beweb.chiesacattolica.it/diocesi/diocesi/304/Porto+-+Santa+Rufina (trasferimento della cattedrale nel 1950)
+- Churches of Rome Wiki, Sacri Cuori https://romanchurches.fandom.com/wiki/Sacri_Cuori_di_Ges%C3%B9_e_Maria_di_Porto_Santa_Rufina («The present boundary of the diocese is the Grande Raccordo Anulare and the Tiber», Labaro e Prima Porta nella diocesi di Roma, prima pietra 1926, «stalled for twenty years after money quickly ran out», 1950, mattoni rossi, scala lunga dalla strada, campanile di 45 metri finito nel 1955, niente cupola)
+- Churches of Rome Wiki, Santi Pietro e Paolo all'Olgiata https://romanchurches.fandom.com/wiki/Santi_Pietro_e_Paolo_all%27Olgiata («The church belongs to the diocese of Porto Santa Rufina»)
+- GCatholic https://gcatholic.org/churches/local/psan0 (chiese della diocesi a Fiumicino, Ladispoli, Santa Marinella) e https://gcatholic.org/churches/italy/2161 (cattedrale dal 7/3/1950)
+- Wikipedia inglese, La Storta (la diocesi va dal Raccordo al Tirreno; il cardinale Tisserant raccoglie i fondi)
+DETTO CON PRUDENZA: «Da queste parti il confine è quello» (non ovunque: Labaro e Prima Porta, in didascalia); «una ventina d'anni» (1926-1948); il Papa resta il Papa.
+VERSIONI DIVERSE: inizio 1922, 1923 o 1926 (la prima pietra è del 1926: detto quello); giorno del 1950 (7 o 25 marzo): detto solo l'anno; campanile finito nel 1954 o 1955: nella scena del 1950 si vede solo il primo pezzo.
+NON DETTO: gli anni in cui fu fissato il confine (1954 e 1965, solo Wikipedia, non riaperta), il vescovo di oggi, i 14 fucilati del 4 giugno 1944.
+ZONA: La Storta = pagina Cassia (ricerca.py dove).
+
+VOCE: Vindemiatrix (Gemini), una lettura, cut.py calma; tolta la riga «Dopo la guerra, un cardinale la fa finire.» per stare nei 68 secondi (il cardinale resta nel disegno); accorciate le pause dentro le righe 7, 8 e 9.
+MONTAGGIO: PAUSE="2:0.7,4:0.8,5:0.9" CODA=1.2; musica vip-mandolino-giocoso-01; crea_viaggio; eventi.mjs con suoni.fx (qui salvato) piu' motore, belati, mare, gabbiano, moneta, campane e applausi del magazzino (in mix.json); render con 4 processi, 5 minuti.
+RIUSO: papa e vescovo in burattino (papa(), vesc(), mitra(), pastorale()); papamobile(x,y,t,o,dentro); sbarra() con il ricciolo del pastorale; cartello() stradale; cattedrale di mattoni che cresce (chiesa(x,y,k,u)) e campanile(); scala e muraglione; sala delle mappe sotto terra con il tunnel a pioli; mappa() di Roma e della costa con il Raccordo che cade, la diocesi che si colora, aereo, ombrelloni, castello, pedalo'; ponteggio, cassa dei soldi con la tarma, pecore, anni che corrono con sole e luna; finale() con il Raccordo visto dall'alto, chi sta dentro e chi sta fuori; striscia d'asfalto come passaggio tra le epoche (velo).
