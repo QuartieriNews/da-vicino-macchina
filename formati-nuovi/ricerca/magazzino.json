@@ -1,12 +1,12 @@
 {
- "quando": "2026-12-29T23:39+01:00",
+ "quando": "2026-12-30T23:39+01:00",
  "pagine": {
   "prati": {
    "esce": true,
    "perche": {
     "schede": 0,
-    "lista": 1,
-    "libere": 1,
+    "lista": 2,
+    "libere": 2,
     "fuori_zona": 0
    },
    "quizzone": {
@@ -16,9 +16,9 @@
     "fuori_zona": 0
    },
    "chi-era": {
-    "schede": 107,
+    "schede": 105,
     "lista": 0,
-    "libere": 107,
+    "libere": 105,
     "fuori_zona": 9
    },
    "vip": {
@@ -160,9 +160,9 @@
     "fuori_zona": 10
    },
    "scritto-qui": {
-    "schede": 0,
+    "schede": 5,
     "lista": 0,
-    "libere": 0,
+    "libere": 5,
     "fuori_zona": 0
    }
   },
@@ -170,8 +170,8 @@
    "esce": true,
    "perche": {
     "schede": 0,
-    "lista": 1,
-    "libere": 1,
+    "lista": 0,
+    "libere": 0,
     "fuori_zona": 0
    },
    "quizzone": {
@@ -202,9 +202,9 @@
   "pietralata": {
    "esce": true,
    "perche": {
-    "schede": 7,
+    "schede": 6,
     "lista": 0,
-    "libere": 7,
+    "libere": 6,
     "fuori_zona": 4
    },
    "quizzone": {
@@ -301,9 +301,9 @@
   "marconi": {
    "esce": true,
    "perche": {
-    "schede": 10,
+    "schede": 8,
     "lista": 0,
-    "libere": 10,
+    "libere": 8,
     "fuori_zona": 1
    },
    "quizzone": {
@@ -367,10 +367,10 @@
   "cinecitta": {
    "esce": true,
    "perche": {
-    "schede": 0,
+    "schede": 8,
     "lista": 0,
-    "libere": 0,
-    "fuori_zona": 0
+    "libere": 8,
+    "fuori_zona": 1
    },
    "quizzone": {
     "schede": 0,
@@ -400,15 +400,15 @@
   "cassia": {
    "esce": true,
    "perche": {
-    "schede": 0,
+    "schede": 6,
     "lista": 0,
-    "libere": 0,
+    "libere": 6,
     "fuori_zona": 0
    },
    "quizzone": {
-    "schede": 0,
+    "schede": 13,
     "lista": 0,
-    "libere": 0,
+    "libere": 13,
     "fuori_zona": 0
    },
    "chi-era": {
@@ -433,9 +433,9 @@
   "torrino": {
    "esce": true,
    "perche": {
-    "schede": 7,
+    "schede": 6,
     "lista": 0,
-    "libere": 7,
+    "libere": 6,
     "fuori_zona": 0
    },
    "quizzone": {
