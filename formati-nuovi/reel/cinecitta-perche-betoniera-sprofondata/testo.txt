@@ -1,0 +1,35 @@
+Al Quadraro, vicino a Cinecittà, la strada si mangia una betoniera!
+Era lì per tappare una voragine!
+Marzo 2024, via Sestio Menas: di notte l'asfalto si apre, e ingoia due auto!
+A giugno arriva la betoniera, per riempire il buco.
+Si avvicina piano piano... e la terra cede di nuovo!
+Il muso resta per aria. L'autista, per fortuna, sta bene.
+Ma che cosa c'è, sotto quella strada?
+Ma prima di scoprirlo, segui la nostra pagina!
+Un vuoto solo! Per il Comune, sotto i due buchi c'è la stessa cavità.
+Il Quadraro è pieno di gallerie, scavate già dagli antichi Romani.
+Cercavano la pozzolana, la polvere di vulcano per fare il cemento!
+E oggi, per riempire quel vuoto, che cosa serve?
+Altro cemento: circa 200 betoniere!
+La strada riapre dopo più di un anno.
+E tu, al Quadraro, parcheggi tranquillo?
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: «la strada si mangia una betoniera» (e la si vede sprofondare dal primo fotogramma, con il muso per aria)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Open, 28/3/2024 https://www.open.online/2024/03/28/roma-voragine-quadraro-auto-inghiottite (verso l'una di notte, circa 10 metri per 10, due auto in sosta)
+- Open, 14/6/2024 https://www.open.online/2024/06/14/roma-betoniera-voragine-quadraro-via-sestio-menas (la parte dietro sprofonda, la cabina si solleva, nessun ferito, due gru; assessorato: «questa voragine è parte della cavità sotterranea della stessa»; sonde e speleologi)
+- Il Post, 3/5/2024 https://www.ilpost.it/2024/05/03/a-roma-ce-una-voragine-nellasfalto-che-continua-ad-allargarsi/ (notte tra il 27 e il 28 marzo, più di 10 metri di profondità, due auto dentro e una terza in bilico; cause non accertate)
+- Il Post, 14/6/2024 https://www.ilpost.it/flashes/roma-quadraro-voragine-betoniera/ (la betoniera si avvicinava lentamente alla prima buca con il materiale di riempimento; nuovo buco a circa dieci metri; conducente illeso; due autogru)
+- Ispra https://www.isprambiente.gov.it/en/news/sinkhole-in-rome-in-the-quadraro-area («numerous underground tunnels built in ancient Rome to extract building materials»)
+- Agenzia Nova, 7/4/2025 https://www.agenzianova.com/news/roma-riapre-al-traffico-via-sestio-menas-al-quadraro-oltre-un-anno-per-chiudere-la-voragine/ e Roma Servizi per la Mobilità https://romamobilita.it/it/node/24887 (2.600 metri cubi, circa 200 betoniere, «cemento liquido»; riapertura il 7/4/2025; cavità «legate alle antiche cave di pozzolana»)
+- Wikipedia (inglese), «Roman concrete» https://en.wikipedia.org/wiki/Roman_concrete (pozzolana = polvere vulcanica, usata per malta e calcestruzzo)
+FATTO IN PIU' cercato oggi: le 200 betoniere e la riapertura (non erano nella scheda)
+DETTO CON PRUDENZA: «per il Comune» sulla stessa cavità; le gallerie sono del Quadraro in generale, non si dice che la voragine sia colpa di una cava romana; «circa 200»
+DUBBI: la profondità cambia secondo la fonte (10, 12, 13 metri): a voce non si dice, in didascalia «più di dieci metri»
+NON DETTO: i nomi dei politici, le marche delle auto, la rottura del tubo del 2 maggio, i costi
+ZONA: Quadraro = pagina Cinecittà (ricerca.py dove); via Sestio Menas è nel Municipio VII
+DISEGNO: le 200 betoniere piccole nel vuoto sono contate (200 posti); la terza auto in bilico viene dal Post; gatto, secchio, vulcano, arco e auto legata al lampione sono messe in scena
+VOCE: prima lettura Umbriel scartata («scavate» suonava «scavati», lo dice vocali.py); seconda Vindemiatrix (Gemini), quella usata, 1887 token; cut.py calma
+MONTAGGIO: CODA=1.2 PAUSE="2:0.8,3:0.75"; musica perche-tema-02; crea_viaggio; eventi.mjs con effetti.fx (qui salvato); sassi-01.wav = effetti/esperimento-sassi-01.mp3 del magazzino in kit/sfx; render con 3 processi
+PEZZI RIUSABILI nella scena: autobetoniera grande con autista al finestrino (bet), transenna con luce (transenna), notte e giorno con sipario di carta (sipario, notte), acquedotto lontano (acquedotto), palazzi con le finestre che si accendono (palazzi), gatto (gatto), speleologo con torcia che taglia il buio (speleo, davanti), gallerie su tre piani con rampe (gall, LIV), cesta e cavatori romani (cesta, romani), vulcano e arco di cemento (romani_su), cemento che sale e conto fino a 200 (cemento), rullo compressore, auto legata al lampione
