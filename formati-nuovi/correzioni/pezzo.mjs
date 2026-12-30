@@ -1,0 +1,8 @@
+// pezzo.mjs <cartella> <da> <a> <uscita.mp4> : solo i fotogrammi da..a (30 al secondo) del reel, senza audio
+import {createRequire} from 'module';const require=createRequire('/home/claude/lab/tools/');const p=require('puppeteer-core');import path from 'path';import {spawn} from 'child_process';
+const [dir,a,b,out]=process.argv.slice(2);const br=await p.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--allow-file-access-from-files','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--force-device-scale-factor=1'],headless:'new',protocolTimeout:600000});
+const pg=await br.newPage();await pg.setViewport({width:1080,height:1920});pg.on('pageerror',e=>console.log('ERRORE',e.message));
+await pg.goto('file://'+path.resolve(dir)+'/index.html');await pg.evaluate(()=>document.fonts.ready);await new Promise(r=>setTimeout(r,900));
+const f0=Math.round(a*30),f1=Math.round(b*30);const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-c:v','libx264','-preset','fast','-crf','10','-vf','scale=in_color_matrix=bt601:out_color_matrix=bt709:in_range=full:out_range=tv','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',out],{stdio:['pipe','inherit','inherit']});
+const t0=Date.now();for(let k=f0;k<f1;k++){const t=k/30;await pg.evaluate(t=>{const l=window.__timelines.main;l.seek(t,false);if(window.PAINT)window.PAINT(t)},t);const z=await pg.screenshot({type:'jpeg',quality:97});if(!ff.stdin.write(z))await new Promise(r=>ff.stdin.once('drain',r))}
+ff.stdin.end();await new Promise(r=>ff.on('close',r));await br.close();console.log('fotogrammi',f1-f0,Math.round((Date.now()-t0)/1000)+' s');

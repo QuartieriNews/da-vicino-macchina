@@ -1,0 +1,36 @@
+import re,os,subprocess
+G='/home/claude/da-vicino-materiali'; U='/home/claude/uscite/'
+def rit(f):
+    def g(D,S):
+        s=open(f'{S}/{f}').read(); N=re.findall(r'[\w.\'\-]+\.(?:jpg|jpeg|png|webp)',s); T=subprocess.run(['git','-C',G,'ls-tree','-r','--name-only','HEAD','immagini/'],capture_output=True,text=True).stdout.split('\n'); P=[p for p in T if os.path.basename(p) in N or os.path.basename(p).replace('chi-era-prati-','') in N]; m=[p for p in P if not os.path.exists(f'{G}/{p}')]
+        if m: subprocess.run(['git','-C',G,'sparse-checkout','add','--skip-checks',*['/'+p for p in m]],check=True)
+        os.makedirs('/tmp/k',exist_ok=True); [subprocess.run(['cp',f'{G}/{p}','/tmp/k/']) for p in P]; r=subprocess.run(['python3',f'{S}/{f}'],capture_output=True,text=True); print('ritagli',r.returncode,r.stderr[-300:])
+    return g
+QP=[('Quartiere Prati','Rione Prati')]; QQ=[('QUARTIERE PRATI','RIONE PRATI')]
+CFG={
+'chi-era-prati-9':dict(n='pr9',reel='2026-12-31-prati-piazza-adriana',orig='orig/chi-era-prati-9.mp4',crea='crea_carta',frasi={0:('pr-u',0),11:('pr-u',1,0,9)},scena=QP+[("A('quartiere',1)","A('rione',1)")],pezzi=[(0,6.9),(41.5,43.7)]),
+'il-quizzone-prati-5':dict(margine=.2,n='pr-q5',reel='2027-01-01-prati-quizzone-5',orig='orig/il-quizzone-prati-5.mp4',crea='crea_quizzone',frasi={0:('pr-ur',0)},tieni={0:3},scrivi={'millenovecentoventotto.':'1928,'},scena=QQ,pezzi=[(0,3.3),(44.6,46.6)]),
+'perche-prati-06':dict(n='pr-p6',reel='2027-01-02-prati-strade-di-battaglia-sotto',orig=U+'2027-01-02/prati--perche-prati-06.mp4',crea='crea_viaggio',frasi={0:('pr-v',0)},scena=[("'Quartiere Prati',['STRADE DI','BATTAGLIA'],{sz:170}","'Vicino al rione Prati',['STRADE DI','BATTAGLIA'],{sz:170,s0:84}")],pezzi=[(0,6.1)]),
+'una-e-falsa-prati-6':dict(n='pr-f6',mp3='formati-nuovi-prati-una-e-falsa-6.mp3',reel='prati-una-e-falsa-6',orig=U+'2027-01-03/prati--una-e-falsa-prati-6.mp4',crea='crea_quizzone',frasi={0:('pr-vq',1,0,5)},allunga=(1,.4),scena=QQ,pezzi=[(0,6.3),(55.2,57.0)]),
+'perche-prati-07':dict(n='pr-p7',reel='2027-01-04-prati-san-gioacchino-sotto',orig=U+'2027-01-04/prati--perche-prati-07.mp4',crea='crea_viaggio',frasi={0:('pr-v',1,0,4),1:('pr-v',1,4,99)},scena=QP,pezzi=[(0,4.5)]),
+'il-quizzone-prati-6':dict(margine=.4,n='pr-q6',reel='2027-01-04-prati-quizzone-6',orig='orig/il-quizzone-prati-6.mp4',crea='crea_quizzone',frasi={0:('pr-ur',1)},tieni={0:3},scrivi={'millenovecentodiciassette.':'1917,'},scena=QQ,pezzi=[(0,3.45),(50.6,52.6)]),
+'una-e-falsa-prati-7':dict(n='pr-f7',reel='2027-01-05-prati-una-e-falsa-7',orig=U+'2027-01-05/prati--una-e-falsa-prati-7.mp4',crea='crea_quizzone',frasi={0:('pr-vq',1,0,5)},allunga=(1,.5),scena=QQ,pezzi=[(0,6.2)]),
+'chi-era-prati-3':dict(n='pr3',reel='2027-01-06-prati-via-crescenzio',orig=U+'2027-01-06/prati--chi-era-prati-3.mp4',crea='crea_viaggio',frasi={0:('pr-u',2)},scena=QP,pezzi=[(0,6.85)]),
+'vip-prati-umberto-nobile':dict(n='pr-nobile',mp3='formati-nuovi-prati-vip-umberto-nobile.mp3',reel='prati-vip-umberto-nobile',orig=U+'2027-01-07/prati--vip-prati-umberto-nobile.mp4',crea='crea_viaggio',ritagli=rit('ritaglio.py'),frasi={0:('pr-v',2)},scena=[],pezzi=[(0,5.5)]),
+'chi-era-prati-10':dict(n='pr10',reel='2027-01-08-prati-viale-giulio-cesare',orig=U+'2027-01-08/prati--chi-era-prati-10.mp4',crea='crea_viaggio',frasi={0:('pr-u',3)},scena=QP,pezzi=[(0,5.1)]),
+'perche-prati-08':dict(margine=.25,sposta={1:1.80,2:2.76},n='pr-p8',reel='2027-01-09-prati-metro-c',orig=U+'2027-01-09/prati--perche-prati-08.mp4',crea='crea_viaggio',frasi={0:('pr-v',3,0,6),1:('pr-v',3,6,9),2:('pr-v',3,9,99)},scena=QP,pezzi=[(0,5.1)]),
+'chi-era-prati-1':dict(n='pr-cola',mp3='formati-nuovi-prati-chi-era-cola-di-rienzo.mp3',reel='prati-chi-era-cola-di-rienzo',orig=U+'2027-01-10/prati--chi-era-prati-1.mp4',crea='crea_viaggio',ritagli=rit('ritagli.py'),frasi={},scena=QP,pezzi=[(0,5.0)]),
+'chi-era-prati-11':dict(n='pr11',reel='2027-01-13-prati-via-leone-iv',orig='orig/chi-era-prati-11.mp4',crea='crea_viaggio',frasi={0:('pr-v',4)},scena=QP,pezzi=[(0,5.5)]),
+'chi-era-prati-2':dict(n='pr-valle',mp3='formati-nuovi-prati-chi-era-pietro-della-valle.mp3',reel='prati-chi-era-pietro-della-valle',orig=U+'2027-01-16/prati--chi-era-prati-2.mp4',crea='crea_viaggio',ritagli=rit('ritagli.py'),frasi={0:('pr-u',4)},scena=QP,pezzi=[(0,7.2)]),
+'chi-era-prati-5':dict(n='pr-cesi',mp3='formati-nuovi-prati-chi-era-federico-cesi.mp3',reel='prati-chi-era-federico-cesi',orig=U+'2027-01-18/prati--chi-era-prati-5.mp4',crea='crea_viaggio',ritagli=rit('ritagli.py'),frasi={0:('pr-v',5)},scena=QP,pezzi=[(0,6.6)]),
+}
+CI=dict(pag=('CINECITTÀ','cinecittadavicino','Cinecittà da vicino'),crea='crea_carta',ricrea=1)
+CFG.update({
+'chi-era-cinecitta-5':dict(CI,n='ci5',mp3='formati-nuovi-cinecitta-chi-era-5.mp3',reel='cinecitta-chi-era-5',orig='/home/claude/lab/orig-ci/cinecitta--chi-era-cinecitta-5.mp4',frasi={0:('cx-v',1)},allunga=(1,.7),scrivi={'uccello.':'uccello:'},scena=[("C.strip('Quartiere Cinecittà',540,424,84","C.strip('Cecafumo, vicino a Cinecittà',540,424,70")],pezzi=[(0,6.5)]),
+'chi-era-cinecitta-6':dict(CI,n='ci6',mp3='formati-nuovi-cinecitta-chi-era-6.mp3',reel='cinecitta-chi-era-6',orig='/home/claude/lab/orig-ci/cinecitta--chi-era-cinecitta-6.mp4',frasi={0:('cx-v',0)},allunga=(1,1.6),scrivi={'legioni.':'legioni:'},scena=[("C.strip('Quartiere Cinecittà',540,410,84","C.strip('Appio Claudio, vicino a Cinecittà',540,410,62")],pezzi=[(0,7.45)]),
+'chi-era-cinecitta-2':dict(CI,n='ci2',mp3='formati-nuovi-cinecitta-chi-era-2.mp3',reel='cinecitta-chi-era-2',orig='/home/claude/lab/orig-ci/cinecitta--chi-era-cinecitta-2.mp4',frasi={0:('cx-u',0)},allunga=(1,1.8),scrivi={'Roma.':'Roma:'},scena=[("C.strip('Quartiere Cinecittà',540,412,84","C.strip('Appio Claudio, vicino a Cinecittà',540,412,62")],pezzi=[(0,6.9)]),
+'chi-era-montesacro-8':dict(pag=('MONTESACRO','montesacrodavicino','Montesacro da vicino'),n='ms8',mp3='formati-nuovi-montesacro-torre.mp3',reel='2027-01-08-montesacro-torre-salaria',orig='orig/chi-era-montesacro-8.mp4',crea='crea_viaggio',frasi={0:('cx-u',1)},margine=.12,scrivi={'torre.':'torre:'},scena=[("C.strip('Montesacro',540,394,78","C.strip('Vicino a Montesacro',540,394,78"),("tNel=W('Nel',1)","tNel=W('Nel',0)"),("tN67=W('Nel',2)","tN67=W('Nel',1)")],pezzi=[(0,4.7)]),
+'quiz-quizzone-trieste-salario-4':dict(pag=('TRIESTE-SALARIO','triestesalariodavicino','Trieste-Salario da vicino'),n='ts4',mp3='formati-nuovi-trieste-salario-quizzone-4-villa-torlonia.mp3',reel='trieste-salario-quizzone-4-villa-torlonia',orig='orig/quiz-quizzone-trieste-salario-4.mp4',crea='crea_quizzone',frasi={0:('cx-q',0)},margine=.17,scena=[("'QUARTIERI',480,86,72,'Pas',CC,{w:400}","'ACCANTO AL QUARTIERE',480,86,72,'Pas',CC,{w:640}"),("te(x,'TRIESTE E SALARIO',480,184,112,'Pas',GG,{w:880})","te(x,'TRIESTE',480,184,112,'Pas',GG,{w:880})")],pezzi=[(0,3.35),(41.4,43.2)]),
+})
+CFG['quiz-quizzone-trieste-salario-4'].update(frasi={0:('cx-q2',0)})
+CFG['chi-era-cinecitta-4']=dict(CI,n='ci4',mp3='formati-nuovi-cinecitta-chi-era-4.mp3',reel='cinecitta-chi-era-4',orig='/home/claude/lab/orig-ci/cinecitta--chi-era-cinecitta-4.mp4',frasi={0:('cx-t',0)},margine=.15,scena=[("C.strip('Quartiere Cinecittà',372,424,72","C.strip('Vicino a Cinecittà',372,424,72")],pezzi=[(0,6.7)])
