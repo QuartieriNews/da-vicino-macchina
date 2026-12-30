@@ -1,0 +1,144 @@
+{
+ "id": "notizie-garbatella-2026-12-30",
+ "quartiere": "garbatella",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-12",
+ "stato": "testo pronto",
+ "gancio": "Alla Garbatella adesso passa Enea. Ed è lungo centosei metri.",
+ "gancio_schermo": [
+  "ALLA GARBATELLA",
+  "PASSA ENEA.",
+  "È LUNGO 106 METRI."
+ ],
+ "notizie": [
+  {
+   "titolo": "Enea, il primo treno nuovo della metro B",
+   "fatto": "Dal 28 dicembre 2026 sulla metro B viaggia il primo dei 36 treni nuovi comprati dal Comune. Si chiama Enea. È lungo 106 metri, ha sei carrozze comunicanti, porta circa 1.200 persone (204 sedute) e ha l'aria condizionata. Fuori è bianco e rosso, dentro i sedili sono blu. Altri otto treni sono già in deposito e hanno nomi presi dai poemi antichi: tra gli altri Ulisse, Penelope, Calipso, Lavinia, Achille. Devono ancora fare le prove. Entro la fine del 2027 i treni nuovi dovrebbero essere nove, tutti e 36 entro la fine del 2028.",
+   "quartiere": "Garbatella",
+   "luogo": "stazione Garbatella della metro B",
+   "lat": null,
+   "lon": null,
+   "quando": "in servizio dal 28 dicembre 2026",
+   "numeri": [
+    {
+     "grande": "28 DICEMBRE",
+     "piccolo": "il primo giorno di Enea"
+    },
+    {
+     "grande": "106 METRI",
+     "piccolo": "sei carrozze, una dentro l'altra"
+    },
+    {
+     "grande": "36 TRENI",
+     "piccolo": "nuovi, entro la fine del 2028"
+    }
+   ],
+   "che_cambia": "Chi prende la metro B a Garbatella o a San Paolo può trovarsi su un treno nuovo con l'aria condizionata; per ora è uno solo, entro la fine del 2027 dovrebbero essere nove.",
+   "fonti": [
+    {
+     "nome": "Odissea Quotidiana",
+     "url": "https://www.odisseaquotidiana.com/2026/12/metro-b-debutta-il-primo-treno-hitachi-da-oggi-enea-e-in-servizio.html",
+     "data": "2026-12-28",
+     "tipo": "giornale di trasporti",
+     "conferma": "in servizio dal 28 dicembre, nome Enea, 106 metri, sei carrozze, 1.200 persone, colori, nomi degli altri, 36 treni entro il 2028"
+    },
+    {
+     "nome": "Canale Dieci (il treno)",
+     "url": "https://canaledieci.it/2026/12/24/metro-b-roma-entra-in-servizio-il-nuovo-treno-tecnologia-comfort-e-corse-piu-frequenti/",
+     "data": "2026-12-24",
+     "tipo": "giornale",
+     "conferma": "106 metri, sei carrozze, 1.200 persone, 204 posti a sedere, nove treni sulla linea B entro la fine del 2027"
+    },
+    {
+     "nome": "Vivere Roma",
+     "url": "https://www.vivereroma.org/2026/12/28/nuovo-treno-metro-b-in-servizio-dal-28-dicembre-com-e-cosa-cambia/239245",
+     "data": "2026-12-28",
+     "tipo": "giornale",
+     "conferma": "viaggia da lunedì 28 dicembre, bianco con fascia rossa e sedili blu, aria condizionata, 36 treni entro il 2028"
+    },
+    {
+     "nome": "Canale Dieci (i nomi)",
+     "url": "https://canaledieci.it/2026/12/24/il-primo-treno-hitachi-arriva-in-servizio-debutto-il-28-dicembre-sulla-metro-b-dopo-anni-di-attesa/",
+     "data": "2026-12-24",
+     "tipo": "giornale",
+     "conferma": "nome Enea, nomi degli altri otto treni"
+    },
+    {
+     "nome": "ANSA",
+     "url": "https://www.ansa.it/lazio/notizie/2026/12/23/nella-metro-b-inaugurato-il-nuovo-treno-hitachi-al-via-dal-28-dicembre_9f9468f6-1624-4a99-8d3c-97972c46eca4.html",
+     "data": "2026-12-23",
+     "tipo": "agenzia",
+     "conferma": "presentato il 23 dicembre, 1.200 persone, nove treni entro il 2027, 36 entro il 2028"
+    }
+   ],
+   "dubbi": "Il Comune non ha detto in quali corse e a che ora viaggia Enea, né se va anche verso Jonio: in tutti e due i casi passa da Garbatella e da Basilica San Paolo, che stanno prima della divisione della linea. Quanti dei 36 treni vanno alla linea B cambia da una fonte all'altra: a voce «trentasei treni nuovi», senza dire tutti per la B. L'assessore parla di circa un treno al mese nel 2027, il sindaco di nove consegnati entro il 2027: a voce solo i nove, come previsione. Prima di produrre controllare che Enea sia ancora in servizio e quanti treni sono entrati dopo di lui."
+  },
+  {
+   "titolo": "Via Galba, il parcheggio nuovo. E in via Tito un parco al posto dell'altro",
+   "fatto": "A dicembre 2026 a San Paolo ha aperto il parcheggio di via Galba, verso via Costantino (l'annuncio è dell'11 dicembre): 105 posti per le auto e 29 per le moto, su circa 3.460 metri quadrati, con 19 alberi e 60 arbusti. Lì vicino, tra via Tito e via Giustiniano Imperatore, il progetto di partenza prevedeva un altro parcheggio, a danno di una parte degli alberi. Il Comune ha cambiato idea: lì nasce un parco pubblico, con altri alberi e un percorso per fare ginnastica.",
+   "quartiere": "San Paolo",
+   "luogo": "via Galba, verso via Costantino",
+   "lat": 41.8559354,
+   "lon": 12.4874451,
+   "quando": "aperto a dicembre 2026 (annuncio dell'11)",
+   "numeri": [
+    {
+     "grande": "105 AUTO",
+     "piccolo": "i posti nel parcheggio di via Galba"
+    },
+    {
+     "grande": "29 MOTO",
+     "piccolo": "i posti per chi va su due ruote"
+    },
+    {
+     "grande": "19 ALBERI",
+     "piccolo": "un tiglio, 14 prunus e quattro olmi"
+    }
+   ],
+   "che_cambia": "Chi abita a San Paolo ha 134 posti nuovi tra auto e moto, e in via Tito gli alberi restano.",
+   "fonti": [
+    {
+     "nome": "UrloWeb",
+     "url": "https://urloweb.com/municipi/municipio-viii/via-galba-apre-il-nuovo-parcheggio-105-posti-auto-e-29-stalli-per-le-moto/",
+     "data": "2026-12-11",
+     "tipo": "giornale di zona",
+     "conferma": "aperto, posti, alberi, via Tito: prima un parcheggio, ora un giardino"
+    },
+    {
+     "nome": "La Capitale",
+     "url": "https://www.lacapitale.it/articolo/via-galba-apre-il-nuovo-parcheggio-134-posti-tra-auto-e-moto-nel-municipio-viii",
+     "data": "2026-12-12",
+     "tipo": "giornale",
+     "conferma": "aperto, posti, alberi, in via Tito un parco pubblico al posto del parcheggio"
+    },
+    {
+     "nome": "Ore12",
+     "url": "https://www.ore12.net/urbanistica-aperto-il-nuovo-parcheggio-di-via-galba-nel-municipio-viii-105-posti-auto-e-29-per-motocicli/",
+     "data": "2026-12-12",
+     "tipo": "giornale",
+     "conferma": "gli stessi fatti, dal comunicato del Comune"
+    },
+    {
+     "nome": "Roma Racconta",
+     "url": "https://www.romaracconta.it/san-paolo-apre-il-parcheggio-di-via-galba-con-134-posti/",
+     "data": "2026-12-12",
+     "tipo": "giornale",
+     "conferma": "quartiere San Paolo, tra via Galba e via Costantino, annuncio dell'11 dicembre"
+    },
+    {
+     "nome": "OpenStreetMap (Nominatim)",
+     "url": "https://nominatim.openstreetmap.org/",
+     "data": "2026-12-30",
+     "tipo": "posizione",
+     "conferma": "coordinate di via Galba (la strada, non il centro del parcheggio)"
+    }
+   ],
+   "dubbi": "Il giorno esatto dell'apertura non c'è. Se è gratis non lo dice nessuna fonte: non si dice. Per il parco di via Tito UrloWeb scrive «febbraio», le altre fonti non danno una data: a voce niente mese."
+  }
+ ],
+ "testo": "Alla Garbatella adesso passa Enea. Ed è lungo centosei metri. È un treno della metro B, il primo di trentasei treni nuovi. Viaggia dal ventotto dicembre, ha l'aria condizionata e porta milleduecento persone. Per ora, però, è uno solo. Come si riconosce? Ve lo diciamo, ma prima segui la nostra pagina. Fuori è bianco e rosso, dentro i sedili sono blu. In deposito aspettano già Ulisse, Penelope e Calipso: entro la fine del duemilaventisette i treni nuovi dovrebbero essere nove. E a San Paolo, vicino alla Garbatella, ha aperto un parcheggio in via Galba: centocinque posti per le auto. Un altro doveva nascere in via Tito, a danno degli alberi. Invece gli alberi restano, e lì si fa un parco. E da voi, alla Garbatella, che cosa è cambiato a dicembre?",
+ "domanda": "E da voi, alla Garbatella, che cosa è cambiato a dicembre?",
+ "didascalia": "Alla Garbatella adesso passa Enea. Ed è lungo centosei metri.\n\nÈ il primo treno nuovo della metro B, in servizio dal 28 dicembre: fuori bianco e rosso, dentro i sedili blu.\nA San Paolo ha aperto il parcheggio di via Galba: 105 posti auto e 29 per le moto. In via Tito, invece, al posto di un altro parcheggio si fa un parco.\n\nE da voi, alla Garbatella, che cosa è cambiato a dicembre?\nScrivilo nei commenti.\n\nFonti: Odissea Quotidiana, Vivere Roma, Canale Dieci, ANSA, UrloWeb, La Capitale, Ore12, Roma Racconta, OpenStreetMap.\nDisegni: Quartieri News.\n\n#Garbatella #SanPaolo #Roma #GarbatellaDaVicino #metroB",
+ "verifica": "confermato dopo la correzione: tolto «un treno nuovo al mese» (due previsioni diverse), ora «nove entro la fine del 2027»; Ulisse, Penelope e Calipso aspettano in deposito e le prove devono ancora farle; in via Tito il danno era per una parte degli alberi; «posti nuovi», non «in più». Dopo la verifica: seconda fonte aperta per i 106 metri (Canale Dieci)",
+ "cercato": "Lasciate da parte: il presepe di Santa Galla con l'Albergo Rosso e il Ponte Spizzichino in miniatura, visitabile fino al 2 febbraio (bellissimo, ma sta solo su Cara Garbatella: serve una seconda fonte); i trent'anni del giornale Cara Garbatella (festa del 14 dicembre, già passata); il Parco del Tintoretto (Ottavo Colle, fuori zona); gli ex Mercati Generali (polemica in corso, cantiere solo annunciato); CapoDaje (sta meglio nel weekend); la biblioteca Joyce Lussu (è del 2023); ascensori e scale della metro (niente di nuovo trovato)."
+}
