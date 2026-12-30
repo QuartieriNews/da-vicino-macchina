@@ -1,0 +1,130 @@
+{
+ "id": "notizie-montesacro-2026-12-30",
+ "quartiere": "montesacro",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-12",
+ "stato": "testo pronto",
+ "gancio": "A Montesacro, dove si andava a votare, adesso si legge.",
+ "gancio_schermo": [
+  "A MONTESACRO",
+  "DOVE SI VOTAVA",
+  "ADESSO SI LEGGE."
+ ],
+ "notizie": [
+  {
+   "titolo": "La biblioteca della scuola Torricella Nord torna dopo anni",
+   "fatto": "La biblioteca della scuola Torricella Nord, in via Calcinaia 44, al Nuovo Salario, era chiusa da anni. Durante le elezioni quell'aula si usava come seggio. Poi, in poche settimane, è stata rimessa in ordine, e sui muri ci sono i murales che hanno voluto i bambini. L'inaugurazione era fissata per venerdì 11 dicembre alle 17. La biblioteca è dedicata alla decana della scuola primaria.",
+   "quartiere": "Nuovo Salario",
+   "luogo": "via Calcinaia 44, scuola Torricella Nord (istituto di piazza Filattiera)",
+   "lat": 41.9570743,
+   "lon": 12.5181077,
+   "quando": "inaugurazione fissata per l'11 dicembre 2026",
+   "numeri": [
+    {
+     "grande": "SEGGIO",
+     "piccolo": "durante le elezioni, in quell'aula"
+    },
+    {
+     "grande": "LIBRI",
+     "piccolo": "adesso, dopo anni di chiusura"
+    },
+    {
+     "grande": "11 DICEMBRE",
+     "piccolo": "il giorno fissato per l'inaugurazione"
+    }
+   ],
+   "che_cambia": "I bambini della Torricella Nord hanno di nuovo una biblioteca dentro la loro scuola.",
+   "fonti": [
+    {
+     "nome": "Istituto comprensivo Piazza Filattiera 84",
+     "url": "https://www.filattiera84.edu.it/2026/12/07/inaugurazione-biblioteca-emilia-melatti-plesso-torricella-nord/",
+     "data": "2026-12-07",
+     "tipo": "diretta",
+     "conferma": "inaugurazione venerdì 11 dicembre alle 17 nel plesso Torricella, dedica alla maestra"
+    },
+    {
+     "nome": "Istituto comprensivo Piazza Filattiera 84 (sito)",
+     "url": "https://www.filattiera84.edu.it/",
+     "data": "2026-12-30",
+     "tipo": "diretta",
+     "conferma": "il plesso Torricella Nord è in via Calcinaia 44, al Nuovo Salario"
+    },
+    {
+     "nome": "HeadTopics (da RomaToday)",
+     "url": "https://it.headtopics.com/news/torricella-nord-riapre-la-biblioteca-di-piazza-filattiera-90626589",
+     "data": "2026-12-10",
+     "tipo": "raccolta di notizie, riassunto di un giornale",
+     "conferma": "chiusa da anni, aula usata come seggio durante le elezioni, risistemata in poche settimane, murales voluti dai bambini"
+    },
+    {
+     "nome": "OpenStreetMap (Nominatim)",
+     "url": "https://nominatim.openstreetmap.org/",
+     "data": "2026-12-30",
+     "tipo": "posizione",
+     "conferma": "coordinate di via Calcinaia (la strada, non la scuola)"
+    }
+   ],
+   "dubbi": "Il seggio, i murales e le «poche settimane» sono solo nell'articolo di RomaToday, letto nel riassunto di HeadTopics (RomaToday non si apre). Quanti anni è rimasta chiusa non lo dice nessuno. Le fonti sono di prima dell'11 dicembre e nessuna racconta l'inaugurazione: a voce e in didascalia «era fissata per», mai «ha riaperto l'11». Porta il nome della decana della scuola, morta da circa un anno: il nome non si dice. È la biblioteca della scuola, non aperta a tutti. RomaToday la mette a Val Melaina e la chiama «di piazza Filattiera»; il sito della scuola dice via Calcinaia 44, quartiere Nuovo Salario, e la nostra mappa dice lo stesso."
+  },
+  {
+   "titolo": "Il giardino accanto alla metro Jonio si rifà",
+   "fatto": "Il 30 novembre 2026 sono cominciati i lavori nel giardino di via del Gran Paradiso, al Tufello, accanto alla metro Jonio. Sono previsti uno scivolo, un bilico, altalene, giochi a molla e una pavimentazione che attutisce le cadute. Costo: circa 25mila euro. Il giardino entrerà nel servizio di apertura e chiusura notturna del Municipio. La fine dei lavori non è stata annunciata.",
+   "quartiere": "Tufello",
+   "luogo": "via del Gran Paradiso, accanto alla metro Jonio",
+   "lat": 41.9482737,
+   "lon": 12.5277588,
+   "quando": "lavori cominciati il 30 novembre 2026",
+   "numeri": [
+    {
+     "grande": "30 NOVEMBRE",
+     "piccolo": "comincia il cantiere"
+    },
+    {
+     "grande": "25MILA EURO",
+     "piccolo": "il costo, più o meno"
+    },
+    {
+     "grande": "DI NOTTE",
+     "piccolo": "il giardino si chiuderà"
+    }
+   ],
+   "che_cambia": "Chi esce dalla metro Jonio con i bambini avrà giochi nuovi, e di notte il giardino sarà chiuso.",
+   "fonti": [
+    {
+     "nome": "Abitare a Roma",
+     "url": "https://abitarearoma.it/partiti-i-lavori-di-riqualificazione-del-parco-di-via-gran-paradiso/",
+     "data": "2026-12-01",
+     "tipo": "giornale di zona",
+     "conferma": "lavori partiti il 30 novembre, accanto alla fermata Jonio, nuovi giochi, orari di apertura e chiusura"
+    },
+    {
+     "nome": "HeadTopics (da RomaToday)",
+     "url": "https://it.headtopics.com/news/partiti-i-lavori-all-area-verde-di-via-gran-paradiso-nuovi-90375601",
+     "data": "2026-12-02",
+     "tipo": "raccolta di notizie, riassunto di un giornale",
+     "conferma": "scivolo, bilico, altalene, giochi a molla, pavimentazione, chiusura notturna, 25mila euro"
+    },
+    {
+     "nome": "Gaeta.it",
+     "url": "https://www.gaeta.it/roma-lavori-al-parco-di-via-del-gran-paradiso-cantiere-partito-il-30-novembre",
+     "data": "2026-12-01",
+     "tipo": "giornale (riprende Abitare a Roma)",
+     "conferma": "cantiere partito il 30 novembre, tra Tufello e Val Melaina"
+    },
+    {
+     "nome": "OpenStreetMap (Nominatim)",
+     "url": "https://nominatim.openstreetmap.org/",
+     "data": "2026-12-30",
+     "tipo": "posizione",
+     "conferma": "coordinate di via del Gran Paradiso (la strada, non il giardino)"
+    }
+   ],
+   "dubbi": "Nessuna fonte dice quando finiscono i lavori, né se i giochi siano già montati: prima di produrre va ricontrollato, e se è finito si cambia «sono previsti». Scivolo, altalene, chiusura notturna e 25mila euro sono solo nell'articolo di RomaToday, letto nel riassunto di HeadTopics; Abitare a Roma conferma l'inizio dei lavori, i giochi nuovi e gli orari di apertura e chiusura. Il quartiere: le fonti scrivono «tra Tufello e Val Melaina», la nostra mappa dice Tufello."
+  }
+ ],
+ "testo": "A Montesacro, dove si andava a votare, adesso si legge. Succede al Nuovo Salario, vicino a Montesacro, nella scuola Torricella Nord. La sua biblioteca era chiusa da anni, e durante le elezioni in quell'aula c'era il seggio. Poi, in poche settimane, l'hanno rimessa a posto. E sui muri, che cosa c'è adesso? Ve lo diciamo, ma prima segui la nostra pagina. Ci sono i murales che hanno voluto i bambini. L'inaugurazione era fissata per l'undici dicembre. Tra il Tufello e Val Melaina, invece, si rifà il giardino di via del Gran Paradiso, accanto alla metro Jonio. Sono previsti uno scivolo, le altalene e un pavimento che attutisce le cadute. E di notte il giardino sarà chiuso. E nella vostra strada, a Montesacro, che cosa stanno rimettendo a posto?",
+ "domanda": "E nella vostra strada, a Montesacro, che cosa stanno rimettendo a posto?",
+ "didascalia": "A Montesacro, dove si andava a votare, adesso si legge.\n\nAl Nuovo Salario, nella scuola Torricella Nord, torna la biblioteca: era chiusa da anni, e durante le elezioni in quell'aula c'era il seggio. L'inaugurazione era fissata per l'11 dicembre.\nTra il Tufello e Val Melaina si rifà il giardino di via del Gran Paradiso, accanto alla metro Jonio: sono previsti scivolo e altalene, e di notte sarà chiuso.\n\nE nella vostra strada, a Montesacro, che cosa stanno rimettendo a posto?\nScrivilo nei commenti.\n\nFonti: Istituto comprensivo Piazza Filattiera 84, HeadTopics (da RomaToday), Abitare a Roma, Gaeta.it, OpenStreetMap.\nDisegni: Quartieri News.\n\n#Montesacro #Tufello #NuovoSalario #Roma #MontesacroDaVicino",
+ "verifica": "confermato dopo la correzione: la biblioteca non «ha riaperto», ma «l'inaugurazione era fissata per l'undici dicembre»; tolta la «storica maestra»; i giochi «sono previsti», non «arrivano»; il giardino è «tra il Tufello e Val Melaina». Il verificatore non aveva visto le frasi su Nuovo Salario, scivolo, altalene, chiusura notturna e costo: ritrovate parola per parola nelle pagine già lette. Gaeta.it aperta nella ricerca, non riaperta nella verifica",
+ "cercato": "Lasciate da parte: la biblioteca Flaiano al Tufello (fine lavori prevista: fine 2026 per la direttrice, primo trimestre 2027 per Roma si trasforma: buona pista per le prossime settimane); il centro anziani del Parco delle Valli (promesso entro la fine dell'anno, nessuna notizia di apertura); i 1.300 alberi del Municipio III (ottobre); la passerella di Ponte Nomentano (settembre); il ponte di Sacco Pastore (fermo); Parco Valsolda (cantiere senza date); la movida alla Città Giardino (polemica); «Natale in festa» del 3 gennaio alla metro Jonio (una fonte sola, sta meglio nel weekend)."
+}
