@@ -1,0 +1,30 @@
+A Marconi, in fondo a un garage, c'è un airone di 1800 anni!
+Scendi la rampa. In fondo c'è una porticina di ferro.
+E di là, sotto via Ravizza, una stanza tutta dipinta.
+Un airone, un pavone, una colomba, un'anatra. E 3 cavalli marini!
+E che ci fanno, tutti lì sotto?
+Ma prima di scoprirlo, segui la nostra pagina!
+È una tomba romana! Qui c'erano le ceneri di una famiglia.
+Per alcuni studiosi, gli uccelli sono l'anima che vola via.
+L'airone porta un nastro. E nell'aria disegna una lettera: una M!
+Forse è l'iniziale della famiglia. Ma il nome non si sa.
+La trovano nel 1966, scavando per una palazzina.
+Intorno crescono i palazzi. Lei è sotto la strada, e si salva!
+Oggi apre solo in giorni speciali.
+E nel tuo garage, che cosa c'è?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «un airone in fondo a un garage?» (dal primo fotogramma la porticina si apre e l'airone esce volando sopra le auto)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Ministero della Cultura https://cultura.gov.it/luogo/drugstore-museum-e-circuito-necropoli-portuense e Soprintendenza Speciale di Roma https://soprintendenzaspecialeroma.it/luoghi/circuito-necropoli-portuense-drugstore-museum/ e scheda https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/03/ID-101-Necropoli-Portuense.pdf : 1966, lavori per una palazzina, via Ravizza angolo via Caselli, area ex Purfina; intonaco bianco con fasce rosse, verdi e gialle; uccelli, frutta, fiori, ghirlande, animali marini
+- Open House Roma 2025, catalogo, scheda QC 073 https://openhouseroma.org/sites/default/files/2026-03/OHR25_catalogo.pdf : «Via Giuseppe Ravizza, 10 (discesa ai garage)», 1966, camera scavata nel tufo, nicchie per incinerati, fine II - inizi III secolo, visita guidata
+- RomArtGuide https://www.romartguide.it/italiano/schedemusei/Tombe_Romane.html : ingresso da un garage della palazzina al civico 12, 6,40 x 4,20 m, volta a botte, II secolo, serve la prenotazione
+- Romano Impero https://www.romanoimpero.com/2019/10/tomba-dellairone.html : dal garage condominiale, una galleria e una porticina in ferro portano sotto la strada; salva perche' sta sotto una strada pubblica; nastro porpora a forma di M
+- Archivio Storico Portuense https://www.arvaliastoria.it/dblog//fotografia.asp?fotografia=1252 e scheda 10 : sepolcro familiare del II secolo, quattro uccelli come volo dell'anima, tre cavalli marini a difesa, la M forse iniziale della famiglia
+VERSIONI DIVERSE: II secolo per quasi tutti, fine II - inizi III per Open House: «1800 anni» va bene per tutti e due. Civico 12 o 10. Per Romano Impero gli uccelli non sono anime: «per alcuni studiosi». I cavalli marini per RomArtGuide sono «forse draghi». La scheda della ricerca diceva «sotto un palazzo»: e' sotto la strada, si entra dal palazzo.
+NON DETTO: la famiglia Manlia (ipotesi fantasiosa per le fonti stesse), la seconda tomba con il mosaico di Epinico, orari.
+ZONA: Marconi (coordinate 41.8696, 12.4623, nuove.py dove).
+
+VOCE: Vindemiatrix (Gemini), prima lettura, cut.py calma. vocali.py diceva «RIFARE: airone -> aerone» in tutte e due le letture: falso allarme, con Whisper large-v3-turbo «airone» e' giusto ogni volta (usata la prima lettura, la seconda aveva «columba»).
+MONTAGGIO: CODA=1.6; musica vip-arpa-misterioso-01; crea_viaggio; eventi.mjs con suoni.fx (qui salvato). Non usa VIAGGIO.fai ma un mondo unico con SOTTO.vista.
+RIUSO: airone, pavone (con la ruota), colomba, anatra e cavallo marino animati (airone(), pavone(), colomba(), anatra(), ippo()); parete dipinta romana (parete()); garage con box che si aprono (box()); rampa; porta di ferro; torcia; buio con luce ritagliata (buio()); nastro che scrive una lettera (nastroM()); targa romana con le lettere che girano; scavo con gli operai; palazzi che crescono; strada che si srotola; cerchio di carta che cambia epoca (EP).
