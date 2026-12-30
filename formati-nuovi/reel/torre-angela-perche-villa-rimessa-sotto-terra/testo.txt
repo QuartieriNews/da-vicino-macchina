@@ -1,0 +1,28 @@
+Perché a Tor Bella Monaca hanno rimesso sotto terra una villa romana?
+Anni Ottanta: in via dell'Archeologia si costruiscono le case popolari.
+Scavano, e dal terreno spuntano dei muri antichi. Per caso!
+È una villa romana: tante stanze, una cisterna, e pure il riscaldamento!
+E allora, perché ricoprirla di terra?
+Te lo diciamo subito. Ma prima, segui la nostra pagina!
+Per salvarla! La studiano, la catalogano e la ricoprono. È la regola.
+All'aria aperta, i muri antichi si rovinano. Sotto terra, durano di più.
+Così la villa dorme ancora lì, sotto il parco davanti alla scuola Melissa Bassi.
+Nel 2021 hanno scavato anche nel giardino della scuola: magari c'erano altri resti antichi!
+Hanno trovato solo i detriti di un vecchio cantiere.
+In via Castano, però, un pezzo di strada romana si vede ancora.
+E tu, sei mai passato sopra quella villa senza saperlo?
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: «hanno rimesso sotto terra una villa romana» (e la si vede sparire sotto le palate, con il padrone di casa dentro)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Fondazione Paolo Bulgari, 9/12/2021 https://fondazionepaolobulgari.org/2021/12/09/tor-bella-monaca-sotterranea/ («fu ritrovata casualmente durante i lavori di attuazione del piano di zona»; «venne studiata, catalogata e poi ricoperta, come prevede la prassi»; sotto il parco davanti alla scuola Melissa Bassi; nel giardino della scuola «solo i detriti interrati di un vecchio cantiere»)
+- Roma Capitale, Relazione archeologica del Print Tor Bella Monaca (PDF), scheda 59 http://www.urbanistica.comune.roma.it/images/uo_public/tbm/elaborati/tbm-elabS4-relaz-archeo.pdf («Resti di villa romana residenziale con cisterna, messa in luce durante i lavori» negli anni '80; ambienti, praefurnia, cisterna; III-IV secolo d.C.; le ville 54, 59, 95 e 100 «si conservano nel sottosuolo»; via Gabina, tratto basolato visibile, ritrovato nel 1981)
+- APPasseggio, 6/3/2025 https://www.appasseggioblog.it/grand-tour-delle-periferie-romane-4-tor-bella-monaca/ (la strada romana nel giardino di via Giovanni Castano, vicino a un ponticello, scavata nei primi anni Ottanta; «Forse si tratta della via Gabina»)
+- Getty, 13/4/2021 https://www.getty.edu/news/why-would-we-rebury-ancient-sites/ (perche' si ricoprono i siti antichi: «Reburial extends the life of many sites»)
+DUBBI: nella tabella del PDF la villa 59 risulta anche «visibile», ma il testo dello stesso PDF e la Fondazione Bulgari dicono che e' sotto terra. Il motivo («per salvarla») e' la prassi generale, spiegata dal Getty: nessuna fonte parla di questa villa in particolare. Il PDF e' letto dal testo estratto, spezzato in piu' punti
+NON DETTO: l'epoca della villa (una fonte sola), il nome via Gabina a voce («forse»), perche' la via si chiama dell'Archeologia (nessuna fonte lo dice)
+DISEGNO: il padrone di casa, la nonna, i bambini, la ruspa e le stanze arredate sono messe in scena
+ZONA: Tor Bella Monaca e' di Torre Angela (ricerca.py dove)
+VOCE: prima lettura Umbriel scartata (in «pagina» la p suonava v: lo sentivano sia Whisper small sia medium sul brano intero); seconda Vindemiatrix (Gemini), quella usata, 1843 token; cut.py calma
+MONTAGGIO: CODA=1.3; musica vip-pop-giocoso-01 ripresa da capo a 60 s (in mix.json); crea_viaggio; eventi.mjs con effetti.fx; render con 3 processi
+PEZZI RIUSABILI nella scena: ruderi di villa in sezione (villa, muretto), palazzi alti anche a meta' (torre), gru, ruspa, scuola, altalena, coperta di terra trapuntata (coperta, dorme), strada di basoli (basoli), detriti di cantiere (detriti), cartello stradale (cartello), terra con buca (sezione), stanza chiusa sotto terra (camera)

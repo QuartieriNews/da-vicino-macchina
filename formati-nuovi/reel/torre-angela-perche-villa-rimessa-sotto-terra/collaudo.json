@@ -1,0 +1,40 @@
+{
+ "nome": "ta-villa",
+ "rubrica": "perche",
+ "durata": 65.7,
+ "quando": "2026-12-30T13:53",
+ "movimento": 6.84,
+ "cambi": 42,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 5.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.59,
+ "prima_frase": "Perché a Tor Bella Monaca hanno rimesso sotto terra una villa romana?",
+ "ultima_frase": "E tu, sei mai passato sopra quella villa senza saperlo?",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.67,
+ "segui": [
+  25.1,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  24.7,
+  0.38
+ ],
+ "parole_capite": 0.99,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "La villa che viene sepolta con il padrone di casa dentro ferma subito; il motivo (salvarla) si capisce anche senza audio; il motivo e' la prassi generale, nessuna fonte parla di questa villa in particolare"
+}
