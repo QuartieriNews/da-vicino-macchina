@@ -1,0 +1,30 @@
+A Grottarossa, un ciclista esulta per l'oro olimpico.
+Un giro troppo presto!
+È il 1960: le Olimpiadi di Roma passano sulla Cassia.
+12 giri, quasi 15 chilometri l'uno. A 38 gradi!
+Davanti restano in 2: il sovietico Kapitonov e l'italiano Trapè.
+Kapitonov fa la volata, e alza le braccia.
+E perché nessuno lo applaude?
+Ma prima di scoprirlo, segui la nostra pagina!
+Perché manca ancora un giro! Glielo dice il suo allenatore.
+E intanto Trapè è scappato!
+Kapitonov lo riprende. E all'arrivo, vince per mezza ruota!
+Stavolta è oro davvero! Il primo del ciclismo sovietico.
+E il giudice d'arrivo? Segna i primi 10, e va a pranzo!
+Flaminia, via di Grottarossa, Cassia: quel giro lo puoi rifare anche tu.
+E tu, quando hai festeggiato troppo presto?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «ha vinto l'Olimpiade a Grottarossa?» (Kapitonov taglia il traguardo con le braccia alzate dal primo fotogramma; al quinto secondo si scende e sotto c'e' il giro 12)
+
+FONTI (aperte il 30/12/2026)
+- Olympedia https://www.olympedia.org/results/153874 : 30 agosto 1960, 12 giri, volata sbagliata alla fine del giro 11, 38 gradi, 76 classificati, il giudice d'arrivo (il belga Albert Verougstraete) segna i primi 10 e va a pranzo: «Ho fame, la lista completa stasera»
+- Wikipedia (API) inglese, Cycling at the 1960 Summer Olympics - Men's individual road race : volata alla fine del giro 11, Trape' ripreso, volata ripetuta, 76 arrivati, il giudice a pranzo; Viktor Kapitonov : Trape' parte per primo all'ultimo arrivo, ripreso negli ultimi metri, primo oro del ciclismo sovietico; italiana, Circuito di Grottarossa : Flaminia, via di Grottarossa, Cassia, 14,615 km, tribune; Livio Trape' : battuto per pochi centimetri
+- Novaya Gazeta https://novayagazeta.ru/articles/2023/10/25/velikii-zabiiaka e https://novayagazeta.ru/articles/2009/06/28/42325-kolesnyh-del-master : braccia alzate, nessuno lo saluta, l'allenatore Leonid Shelesnev gli dice che manca un giro, Trape' e' avanti, ripreso, mezza ruota
+- Sport24 https://sport24.ru/news/other/2022-05-12-velosport-viktor-kapitonov-na-olimpiyskikh-igrakh-1960-v-rime-gruppovaya-shosseynaya-gonka-livio-trape-foto : braccia alzate a un giro dalla fine, mezza ruota
+VERSIONI DIVERSE: braccia, allenatore e mezza ruota vengono dal libro di Kapitonov («racconta nel suo libro» in didascalia); vantaggio di Trape' 500 metri o mezzo miglio: non detto. Caldo 38 gradi (Olympedia, Wikipedia) o 45 all'ombra (fonti russe): detto 38. Partiti 138 o 142: non detto.
+NON DETTO: il figlio di Trape' che si chiama Viktor, il pianto, la bici Cinelli (marchio), il gelato, la morte di Jensen nella gara a squadre, il politico all'aeroporto. Trape' (1937) solo per la gara. Niente cerchi olimpici ne' simboli sovietici nei disegni.
+ZONA: Grottarossa, pagina Cassia (ricerca.py dove).
+
+VOCE: Umbriel (Gemini), seconda lettura (nella prima «Grottarossa» suonava «russa» e «esultato» «risultato»: domanda finale cambiata in «festeggiato»), cut.py calma. La prima riga e' divisa in due.
+MONTAGGIO: CODA=1.7; musica vip-swing-swing-01; crea_viaggio; eventi.mjs con suoni.fx (qui salvato), poi a mano in mix.json la campanella dell'ultimo giro (vip-ding-01.mp3), il fischio (esperimento-fischio-01.mp3) e gli applausi (chi-era-applausi-all-opera-01.mp3).
+RIUSO: ciclista(x,y,k,{modo:'corsa'|'volata'|'su'|'giu', faccia, c, c2, c3, cap, casco, sud}) con gambe che pedalano (ik); i 12 giri come 12 piani uniti dalle curve (serpente, livello) che si vedono tutti insieme; tribuna con pubblico fermo o in festa; portale ARRIVO/PARTENZA; cartello GIRO n; termometro; fotofinish; podio con medaglia; lavagna dei primi 10 e giudice con gli spaghetti; cartellone con la mappa del giro che si colora.
