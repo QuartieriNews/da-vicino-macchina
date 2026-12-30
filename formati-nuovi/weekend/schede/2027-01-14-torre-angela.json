@@ -34,7 +34,8 @@
     ]
    ],
    "prezzo": "Intero 13 €, over 65 11 €, under 26 9 €",
-   "_fonte_prezzo": "https://teatriincomune.roma.it/teatro-tor-bella-monaca/info-e-biglietti/"
+   "_fonte_prezzo": "https://teatriincomune.roma.it/teatro-tor-bella-monaca/info-e-biglietti/",
+   "zona": "Tor Bella Monaca"
   },
   {
    "tipo": "musica",
@@ -57,7 +58,8 @@
    "prima": "e-la-sera",
    "intermezzo": "quanto-costa",
    "risposta": "Niente. Però si prenota.",
-   "prezzo": "Ingresso libero con prenotazione su DICE"
+   "prezzo": "Ingresso libero con prenotazione su DICE",
+   "zona": "Alessandrino"
   }
  ],
  "fonti": "teatriincomune.roma.it, Turismo Roma, altrntv.it",

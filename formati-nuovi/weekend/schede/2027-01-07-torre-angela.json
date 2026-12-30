@@ -34,7 +34,8 @@
     ]
    ],
    "prezzo": "Intero 13 €, over 65 11 €, under 26 9 €",
-   "_fonte_prezzo": "https://teatriincomune.roma.it/teatro-tor-bella-monaca/info-e-biglietti/"
+   "_fonte_prezzo": "https://teatriincomune.roma.it/teatro-tor-bella-monaca/info-e-biglietti/",
+   "zona": "Tor Bella Monaca"
   },
   {
    "tipo": "mostra",
@@ -55,7 +56,8 @@
    "luogo_detto": "al Fusolab",
    "risposta": "Niente. Pure il parcheggio.",
    "prezzo": "Ingresso e parcheggio gratis",
-   "intermezzo": "quanto-costa"
+   "intermezzo": "quanto-costa",
+   "zona": "Alessandrino"
   }
  ],
  "fonti": "teatriincomune.roma.it, Turismo Roma, RomaToday",

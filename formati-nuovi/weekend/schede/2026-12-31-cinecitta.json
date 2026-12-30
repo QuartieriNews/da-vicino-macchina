@@ -26,7 +26,8 @@
    "luogo_detto": "a Villa Lazzaroni",
    "risposta": "Niente. Finché c'è posto, è gratis.",
    "prezzo": "Gratis fino a esaurimento posti",
-   "intermezzo": "quanto-costa"
+   "intermezzo": "quanto-costa",
+   "zona": "Alberone"
   },
   {
    "tipo": "musica",
@@ -42,7 +43,8 @@
    "_nota": "prezzo non trovato il 24/12 e non dichiarato nella scheda",
    "ancora": "Graffio",
    "luogo_detto": "al Kill Joy",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "zona": "Capannelle"
   },
   {
    "tipo": "teatro",
@@ -60,7 +62,8 @@
    "luogo_detto": "al Teatro Orione",
    "foto": "il-weekend-nuovo-teatro-orione.jpg",
    "foto_x": 0.5,
-   "foto_y": 0.35
+   "foto_y": 0.35,
+   "zona": "Appio Latino"
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, pagine degli organizzatori, Turismo Roma",

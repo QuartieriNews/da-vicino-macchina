@@ -26,7 +26,8 @@
    "luogo_detto": "al Teatro",
    "prezzo": "18,50 €",
    "intermezzo": "quanto-costa",
-   "risposta": "{18,50|Diciotto e cinquanta}."
+   "risposta": "{18,50|Diciotto e cinquanta}.",
+   "zona": "quartiere Salario"
   },
   {
    "tipo": "festa",
@@ -46,7 +47,8 @@
    "foto": "il-weekend-palazzetto-dello-sport.jpg",
    "foto_x": 0.5,
    "foto_y": 0.6,
-   "prezzo": "Biglietti su virtusroma1960.it"
+   "prezzo": "Biglietti su virtusroma1960.it",
+   "zona": "Flaminio"
   },
   {
    "tipo": "musica",
@@ -68,7 +70,8 @@
    "luogo_detto": "in via Cupa",
    "prezzo": "15 € con consumazione",
    "prima": "e-la-sera",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "zona": "piazza Bologna"
   }
  ],
  "fonti": "teatrotirsodemolina.it, legapallacanestro.com, Turismo Roma, pagine degli organizzatori",

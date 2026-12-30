@@ -26,7 +26,8 @@
    "luogo_detto": "al Teatro",
    "prezzo": "17 €",
    "intermezzo": "quanto-costa",
-   "risposta": "{17|Diciassette} euro."
+   "risposta": "{17|Diciassette} euro.",
+   "zona": "quartiere Salario"
   },
   {
    "tipo": "mostra",
@@ -67,7 +68,8 @@
    "luogo_detto": "al Teatro Torlonia",
    "solo_didascalia": true,
    "ore": "17:00",
-   "prezzo": "10 €, ridotto 7 €. Dai 5 anni"
+   "prezzo": "10 €, ridotto 7 €. Dai 5 anni",
+   "zona": "Nomentano"
   }
  ],
  "fonti": "teatrotirsodemolina.it, teatrodiroma.net, museomacro.it, Turismo Roma",

@@ -43,7 +43,8 @@
    "luogo_detto": "al Boogie",
    "prezzo": "7 €",
    "intermezzo": "quanto-costa",
-   "risposta": "{7|Sette} euro."
+   "risposta": "{7|Sette} euro.",
+   "zona": "Vigna Pia"
   },
   {
    "tipo": "bambini",
@@ -65,7 +66,8 @@
    "ancora": "Pimpa",
    "luogo_detto": "allo Spazio",
    "prezzo": "14 €, ridotto 12 €",
-   "prima": "e-domenica"
+   "prima": "e-domenica",
+   "zona": "Valco San Paolo"
   }
  ],
  "fonti": "teatromarconi.it, pagine degli organizzatori, RomaToday",

@@ -25,7 +25,8 @@
     "30 €"
    ],
    "intermezzo": "quanto-costa",
-   "risposta": "{30|Trenta} euro. Nonna ne paga {25|venticinque}."
+   "risposta": "{30|Trenta} euro. Nonna ne paga {25|venticinque}.",
+   "zona": "Tomba di Nerone"
   },
   {
    "tipo": "musica",
@@ -57,7 +58,8 @@
    "foto_x": 0.42,
    "foto_y": 0.64,
    "foto_z": 2.4,
-   "prezzo": "Good Vibrations 10 €"
+   "prezzo": "Good Vibrations 10 €",
+   "zona": "Villaggio Olimpico"
   },
   {
    "tipo": "bambini",
@@ -74,7 +76,8 @@
    "ancora": "super",
    "luogo_detto": "a piazza Mancini",
    "solo_didascalia": true,
-   "prezzo": "15 €"
+   "prezzo": "15 €",
+   "zona": "Flaminio"
   }
  ],
  "fonti": "Turismo Roma, Teatro Ciak, Accademia di Santa Cecilia, Auditorium Parco della Musica, SuperJump",

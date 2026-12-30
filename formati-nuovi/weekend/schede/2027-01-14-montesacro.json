@@ -23,7 +23,8 @@
    "_nota": "",
    "ancora": "Il rompiballe",
    "luogo_detto": "Al Teatro",
-   "prezzo": "Intero 24 €, ridotto 18 €"
+   "prezzo": "Intero 24 €, ridotto 18 €",
+   "zona": "Porta di Roma"
   },
   {
    "tipo": "musica",
@@ -44,7 +45,8 @@
    "luogo_detto": "al Defrag",
    "risposta": "{10|Dieci} euro in prevendita, {15|quindici} alla porta.",
    "prezzo": "10 € più prevendita, 15 € alla porta",
-   "intermezzo": "quanto-costa"
+   "intermezzo": "quanto-costa",
+   "zona": "Tufello"
   }
  ],
  "fonti": "teatrodegliaudaci.it, pagine degli organizzatori",

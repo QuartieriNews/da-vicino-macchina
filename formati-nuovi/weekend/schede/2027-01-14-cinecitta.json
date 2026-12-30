@@ -38,7 +38,8 @@
    "ancora": "metal",
    "luogo_detto": "al Kill Joy",
    "prima": "e-la-sera",
-   "solo_didascalia": true
+   "solo_didascalia": true,
+   "zona": "Capannelle"
   },
   {
    "tipo": "natura",
@@ -63,7 +64,8 @@
    "foto_x": 0.5,
    "foto_y": 0.5,
    "intermezzo": "quanto-costa",
-   "risposta": "Quindici euro, più il biglietto della villa."
+   "risposta": "Quindici euro, più il biglietto della villa.",
+   "zona": "Appio Latino"
   }
  ],
  "fonti": "pagine degli organizzatori, Parco Archeologico dell'Appia Antica",

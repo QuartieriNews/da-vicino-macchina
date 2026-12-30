@@ -5,8 +5,8 @@ from PIL import Image,ImageDraw,ImageFont
 sys.path.insert(0,'/home/claude/lab'); from aperture import S
 L='/home/claude/lab'; FE=json.load(open(L+'/fermi.json')); R=json.load(open(L+'/rifare.json')); P=json.load(open(L+'/tagli.json')); D=json.load(open(L+'/ritardi.json')) if os.path.exists(L+'/ritardi.json') else {}
 W,H,FPS,SR=1080,1920,30,48000; OUT=L+'/out5'; os.makedirs(OUT,exist_ok=True)
-NOMI={'prati':'QUARTIERE PRATI','aurelio':'QUARTIERE AURELIO','marconi':'QUARTIERE MARCONI','cassia':'LUNGO LA CASSIA','trieste-salario':'QUARTIERI TRIESTE E SALARIO','torre-angela':'TORRE ANGELA'}
-LUOGO={'scritto-qui-torre-angela-03-tanto-poco-il-primo-giorno':'TORRE MAURA','scritto-qui-torre-angela-01-a-tor-bella-monaca-non-piove-mai':'TOR BELLA MONACA','scritto-qui-torre-angela-04-leggere-dante-a-tor-bella-monaca':'TOR BELLA MONACA','vip-torre-angela-damiano-e-fabio-d-innocenzo':'TOR BELLA MONACA','vip-torre-angela-lamberto-maggiorani':'TORRE GAIA','vip-torre-angela-michael-folorunsho':'TORRENOVA','scritto-qui-ostia-05-la-meta-di-sophia':'ACILIA','scritto-qui-marconi-02-corviale-una-favola-romana':'CORVIALE'}
+NOMI={'prati':'RIONE PRATI','aurelio':'QUARTIERE AURELIO','marconi':'QUARTIERE MARCONI','cassia':'LUNGO LA CASSIA','trieste-salario':'QUARTIERI TRIESTE E SALARIO','torre-angela':'TORRE ANGELA'}
+LUOGO={'chi-era-montesacro-8':'VICINO A MONTESACRO','quiz-quizzone-trieste-salario-4':'ACCANTO AL QUARTIERE TRIESTE','scritto-qui-torre-angela-03-tanto-poco-il-primo-giorno':'TORRE MAURA','scritto-qui-torre-angela-01-a-tor-bella-monaca-non-piove-mai':'TOR BELLA MONACA','scritto-qui-torre-angela-04-leggere-dante-a-tor-bella-monaca':'TOR BELLA MONACA','vip-torre-angela-damiano-e-fabio-d-innocenzo':'TOR BELLA MONACA','vip-torre-angela-lamberto-maggiorani':'TORRE GAIA','vip-torre-angela-michael-folorunsho':'TORRENOVA','scritto-qui-ostia-05-la-meta-di-sophia':'ACILIA','scritto-qui-marconi-02-corviale-una-favola-romana':'CORVIALE'}
 CRM,NE,RO,GI=(247,236,210),(20,16,20),(212,42,30),(245,184,46)
 rng=np.random.default_rng(5)
 def rum(n,s): x=np.interp(np.arange(n),np.arange(0,n+s,s),rng.normal(size=len(np.arange(0,n+s,s)))); return x
