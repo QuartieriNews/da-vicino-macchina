@@ -88,7 +88,7 @@ function via(t){PR.cielo('#7fc4dc','#c4e6e4','#fbeec4');PR.sole(160,440,58,t);PR
 function terra2(){g.fillStyle=C.BO;g.fillRect(-20,1234,1120,40);g.fillStyle='#d8d0c4';g.fillRect(-20,1244,1120,40);C.striscia(-200,1300,1284,900,'#8a8494',function(){return 0},{om:.2})}
 function s1(t){via(t);facciata(540,1240,.70);terra2();var f=E.back(seg(t,.05,.5))*(1-E.i(seg(t,tVia-.3,tVia+.05)));if(f>0){g.save();g.translate(540,900);fiocco(0,0,.80*f,t,{su:-420,giu:424,la:372});g.restore()}
  S.ge.forEach(function(q,i){var co=t>tDa-.1,re=t<tVia-.2;C.attore(q[re?2:co?0:1],[130,390,680,945][i],1830+(i%2)*40,[620,650,620,470][i],{sy:C.alza(t,.25+i*.12,.4),b1:co?2.6:re?1.35:1.9,b2:co?.5:re?1.75:-.7+Math.sin(t*5+i)*.12,l:co?150:re?150:200,mano:re?function(g,m1,m2){var o=g;pacco(0,-330,190,['#24618f','#f3b73b','#7a2a6a','#2f8a5a'][i],['#fff6dc','#d42a1e','#f3b73b','#fff6dc'][i],0,1)}:undefined})});
- PR.titolo(t,tSia-.05,'Quartiere Prati',['UNA CHIESA','IN REGALO'],{sz:150});
+ PR.titolo(t,tSia-.05,'Rione Prati',['UNA CHIESA','IN REGALO'],{sz:150});
  if(t>tSia-.1&&t<tSan+.2){var b=E.back(seg(t,tVia-.2,tVia+.2))*(1-E.i(seg(t,tSan-.35,tSan-.05)));PR.targa(540,lerp(-300,480,b),1.0,['VIA','POMPEO MAGNO'],{r:-.012,w:680})}PR.e(t,'San Gioacchino',540,455,130,tSan-.05,tDa-.05,PR.o(PR.rosso,{r:-.02}));PR.e(t,'una chiesa come tante?',540,455,90,tFuo,T1+.1,PR.o(PR.giallo,{r:.012}))}
 /* dentro: quattordici cappelle in due file */
 function s2(t){PR.cielo('#e9d6a8','#d9bf86','#c9a870');g.fillStyle='#c2a070';for(var i=0;i<7;i++)g.fillRect(-20+i*170,300,16,1500);var CC=['#c2313a','#24618f','#2f8a5a','#f3b73b','#7a2a6a','#c98a2e','#1f7f86','#d65a8a','#3a4a8a','#6a8a3a','#b8482e','#5a378c','#2f6b3a','#8a5a31'];
