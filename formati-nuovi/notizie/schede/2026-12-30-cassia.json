@@ -1,0 +1,126 @@
+{
+ "id": "notizie-cassia-2026-12-30",
+ "quartiere": "cassia",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-09",
+ "stato": "testo pronto",
+ "gancio": "Alla Giustiniana, lungo la Cassia, un albero ha rubato la strada a un autobus.",
+ "gancio_schermo": [
+  "UN ALBERO",
+  "HA RUBATO LA STRADA",
+  "A UN AUTOBUS."
+ ],
+ "notizie": [
+  {
+   "titolo": "Il 303 torna fino a via Veientana, dopo l'albero caduto in via della Giustiniana",
+   "fatto": "A inizio novembre 2026 un albero è caduto in via della Giustiniana e ha danneggiato il costone. I Vigili del Fuoco hanno chiuso la strada. Dopo 13 giorni di lavori le auto sono tornate a passare nei due sensi, ma nell'ultimo tratto verso la Cassia i mezzi pesanti sono rimasti fuori: il 303, che parte da Prima Porta, si fermava a via del Fosso di Monte Oliviero. Dal 29 dicembre arriva di nuovo fino a via Veientana, quasi 5 chilometri in più, con cinque fermate riattivate. Il Municipio annuncia per gennaio i lavori sulla rete che tiene il costone; dopo, la linea dovrebbe tornare fino alla Cassia.",
+   "quartiere": "La Giustiniana",
+   "luogo": "via della Giustiniana, fino a via Veientana e via Alfredo D'Avack",
+   "lat": null,
+   "lon": null,
+   "quando": "dal 29 dicembre 2026",
+   "numeri": [
+    {
+     "grande": "303",
+     "piccolo": "la linea che si allunga"
+    },
+    {
+     "grande": "5 KM",
+     "piccolo": "in più, quasi"
+    },
+    {
+     "grande": "29 DICEMBRE",
+     "piccolo": "torna fino a via Veientana"
+    }
+   ],
+   "che_cambia": "Chi abita o lavora in via della Giustiniana ha di nuovo il bus fino a via Veientana; per la Cassia bisogna aspettare i lavori sul costone.",
+   "fonti": [
+    {
+     "nome": "Roma Mobilità",
+     "url": "https://romamobilita.it/infomobilita/via-della-giustiniana-aggiornato-percorso-linea-303/",
+     "data": "2026-12-29",
+     "tipo": "diretta",
+     "conferma": "percorso nuovo fino a via Veientana e via D'Avack, quasi 5 km, cinque fermate riattivate, albero caduto, 13 giorni di lavori, divieto ai mezzi pesanti, lavori a gennaio"
+    },
+    {
+     "nome": "Odissea Quotidiana",
+     "url": "https://www.odisseaquotidiana.com/2026/12/atac-ripristinato-parzialmente-il-percorso-della-linea-303.html",
+     "data": "2026-12-29",
+     "tipo": "giornale",
+     "conferma": "limitato dal 9 novembre, prolungato dal 29 dicembre; prima c'era chi faceva 4 km a piedi senza marciapiede"
+    },
+    {
+     "nome": "L'agone",
+     "url": "https://www.lagone.it/2026/12/29/municipio-xv-torquati-forti-via-della-giustiniana-prolungato-bus-303-da-oggi-attivo-fino-a-via-veientana-da-gennaio-interventi-definitivi-su-costone-e-riattivazione-completa-de/",
+     "data": "2026-12-29",
+     "tipo": "giornale di zona, nota del Municipio",
+     "conferma": "quasi 5 km in più, lavori sul costone da gennaio, poi di nuovo fino alla Cassia"
+    },
+    {
+     "nome": "Roma Tomorrow",
+     "url": "https://www.romatomorrow.it/2026/12/30/giustiniana-una-prima-risposta-ai-disagi-prolungata-la-linea-303/",
+     "data": "2026-12-30",
+     "tipo": "giornale",
+     "conferma": "stessi fatti, strada riaperta dopo 13 giorni"
+    }
+   ],
+   "dubbi": "Chi camminava sulla strada senza marciapiede lo racconta solo Odissea Quotidiana, che parla di 4 km: il numero non si dice, perché le altre fonti parlano di quasi 5 km di percorso. Odissea parla di frana al civico 906, le altre fonti di un albero che ha danneggiato il costone: a voce l'albero. I lavori di gennaio non hanno data né durata: a voce «previsti da gennaio». Altre 22 fermate, verso la Cassia, sono ancora sospese."
+  },
+  {
+   "titolo": "Cesano: a ottobre si è chiusa la gara per finire il palazzetto dello sport",
+   "fatto": "A Cesano c'è un palazzetto dello sport rimasto a metà da anni. A maggio 2026 il Comune ha pubblicato la gara per finirlo, con 8,9 milioni di euro: dentro si giocherà soprattutto a basket e pallavolo, con verde e parcheggi intorno. A ottobre il Municipio ha detto che la gara è conclusa e che spera di vedere partire i lavori a inizio 2027.",
+   "quartiere": "Cesano",
+   "luogo": "Cesano, palazzetto dello sport",
+   "lat": null,
+   "lon": null,
+   "quando": "gara conclusa a ottobre 2026; lavori sperati per l'inizio del 2027",
+   "numeri": [
+    {
+     "grande": "8,9 MILIONI",
+     "piccolo": "di euro per finirlo"
+    },
+    {
+     "grande": "INIZIO 2027",
+     "piccolo": "quando il Municipio spera di partire"
+    }
+   ],
+   "che_cambia": "Cesano aspetta di vedere finito lo scheletro che ha davanti da anni.",
+   "fonti": [
+    {
+     "nome": "L'agone",
+     "url": "https://www.lagone.it/2026/10/05/palazzetto-cesano-torquati-martelli-mun-xv-da-commissione-di-oggi-ottime-notizie-per-avvio-lavori/",
+     "data": "2026-10-05",
+     "tipo": "giornale di zona, nota del Municipio",
+     "conferma": "gara conclusa, lavori sperati a inizio 2027"
+    },
+    {
+     "nome": "Radio Colonna",
+     "url": "https://www.radiocolonna.it/economia/cesano-pubblicata-la-gara-per-il-completamento-del-palazzetto-dello-sport-investimento-da-89-milioni-di-euro/",
+     "data": "2026-05-21",
+     "tipo": "giornale",
+     "conferma": "8,9 milioni, basket e pallavolo, verde e parcheggi, cantiere interrotto"
+    },
+    {
+     "nome": "La Capitale",
+     "url": "https://www.lacapitale.it/articolo/cesano-pubblicata-la-gara-per-completare-il-palazzetto-dello-sport-investimento-da-89-milioni",
+     "data": "2026-05-21",
+     "tipo": "giornale",
+     "conferma": "stessi fatti"
+    },
+    {
+     "nome": "L'agone, il bilancio del 2026",
+     "url": "https://www.lagone.it/2026/12/27/municipio-xv-il-bilancio-del-2026-investimenti-e-sfide-per-il-territorio/",
+     "data": "2026-12-27",
+     "tipo": "giornale di zona",
+     "conferma": "al 27 dicembre il completamento è ancora «previsto»"
+    }
+   ],
+   "dubbi": "Anno di inizio del vecchio cantiere: 2009 per il Comune, 2012 per il Municipio: non si dice, solo «da anni». L'aggiudicazione non è confermata: a voce solo la gara conclusa e la speranza del Municipio."
+  }
+ ],
+ "testo": "Alla Giustiniana, lungo la Cassia, un albero ha rubato la strada a un autobus. È caduto a inizio novembre, e ha rovinato il costone. Dopo tredici giorni di lavori le auto sono tornate a passare. Il trecentotré no: si fermava molto prima. Chi non aveva l'auto camminava, su una strada senza marciapiede. E adesso? Ve lo diciamo, ma prima segui la nostra pagina. Dal ventinove dicembre l'autobus arriva di nuovo a via Veientana: quasi cinque chilometri in più. Per tornare fino alla Cassia aspetta i lavori sul costone, previsti da gennaio. E a Cesano c'è un palazzetto dello sport rimasto a metà da anni. A ottobre si è chiusa la gara per finirlo, e il Municipio spera di partire a inizio duemilaventisette. E dalle vostre parti, lungo la Cassia, che cosa vorreste veder ripartire?",
+ "domanda": "E dalle vostre parti, lungo la Cassia, che cosa vorreste veder ripartire?",
+ "didascalia": "Alla Giustiniana, lungo la Cassia, un albero ha rubato la strada a un autobus.\n\nDal 29 dicembre il 303 arriva di nuovo fino a via Veientana, quasi 5 km in più. Per tornare fino alla Cassia servono i lavori sul costone, previsti da gennaio.\nA Cesano, a ottobre, si è chiusa la gara per finire il palazzetto dello sport, rimasto a metà da anni: il Municipio spera di partire a inizio 2027.\n\nE dalle vostre parti, lungo la Cassia, che cosa vorreste veder ripartire?\nScrivilo nei commenti.\n\nFonti: Roma Mobilità, Odissea Quotidiana, L'agone, Roma Tomorrow, Radio Colonna, La Capitale.\nDisegni: Quartieri News.\n\n#Cassia #LaGiustiniana #Cesano #Roma #CassiaDaVicino",
+ "verifica": "confermato dopo la correzione: «tredici giorni di lavori»; tolti i quattro chilometri a piedi (una fonte sola); la gara di Cesano detta con il suo mese, ottobre; il 29 dicembre il 303 torna fino a via Veientana, non su tutto il percorso. Roma Tomorrow, Radio Colonna e La Capitale aperti nella ricerca, non riaperti nella verifica",
+ "cercato": "Lasciate da parte: i lavori Acea in via Labranca, alla Giustiniana (fino a metà gennaio, 150 metri di condotta: piccola); la manutenzione del verde sulla Cassia dal km 19 (finisce il 31 dicembre); il «Polo del Fantastico» a Cesano (evento di un giorno, il 27 dicembre); il parco della Rotonda, il primo di Cesano (lavori ripresi il 25 maggio per 120 giorni, nessuna conferma della fine: da riprendere); la piazza di Osteria Nuova (settembre 2026, vecchia); le otto lanterne di Ponte Flaminio (non è zona Cassia: buona per Roma Nord o Parioli Flaminio); biodigestore e bilancio del Municipio (polemiche, politica)."
+}
