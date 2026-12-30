@@ -1,0 +1,40 @@
+{
+ "nome": "tor-caldaia",
+ "rubrica": "perche",
+ "durata": 64.3,
+ "quando": "2026-12-30T22:39",
+ "movimento": 9.29,
+ "cambi": 56,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.1,
+ "inizio_movimento": 6.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.39,
+ "prima_frase": "Al Torrino, quarantamila persone non hanno la caldaia in casa!",
+ "ultima_frase": "E tu, la caldaia, in casa ce l'hai ancora?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.66,
+ "segui": [
+  17.9,
+  0.28
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  21.9,
+  0.34
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Le caldaie che cadono dal muro dicono tutto senza audio; il viaggio segue davvero il tubo; corretto il numero dei motori (tre, non due)"
+}

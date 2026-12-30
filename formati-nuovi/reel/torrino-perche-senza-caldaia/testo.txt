@@ -1,0 +1,33 @@
+Al Torrino, quarantamila persone non hanno la caldaia in casa!
+Succede a Torrino Sud, a Mostacciano e a Mezzocammino.
+La cerchi in cucina: niente. In cantina: ci sono solo dei tubi, che scendono sotto la strada!
+E i termosifoni? Bollenti!
+Ma allora, chi li accende?
+La risposta arriva: ma prima, segui la nostra pagina!
+Tre motori giganti! Stanno a Tor di Valle, in una centrale dell'Acea.
+Bruciano gas, e fanno la corrente. Ma un motore, quando gira, scotta!
+Di solito, quel calore si butta via. Qui, invece, scalda l'acqua.
+E l'acqua corre nei tubi, sotto le strade, fino ai palazzi!
+Il caldo che avanza lo mettono da parte, in sei serbatoi: sembrano thermos giganti!
+E quando fa freddo sul serio? Aiutano tre caldaie. Ma stanno tutte là!
+E tu, la caldaia, in casa ce l'hai ancora?
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: «quarantamila persone non hanno la caldaia in casa» (la caldaia della cucina trema dal primo fotogramma e a 1 secondo cade dal muro; poi cadono le altre cinque)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Acea, centrale di Tor di Valle https://www.acea.it/en/energy-production/thermoelectric-power-plants/tor-di-valle-plant : Mostacciano, Torrino Sud e Torrino Mezzocammino; 41.385 abitanti al 31/12/2024; tubi sotterranei; calore dato ai palazzi «without needing individual boilers»
+- Jenbacher, scheda web https://www.jenbacher.com/en/case-studies/acea-produzione-spa-tor-di-valla-rom-it/ : tre motori da 9,5 MW, sei serbatoi da 215 metri cubi, piu' di 40.000 clienti, tre caldaie a gas
+- INNIO Jenbacher, caso di studio 2019 (PDF) https://careers.jenbacher.com/images/medias/files/2386/innio_casestudy_acea_2019_a4_it_screen_ijb-419010-it.pdf : allora i motori erano due; sei serbatoi, a che cosa servono; tre caldaie per i picchi; avvio in meno di cinque minuti
+- GE, 28/11/2017 https://www.ge.com/news/press-releases/completato-anticipo-lammodernamento-della-centrale-di-teleriscaldamento-il-quartiere : ammodernamento finito in anticipo, corrente al depuratore, tre caldaie
+- Acea, rapporto 2021 https://reports2021.gruppo.acea.it/en/sustainability/relations-environment/energy-segment/energy-production-fossil-and-renewable-energy-sources : terzo motore da 9,5 MW completato nel 2021; 361 sottostazioni; dal 2017 il depuratore di Roma Sud usa la corrente della centrale
+- Ministero dell'Ambiente, allegato AIA (2008) https://va.mite.gov.it/File/Documento/282979 : come funziona il recupero del calore, le caldaie di riserva, la rete di Mostacciano e Torrino Sud
+- GSE per Acea Produzione (2024): il progetto per Torrino Sud fu approvato dal Comune l'8/8/1980
+CORRETTO RISPETTO ALLA SCHEDA: i motori oggi sono tre (la scheda diceva due: il terzo e' del 2021)
+DETTO CON PRUDENZA: non e' tutto calore recuperato, nei picchi aiutano tre caldaie a gas (lo dice la voce). In cantina, oltre ai tubi, c'e' lo scambiatore del palazzo: a voce «ci sono solo dei tubi» vuol dire che la caldaia non c'e'
+NON DETTO: la lunghezza della rete e la temperatura dell'acqua (dati solo vecchi o in sintesi), il numero dei serbatoi in ampliamento (un documento del 2008 parla di otto), i costi delle bollette (tema discusso)
+SCARTATE OGGI per questa pagina: la statua con i guanti da pugile (opera protetta fino a fine 2028: non si disegna) e le torri dell'Eur «Beirut» (le fonti non sono d'accordo su chi ha fermato la demolizione)
+ZONA: Torrino Sud, Mostacciano, Mezzocammino = pagina Eur Torrino (ricerca.py dove)
+DISEGNO: tutto disegnato da noi; motori, caldaie, serbatoi e centrale sono di fantasia e non a grandezza vera; niente marchi; la neve e' messa in scena
+VOCE: Vindemiatrix (Gemini), una lettura, 1686 token; tolto dopo, senza rileggere, «E non hanno freddo!» (Whisper sentiva «fritto»); cut.py calma
+MONTAGGIO: musica perche-tema-03; crea_viaggio; eventi.mjs con effetti.fx (qui salvato); dal magazzino in kit/sfx: bolle (formati-nuovi-sottacqua-bolle-01), bufera (chi-era-bufera-di-neve-01), ding (vip-ding-01); render con 3 processi
+PEZZI RIUSABILI nella scena: palazzo aperto con sei case (casaAperta, casaGente), caldaia che trema e cade (caldaia, assente), termosifone (termo), gatto che dorme (gatto), cucina con il pensile che si apre (cercaCasa), tubi con l'acqua che corre (tubo, percorso, reteTubi), galleria sotto la strada (galleria), motore con pistoni e volano (motore), centrale con i camini (centrale), vasca con serpentina e termometro (scambio), serbatoi che diventano thermos (serbatoi), caldaie industriali (caldaie), neve dietro le case (neve), passanti con la sciarpa (B.fr)
