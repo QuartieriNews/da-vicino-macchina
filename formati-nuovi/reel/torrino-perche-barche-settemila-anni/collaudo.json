@@ -1,0 +1,40 @@
+{
+ "nome": "et-barca",
+ "rubrica": "perche",
+ "durata": 67.4,
+ "quando": "2026-12-30T04:36",
+ "movimento": 6.52,
+ "cambi": 43,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.8,
+ "picco": -1.8,
+ "inizio_movimento": 8.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.75,
+ "prima_frase": "All'Eur c'è una barca di settemila anni fa!",
+ "ultima_frase": "E tu, ci sei mai stato con la scuola?",
+ "parole_al_minuto": 133,
+ "pausa_media_s": 0.65,
+ "segui": [
+  25.3,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  24.9,
+  0.37
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "la barca della preistoria nel traffico dell'Eur dal primo fotogramma; ogni epoca passa con un'onda; domanda che richiama un ricordo di scuola"
+}

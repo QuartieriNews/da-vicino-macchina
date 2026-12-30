@@ -1,0 +1,31 @@
+All'Eur c'è una barca di settemila anni fa!
+È più vecchia delle piramidi. Ed è fatta con un albero solo!
+Una quercia lunga 10 metri, svuotata con il fuoco e con le asce di pietra.
+Su un fianco ha tre pezzi di legno, con i buchi. Forse era una barca a vela!
+Ma all'Eur non c'è il mare. E allora, da dove arriva?
+Ma prima di scoprirlo, segui la nostra pagina!
+Dal fondo del lago di Bracciano!
+Nel 1989 si lavora a un acquedotto. E sott'acqua spunta un villaggio intero!
+E accanto alle case, cinque barche!
+Nel villaggio c'era anche una pietra nera, l'ossidiana. Veniva dalle isole!
+Quindi, forse, con barche così andavano per mare.
+Nel 1998 ne fanno una copia. E naviga per 800 chilometri!
+L'originale sta all'Eur, al Museo delle Civiltà, in piazza Guglielmo Marconi.
+E tu, ci sei mai stato con la scuola?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Una barca di settemila anni fa, all'Eur?» (la piroga con due rematori della preistoria naviga in mezzo al traffico, sull'asfalto)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- PLoS ONE, Gibaja, Mineo e altri, 20/3/2024 https://pmc.ncbi.nlm.nih.gov/articles/PMC10954169 (sito trovato nel 1989; 300 m dalla riva, 11 m: 8 d'acqua e 3 di sedimento; piroga 1 di quercia, 10,43 m, svuotata col fuoco e rifinita con asce e accette levigate; tre oggetti a T con 2, 3 e 4 fori sul fianco destro, forse per corde legate a una vela o a un'altra barca; cinque piroghe accanto a case diverse; ossidiana da Palmarola e Lipari; «On display in the Museo delle Civiltà in Rome»)
+- Avvenire, aprile 2024 https://www.avvenire.it/agora/cultura/lago-di-bracciano-le-canoe-neolitiche-hanno-piu-di-7mila-anni_75375 (tra 7.000 e 7.500 anni; 300 metri dalla riva, 11 di profondita'; conservate senza ossigeno)
+- Smithsonian Magazine, 22/3/2024 https://www.smithsonianmag.com/smart-news/five-canoes-discovered-northwest-of-rome-are-oldest-boats-ever-found-in-the-mediterranean-180984014 (scoperta nel 1989; copia del 1998, quasi 500 miglia nel Mediterraneo)
+- il Giornale, 7/8/2005 https://www.ilgiornale.it/news/i-resti-citt-sommersa.html (1989, squadra dell'Acea al lavoro per un acquedotto)
+- Turismo Roma, «Nuovi allestimenti al Museo delle Civiltà» https://www.turismoroma.it/it/eventi/nuovi-allestimenti-al-museo-delle-civilt%C3%A0 (le piroghe tra gli oggetti esposti, 2022-23)
+- EurekAlert, comunicato PLOS, 20/3/2024 https://www.eurekalert.org/news-releases/1037843 (barche adatte al mare)
+DETTO CON PRUDENZA: «Forse era una barca a vela», «Quindi, forse, andavano per mare» (ipotesi degli studiosi). 800 chilometri: «quasi 500 miglia» (Smithsonian) e «piu' di 800 km» (PLoS ONE). Piramidi: circa 4.500 anni (Giza, dato comune).
+VERSIONI DIVERSE: il Centro espositivo di Anguillara (Italia.it) dice di avere una piroga di 9,5 metri: a voce si parla solo di quella piu' grande, di quercia, che PLoS ONE mette al Museo delle Civiltà. Il museo sta rifacendo le sale: niente orari a voce, avviso in didascalia.
+ZONA: Eur = pagina Eur Torrino (ricerca.py dove).
+
+VOCE: Umbriel (Gemini), seconda lettura (nella prima «vera» suonava «vira»), cut.py calma. Tolta dalla lettura una riga intera («Case, archi, cesti e cucchiai: il fango li ha salvati.») per stare nei 68 secondi: gli oggetti restano nel disegno.
+MONTAGGIO: CODA=1.3; musica vip-pianoforte-calmo-03; crea_viaggio; eventi.mjs con suoni.fx (qui salvato) piu' spruzzi, bolle e gabbiani del magazzino (in mix.json); render con 4 processi, 6 minuti.
+RIUSO: piroga(x,y,k,{T,corda,vela,c},chi) con i rematori dietro la fiancata (remo); un'onda che sale o scende al cambio d'epoca (velo), una telecamera per epoca (EP); portico generico dell'Eur; piramidi e faraone; quercia che cade e diventa tronco, metro, fuoco; lago in scala (8 metri d'acqua, 3 di fango) con sub, tubi e pali; oggetti di legno (cosa); capanne; ossidiana; isole con cartello; fondo del mare con i pesci (abisso); faro e citta'; museo con la classe.
