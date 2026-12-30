@@ -1,0 +1,40 @@
+{
+ "nome": "cin-casbah",
+ "rubrica": "perche",
+ "durata": 66.6,
+ "quando": "2026-12-30T22:18",
+ "movimento": 7.04,
+ "cambi": 45,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.1,
+ "inizio_movimento": 4.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.07,
+ "prima_frase": "A Cecafumo, dietro un muro, c'è una casbah!",
+ "ultima_frase": "E tu, nella casbah di Cecafumo, ci sei mai entrato?",
+ "parole_al_minuto": 135,
+ "pausa_media_s": 0.66,
+ "segui": [
+  33.6,
+  0.5
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  33.2,
+  0.5
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il muro che scende e scopre il borgo si capisce senza audio; la B che entra in INA-CASA e' la battuta vera della cartolina; tolti i numeri su cui le fonti litigano"
+}

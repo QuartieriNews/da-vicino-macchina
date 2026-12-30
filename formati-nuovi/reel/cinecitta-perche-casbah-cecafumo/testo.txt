@@ -1,0 +1,31 @@
+A Cecafumo, dietro un muro, c'è una casbah!
+È in via Selinunte, vicino a Cinecittà: un muro di tufo, e una sola entrata!
+Dentro ci sono vicoli stretti, e casette basse con il cortile. Sembra il Marocco!
+Siamo nel 1951. Al Tuscolano costruiscono un quartiere intero, e un pezzo lo disegna Adalberto Libera.
+Gli altri alzano palazzi. Lui, il suo, lo vuole steso per terra!
+Ma il Marocco, che c'entra con Cecafumo?
+Te lo diciamo subito. Ma prima, segui la nostra pagina!
+C'entra una cartolina! A settembre Libera è a Casablanca, per un congresso.
+Il piano delle case nuove si chiama Ina-Casa. E lui, la cartolina, la spedisce al capo!
+Dietro ci scrive: ecco la Ina-Casba!
+E la costruisce! Case a gruppi di quattro, incastrate come un puzzle.
+E in mezzo, un giardino di pini, per tutti!
+E tu, nella casbah di Cecafumo, ci sei mai entrato?
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: «a Cecafumo, dietro un muro, c'è una casbah» (tre persone saltano per guardare oltre il muro; il muro trema, scende, e dietro spunta il borgo)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026; Wikipedia letta con l'API ufficiale e la firma del progetto)
+- S. Mornati, F. Cerrini, «Il quartiere Tuscolano a Roma (1950-60)», Tor Vergata https://didattica-2000.archived.uniroma2.it/arctec21/deposito/tuscolanobiblio.pdf (p. 5): viaggio in Marocco, settembre 1951, congresso internazionale; cartolina da Casablanca a Foschini con la Medina dall'alto, sul retro «Ecco la INA-CASBA»; unico accesso con la volta; muraglione di tufo; strade pedonali di circa 2,70 m con aiuole e panchine; gruppi di quattro alloggi; autorimessa prevista «così da escludere il traffico veicolare all'interno»; parco con i pini
+- Eduarda Grego, tesi, Università di Coimbra (2020) https://estudogeral.uc.pt/bitstream/10316/90114/1/Disserta%c3%a7%c3%a3o_Eduarda_Grego.pdf : seconda fonte su viaggio e cartolina (letta solo in sintesi, pp. 133-135); vicoli di 2,70 m, modulo di 4 case, giardino; nel 2018 dentro c'erano macchine parcheggiate
+- Socks Studio (2014) https://socks-studio.com/2014/02/20/learning-from-the-casbah-horizontal-housing-units-in-rome-by-adalberto-libera/ : viaggio del 1951, casbah, gruppi di quattro, 2,70 m, un solo accesso
+- Ministero della Cultura, Atlante architettura contemporanea https://atlantearchitetturacontemporanea.cultura.gov.it/unita-di-abitazione-orizzontale-tuscolano-iii/ : muro di tufo, unico accesso sull'asse di via Selinunte, volta, pini marittimi
+- G. A. Cantaro, Vedi Roma in bici (2011), scheda sull'Ina-Casa Tuscolano: Libera colpito dalle case della casbah «incastrate e integrate tra loro»
+- Renzi (a cura di), «Adalberto Libera», DIDA 2025: conferma del viaggio del 1951 e dell'ingresso unico
+- Wikipedia, «Arnaldo Foschini» (presidente dell'Ina-Casa dal 1948) e «Quadraro» (Cecafumo)
+CORRETTO RISPETTO ALLA SCHEDA: tolto «il 49» (soprannome solo su Wikipedia); tolto il numero delle case (143 o 200) e i piani del palazzo a ballatoio (tre o quattro), perche' le fonti non sono d'accordo
+DETTO CON PRUDENZA: le case a L con il cortile erano gia' nei fascicoli Ina-Casa del 1950: il viaggio da' forma all'idea, non la inventa; per questo «che c'entra il Marocco?» e non «da dove nasce». Le macchine fuori «nel progetto»: solo in didascalia
+ZONA: Cecafumo = pagina Cinecittà (ricerca.py dove)
+DISEGNO: tutto disegnato da noi; la botola «MAROCCO», la cartolina, il cartello CONGRESSO, l'ufficio del capo, FORNO e BAR sono messe in scena; le case sono semplificate (nella realta' sono tutte a un piano)
+VOCE: Umbriel (Gemini), una lettura, 2249 token; il testo registrato era troppo lungo (90 s): tolte dopo, senza rileggere, la riga «Guarda la città vecchia…», «e vicoli per chi va a piedi» e «Le macchine, nel progetto, restano fuori»; cut.py calma. Whisper scrive «ciecafumo» e «Inacasba»: sono parole che non conosce
+MONTAGGIO: musica perche-tema-04; crea_viaggio; eventi.mjs con effetti.fx (qui salvato); dal magazzino in kit/sfx: sassi (esperimento-sassi-01), gabbiano (pietralata-gabbiano-01), mare (chi-era-mare-e-gabbiani-01), penna (esperimento-penna-carta-01), timbro (quiz-timbro-01), ragazzi (chi-era-ragazzi-in-cortile-01), ding (vip-ding-01), pallone (esperimento-pallonata-01); render con 3 processi
+PEZZI RIUSABILI nella scena: muro di tufo a poligoni (tufo, B.tufo), borgo di case incastrate che spunta (borgo, casaC, casaM), volta d'entrata (volta), vicolo in prospettiva e casa tagliata a meta' con il cortile (dentro), palma, limone, gru, palazzi che crescono, palazzo che si rovescia (cantiere), botola con la luce (cantina), Casablanca (casablanca), cartolina davanti e dietro con la scritta che cambia (cartolina), cornice di francobollo (cornice), case a L viste di sbieco che si incastrano (pezzo, gruppo, puzzle), giardino con pini e panca (giardino)
