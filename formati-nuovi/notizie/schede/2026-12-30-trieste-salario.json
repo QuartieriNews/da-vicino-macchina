@@ -1,0 +1,137 @@
+{
+ "id": "notizie-trieste-salario-2026-12-30",
+ "quartiere": "trieste-salario",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-06",
+ "stato": "testo pronto",
+ "gancio": "Quasi sessanta alberi nuovi, tutti in una strada del quartiere Trieste.",
+ "gancio_schermo": [
+  "QUASI 60 ALBERI",
+  "IN UNA STRADA DEL",
+  "QUARTIERE TRIESTE."
+ ],
+ "notizie": [
+  {
+   "titolo": "In corso Trieste ci sono quasi sessanta pini nuovi, piantati a dicembre",
+   "fatto": "In corso Trieste, nel quartiere Trieste, tra il 9 e il 10 dicembre 2026 è cominciata la messa a dimora di quasi sessanta pini domestici. Il 15 dicembre il lavoro era praticamente finito. I pini nuovi hanno sette o otto anni. Prendono il posto di quelli caduti o tagliati negli ultimi anni, e completano la fila storica che dalla Nomentana scende verso piazza Istria. Comitati e associazioni del quartiere chiedevano da anni di riempire quei vuoti.",
+   "quartiere": "Trieste",
+   "luogo": "corso Trieste, aiuola in mezzo alla strada",
+   "lat": 41.9216194,
+   "lon": 12.5107822,
+   "quando": "dal 9-10 dicembre 2026, quasi finito il 15 dicembre",
+   "numeri": [
+    {
+     "grande": "QUASI 60",
+     "piccolo": "pini nuovi in corso Trieste"
+    },
+    {
+     "grande": "7-8 ANNI",
+     "piccolo": "l'età dei pini appena piantati"
+    },
+    {
+     "grande": "DICEMBRE",
+     "piccolo": "il mese in cui sono arrivati"
+    }
+   ],
+   "che_cambia": "Chi passa in corso Trieste trova pini nuovi nei posti rimasti vuoti, della stessa specie di quelli storici.",
+   "fonti": [
+    {
+     "nome": "Zona Roma Nord",
+     "url": "https://zonaromanord.it/morto-un-pino-se-ne-pianta-un-altro-lesempio-di-corso-trieste-fa-scuola",
+     "data": "2026-12-15",
+     "tipo": "giornale di zona",
+     "conferma": "sessanta pini di 7-8 anni, piantumazione partita pochi giorni prima e praticamente conclusa, filare storico, dalla Nomentana a piazza Istria"
+    },
+    {
+     "nome": "RomaToday, 14/12 (ripreso da rodolfobosi.it)",
+     "url": "https://www.rodolfobosi.it/approfondimenti/corso-trieste-perche-il-ritorno-dei-pini-e-un-evento-quasi-straordinario/",
+     "data": "2026-12-15",
+     "tipo": "rassegna",
+     "conferma": "almeno 57 pini domestici, lavori cominciati tra il 9 e il 10 dicembre, aiuola spartitraffico, anni di attesa"
+    },
+    {
+     "nome": "Dailybest",
+     "url": "https://www.dailybest.it/ambiente/pini-corso-trieste-roma-2026/",
+     "data": "2026-12-26",
+     "tipo": "giornale",
+     "conferma": "57 pini (circa 60 per il Comune), 7-8 anni"
+    },
+    {
+     "nome": "OpenStreetMap (Nominatim)",
+     "url": "https://nominatim.openstreetmap.org/",
+     "data": "2026-12-30",
+     "tipo": "posizione",
+     "conferma": "un punto di corso Trieste"
+    }
+   ],
+   "dubbi": "57 o 60: si dice «quasi sessanta». L'età della fila storica non si dice: anni Trenta per Zona Roma Nord, 50-70 anni nel pezzo di RomaToday, 90 anni per Radio Colonna nel 2021. Quanti pini siano caduti o stati tagliati non c'è. Non si dice che a Roma è raro piantare pini al posto dei pini: lo scrive RomaToday, ma ai Fori Imperiali il Comune ha annunciato la stessa scelta. I cinque pini con l'ancora sono già nel reel perche-trieste-salario-pini-ancorati: qui non si ripetono."
+  },
+  {
+   "titolo": "Terzo Paradiso Coppedè in piazza Mincio, fino al 7 gennaio",
+   "fatto": "Piazza Mincio, la piazza della Fontana delle Rane nel Coppedè, a giugno 2026 è diventata in gran parte pedonale: le macchine non girano più intorno alla fontana. Dall'11 dicembre 2026 ospita la prima installazione della nuova area pedonale, il Terzo Paradiso Coppedè: due opere di Michelangelo Pistoletto e venti lavori degli studenti dei licei Avogadro e Giulio Cesare. Il simbolo del Terzo Paradiso è fatto di tre cerchi uno accanto all'altro, con quello in mezzo più grande. Si vede gratis fino al 7 gennaio 2027.",
+   "quartiere": "Trieste (Coppedè)",
+   "luogo": "piazza Mincio",
+   "lat": 41.9186934,
+   "lon": 12.5023843,
+   "quando": "dall'11 dicembre 2026 al 7 gennaio 2027",
+   "numeri": [
+    {
+     "grande": "3 CERCHI",
+     "piccolo": "il simbolo del Terzo Paradiso"
+    },
+    {
+     "grande": "20",
+     "piccolo": "lavori degli studenti di due licei"
+    },
+    {
+     "grande": "7 GENNAIO",
+     "piccolo": "l'ultimo giorno per vederla"
+    }
+   ],
+   "che_cambia": "Fino al 7 gennaio chi passa al Coppedè può vedere gratis l'installazione, in una piazza dove le macchine non girano più intorno alla fontana.",
+   "fonti": [
+    {
+     "nome": "7 Colli",
+     "url": "https://www.7colli.it/roma-cosa-ci-fa-un-terzo-paradiso-a-coppede-in-piazza-mincio-due-opere-di-pistoletto-e-venti-lavori-degli-studenti-232826/",
+     "data": "2026-12-11",
+     "tipo": "giornale",
+     "conferma": "installazione dall'11 dicembre al 7 gennaio, due opere di Pistoletto, venti lavori degli studenti, nuova area pedonale"
+    },
+    {
+     "nome": "Arte.it",
+     "url": "https://www.arte.it/calendario-arte/roma/mostra-terzo-paradiso-copped%C3%A8-104965",
+     "data": "2026-12-11",
+     "tipo": "calendario di mostre",
+     "conferma": "tre cerchi, dall'11 dicembre 2026 al 7 gennaio 2027, visita libera"
+    },
+    {
+     "nome": "Salotto Roma",
+     "url": "https://www.salottoroma.it/inaugurata-piazza-mincio-con-larte-del-pistoletto-e-terzo-paradiso-coppede/",
+     "data": "2026-12-18",
+     "tipo": "giornale",
+     "conferma": "inaugurata venerdì 11 dicembre, licei Avogadro e Giulio Cesare, fino al 7 gennaio"
+    },
+    {
+     "nome": "Funweek",
+     "url": "https://www.funweek.it/roma-news-curiosita-eventi/nuova-area-pedonale-a-piazza-mincio-cosa-vedere-e-i-segreti-della-piazza-piu-fiabesca-di-roma",
+     "data": "2026-06-23",
+     "tipo": "giornale",
+     "conferma": "piazza inaugurata a giugno, le auto non girano più intorno alla fontana, restano due passaggi laterali"
+    },
+    {
+     "nome": "Dailybest",
+     "url": "https://www.dailybest.it/mobilita/piazza-mincio-pedonale-finiti-i-lavori-il-coppede-ritrova-il-suo-salotto-monumentale",
+     "data": "2026-06-23",
+     "tipo": "giornale",
+     "conferma": "lavori finiti, auto fuori dal centro della piazza"
+    }
+   ],
+   "dubbi": "La piazza non è tutta pedonale: restano due passaggi laterali per le auto. Nessuna fonte dice quanto è grande l'opera, di che materiale è e dove sta rispetto alla fontana. Dopo il 7 gennaio questa notizia va tolta. Per il disegno: i tre cerchi non sono staccati, è il segno dell'infinito con un anello in più al centro, più grande."
+  }
+ ],
+ "testo": "Quasi sessanta alberi nuovi, tutti in una strada del quartiere Trieste. È corso Trieste. Negli ultimi anni alcuni dei suoi grandi pini sono caduti, altri sono stati tagliati. E i comitati chiedevano da anni di riempire quei vuoti. Con quali alberi? Ve lo diciamo, ma prima segui la nostra pagina. Con altri pini! Hanno già sette o otto anni, e si mettono in fila con quelli storici. Poco lontano, al Coppedè, da giugno le macchine non girano più intorno alla fontana di piazza Mincio. E adesso lì c'è il Terzo Paradiso: due opere dell'artista Michelangelo Pistoletto e venti lavori degli studenti di due licei. Si vede gratis, ma solo fino al sette gennaio. E nella vostra via, nei quartieri Trieste e Salario, che cosa è cambiato a dicembre?",
+ "domanda": "E nella vostra via, nei quartieri Trieste e Salario, che cosa è cambiato a dicembre?",
+ "didascalia": "Quasi sessanta alberi nuovi, tutti in una strada del quartiere Trieste.\n\nIn corso Trieste ci sono pini nuovi: hanno sette o otto anni e prendono il posto di quelli caduti o tagliati.\nIn piazza Mincio, al Coppedè, fino al 7 gennaio c'è il Terzo Paradiso: due opere di Michelangelo Pistoletto e venti lavori degli studenti di due licei.\n\nE nella vostra via, nei quartieri Trieste e Salario, che cosa è cambiato a dicembre?\nScrivilo nei commenti.\n\nFonti: Zona Roma Nord, RomaToday (via rodolfobosi.it), Dailybest, 7 Colli, Arte.it, Salotto Roma, Funweek, OpenStreetMap.\nDisegni: Quartieri News.\n\n#QuartiereTrieste #CorsoTrieste #Coppedè #Roma #TriesteSalarioDaVicino",
+ "verifica": "confermato dopo la correzione: i pini nuovi «si mettono in fila con quelli storici» (la fila non era sparita) e la sua età non si dice più; lo chiedevano i comitati, non tutto il quartiere; al Coppedè le auto sono fuori da giugno, non da dicembre; le opere di Pistoletto sono due. Dailybest e Salotto Roma aperti nella ricerca, non riaperti nella verifica",
+ "cercato": "Lasciate da parte: le notti al Museo di Scienze Naturali dei Bambini e la biblioteca di via della Lega Lombarda (piazza Bologna, altra pagina); il volley gratis di Natale nelle palestre dei licei (vacanze quasi finite); la rete e le potature di via Frosinone (5 dicembre, finite); Villa Paganini (fuori tempo); viale Eritrea e viale Libia (niente di dicembre)."
+}
