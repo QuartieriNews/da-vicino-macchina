@@ -4,46 +4,48 @@
  "quartiere": "prati",
  "esce": "2027-01-08",
  "apertura": "buco",
- "voce": "cm-prati-01-08",
- "data": "venerdì 8 e sabato 9 gennaio",
- "categoria": "di calcio a 5",
+ "voce": "cm-prati-01-08-b",
+ "data": "sabato 9 e domenica 10 gennaio",
+ "categoria": "vicino a Prati",
  "partite": [
-  {
-   "giorno": "venerdì 8",
-   "ore": "21:00",
-   "casa": "Roma Uno",
-   "ospite": "Polisportiva V",
-   "via": "largo Ascianghi 4",
-   "via_detta": "Largo Ascianghi",
-   "ospite_detto": "Polisportiva Vu",
-   "_": {
-    "categoria": "Calcio a 5, Serie D",
-    "campo": "Centro sportivo Roma Uno",
-    "zona": "Trastevere",
-    "stato": "ufficiale",
-    "fonte": "2026-12-21_Roma-Calcio_a_5-61",
-    "data": "2027-01-08"
-   }
-  },
   {
    "giorno": "sabato 9",
    "ore": "15:00",
-   "casa": "Virtus Santa Maria",
-   "ospite": "Lazio Calcio a 5",
-   "via": "via Matteo Boiardo 28",
-   "via_detta": "Via Matteo Boiardo",
-   "ospite_detto": "Lazio Calcio a cinque",
+   "casa": "Lazio C5 Nord Academy",
+   "ospite": "Evergreen Civitavecchia",
+   "via": "via Nicola Campanile 21, Balduina",
+   "via_detta": "Via Nicola Campanile, alla Balduina",
+   "casa_detta": "Lazio Nord Àcademi",
+   "ospite_detto": "Evergrin Civitavecchia",
    "_": {
-    "categoria": "Calcio a 5, Under 17",
-    "campo": "Campo Virtus Santa Maria",
-    "zona": "Esquilino",
+    "categoria": "Calcio a 5, Under 21",
+    "campo": "Balduina Sporting Club",
+    "zona": "Balduina",
     "stato": "ufficiale",
     "fonte": "2026-12-21_Regionali-Calcio_a_5-120",
     "data": "2027-01-09"
    }
+  },
+  {
+   "giorno": "domenica 10",
+   "ore": "15:00",
+   "casa": "SVS Roma",
+   "ospite": "Tor Tre Teste",
+   "via": "via S. Maria Mediatrice 24, Aurelio",
+   "via_detta": "Via Santa Maria Mediatrice, all'Aurelio",
+   "casa_detta": "Esse vu esse Roma",
+   "_": {
+    "categoria": "Under 17 regionale",
+    "campo": "Campo Gelsomino",
+    "zona": "Aurelio",
+    "stato": "ufficiale",
+    "fonte": "2026-12-22_Regionali-SGS-108",
+    "data": "2027-01-10"
+   }
   }
  ],
  "tag": [],
- "didascalia": "Dove si gioca questo fine settimana nel quartiere Prati? Due partite in casa, sotto casa tua.\n\n⚽ venerdì 8 gennaio, ore 21 · Calcio a 5, Serie D\nRoma Uno - Polisportiva V\nCentro sportivo Roma Uno, largo Ascianghi 4 (Trastevere)\n\n⚽ sabato 9 gennaio, ore 15 · Calcio a 5, Under 17\nVirtus Santa Maria - Lazio Calcio a 5\nCampo Virtus Santa Maria, via Matteo Boiardo 28 (Esquilino)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #pratidavicino",
- "pronta": "2026-12-24 08:03"
+ "didascalia": "Dove si gioca questo fine settimana vicino al rione Prati? Due partite nei quartieri accanto: una alla Balduina, una all'Aurelio.\n\n⚽ sabato 9 gennaio, ore 15 · Calcio a 5, Under 21\nLazio C5 Nord Academy - Evergreen Civitavecchia\nBalduina Sporting Club, via Nicola Campanile 21 (quartiere Balduina)\n\n⚽ domenica 10 gennaio, ore 15 · Under 17 regionale\nSVS Roma - Tor Tre Teste\nCampo Gelsomino, via Santa Maria Mediatrice 24 (quartiere Aurelio)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #pratidavicino",
+ "pronta": "2026-12-24 08:03",
+ "_nota": "30/12: prima le partite erano a Trastevere e all'Esquilino. Riccardo (30/12, 21:49): se si parla di quartieri vicini si dice, o si chiama il quartiere. Campi scelti: Gelsomino (dietro San Pietro) e Balduina."
 }

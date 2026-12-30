@@ -4,30 +4,49 @@
  "quartiere": "prati",
  "esce": "2027-01-22",
  "apertura": "buco",
- "voce": "cm-prati-01-22",
- "data": "sabato 23 gennaio",
- "categoria": "di calcio a 5",
+ "voce": "cm-prati-01-22-b",
+ "data": "venerdì 22 e sabato 23 gennaio",
+ "categoria": "vicino a Prati",
  "partite": [
   {
-   "giorno": "sabato 23",
-   "ore": "15:00",
-   "casa": "Virtus Santa Maria",
-   "ospite": "Futsal Academy",
-   "via": "via Matteo Boiardo 28",
-   "via_detta": "Via Matteo Boiardo",
-   "ospite_detto": "Futsal Àcademi",
+   "giorno": "venerdì 22",
+   "ore": "21:00",
+   "casa": "Lazio C5 Nord Academy",
+   "ospite": "Atletico Ostia Futsal",
+   "via": "via Nicola Campanile 21, Balduina",
+   "via_detta": "Via Nicola Campanile, alla Balduina",
+   "casa_detta": "Lazio Nord Àcademi",
+   "ospite_detto": "Atletico Ostia Fùtsal",
    "_": {
-    "categoria": "Calcio a 5, Under 17",
-    "campo": "Campo Virtus Santa Maria",
-    "zona": "Esquilino",
+    "categoria": "Calcio a 5, Serie D",
+    "campo": "Balduina Sporting Club",
+    "zona": "Balduina",
     "stato": "calendario",
-    "fonte": "Regionali-Calcio_a_5-39",
+    "fonte": "Roma-Calcio_a_5-5",
+    "data": "2027-01-22"
+   }
+  },
+  {
+   "giorno": "sabato 23",
+   "ore": "16:30",
+   "casa": "SVS Roma",
+   "ospite": "Indomita Pomezia",
+   "via": "via S. Maria Mediatrice 24, Aurelio",
+   "via_detta": "Via Santa Maria Mediatrice, all'Aurelio",
+   "casa_detta": "Esse vu esse Roma",
+   "_": {
+    "categoria": "Under 14 regionale",
+    "campo": "Campo Gelsomino",
+    "zona": "Aurelio",
+    "stato": "calendario",
+    "fonte": "Regionali-SGS-17",
     "data": "2027-01-23"
    }
   }
  ],
  "tag": [],
- "didascalia": "Dove si gioca questo fine settimana nel quartiere Prati? Una partita in casa, sotto casa tua.\n\n⚽ sabato 23 gennaio, ore 15 · Calcio a 5, Under 17\nVirtus Santa Maria - Futsal Academy\nCampo Virtus Santa Maria, via Matteo Boiardo 28 (Esquilino)\n\nCi vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #pratidavicino",
+ "didascalia": "Dove si gioca questo fine settimana vicino al rione Prati? Due partite nei quartieri accanto: una alla Balduina, una all'Aurelio.\n\n⚽ venerdì 22 gennaio, ore 21 · Calcio a 5, Serie D\nLazio C5 Nord Academy - Atletico Ostia Futsal\nBalduina Sporting Club, via Nicola Campanile 21 (quartiere Balduina)\n\n⚽ sabato 23 gennaio, ore 16:30 · Under 14 regionale\nSVS Roma - Indomita Pomezia\nCampo Gelsomino, via Santa Maria Mediatrice 24 (quartiere Aurelio)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #pratidavicino",
  "pronta": "2026-12-27 10:10",
- "_calendario": "fatta sul calendario di stagione (Riccardo, 27/12): si ricontrolla con il programma ufficiale prima di uscire"
+ "_calendario": "fatta sul calendario di stagione (Riccardo, 27/12): si ricontrolla con il programma ufficiale prima di uscire",
+ "_nota": "30/12: prima le partite erano a Trastevere e all'Esquilino. Riccardo (30/12, 21:49): se si parla di quartieri vicini si dice, o si chiama il quartiere. Campi scelti: Gelsomino (dietro San Pietro) e Balduina."
 }

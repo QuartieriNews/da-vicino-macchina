@@ -4,47 +4,48 @@
  "quartiere": "prati",
  "esce": "2027-01-15",
  "apertura": "stadio",
- "voce": "cm-prati-01-15",
- "data": "venerdì 15 e sabato 16 gennaio",
- "categoria": "di calcio a 5",
+ "voce": "cm-prati-01-15-b",
+ "data": "sabato 16 e domenica 17 gennaio",
+ "categoria": "vicino a Prati",
  "partite": [
   {
-   "giorno": "venerdì 15",
-   "ore": "21:00",
-   "casa": "Roma Uno",
-   "ospite": "Academy Giovanni Castello",
-   "via": "largo Ascianghi 4",
-   "via_detta": "Largo Ascianghi",
-   "ospite_detto": "Àcademi Giovanni Castello",
+   "giorno": "sabato 16",
+   "ore": "15:00",
+   "casa": "Lazio C5 Nord Academy",
+   "ospite": "Città di Zagarolo",
+   "via": "via Nicola Campanile 21, Balduina",
+   "via_detta": "Via Nicola Campanile, alla Balduina",
+   "casa_detta": "Lazio Nord Àcademi",
    "_": {
-    "categoria": "Calcio a 5, Serie D",
-    "campo": "Centro sportivo Roma Uno",
-    "zona": "Trastevere",
+    "categoria": "Calcio a 5, Under 19",
+    "campo": "Balduina Sporting Club",
+    "zona": "Balduina",
     "stato": "calendario",
-    "fonte": "Roma-Calcio_a_5-5",
-    "data": "2027-01-15"
+    "fonte": "Regionali-Calcio_a_5-6",
+    "data": "2027-01-16"
    }
   },
   {
-   "giorno": "sabato 16",
-   "ore": "18:00",
-   "casa": "Virtus Santa Maria",
-   "ospite": "FF10",
-   "via": "via Matteo Boiardo 28",
-   "via_detta": "Via Matteo Boiardo",
-   "ospite_detto": "Effe effe dieci",
+   "giorno": "domenica 17",
+   "ore": "09:00",
+   "casa": "SVS Roma",
+   "ospite": "Fonte Meravigliosa",
+   "via": "via S. Maria Mediatrice 24, Aurelio",
+   "via_detta": "Via Santa Maria Mediatrice, all'Aurelio",
+   "casa_detta": "Esse vu esse Roma",
    "_": {
-    "categoria": "Calcio a 5, Under 15",
-    "campo": "Campo Virtus Santa Maria",
-    "zona": "Esquilino",
+    "categoria": "Under 15 regionale",
+    "campo": "Campo Gelsomino",
+    "zona": "Aurelio",
     "stato": "calendario",
-    "fonte": "Regionali-Calcio_a_5-36",
-    "data": "2027-01-16"
+    "fonte": "Regionali-SGS-31",
+    "data": "2027-01-17"
    }
   }
  ],
  "tag": [],
- "didascalia": "Dove si gioca questo fine settimana nel quartiere Prati? Due partite in casa, sotto casa tua.\n\n⚽ venerdì 15 gennaio, ore 21 · Calcio a 5, Serie D\nRoma Uno - Academy Giovanni Castello\nCentro sportivo Roma Uno, largo Ascianghi 4 (Trastevere)\n\n⚽ sabato 16 gennaio, ore 18 · Calcio a 5, Under 15\nVirtus Santa Maria - FF10\nCampo Virtus Santa Maria, via Matteo Boiardo 28 (Esquilino)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #pratidavicino",
+ "didascalia": "Dove si gioca questo fine settimana vicino al rione Prati? Due partite nei quartieri accanto: una alla Balduina, una all'Aurelio.\n\n⚽ sabato 16 gennaio, ore 15 · Calcio a 5, Under 19\nLazio C5 Nord Academy - Città di Zagarolo\nBalduina Sporting Club, via Nicola Campanile 21 (quartiere Balduina)\n\n⚽ domenica 17 gennaio, ore 9 · Under 15 regionale\nSVS Roma - Fonte Meravigliosa\nCampo Gelsomino, via Santa Maria Mediatrice 24 (quartiere Aurelio)\n\nA quale vai? Scrivilo nei commenti.\n\nFonte: comunicati ufficiali del Comitato Regionale Lazio (LND). Orari e campi possono cambiare: controlla prima di andare.\nDisegni: Quartieri News.\n\n#TuttiAlCampo #CalcioDilettanti #Roma #pratidavicino",
  "pronta": "2026-12-27 10:10",
- "_calendario": "fatta sul calendario di stagione (Riccardo, 27/12): si ricontrolla con il programma ufficiale prima di uscire"
+ "_calendario": "fatta sul calendario di stagione (Riccardo, 27/12): si ricontrolla con il programma ufficiale prima di uscire",
+ "_nota": "30/12: prima le partite erano a Trastevere e all'Esquilino. Riccardo (30/12, 21:49): se si parla di quartieri vicini si dice, o si chiama il quartiere. Campi scelti: Gelsomino (dietro San Pietro) e Balduina."
 }

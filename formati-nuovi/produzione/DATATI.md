@@ -36,5 +36,9 @@ In un turno se ne possono fare fino a 4, prima degli altri reel. La grafica non 
 - **I risultati**: attività «Calcio di quartiere · risultati», giovedì sera, `risultati/LEGGIMI.md`. Per ora solo testi.
 - **Le notizie**: attività «Notizie di quartiere · testi», `notizie/LEGGIMI.md`. Per ora solo testi.
 
+## Prati (30/12, Riccardo: «Prati è un rione e non un quartiere»; se si parla di quartieri vicini, si dice)
+- **Weekend:** la voce dice «a Prati e dintorni», la didascalia «nel rione Prati e nei quartieri vicini»; ogni evento fuori dal rione ha il campo `zona` («quartiere Della Vittoria», «rione Borgo»), che esce tra parentesi. Il campo `zona` si può usare per tutte le pagine.
+- **Partite:** nel rione non si gioca. Si prendono i campi dei quartieri accanto: Gelsomino (via Santa Maria Mediatrice 24, Aurelio: SVS Roma, Football Jus, Academy SVS Roma; la Petriana la usa già la pagina Aurelio) e Balduina Sporting Club (via Nicola Campanile 21: Lazio C5 Nord Academy). Mai Trastevere o Esquilino. La voce dice anche il quartiere («Via Nicola Campanile, alla Balduina»), `categoria` è «vicino a Prati». Modello: `calcio-campo/schede/2027-01-08-prati.json`. **Le quattro schede di febbraio sono da rifare così** (tolto `pronta`).
+
 ## Spese
 Ogni richiesta di voce si conta con `turno.py voce <id> <token>` (l'id prenotato). **Non aprire `claude/spese-strumenti.md`: è lunghissimo**; il totale del giorno va in `claude/spese-turni.md`, lo scrive il turno delle 20. Vale anche se il messaggio dell'attività nomina ancora l'altro documento.
