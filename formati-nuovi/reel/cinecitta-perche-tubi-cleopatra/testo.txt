@@ -1,0 +1,31 @@
+Nel quartiere Cinecittà, Cleopatra fa sparire i tubi d'acciaio!
+In Italia ce ne sono già pochi. Per colpa sua, ne mancano ancora di più!
+È il 1961. Negli studi arriva il film, con Elizabeth Taylor.
+In Inghilterra avevano già costruito le scene. Abbandonate! A Roma si ricomincia da capo.
+Ma che ci fa, una regina, con tutti quei tubi?
+Te lo diciamo subito. Ma prima, segui la nostra pagina!
+Ci tirano su un Foro Romano finto, più grande di quello vero!
+E quello vero sta a pochi chilometri da lì!
+Per il corteo arrivano gli elefanti. Uno si scatena, in giro per i teatri di posa!
+Un'altra scena va rifatta da capo: tra gli antichi Romani, c'è uno che vende il gelato!
+Alla fine, è il film più caro mai fatto fino ad allora.
+E lo studio americano, per poco, non fallisce!
+E tu, a Cinecittà, hai mai fatto la comparsa?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Cleopatra fa sparire i tubi d'acciaio» (i tubi volano via dal ponteggio dal primo fotogramma; a 4,9 s il muratore resta nel vuoto)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026; Wikipedia letta con l'API ufficiale e la firma del progetto)
+- Apollo Magazine, 2025 https://apollo-magazine.com/cinecitta-film-studio-rome-fellini-mussolini/ : il Foro Romano di «Cleopatra» piu' grande dell'originale, che sta a poche miglia, «exacerbated a country-wide shortage of steel tubing»; uno degli elefanti del corteo «rampaged through the studios' soundstages»; produzione a Roma dal 1961
+- Italy Magazine https://italymagazine.com/featured-story/cleopatra-cinecitta-legend-continues : grave carenza di materiali da costruzione nel resto d'Italia; scene inglesi abbandonate; la comparsa che vende il gelato
+- Foote & Friends on Film, 24/9/2018 https://footeandfriendsonfilm.com/2018/09/24/cleopatra-1963-the-sets-behind-the-epic : Foro grande il doppio del vero; materiali scarsi in tutto il paese; a Roma si ricomincia da capo; scena da rigirare per il gelato
+- The Phantom of the Backlots, 8/5/2023 https://phantomofthebacklots.com/2023/05/08/cleopatra-60-years-later-the-epic-that-nearly-bankrupted-20th-century-fox : Foro tre volte il vero; materiali scarsi in tutta Italia; il gelato
+- The Lady https://lady.co.uk/node/2752 : carenza di materiali in tutta Italia; riprese inglesi interrotte
+- Wikipedia (inglese), «Cleopatra (1963 film)»: riprese a Cinecitta' dal 25/9/1961 al 28/7/1962; il piu' caro fino ad allora; quasi in rovina lo studio
+DETTO CON PRUDENZA: «ce ne sono gia' pochi… ne mancano ancora di piu'»: la carenza c'era, il set la peggioro' (Apollo)
+MISURE DISCORDI, NON DETTE: il Foro finto e' 12 acri per Wikipedia, 1115x1640 piedi (circa 42 acri) per Foote; il doppio o il triplo del vero. La riga registrata sui sette campi da calcio e' stata tolta
+NON DETTO: la malattia di Elizabeth Taylor, la storia con Richard Burton, le mine di Anzio, il circo e gli elefanti (senza fonte aperta)
+ZONA: studi di Cinecitta' = pagina Cinecittà (ricerca.py dove)
+DISEGNO: tutto disegnato da noi; Cleopatra e' un burattino, non il ritratto dell'attrice; i cartelli TEATRO DI POSA, STUDIO, GELATI e le mazzette «altri film» sono messe in scena; non si sa che cosa abbia rotto l'elefante, il buco nel muro e' una gag
+VOCE: Vindemiatrix (Gemini), una lettura, 2157 token; cut.py calma; tolta la riga 8 di 14 (misure discordi)
+MONTAGGIO: musica vip-mandolino-giocoso-01; crea_viaggio; eventi.mjs con effetti.fx (qui salvato); dal magazzino in kit/sfx: ciak (esperimento-ciak-01), pioggia (formati-nuovi-pioggia-01), barrito (formati-nuovi-barrito-elefante-01), moneta (chi-era-moneta-nel-sacco-01), folla (chi-era-folla-che-mormora-01), scatto (vip-shutter-01), timbro (quiz-timbro-01)
+PEZZI RIUSABILI nella scena: tubi e ponteggi (tubo, tuboV, ponteggio, catasta), regina con caschetto e scettro (regina, scettro), lo stivale dalle coordinate vere (STI, SIC, SAR, geo), elefante da corteo (elefante, SAG = sagoma del buco), Foro finto e retro che si gira (B.foro, B.retro), Foro vero (B.vero), hangar, carretto dei gelati e coni (cono), mazzette (mazzetta), studio sulla torre (torre), comparse con occhiali da sole ed elmo

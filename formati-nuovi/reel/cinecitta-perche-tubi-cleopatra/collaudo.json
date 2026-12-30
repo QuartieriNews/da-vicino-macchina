@@ -1,0 +1,40 @@
+{
+ "nome": "cin-cleo",
+ "rubrica": "perche",
+ "durata": 66.0,
+ "quando": "2026-12-30T19:27",
+ "movimento": 9.36,
+ "cambi": 58,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.6,
+ "inizio_movimento": 3.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.23,
+ "prima_frase": "Nel quartiere Cinecittà, Cleopatra fa sparire i tubi d'acciaio!",
+ "ultima_frase": "E tu, a Cinecittà, hai mai fatto la comparsa?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.66,
+ "segui": [
+  29.1,
+  0.44
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  28.7,
+  0.43
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "I tubi volano dal primo fotogramma e il muratore resta nel vuoto; le misure discordi del set (12 o 42 acri) non sono dette; molte scene in 66 secondi, ma ogni scritta sta ferma il tempo di leggerla"
+}
