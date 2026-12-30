@@ -1,0 +1,144 @@
+{
+ "id": "notizie-centocelle-2026-12-30",
+ "quartiere": "centocelle",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-12",
+ "stato": "testo pronto",
+ "gancio": "A Centocelle ha riaperto un benzinaio abbandonato da anni. Ma la benzina non c'è.",
+ "gancio_schermo": [
+  "A CENTOCELLE",
+  "RIAPRE UN BENZINAIO",
+  "SENZA BENZINA."
+ ],
+ "notizie": [
+  {
+   "titolo": "La Bacciocchina: il vecchio benzinaio della Casilina è la Casa del Parco",
+   "fatto": "Sulla Casilina, all'ingresso del parco di Centocelle, quasi all'angolo con viale Palmiro Togliatti, c'è una vecchia stazione di servizio Agip abbandonata da anni. Nel quartiere la chiamano la Bacciocchina, dal nome dell'architetto che la progettò, Mario Bacciocchi. Il 6 dicembre 2026 è stata inaugurata come Casa del Parco: un punto dove mangiare, una sala multimediale, una parte museale digitale e spazi per le associazioni. Dopo l'inaugurazione i cancelli sono stati aperti al pubblico; nella sala si proiettano immagini storiche del posto. Nel 1909 su quei prati volò Wilbur Wright. Intorno sono stati piantati 36 alberi e 190 arbusti.",
+   "quartiere": "Centocelle",
+   "luogo": "via Casilina, quasi all'angolo con viale Palmiro Togliatti (ingresso del parco di Centocelle)",
+   "lat": null,
+   "lon": null,
+   "quando": "inaugurata il 6 dicembre 2026",
+   "numeri": [
+    {
+     "grande": "6 DICEMBRE",
+     "piccolo": "si inaugura la Casa del Parco"
+    },
+    {
+     "grande": "1909",
+     "piccolo": "Wilbur Wright vola su questi prati"
+    },
+    {
+     "grande": "190 ARBUSTI",
+     "piccolo": "e 36 alberi nuovi, tutto intorno"
+    }
+   ],
+   "che_cambia": "Chi va al parco di Centocelle ha un ingresso nuovo sulla Casilina, un posto dove mangiare e una sala che racconta la storia del parco.",
+   "fonti": [
+    {
+     "nome": "La Capitale",
+     "url": "https://www.lacapitale.it/articolo/centocelle-la-bacciocchina-rinasce-apre-la-casa-del-parco-nellex-stazione-agip",
+     "data": "2026-12-07",
+     "tipo": "giornale",
+     "conferma": "inaugurata domenica 6 dicembre, ex stazione Agip progettata da Mario Bacciocchi, anni di abbandono, che cosa c'è dentro, 36 alberi e 190 arbusti, Wright nel 1909"
+    },
+    {
+     "nome": "Roma Daily News",
+     "url": "https://www.romadailynews.it/2026/12/06/centocelle-gualtieri-alfonsi-aperta-la-casa-del-parco-nellex-stazione-di-servizio-agip-990029",
+     "data": "2026-12-06",
+     "tipo": "giornale (comunicato del Comune)",
+     "conferma": "aperta il 6 dicembre, abbandonata da anni, architetto Bacciocchi, alberi e arbusti"
+    },
+    {
+     "nome": "Il Giornale del Lazio",
+     "url": "https://ilgiornaledellazio.it/centocelle-la-bacciocchina-torna-a-vivere-inaugurata-la-nuova-casa-del-parco/",
+     "data": "2026-12-06",
+     "tipo": "giornale",
+     "conferma": "il soprannome viene dall'architetto Mario Bacciocchi"
+    },
+    {
+     "nome": "Gambero Rosso",
+     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/bacio-roma-centocelle-bacciocchina-grandma-biryani-bar",
+     "data": "2026-12-09",
+     "tipo": "rivista",
+     "conferma": "si mangia dentro l'ex stazione di servizio; il nome viene dall'architetto"
+    },
+    {
+     "nome": "Abitare a Roma",
+     "url": "https://abitarearoma.it/la-bacciocchina-la-casa-del-parco-di-centocelle-vista-da-dentro/",
+     "data": "2026-12-12",
+     "tipo": "giornale di zona",
+     "conferma": "aperta al pubblico dopo il 6 dicembre, si mangia, nella sala si proiettano immagini storiche, volo di Wilbur Wright del 1909; angolo via Casilina e viale Togliatti"
+    }
+   ],
+   "dubbi": "Da quanto era chiusa: «anni» per quasi tutti, «decenni» per uno: a voce solo «da anni». L'anno di costruzione cambia (Cinquanta o Sessanta): non si dice. Civico 888 o 890: non si dice. Orari e prezzi del punto dove si mangia cambiano da una fonte all'altra (dal 19 dicembre: tutti i giorni tranne il lunedì): non si dicono, e non si dice il nome del locale. Abitare a Roma parla anche del filmato di Wright nella sala, ma in modo poco chiaro (potrebbe essere la didascalia di una foto): a voce solo «le immagini della storia del parco». Il volo del 1909 lo dice anche La Capitale. Il giorno dell'apertura dei cancelli (12 dicembre) è solo su Abitare a Roma: non si dice."
+  },
+  {
+   "titolo": "La biblioteca del Quarticciolo ha riaperto, dove una volta c'era il mercato",
+   "fatto": "Lunedì 21 dicembre 2026 ha riaperto la biblioteca del Quarticciolo, in via Castellaneta 10, dopo i lavori su edificio, vetrate, impianti e tetto. L'edificio è un ex mercato rionale, diventato teatro e biblioteca nel dicembre del 2007. Ci sono due livelli, 36 postazioni per studiare, uno spazio per bambini e ragazzi e una sezione sul teatro. I lavori sono costati più di un milione di euro di fondi PNRR. L'aula studio di Torpignattara, che l'aveva sostituita, resta aperta.",
+   "quartiere": "Quarticciolo",
+   "luogo": "via Castellaneta 10",
+   "lat": 41.891324,
+   "lon": 12.5760357,
+   "quando": "21 dicembre 2026",
+   "numeri": [
+    {
+     "grande": "21 DICEMBRE",
+     "piccolo": "riapre la biblioteca"
+    },
+    {
+     "grande": "36 POSTI",
+     "piccolo": "per studiare, su due livelli"
+    },
+    {
+     "grande": "2007",
+     "piccolo": "da mercato a teatro e biblioteca"
+    }
+   ],
+   "che_cambia": "Chi abita al Quarticciolo ha di nuovo la biblioteca sotto casa, con 36 posti per studiare.",
+   "fonti": [
+    {
+     "nome": "La Capitale",
+     "url": "https://www.lacapitale.it/articolo/il-quarticciolo-ritrova-la-sua-biblioteca-dopo-i-lavori-riapre-il-teatro-biblioteca-di-via-castellaneta",
+     "data": "2026-12-21",
+     "tipo": "giornale",
+     "conferma": "riaperta il 21 dicembre, via Castellaneta 10, ex mercato rionale, 12 dicembre 2007, 36 postazioni, due livelli"
+    },
+    {
+     "nome": "Italpress",
+     "url": "https://www.italpress.com/roma-riapre-la-biblioteca-quarticciolo-dopo-i-lavori-di-riqualificazione/",
+     "data": "2026-12-21",
+     "tipo": "agenzia",
+     "conferma": "via Castellaneta 10, 36 postazioni, due livelli, 12 dicembre 2007, costo dei lavori"
+    },
+    {
+     "nome": "Gold TV",
+     "url": "https://goldtv.it/roma/quarticciolo-riapre-la-biblioteca-dopo-i-lavori-di-riqualificazione",
+     "data": "2026-12-21",
+     "tipo": "televisione",
+     "conferma": "riapre al pubblico, ex mercato rionale, 2007"
+    },
+    {
+     "nome": "Vivere Roma",
+     "url": "https://www.vivereroma.org/2026/12/28/notizie-dal-comune-e-dai-municipi-di-roma-28-dicembre-3-gennaio/222533",
+     "data": "2026-12-28",
+     "tipo": "giornale",
+     "conferma": "riaperta, via Castellaneta 10, 36 postazioni, Torpignattara resta aperta"
+    },
+    {
+     "nome": "OpenStreetMap (Nominatim)",
+     "url": "https://nominatim.openstreetmap.org/",
+     "data": "2026-12-30",
+     "tipo": "posizione",
+     "conferma": "coordinate della biblioteca"
+    }
+   ],
+   "dubbi": "Gli orari delle feste non sono stati trovati (il sito delle biblioteche non si apre): non si dicono. Da quando era chiusa non lo dice nessuna fonte."
+  }
+ ],
+ "testo": "A Centocelle ha riaperto un benzinaio abbandonato da anni. Ma la benzina non c'è. È la vecchia stazione di servizio sulla Casilina, all'ingresso del parco. Nel quartiere la chiamano la Bacciocchina, dal nome dell'architetto che la disegnò, Mario Bacciocchi. E adesso, lì dentro, che cosa c'è? Ve lo diciamo, ma prima segui la nostra pagina. Dal sei dicembre è la Casa del Parco. Dentro si mangia, e in una sala si vedono le immagini della storia del parco. Proprio su questi prati, nel millenovecentonove, volò Wilbur Wright. E al Quarticciolo, vicino a Centocelle, il ventuno dicembre ha riaperto la biblioteca di via Castellaneta. Ha trentasei posti per studiare. E una volta, lì dentro, c'era il mercato. E vicino a casa vostra, a Centocelle, che cosa ha riaperto?",
+ "domanda": "E vicino a casa vostra, a Centocelle, che cosa ha riaperto?",
+ "didascalia": "A Centocelle ha riaperto un benzinaio abbandonato da anni. Ma la benzina non c'è.\n\nLa Bacciocchina, la vecchia stazione di servizio sulla Casilina, dal 6 dicembre è la Casa del Parco di Centocelle.\nAl Quarticciolo, dal 21 dicembre, ha riaperto la biblioteca di via Castellaneta: 36 posti per studiare, dove una volta c'era il mercato.\n\nE vicino a casa vostra, a Centocelle, che cosa ha riaperto?\nScrivilo nei commenti.\n\nFonti: La Capitale, Roma Daily News, Il Giornale del Lazio, Gambero Rosso, Abitare a Roma, Italpress, Gold TV, Vivere Roma, OpenStreetMap.\nDisegni: Quartieri News.\n\n#Centocelle #Quarticciolo #ParcoDiCentocelle #Roma #CentocelleDaVicino",
+ "verifica": "confermato dopo la correzione: «al posto delle pompe» è diventato «lì dentro»; tolta la proiezione del volo di Wright, ora «le immagini della storia del parco» e il volo raccontato a parte; tolto il giorno di apertura dei cancelli. La biblioteca del Quarticciolo è confermata senza correzioni. Il Giornale del Lazio e Gold TV aperti nella ricerca, non riaperti nella verifica",
+ "cercato": "Lasciate da parte: la tranvia Termini-Tor Vergata (cantieri nel 2027, date diverse da una fonte all'altra); gli ingressi nuovi del parco su via di Centocelle (primi mesi del 2027, una fonte sola); il parco di via Trani al Quarticciolo (è del 2025); le luci al parco Palatucci di Tor Tre Teste (nessuna conferma che siano finite); la stazione Pigneto (fuori zona); niente di nuovo trovato per Villa Gordiani, Alessandrino e Collatino."
+}

@@ -20,3 +20,11 @@ Una riga per fonte: che cosa dà, per quali pagine, se si apre. Si aggiunge, non
 - `ansa.it`: gli articoli del Lazio si aprono.
 - `abitarearoma.it`: il 30/12 un articolo si è aperto e uno no. `notizie.tiscali.it`, `prevenzione-salute.com`, `blog.urbanfile.org`, `confinelive.it` non si sono aperte; `lacronacadiroma.it` dà la pagina iniziale al posto dell'articolo.
 - `nominatim.openstreetmap.org` (dalla shell, con la nostra firma, una richiesta ogni 1,5 secondi): coordinate di vie e piazze. Dopo una decina di richieste ha risposto con un errore: usarla poco. Poi `nuove/nuove.py dove <lat> <lon>` dice il quartiere.
+- `romadailynews.it`, `ilgiornaledellazio.it`, `gaeta.it`, `italpress.com`: seconde fonti per tutta Roma. Si aprono. Gaeta.it spesso riprende un altro giornale: guardare quale, perché non vale come seconda fonte di quello.
+- `gamberorosso.it`: locali nuovi dentro posti recuperati (Centocelle, Quadraro). Si apre. Si prendono i fatti sul posto, mai il nome del locale.
+- `headtopics.com` (riassunti di RomaToday) e `rodolfobosi.it` (rassegna su verde e urbanistica): si aprono, buoni come pista. Il riassunto può tagliare i dettagli: serve sempre una seconda fonte vera.
+- I siti delle scuole (per esempio `filattiera84.edu.it`): biblioteche, feste, lavori, con l'indirizzo giusto del plesso. I giornali spesso scrivono la via della sede centrale.
+- `concadororoma.blogspot.com` (Conca d'Oro) e `salviamopiazzasempione.it` (Città Giardino): piste per Montesacro. Si aprono; il secondo parla quasi solo di polemiche.
+- `bibliotechediroma.it`, `ilmessaggero.it`, `leggo.it`, `cibotoday.it`: il 30/12 non si sono aperte.
+- `vivereroma.org`: tutti gli indirizzi settimanali portano alla stessa pagina, quella dell'ultima settimana: aprirne uno solo.
+- Da riprendere a Montesacro: la biblioteca Flaiano al Tufello (fine lavori tra fine 2026 e primo trimestre 2027) e il centro anziani del Parco delle Valli.
