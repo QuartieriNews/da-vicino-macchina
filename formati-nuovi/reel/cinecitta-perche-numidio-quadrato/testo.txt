@@ -1,0 +1,32 @@
+Al Quadraro, la metro porta il nome di un uomo mai esistito!
+È la fermata Numidio Quadrato. Ci passi tutti i giorni!
+Te lo immagini, no? Un antico Romano, con la toga e l'alloro!
+Ma una studiosa di storia romana lo dice chiaro: non è mai esistito.
+E allora, da dove salta fuori?
+La risposta arriva: ma prima, segui la nostra pagina!
+Da un errore! Forse, qualcuno ha copiato male un appunto.
+Quello vero si chiamava Ummidio. Ummidio Quadrato!
+Veniva da Cassino, e governava la Siria, al tempo di Nerone.
+Ma qui, sulla targa, finisce Numidio.
+Poi progettano la metro, e la fermata prende il nome della via.
+Nel 1980 la stazione apre... e la via, quello stesso anno, la cancellano!
+Il nome sbagliato, però, finisce anche su una scuola, e su qualche negozio.
+E tu, che nome daresti a questa fermata?
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: «la metro porta il nome di un uomo mai esistito» (il treno arriva dal primo fotogramma; a 3,2 s l'antico Romano sparisce e resta la sagoma tratteggiata)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026; Wikipedia letta con l'API ufficiale e la firma del progetto)
+- Anna Pasqualini, «Personaggi di Roma antica nelle strade di Roma moderna» (PDF, Tor Vergata) https://art.torvergata.it/bitstream/2108/27185/1/Pasqualini%2c%20Strade.pdf : «Numidio Quadrato non è mai esistito»; «forse di un banale errore di trascrizione di un appunto poco chiaro»; fermata intitolata prima che la via fosse abolita; un istituto d'istruzione e vari esercizi commerciali; nota 26: C. Ummidius Durmius Quadratus, originario di Cassino, console, morto nel 60 sotto Nerone
+- Vedi Roma in bici, 26/4/2015 https://www.vediromainbici.it/statistiche/foto-e-schede-2015/32-2015-04-26-lapidi-e-monumenti-sbagliati-scheda : la via con questo nome «semplicemente non esiste», «è stato un errore» (qui l'errore e' dato agli ingegneri della metro)
+- Wikipedia, «Numidio Quadrato (metropolitana di Roma)»: apertura 16/2/1980; via sulla Tuscolana vicino a via Scribonio Curione, soppressa con delibera 6861 del 1980. La voce crede ancora al console «Marco Numidio Quadrato»: fa fede il saggio
+- Wikipedia, «Gaio Ummidio Durmio Quadrato»: famiglia di Casinum, governatore (legato) della Siria sotto Claudio e Nerone, morto in Siria nel 60
+- metroroma.org https://metroroma.org/en/line-a/numidio-quadrato/ e roma.com https://www.roma.com/roma-al-metro-linea-a-cosa-si-puo-vedere-se-si-scende-a-numidio-quadrato/ : nome preso dalla via che non c'e' piu', apertura nel 1980
+FATTO IN PIU' cercato oggi: la data della delibera che cancella la via (1980) e la Siria (non erano nella scheda)
+DETTO CON PRUDENZA: «forse» sull'errore di copiatura
+VERSIONI DIVERSE: per Pasqualini lo sbaglio nasce nell'elenco delle strade, per Vedi Roma in bici dagli ingegneri della metro. Si segue Pasqualini, che cita anche Serianni (1995)
+NON DETTO: la linea D e le banchine larghe (il motivo sta solo su Wikipedia), i nomi della scuola e dei negozi, la parentela con Ummidia Quadratilla (fonti diverse)
+ZONA: Quadraro / Cecafumo = pagina Cinecittà (ricerca.py dove)
+DISEGNO: tutto disegnato da noi; la statua, l'impiegato, la studiosa con la lente, la nave, la moneta di Nerone, la gomma che cancella la targa sono messe in scena; BAR, FORNO e FIORI sono negozi di fantasia; il cartello METRO e il treno non sono quelli veri
+VOCE: Umbriel (Gemini), una lettura, 1755 token; cut.py calma. Whisper scrive «un midio»: e' il nome Ummidio, che non conosce
+MONTAGGIO: CODA=1.35 PAUSE="11:0.8"; musica chi-era-racconto-caffe-romano-01; crea_viaggio; eventi.mjs con effetti.fx (qui salvato); treno-01.wav = effetti/esperimento-treno-01.mp3 del magazzino in kit/sfx; render con 3 processi
+PEZZI RIUSABILI nella scena: stazione della metro in sezione (stazione, strutture, scale_, banchina, atrio con mosaici, scala mobile), treno con i passeggeri (carrozza, treno), sagoma tratteggiata di chi non c'e' (vuoto_), piedistallo, archivio con scaffale di libri (archivio, B.scaf), ufficio con schedari e fogli che si scrivono (ufficio, foglio_), progetto a linee chiare (progetto), nave romana (nave), colle con anfiteatro, colonne, palma e cammello (antico), targa di marmo con gomma che cancella (targa, muro), scuola e negozi (scuola, negozi, etichetta)

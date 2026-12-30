@@ -1,0 +1,40 @@
+{
+ "nome": "ci-numidio",
+ "rubrica": "perche",
+ "durata": 62.6,
+ "quando": "2026-12-30T16:24",
+ "movimento": 10.08,
+ "cambi": 65,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.4,
+ "inizio_movimento": 7.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.46,
+ "prima_frase": "Al Quadraro, la metro porta il nome di un uomo mai esistito!",
+ "ultima_frase": "E tu, che nome daresti a questa fermata?",
+ "parole_al_minuto": 139,
+ "pausa_media_s": 0.67,
+ "segui": [
+  21.6,
+  0.34
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  21.3,
+  0.34
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "il pozzo che scende nel passato si segue bene anche senza audio; Ummidio a voce suona un po' come «un midio», la scritta grande lo chiarisce; sull'origine dell'errore le fonti non sono d'accordo, si dice «forse»"
+}
