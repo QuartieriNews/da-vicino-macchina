@@ -1,0 +1,40 @@
+{
+ "nome": "pt-vasche",
+ "rubrica": "perche",
+ "durata": 65.1,
+ "quando": "2026-12-30T13:11",
+ "movimento": 6.81,
+ "cambi": 36,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.4,
+ "inizio_movimento": 6.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.71,
+ "prima_frase": "Perché a Pietralata ci sono due vasche giganti che nessuno sa spiegare?",
+ "ultima_frase": "E secondo te, a che cosa servivano quelle vasche?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.68,
+ "segui": [
+  28.0,
+  0.43
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  27.5,
+  0.42
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il prato si apre e il bagnante con la papera casca nella vasca; il paragone con piscina e autobus fa capire la misura; la risposta e' onesta (non lo sa nessuno) e lascia la domanda a chi guarda"
+}

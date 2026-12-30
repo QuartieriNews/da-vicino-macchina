@@ -1,0 +1,29 @@
+Perché a Pietralata ci sono due vasche giganti che nessuno sa spiegare?
+Erano sotto terra, lungo via di Pietralata, e hanno più di 2000 anni!
+La prima è lunga 28 metri: più della piscina di quartiere.
+Ha pure una piccola rampa. Però non arriva fino in fondo!
+La seconda, scavata nel tufo, è profonda 4 metri: ci starebbe un autobus!
+E allora, a che cosa servivano?
+La risposta arriva: ma prima, segui la nostra pagina!
+Non lo sa nessuno! Nemmeno l'archeologo che guida lo scavo.
+Però un indizio c'è: lì vicino sorgeva un tempietto, forse di Ercole.
+Sotto, delle offerte agli dei: teste, piedi e due bovini di terracotta.
+Forse nelle vasche si facevano dei riti. O forse ci raccoglievano l'acqua, e basta.
+E nello stesso scavo, in una tomba, un uomo operato al cranio più di 2200 anni fa!
+E secondo te, a che cosa servivano quelle vasche?
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: il prato che si apre, due vasche giganti sotto Pietralata e nessuno che le sa spiegare (elemento a 0-4,7 s, voce e schermo)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Ministero della Cultura, comunicato 14/1/2026 https://cultura.gov.it/comunicato/28555 (vasca est 28 x 10 m, profonda 2,10, II secolo a.C., «la sua funzione rimane incerta», «una piccola rampa ... che comunque non arriva al fondo della vasca»; vasca sud 21 x 9,2 m, profonda circa 4 m, nel banco di tufo, «La funzione di questo invaso monumentale non e' al momento chiara»; sacello sopra un deposito votivo con «teste, piedi, statuine femminili e due bovini in terracotta»; uomo adulto con «il segno di una trapanazione chirurgica», tomba del III secolo a.C.)
+- Soprintendenza Speciale di Roma, cartella stampa (PDF) https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/01/Car_Sta-Parco-AcacieD.pdf (Fabrizio Santi, direttore scientifico: «attivita' rituali o, meno probabilmente, produttive», o «raccolta delle acque»; tempietto «probabilmente dedicato a Ercole»)
+- Turismo Roma https://turismoroma.it/it/notizie/nuove-scoperte-archeologiche-al-parco-delle-acacie-di-pietralata ; Storie & Archeostorie, 15/1/2026 https://storiearcheostorie.com/2026/01/15/scavi-archeologici-pietralata-roma/
+- AOL da The Times https://www.aol.com/articles/workers-were-digging-junkyard-discovered-140000114.html (Santi: «We really have no clear idea what they were for»)
+- Gaeta.it, 6/12/2026, incontro del 4 dicembre al Bibliopoint Perlasca https://www.gaeta.it/roma-le-vasche-e-le-tombe-di-pietralata-spiegate-al-bibliopoint-perlasca (la funzione «resta oggetto di studio»)
+NON DETTO: lo sfasciacarrozze (solo AOL), il destino dell'area e la petizione, il nome dell'archeologo, la vasca di Gabii
+CONTI: autobus da 12 m, alto circa 3, largo 2,55: entra in 21 x 9,2 x 4; piscina di quartiere = 25 m
+DISEGNO: il bagnante con la papera, le ipotesi nelle nuvolette, i sacerdoti, la canaletta sotto la pioggia, il tempietto e il medico sono messe in scena
+ZONA: Pietralata (ricerca.py dove)
+VOCE: Vindemiatrix (Gemini), una lettura, 1681 token; cut.py calma con CALMA=14.8
+MONTAGGIO: CODA=1.35; musica vip-arpa-misterioso-01; crea_viaggio; eventi.mjs con effetti.fx; render con 3 processi
+PEZZI RIUSABILI nella scena: vasca vista di tre quarti (vas, anche buca nel prato), piscina con nuotatori, autobus (bus), bagnante con la papera (nuot), offerte di terracotta (testaT, piedeT, statT, bueT), tempietto (tempio), lente, fiaccola, nuvoletta con icone (bolla, icona)
