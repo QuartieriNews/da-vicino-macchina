@@ -27,7 +27,8 @@
    "risposta": "Niente. Finché c'è posto, è gratis.",
    "prezzo": "Gratis fino a esaurimento posti",
    "intermezzo": "quanto-costa",
-   "_controllo": "24/12: orari confermati da RomaToday e dal comunicato di Roma Capodarte; 30/12: la pagina di Roma Capodarte (aggiornata il 26/12) dice «Concerti per violino, liuto e archi», non più violino e chitarra; orari e posto uguali"
+   "_controllo": "24/12: orari confermati da RomaToday e dal comunicato di Roma Capodarte; 30/12: la pagina di Roma Capodarte (aggiornata il 26/12) dice «Concerti per violino, liuto e archi», non più violino e chitarra; orari e posto uguali",
+   "zona": "rione Campo Marzio"
   },
   {
    "tipo": "mercatino",
@@ -48,7 +49,8 @@
    "luogo_detto": "piazza Mazzini",
    "prezzo": "Ingresso libero",
    "solo_didascalia": true,
-   "_controllo": "24/12: orario da romeing.it (9-19:30); il bando del Municipio I dà un orario più largo (8-21)"
+   "_controllo": "24/12: orario da romeing.it (9-19:30); il bando del Municipio I dà un orario più largo (8-21)",
+   "zona": "quartiere Della Vittoria"
   },
   {
    "tipo": "mostra",
@@ -72,7 +74,8 @@
    "foto_x": 0.5,
    "foto_y": 0.35,
    "ore": "9 – 19:30",
-   "_controllo": "24/12: orari e domenica gratuita da cultura.gov.it e 060608; biglietto gratuito in cassa, niente prenotazione"
+   "_controllo": "24/12: orari e domenica gratuita da cultura.gov.it e 060608; biglietto gratuito in cassa, niente prenotazione",
+   "zona": "rione Borgo"
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, Ministero della Cultura, RomaToday, Romeing",

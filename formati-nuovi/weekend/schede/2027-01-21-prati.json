@@ -28,7 +28,8 @@
    "prezzo": "Gratis, prenotazione obbligatoria su eventiromanatura.it. Due ore circa, scarpe da trekking o da ginnastica",
    "_fonte": "https://eventiromanatura.it/",
    "_controllo": "28/12: data, ora e ritrovo dal sito delle prenotazioni di RomaNatura (prenotazioni aperte); gratis da romanatura.roma.it, che però nel suo elenco non riporta ancora questa data: ricontrollarla per prima",
-   "_nota": ""
+   "_nota": "",
+   "zona": "Monte Mario"
   },
   {
    "tipo": "mostra",
@@ -54,7 +55,8 @@
    "foto_y": 0.5,
    "_fonte": "https://www.arapacis.it/mostra-evento/l-ara-si-rivela-2027",
    "_controllo": "28/12: giorni, orari e prezzi da arapacis.it e Turismo Roma",
-   "_nota": ""
+   "_nota": "",
+   "zona": "rione Campo Marzio"
   },
   {
    "tipo": "festa",
@@ -67,7 +69,8 @@
    "voce": "",
    "_fonte": "https://www.turismoroma.it/it/eventi/supermagic-impossibile",
    "solo_didascalia": true,
-   "_nota": ""
+   "_nota": "",
+   "zona": "rione Borgo"
   }
  ],
  "fonti": "RomaNatura, Museo dell'Ara Pacis, Auditorium Conciliazione, Turismo Roma",

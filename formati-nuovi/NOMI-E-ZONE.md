@@ -13,16 +13,19 @@
 2. **Se la storia è in un quartiere preciso della zona, si nomina quello e si dice che è vicino al quartiere della pagina:** «A Don Bosco, vicino a Cinecittà». Nelle pagine con due nomi si cita il più vicino dei due. Se la frase diventa troppo lunga, basta il quartiere, senza nominare la pagina: «A Don Bosco».
 3. Cassia, Roma Nord e Roma Centro non sono quartieri, quindi al posto di «vicino a» si dice: «A La Storta, lungo la Cassia», «A Labaro, a Roma Nord», «A Monti, nel centro di Roma».
 4. Il gancio dei primi 5 secondi resta la prima cosa: il nome sta dentro la frase, non al suo posto.
+5. **Un rione non è un quartiere** (Riccardo, 30/12/2026: «Prati è un rione e non un quartiere»). A voce, sullo schermo e nelle didascalie si dice «nel rione Prati», «rione Monti», mai «quartiere Prati». I rioni di Roma sono 22: Monti, Trevi, Colonna, Campo Marzio, Ponte, Parione, Regola, Sant'Eustachio, Pigna, Campitelli, Sant'Angelo, Ripa, Trastevere, Borgo, Esquilino, Ludovisi, Sallustiano, Castro Pretorio, Celio, Testaccio, San Saba, Prati. Le nostre pagine sui rioni: Prati, Roma Centro, Trastevere Testaccio. `tools/consegna.py` ferma un reel che sbaglia (`ricerca/rioni.py`).
+6. **La storia è fuori dal rione o dal quartiere che dà il nome alla pagina** (Riccardo, 30/12, 21:49): si chiama il quartiere vero («Nel quartiere Della Vittoria, vicino al rione Prati»); se i posti sono più di uno, «nei quartieri vicini al rione Prati». Mai «nel rione Prati» per una cosa successa a Della Vittoria, al Trionfale o a Borgo. Vale per tutte le pagine, anche per eventi e partite: nella didascalia ogni posto ha il suo quartiere.
+7. **Il quartiere di un posto si guarda sulla mappa, non si va a memoria:** `python3 nuove/nuove.py dove <lat> <lon>`. L'errore da non rifare (28/12): via dell'Acqua Bullicante detta «al Pigneto», mentre è a Tor Pignattara; il lago dell'ex Snia è nel Prenestino Labicano, vicino al Pigneto.
 
 
 ## Pagine che si producono
 
-### Già aperte (13)
+### Già aperte (14)
 
 | Pagina | Municipio | All'inizio | Dopo | Quartiere preciso | Quartieri della zona |
 |---|---|---|---|---|---|
 | **Ostia** (`ostia`) | X | A Ostia | a Ostia | vicino a Ostia | Ostia Ponente, Ostia Levante, Ostia Antica, Stagni, Longarina, Castel Fusano, Idroscalo. Luoghi: Borghetto dei Pescatori, Castello di Giulio II |
-| **Prati** (`prati`) | I | Nel quartiere Prati | a Prati | vicino a Prati | Prati, Della Vittoria, Trionfale, Borgo, Igea, Parco di Monte Mario. Luoghi: piazza Cavour, piazza Risorgimento, piazza Mazzini, piazzale Clodio, piazzale degli Eroi |
+| **Prati** (`prati`) | I | Nel rione Prati | a Prati | vicino al rione Prati | Prati, Della Vittoria, Trionfale, Borgo, Igea, Parco di Monte Mario. Luoghi: piazza Cavour, piazza Risorgimento, piazza Mazzini, piazzale Clodio, piazzale degli Eroi |
 | **Monteverde** (`monteverde`) | XII | A Monteverde | a Monteverde | vicino a Monteverde | Monteverde Nuovo, Monteverde Vecchio, Colli Portuensi, Casaletto, Porta Portese, San Camillo, Villa Pamphili. Luoghi: Donna Olimpia |
 | **Garbatella** (`garbatella`) | VIII | Alla Garbatella | alla Garbatella | vicino alla Garbatella | Garbatella, San Paolo, Ostiense, Valco San Paolo. Luoghi: Gazometro, Basilica di San Paolo |
 | **Centocelle** (`centocelle`) | V | A Centocelle | a Centocelle | vicino a Centocelle | Centocelle, Alessandrino, Collatino, Villa Gordiani, Nuova Gordiani, Tor Tre Teste, Tor de' Schiavi, Villa de Sanctis, Villini Santa Maria, Quarticciolo, Prampolini |
@@ -34,15 +37,15 @@
 | **Aurelio** (`aurelio`); diventerà **Aurelio Boccea** dal 23/2/2027 circa | XIII e XIV | Nel quartiere Aurelio; con il nome nuovo, Nei quartieri Aurelio e Boccea | all'Aurelio, a Boccea | vicino all'Aurelio | Aurelio, Boccea, Cornelia, Gregorio VII, Baldo degli Ubaldi, Pineta Sacchetti, Cavalleggeri, Monti di Creta, Val Cannuta, Monte del Gallo, Valle Aurelia, Valle Aurelia Vecchia. Luoghi: Villa Carpegna, piazza Pio XI |
 | **Cassia** (`cassia`) | XV | Nei quartieri lungo la Cassia (mai «quartiere Cassia») | lungo la Cassia | lungo la Cassia | Tomba di Nerone, San Godenzo, Due Ponti, Grottarossa, La Giustiniana, Veientana, La Storta, Isola Farnese, Olgiata, Cesano, Borgo di Cesano, Osteria Nuova, Anguillarese |
 | **Eur Torrino** (`torrino`) | IX e VIII | Nei quartieri Eur e Torrino | all'Eur, al Torrino | vicino all'Eur, vicino al Torrino | Eur, Torrino Nord, Torrino Sud, Mostacciano, Mezzocammino, Decima, Ferratella, Acqua Acetosa Ostiense, Castellaccio, Tre Fontane, Ottavo Colle. Luoghi: Luneur, laghetto dell'Eur |
+| **Cinecittà** (`cinecitta`) | VII | Nel quartiere Cinecittà | a Cinecittà | vicino a Cinecittà | Cinecittà Est, Lamaro, Don Bosco, Quadraro, Appio Claudio, Torre Spaccata, Cecafumo. Luoghi: gli studi di Cinecittà, piazza dei Consoli, Parco degli Acquedotti |
 
-### Da creare, ma già in produzione (24)
+### Da creare, ma già in produzione (23)
 
 | Pagina | Municipio | All'inizio | Dopo | Quartiere preciso | Quartieri della zona |
 |---|---|---|---|---|---|
 | **Acilia** (`acilia`) | X | Ad Acilia | ad Acilia | vicino ad Acilia | Acilia Centro, Acilia Nord, Acilia Sud, Monti di San Paolo, Dragona, Dragoncello, Villaggio San Francesco, Villaggio San Giorgio, Casal Bernocchi, Centro Giano, Casaletto di Giano, Bagnoletto, Tre Pizzi, Malafede, Giardino di Roma |
 | **Roma Nord** (`roma-nord`) | XV | A Roma Nord (mai «quartiere Roma Nord») | a Roma Nord | a Roma Nord | Ponte Milvio, Vigna Clara, Collina Fleming, Farnesina, Camilluccia, Cortina d'Ampezzo, Foro Italico, Tor di Quinto, Grottarossa Valle Vescovo, Saxa Rubra, Labaro, Prima Porta, Valle Muricana, Santa Cornelia, Tiberina. Luoghi: corso Francia, Malborghetto |
 | **Primavalle Torrevecchia** (`primavalle`) | XIV e XIII | Nei quartieri Primavalle e Torrevecchia | a Primavalle, a Torrevecchia | vicino a Primavalle, vicino a Torrevecchia | Primavalle, Torrevecchia Alta, Torrevecchia Bassa, Torresina, Quartaccio, Podere San Giusto, Podere Zara, Bastogi |
-| **Cinecittà** (`cinecitta`) | VII | Nel quartiere Cinecittà | a Cinecittà | vicino a Cinecittà | Cinecittà Est, Lamaro, Don Bosco, Quadraro, Appio Claudio, Torre Spaccata, Cecafumo. Luoghi: gli studi di Cinecittà, piazza dei Consoli, Parco degli Acquedotti |
 | **Roma Centro** (`roma-centro`) | I | Nel centro di Roma | in centro, oppure il rione della storia: a Monti, all'Esquilino | nel centro di Roma | Esquilino, Monti, Castro Pretorio, Campo Marzio, Ponte, Regola, Pigna, Celio, Parione, Sallustiano, Trevi, Colonna, Sant'Eustachio, Ludovisi, Sant'Angelo, Campitelli. Luoghi: Porta Pia |
 | **Trastevere Testaccio** (`trastevere-testaccio`) | I | Nei rioni Trastevere e Testaccio | a Trastevere, a Testaccio | vicino a Trastevere, vicino a Testaccio | Trastevere, Testaccio, Ripa e Aventino, San Saba, Miani. Luoghi: Gianicolo, Villa Sciarra |
 | **Parioli Flaminio** (`parioli-flaminio`) | II | Nei quartieri Parioli e Flaminio | ai Parioli, al Flaminio | vicino ai Parioli, vicino al Flaminio | Parioli, Flaminio, Pinciano, Villaggio Olimpico, Villa Ada, Villa Borghese, Valle Giulia, Acqua Acetosa. Luoghi: Auditorium Parco della Musica, MAXXI, Galleria Borghese |

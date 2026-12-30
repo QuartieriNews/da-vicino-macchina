@@ -1,9 +1,9 @@
 {
  "_": "Le quattro aperture di «La pila dei boh». [chi, testo]: «|» va a capo nel fumetto, {q} è il quartiere. Le voci degli amici si registrano una volta sola e si riusano: python3 fai.py amici. In «finale» un testo può riempire più fumetti: «//» li separa.",
- "voci_amici": {"cassia": "wkc-", "torrino": "wkn-", "acilia": "wkn-", "roma-nord": "wkn-"},
+ "voci_amici": {"prati": "wkp-", "cassia": "wkc-", "torrino": "wkn-", "acilia": "wkn-", "roma-nord": "wkn-"},
  "nomi_pagina": {"torrino": ["Eur Torrino", "{Eur|Eùr} Torrino"]},
  "quartieri": {
-  "prati": ["PRATI", "nel quartiere Prati", "quartiere Prati", "pratidavicino"],
+  "prati": ["PRATI", "a Prati e dintorni", "Prati", "pratidavicino"],
   "ostia": ["OSTIA", "a Ostia", "Ostia", "ostiadavicino"],
   "monteverde": ["MONTEVERDE", "a Monteverde", "Monteverde", "monteverde.davicino"],
   "garbatella": ["GARBATELLA", "alla Garbatella", "Garbatella", "garbatelladavicino"],

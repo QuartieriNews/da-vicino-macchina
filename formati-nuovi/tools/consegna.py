@@ -16,6 +16,9 @@ if es=="si" and _n.get("campagna")=="nuove" and va not in("nuovo-boh","nuovo-buc
     if not _x.get("passa") or os.path.getmtime(_e)<os.path.getmtime(f"{L_}/out/{n}.mp4"): sys.exit("NON CONSEGNATO: manca l'esame passato su questo video (tools/collaudo.py misura, poi voto)")
 for vietata in ("IA da fonti","con l'IA","intelligenza artificiale","realizzati dal codice"," QN "): assert vietata not in c,f"didascalia: togliere «{vietata}»"
 assert "Disegni: Quartieri News." in c and "Scrivilo nei commenti" in c,"didascalia: mancano «Disegni: Quartieri News.» o «Scrivilo nei commenti»"
+sys.path.insert(0,f"{R}/formati-nuovi/ricerca"); import rioni   # Prati, Monti, Testaccio… sono rioni, non quartieri (Riccardo, 30/12/2026)
+_t=[c]+[open(f"{L}/{n}/{x}",encoding="utf8").read() for x in("scena.js","assets/parole.js") if os.path.exists(f"{L}/{n}/{x}")]; _t=[re.sub(r'", [\d.]+, [\d.]+(?:, "[^"]*")?\], \["'," ",t) for t in _t]
+_z=[e for t in _t for e in rioni.errori(t)]; assert not _z,"UN RIONE NON E' UN QUARTIERE, correggere didascalia, voce o scritte: "+" | ".join(_z[:4])
 if not os.path.isdir(D):
     url=subprocess.run(["git","-C",R,"remote","get-url","origin"],capture_output=True,text=True).stdout.strip()
     if subprocess.run(["git","-C",R,"ls-remote","--exit-code","--heads","origin",B],capture_output=True).returncode==0: subprocess.run(["git","clone","-q","--depth","1","--single-branch","--branch",B,url,D],check=True)

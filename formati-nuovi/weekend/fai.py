@@ -170,8 +170,8 @@ def monta(S):
 def didascalia(S):
     q=A["quartieri"][S["quartiere"]]; G=" ".join(e["quando"] for e in S["eventi"]); n=len(S["eventi"]); N={1:"una cosa",2:"due cose",3:"tre cose"}[n]
     gg=[g for k,g in(("VEN","venerdì"),("SAB","sabato"),("DOM","domenica")) if k in G]; gg="da venerdì a domenica" if len(gg)==3 else " e ".join(gg)
-    R=[f"Il weekend {q[1]}: {N} da fare {gg}, {S['date']}.",""]
-    for e in S["eventi"]: R.append(f"📍 {e['titolo_didascalia'] if e.get('titolo_didascalia') else e['titolo']}: {e['quando_didascalia']}, {e['luogo']}"+(f" ({e['indirizzo']})" if e.get("indirizzo") else "")+(f". {e['prezzo']}" if e.get("prezzo") else "")+(f" {e['tag']}" if e.get("tag") else ""))
+    R=[f"Il weekend {'nel rione Prati e nei quartieri vicini' if S['quartiere']=='prati' else q[1]}: {N} da fare {gg}, {S['date']}.",""]
+    for e in S["eventi"]: R.append(f"📍 {e['titolo_didascalia'] if e.get('titolo_didascalia') else e['titolo']}: {e['quando_didascalia']}, {e['luogo']}"+(f" ({', '.join(x for x in (e.get('indirizzo'),e.get('zona')) if x)})" if e.get("indirizzo") or e.get("zona") else "")+(f". {e['prezzo']}" if e.get("prezzo") else "")+(f" {e['tag']}" if e.get("tag") else ""))
     cr=[credito(e["foto"]) for e in S["eventi"] if e.get("foto")]
     R+=["","Tu dove vai? Scrivilo nei commenti.","",f"Fonti: {S['fonti']}. Orari e programmi possono cambiare: controlla prima di andare.",*(["Foto: "+"; ".join(cr)+", via Wikimedia Commons."+(" Video con licenza CC BY-SA." if any("BY-SA" in c for c in cr) else "")] if cr else []),"Disegni: Quartieri News.","","#"+re.sub(r"[^a-z]","",norm(q[0]))+"davicino #ilweekend #roma #eventiroma"]
     return "\n".join(R)
