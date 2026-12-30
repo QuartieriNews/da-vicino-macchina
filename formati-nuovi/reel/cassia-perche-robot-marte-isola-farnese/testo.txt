@@ -1,0 +1,31 @@
+Un robot marziano a Isola Farnese, lungo la Cassia?
+Su Marte non c'è mai stato. Ma cammina come i rover della NASA!
+Si chiama Magellano. Le ruote salgono sui sassi, e lui resta dritto.
+È sceso sotto l'antica Veio, nelle gallerie degli Etruschi.
+In certi punti, per gli archeologi era troppo pericoloso.
+E allora, che cosa c'era là sotto?
+Ma prima di scoprirlo, segui la nostra pagina!
+Una rete di canali, pozzi e cisterne. Nessuno l'aveva mai vista tutta intera!
+Unisce la città sul pianoro, la valle e il santuario di Portonaccio.
+Proprio lì, nel 1916, è spuntato a pezzi l'Apollo di Veio.
+Una statua alta quanto un uomo. E stava lassù, in cima al tempio!
+I cunicoli servivano per l'acqua. Forse, anche per muoversi di nascosto.
+Li hanno scavati gli Etruschi. Per rivederli, è servita la tecnologia di Marte!
+E tu, là sotto, ci scenderesti?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Un robot marziano a Isola Farnese?» (il robot corre su Marte, poi il fondale rosso cade e dietro c'è il borgo)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026)
+- Ministero della Cultura, comunicato del 15/11/2025 https://cultura.gov.it/comunicato/28275 (Museo di Villa Giulia e Sapienza; rover Magellano, esplorazione autonoma di spazi sotterranei ristretti; sospensioni rocker-bogie sviluppate dalla NASA per Spirit, Opportunity e Curiosity; ponte radio)
+- Finestre sull'Arte, 16/11/2025 https://www.finestresullarte.info/archeologia/parco-archeologico-veio-prima-mappatura-completa-cunicoli-santuario-del-portonaccio (prima mappatura completa; collega il pianoro dei Campetti, il santuario di Portonaccio e la valle di Cannetaccio)
+- Quotidiano Nazionale, 24/11/2025 https://www.quotidiano.net/itinerari/lazio/veio-cunicoli-etruschi-nmkwh9fp (gallerie umide, tratti crollati, settori troppo pericolosi per gli archeologi; canali, pozzi, cisterne; nessuno l'aveva ancora osservato nella sua interezza; «probabilmente» anche movimenti nascosti nei pericoli)
+- Museo Etrusco di Villa Giulia https://www.museoetru.it/works/apollo-of-veii (trovato a frammenti nel 1916, terracotta policroma, altezza 186 cm) e https://museoetru.it/never-seen-before/the-statues-of-apollo-and-hercules (sul colmo del tempio, a circa 12 metri)
+- Italia.it https://www.italia.it/it/lazio/roma/santuario-di-portonaccio (vicino a Isola Farnese, tempio del 510 a.C. circa, vasca)
+- The Planetary Society https://www.planetary.org/space-images/curiosity-mobility-system (le sospensioni tengono il corpo quasi in piano sugli ostacoli)
+DETTO CON PRUDENZA: «a Isola Farnese», e poi «sotto l'antica Veio»: i cunicoli non sono sotto le case del borgo. «Su Marte non c'è mai stato» subito dopo il gancio. «Forse» per i passi di nascosto (ipotesi di un solo giornale).
+NON DETTO: quante ruote ha il robot vero (nessuna fonte): nel disegno sono tre per lato, come nello schema della NASA; il disegno è inventato, non copia né Magellano né i rover veri. I tre roverini della cartolina sono disegni nostri.
+ZONA: Isola Farnese = pagina Cassia (ricerca.py dove). Lontano in calendario da Ponte Sodo (2/1), che è un'altra galleria.
+
+VOCE: Vindemiatrix (Gemini), terza lettura: con Umbriel «tetto» suonava «titto» e «scenderesti» «scenderisti»; nella seconda ancora «titto», quindi ora dice «in cima al tempio». cut.py calma. Dalla lettura tolta la riga «Umide, strette, in parte crollate.» (durata sopra i 68 secondi): resta come scritta.
+MONTAGGIO: CODA=1.1; musica vip-synth-moderno-01; crea_viaggio; eventi.mjs con suoni.fx (qui salvato); sassi-01.wav = effetti/esperimento-sassi-01.mp3 del magazzino convertito in kit/sfx.
+RIUSO: rover() con sei ruote su bracci snodati che seguono il terreno (f), fascio di luce, antenna; marte() e fondale che cade; borgo() di Isola Farnese, cartello(); cartolina(); casco da archeologo; galleria in discesa; fascio che scopre le cose nel buio; pipistrelli; rete di canali che si disegna (trat, cisterna); mappa di carta; statua a pezzi che si ricompone (fai_pezzi, apollo); tempio etrusco; muro che crolla.
