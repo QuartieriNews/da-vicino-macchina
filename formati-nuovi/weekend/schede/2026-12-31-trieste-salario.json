@@ -26,7 +26,9 @@
    "luogo_detto": "alla Biblioteca",
    "risposta": "Niente. È gratis.",
    "prezzo": "Gratis",
-   "intermezzo": "quanto-costa"
+   "intermezzo": "quanto-costa",
+   "titolo_didascalia": "VILLEGGIATURE ROMANE, tra musica e poesia",
+   "_controllo": "30/12: sulla pagina di Roma Capodarte ora si chiama «Villeggiature romane»; giorno, ora, posto e programma uguali"
   },
   {
    "tipo": "teatro",
@@ -69,5 +71,6 @@
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, Turismo Roma, RomaToday, teatrodiroma.net",
- "pronta": "2026-12-24 01:57"
+ "pronta": "2026-12-24 01:57",
+ "controllata": "2026-12-30"
 }

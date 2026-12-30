@@ -4,7 +4,7 @@
  "quartiere": "prati",
  "esce": "2026-12-31",
  "apertura": "boh",
- "voce": "wk-prati-261231",
+ "voce": "wk-prati-261231-b",
  "date": "1, 2 e 3 gennaio",
  "eventi": [
   {
@@ -15,11 +15,11 @@
    "titolo": "VIVALDI ALL'ARA PACIS",
    "luogo": "Museo dell'Ara Pacis",
    "indirizzo": "lungotevere in Augusta",
-   "frase": "violino e chitarra, dentro al museo",
+   "frase": "violino, liuto e archi, nel museo",
    "bollo": [
     "GRATIS"
    ],
-   "voce": "Venerdì, alle {16:30|quattro e mezza} e alle {18:30|sei e mezza}: Vivaldi all'Ara Pacis, di là dal ponte. Violino e chitarra, dentro al museo.",
+   "voce": "Venerdì, alle {16:30|quattro e mezza} e alle {18:30|sei e mezza}: Vivaldi all'Ara Pacis, di là dal ponte. Violino, liuto e archi, dentro al museo.",
    "_fonte": "https://culture.roma.it/evento-capodarte/i-solisti-dellaugusteo-vivaldi-per-violino-e-chitarra/",
    "_nota": "",
    "ancora": "Vivaldi",
@@ -27,7 +27,7 @@
    "risposta": "Niente. Finché c'è posto, è gratis.",
    "prezzo": "Gratis fino a esaurimento posti",
    "intermezzo": "quanto-costa",
-   "_controllo": "24/12: orari confermati da RomaToday e dal comunicato di Roma Capodarte"
+   "_controllo": "24/12: orari confermati da RomaToday e dal comunicato di Roma Capodarte; 30/12: la pagina di Roma Capodarte (aggiornata il 26/12) dice «Concerti per violino, liuto e archi», non più violino e chitarra; orari e posto uguali"
   },
   {
    "tipo": "mercatino",

@@ -31,8 +31,8 @@
   {
    "tipo": "teatro",
    "quando": "VEN 1 GEN",
-   "quando_didascalia": "venerdì 1 gennaio, 18:00",
-   "ore": "18:00",
+   "quando_didascalia": "venerdì 1 gennaio, 18:30",
+   "ore": "18:30",
    "titolo": "DEI RE E DEGLI IMPERATORI DI ROMA",
    "titolo_didascalia": "RENATO NICOLINI, DEI RE E DEGLI IMPERATORI DI ROMA",
    "luogo": "Teatro Tor Bella Monaca",
@@ -41,13 +41,14 @@
    "bollo": [
     "GRATIS"
    ],
-   "voce": "Venerdì, alle {18|sei}, al Teatro Tor Bella Monaca: Dei re e degli imperatori di Roma. Agrippina, Poppea e Nerone, fra teatro, musica e video.",
+   "voce": "Venerdì, alle {18:30|sei e mezza}, al Teatro Tor Bella Monaca: Dei re e degli imperatori di Roma. Agrippina, Poppea e Nerone, fra teatro, musica e video.",
    "_fonte": "https://culture.roma.it/evento-capodarte/renato-nicolini-dei-re-e-degli-imperatori-di-roma-lavanguardia-della-prima-storica-estate-romana/",
    "_nota": "",
    "ancora": "Dei re",
    "luogo_detto": "al Teatro",
-   "prezzo": "Gratis fino a esaurimento posti",
-   "solo_didascalia": true
+   "prezzo": "Gratis, prenotazione obbligatoria sul sito del teatro",
+   "solo_didascalia": true,
+   "_controllo": "30/12: spostato dalle 18:00 alle 18:30 e prenotazione obbligatoria (pagina di Roma Capodarte)"
   },
   {
    "tipo": "bambini",
@@ -75,5 +76,6 @@
   }
  ],
  "fonti": "Roma Capodarte, Roma Capitale, fantasticocastellodibabbonatale.it",
- "pronta": "2026-12-24 01:48"
+ "pronta": "2026-12-24 01:48",
+ "controllata": "2026-12-30"
 }
