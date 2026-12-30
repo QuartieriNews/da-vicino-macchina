@@ -1,0 +1,172 @@
+{
+ "id": "notizie-monteverde-2026-12-30",
+ "quartiere": "monteverde",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-12",
+ "stato": "testo pronto",
+ "gancio": "Vicino a Monteverde c'è un laboratorio dove l'aria si respira solo dentro la tuta.",
+ "gancio_schermo": [
+  "VICINO A MONTEVERDE",
+  "L'ARIA SI RESPIRA",
+  "SOLO NELLA TUTA."
+ ],
+ "notizie": [
+  {
+   "titolo": "Allo Spallanzani il laboratorio dove si lavora con l'aria nella tuta",
+   "fatto": "Il 17 dicembre 2026 l'Istituto Spallanzani ha inaugurato un laboratorio di massima sicurezza (livello 4) del tipo «suit lab», di circa 200 metri quadrati. Serve a studiare i microbi più pericolosi. Chi ci lavora porta una tuta integrale a tenuta di gas, riempita con aria respirabile. È il primo di questo tipo in Italia, secondo l'annuncio dell'istituto. Non è ancora in attività: per alcuni mesi 12 biologi e un tecnico completano la formazione, poi si comincia un po' alla volta. Lo Spallanzani nel 2026 compie 90 anni.",
+   "quartiere": "San Camillo",
+   "luogo": "Istituto Spallanzani, via Portuense 292",
+   "lat": 41.866102,
+   "lon": 12.4579737,
+   "quando": "inaugurato il 17 dicembre 2026; in attività tra alcuni mesi",
+   "numeri": [
+    {
+     "grande": "17 DICEMBRE",
+     "piccolo": "il giorno dell'inaugurazione"
+    },
+    {
+     "grande": "200 METRI",
+     "piccolo": "quadrati, più o meno"
+    },
+    {
+     "grande": "13 PERSONE",
+     "piccolo": "12 biologi e un tecnico, in formazione"
+    }
+   ],
+   "che_cambia": "Per chi abita lì non cambia niente nella vita di ogni giorno; nello stesso istituto da gennaio 2027 è annunciato anche un consultorio con la Asl Roma 3, lunedì 8-17 e mercoledì 8-14.",
+   "fonti": [
+    {
+     "nome": "Anagnia",
+     "url": "https://anagnia.com/2026/12/17/roma-ospedale-lazzaro-spallanzani-inaugurati-il-primo-laboratorio-bsl-4-suit-lab-ditalia-e-il-nuovo-reparto-chirurgico/",
+     "data": "2026-12-17",
+     "tipo": "giornale",
+     "conferma": "inaugurazione il 17 dicembre, tute a pressione positiva con aria respirabile, primo in Italia, 200 metri quadrati, 12 biologi e un tecnico"
+    },
+    {
+     "nome": "Gold TV",
+     "url": "https://goldtv.it/roma/spallanzani-inaugurati-il-primo-laboratorio-bsl-4-suit-lab-ditalia-e-tre-nuovi-servizi",
+     "data": "2026-12-17",
+     "tipo": "giornale",
+     "conferma": "tute integrali a pressione positiva alimentate con aria respirabile, primo in Italia, 12 biologi e un tecnico"
+    },
+    {
+     "nome": "La Capitale",
+     "url": "https://www.lacapitale.it/articolo/roma-spallanzani-laboratorio-bsl4-suit-lab-nuovi-servizi",
+     "data": "2026-12-17",
+     "tipo": "giornale",
+     "conferma": "17 dicembre, primo in Italia di questo tipo, 200 metri quadrati, alcuni mesi prima della piena attività, 12 biologi e un tecnico"
+    },
+    {
+     "nome": "Mondoreale",
+     "url": "https://www.mondoreale.it/2026/12/roma-spallanzani-inaugurati-il-primo-laboratorio-bsl-4-suit-lab-ditalia-e-nuovi-servizi-sanitari/",
+     "data": "2026-12-17",
+     "tipo": "giornale",
+     "conferma": "gli stessi fatti; 90 anni dalla fondazione"
+    },
+    {
+     "nome": "Ostia TV",
+     "url": "https://www.ostiatv.it/spallanzani-e-asl-roma-3-insieme-per-il-nuovo-consultorio-familiare-integrato-servizi-al-via-da-gennaio-2027.html",
+     "data": "2026-12-11",
+     "tipo": "giornale",
+     "conferma": "consultorio da gennaio 2027, giorni e orari"
+    },
+    {
+     "nome": "Vivere Roma",
+     "url": "https://www.vivereroma.org/2026/12/22/notizie-dal-comune-e-dai-municipi-di-roma-22-28-dicembre/222533/",
+     "data": "2026-12-28",
+     "tipo": "giornale",
+     "conferma": "consultorio da gennaio 2027, lunedì 8-17 e mercoledì 8-14"
+    },
+    {
+     "nome": "OpenStreetMap (Nominatim)",
+     "url": "https://nominatim.openstreetmap.org/",
+     "data": "2026-12-30",
+     "tipo": "posizione",
+     "conferma": "coordinate e indirizzo"
+    }
+   ],
+   "dubbi": "«Primo in Italia» vale per questo tipo di laboratorio e lo dice l'istituto: a voce resta «di questo tipo». La data in cui comincia l'attività non c'è. Il giorno esatto in cui apre il consultorio non è stato detto: non sta nella voce."
+  },
+  {
+   "titolo": "Il mercato di piazza San Giovanni di Dio si prepara a traslocare",
+   "fatto": "A Monteverde Nuovo sono partiti i lavori per il mercato provvisorio in piazza Madonna della Salette, verso via Ghislieri: secondo UrloWeb una settimana prima del 2 dicembre, la data annunciata. Per il cantiere sono cambiati sensi di marcia e parcheggi nelle strade intorno. Circa 70 banchi di piazza San Giovanni di Dio dovrebbero spostarsi tra febbraio e marzo 2027; una trentina di operatori, secondo RomaIT, sospende l'attività e tiene la licenza. Solo dopo comincia il cantiere del mercato nuovo, atteso da più di trent'anni: il progetto prevede 105 banchi e costa circa 17 milioni di euro.",
+   "quartiere": "Monteverde Nuovo",
+   "luogo": "piazza San Giovanni di Dio e piazza Madonna della Salette",
+   "lat": 41.8750143,
+   "lon": 12.4500294,
+   "quando": "lavori partiti tra fine novembre e inizio dicembre 2026; trasloco previsto tra febbraio e marzo 2027",
+   "numeri": [
+    {
+     "grande": "105 BANCHI",
+     "piccolo": "nel progetto del mercato nuovo"
+    },
+    {
+     "grande": "30 ANNI",
+     "piccolo": "e più di attesa"
+    },
+    {
+     "grande": "FEB-MARZO",
+     "piccolo": "il trasloco previsto"
+    }
+   ],
+   "che_cambia": "Tra qualche mese la spesa si fa in un'altra piazza, a due passi; intorno sono già cambiati sensi di marcia e parcheggi.",
+   "fonti": [
+    {
+     "nome": "UrloWeb",
+     "url": "https://urloweb.com/municipi/municipio-xii/mercato-san-giovanni-di-dio-partiti-lavori-e-modifiche-a-viabilita/",
+     "data": "2026-12-22",
+     "tipo": "giornale di zona",
+     "conferma": "lavori partiti in anticipo, piazza Madonna della Salette, strade cambiate, trasloco tra febbraio e marzo"
+    },
+    {
+     "nome": "La Capitale",
+     "url": "https://www.lacapitale.it/articolo/monteverde-partono-i-lavori-per-il-nuovo-mercato-di-piazza-san-giovanni-di-dio-dopo-oltre-30-anni-di-attesa",
+     "data": "2026-12-01",
+     "tipo": "giornale",
+     "conferma": "cantiere del mercato provvisorio al via, il posto, oltre trent'anni di attesa, 17 milioni"
+    },
+    {
+     "nome": "UrloWeb (novembre)",
+     "url": "https://urloweb.com/municipi/municipio-xii/mercato-san-giovanni-di-dio-lavori-dal-1-dicembre/",
+     "data": "2026-11-17",
+     "tipo": "giornale di zona",
+     "conferma": "70 box provvisori, 105 banchi nel progetto, 32 anni di annunci, 17 milioni"
+    },
+    {
+     "nome": "Abitare a Roma",
+     "url": "https://abitarearoma.it/monteverde-al-via-dopo-trentanni-il-progetto-per-il-mercato-di-piazza-san-giovanni-di-dio-investimento-da-17-milioni-di-euro/",
+     "data": "",
+     "tipo": "giornale di zona",
+     "conferma": "attesa di oltre trent'anni, piazza Madonna della Salette e via Ghislieri, oltre 17 milioni"
+    },
+    {
+     "nome": "RomaIT",
+     "url": "https://www.romait.it/roma-monteverde-il-mercato-cambia-volto-17-milioni-per-la-nuova-piazza-con-banchi-eventi-e-aperitivi-fino-a-sera.html",
+     "data": "2026-11-13",
+     "tipo": "giornale",
+     "conferma": "trasloco tra febbraio e marzo 2027, 17 milioni"
+    },
+    {
+     "nome": "Vistanet",
+     "url": "https://www.vistanet.it/roma/2025/02/21/piazza-san-giovanni-di-dio-ok-a-delibera-su-nuovo-mercato/",
+     "data": "2025-02-21",
+     "tipo": "giornale",
+     "conferma": "il progetto: 105 posti (66 box da 16 mq, 20 da 24, 19 banchi per i produttori)"
+    },
+    {
+     "nome": "OpenStreetMap (Nominatim)",
+     "url": "https://nominatim.openstreetmap.org/",
+     "data": "2026-12-30",
+     "tipo": "posizione",
+     "conferma": "coordinate delle due piazze, circa 250 metri tra l'una e l'altra"
+    }
+   ],
+   "dubbi": "Le fonti non danno la fine dei lavori: RomaIT stima 2029-2030, ma non è una data ufficiale, quindi non si dice. Il giorno di partenza del cantiere cambia da una fonte all'altra: a voce «sono già partiti». I 70 che si spostano li danno RomaIT (operatori) e UrloWeb di novembre (box provvisori); quanti sono in tutto oggi non è certo. Il mercato di via Niccolini, a Monteverde Vecchio, è un altro: è già in un Perché…?"
+  }
+ ],
+ "testo": "Vicino a Monteverde c'è un laboratorio dove l'aria si respira solo dentro la tuta. È allo Spallanzani, inaugurato il diciassette dicembre. Serve a studiare i microbi più pericolosi, con la protezione più alta che c'è. In Italia è il primo di questo tipo. Però non ha ancora cominciato a lavorare. Il motivo ve lo diciamo, ma prima segui la nostra pagina. Dodici biologi e un tecnico devono ancora finire l'addestramento: ci vorrà qualche mese. A Monteverde Nuovo, invece, si prepara un trasloco. È il mercato di piazza San Giovanni di Dio. I lavori sono già partiti a due passi, in piazza Madonna della Salette. Una settantina di banchi dovrebbe spostarsi tra febbraio e marzo. Poi si costruisce il mercato nuovo, atteso da più di trent'anni. E da voi, a Monteverde, che cosa sta cambiando?",
+ "domanda": "E da voi, a Monteverde, che cosa sta cambiando?",
+ "didascalia": "Vicino a Monteverde c'è un laboratorio dove l'aria si respira solo dentro la tuta.\n\nÈ allo Spallanzani, inaugurato il 17 dicembre: il primo di questo tipo in Italia. Comincerà a lavorare tra qualche mese.\nA Monteverde Nuovo il mercato di piazza San Giovanni di Dio si prepara a traslocare in piazza Madonna della Salette, tra febbraio e marzo.\n\nE da voi, a Monteverde, che cosa sta cambiando?\nScrivilo nei commenti.\n\nFonti: Anagnia, Gold TV, La Capitale, Mondoreale, Ostia TV, Vivere Roma, UrloWeb, Abitare a Roma, RomaIT, Vistanet, OpenStreetMap.\nDisegni: Quartieri News.\n\n#Monteverde #MonteverdeNuovo #Roma #MonteverdeDaVicino #mercato",
+ "verifica": "confermato dopo la correzione: «finire l'addestramento» al posto di «imparare a starci dentro»; «una settantina di banchi», non tutti; «circa» 17 milioni. Dopo la verifica: seconda fonte aperta per la tuta con l'aria (Gold TV); i «più di trent'anni» tornano su tre fonti (La Capitale, UrloWeb di novembre, Abitare a Roma)",
+ "cercato": "Lasciate da parte: la ciclabile tra il Tevere e il Mattatoio aperta il 15 dicembre (il punto cade a Testaccio, fuori zona); la Casetta Garibaldina (lavori da consegnare a novembre, ma nessuna fonte aperta dice che è finita: da riguardare quando apre); il parcheggio di via Ettore Rolli (nessuna fonte aperta aggiornata); il viale di Villa Pamphilj per Isabella Grassi (novembre, non aperto); il Giardino del Teatro a Villa Pamphilj (niente di nuovo a dicembre); il tram 8 (nessun cambiamento nuovo trovato)."
+}
