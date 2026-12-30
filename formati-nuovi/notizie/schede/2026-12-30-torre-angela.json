@@ -1,0 +1,93 @@
+{
+ "id": "notizie-torre-angela-2026-12-30",
+ "quartiere": "torre-angela",
+ "scritta": "2026-12-30",
+ "vale_fino": "2027-01-12",
+ "stato": "testo pronto",
+ "gancio": "A Tor Bella Monaca, vicino a Torre Angela, una strada si fa più stretta. Apposta.",
+ "gancio_schermo": [
+  "A TOR BELLA MONACA",
+  "UNA STRADA SI FA",
+  "STRETTA. APPOSTA."
+ ],
+ "notizie": [
+  {
+   "titolo": "Via dell'Archeologia si stringe per le auto e si allarga per chi cammina",
+   "fatto": "Il 21 dicembre 2026 sono cominciati i lavori in via dell'Archeologia, a Tor Bella Monaca, su un tratto di 920 metri. La strada collega le torri, le scuole e i servizi al Grande Raccordo Anulare, e fu disegnata circa quarant'anni fa pensando alle auto. La parte per le auto diventa più stretta, per farle rallentare. I marciapiedi diventano più larghi, con basalto e travertino. Arrivano 16 attraversamenti pedonali con un'isola in mezzo, percorsi per chi non vede, pensiline nuove alle fermate del bus. Davanti a una scuola ci saranno panchine, aiuole e alberi di tiglio. I lavori li fa Anas con i soldi di Roma Capitale. Sulla stessa strada, il 10 novembre 2026, è stata inaugurata una torre nuova di 11 piani con 32 case popolari.",
+   "quartiere": "Tor Bella Monaca",
+   "luogo": "via dell'Archeologia",
+   "lat": 41.8746737,
+   "lon": 12.6315637,
+   "quando": "lavori cominciati il 21 dicembre 2026",
+   "numeri": [
+    {
+     "grande": "920 METRI",
+     "piccolo": "il tratto di strada che si rifà"
+    },
+    {
+     "grande": "16",
+     "piccolo": "attraversamenti con l'isola in mezzo"
+    },
+    {
+     "grande": "21 DICEMBRE",
+     "piccolo": "il giorno in cui sono partiti i lavori"
+    },
+    {
+     "grande": "11 PIANI",
+     "piccolo": "la torre nuova, inaugurata a novembre"
+    }
+   ],
+   "che_cambia": "Chi attraversa via dell'Archeologia avrà 16 passaggi più sicuri e marciapiedi più larghi; chi guida troverà il cantiere e poi una strada più stretta.",
+   "fonti": [
+    {
+     "nome": "Abitare a Roma",
+     "url": "https://abitarearoma.it/tor-bella-monaca-al-via-il-restyling-di-via-dellarcheologia-16-attraversamenti-protetti-e-marciapiedi-piu-larghi/",
+     "data": "2026-12-22",
+     "tipo": "giornale di zona",
+     "conferma": "lavori dal 21 dicembre, 920 metri, 16 attraversamenti, marciapiedi, tigli, strada disegnata circa quarant'anni fa per le auto"
+    },
+    {
+     "nome": "Canale Dieci",
+     "url": "https://canaledieci.it/2026/12/22/partiti-i-lavori-per-messa-in-sicurezza-della-strada-simbolo-di-tor-bella-monaca-le-novita-per-cittadini-e-guidatori/",
+     "data": "2026-12-22",
+     "tipo": "giornale",
+     "conferma": "lavori dal 21 dicembre, 920 metri, 16 attraversamenti, fermate, aiuole e tigli"
+    },
+    {
+     "nome": "Vivere Roma",
+     "url": "https://www.vivereroma.org/2026/12/28/notizie-dal-comune-e-dai-municipi-di-roma-28-dicembre-3-gennaio/222533",
+     "data": "2026-12-28",
+     "tipo": "giornale",
+     "conferma": "carreggiata più stretta, marciapiedi in basalto e travertino, pensiline, tigli, fine lavori non indicata"
+    },
+    {
+     "nome": "Il Faro Online",
+     "url": "https://www.ilfaroonline.it/2026/11/10/tor-bella-monaca-rinasce-la-corte-dellr5-32-nuove-case-popolari-e-spazi-per-il-quartiere/658190",
+     "data": "2026-11-10",
+     "tipo": "giornale",
+     "conferma": "torre nuova di 11 piani e 32 case in via dell'Archeologia, inaugurata il 10 novembre"
+    },
+    {
+     "nome": "Il Giornale del Lazio",
+     "url": "https://ilgiornaledellazio.it/tor-bella-monaca-zevi-via-alle-preassegnazioni-per-32-case-popolari/",
+     "data": "2026-11-10",
+     "tipo": "giornale (nota del Comune)",
+     "conferma": "torre inaugurata il 10 novembre, 32 case"
+    },
+    {
+     "nome": "OpenStreetMap (Nominatim)",
+     "url": "https://nominatim.openstreetmap.org/",
+     "data": "2026-12-30",
+     "tipo": "posizione",
+     "conferma": "coordinate di via dell'Archeologia (un punto della strada, non il centro del cantiere)"
+    }
+   ],
+   "dubbi": "Nessuna fonte dà la data di fine lavori: si dice. I dati sugli incidenti ci sono, ma non si raccontano. Il nome della scuola non si dice. «Una quarantina di anni fa» è solo su Abitare a Roma. Se le chiavi della torre nuova sono già state date non si sa: non si dice."
+  }
+ ],
+ "testo": "A Tor Bella Monaca, vicino a Torre Angela, una strada si fa più stretta. Apposta. È via dell'Archeologia, che collega le torri alle scuole. I lavori sono cominciati il ventuno dicembre, su un tratto di novecentoventi metri. La strada fu disegnata una quarantina di anni fa, pensando alle macchine. E adesso lo spazio tolto alle macchine a chi va? Ve lo diciamo, ma prima segui la nostra pagina. Va a chi cammina. Marciapiedi più larghi, di basalto e travertino. Sedici attraversamenti con un'isola in mezzo. E davanti a una scuola, panchine e alberi di tiglio. Quando finiranno i lavori, ancora non si sa. Intanto, sulla stessa strada, a novembre hanno inaugurato una torre nuova: undici piani, trentadue case popolari. E nella vostra via, a Torre Angela, che cosa è cambiato?",
+ "domanda": "E nella vostra via, a Torre Angela, che cosa è cambiato?",
+ "didascalia": "A Tor Bella Monaca, vicino a Torre Angela, una strada si fa più stretta. Apposta.\n\nIn via dell'Archeologia i lavori sono cominciati il 21 dicembre: meno spazio alle auto, marciapiedi più larghi, 16 attraversamenti con l'isola in mezzo e alberi di tiglio davanti a una scuola.\nSulla stessa strada, a novembre, è stata inaugurata una torre nuova con 32 case popolari.\n\nE nella vostra via, a Torre Angela, che cosa è cambiato?\nScrivilo nei commenti.\n\nFonti: Abitare a Roma, Canale Dieci, Vivere Roma, Il Faro Online, Il Giornale del Lazio, OpenStreetMap.\nDisegni: Quartieri News.\n\n#TorBellaMonaca #TorreAngela #Roma #TorreAngelaDaVicino",
+ "verifica": "confermato dopo la correzione: «la strada delle torri» sembrava un soprannome inventato, ora «che collega le torri alle scuole»; la fine dei lavori sulla strada è detta prima della torre nuova, che è già finita; «davanti a una scuola». Canale Dieci e Il Giornale del Lazio aperti nella ricerca, non riaperti nella verifica; coordinate di OpenStreetMap non riverificate",
+ "cercato": "Una notizia sola, perché il resto non bastava. Lasciate da parte: la ciclabile, lo skate park e la piazza di largo Domenico delle Greche (lavori annunciati per il 7 ottobre, nessuna conferma che siano partiti, e la ciclabile di Giardinetti è contesa); il museo MAUT nella Torre Vergata (svelata il 14 luglio, apertura annunciata per settembre, nessuna conferma: da riprendere, è bellissima); la casa dell'acqua di via Celio Caldo a Torre Angela (è del 28 luglio); ClicBus dal 14 dicembre (zone di Borghesiana e Corcolle, non di questa pagina); la Vela di Calatrava (maggio); i treni nuovi della metro C (nel 2027); lo spettacolo del 1° gennaio al teatro Tor Bella Monaca (sta nel weekend). Niente di dicembre trovato per Torre Maura, Giardinetti, Torrenova e Torre Gaia."
+}
