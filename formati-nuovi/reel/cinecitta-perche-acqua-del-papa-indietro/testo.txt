@@ -1,0 +1,30 @@
+Al Parco degli Acquedotti ce n'è uno che andava al contrario!
+È l'Acquedotto Felice, vicino a Cinecittà. Aprono l'acqua, e quella torna indietro!
+Nel 1585 Papa Sisto Quinto vuole l'acqua sui colli di Roma, e nella sua villa!
+Felice è lui: il Papa si chiama Felice Peretti.
+Ma l'architetto sbaglia i conti della pendenza. Centomila scudi, buttati!
+E adesso, come si convince l'acqua ad andare a Roma?
+La risposta arriva: ma prima, segui la nostra pagina!
+Si riparte da più in alto! Un altro architetto trova sorgenti nuove.
+E per costruirlo, butta giù un pezzo degli archi degli antichi Romani!
+Nell'agosto del 1586, la sorella del Papa gli porta una bottiglia: è la prima acqua!
+La controllano i farmacisti. E che dicono, al Papa? È la migliore di Roma!
+E tu, sotto quegli archi, ci giocavi da bambino?
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: «al Parco degli Acquedotti ce n'è uno che andava al contrario» (le barchette partono verso Roma e a 1,1 s l'acqua le riporta indietro; la freccia si gira)
+
+FONTI (trovate con WebSearch e aperte il 30/12/2026; Wikipedia letta con l'API ufficiale e la firma del progetto)
+- Roman Monographies, «The many waters of Rome», parte IV https://www.oocities.org/it/mp_pollett/roma-aq4.htm : l'altezza dei condotti sbagliata, l'acqua a un certo punto torna indietro; Fontana trova sorgenti vicine ma piu' in alto; Felice Peretti
+- Wikipedia, «Fontana dell'Acqua Felice»: errori di calcolo sulla pendenza, l'acqua «si faceva retrograda al suo disegno, tornando indietro»; 100.000 scudi spesi invano; relazione di Fontana («molte migliaia di tasti», acque di maggior livello); agosto 1586, Camilla Peretti porta la bottiglia; farmacisti di Castel Sant'Angelo, la migliore di Roma, «forse con una qualche cortigianeria»; colli Viminale e Quirinale e Villa Montalto
+- Wikipedia, «Acquedotto Felice»: 1585-1587, gravi errori di progettazione, Giovanni Fontana, distrutte parti di Marcia, Tepula e Iulia
+- Wikipedia (inglese), «Acqua Felice»: pendenza sbagliata, sorgenti troppo basse, migliaia di scavi di prova verso Palestrina e Colonna, la bottiglia dell'agosto 1586
+- Waidy https://waidy.it/en/voice-from-city/felice-aqueduct.html : l'errore di pendenza, l'acqua destinata a tornare indietro; l'acquedotto fa parte del Parco degli Acquedotti; distrutte parti di Marcio, Tepulo e Iulio
+- Turismo Roma https://turismoroma.it/en/node/43921 : via Lemonia, Bortolani e poi Giovanni Fontana
+- Ancient History Sites https://www.ancient-history-sites.com/?p=122770 : errori di progetto, Fontana, circa 18 mesi
+DETTO CON PRUDENZA: a voce solo «l'architetto» (il cognome cambia: Bartolani, Bortolani, Bartolini); le sorgenti «piu' in alto» senza nome del posto
+NON DETTO: il Papa «furioso» (sta solo in Roman Monographies), l'anno di fine (1586 o 1587 secondo le fonti), chi disegno' la fontana del Mose' (fonti diverse)
+ZONA: Parco degli Acquedotti, Appio Claudio = pagina Cinecittà (ricerca.py dove)
+DISEGNO: tutto disegnato da noi; barchette, frecce, buche con le bandierine, il conto «7 + 5 = 13», i sacchi e l'antico Romano che protesta sono messe in scena; le case e la villa sono di fantasia
+VOCE: prima lettura Umbriel scartata (troppo lunga, e «cerca» suonava «circa»: lo dice vocali.py); seconda Umbriel su testo accorciato scartata («acquedotti» suonava «acquidotti»); terza Vindemiatrix (Gemini), quella usata, 1777 token; cut.py calma
+MONTAGGIO: musica chi-era-rinascimento-seicento-01; crea_viaggio; eventi.mjs con effetti.fx (qui salvato); dal magazzino in kit/sfx: acqua (chi-era-piena-del-fiume-01), spruzzo e spruzzino (formati-nuovi-spruzzo-grande e -piccolo), sassi (esperimento-sassi-01), ding (vip-ding-01), bolle (formati-nuovi-sottacqua-bolle-01), pallone (esperimento-pallonata-01), ragazzi (chi-era-ragazzi-in-cortile-01)
+PEZZI RIUSABILI nella scena: terreno con profilo libero (GX, G, terreno), acqua in un condotto qualsiasi con verso e velocita' (acqua, condotti), arco di tufo (B.arco), archi antichi che crollano (B.ant, B.rud, antichi), Papa con triregno (papa), gorgiera, spruzzo di gocce (spruzzo), barchetta di carta (barca), geyser della sorgente (alture), bottiglia, farmacia con vasi e alambicco, pozzo con le monete, bambini con il pallone
