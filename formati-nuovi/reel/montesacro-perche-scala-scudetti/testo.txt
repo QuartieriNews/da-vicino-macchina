@@ -1,0 +1,28 @@
+A Montesacro c'è una scala che cambiava squadra!
+È in via Tremiti: quasi cento gradini, ripidissimi.
+Nel 1983 la Roma di Falcao e Conti vince lo scudetto.
+E alcuni tifosi dipingono i gradini di giallo e di rosso!
+Nel 2000 lo vince la Lazio. Pochi giorni, e la scala è bianca e azzurra!
+Ma dura un anno: nel 2001 vince di nuovo la Roma, e si ridipinge tutto!
+E dopo? Di che squadra è diventata?
+Ma prima di scoprirlo, segui la nostra pagina!
+Di Giacomo Leopardi!
+Nel 2021, dopo un lungo restauro, sui gradini arriva L'infinito.
+Un verso ogni quattro scalini: per leggerlo tutto, ti tocca salire!
+Sempre caro mi fu quest'ermo colle... e il colle te lo fai a piedi!
+L'ultimo verso finisce nel mare. E la scala, guarda un po', parte da viale Tirreno!
+Tu, quella scala, di che colore te la ricordi?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «c'è una scala che cambiava squadra» (dal primo fotogramma i gradini si ridipingono: giallorossi, biancoazzurri, di nuovo giallorossi; un pallone rotola giu')
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda montesacro--perche--perche-una-scalinata-di-montesacro-ha-cambiato-colore-a-ogni)
+- Andrea Gaddini, La scalinata dell'Infinito https://www.andreagaddini.it/scalinata_Infinito.html : 99 gradini da viale Tirreno a via Brennero; giallorossa nel 1983, biancazzurra nel 2000, giallorossa nel 2001; cita Marco Lodoli («alcuni entusiasti tifosi dipinsero i profili dei gradini di giallo e di rosso», la Roma di Falcao e Conti; un grande scudo tricolore in mezzo alla scala); restauro settembre 2020 - febbraio 2021; un verso ogni quattro gradini, dipinto dal basso verso l'alto, si legge salendo; inaugurazione 18/6/2021
+- Vedi Roma in bici, Montesacro (30/5/2010) https://www.vediromainbici.it/Storico/Testi%202010/2010.05.30%20Montesacro.htm : «la scalinata degli opposti scudetti, quella ripidissima»; azzurra «nei giorni immediatamente successivi» allo scudetto della Lazio (2000), l'anno dopo gialla e rossa per la Roma di Capello e Batistuta; da Marco Lodoli, Repubblica, 8/12/2002; dice 90 scalini
+- Eco in citta' (18/6/2021) https://www.ecoincitta.it/versi-infinito-di-leopardi-a-montesacro/ : 99 gradini, Giovanni Cesi (Mr. Ent), associazioni, «grandi interventi strutturali»
+- Fanpage (18/5/2021) https://www.fanpage.it/roma/sempre-caro-mi-fu-questermo-colle-linfinito-di-leopardi-sulla-scalinata-di-via-tremiti/ : Mr. Ent, le tre associazioni, viale Tirreno e via Brennero
+NON DETTO: il tricolore del 1982 per il Mondiale (solo in Gaddini); quanti gradini esatti (99 o 90: «quasi cento»); che i versi ci siano ancora oggi (nessuna fonte recente); la critica di un assessore («un pugno in un occhio»), politica
+DISEGNO: gli strati di vernice sotto la strada, il calendario di maggio, il telo, il pallone e il mare in cima sono immagini, non rilievi; nessuno stemma e nessun marchio, solo colori; i versi sono quelli veri (Leopardi, pubblico dominio), nell'ordine dal basso verso l'alto
+ZONA: Monte Sacro -> Montesacro (ricerca.py dove)
+VOCE: Umbriel (Gemini), una lettura, 2037 token. cut.py calma
+MONTAGGIO: CODA=1.6; musica vip-swing-swing-01; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx; dal magazzino in kit/sfx (sfumati): chi-era-arena-di-gladiatori-03 (4,4 s) = folla-01, chi-era-pennellate-01 (2,2 s) = pennello-01, chi-era-mare-e-gabbiani-01 (3,8 s) = mare-01, esperimento-pallonata-01 (0,9 s) = pallone-01; render con 3 processi (5 minuti)
+PEZZI RIUSABILI nella scena: scala vista da davanti con le mani di vernice a tempo (gradini, scala, mano, colore), pennellessa, pennello, secchio, bandiera, scudo tricolore, palla che rotola giu' per la scala, sciarpa a strisce, strati di vernice con le colate (strato, colate), telo e ponteggio, calendario, onde, barchetta di carta, pesce, targa della via

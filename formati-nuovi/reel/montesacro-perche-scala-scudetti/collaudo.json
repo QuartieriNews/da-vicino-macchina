@@ -1,0 +1,40 @@
+{
+ "nome": "mt-scala",
+ "rubrica": "perche",
+ "durata": 66.6,
+ "quando": "2026-12-31T19:15",
+ "movimento": 11.21,
+ "cambi": 69,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 6.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.19,
+ "prima_frase": "A Montesacro c'è una scala che cambiava squadra!",
+ "ultima_frase": "Tu, quella scala, di che colore te la ricordi?",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.65,
+ "segui": [
+  34.7,
+  0.52
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  34.2,
+  0.51
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "la scala cambia colore gia' nei primi 3 secondi; viaggio negli strati di vernice fino al 1983 e ritorno; versi veri leggibili; il calendario di maggio e' solo un'immagine dei pochi giorni"
+}
