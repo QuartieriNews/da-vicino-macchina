@@ -1,0 +1,40 @@
+{
+ "nome": "ms-nave",
+ "rubrica": "perche",
+ "durata": 67.6,
+ "quando": "2026-12-31T16:52",
+ "movimento": 7.93,
+ "cambi": 49,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.6,
+ "inizio_movimento": 6.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.63,
+ "prima_frase": "A Montesacro, un giorno, è arrivata una nave dal mare!",
+ "ultima_frase": "Tu, sull'Aniene, hai mai visto passare una barca?",
+ "parole_al_minuto": 123,
+ "pausa_media_s": 0.66,
+ "segui": [
+  33.1,
+  0.49
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  32.8,
+  0.48
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "una nave dal mare a Montesacro e' un'immagine che ferma; Ponte Nomentano si riconosce subito; tempesta, bufali e finestre danno una sorpresa ogni 6-8 secondi; data, uomini e minuti stanno in due fonti"
+}

@@ -1,0 +1,30 @@
+A Montesacro, un giorno, è arrivata una nave dal mare!
+E a bordo aveva due obelischi!
+È il 1839. Li vuole il principe Torlonia, per la sua villa sulla Nomentana.
+Sembrano egiziani, ma il granito viene dal Lago Maggiore.
+Per fiumi e canali arrivano a Venezia. Poi la nave fa il giro dell'Italia.
+E prende pure una tempesta!
+Ma come ci arriva, una nave, fino a Montesacro?
+Ma prima di scoprirlo, segui la nostra pagina!
+Risale il Tevere, e poi l'Aniene. In campagna la tirano i bufali!
+Dentro Roma, invece, la tirano gli uomini. E la gente guarda dalle finestre.
+Il 26 dicembre è a Sacco Pastore: 130 uomini la portano a riva in 25 minuti!
+E i geroglifici? Li ha scritti un prete: parlano dei Torlonia!
+Tu, sull'Aniene, hai mai visto passare una barca?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «a Montesacro, un giorno, è arrivata una nave dal mare» (dal primo fotogramma un veliero che entra di corsa nell'Aniene, le anatre che scappano, Ponte Nomentano dietro; scritta «che ci fa una nave?»)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda della ricerca montesacro--perche--perche-una-nave-da-mare-fu-tirata-in-secca-a-sacco-pastore)
+- Andrea Gaddini, Gli obelischi Torlonia https://www.andreagaddini.it/obelischi.html : tutto il viaggio (Baveno, Milano, Po, Venezia 15/8/1839, trabaccolo «Fortunato» del capitano Alessandro Cialdi, tempesta e riparo a Durazzo, Fiumicino 2/10), bufali in campagna e uomini in città, i romani alle finestre, 26/12/1839 a Sacco Pastore «a valle di ponte Nomentano», 130 uomini, 25 minuti, cannoni e bande, arrivo alla villa il 9/1/1840; testo dei geroglifici (padre Ungarelli): «Alessandro Torlonia duca di Ceri ha fatto tagliare dalla cava di Baveno… due nobili obelischi»
+- Roma2pass, Storia degli obelischi di Villa Torlonia https://www.roma2pass.it/villa-torlonia/obelischi-di-villa-torlonia/storia/ : stesso viaggio, tempesta, bufali e uomini, finestre, 26/12/1839, 130 uomini, 25 minuti, cannoni e bande; geroglifici del barnabita Ungarelli
+- More Rome (09/12/2024) https://more-rome.com/2024/12/09/gli-obelischi-di-villa-torlonia/ : granito rosa di Baveno, Fortunato, uomini e animali, Sacco Pastore, Ungarelli; riporta anche il testo dei geroglifici («fece navigare i due obelischi dal Ticino sino a Roma»)
+- TRC Giornale, Alessandro Cialdi (28/09/2026) https://trcgiornale.it/la-poliedrica-figura-di-alessandro-cialdi-tra-scienza-e-arte-della-navigazione/ : Cialdi, il trabaccolo Fortunato, geroglifici di Ungarelli
+- Roma2pass, Ponte Nomentano https://www.roma2pass.it/ponte-nomentano/ : la nave attracca vicino al ponte «dopo aver risalito il Tevere dalla foce e un tratto di Aniene»
+LE FONTI NON SONO D'ACCORDO su: tipo di nave (trabaccolo per tre, «piroscafo» per Roma2pass/Ponte Nomentano): detto solo «nave»; giorno di arrivo alla villa (9 gennaio per due fonti): non detto
+NON DETTO: come passò sotto i ponti di Roma (nessuna fonte lo spiega); quanto durò la risalita
+UN PRETE = padre Luigi Maria Ungarelli, barnabita, egittologo: scrisse il testo, non lo incise lui (nel disegno ha una penna)
+DISEGNO: Ponte Nomentano, le vele aperte nell'Aniene, l'Egitto di tela, il cartello alla foce, le case sul Tevere, la folla sono messe in scena; la carta d'Italia è semplificata (costa di oggi, percorso dalle fonti)
+ZONA: Sacco Pastore -> Montesacro (ricerca.py dove; nuove.py dove 41.9355 12.5310)
+VOCE: Vindemiatrix (Gemini), una lettura, 1970 token. cut.py calma. Tolta dall'audio la riga «Oggi gli obelischi sono a Villa Torlonia» per stare nella durata: il posto si legge a schermo
+MONTAGGIO: CODA=1.6; musica vip-pianoforte-avventuroso-01; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx; dal magazzino in kit/sfx (sfumati): formati-nuovi-tuono-01 = tuono-01, chi-era-nave-a-vela-nel-mare-grosso-01 (3,6 s) = mare-01, chi-era-mucche-nella-stalla-01 (2,6 s) = muggito-01, chi-era-cannone-navale-01 (2,5 s) = cannone-01, chi-era-applausi-all-opera-01 (3,6 s) = applausi-01; render con 3 processi, da solo in una chiamata (lanciato in secondo piano si e' annullato: render_cancelled_parent_exited)
+PEZZI RIUSABILI nella scena: nave a vela con le vele che si arrotolano e la stiva aperta (nave, stiva), obelisco con i segni, acqua in sezione con i pesci, tempesta con fulmini, Ponte Nomentano (ponte), bufali (bufalo), case sul fiume con la gente alla finestra (casaFiume), squadra che tira la corda, carta d'Italia con percorso (stanzaCarta), fondale che cade, Villa Torlonia, anatre, barca di carta
