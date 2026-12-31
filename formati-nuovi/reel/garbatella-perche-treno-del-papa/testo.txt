@@ -1,0 +1,32 @@
+Perché all'Ostiense il treno del Papa sta dentro una centrale elettrica?
+È un treno vero! Con il balcone, il trono, e perfino una chiesa.
+Un regalo per Pio Nono, fatto in Francia nel 1858.
+Il balcone serve per le benedizioni. Dal treno!
+Nel 1870 Roma diventa italiana, e il treno finisce in una rimessa.
+Nel 1951 lo portano a Palazzo Braschi, a piazza Navona.
+Ma un treno, come lo fai entrare in un palazzo?
+Ma prima di scoprirlo, segui la nostra pagina!
+Butti giù un pezzo di muro!
+E lì resta quasi sessant'anni.
+Poi il museo rivuole quelle stanze. E per farlo uscire?
+Si rompe il muro un'altra volta!
+Così il treno trasloca qui, vicino alla Garbatella, alla Centrale Montemartini.
+Dove c'erano le caldaie, adesso c'è il treno del Papa.
+E il tuo primo viaggio in treno, dove ti ha portato?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «il treno del Papa sta dentro una centrale elettrica?» (dal primo fotogramma il Papa saluta dal balcone dorato del treno che entra nella centrale; al quarto secondo si accende l'insegna CENTRALE ELETTRICA)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda della ricerca garbatella--perche--perche-all-ostiense-il-treno-del-papa-e-parcheggiato-in-una-)
+- Turismo Roma https://turismoroma.it/it/pagina/il-treno-di-pio-ix-centrale-montemartini : dono delle società Pio Centrale e Pio Latina, Francia, balconata, sala del trono, cappella; Palazzo Braschi 1951; spostato perché le carrozze escludevano l'accesso da piazza Navona e per recuperare la vista sulla Fontana dei Fiumi; dal 2016 alla Montemartini
+- Ferrovie.it, 3/11/2016 https://www.ferrovie.it/portale/articoli/4301/pdf : 1858, breccia nel muro nel 1951 e di nuovo per uscire, «quasi 60 anni», sala caldaie
+- Centrale Montemartini, Sala del Treno di Pio IX https://www.centralemontemartini.org/en/node/236689 e comunicato 2016 (PDF): ex sala caldaie n. 2, carrozze costruite nel 1858
+- Avvenire, 11/2016 https://www.avvenire.it/agora/pagine/il-treno-di-pio-ix-arriva-alla-centrale-montemartini : «abbattendo una parete su piazza Navona», prima centrale elettrica pubblica romana
+- Fogli d'Arte, 3/2/2009 https://www.foglidarte.it/archivio2007-2010/149-Il%20Treno%20di%20Pio%20IX.pdf : 1951 «squarcio» sulla facciata, muro abbattuto di nuovo, la loggia serviva per le benedizioni, il museo aveva bisogno di spazio
+CONTRADDIZIONE: l'uscita da Palazzo Braschi e' del 2008 per Fogli d'Arte (articolo del 2009) e del 2010 per Ferrovie.it: l'anno non si dice; «quasi sessant'anni» vale per tutte e due
+NON DETTO: i viaggi del Papa (tragitto 1859 fino a Cecchina), le ruote a carrelli, il passaggio a Civitavecchia, Castel Sant'Angelo 1911, via dei Cerchi 1930
+FOTO: «Pio IX affacciato dal treno papale», Michele Danesi, 1863, stazione di Velletri, Museo di Roma, pubblico dominio (magazzino immagini/perche-garbatella-pio-ix-treno-papale-1863.jpg). Nel reel: convert <foto a 1920> -crop 1340x1010+290+400 +repage -resize 1100x assets/img/pio.jpg
+DISEGNO: forme e colori delle carrozze presi dalle foto su Commons (blu e oro, colonne tortili, tende blu; la cappella color bronzo e argento); la fabbrica del 1858, il camion, i mattoni e il custode sono invenzioni del racconto; sotto piazza Navona ci sono gli archi dello stadio di Domiziano
+ZONA: Ostiense = Garbatella (ricerca.py dove)
+VOCE: Umbriel (Gemini), una lettura, 1677 token; cut.py calma. Riga 9: la voce diceva male «dentro» («E lì dentro resta»), parola tolta con un taglio tra 0,215 e 0,560 s; il testo ora e' «E lì resta quasi sessant'anni»
+MONTAGGIO: musica vip-pianoforte-giocoso-01; PAUSE="4:1.25,9:0.9" CODA=1.5; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx (qui salvato); dal magazzino in kit/sfx: esperimento-treno-01 = treno-01, chi-era-campane-di-chiesa-03 = campana-01, chi-era-applausi-all-opera-01 = applausi-01
+PEZZI RIUSABILI nella scena: treno di Pio IX in tre carrozze (loggia aperta con chi ci sta sopra, sala del trono e cappella che si aprono con squarcio), papa in burattino, centrale elettrica in sezione (centrale, caldaia, cavi), gazometro, piramide Cestia, palazzo in sezione con muro di mattoni che crolla e si rifa' (mattoni), carrello e camion, cielo con giorno e notte (notte, cielo), biglietto del treno con le destinazioni che girano, foto d'archivio con nastro adesivo e cerchio rosso (foto)

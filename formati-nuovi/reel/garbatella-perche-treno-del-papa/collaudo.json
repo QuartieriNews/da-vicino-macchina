@@ -1,0 +1,40 @@
+{
+ "nome": "ga-treno",
+ "rubrica": "perche",
+ "durata": 64.1,
+ "quando": "2026-12-31T04:26",
+ "movimento": 11.65,
+ "cambi": 73,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 10.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.39,
+ "prima_frase": "Perché all'Ostiense il treno del Papa sta dentro una centrale elettrica?",
+ "ultima_frase": "E il tuo primo viaggio in treno, dove ti ha portato?",
+ "parole_al_minuto": 135,
+ "pausa_media_s": 0.74,
+ "segui": [
+  26.7,
+  0.42
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  35.0,
+  0.55
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Papa sul treno che entra in una centrale elettrica: strano e chiaro anche senza audio. La foto vera del 1863 dopo il disegno e il muro rotto due volte sono i momenti migliori. Tanti spostamenti di telecamera tra 26 e 31 secondi."
+}
