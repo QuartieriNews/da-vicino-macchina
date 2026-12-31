@@ -8,42 +8,54 @@
  "date": "23 e 24 gennaio",
  "eventi": [
   {
-   "tipo": "bambini",
-   "quando": "SAB 23 + DOM 24 GEN",
-   "quando_didascalia": "sabato 23 e domenica 24, 17:00",
-   "ore": "17:00",
-   "titolo": "ZEUS E IL FUOCO DEGLI DEI",
-   "luogo": "Teatro Verde",
-   "indirizzo": "circonvallazione Gianicolense 10",
-   "frase": "attori e pupazzi, dai 5 anni",
+   "tipo": "musica",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 21:30 (il locale apre alle 20)",
+   "ore": "21:30",
+   "titolo": "FRANCK ARMOCIDA DAL VIVO",
+   "titolo_didascalia": "FRANCK ARMOCIDA DAL VIVO, con l'album «Lo spettacolo dei burattini»",
+   "luogo": "Boogie Club",
+   "indirizzo": "via Gaetano Astolfi 63",
+   "frase": "pop, elettrorock e musica dei Balcani",
    "bollo": [
-    "12 €"
+    "7 €"
    ],
-   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro Verde: Zeus e il fuoco degli dei. Qualcuno ha rubato il fuoco, e Zeus è furioso. In scena sono solo in due, e fanno tutti.",
-   "ancora": "Zeus e",
-   "luogo_detto": "al Teatro",
+   "voce": "Sabato, alle {21:30|nove e mezza}, al {Boogie Club|Bughi Club}, al Portuense: {Franck Armocida|Frank Armocida} dal vivo, con chitarra e batteria. Il disco si chiama Lo spettacolo dei burattini. Ma i burattini non ci sono.",
+   "ancora": "Frank Armocida",
+   "luogo_detto": "al Bughi",
    "intermezzo": "quanto-costa",
-   "risposta": "{12|Dodici} euro.",
-   "prezzo": "12 €, dai 5 anni",
-   "_fonte": "https://www.teatroverde.it/spettacolo/40542/",
-   "_controllo": "28/12: giorni e ora dalla pagina dello spettacolo, prezzo dalle informazioni per le famiglie",
+   "risposta": "{7|Sette} euro.",
+   "prezzo": "7 € di servizio in sala, posti limitati: prenotazioni 333 1279800",
+   "zona": "Portuense",
+   "_fonte": "https://www.boogieclub.it/eventi/franck-armocida-lo-spettacolo-dei-burattini-sabato-boogie-club/",
+   "_controllo": "31/12: data, ora (apertura 20, musica 21:30), formazione, genere e 7 € dalla pagina del locale. È a pochi minuti: il posto libero dentro la zona (laboratorio di terracotta al Casale dei Cedrati, 40 € a testa) costa troppo",
    "_nota": ""
   },
   {
-   "tipo": "teatro",
-   "quando": "SAB 23 + DOM 24 GEN",
-   "quando_didascalia": "sabato 23 alle 19, domenica 24 alle 17",
-   "titolo": "IL VIALE DEL TRAMONTO",
-   "luogo": "Teatro Vascello",
-   "indirizzo": "via Giacinto Carini 78",
-   "frase": "sabato alle 19, domenica alle 17",
-   "voce": "Al Teatro Vascello: Il viale del tramonto. Una diva dimenticata, il suo cameriere, e uno sceneggiatore senza un soldo. Sabato alle {19|sette}, domenica alle {17|cinque}.",
-   "ancora": "Il viale",
-   "luogo_detto": "Al Teatro",
-   "prima": "e-la-sera",
-   "prezzo": "Biglietti su vivaticket.com",
-   "_fonte": "https://www.turismoroma.it/it/eventi/il-viale-del-tramonto",
-   "_controllo": "28/12: giorni e orari da Turismo Roma; il sito del teatro non si è aperto, il prezzo non è verificato e non si dice",
+   "tipo": "mercatino",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, dalle 7 alle 14",
+   "ore": "7 – 14",
+   "titolo": "PORTA PORTESE",
+   "titolo_didascalia": "IL MERCATO DI PORTA PORTESE",
+   "luogo": "piazza Ippolito Nievo",
+   "indirizzo": "via Ettore Rolli e via Portuense",
+   "frase": "si tratta, e si paga in contanti",
+   "bollo": [
+    "INGRESSO",
+    "LIBERO"
+   ],
+   "voce": "Domenica, dalle {7|sette} alle {14|due}, Porta Portese, da piazza Ippolito Nievo in giù: centinaia di banchi, vestiti, dischi, mobili, biciclette. Chi arriva presto, sceglie. Chi arriva tardi, almeno, tratta.",
+   "ancora": "Porta Portese",
+   "luogo_detto": "piazza Ippolito",
+   "prima": "e-domenica",
+   "prezzo": "Ingresso libero, ogni domenica",
+   "foto": "scritto-qui-marconi-porta-portese-rome.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.35,
+   "zona": "rione Trastevere",
+   "_fonte": "https://vintagery.it/mercatini/porta-portese-roma",
+   "_controllo": "31/12: «ogni domenica mattina, tutto l'anno», dalle 7 alle 14, ingresso gratuito e la data del 24/1 da vintagery.it; strade, storia e banchi anche da turismoroma.it/it/luoghi/mercato-di-porta-portese. La mappa lo mette nel rione Trastevere, il registro delle zone lo dà a Monteverde",
    "_nota": ""
   },
   {
@@ -62,6 +74,6 @@
    "_nota": ""
   }
  ],
- "fonti": "teatroverde.it, Teatri in Comune, Turismo Roma",
- "pronta": "2026-12-28 07:01"
+ "fonti": "boogieclub.it, vintagery.it, Turismo Roma",
+ "pronta": "2026-12-31 06:58"
 }
