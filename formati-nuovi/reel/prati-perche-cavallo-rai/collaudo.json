@@ -1,0 +1,40 @@
+{
+ "nome": "prati-cavallo-rai",
+ "rubrica": "perche",
+ "durata": 67.2,
+ "quando": "2026-12-31T00:59",
+ "movimento": 8.59,
+ "cambi": 54,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.8,
+ "picco": -1.8,
+ "inizio_movimento": 5.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.05,
+ "prima_frase": "Perché, vicino al rione Prati, il cavallo della Rai è rimasto solo?",
+ "ultima_frase": "Secondo te, la Rai ci torna davvero?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.66,
+ "segui": [
+  38.1,
+  0.57
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  37.9,
+  0.56
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il cavallo rimasto solo si capisce anche senza audio; la coda tagliata e risaldata e' il pezzo forte. Gli ultimi secondi sono un po' piu' fermi dell'autostrada."
+}

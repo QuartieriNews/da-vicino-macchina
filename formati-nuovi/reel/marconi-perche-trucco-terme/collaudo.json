@@ -1,0 +1,40 @@
+{
+ "nome": "marconi-trucco-terme",
+ "rubrica": "perche",
+ "durata": 65.6,
+ "quando": "2026-12-31T01:45",
+ "movimento": 7.78,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 5.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.03,
+ "prima_frase": "Perché sotto una strada del quartiere Marconi c'erano dei cucchiaini per il trucco?",
+ "ultima_frase": "E tra duemila anni, nel tuo beauty, che cosa troveranno?",
+ "parole_al_minuto": 136,
+ "pausa_media_s": 0.66,
+ "segui": [
+  30.7,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  30.5,
+  0.46
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Cucchiaini per il trucco sotto la strada: domanda strana e subito visibile. Le stanze che si accendono e il beauty del futuro sono i pezzi migliori. Nella mappa i carri coprono un po' i nomi delle strade."
+}
