@@ -97,7 +97,7 @@ def monta(S):
         r,R=W.trova(NP+c,S["prima_frase"] if i==0 and S.get("prima_frase") else piatto(s.replace("{q}",q[1])))
         if i: t=max(t+.38,fine+(.10 if i<4 else -.12 if i<6 else -.28))
         w0=R["parole"][0][1]; mix.append(dict(n=VN+NP+c,r=r,t=round(max(0,t-w0),3))); fine=t-w0+R["parole"][-1][2]
-        b=(S["prima_frase"].replace(", ",",|").replace(" che","|che") if i==0 and S.get("prima_frase") else s.replace("{q}",q[1].replace("quartiere ","quartiere|") if len(q[1])>20 else q[1])).replace(",|",", ").split("|"); m=max(map(len,b)); fs=min(104 if len(b)<3 else 96,int(900/(m*.545+1.25))); fs=max(70,min(120 if m<7 else 104,fs))
+        b=(S["prima_frase"].replace(", ",",|").replace(" che","|che") if i==0 and S.get("prima_frase") else s.replace("{q}",re.sub(r"(quartier[ei]) ",r"\1|",q[1]) if len(q[1])>20 else q[1])).replace(",|",", ").split("|"); m=max(map(len,b)); fs=min(104 if len(b)<3 else 96,int(900/(m*.545+1.25))); fs=max(70,min(120 if m<7 else 104,fs))
         chat.append(dict(t=round(t,3),cade=round(t-.05,3),chi=c,nome=NOMI[c],s="\n".join(b),fs=fs,x=X[i%9],y=-140,vy=30,a=AN[i%9])); sfx.append(dict(f="blob-0%d.wav"%(i%4+1),t=round(t+.42,3) if i else .06,g=-9,rate=[.65,.9,.72,.8][i%4] if i else 1))
     chat[0].update(y=720,vy=.01,a=0,va=.012,primo=1,cade=round(chat[1]["t"]-.13,3))
     pio=dict(da=round(chat[min(5,len(chat)-1)]["t"]+.1,3),a=round(max(fine+.35,chat[min(5,len(chat)-1)]["t"]+1.6),3),n=S.get("pioggia",52),frasi=a["pioggia"])
@@ -162,7 +162,7 @@ def monta(S):
         Image.fromarray(np.clip(np.random.default_rng(3).normal(200,34,(960,540)),0,255).astype("uint8")).resize((1080,1920)).convert("RGB").save(f"{D}/assets/grana.png")
     h=open(f"{Q}/modello/index.html",encoding="utf8").read()
     for k,v in dict(DUR=DUR,QUARTIERE=q[0],HANDLE=piano["handle"],TITOLO=f"Il weekend · {nome_pagina(S)}").items(): h=h.replace("%"+k+"%",str(v))
-    if S["quartiere"]=="cassia": h=h.replace("le storie del quartiere, ogni giorno","le storie dei quartieri, ogni giorno")   # Cassia non e' un quartiere (Riccardo, 26/12)
+    if S["quartiere"] in ("cassia","torrino","trieste-salario","primavalle"): h=h.replace("le storie del quartiere, ogni giorno","le storie dei quartieri, ogni giorno")   # Cassia non e' un quartiere (Riccardo, 26/12)
     open(f"{D}/index.html","w",encoding="utf8").write(h)
     subprocess.run([sys.executable,f"{L}/tools/mix.py",D],check=True); subprocess.run(["node",f"{Q}/modello/sim.cjs",D],check=True)
     print(f"{n}: {DUR} s; saluto {sal[0][1]:.1f}; "+"; ".join(f"evento {i+1} {e['t']['da']:.1f}-{e['t']['a']:.1f}" for i,e in enumerate(EV))+f"; finale {tDec:.1f}; copertina consigliata {EV[0]['t']['a']-.6:.1f}")

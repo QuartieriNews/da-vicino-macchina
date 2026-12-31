@@ -1,17 +1,19 @@
 {
  "_": "Le DUE scenette di «Ve la buco!», uguali per tutti i quartieri (Riccardo, 24/12, 18:45: «v'a buco» e «nun è 'no stadio», solo queste due varianti). Non se ne aggiungono altre. In «buco» le due frasi della nonna sono invertite. n = Nannina (nonna, Gemini Live voce Sulafat), k = Mirko (ragazzino, Zephyr). {Q} soggetto («Centocelle»), {A} luogo («a Centocelle»). «|» va a capo nel fumetto; {scritto|detto} quando sullo schermo il nome va scritto giusto. Le battute sono sempre sei, nello stesso ordine: urlo, rimprovero, scusa, minaccia, domanda, «Ar campo!».",
  "quartieri": {"prati": ["PRATI", "Er rione Prati", "Ner rione Prati", "pratidavicino", "de Prati"], "ostia": ["OSTIA", "Ostia", "A Ostia", "ostiadavicino", "de Ostia"], "monteverde": ["MONTEVERDE", "Monteverde", "A Monteverde", "monteverde.davicino", "de Monteverde"], "garbatella": ["GARBATELLA", "'A Garbatella", "Aa Garbatella", "garbatelladavicino", "d'aa Garbatella"], "centocelle": ["CENTOCELLE", "Centocelle", "A Centocelle", "centocelledavicino", "de Centocelle"], "montesacro": ["MONTESACRO", "Montesacro", "A Montesacro", "montesacrodavicino", "de Montesacro"],
-  "primavalle": ["PRIMAVALLE", "Primavalle", "A Primavalle", "primavalledavicino", "de Primavalle"],
+  "primavalle": ["PRIMAVALLE TORREVECCHIA", "Primavalle e Torrevecchia", "A Primavalle e Torrevecchia", "primavalledavicino", "de Primavalle"],
   "marconi": ["MARCONI", "Er quartiere Marconi", "Ner quartiere Marconi", "marconidavicino", "de Marconi"],
   "pietralata": ["PIETRALATA", "Pietralata", "A Pietralata", "pietralatadavicino", "de Pietralata"],
   "cinecitta": ["CINECITTÀ", "Cinecittà", "A Cinecittà", "cinecittadavicino", "de Cinecittà"],
   "aurelio": ["AURELIO", "Er quartiere Aurelio", "Ner quartiere Aurelio", "aureliodavicino", "d'Aurelio"],
   "cassia": ["CASSIA", "'A Cassia", "Su'a Cassia", "cassiadavicino", "d'aa Cassia"],
-  "torrino": ["EUR TORRINO", "Er Torrino", "Ar Torrino", "eur.torrinodavicino", "der Torrino"],
+  "torrino": ["EUR TORRINO", "L'Eur e er Torrino", "All'Eur e ar Torrino", "eur.torrinodavicino", "der Torrino"],
   "acilia": ["ACILIA", "Acilia", "Ad Acilia", "aciliadavicino", "d'Acilia"],
   "roma-nord": ["ROMA NORD", "Roma Nord", "A Roma Nord", "romanorddavicino", "de Roma Nord"],
   "torre-angela": ["TORRE ANGELA", "{Torre Angela|Tore Angela}", "A {Torre Angela|Tore Angela}", "torreangeladavicino", "de Tore Angela"],
-  "trieste-salario": ["TRIESTE-SALARIO", "Trieste-Salario", "A Trieste-Salario", "triestesalariodavicino", "de Trieste-Salario"]},
+  "trieste-salario": ["TRIESTE-SALARIO", "Trieste e Salario", "A Trieste e Salario", "triestesalariodavicino", "de Trieste e Salario"]},
+ "plurale": ["torrino", "trieste-salario", "primavalle"],
+ "_plurale": "pagine che uniscono due quartieri (Riccardo, 31/12): «nun è» diventa «nun so'».",
  "aperture": {
   "stadio": ["Ahó!", "{Q}|nun è 'no stadio!", "Scusi, signo'!", "'A prossima vorta,|v'a buco!", "E 'ndo giocamo?", "Ar campo!"],
   "buco": ["Ahó!", "'A prossima vorta,|v'a buco!", "Scusi, signo'!", "{Q}|nun è 'no stadio!", "E 'ndo giocamo?", "Ar campo!"]

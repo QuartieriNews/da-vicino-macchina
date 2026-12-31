@@ -13,8 +13,9 @@ def ora(s):
 maiu=lambda x:x[0].upper()+x[1:]
 scritto=lambda s:re.sub(r"\{([^|{}]*)\|[^{}]*\}",r"\1",s)   # {scritto|detto}: sullo schermo
 sd=lambda p,a,b:'{'+p[a]+'|'+p[b]+'}' if p.get(b) and p[b]!=p[a] else p[a]   # nei sottotitoli il nome scritto, nella voce quello detto
+plur=lambda x,q: x.replace("nun è","nun so'") if q in A.get("plurale",[]) else x   # due quartieri insieme (Riccardo, 31/12)
 def battute(S):
-    q=A["quartieri"][S["quartiere"]]; a=[x.replace("{Q}",q[1]).replace("{A}",q[2]) for x in A["aperture"][S["apertura"]]]; P=S["partite"]; n=len(P); gg=[p["giorno"].split()[0] for p in P]; uno=len(set(gg))==1
+    q=A["quartieri"][S["quartiere"]]; a=[plur(x,S["quartiere"]).replace("{Q}",q[1]).replace("{A}",q[2]) for x in A["aperture"][S["apertura"]]]; P=S["partite"]; n=len(P); gg=[p["giorno"].split()[0] for p in P]; uno=len(set(gg))==1
     cs={1:"ce sta 'na partita.",2:"ce so' du' partite.",3:"ce so' tre partite."}[n]; R=[("aho",a[0]),("n2",a[1]),("n4",a[3]),("campo",a[5]),("giorno",(gg[0].capitalize() if uno else "'Sto fine settimana")+", "+cs)]
     for i,p in enumerate(P):
         o=ora(p["ore"]); al=("A " if o.startswith("mezz") else "All'" if o.startswith("una") else "Alle "); d="" if uno or (i and gg[i]==gg[i-1]) else gg[i].capitalize()+", "
@@ -31,7 +32,7 @@ def frasi_n(v):
         F=["Ahó!",A["aperture"]["stadio"][3],"Ar campo!"]+[g+", "+c for g in("Venerdì","Sabato","Domenica","'Sto fine settimana") for c in("ce sta 'na partita.","ce so' du' partite.","ce so' tre partite.") if not(g[0]=="'" and "sta" in c)]
         for c in("n1","n"): F+=[x for x in A["chiusa"][c] if x not in F]
         return F
-    a=A["aperture"]["stadio"][1]; return [a.replace("{Q}",q[1]).replace("{A}",q[2]) for q in A["quartieri"].values()]
+    a=A["aperture"]["stadio"][1]; return [plur(a,k).replace("{Q}",q[1]).replace("{A}",q[2]) for k,q in A["quartieri"].items()]
 def banca(): return [b for b in BANCA if os.path.exists(f"{Q}/../voci/{b}.json")]
 def frasi_k(): 
     F=[]; [F.append(x) for a in A["aperture"].values() for x in(a[2],a[4]) if x not in F]; return F+[A["chiusa"]["k"]]
