@@ -1,0 +1,34 @@
+Perché dodici buoi trascinarono per Roma l'organo di San Paolo?
+Siamo nella basilica di San Paolo, vicino alla Garbatella. È il 1896.
+Sta per sposarsi il principe Vittorio Emanuele, il futuro re.
+Le nozze sono a Santa Maria degli Angeli, vicino a Termini.
+Cinquemila invitati! Ma in chiesa non c'è un organo all'altezza.
+Allora lo chiedono in prestito a San Paolo.
+E come lo sposti, un gigante così?
+Ma prima di scoprirlo, segui la nostra pagina!
+Quell'organo ha le ruote!
+Sta sopra una base che si muove.
+Più di cinque chilometri, da una basilica all'altra.
+E non era il primo trasloco: era nato per San Giovanni in Laterano!
+Finita la festa, i buoi lo riportano a casa.
+E oggi è ancora lì, a San Paolo, sulla sua base mobile.
+E tu, al matrimonio più bello che ricordi, che musica c'era?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «dodici buoi trascinarono per Roma l'organo» (dal primo fotogramma l'organo gigante sulla strada tirato dai buoi e il titolo DODICI BUOI per un organo?!; dal secondo 1 il conto 2, 4, 6… 12)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda della ricerca garbatella--perche--perche-l-organo-di-san-paolo-attraverso-roma-tirato-da-dodic)
+- La Nuova Bussola Quotidiana, 11/11/2019 https://lanuovabq.it/it/pdf/la-marcia-nuziale-di-vittorio-emanuele-iii-un-capolavoro : «manca un organo proporzionato alla basilica», Pacifico Inzoli, «trasporto d'andata e ritorno», «trainato da 12 buoi», in prestito da San Paolo, 24 ottobre 1896, cinquemila invitati
+- Musicam Sacram https://musicamsacram.pl/instrumenty/3966-rzym-roma-papieska-bazylika-swietego-pawla-za-murami-basilica-di-san-paolo-fuori-le-mura : «przy pomocy 12 wołów» (con 12 buoi), dopo le nozze tornato a San Paolo, sorveglianza di Inzoli (seconda fonte per i dodici buoi)
+- Wikipedia in tedesco, Sankt Paul vor den Mauern https://de.wikipedia.org/wiki/Sankt_Paul_vor_den_Mauern : «von Ochsen gezogen», ruote di legno, ritorno
+- Wikipedia, Basilica di San Paolo fuori le mura (API): «sfruttando le ruote del basamento», Inzoli «ne curò anche il ritorno», costruito per San Giovanni in Laterano su cantoria mobile, oggi «alto basamento-cantoria mobile» nel transetto
+- Wikibooks, Disposizioni foniche, Basilica di San Paolo fuori le mura: «pedana mobile», spostato con il suo basamento, rimase quindici giorni
+- Rerum Romanarum https://www.rerumromanarum.com/2024/05/nozze-di-vittorio-emanuele-di-savoia-ed.html : 24 ottobre 1896, circa cinquemila persone
+CONTRADDIZIONE: l'arrivo a San Paolo e' del 1858 per Wikipedia e Wikibooks, del 1885 per Musicam Sacram, del 1887 per Wikipedia in tedesco: l'anno non si dice
+NON DETTO: i quindici giorni (solo Wikibooks), la marcia di Marco Enrico Bossi, il numero delle canne nel 1896, la strada percorsa (nessuna fonte la dice: la piramide e le mura nel disegno sono solo Roma sullo sfondo)
+CHILOMETRI: tra le due basiliche ci sono 5,2 km in linea d'aria (coordinate), quindi per strada «piu' di cinque»
+FOTO (magazzino, immagini/): perche-garbatella-nozze-principe-di-napoli-1896.jpg (Giuseppe Primoli, 24/10/1896, pubblico dominio: nella foto ci sono i genitori dello sposo, re Umberto e la regina Margherita, all'uscita dalla chiesa; sul video si scrive solo «foto vera, 24 ottobre 1896») e perche-garbatella-organo-san-paolo.jpg (Pufui PcPifpef, 2021, CC BY-SA 4.0). Nel reel: convert nozze -crop 1180x1000+60+387 +repage -resize 1100x assets/img/nozze.jpg ; convert organo -crop 1200x1600+40+40 +repage -resize 900x assets/img/vero.jpg
+DISEGNO: forme e colori dell'organo presi dalla foto di oggi; l'organetto piccolo di Santa Maria degli Angeli, la lettera con le ali, la carrozza e i tifosi lungo la strada sono invenzioni del racconto
+ZONA: San Paolo = Garbatella (ricerca.py dove)
+VOCE: Umbriel (Gemini), una lettura, 1772 token; cut.py calma. Tolte dopo, senza rileggere: la riga «Un organo intero, con tutte le sue canne!», la parola «Semplice:» (suonava «Simplice») e «Attacchi i buoi, e si parte.» (si capiva «attacca chi vuoi»)
+MONTAGGIO: musica vip-swing-giocoso-02; CODA=2; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx (qui salvato); dal magazzino in kit/sfx: chi-era-mucche-nella-stalla-01 (0,60-2,45 s) = muggito-01, perche-zoccoli (primi 4,2 s) = zoccoli-01, chi-era-applausi-all-opera-01 = applausi-01, chi-era-campane-di-chiesa-03 = campana-01, vip-ding-01 = ding-01, formati-nuovi-organo-accordi-01 = organo-01, formati-nuovi-organo-accordi-02 = organo-02, formati-nuovi-organino-01 = organino-01
+PEZZI RIUSABILI nella scena: organo di San Paolo (organoSu, organoBase, ruote e zoccolo che si alza), bue dalle corna lunghe con il giogo (bue) e convoglio di sei coppie, note musicali (nota, musicaSu), basilica di San Paolo in sezione (sanpaolo), sala delle terme con le volte (angeli), San Giovanni in Laterano in una stanza sotto terra (laterano), carrozza reale con gli sposi (sposi), cartellino con la strada fatta (mappa), telecamera che segue un punto (va)

@@ -1,0 +1,40 @@
+{
+ "nome": "ga-organo",
+ "rubrica": "perche",
+ "durata": 60.9,
+ "quando": "2026-12-31T07:07",
+ "movimento": 11.55,
+ "cambi": 68,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.1,
+ "inizio_movimento": 16.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.4,
+ "prima_frase": "Perché dodici buoi trascinarono per Roma l'organo di San Paolo?",
+ "ultima_frase": "E tu, al matrimonio più bello che ricordi, che musica c'era?",
+ "parole_al_minuto": 143,
+ "pausa_media_s": 0.66,
+ "segui": [
+  32.0,
+  0.53
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  31.7,
+  0.52
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "dodici buoi contati uno a uno e l'organo gigante dal primo fotogramma; due foto vere; la meta' bassa del quadro e' sottosuolo un po' uguale"
+}
