@@ -1,0 +1,40 @@
+{
+ "nome": "mc-cleopatra",
+ "rubrica": "perche",
+ "durata": 66.4,
+ "quando": "2026-12-31T22:22",
+ "movimento": 8.8,
+ "cambi": 56,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 11.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.68,
+ "prima_frase": "Cleopatra ha parcheggiato la barca nel quartiere Marconi?",
+ "ultima_frase": "E tu, a Marconi, parcheggio lo trovi?",
+ "parole_al_minuto": 124,
+ "pausa_media_s": 0.69,
+ "segui": [
+  26.7,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  26.3,
+  0.4
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Cleopatra in doppia fila a Marconi ferma chi scorre anche senza audio; il vero e la leggenda sono separati con due timbri; la domanda sul parcheggio riprende l'inizio e tocca chi ci abita"
+}

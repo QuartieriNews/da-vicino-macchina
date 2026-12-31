@@ -1,0 +1,30 @@
+Cleopatra ha parcheggiato la barca nel quartiere Marconi?
+A Roma, lei, c'è stata davvero. È il 46 avanti Cristo.
+La invita Giulio Cesare. Ma una regina straniera, si dice, non può dormire dentro la città.
+Così la ospita nei suoi giardini, fuori le mura: lungo la via Portuense!
+E la barca? Che c'entra ponte Marconi?
+Ma prima di scoprirlo, segui la nostra pagina!
+Proprio lì, sul Tevere, c'era un porto romano: Pietra Papa.
+Nel 1939 scavano, e trovano una villa con le stanze dipinte: barche, pesci e delfini!
+Qualcuno pensa: sono i giardini di Cesare! Altri li mettono più su, verso Porta Portese.
+Insomma, il porto è vero. La barca di Cleopatra, lì, è una leggenda.
+Le barche dipinte, invece, sono ancora a Roma: a Palazzo Massimo.
+E tu, a Marconi, parcheggio lo trovi?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Cleopatra ha parcheggiato la barca nel quartiere Marconi?» (dal primo fotogramma la barca della regina tra le auto di viale Marconi, con il vigile che fa la multa; scritta «la barca di Cleopatra?!»)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; le voci di Wikipedia in italiano lette con l'API ufficiale e la firma del progetto; scheda della ricerca marconi--perche--perche-si-racconta-che-cleopatra-sia-sbarcata-vicino-a-ponte)
+- Wikipedia, Ponte Guglielmo Marconi https://it.wikipedia.org/wiki/Ponte_Guglielmo_Marconi : area portuale di Pietra Papa «attivo tra I sec. a.C. e II d.C. dove si vuole che sia stata attraccata l'imbarcazione della regina Cleopatra in visita a Roma»
+- Romanoimpero, Horti di Cesare https://www.romanoimpero.com/2012/04/horti-di-cesare.html : la stessa leggenda («il barcone di Cleopatra all'àncora nelle darsene (presso l'odierno Ponte Marconi)»), gli horti sulla riva Portuense
+- Wikipedia, Lungotevere di Pietra Papa https://it.wikipedia.org/wiki/Lungotevere_di_Pietra_Papa : scavi del 1939-40, villa usata dal I secolo a.C., affreschi con imbarcazioni e pesci, «è possibile» che facesse parte degli Horti Caesaris, pitture in parte esposte a Palazzo Massimo
+- Amareroma, Gli scavi dell'area di lungotevere di Pietra Papa https://digilander.libero.it/amareroma/ppapa2.htm e ppapa3.htm : scaletta di travertino, pilastri di ormeggio, barchette, pesci e delfini; Jacopi li dava ai giardini di Cesare, Lanciani e Lugli li mettono più a nord
+- Wikipedia (inglese), Horti Caesaris https://en.wikipedia.org/wiki/Horti_Caesaris : giardini fuori le mura al primo miglio della via Portuense; nessun sovrano straniero dentro il pomerio
+- Wikipedia (inglese), Caesarion https://en.wikipedia.org/wiki/Caesarion e World History Encyclopedia https://www.worldhistory.org/caesarion/ : Cleopatra a Roma alla fine del 46 a.C., ospite nella villa di Cesare, gli Horti Caesaris
+LE FONTI NON SONO D'ACCORDO su: dove stavano i giardini (Pietra Papa o più a nord, verso Porta Portese e Monteverde: dette tutte e due); una o due visite (46 e 44 a.C.: detto solo il 46); anno degli scavi (1939-40, 1939-41, 1943 per la voce inglese: detto 1939)
+LEGGENDA: la barca a Pietra Papa è detta leggenda a voce, a schermo e in didascalia
+TOLTE DALL'AUDIO per stare nella durata, tutte vere: «Si racconta di sì!», «E nel tempio di Venere le fa mettere pure una statua dorata!», «Quando Cesare viene ucciso, lei in un mese se ne va, e torna in Egitto.»
+DISEGNO: forma e colori della barca, l'arrivo per mare fin sotto le mura, il cartello del divieto, il vigile, il molo, la carta e l'allestimento del museo sono messe in scena; le pitture sono inventate da noi sul tema di quelle vere, non le copiano
+ZONA: ponte Marconi, lungotevere di Pietra Papa -> Marconi (nuove.py dove 41.8620 12.4745)
+VOCE: Vindemiatrix (Gemini), una lettura, 2189 token. cut.py calma. Whisper aveva saltato la riga delle barche dipinte: tempi rifatti ascoltando solo quel pezzo
+MONTAGGIO: CODA=1.35; musica vip-archi-curioso-01; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx; spruzzo-01 = formati-nuovi-spruzzo-grande-01 del magazzino
+PEZZI RIUSABILI nella scena: barca regale con rematori (barca) e la sua sagoma tratteggiata (fantasma), viale con palazzi, auto e vigile (strada), ponte Marconi con le auto (ponteOggi), porto romano con molo, gru e anfore (porto), scavi del 1939 (scavi), mura di Roma con il portone (roma), giardini e cippo della via Portuense (giardini), stanza dipinta con barche, pesci e delfini (affresco), carta con spilli, timbro, Palazzo Massimo in sezione (museo), piramidi e palme
