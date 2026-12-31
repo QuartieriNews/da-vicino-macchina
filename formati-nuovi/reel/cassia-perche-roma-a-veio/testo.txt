@@ -1,0 +1,32 @@
+Un giorno, tutta Roma stava per traslocare lungo la Cassia!
+A Isola Farnese, dove c'era la città di Veio.
+Intorno al 390 avanti Cristo i Galli incendiano Roma.
+Ma a 17 chilometri c'è Veio: conquistata da poco, e già pronta!
+E tanti Romani dicono: lasciamo le macerie, andiamo a vivere lì!
+Camillo, che l'ha conquistata, dice di no. Il Senato discute.
+E alla fine, chi decide?
+Ma prima di scoprirlo, segui la nostra pagina!
+Un centurione che passava lì fuori... per caso!
+Grida al portabandiera: pianta l'insegna, qui staremo benissimo!
+In latino: hic manebimus optime. E i senatori lo prendono per un segno degli dei!
+Si resta a Roma! E si ricostruisce di corsa, ognuno dove capita.
+Per questo, scrive Tito Livio, le strade sono venute storte...
+e le vecchie fogne sono finite sotto le case!
+E tu, dalla Cassia, te ne andresti mai?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «tutta Roma stava per traslocare lungo la Cassia» (dal primo fotogramma Roma intera su un carro da traslochi, con la lupa sul tetto e la scritta FRAGILE; un'anfora cade e si rompe; scritta «ROMA TRASLOCA!»)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda cassia, «Perché i Romani volevano trasferirsi a Isola Farnese?»)
+- Tito Livio, Ab urbe condita V, 55, testo latino e traduzione https://www.skuola.net/versioni-latino/livio/ab-urbe-condita/libro-5/paragrafo-55 : le coorti attraversano il foro per caso, il centurione nel comizio («signifer, statue signum; hic manebimus optime»), il senato accetta il presagio, la plebe approva; pietre e legname presi dove si voleva, la fretta fece trascurare le strade dritte, le vecchie cloache prima sotto le vie pubbliche ora sotto le case private
+- Treccani, Hic manebimus optime https://www.treccani.it/vocabolario/hic-manebimus-optime/ : centurione, incendio dei Galli nel 390 a.C., senatori che discutono il trasferimento a Veio, segno divino
+- Rizzoli Education (5/11/2025) https://www.rizzolieducation.it/news/verba-hic-manebimus-optime/ : i tribuni, Veio «da poco conquistata», Camillo contrario, il centurione «totalmente ignaro del dibattito», lo scudo della Quadriga dell'Unita' sul Vittoriano
+- Storie Romane, Marco Furio Camillo https://storieromane.altervista.org/marco-furio-camillo/ : tribuni e plebe volevano Veio, Camillo impedi' il trasferimento; presa di Veio nel 396
+- Turismo Roma, Parco Archeologico di Veio https://www.turismoroma.it/it/luoghi/parco-archeologico-di-veio : vicino al borgo di Isola Farnese, 17 chilometri da Roma, conquista di Camillo nel 396 a.C.; il parco risulta chiuso per un'ordinanza del 13/2/2026: nel reel non si invita a visitarlo
+DATA: 390 per la tradizione, 386 per molti storici: si dice «intorno al 390»
+NON DETTO: che Veio fosse vuota (Livio dice solo «pronta»); che il discorso di Camillo e' forse un'aggiunta; D'Annunzio a Fiume; Quintino Sella
+DISEGNO: il carro dei traslochi, i cartelli VEIO e ROMA in Senato, il cartello «Case pronte», i cippi con i chilometri, l'odore delle fogne e i topi sono messe in scena; sull'insegna c'e' ROMA (niente SPQR: sarebbe piu' tardo)
+ZONA: Isola Farnese -> pagina Cassia (ricerca.py dove)
+VOCE: Vindemiatrix (Gemini), una lettura, 1997 token. cut.py calma
+MONTAGGIO: CODA=1.2 (con 1.6 usciva 68,3 s, sopra il massimo); musica perche-tema-02 (mai usata prima); crea_viaggio con S.vista, un mondo solo su due piani; eventi.mjs con effetti.fx; dal magazzino in kit/sfx (sfumati): perche-zoccoli (5 s) = zoccoli-01, chi-era-incendio-mix-01 (3,4 s) = incendio-01, chi-era-folla-che-mormora-01 (3,6 s) = mormorio-01, formati-nuovi-corno-01 = corno-01, formati-nuovi-tuono-01 (2,4 s) = tuono-01, chi-era-arena-di-gladiatori-03 (4,4 s) = folla-01; render con 3 processi (5 minuti)
+ATTENZIONE: VIAGGIO.reperto con 'anfora', 'moneta', 'chiave' e 'ammonite' da' errore se non si usa VIAGGIO.fai (usa la sua g): qui l'anfora e' rifatta
+PEZZI RIUSABILI nella scena: carro dei traslochi (trasloco), lupa, anfora, casa romana storta o bruciata (casaR), colle di Roma con la strada che si storce (roma, viaSale), Veio con mura, porta che si apre e tempio con le statue (veio), Curia aperta con i senatori e i cartelli (curia), coorte con insegna che si pianta (piazza, insegna), centurione, Galli con le torce, Tito Livio con il rotolo, fogne con i topi (fogne, puzza), borgo di Isola Farnese (borgo), cartelli stradali (cartello)

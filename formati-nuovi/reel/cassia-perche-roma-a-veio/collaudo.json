@@ -1,0 +1,40 @@
+{
+ "nome": "ca-veio",
+ "rubrica": "perche",
+ "durata": 67.9,
+ "quando": "2026-12-31T19:54",
+ "movimento": 7.72,
+ "cambi": 48,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 6.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.65,
+ "prima_frase": "Un giorno, tutta Roma stava per traslocare lungo la Cassia!",
+ "ultima_frase": "E tu, dalla Cassia, te ne andresti mai?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.65,
+ "segui": [
+  31.7,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  31.4,
+  0.46
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Roma sul carro dei traslochi con la lupa e la scritta fragile ferma chi scorre; racconto di Livio detto come tale; fogne sotto le case; ritmo vivo ma calmo"
+}
