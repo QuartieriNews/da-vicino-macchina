@@ -31,7 +31,7 @@
    "_nota": ""
   },
   {
-   "tipo": "bambini",
+   "tipo": "teatro",
    "quando": "SAB 23 + DOM 24 GEN",
    "quando_didascalia": "sabato 23 e domenica 24, 17:00",
    "ore": "17:00",
@@ -50,7 +50,7 @@
    "prima": "e-coi-bambini",
    "prezzo": "Intero 10 €, bambini 7 €, dai 7 anni",
    "_fonte": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/marmocchio/",
-   "_controllo": "28/12: giorni, ora e prezzi dal sito del Teatro di Roma",
+   "_controllo": "28/12: giorni, ora e prezzi dal sito del Teatro di Roma. 31/12: è uno spettacolo, quindi «teatro» e non «bambini»: così varieta.py vede che la scheda è da variare",
    "_nota": ""
   }
  ],

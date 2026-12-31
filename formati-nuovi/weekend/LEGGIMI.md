@@ -9,6 +9,7 @@ Tutti i passi stanno in `tools/kit_scheda.py` (dal lab, `cd /home/claude/lab`):
 3. `kit_scheda.py prova <scheda>`: monta senza voce e fa il foglio. Si guarda **accanto a quello del reel di prova** (il programma dice dov'è).
 4. `kit_scheda.py pronta <scheda>`: la manda su `main`, pronta per la voce. **La voce la registra il laboratorio.**
 5. Quando la voce c'è: `kit_scheda.py video <scheda>` (voci, montaggio, foglio, render, controllo di qualità).
+   - Se `video` scrive solo «volume -15,…, deve essere -14,5» (31/12, Prati: il render esce 0,7 dB più basso del mix, non sempre), il video va bene: si alza l'audio di `out/<nome>-grezzo.mp4` della differenza (`ffmpeg -c:v copy -af volume=0.7dB`), poi `tools/finisci.sh <nome> <secondo copertina>`. Non serve un altro render.
 6. `python3 fai.py didascalia <scheda> > didascalia.txt`, poi `tools/consegna.py <nome> <quartiere> <id> didascalia.txt nuovo-boh attesa`. **Se il reel non è come la prova, `consegna.py` lo rifiuta** e dice perché.
 
 

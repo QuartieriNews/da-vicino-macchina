@@ -8,7 +8,7 @@
  "date": "23 e 24 gennaio",
  "eventi": [
   {
-   "tipo": "bambini",
+   "tipo": "teatro",
    "quando": "SAB 23 GEN",
    "quando_didascalia": "sabato 23 gennaio, 15:00",
    "ore": "15:00",
@@ -26,7 +26,7 @@
    "risposta": "{12|Dodici} euro.",
    "prezzo": "12 €",
    "_fonte": "https://www.teatromarconi.it/spettacoli/1098/per-bambini-e-ragazzi/FROZEN-LA-REGINA-DEI-GHIACCI",
-   "_controllo": "28/12: giorno, ora e prezzo dal sito del teatro",
+   "_controllo": "28/12: giorno, ora e prezzo dal sito del teatro. 31/12: è uno spettacolo, quindi «teatro» e non «bambini»: così varieta.py vede che la scheda è da variare",
    "_nota": ""
   },
   {
