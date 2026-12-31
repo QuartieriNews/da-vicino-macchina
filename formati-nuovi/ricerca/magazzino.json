@@ -1,12 +1,12 @@
 {
- "quando": "2026-12-30T23:39+01:00",
+ "quando": "2026-12-31T23:39+01:00",
  "pagine": {
   "prati": {
    "esce": true,
    "perche": {
     "schede": 0,
-    "lista": 2,
-    "libere": 2,
+    "lista": 1,
+    "libere": 1,
     "fuori_zona": 0
    },
    "quizzone": {
@@ -16,9 +16,9 @@
     "fuori_zona": 0
    },
    "chi-era": {
-    "schede": 105,
+    "schede": 103,
     "lista": 0,
-    "libere": 105,
+    "libere": 103,
     "fuori_zona": 9
    },
    "vip": {
@@ -103,9 +103,9 @@
   "garbatella": {
    "esce": true,
    "perche": {
-    "schede": 0,
+    "schede": 7,
     "lista": 0,
-    "libere": 0,
+    "libere": 7,
     "fuori_zona": 0
    },
    "quizzone": {
@@ -137,14 +137,14 @@
    "esce": true,
    "perche": {
     "schede": 0,
-    "lista": 1,
-    "libere": 1,
+    "lista": 0,
+    "libere": 0,
     "fuori_zona": 0
    },
    "quizzone": {
-    "schede": 0,
+    "schede": 13,
     "lista": 0,
-    "libere": 0,
+    "libere": 13,
     "fuori_zona": 0
    },
    "chi-era": {
@@ -169,9 +169,9 @@
   "montesacro": {
    "esce": true,
    "perche": {
-    "schede": 0,
+    "schede": 9,
     "lista": 0,
-    "libere": 0,
+    "libere": 9,
     "fuori_zona": 0
    },
    "quizzone": {
@@ -202,9 +202,9 @@
   "pietralata": {
    "esce": true,
    "perche": {
-    "schede": 6,
+    "schede": 5,
     "lista": 0,
-    "libere": 6,
+    "libere": 5,
     "fuori_zona": 4
    },
    "quizzone": {
@@ -301,9 +301,9 @@
   "marconi": {
    "esce": true,
    "perche": {
-    "schede": 8,
+    "schede": 7,
     "lista": 0,
-    "libere": 8,
+    "libere": 7,
     "fuori_zona": 1
    },
    "quizzone": {
@@ -319,15 +319,15 @@
     "fuori_zona": 27
    },
    "vip": {
-    "schede": 7,
+    "schede": 11,
     "lista": 0,
-    "libere": 7,
+    "libere": 11,
     "fuori_zona": 7
    },
    "scritto-qui": {
-    "schede": 0,
+    "schede": 4,
     "lista": 0,
-    "libere": 0,
+    "libere": 4,
     "fuori_zona": 0
    }
   },
@@ -367,9 +367,9 @@
   "cinecitta": {
    "esce": true,
    "perche": {
-    "schede": 8,
+    "schede": 7,
     "lista": 0,
-    "libere": 8,
+    "libere": 7,
     "fuori_zona": 1
    },
    "quizzone": {
@@ -400,15 +400,15 @@
   "cassia": {
    "esce": true,
    "perche": {
-    "schede": 6,
+    "schede": 5,
     "lista": 0,
-    "libere": 6,
+    "libere": 5,
     "fuori_zona": 0
    },
    "quizzone": {
-    "schede": 13,
+    "schede": 12,
     "lista": 0,
-    "libere": 13,
+    "libere": 12,
     "fuori_zona": 0
    },
    "chi-era": {
