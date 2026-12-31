@@ -1,0 +1,40 @@
+{
+ "nome": "ms-tazio",
+ "rubrica": "perche",
+ "durata": 65.2,
+ "quando": "2026-12-31T22:14",
+ "movimento": 11.07,
+ "cambi": 69,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.7,
+ "inizio_movimento": 7.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.31,
+ "prima_frase": "A Montesacro c'è un ponte che doveva saltare in aria!",
+ "ultima_frase": "A casa tua, qualcuno ha mai sentito il suo nome?",
+ "parole_al_minuto": 139,
+ "pausa_media_s": 0.65,
+ "segui": [
+  31.7,
+  0.49
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  31.3,
+  0.48
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "un ponte minato con la miccia accesa ferma subito; la sagoma del botto fa capire senza audio; i fatti contesi (chi disinnesco', quanti morti) sono detti come versioni; la domanda finale tocca la memoria di famiglia"
+}

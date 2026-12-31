@@ -1,0 +1,33 @@
+A Montesacro c'è un ponte che doveva saltare in aria!
+È Ponte Tazio, davanti a piazza Sempione.
+È l'alba del 5 giugno 1944. Roma è libera da poche ore, ma qui si spara ancora.
+E tra gli americani c'è chi non torna a casa.
+I tedeschi mettono sul ponte una fila di cassette piene di esplosivo.
+La prima scoppia, e un pezzo del ponte viene giù!
+E le altre? Perché non scoppiano?
+Ma prima di scoprirlo, segui la nostra pagina!
+Il Messaggero di allora racconta di un ingegnere, un partigiano.
+Corre sul ponte e svita i coperchi, prima del secondo scoppio!
+Poi, con gli americani, butta l'esplosivo nell'Aniene.
+Altri dicono solo che i tedeschi non fecero in tempo.
+E l'ingegnere, chi era? Il giornale non scrisse il nome.
+Qualcuno disse: era l'uomo che quel ponte l'aveva costruito!
+A casa tua, qualcuno ha mai sentito il suo nome?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Montesacro c'è un ponte che doveva saltare in aria!» (dal primo fotogramma la miccia accesa e le cassette in fila sul ponte, scritta «perché è ancora in piedi?»; a 2,6 s la sagoma tratteggiata del botto che non c'è stato)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda della ricerca montesacro--perche--perche-il-ponte-di-piazza-sempione-non-e-saltato-in-aria-nel)
+- Lorenzo Grassi, La battaglia di Ponte Tazio (5/6/2021) https://www.lorenzograssi.it/leroe-di-ponte-tazio/ : riporta il Messaggero dell'8 giugno 1944 (ore cinque del mattino di lunedì 5 giugno; «una catena di cassette di esplosivo»; prima esplosione, ponte «già in parte rovinato»; un ingegnere patriota del Partito d'Azione svita «i coperchi delle pignatte di gelatina prima che avvenisse il secondo scoppio»; gli americani lo aiutano a gettare l'esplosivo nel fiume; «Il ponte era salvo!») e le altre testimonianze; ponte del 1922, progetto di Gustavo Giovannoni
+- Grande come una città, I Caimani del bell'orizzonte (24/4/2019) https://grandecomeunacitta.org/articoli/i-caimani-del-bell-orizzonte/ : i tedeschi minano il ponte, la prima carica fa saltare una campata, «non fecero in tempo a finire il lavoro», due americani morti
+- Andrea Gaddini, Resistenza a Montesacro https://www.andreagaddini.it/Montesacro%20Resistenza.html : ponte Tazio minato e non distrutto del tutto, due soldati americani uccisi
+- I luoghi della Memoria del III Municipio https://viaggipercorsimemoria.altervista.org/i-luoghi-della-memoria-del-iii-municipio/ : stesso racconto
+- Wikipedia e FAI, Ponte Tazio: costruito nel 1922, porta a piazza Sempione
+LE FONTI NON SONO D'ACCORDO su: chi fermò le altre cariche (l'ingegnere sta solo nel Messaggero citato da Grassi: detto «il Messaggero di allora racconta»; per Grande come una città i tedeschi non fecero in tempo: detto subito dopo); quanti americani morirono (uno o due: detto «c'è chi non torna a casa»)
+QUALCUNO DISSE: che l'ingegnere fosse l'uomo che aveva costruito il ponte è una voce riportata da Felicori (libro di Cazzullo, citato da Grassi); Grassi dubita. A schermo «ma non è sicuro», in didascalia «nessuno l'ha mai dimostrato». Il nome di Giovannoni non si fa
+DISEGNO: numero di cassette, miccia, punto del crollo, camionette, soldati e la sagoma nera dell'ingegnere sono messe in scena; nessun simbolo sulle divise tedesche; la prima pagina del giornale è inventata da noi, con una sola frase vera («Il ponte era salvo!»). Forma del ponte e palazzo di piazza Sempione dalle foto del magazzino
+ZONA: Monte Sacro -> Montesacro (ricerca.py dove)
+TONO: sobrio; per i caduti solo un elmetto con i fiori
+VOCE: Umbriel (Gemini), una lettura, 1672 token. cut.py calma
+MONTAGGIO: CODA=1.6; musica vip-noir-suspense-01; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx; dal magazzino in kit/sfx: chi-era-cannone-navale-01 (3,2 s) = cannone-01, formati-nuovi-tuono-01 = tuono-01, formati-nuovi-spruzzo-grande-01 = spruzzo-01, formati-nuovi-sottacqua-bolle-01 = bolle-01
+ATTENZIONE AUDIO: finisci.sh a 192k dava un picco di +0,7 dBFS; rimessa la traccia dal grezzo con alimiter=limit=0.70:attack=2:release=40:level=false, picco -2,7
+PEZZI RIUSABILI nella scena: ponte in mattoni con parapetto e campata che crolla (facciata, pezzo), cassetta e pignatta che si svita, miccia con scintilla, botto (boato) e sagoma tratteggiata (fantasma), jeep, camion, autobus, elmetti, elmetto con i fiori, piazza Sempione (piazza), tipografia con il giornale, tavolo con il disegno tecnico che si traccia da solo, uomo di carta nera
