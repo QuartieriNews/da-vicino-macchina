@@ -8,52 +8,71 @@
  "date": "23 e 24 gennaio",
  "eventi": [
   {
+   "tipo": "natura",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, 10:30",
+   "ore": "10:30",
+   "titolo": "PASSEGGIATA AL TUFELLO",
+   "titolo_didascalia": "PASSEGGIATA NELLA BORGATA STORICA DEL TUFELLO, con Ottavo Colle",
+   "luogo": "Tufello",
+   "indirizzo": "il ritrovo arriva via mail",
+   "frase": "tra i cortili, le piazze e i murales",
+   "bollo": [
+    "20 €"
+   ],
+   "voce": "Domenica, alle {10:30|dieci e mezza}, passeggiata al Tufello: i cortili, le case popolari, i murales. Con un'associazione che racconta le periferie a piedi. Il ritrovo arriva via mail, quindi si prenota.",
+   "ancora": "passeggiata al",
+   "luogo_detto": "Tufello",
+   "intermezzo": "quanto-costa",
+   "risposta": "{20|Venti} euro la prima volta, poi {15|quindici}.",
+   "prezzo": "20 € la prima volta (15 € più 5 € di tessera annuale); si prenota su ottavocolle.com almeno 48 ore prima, si parte con almeno 15 iscritti",
+   "foto": "chi-era-montesacro-tufellomelaina5200812.jpg",
+   "foto_x": 0.3,
+   "foto_y": 0.4,
+   "foto_z": 1.2,
+   "_fonte": "https://www.ottavocolle.com/appuntamenti/passeggiata-nella-borgata-storica-del-tufello/",
+   "_controllo": "31/12: data, ora, prezzo e condizioni dalla pagina dell'associazione. Il punto di ritrovo lo dà l'associazione via mail; con meno di 15 iscritti non si fa: ricontrollare per prima",
+   "_nota": ""
+  },
+  {
+   "tipo": "libri",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24, alle 18:30 e alle 21",
+   "ore": "18:30 · 21",
+   "titolo": "LA BIBLIOTECA DELLE OMBRE",
+   "titolo_didascalia": "LA BIBLIOTECA DELLE OMBRE: libri gotici, pagine miniate e concerto",
+   "luogo": "Casa Museo Wunderkammer",
+   "indirizzo": "via Valle Corteno 75",
+   "frase": "prima i libri antichi, poi il concerto",
+   "bollo": [
+    "25 €"
+   ],
+   "voce": "Sabato e domenica, alle {18:30|sei e mezza} e alle {21|nove}, in via Valle Corteno: La biblioteca delle ombre. Dentro una casa museo, i libri antichi di {Edgar Allan Poe|Edgar Allan Po}, e un concerto al pianoforte.",
+   "ancora": "La biblioteca",
+   "luogo_detto": "Dentro una",
+   "prima": "e-la-sera",
+   "prezzo": "25 €, solo su prenotazione: 349 4030660",
+   "_fonte": "https://www.romatoday.it/eventi/biblioteca-ombre-casa-museo-wunderkammer-23-dicembre-2026-31-gennaio-2027.html",
+   "_controllo": "31/12: date (fino al 31/1), orari dal venerdì alla domenica (18:30 e 21), prezzo, indirizzo e contenuto da RomaToday",
+   "_nota": ""
+  },
+  {
    "tipo": "bambini",
    "quando": "SAB 23 GEN",
    "quando_didascalia": "sabato 23 gennaio, 16:30",
-   "ore": "16:30",
    "titolo": "GLI ARISTOGATTI",
    "luogo": "Teatro degli Audaci",
    "indirizzo": "via Giuseppe De Santis 29",
    "frase": "ultimo sabato in cartellone",
-   "bollo": [
-    "10 €",
-    "PER TUTTI"
-   ],
-   "voce": "Sabato, alle {16:30|quattro e mezza}, al Teatro degli Audaci: Gli Aristogatti. Una gatta elegante, tre gattini, e un randagio che li riporta a casa. È l'ultimo sabato.",
-   "ancora": "Gli Aristogatti",
-   "luogo_detto": "al Teatro",
-   "intermezzo": "quanto-costa",
-   "risposta": "{10|Dieci} euro, grandi e piccoli.",
+   "voce": "",
    "prezzo": "10 €, adulti e bambini",
    "_fonte": "https://www.teatrodegliaudaci.it/2026/08/08/gli-aristogatti/",
    "_controllo": "28/12: date (9, 16 e 23 gennaio), ora e prezzo dal sito del teatro",
    "_nota": "",
-   "zona": "Porta di Roma"
-  },
-  {
-   "tipo": "teatro",
-   "quando": "SAB 23 + DOM 24 GEN",
-   "quando_didascalia": "sabato 23 alle 21, domenica 24 alle 18",
-   "titolo": "TUTTA COLPA DEL NATALE",
-   "luogo": "Teatro 7 Off",
-   "indirizzo": "via Monte Senario 81a",
-   "frase": "sabato alle 21, domenica alle 18",
-   "bollo": [
-    "DA 25 €",
-    "RIDOTTO",
-    "DA 20 €"
-   ],
-   "voce": "Al {Teatro 7 Off|Teatro Sette Off}: Tutta colpa del Natale. Una fuga in montagna in due, e poi arrivano tutti gli altri. Sabato alle {21|nove}, domenica alle {18|sei}.",
-   "ancora": "Tutta colpa",
-   "luogo_detto": "Al Teatro",
-   "prima": "e-la-sera",
-   "prezzo": "Intero 25 o 28 €, ridotto 20 o 22 €",
-   "_fonte": "https://www.teatro7off.it/tutta-colpa-del-natale",
-   "_controllo": "28/12: date, orari e prezzi dal sito del teatro; indirizzo dalla scheda del 31/12",
-   "_nota": ""
+   "zona": "Porta di Roma",
+   "solo_didascalia": true
   }
  ],
- "fonti": "teatrodegliaudaci.it, teatro7off.it",
- "pronta": "2026-12-28 07:01"
+ "fonti": "Ottavo Colle, RomaToday, teatrodegliaudaci.it",
+ "pronta": "2026-12-31 06:58"
 }
