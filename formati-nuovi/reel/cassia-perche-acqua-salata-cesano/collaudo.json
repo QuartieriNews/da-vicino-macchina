@@ -1,0 +1,40 @@
+{
+ "nome": "cs-salata",
+ "rubrica": "perche",
+ "durata": 64.2,
+ "quando": "2026-12-31T07:43",
+ "movimento": 8.55,
+ "cambi": 53,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.8,
+ "inizio_movimento": 18.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.78,
+ "prima_frase": "Perché sotto Cesano c'è un'acqua dieci volte più salata del mare?",
+ "ultima_frase": "E tu che dici: scavare ancora, o lasciare tutto là sotto?",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.66,
+ "segui": [
+  30.1,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.9,
+  0.47
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 5,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "due bicchieri a confronto con i dieci cubi di sale dal primo secondo; discesa negli strati veri del pozzo con il termometro; domanda che divide"
+}

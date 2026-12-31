@@ -1,0 +1,35 @@
+Perché sotto Cesano c'è un'acqua dieci volte più salata del mare?
+Siamo lungo la Cassia. Nel 1975, l'Enel scava un pozzo.
+Cerca il calore della terra, per fare la corrente.
+Cento metri. Cinquecento. Mille!
+A quasi un chilometro e mezzo, ecco l'acqua: più di duecento gradi!
+In ogni litro ci sono tre etti e mezzo di sali.
+E tutto quel sale, da dove arriva?
+Ma prima, segui la nostra pagina!
+C'entra un vulcano: quello antico di Baccano, lì accanto.
+Il calore scalda l'acqua, e l'acqua scioglie le rocce.
+Troppo salata, però. Usarla costa troppo, e il pozzo viene abbandonato.
+Eppure lì sotto c'era un tesoro: il litio, quello delle batterie.
+E un minerale mai visto prima!
+Nel 2022 la Regione ha dato il permesso di tornare a cercare.
+E tu che dici: scavare ancora, o lasciare tutto là sotto?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «sotto Cesano c'è un'acqua dieci volte più salata del mare» (dal primo fotogramma due bicchieri, MARE e CESANO, e il titolo 10 VOLTE; nel bicchiere di Cesano cadono dieci cubi di sale, in quello del mare uno solo)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda della ricerca cassia--perche--perche-sotto-cesano-c-e-un-acqua-dieci-volte-piu-salata-del-)
+- Calamai e altri, atti del secondo simposio ONU sulla geotermia, 1975 https://publications.mygeoenergynow.org/grc/1005058.pdf (chi ha scavato: gennaio 1975; 356.000 ppm di sali; fondo a 1.435 m; 210 gradi l'ultima misura, forse oltre 300; vulcaniti fino a 1.057 m, poi rocce sedimentarie; falda fresca a 80-130 m, falda a 90 gradi a 300-360 m; vene di sale nella breccia; bordo sud della caldera di Baccano; l'acqua reagisce con le rocce vulcaniche e con le evaporiti)
+- Il Post, 20/1/2023 https://www.ilpost.it/2023/01/20/litio-estrazione-italia/ (Enel, 1975, Cesano 1, 1.390 m, 200 gradi, acqua troppo ricca di sali, progetto troppo costoso, pozzi abbandonati, litio 350-380 mg per litro, permesso della Regione nel gennaio 2022)
+- Applied Geochemistry 84, 2017 https://www.sciencedirect.com/science/article/abs/pii/S0883292717302469 (fino a 350 g/l; troppo sale e gas corrosivi, «not economically exploitable», abbandonati)
+- Mineralogical Magazine, 9/1981 https://rruff.info/doclib/MinMag/Volume_44/44-335-269.htm (prima descrizione della cesanite, nelle carote del pozzo Cesano 1) e Wikipedia in inglese, Cesanite (il nome viene da Cesano)
+- Mindat, Cesano No. 1 well https://zh.mindat.org/loc-16170.html (1975, AGIP-ENEL con Enel operatore, 1.435 m, localita' tipo della cesanite, 2,3 km a nord di Cesano)
+- ThinkGeoEnergy, 24/1/2022 https://www.thinkgeoenergy.com/research-permit-granted-on-geothermal-lithium-extraction-in-italy/ (permesso di ricerca, bordo sud della caldera, circa 1.390 m)
+- Wikipedia, Acqua di mare (API): in media 35 g di sali per litro
+- Altreconomia, 25/7/2024 https://altreconomia.it/alla-ricerca-di-litio-nei-pozzi-della-valle-di-baccano/ («a oggi si parla solo di ricerca, non di nuovi fori»; pozzi chiusi con il cemento)
+CONTRADDIZIONE: la profondita' e' 1.435 m per lo studio del 1975 e per Mindat, 1.390 per Il Post e ThinkGeoEnergy: si dice «quasi un chilometro e mezzo»
+TEMA DISCUSSO: tornare a scavare o no divide; il reel non prende parte e chiede l'opinione. Non trovato che cosa e' successo dopo il 2024: si dice solo il permesso del 2022
+NON DETTO: i nomi delle societa', i gas corrosivi, il litio in milligrammi
+DISEGNO: gli strati sono nell'ordine del pozzo vero (falda fresca, falda calda, tufi e lave, breccia con vene di sale, marne); la grotta in fondo, il tesoro, la forma del vulcano e i fossili sono invenzioni del racconto; nessun marchio Enel
+ZONA: Cesano = pagina Cassia (ricerca.py dove)
+VOCE: Vindemiatrix (Gemini), seconda lettura, 1674 token: nella prima «scaveresti» e «lasceresti» suonavano «scaveristi» e «lasceristi» (testo della domanda cambiato). Dalla riga 13 tolto «l'hanno chiamato cesanite» (suonava «cisanite»): il nome sta scritto a schermo
+MONTAGGIO: musica vip-pianoforte-avventuroso-01; CODA=1.8; crea_viaggio con S.vista, mondo verticale; eventi.mjs con effetti.fx (qui salvato); dal magazzino in kit/sfx: formati-nuovi-sottacqua-bolle-01 = bolle-01, formati-nuovi-belato-01 = belato-01, formati-nuovi-tuono-01 = tuono-01, vip-ding-01 = ding-01
+PEZZI RIUSABILI nella scena: torre di perforazione (torre) e pozzo con la punta che scende (pozzo, prof), strati della terra (strati), termometro, grotta con acqua bollente (acquaGrotta), bicchieri (bicchiere), bilancia con il mucchio di sale (salamoia), forziere e batterie (tesoro), cristalli (cristallo), vulcano in sezione con il giro dell'acqua (vulcano), pecora, borgo di Cesano (borgo)
