@@ -1,0 +1,33 @@
+Perché, vicino al rione Prati, il cavallo della Rai è rimasto solo?
+Siamo in viale Mazzini, nel quartiere Della Vittoria, e dietro di lui gli uffici sono vuoti.
+Eppure lui ai guai è abituato.
+Era nato per il monumento a un eroe del Sud America, Simón Bolívar.
+Ma quel monumento costava troppo, e il cavallo se lo prende la Rai.
+Nel 1966 parte da Milano: quasi cinque metri di bronzo.
+Ma è troppo grande per l'Autostrada del Sole: così com'è, non passa.
+E allora, come ha fatto ad arrivare a Roma?
+Ma prima, segui la nostra pagina!
+Gli hanno tagliato la coda!
+E gliel'hanno risaldata proprio qui, in viale Mazzini.
+Poi, il 31 gennaio 2025, il palazzo chiude: c'è l'amianto, e va tolto.
+Gli uffici traslocano a Roma sud. Lui no.
+I lavori dovrebbero finire entro il 2031: fino ad allora, lui fa la guardia.
+Secondo te, la Rai ci torna davvero?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «il cavallo della Rai è rimasto solo?» (dal primo fotogramma gli impiegati se ne vanno con le scatole e le finestre si spengono; a 3 secondi davanti al cavallo non c'e' piu' nessuno)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026)
+- Turismo Roma, «Il cavallo di viale Mazzini» https://www.turismoroma.it/it/pagina/il-cavallo-di-viale-mazzini : pensato per un monumento a Simón Bolívar, saltato per i costi e per la situazione economica della Bolivia; nei giardini della sede Rai dal 5 novembre 1966; alto quasi cinque metri; Fonderia Battaglia di Milano
+- Specchio Romano, gennaio 2007 https://www.specchioromano.it/Fondamentali/Lespigolature/2007/GENNAIO/Il%20cavallo%20della%20Rai%20di%20Francesco%20Messina.htm : viaggio da Milano a Roma sull'Autostrada del Sole; coda troppo sporgente, tagliata e «risaldata direttamente a viale Mazzini»; 4,60 m di altezza
+- Balarm, 15/6/2023 https://www.balarm.it/news/forse-non-sai-che-un-artista-siciliano-scolpi-il-cavallo-ferito-simbolo-della-rai-la-storia-137427 : non passava sotto i ponti e nelle gallerie; coda tagliata e rimessa sul posto
+- Polisemantica, 2018 https://polisemantica.blogspot.com/2018/09/il-simbolo-del-cavallo-della-rai-di.html e Dailybest, 29/5/2026 https://www.dailybest.it/cinema-e-tv/il-cavallo-di-viale-mazzini-il-bronzo-di-messina-diventato-simbolo-della-rai-e-del-quartiere-della-vittoria : monumento a Bolívar mai finito per i costi
+- LaPresse, 1/2/2025 https://www.lapresse.it/spettacoli/televisione/2025/02/01/rai-viale-mazzini-tra-5-anni-rientro-dipendenti-e-il-cavallo-non-si-sposta/ : attivita' cessate venerdi' 31 gennaio 2025; il cavallo resta al suo posto
+- Il Foglio, 2/5/2026 https://www.ilfoglio.it/televisione/2026/05/02/news/il-dramma-della-rai-a-spizzichi-e-mattoni--324367 : palazzo deserto, circa mille dipendenti a Roma sud
+- Teleborsa, 26/11/2026 https://www.teleborsa.it/News/2026/11/26/rai-bei-90-milioni-di-euro-per-la-riqualificazione-energetica-della-sede-storica-di-viale-mazzini-205.html e Milano Finanza, stesso giorno: lavori iniziati nel 2026, fine entro il 2031; bonifica dall'amianto
+DETTO CON PRUDENZA: ponti e gallerie sono solo in Balarm, a voce si dice «troppo grande per l'Autostrada del Sole»; la galleria e' solo nel disegno. Lo Studio Museo Messina scrive «forse» sul progetto per Bolívar. Fine dei lavori: «dovrebbero» (nel 2025 si diceva 2030, ora entro il 2031)
+NON DETTO: malattie e inchieste sull'amianto, il pignoramento del cavallo nel 2005, il nome «cavallo morente» (e' dei giornali, non dello scultore)
+ZONA: viale Mazzini = Della Vittoria, vicino al rione Prati (ricerca.py dove). Mai «quartiere Prati»
+DISEGNO: tutto nostro. Il cavallo e' un burattino di fantasia, in piedi, apposta diverso dalla statua di Messina, che e' protetta; nessun marchio Rai; il palazzo e' un palazzo di vetro qualunque
+VOCE: Umbriel (Gemini), una lettura, 1718 token; cut.py calma
+MONTAGGIO: musica vip-basso-giocoso-02 (da varieta' televisivo); CODA=1.2; crea_viaggio con S.vista, un viaggio unico: strada, fonderia, autostrada, di nuovo strada (seconda viale Mazzini a X2=6100); eventi.mjs con effetti.fx (qui salvato)
+PEZZI RIUSABILI nella scena: cavallo di bronzo con coda che si stacca e berretto (cavallo, coda), palazzo di vetro con finestre che si spengono (palazzo), ponteggio con operai (ponteggio), impiegati con la scatola (scatolone), furgone del trasloco (furgone), camion con pianale (camion), autostrada con galleria in sezione (autostrada), taglio nella facciata (taglio), saldatore e scintille (scintille), fonderia con forno (fonderia), cielo che cambia (cielo, mix)
