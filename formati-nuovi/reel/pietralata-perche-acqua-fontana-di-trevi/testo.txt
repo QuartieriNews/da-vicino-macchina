@@ -1,0 +1,31 @@
+L'acqua della Fontana di Trevi passa a Pietralata, in cima a un muro!
+Circa 300 metri di muro, alto fino a 13.
+È l'Acqua Vergine: ha più di 2000 anni, e funziona ancora!
+Viaggia quasi sempre sottoterra. Qui, invece, deve scavalcare un fosso.
+La sorgente è a est. Eppure l'acqua entra a Roma da nord!
+Perché fa un giro così largo?
+Ma prima di scoprirlo, segui la nostra pagina!
+La via più corta era troppo ripida: in 20 chilometri, l'acqua cala di soli 4 metri!
+Quasi 1500 anni fa, i Goti provano a entrare a Roma da lì: di notte, con le torce!
+Una guardia nota una luce. Ma i compagni dicono: «Era un lupo!»
+Il giorno dopo controllano: altro che lupo! E il piano salta.
+Oggi la monetina che butti a Trevi cade in un'acqua passata da qui.
+Tu ci sei mai passato accanto, senza saperlo?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «l'acqua della Fontana di Trevi passa a Pietralata, in cima a un muro» (dal primo fotogramma la fontana con la monetina che vola; al secondo 2 la telecamera corre sotto terra lungo l'acqua e arriva al muro)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda della ricerca pietralata--perche--perche-l-acqua-della-fontana-di-trevi-passa-sotto-pietralata)
+- Turismo Roma, Parco Aqua Virgo https://turismoroma.it/it/luoghi/parco-aqua-virgo : via dei Monti di Pietralata 141, acquedotto ancora in funzione che alimenta Barcaccia e Trevi, uno dei pochi tratti fuori terra, circa 300 metri, muro continuo che scavalca il fosso della Marranella, alto tra 8 e 13 metri, lapide «S.P.Q.R. ACQUA VERGINE IDROMETRO ANNO MDCCCLXVII», ingresso libero
+- Musei in Comune, didattica https://scuole.museiincomuneroma.it/?p=9353 e Ministero della Cultura https://cultura.gov.it/evento/acquedotto-in-vita : tratto fuori terra, ancora funzionante, porta l'acqua anche alla fontana di Trevi
+- LaboratorioRoma, S. Natalizia, 2019 (PDF) https://www.laboratorioroma.it/files/Acquedotto-Vergine.pdf : 19 a.C., Agrippa, circa 20 km, da Portonaccio a Pietralata e alla Nomentana, «partendo da est, entrava in citta' da nord»
+- Wikipedia inglese, Aqua Virgo https://en.wikipedia.org/wiki/Aqua_Virgo : sorgente bassa (24 m), il giro largo evita le pendenze ripide della via piu' corta e serve il settore nord senza acqua; dislivello di 4 m su 20,5 km
+- Encyclopaedia Romana, Aqua Virgo https://penelope.uchicago.edu/encyclopaedia_romana/romanforum/aquavirgo.html : 19 a.C., Taylor 3,6 m su 19 km, Ashby circa 5,6; il passo di Procopio (Guerre VI.9): i Goti con lampade e torce nel condotto senz'acqua, la guardia alla Porta Pinciana, il lupo, il giorno dopo il controllo, i Goti desistono
+- David Karmon https://waters.iath.virginia.edu/karmon.html : ipotesi dei proprietari dei terreni; dopo il 537 continua a funzionare, con interruzioni
+CONTI: 13 metri = circa 4 piani; 537-538 = quasi 1500 anni fa
+SOLO IN DIDASCALIA: la seconda spiegazione del giro largo (i proprietari): la riga «O forse, certi proprietari non la volevano sulle loro terre» e' stata tolta dall'audio perche' «volevano» suonava «volivano» (misurata: prima formante a 290 Hz)
+NON DETTO: che oggi l'acqua scorra ancora tutta nel condotto romano (una parte e' intubata); se si beve (le fonti non sono d'accordo)
+DISEGNO: la fontana, la barchetta di carta, i Goti, la guardia, il lupo nella nuvoletta e il foglio «PIANO» sono messe in scena; il canale in cima e' disegnato aperto per far vedere l'acqua
+ZONA: Pietralata (ricerca.py dove)
+VOCE: Vindemiatrix (Gemini), terza lettura, 1936 token; le prime due (Umbriel) dicevano «virgine» e «scinde». Tolta la riga 9. cut.py calma
+MONTAGGIO: CODA=1.35; musica vip-archi-delicato-02; crea_viaggio; eventi.mjs con effetti.fx; render con 3 processi
+PEZZI RIUSABILI nella scena: fontana, muro con il canale, condotto sotto terra (con il terreno che scende), barchetta (barca), mappa con il percorso (mappa, lungo), canale che cambia pendenza (pendenza), Goti con le torce, porta delle mura, lupo, foglio che si strappa, cane

@@ -1,0 +1,40 @@
+{
+ "nome": "pt-trevi",
+ "rubrica": "perche",
+ "durata": 64.7,
+ "quando": "2026-12-31T13:35",
+ "movimento": 7.54,
+ "cambi": 45,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 12.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.76,
+ "prima_frase": "L'acqua della Fontana di Trevi passa a Pietralata, in cima a un muro!",
+ "ultima_frase": "Tu ci sei mai passato accanto, senza saperlo?",
+ "parole_al_minuto": 139,
+ "pausa_media_s": 0.66,
+ "segui": [
+  27.7,
+  0.43
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  27.2,
+  0.42
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "un nome che conoscono tutti e un muro che nessuno guarda; la mappa spiega il giro senza audio; il lupo e il piano strappato tengono la seconda meta'; la seconda ipotesi sul giro largo sta solo in didascalia"
+}
