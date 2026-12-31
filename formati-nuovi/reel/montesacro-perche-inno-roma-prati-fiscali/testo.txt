@@ -1,0 +1,32 @@
+L'inno della Roma è nato per strada, a Montesacro!
+In via dei Prati Fiscali. Lo raccontava uno degli autori, Gepy.
+È il 1974. La Lazio vince lo scudetto, e il suo bomber, Chinaglia, incide un disco!
+Gepy scrive canzoni, e vuole rispondere.
+Ma perché l'inno nasce proprio in quella strada?
+Te lo diciamo subito. Ma prima, segui la nostra pagina!
+Perché Gepy passa di lì, diretto in studio, e la canzone gli arriva in testa!
+Appena arriva, si siede al pianoforte e la prova.
+A cantarla è Antonello Venditti. Nel coro, tre giocatori: De Sisti, Cordova e Liguori!
+15 dicembre 1974, stadio Olimpico. Penzo segna alla Fiorentina!
+E dagli altoparlanti parte la canzone. Per pochi secondi.
+Ma durante la partita non si può: la Roma prende una multa. Per il suo inno!
+E a Montesacro, oggi, sono di più i romanisti o i laziali?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «l'inno della Roma è nato per strada, a Montesacro» (dal primo fotogramma un'auto che arriva di corsa, il tombino che si apre e le note che escono dalla strada; targa «via dei Prati Fiscali»)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda della ricerca montesacro--perche--perche-l-inno-della-roma-e-nato-in-via-dei-prati-fiscali)
+- AS Roma, 50 anni fa il battesimo dell'inno della Roma! (15/12/2024) https://www.asroma.com/it/notizie/72430/50-anni-fa-il-battesimo-dellinno-della-roma : le parole di Gepy (veniva da via dei Prati Fiscali «in direzione di Montesacro», diretto agli studi RCA, e ha pensato la canzone; appena arrivato la prova nella saletta con il pianoforte, poi va da Venditti); seconde voci di De Sisti, Cordova e Liguori; 15/12/1974, Roma-Fiorentina, gol di Penzo, «per pochi secondi»; la Roma di Anzalone «pagò infatti una multa», «Durante la partita non si poteva fare»
+- AS Roma, 80 anni fa nasceva Gepy & Gepy (13/06/2023) https://www.asroma.com/it/notizie/68788/80-anni-fa-nasceva-gepy-gepy-fu-tra-gli-autori-del-nostro-inno : la canzone come risposta a «I'm football crazy», scritta dai fratelli De Angelis e cantata da Chinaglia; coro, stadio, multa
+- Il Romanista, Unico grande amore (14/06/2025) https://www.ilromanista.eu/news/as-roma/162787/unico-grande-amore-linno-che-ha-fatto-la-storia : via dei Prati Fiscali, studi RCA, coro dei tre giocatori, 15/12/1974, Penzo, «qualche secondo»
+- Fanpage (03/08/2020) https://www.fanpage.it/roma/roma-roma-roma-cosi-e-nato-linno-giallorosso-cantato-da-antonello-venditti/ : via dei Prati Fiscali verso Montesacro, pianoforte, multa
+- 90min (28/11/2025) https://www.90min.com/it/posts/com-e-nato-l-inno-della-roma-storie-aneddoti-e-curiosita : il tragitto era in auto; multa
+- Wikipedia, Roma (non si discute, si ama)/Derby https://it.wikipedia.org/wiki/Roma_(non_si_discute,_si_ama)/Derby : autori Scalamogna, Venditti, Latini, Bardotti; Chinaglia; Penzo; multa
+- Corriere dello Sport, Giorgio Chinaglia, «Football Crazy» https://www.corrieredellosport.it/news/calcio/ilcuoio/2019/01/24-52464063/giorgio_chinaglia_football_crazy_ : nel 1974, l'anno dello scudetto, Chinaglia incide il disco
+- Il Fatto Quotidiano (11/05/2024) : scudetto della Lazio, 12 maggio 1974
+TUTTO PARTE DAL RACCONTO DI GEPY a Il Romanista (morto nel 2010): per questo «lo raccontava uno degli autori»
+NON DETTO: quanti secondi, quanto la multa, chi mise la canzone agli altoparlanti (nessuna fonte lo dice); che i De Angelis fossero laziali; nessun verso e nessuna musica dell'inno nel reel (protetti)
+DISEGNO: il tombino da cui escono le note, il semaforo, la radio, la nota che cade sul tetto, i due signori della multa e il tiro alla fune sono messe in scena; nessuno stemma, nessun marchio
+ZONA: Prati Fiscali -> Montesacro (ricerca.py dove)
+VOCE: Umbriel (Gemini), una lettura, 1795 token. cut.py calma
+MONTAGGIO: CODA=1.5; musica vip-funk-gioioso-01; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx; dal magazzino in kit/sfx: chi-era-arena-di-gladiatori-03 (primi 4,6 s, sfumato) = folla-01, esperimento-fischio-01 = fischio-01; render con 2-3 processi
+PEZZI RIUSABILI nella scena: auto con chi guida al finestrino (auto), semaforo, note (nota, zampillo), disco, microfono, cuffie, altoparlante a tromba (tromba, onde), pianoforte a coda, registratore a nastro, stadio con pubblico e bandiere, porta con la rete che si gonfia, cronometro, multa, tiro alla fune, targa della via

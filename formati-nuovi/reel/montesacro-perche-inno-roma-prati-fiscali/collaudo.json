@@ -1,0 +1,40 @@
+{
+ "nome": "ms-inno",
+ "rubrica": "perche",
+ "durata": 67.9,
+ "quando": "2026-12-31T16:12",
+ "movimento": 8.0,
+ "cambi": 50,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -15.2,
+ "picco": -2.8,
+ "inizio_movimento": 9.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.92,
+ "prima_frase": "L'inno della Roma è nato per strada, a Montesacro!",
+ "ultima_frase": "E a Montesacro, oggi, sono di più i romanisti o i laziali?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.66,
+ "segui": [
+  24.8,
+  0.37
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  24.3,
+  0.36
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "un nome che conoscono tutti e un posto che nessuno collega; l'auto, il tombino e il semaforo tengono insieme il racconto; tutto nasce dal racconto di Gepy, e la voce lo dice; la domanda finale divide in due il quartiere"
+}
