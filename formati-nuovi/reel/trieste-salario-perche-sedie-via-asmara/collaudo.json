@@ -1,0 +1,40 @@
+{
+ "nome": "ts-sedie",
+ "rubrica": "perche",
+ "durata": 64.5,
+ "quando": "2026-12-31T13:42",
+ "movimento": 10.01,
+ "cambi": 60,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 6.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.92,
+ "prima_frase": "Sotto via Asmara, al quartiere Trieste, ci sono 8 sedie scavate nella roccia!",
+ "ultima_frase": "E a casa tua, per chi si tiene ancora un posto a tavola?",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.66,
+ "segui": [
+  34.9,
+  0.54
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  34.4,
+  0.53
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "la strada e le sedie si vedono insieme dal primo fotogramma, poi si contano una per una; tono sobrio, niente ossa; la domanda finale porta a casa di chi guarda. Neo: due passanti uguali vicini, in alto, verso 27 s"
+}
