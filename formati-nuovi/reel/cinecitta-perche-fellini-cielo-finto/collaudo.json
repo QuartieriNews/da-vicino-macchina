@@ -1,0 +1,40 @@
+{
+ "nome": "felli",
+ "rubrica": "perche",
+ "durata": 64.6,
+ "quando": "2026-12-31T11:04",
+ "movimento": 9.78,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 15.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.08,
+ "prima_frase": "Nel quartiere Cinecittà, l'ultimo saluto a Fellini fu sotto un cielo finto.",
+ "ultima_frase": "C'eri anche tu, quel giorno, in fila a Cinecittà?",
+ "parole_al_minuto": 135,
+ "pausa_media_s": 0.65,
+ "segui": [
+  32.3,
+  0.5
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  31.9,
+  0.49
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Il cielo che si rivela un telone ferma; tono sobrio, niente feretro; il rifacimento nella notte sta in una fonte sola, detta a schermo e in didascalia"
+}
