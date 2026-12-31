@@ -1,0 +1,40 @@
+{
+ "nome": "oste",
+ "rubrica": "perche",
+ "durata": 66.9,
+ "quando": "2026-12-31T10:46",
+ "movimento": 7.73,
+ "cambi": 48,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 3.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.6,
+ "prima_frase": "Perché l'ostessa della Garbatella, forse, non si chiamava Carlotta?",
+ "ultima_frase": "E tu, da chi l'hai sentita, la storia di Carlotta?",
+ "parole_al_minuto": 133,
+ "pausa_media_s": 0.69,
+ "segui": [
+  36.0,
+  0.54
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  35.8,
+  0.54
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il nome che cade a lettere ferma; il registro e la madre Garbata sono la sorpresa; ipotesi detta come ipotesi"
+}

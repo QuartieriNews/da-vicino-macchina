@@ -1,0 +1,35 @@
+Perché l'ostessa della Garbatella, forse, non si chiamava Carlotta?
+Eppure Carlotta ha una fontana, e una leggenda.
+Era così garbata, e così bella, che il quartiere ha preso il nome da lei.
+Poi, però, qualcuno apre i vecchi registri della parrocchia.
+Due secoli fa qui è tutta campagna, e sulla via Ostiense c'è un'osteria.
+Ma l'ostessa è un'altra: Clementina Eusebi.
+Il marito muore, e l'osteria la manda avanti lei, con i figli.
+E allora, da dove viene il nome Garbatella?
+Ma prima di scoprirlo, segui la nostra pagina!
+Dalla mamma! Nel registro c'è scritto: Maddalena Garbata.
+La madre, la Garbata. La figlia, la Garbatella!
+È un'ipotesi. C'è anche chi dice che il nome viene da una vigna.
+Nel 1920 nasce il quartiere, e vogliono chiamarlo Concordia.
+Niente da fare: per tutti è rimasto Garbatella.
+E tu, da chi l'hai sentita, la storia di Carlotta?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «l'ostessa della Garbatella forse non si chiamava Carlotta?» (dal primo fotogramma la fontana e il nome CARLOTTA? a lettere grandi; al secondo 2 il nome si sbarra, poi le lettere cadono una a una e resta il punto interrogativo)
+
+FONTI (trovate con WebSearch e aperte il 31/12/2026; scheda della ricerca garbatella--perche--perche-l-ostessa-della-garbatella-forse-non-si-chiamava-carl)
+- Cara Garbatella (Gianni Rivolta) https://caragarbatella.it/da-uno-studio-di-ricercatori-dell-universita-roma-tre-forse-si-chiamava-clementina-l-ostessa-garbata-della-garbatella/ : Clementina Eusebi, vedova di Giambattista Cascapera, gestisce osteria e vigna con i figli; registri delle anime di San Paolo; studio di Rita D'Errico e Carlo M. Travaglini (Roma Tre); vite «a garbata» di monsignor Nicolai
+- Cara Garbatella (Ilaria Proietti Mercuri, 17/2/2020) https://caragarbatella.it/perche-si-chiama-garbatella/ : madre Maddalena; registro del 1823 con Clementina Eusebi, il marito, tre figlie e Maddalena «Garbata»; «Garbata la madre, Garbatella la figlia»
+- Cara Garbatella (Cosmo Barbato) https://caragarbatella.it/quel-18-febbraio-1920-nasceva-il-quartiere-giardino/ : dal 1841 Clementina gestisce l'osteria della Garbatella sulla via Ostiense con i figli; Concordia; Remuria proposta nel 1937
+- Esperide https://esperide.it/chi-era-garbatella-origine-storia/ : Carlotta, Clementina o Maria; «garbata» e «bella» oppure «garbata ostella»; locale chiamato prima Cascapera; Maddalena Garbata; Concordia e Remuria
+- 180 Gradi (Anita Picconi, 22/2/2023) https://180gradi.org/cultura/anita-picconi/storia-della-garbatella : studi di Giorgio Guidoni, Clementina Eusebi sposata Cascapera, figlia di Maddalena Garbata; trattoria sulla via Ostiense; Concordia e Remuria
+- Vistanet, 13/12/2022 https://www.vistanet.it/roma/2022/12/13/lo-sapevate-perche-il-noto-quartiere-romano-della-garbatella-si-chiama-cosi/ : le tre ipotesi, Clementina 1835-1850, via degli Argonauti
+- The Wom Travel https://travel.thewom.it/italia/lazio/roma/garbatella-cosa-vedere.html : Carlotta o Maria, vite «a garbata», Maddalena Garbata
+- Turismo Roma https://turismoroma.it/it/luoghi/fontana-della-carlotta-e-scalinata-degli-innamorati : fontana (orcio, bugnato a punta di diamante, volto rosa con i capelli lunghi), scalinata di via Angelo Orsucci, leggenda di Carlotta «garbata e bella»
+CONTRADDIZIONI: il posto dell'osteria (via Ostiense per tre fonti, via delle Sette Chiese o la rupe di San Paolo per la leggenda): si dice via Ostiense per quella dei registri; «Garbata» cognome (Esperide, Vistanet) o soprannome (Cara Garbatella): si dice solo che cosa c'è scritto nel registro; i nomi della vigna non si dicono. È un'ipotesi e la voce lo dice
+NON DETTO: Cascapera, le date 1835-1850 e 1841, monsignor Nicolai, il bollettino del 1932
+STAMPA: Bartolomeo Pinelli, «Saltarello», 1815, pubblico dominio (magazzino immagini/chi-era-garbatella-saltarelle-by-bartolomeo-pinelli.jpg, copiata in <cartella>/assets/img/pinelli.jpg); a schermo «campagna romana, 1815»
+DISEGNO: la fontana segue la descrizione di Turismo Roma; l'archivio, l'osteria, la cucina, i volti e i figli sono invenzioni del racconto
+ZONA: Garbatella e Ostiense = pagina Garbatella (ricerca.py dove)
+VOCE: Umbriel (Gemini), seconda lettura, 1743 token; la prima (Vindemiatrix) diceva «vidova»: riga 7 cambiata («Il marito muore»). Tolto dall'audio «Poi, Remuria» (suonava «Rimuria»): il nome sta sul cartello che cade. cut.py calma
+MONTAGGIO: musica vip-swing-giocoso-01; PAUSE="9:1.0,12:0.8,4:0.8" CODA=1.6; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx (qui salvato)
+PEZZI RIUSABILI nella scena: fontana di Carlotta (fontana0, volto, vasca), palazzo dei lotti con loggia (lotto, fin), panni stesi (panni), scalinata, archivio con il registro che si apre (archivio, righe), campagna con pergola, osteria con insegna (casa, insegna, pergola, tavolata), donna in costume dell'Ottocento (paesana), cucina con camino (cucina), pagina scritta con la penna (pagina), vigna con i grappoli (vigna, foglia, grappolo), cartelli che cadono (cartello), lenzuolo con il nome (anno20), lettere che cadono (nomeCade)
