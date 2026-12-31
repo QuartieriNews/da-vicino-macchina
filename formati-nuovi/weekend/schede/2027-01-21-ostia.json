@@ -8,51 +8,72 @@
  "date": "23 e 24 gennaio",
  "eventi": [
   {
+   "tipo": "natura",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24, dalle 10 alle 13",
+   "ore": "10 – 13",
+   "titolo": "SI ENTRA NELL'OASI",
+   "titolo_didascalia": "L'OASI LIPU DI OSTIA (Centro Habitat Mediterraneo)",
+   "luogo": "Oasi Lipu",
+   "indirizzo": "via dell'Idroscalo",
+   "frase": "tre capanni per guardare gli uccelli",
+   "bollo": [
+    "INGRESSO",
+    "LIBERO"
+   ],
+   "voce": "Sabato e domenica, dalle {10|dieci} {alle 13|all'una}, all'Idroscalo: si entra nell'Oasi della Lipu. Uno stagno, un sentiero, e tre capanni di legno per spiare gli uccelli. Loro fanno finta di niente.",
+   "ancora": "si entra",
+   "luogo_detto": "Oasi della",
+   "intermezzo": "quanto-costa",
+   "risposta": "Niente. L'ingresso è libero.",
+   "prezzo": "Accesso libero il sabato e la domenica; si entra dal parcheggio del Porto Turistico",
+   "_fonte": "https://www.lipu.it/oasi-riserve/oasi-chm-ostia",
+   "_controllo": "31/12: «il sabato e la domenica dalle 10 alle 13 vi è libero accesso all'Oasi» dal sito della Lipu; stagno, sentiero natura e tre capanni dalla stessa pagina",
+   "_nota": ""
+  },
+  {
+   "tipo": "cibo",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, dalle 8 alle 13",
+   "ore": "8 – 13",
+   "titolo": "IL MERCATO DEI CONTADINI",
+   "titolo_didascalia": "IL MERCATO DI CAMPAGNA AMICA, accanto agli scavi e di fronte al castello",
+   "luogo": "Ostia Antica",
+   "indirizzo": "via Capo Due Rami 3",
+   "frase": "di fronte al castello di Giulio II",
+   "bollo": [
+    "OGNI",
+    "DOMENICA"
+   ],
+   "voce": "Domenica, dalle {8|otto} {alle 13|all'una}, a Ostia Antica: il mercato dei contadini, di fronte al castello. Formaggi, pane, uova, pasta. Si va per un etto di formaggio, si torna con due buste.",
+   "ancora": "il mercato",
+   "luogo_detto": "Ostia Antica",
+   "prima": "e-domenica",
+   "prezzo": "Tutte le domeniche",
+   "foto": "chi-era-ostia-castello-di-giulio-ii-ad-ostia-antica-roma.jpg",
+   "foto_x": 0.75,
+   "foto_y": 0.5,
+   "_fonte": "https://www.prolocoostia.it/territorio/mercatini-a-ostia/",
+   "_controllo": "31/12: giorno, ora e indirizzo dalla Pro Loco di Ostia (pagina di aprile 2026: «tutte le domeniche dalle 08:00 alle 13:00»); indirizzo, prodotti e posizione anche da turismoroma.it/it/luoghi/mercato-di-campagna-amica-ostia-antica",
+   "_nota": ""
+  },
+  {
    "tipo": "musica",
    "quando": "SAB 23 GEN",
    "quando_didascalia": "sabato 23 gennaio, 21:00",
-   "ore": "21:00",
    "titolo": "A CHE COSA SERVE ESSERE VIVI",
    "titolo_didascalia": "A CHE COSA SERVE ESSERE VIVI, parole e musica per Giuseppe Fava con l'Orchestra FanfarOne",
    "luogo": "Teatro del Lido",
    "indirizzo": "via delle Sirene 22",
    "frase": "parole e musica per Giuseppe Fava",
-   "bollo": [
-    "GRATIS"
-   ],
-   "voce": "Sabato, alle {21|nove}, al Teatro del Lido: A che cosa serve essere vivi. Parole e musica per Giuseppe Fava, giornalista e scrittore. Suona l'orchestra del teatro.",
-   "ancora": "A che cosa",
-   "luogo_detto": "al Teatro",
-   "intermezzo": "quanto-costa",
-   "risposta": "Niente. È gratis.",
+   "voce": "",
    "prezzo": "Gratis",
    "_fonte": "https://teatriincomune.roma.it/events/leredita-di-giuseppe-fava/",
    "_controllo": "28/12: programma completo su teatriincomune.roma.it: attività gratuite",
-   "_nota": ""
-  },
-  {
-   "tipo": "bambini",
-   "quando": "DOM 24 GEN",
-   "quando_didascalia": "domenica 24 gennaio, 11:00",
-   "ore": "11:00",
-   "titolo": "UNA FAMIGLIA DA INCUBO",
-   "titolo_didascalia": "UNA FAMIGLIA DA INCUBO, per bambini e ragazzi",
-   "luogo": "Teatro Nino Manfredi",
-   "indirizzo": "via dei Pallottini 10",
-   "frase": "spettacolo per bambini e ragazzi",
-   "bollo": [
-    "12 €"
-   ],
-   "voce": "Domenica, alle {11|undici}, al Teatro Nino Manfredi: Una famiglia da incubo. Per bambini e ragazzi. No, non è la vostra: questa è ancora più strana.",
-   "ancora": "Una famiglia",
-   "luogo_detto": "al Teatro",
-   "prima": "e-domenica",
-   "prezzo": "12 €",
-   "_fonte": "https://www.teatroninomanfredi.it/spettacoli/791/per-bambini-e-ragazzi/UNA-FAMIGLIA-DA-INCUBO",
-   "_controllo": "28/12: giorno, ora e prezzo dal sito del teatro",
-   "_nota": ""
+   "_nota": "",
+   "solo_didascalia": true
   }
  ],
- "fonti": "Teatri in Comune, teatroninomanfredi.it, Turismo Roma",
- "pronta": "2026-12-28 07:01"
+ "fonti": "Lipu, Pro Loco Ostia Mare di Roma, Turismo Roma, Teatri in Comune",
+ "pronta": "2026-12-31 06:58"
 }
