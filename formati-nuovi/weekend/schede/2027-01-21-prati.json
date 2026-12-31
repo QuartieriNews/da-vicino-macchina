@@ -27,36 +27,36 @@
    "risposta": "Niente. È gratis, ma si prenota.",
    "prezzo": "Gratis, prenotazione obbligatoria su eventiromanatura.it. Due ore circa, scarpe da trekking o da ginnastica",
    "_fonte": "https://eventiromanatura.it/",
-   "_controllo": "28/12: data, ora e ritrovo dal sito delle prenotazioni di RomaNatura (prenotazioni aperte); gratis da romanatura.roma.it, che però nel suo elenco non riporta ancora questa data: ricontrollarla per prima",
+   "_controllo": "31/12: data, ora e ritrovo riletti su eventiromanatura.it (prenotazioni aperte); gratis da romanatura.roma.it (28/12)",
    "_nota": "",
    "zona": "Monte Mario"
   },
   {
-   "tipo": "mostra",
-   "quando": "SAB 23 + DOM 24 GEN",
-   "quando_didascalia": "sabato 23 e domenica 24 alle 20, alle 21 e alle 22",
-   "ore": "20 · 21 · 22",
-   "titolo": "L'ARA SI RIVELA",
-   "luogo": "Museo dell'Ara Pacis",
-   "indirizzo": "lungotevere in Augusta",
-   "frase": "il marmo bianco torna a colori",
+   "tipo": "mercatino",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, dalle 9 al tramonto",
+   "ore": "DALLE 9",
+   "titolo": "IL MERCATINO DEI QUIRITI",
+   "titolo_didascalia": "IL MERCATINO DI PIAZZA DEI QUIRITI, antiquariato e collezionismo",
+   "luogo": "piazza dei Quiriti",
+   "indirizzo": "vicino a via Cola di Rienzo",
+   "frase": "ogni quarta domenica del mese",
    "bollo": [
-    "15 €",
-    "FAMIGLIE",
-    "22 €"
+    "INGRESSO",
+    "LIBERO"
    ],
-   "voce": "Sabato e domenica, alle {20|otto}, alle {21|nove} e alle {22|dieci}, all'Ara Pacis: L'Ara si rivela. Si accendono le luci, e il marmo bianco torna a colori.",
-   "ancora": "L'Ara si",
-   "luogo_detto": "all'Ara Pacis",
-   "prima": "e-la-sera",
-   "prezzo": "Intero 15 €, ridotto 13 €; due adulti con i figli sotto i 18 anni 22 €, un adulto con i figli 11 €",
-   "foto": "il-weekend-ara-pacis.jpg",
-   "foto_x": 0.42,
-   "foto_y": 0.5,
-   "_fonte": "https://www.arapacis.it/mostra-evento/l-ara-si-rivela-2027",
-   "_controllo": "28/12: giorni, orari e prezzi da arapacis.it e Turismo Roma",
-   "_nota": "",
-   "zona": "rione Campo Marzio"
+   "voce": "Domenica, dalle {9|nove} al tramonto, a piazza dei Quiriti: il mercatino dell'antiquariato. Orologi, grammofoni, libri antichi, porcellane. La roba di nonna, però col cartellino del prezzo.",
+   "ancora": "il mercatino",
+   "luogo_detto": "piazza dei",
+   "prima": "e-domenica",
+   "prezzo": "Ogni quarta domenica del mese",
+   "foto": "quiz-prati-piazza-dei-quiriti-veduta.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.7,
+   "zona": "rione Prati",
+   "_fonte": "https://turismoroma.it/it/node/179446",
+   "_controllo": "31/12: «ogni quarta domenica del mese» da turismoroma.it/it/luoghi/mercatino-dellantiquariato-piazza-dei-quiriti-il-salotto-di-prati (il 24/1 è la quarta); orario «dalle ore 9 fino al tramonto» dalla scheda dell'edizione del 22/11/2026 (quarta domenica anche quella). Se piove forte può saltare",
+   "_nota": ""
   },
   {
    "tipo": "festa",
@@ -73,6 +73,6 @@
    "zona": "rione Borgo"
   }
  ],
- "fonti": "RomaNatura, Museo dell'Ara Pacis, Auditorium Conciliazione, Turismo Roma",
- "pronta": "2026-12-28 07:01"
+ "fonti": "RomaNatura, Turismo Roma",
+ "pronta": "2026-12-31 06:58"
 }
