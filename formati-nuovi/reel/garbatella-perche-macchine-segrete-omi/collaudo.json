@@ -1,0 +1,40 @@
+{
+ "nome": "ga-omi",
+ "rubrica": "perche",
+ "durata": 67.9,
+ "quando": "2026-12-31T04:52",
+ "movimento": 7.26,
+ "cambi": 44,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.5,
+ "inizio_movimento": 10.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.67,
+ "prima_frase": "Perché vicino alla Garbatella si costruivano macchine per messaggi segreti?",
+ "ultima_frase": "Che cosa c'è scritto?",
+ "parole_al_minuto": 129,
+ "pausa_media_s": 0.67,
+ "segui": [
+  28.0,
+  0.41
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  27.8,
+  0.41
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Le lettere che si decifrano da sole e la macchina con le ruote fermano subito; il messaggio da decifrare alla fine fa commentare. La nave e la cassa «OMI ITALY» sono invenzioni del disegno. La parte delle mappe e' la piu' tranquilla."
+}
