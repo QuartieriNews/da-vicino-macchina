@@ -1,0 +1,40 @@
+{
+ "nome": "ce-borgo",
+ "rubrica": "perche",
+ "durata": 66.2,
+ "quando": "2027-01-01T04:50",
+ "movimento": 10.61,
+ "cambi": 64,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -1.8,
+ "inizio_movimento": 11.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.78,
+ "prima_frase": "A Centocelle mille ragazzi entrano nei capannoni dei soldati. Cantando!",
+ "ultima_frase": "E tu, al Borgo, ci hai mai giocato?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.66,
+ "segui": [
+  5.1,
+  0.08
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  37.3,
+  0.56
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La folla che marcia e canta e' viva dal primo fotogramma e la telecamera entra tra le facce su «cantando!»; i capannoni che si aprono uno dopo l'altro sono la risposta vera alla domanda prima dell'invito. Tre fonti, due indipendenti. Domanda finale di memoria del quartiere. Movimento alto ma le scritte restano ferme."
+}
