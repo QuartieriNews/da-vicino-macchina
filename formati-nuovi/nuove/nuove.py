@@ -27,7 +27,7 @@ def spingi(files,msg):
 def aggiorna(): turno.git("pull","-q","--rebase","origin","main")
 def mie(): return sorted([r for r in turno.prese() if r.get("campagna")=="nuove" and turno.viva(r)],key=lambda r:r["quando"])
 def usate(): return {r.get("scheda") for r in turno.prese() if r.get("campagna")=="nuove" and (turno.viva(r) or r["stato"] in("lasciata","rifare"))}
-def buone(q,rub,U): return sorted([x for x in schede(q) if x["rubrica"]==CORTA[rub] and str(x.get("verifica","")).startswith("confermato") and not x.get("scartata") and x["id"] not in U],key=lambda x:-x.get("punteggio",0))
+def buone(q,rub,U): return sorted([x for x in schede(q) if x["rubrica"]==CORTA[rub] and str(x.get("verifica","")).startswith("confermato") and not x.get("scartata") and x["id"] not in U],key=lambda x:(ricerca.fascia(x),-x.get("punteggio",0)))
 def gruppo(g):
     """le pagine del turno A (posti dispari di coda.csv) o B (posti pari)"""
     C=[c["pagina"] for c in csv.DictReader(open(f"{Q}/coda.csv",encoding="utf8"))]

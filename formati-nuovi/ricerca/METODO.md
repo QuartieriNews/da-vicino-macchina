@@ -23,11 +23,24 @@ Un giro = **un quartiere e una rubrica** (per le pagine nuove, fino al 29/12: `.
 - Nella scheda il campo `legame` dice **il quartiere preciso** del fatto, con il nome dell'elenco: serve alla voce («A Don Bosco, vicino a Cinecittà»).
 - **Il gancio si scrive pensando ai primi 5 secondi**: una domanda, un fatto strano, un nome noto. «Nel 1932 a…» non è un gancio.
 
+## Il filtro dei temi: «chi abita lì lo vede o lo nomina ogni giorno?» (tutte le rubriche, Riccardo, 1/1/2027: «Approvo tutto»)
+I reel che hanno fatto più visualizzazioni, in tutte le rubriche, parlano di un nome o di un posto che chi abita lì usa ogni giorno («Perché si chiama via Salaria?», «Chi era Rebibbia?»). Ogni scheda ha quindi un voto in più, `Q`, da 1 a 10:
+- **9-10**: lo dicono o lo vedono tutti, anche chi passa soltanto (la via principale, la stazione, la piazza, il ponte, il mercato, il nome del quartiere; una persona che conoscono tutti).
+- **6-8**: lo conosce chi abita lì (una via di passaggio, una scuola, un parco, un negozio storico).
+- **1-5**: lo conosce chi sta in quella via, o nessuno (una traversa, una lapide nascosta, un nome mai sentito).
+Il `Q` non cambia il `punteggio` e non fa scartare niente: **decide l'ordine**. Prima le schede con Q da 8 in su, poi le altre, in fondo quelle da 4 in giù. In ogni giro almeno due schede su tre devono avere Q da 7 in su: si parte dai nomi e dai posti che tutti dicono, e solo dopo si cerca altrove. Una storia bellissima su una via sconosciuta si salva spostando il gancio su una cosa che tutti conoscono («a due passi da piazza…»).
+
 ## Perché…? (`perche`) · è la rubrica che porta più follow: la più importante
 Una domanda su qualcosa che chi abita lì vede ogni giorno, con una risposta che non si aspetta.
 - **Regola del taglio** (Riccardo, 5/12): se un abitante risponderebbe «lo so già», si cambia angolo o storia. La domanda parte dal dettaglio poco conosciuto.
 - Il reel è un viaggio sottoterra («Sotto»): vale di più ciò che ha un sotto, un dietro, un prima (gallerie, fiumi, cave, strati, tubi, fondamenta, cose cancellate).
 - Attualità solo se resta vera per almeno due mesi; le previsioni si danno come previsioni.
+- **I negozi storici (Riccardo, 1/1/2027: «qualcosa sui negozi storici, qualcosa che tutti conoscono»).** In ogni giro **2 o 3 domande su 8** partono da un negozio che il quartiere conosce per nome: bar, pasticceria, gelateria, forno, farmacia, cinema, banco del mercato, trattoria, ferramenta, libreria, giocattoli. Aperto da almeno trent'anni, oppure chiuso ma ancora nominato da tutti («ci vediamo davanti a…»).
+  - La domanda è un vero perché: il nome, l'insegna, il posto dove sta, un dolce nato lì, l'orario strano, che cosa c'era prima. Mai «perché è buono» o «perché piace».
+  - **Non è pubblicità**: niente prezzi, niente «andateci», nessun confronto con altri negozi, nessun marchio o insegna ridisegnati, nessun account citato. Parole neutre: «uno dei più vecchi», mai «il migliore» o «il primo» se non lo dice una fonte indipendente.
+  - Due fonti, e **almeno una che non sia del negozio** (giornale, libro, Comune). L'elenco del Comune è su Turismo Roma, «Botteghe storiche»: si trova con WebSearch. Anni e primati raccontati solo dal proprietario si dicono così: «la famiglia racconta che…».
+  - **È ancora aperto?** Serve una fonte degli ultimi 12 mesi. Se ha chiuso o cambiato gestione, lo si dice. Dei proprietari solo ciò che hanno raccontato loro alla stampa: niente lutti, liti, debiti, sfratti, indagini.
+  - Nella scheda si aggiunge `"negozio": true`. Al massimo un reel su un negozio a settimana per pagina. Il filtro `Q` vale anche qui: 6 o più.
 - Minimo **8 schede verificate** per giro.
 - Campi in più: `domanda` (intera, come si dice a voce), `risposta` (una frase), `dettaglio` (quello che sanno in pochi), `sotto` (che cosa si può disegnare sotto, dietro o prima).
 
@@ -51,11 +64,11 @@ Stesse regole di `REGOLE-AGENTI.md` della pagina «Soggetti da vicino» (leggerl
 ```json
 {"rubrica":"perche","titolo":"Perché al Tufello c'è un cinema senza schermo?","gancio":"la frase dei primi 5 secondi",
  "storia":"4-6 frasi con i fatti in ordine, solo quelli delle fonti","legame":"il posto preciso e perché è di questa pagina",
- "luogo":"via o piazza","S":8,"L":9,"E":8,"punteggio":8.4,
+ "luogo":"via o piazza","S":8,"L":9,"E":8,"Q":8,"punteggio":8.4,
  "fonti":[{"titolo":"…","url":"https://…","conferma":"legame | fatto | data"}],
  "immagini":"che cosa c'è di libero, se serve","dubbi":"","verifica":""}
 ```
-`S` sorpresa, `L` legame con il posto, `E` episodio (o, per il Quizzone, quanto è giocabile); `punteggio` = media pesata 0,4·S + 0,35·L + 0,25·E. Sotto 7 non si consegna. Italiano semplice, frasi brevi.
+`S` sorpresa, `L` legame con il posto, `E` episodio (o, per il Quizzone, quanto è giocabile); `punteggio` = media pesata 0,4·S + 0,35·L + 0,25·E. Sotto 7 non si consegna. `Q` è il filtro dei temi (sopra): decide l'ordine, non il punteggio. Italiano semplice, frasi brevi.
 
 ## I passi del giro
 0. Guardare `piste.md`: storie già trovate per questa pagina, da finire per prime.

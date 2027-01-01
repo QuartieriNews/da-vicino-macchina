@@ -85,7 +85,7 @@ def scegli(G):
         solo_perche=pieno and not (vv and vv[0]<=9)
         for k,w in PESO.items():
             if solo_perche and k!="perche": continue   # scorta piena: si fanno solo i Perché…? che mancano
-            s=[r for r in ST if r["quartiere"]==q and r["rubrica"]==k and r["n"] not in usate and not r["stato"].startswith(("laboratorio","altra pagina"))]; s.sort(key=lambda r:("pronta","manca","testo da c","testo da s").index(next(z for z in("pronta","manca","testo da c","testo da s") if r["stato"].startswith(z))))
+            s=[r for r in ST if r["quartiere"]==q and r["rubrica"]==k and r["n"] not in usate and not r["stato"].startswith(("laboratorio","altra pagina"))]; s.sort(key=lambda r:(ricerca.fascia(r)>1,("pronta","manca","testo da c","testo da s").index(next(z for z in("pronta","manca","testo da c","testo da s") if r["stato"].startswith(z))),ricerca.fascia(r)))   # le storie quasi sconosciute in fondo (1/1/2027)
             c=ricerca.CAMPO.get(SCHEDE.get(k,""),""); sch=giri.get(q,{}).get(c,0) if c else 0
             if k=="una-e-falsa": s=[r for r in s if r["stato"].startswith("pronta")]
             if not s and not sch: continue
@@ -133,7 +133,7 @@ if __name__=="__main__":
     elif a[0]=="scheda":
         S=json.load(open(a[1],encoding="utf8")); G=[t for _,t in ricerca.gia(a[2])]; n=0
         zona=lambda x: ricerca.altrove(a[2]," · ".join(str(x.get(k) or "") for k in("legame","luogo","via","titolo")))   # le schede sono state scelte con le zone vecchie (NOMI-E-ZONE.md, 28/12)
-        for x in sorted(S,key=lambda x:(bool(zona(x)),bool(x.get("secondaria")),x.get("rank",999))):
+        for x in sorted(S,key=lambda x:(bool(zona(x)),bool(x.get("secondaria")),ricerca.fascia(x),x.get("rank",999))):
             if not str(x.get("verifica","")).startswith("confermato") or x.get("nel_quartiere") is False or x.get("politico_in_carica") or "SENZA FOTO" in str(x.get("dubbi","")): continue
             if ricerca.usata(a[3],x,G): continue
             if zona(x): print("ATTENZIONE, FORSE FUORI ZONA:",", ".join(f"{z} e' di {p}" for z,p,_ in zona(x)),"(controllare con «ricerca.py dove»)")

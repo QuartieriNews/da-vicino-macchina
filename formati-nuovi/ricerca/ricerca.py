@@ -46,6 +46,15 @@ def gia(q):
         k=re.findall(r"\[(.*?)\]$",t); k=k[0] if k else t
         if k not in visti: visti.add(k); o.append((r,t))
     return sorted(o)
+def fascia(x):
+    """il filtro dei temi (METODO.md, 1/1/2027): 0 = lo vedono o lo nominano tutti, 1 = in mezzo, 2 = quasi sconosciuto, va in fondo. Le schede vecchie senza Q hanno il voto in quotidiano.json"""
+    global QT
+    if QT is None:
+        f=f"{Q}/quotidiano.json"; QT=json.load(open(f,encoding="utf8")) if os.path.exists(f) else {}
+    try: v=float(x.get("Q") or QT.get(str(x.get("id") or "")) or QT.get("riga:"+str(x.get("n") or "")) or 6)
+    except ValueError: v=6
+    return 0 if v>=8 else 1 if v>=5 else 2
+QT=None
 VUOTE=set("viale piazza largo quartiere perche nella nelle della dello delle degli dalla dalle roma sotto sopra sono quale quali dove quando come cosa casa case strada strade nome anni anno ancora oggi tutti tutte solo dentro dietro davanti vicino hanno aveva erano stata stato state questa questo quel quella chiesa parco villa palazzo metro".split())
 parole=lambda s:{w for w in re.findall(r"[a-z]{4,}",unicodedata.normalize("NFD",s.lower()).encode("ascii","ignore").decode())}-VUOTE
 ZONE_P=set().union(*(parole(z) for p in TUTTE for z in p["zone"]+p.get("luoghi",[])+p.get("alias",[])+[p["nome"]]))
@@ -91,7 +100,7 @@ if __name__=="__main__":
             i=f"{q}--{rub}--{slug(t)}"
             if i in noti or slug(t) in te: no.append((t,"doppione")); continue
             noti.add(i); x.update(id=i,account=q,rubrica=rub,titolo=t); ok.append(x)
-        ok.sort(key=lambda x:(not x["verifica"].startswith("confermato"),-x["punteggio"])); V+=ok
+        ok.sort(key=lambda x:(not x["verifica"].startswith("confermato"),fascia(x),-x["punteggio"])); V+=ok
         for i,x in enumerate(V): x["rank"]=i+1
         json.dump(V,open(out,"w",encoding="utf8"),ensure_ascii=False,indent=1)
         print(f"{len(ok)} schede nuove ({sum(x['verifica'].startswith('confermato') for x in ok)} confermate), {len(V)} in tutto -> {out}"); [print("  fuori:",t,"·",m) for t,m in no]
