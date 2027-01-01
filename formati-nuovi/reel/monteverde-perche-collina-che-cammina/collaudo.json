@@ -1,0 +1,40 @@
+{
+ "nome": "mv-collina",
+ "rubrica": "perche",
+ "durata": 67.7,
+ "quando": "2027-01-01T22:12",
+ "movimento": 7.25,
+ "cambi": 44,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.7,
+ "inizio_movimento": 4.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.37,
+ "prima_frase": "A Monteverde Vecchio c'è una collina che cammina!",
+ "ultima_frase": "E tu, quale salita di Monteverde ti fa venire il fiatone?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.6,
+ "segui": [
+  15.7,
+  0.23
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  32.6,
+  0.48
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La collina con le gambe si capisce anche senza audio; righello con la lumaca, 1963, valle che si riempie, mare e pali: una cosa nuova ogni 5 secondi. Voce di riga 10 accorciata dopo «pali»"
+}
