@@ -64,3 +64,8 @@ Solo piste, niente è ancora verificato. Le fonti nominate sono state viste nei 
 
 ## Eur Torrino · Perché…?
 - **Giolitti al laghetto**: aperto nel 1960, l'anno delle Olimpiadi; di recente ha cambiato nome. Fonte vista: Turismo Roma. La chiusura temporanea per igiene non si racconta. Se la gestione è cambiata da poco, meglio aspettare.
+
+# Storie di dicembre da rifare quando apre la loro pagina (Riccardo, 2/1/2027)
+Uscite su una pagina sbagliata per le zone di oggi, quasi senza visualizzazioni. Testi e fonti nel pacco (`uscite.json`) e nel registro della macchina.
+- **Talenti:** Pier Carlo Talenti, la piazza di un uomo che non ha mai visto il quartiere (`chi-era-montesacro-4`).
+- **Pigneto Torpignattara:** San Marcellino e il quartiere che prende il nome dalle pentole (`chi-era-centocelle-4`); «Delitto sul lago», il giallo al lago dell'ex Snia (`scritto-qui-centocelle-02-delitto-sul-lago`).
