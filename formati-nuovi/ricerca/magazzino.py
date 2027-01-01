@@ -18,6 +18,7 @@ RUBR={"perche":"perche","quizzone":"il-quizzone","chi-era":"chi-era","vip":"vip-
 ATT=[("trig_01Ed2pi5BS3xjzEj6LBJ6KfP","Ricerca Perché…? · da vicino",["perche"],1),("trig_01WL7qpN6ww9NabxMNNKQJ3C","Ricerca Il Quizzone · da vicino",["quizzone"],1),("trig_017PBFuoRcrzQbRAbyXhhZtG","Ricerca Scritto qui · da vicino",["scritto-qui"],1),
  ("trig_01Edt2z8eaj4s86kWchd4pdD","Ricerca Chi era? e VIP · le pagine scoperte",["chi-era","vip"],1),
  ("trig_019v54gj4nvTSLgP8FmJxYLU","Ricerca Chi era? · un quartiere a notte",["chi-era"],5),("trig_01ByohzWsunZw7hdRJ9r1Zgm","Ricerca VIP del quartiere · un quartiere a notte",["vip"],5)]   # le due grandi (200 ricerche web e 10 agenti a notte) solo se si svuotano almeno 5 pagine
+PRIMA={"perche":["ostia","prati","centocelle","monteverde"]}   # finche' hanno 2 storie libere o meno passano davanti, in quest'ordine (Riccardo, 1/1/2027: ricerca quattro volte al giorno, partendo da qui)
 FILE=f"{Q}/magazzino.json"
 def pagine():
     """le pagine delle ricerche (le 20 nuove hanno le loro schede in nuove/): {pagina: esce già?}. Aurelio no finché è fermo"""
@@ -53,7 +54,8 @@ def tabella():
     print("* sotto la soglia di accensione:",{r:s[0] for r,s in SOGLIE.items()},"· si spegne da",{r:s[1] for r,s in SOGLIE.items()})
 def scoperte(rub,accesa=True):
     """le pagine da servire: prima quelle che escono, la più vuota per prima. Con la ricerca accesa si riempie fino a «spegni», da spenta conta solo chi è sotto «accendi»"""
-    M=leggi()["pagine"]; s=SOGLIE[rub][1 if accesa else 0]; L=sorted((not m["esce"],m[rub]["libere"],q) for q,m in M.items() if m[rub]["libere"]<s); return [(n,q) for _,n,q in L]
+    M=leggi()["pagine"]; s=SOGLIE[rub][1 if accesa else 0]; T=PRIMA.get(rub,[])
+    L=sorted((not m["esce"],T.index(q) if q in T and m[rub]["libere"]<=2 else 99,m[rub]["libere"],q) for q,m in M.items() if m[rub]["libere"]<s); return [(n,q) for _,_,n,q in L]
 def ricerche():
     for i,nome,R,min_ in ATT:
         a=[f"{q} {r} ({n})" for r in R for n,q in scoperte(r,False)]; b=[f"{q} {r} ({n})" for r in R for n,q in scoperte(r,True)]
