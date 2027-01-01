@@ -1,0 +1,32 @@
+A Monteverde, sotto il giardino del governo, c'è un condominio di antichi Romani!
+Siamo a Villa Pamphilj: in questo palazzo il governo riceve i capi di Stato.
+Lì accanto, sottoterra, c'è una stanza con più di 500 nicchie nei muri.
+Sembra una casa per piccioni, e infatti si chiama colombario!
+Ma chi ci abitava, là sotto?
+Ma prima di scoprirlo, segui la nostra pagina!
+Romani morti duemila anni fa! In ogni nicchia, le ceneri, dentro un vaso.
+E sotto, una targhetta con il nome. Come sul citofono!
+Erano soprattutto schiavi liberati, e stavano qui, fuori dalle mura, lungo la via Aurelia.
+Nel Seicento, qui sopra, nasce la villa. E il condominio resta al buio fino all'Ottocento.
+Poi, nel 1984, ne spunta un altro: sul muro, un coniglio dipinto mangia ancora le foglie!
+E tu, a Villa Pamphilj, qual è il tuo posto preferito?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Monteverde, sotto il giardino del governo, c'è un condominio di antichi Romani!» (prima schermata: «Un condominio sotto il giardino del governo?», con il palazzo sopra e sotto le nicchie che si accendono come finestre, con gli inquilini affacciati)
+
+FONTI (trovate con WebSearch e aperte l'1/1/2027; scheda della ricerca monteverde--perche--perche-nel-giardino-del-governo-a-villa-pamphilj-ci-sono-piu)
+- Turismo Roma, Necropoli di Villa Pamphilj https://www.turismoroma.it/es/node/1079 : piu' di 500 nicchie nel colombario grande, trovato a inizio Ottocento; nel 1984 un altro con centinaia di nicchie; il nome sotto ogni nicchia; via Aurelia antica
+- Soprintendenza Speciale di Roma, scheda id 148 (2026/03) https://soprintendenzaspecialeroma.it/wp-content/uploads/2026/03/id-148-Villa-Doria-Pamphilj-Necropoli-di-via-Aurelia-antica.pdf : necropoli nei giardini del Casino Algardi, in uso alla Presidenza del Consiglio; grande colombario 1838; colombario di Scribonio Menofilo 1984, conservato per oltre la meta'; fuori dalle mura, lungo la via Aurelia
+- Ministero della Cultura https://cultura.gov.it/luogo/necropoli-di-villa-doria-pamphilj : 1984, pitture di eta' augustea; sede di rappresentanza; «Chiuso al pubblico»; pitture del grande colombario al Museo Nazionale Romano; scoperta 1820-1830
+- Turismo Roma, Casino del Bel Respiro https://www.turismoroma.it/it/luoghi/casino-del-bel-respiro-villa-pamphilj : sede di rappresentanza «durante le visite di Capi di Stato e di Governo»; lavori dal 1644
+- Universita' di Navarra https://www.unav.edu/web/valete-vos-viatores/museo-virtual/-/blogs/grande-colombario-di-doria-pamphilij-i-s-a-c- : fine I secolo a.C.; targhetta (tabella ansata) dipinta in rosso con il nome a inchiostro; «per lo piu' individui di estrazione libertina»
+- Turismo Roma, Colombario di Pomponio Hylas https://turismoroma.it/it/luoghi/colombario-di-pomponio-hylas e Smith's Dictionary (LacusCurtius) : il nome viene dalla somiglianza con le colombaie; le olle di terracotta
+- World History Encyclopedia https://www.worldhistory.org/image/3149/rabbit-eating-leaves-blackbird-eating-a-cricket-co/ : il coniglio che mangia le foglie e il merlo che mangia un grillo, colombario di Scribonio Menofilo, nei terreni di Villa Doria Pamphilj
+- DAI, e-Forschungsberichte 2015 https://publications.dainst.org/journals/efb/article/view/1701/4607 : colombario di Menofilo, circa 500 sepolture, quasi sempre un'urna per nicchia
+
+DETTO CON PRUDENZA: «nell'Ottocento» per la scoperta (1820-1830 per il Ministero, 1838 per Soprintendenza e Navarra); «duemila anni fa» (fine I secolo a.C.); «soprattutto schiavi liberati» (lo dice solo Navarra, «per lo piu'»); 1984 secondo le tre fonti ufficiali (World History scrive 1982 o 1983)
+NON DETTO: se si puo' visitare (il Ministero dice chiuso, Turismo Roma aperto); i pigmei e le gru (solo Turismo Roma)
+ZONA: Villa Pamphilj, Monteverde, Municipio XII (ricerca.py dove)
+DISEGNO: il Casino del Bel Respiro e' ridisegnato dalla foto del magazzino (chi-era-monteverde-casino-del-bel-respiro-villa-doria-pamphilj.jpg); coniglio e merlo sono disegni nostri, non copie della pittura; i nomi sulle targhette (Felix, Hilara, Primus…) sono inventati e in didascalia si dice; ricevimento, visitatore, uomo con la corda e archeologi sono messi in scena, senza persone vere
+VOCE: Vindemiatrix (Gemini), 1757 token, calma. Prima due letture con Umbriel scartate (1964 e 2129 token): «ceneri» detta «cineri», poi «Pamphilj» detto «Panfigli». Per la registrazione scritto «Panfìli», «cèneri», «targhétta»: cosi' li dice giusti
+MONTAGGIO: CODA=1.25; musica perche-tema-01; crea_viaggio; suoni del kit (effetti.fx)
+PEZZI RIUSABILI nella scena: Casino del Bel Respiro (disegnaCasino), siepe di bosso e limoni in vaso (siepe, limone), bandiere (bandiera), colombario con le nicchie che si accendono (colombario, nicchia, acceso), inquilini affacciati (inquilini), piccioni che entrano nelle nicchie (piccioni), torcia (torcia), nicchia da vicino con vaso in sezione e targhetta scritta a pennello (ricca, nome), citofono (citofono), catena che si spezza e via Aurelia con porta di Roma e carro (aurelia), uomo calato con la corda (scoperta), archeologi e muro che si scopre (secondo), coniglio e merlo dipinti (coniglio, merlo)

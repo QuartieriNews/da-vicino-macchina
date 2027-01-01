@@ -1,0 +1,40 @@
+{
+ "nome": "mv-nicchie",
+ "rubrica": "perche",
+ "durata": 67.8,
+ "quando": "2027-01-01T19:12",
+ "movimento": 9.77,
+ "cambi": 67,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.0,
+ "inizio_movimento": 7.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.87,
+ "prima_frase": "A Monteverde, sotto il giardino del governo, c'è un condominio di antichi Romani!",
+ "ultima_frase": "E tu, a Villa Pamphilj, qual è il tuo posto preferito?",
+ "parole_al_minuto": 129,
+ "pausa_media_s": 0.67,
+ "segui": [
+  15.2,
+  0.22
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  24.6,
+  0.36
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Il condominio sotto il giardino del governo si capisce dalla prima schermata anche senza audio: le nicchie si accendono come finestre e gli inquilini si affacciano. Il citofono e il coniglio dipinto tengono viva la seconda meta'. La domanda finale chiama i ricordi di chi a Villa Pamphilj ci va davvero."
+}
