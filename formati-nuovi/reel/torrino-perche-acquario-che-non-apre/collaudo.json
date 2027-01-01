@@ -1,0 +1,40 @@
+{
+ "nome": "perche-torrino-acquario",
+ "rubrica": "perche",
+ "durata": 67.0,
+ "quando": "2027-01-01T01:09",
+ "movimento": 9.21,
+ "cambi": 59,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 5.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.77,
+ "prima_frase": "78 mila iscritti a un'inaugurazione che non esiste! Succede all'Eur.",
+ "ultima_frase": "E tu, eri uno dei 78 mila?",
+ "parole_al_minuto": 122,
+ "pausa_media_s": 0.68,
+ "segui": [
+  23.7,
+  0.35
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  23.3,
+  0.35
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "La festa di carta che cade e resta una papera ferma chi scorre anche senza audio; la bufala e il cantiere vero sono separati; il conto «meno di un terzo» si vede con la barra. Il motivo degli iscritti e' una nostra ipotesi, detta con «forse»"
+}
