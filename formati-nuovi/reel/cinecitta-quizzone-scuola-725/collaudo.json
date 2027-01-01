@@ -1,0 +1,40 @@
+{
+ "nome": "cine-scuola725",
+ "rubrica": "il-quizzone",
+ "durata": 64.7,
+ "quando": "2027-01-01T12:56",
+ "movimento": 4.1,
+ "cambi": 17,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 4.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.94,
+ "prima_frase": "Cinquanta bambini in nove metri quadrati: era una scuola, vicino a Cinecittà!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 110,
+ "pausa_media_s": 0.89,
+ "segui": [
+  34.1,
+  0.53
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  33.8,
+  0.52
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Cinquanta bambini stipati nella baracca che trema: si capisce anche senza audio. Risposta a sorpresa (il giornale, non il catechismo), panche prese di notte, raddoppio sul numero 725"
+}

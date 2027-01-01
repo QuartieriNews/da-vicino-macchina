@@ -1,0 +1,40 @@
+{
+ "nome": "piet-ciccio",
+ "rubrica": "vip-del-quartiere",
+ "durata": 66.7,
+ "quando": "2027-01-01T14:05",
+ "movimento": 11.32,
+ "cambi": 64,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.8,
+ "picco": -1.9,
+ "inizio_movimento": 17.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.57,
+ "prima_frase": "Ai Monti Tiburtini, Franco Franchi salta al volo sul 61!",
+ "ultima_frase": "Tu l'hai mai incontrato, al bar o in edicola?",
+ "parole_al_minuto": 129,
+ "pausa_media_s": 0.78,
+ "segui": [
+  23.2,
+  0.35
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  22.7,
+  0.34
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Franco che salta sul 61 tiene dal primo fotogramma; il set si svela, la sedia della regia fa da domanda, poi la foto vera della coppia e la targa vera. La scena sul viale ha un testimone solo, il figlio: lo dicono voce e didascalia"
+}
