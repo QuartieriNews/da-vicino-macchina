@@ -29,7 +29,7 @@ Le hanno chieste o suggerite i lettori sotto reel andati bene. Prima di farne un
 - **Nerone ha la tomba sulla Cassia, ma è morto dall'altra parte di Roma: perché?** Turismo Roma ha due schede: «Tomba di Nerone» (è di Publio Vibio Mariano; il nome nasce nel Medioevo, quando fu abbattuta la sepoltura dove oggi c'è Santa Maria del Popolo) e «Villa di Faonte» (tra via delle Vigne Nuove e via Passo del Turchino, attribuzione non certa). Già raccontate separatamente: chi-era-cassia-1 e chi-era-montesacro-7. Serve l'angolo nuovo: come fa un fantasma a cambiare strada.
 
 # Negozi storici per i Perché…? (Riccardo, 1/1/2027; regole in METODO.md)
-Solo piste, niente è ancora verificato. Le fonti nominate sono state viste nei risultati di ricerca: si ritrovano con WebSearch. L'elenco del Comune è «Botteghe storiche» su Turismo Roma (5 pagine).
+Solo piste, niente è ancora verificato. Le fonti nominate sono state viste nei risultati di ricerca: si ritrovano con WebSearch. L'elenco del Comune è «Botteghe storiche» su Turismo Roma (5 pagine). **È quasi tutto centro: per le pagine fuori dal centro si cerca nella stampa locale** (regola in METODO.md).
 
 ## Prati · Perché…?
 - **La rosticceria Franchi, oggi Gabrini** (via Cola di Rienzo): chiude nel 2021 dopo quasi un secolo, riapre con il cognome vero di Cola di Rienzo (Nicola di Lorenzo Gabrini). Possibile domanda: «Perché la rosticceria più conosciuta di Prati ha preso il cognome di Cola di Rienzo?». Fonte vista: Gambero Rosso, nuove aperture. Da controllare: data di riapertura, se è ancora aperta, se il collegamento con il nome lo dicono i proprietari.
