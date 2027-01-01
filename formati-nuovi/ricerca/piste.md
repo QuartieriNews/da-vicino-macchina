@@ -10,3 +10,31 @@ Storie trovate ma non ancora diventate schede. Chi fa il giro della pagina le gu
 
 ## Ottavia Palmarola · Perché…? (non Cassia: la Casaccia è Santa Maria di Galeria)
 - **Il grano Creso** (Casaccia, via Anguillarese): un campo rotondo con una sorgente di cobalto al centro, dal 1960; ne nasce una varietà di grano duro bassa e robusta, registrata nel 1974, che negli anni Ottanta e Novanta copre più di metà del grano duro italiano. Fonti viste: Il Post 25/3/2017, Rivista di Agraria. Va detto con una fonte che il grano non è radioattivo.
+
+# Negozi storici per i Perché…? (Riccardo, 1/1/2027; regole in METODO.md)
+Solo piste, niente è ancora verificato. Le fonti nominate sono state viste nei risultati di ricerca: si ritrovano con WebSearch. L'elenco del Comune è «Botteghe storiche» su Turismo Roma (5 pagine).
+
+## Prati · Perché…?
+- **La rosticceria Franchi, oggi Gabrini** (via Cola di Rienzo): chiude nel 2021 dopo quasi un secolo, riapre con il cognome vero di Cola di Rienzo (Nicola di Lorenzo Gabrini). Possibile domanda: «Perché la rosticceria più conosciuta di Prati ha preso il cognome di Cola di Rienzo?». Fonte vista: Gambero Rosso, nuove aperture. Da controllare: data di riapertura, se è ancora aperta, se il collegamento con il nome lo dicono i proprietari.
+- **Castroni** (via Cola di Rienzo 196-198): bottega di spezie e coloniali aperta nel 1932, poi cibi da tutto il mondo; nell'albo del Comune dal 2012. Fonti viste: Il Foglio 25/7/2022 (intervista a Roberto Castroni), Turismo Roma. Da trovare: il fatto che non si sa.
+- **Colapicchioni** (via Tacito 76/78, forno) e **Bertozzini** (via Cola di Rienzo 192-194, profumeria dal 1913): solo i nomi, da Turismo Roma.
+
+## Ostia · Perché…?
+- **Krapfen Paglia** (piazza Anco Marzio 18): a Ostia si dice «il krapfen» e si intende quello. Perché un dolce austriaco è diventato il dolce di Ostia, e da quando? Fonte vista: Turismo Roma (solo la scheda). Serve un giornale.
+- **Le frappe di Ostia** (Gambero Rosso, «Le frappe più buone di Roma si mangiano a Ostia»; Scatti di Gusto 2017, una pasticceria che apre solo a Carnevale): buona per fine gennaio, Carnevale 2027 è il 9 febbraio. Senza classifiche.
+
+## Centocelle · Perché…?
+- **«Lo Zozzone»**: locale storico per colazioni e pizza da portare via. Perché si chiama così? Fonte vista: Turismo Roma (scheda). Attenzione: a Roma il soprannome ce l'hanno in più d'uno; niente battute sulla pulizia.
+- Dai commenti dei lettori: **le strade di Centocelle vecchia con i nomi di paesi** (Ceprano, Valmontone, Fiuggi…) accanto a quelle con i nomi di piante. Perché due famiglie di nomi? Da verificare con le delibere (Rerum Romanarum) e con la zona esatta.
+
+## Garbatella · Perché…? (Ostiense)
+- **Andreotti** (via Ostiense 54, dal 1931): chiuso a forza per i danni delle bombe del 1943-45, poi riaperto; i suoi dolci sono nei film di Özpetek. Fonti viste: Turismo Roma, flawless.life. Il racconto è della famiglia: dirlo.
+
+## Monteverde · Perché…?
+- **Santi Zeno**, alimentari in via Giacinto Carini 27-29: nell'elenco del Comune, senza storia. Da scavare.
+
+## Trieste-Salario · Perché…?
+- **Calzature Farinacci** (piazza Annibaliano 16, dal 1940) e **la Bottega del soldatino** (via Lago di Lesina 13, soldatini di piombo dipinti a mano): nell'elenco del Comune. Da scavare; controllare se sono ancora aperti.
+
+## Eur Torrino · Perché…?
+- **Giolitti al laghetto**: aperto nel 1960, l'anno delle Olimpiadi; di recente ha cambiato nome. Fonte vista: Turismo Roma. La chiusura temporanea per igiene non si racconta. Se la gestione è cambiata da poco, meglio aspettare.
