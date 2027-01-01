@@ -1,0 +1,40 @@
+{
+ "nome": "mv-grattacieli",
+ "rubrica": "perche",
+ "durata": 67.4,
+ "quando": "2027-01-01T19:37",
+ "movimento": 12.24,
+ "cambi": 63,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 20.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.18,
+ "prima_frase": "A Monteverde, i grattacieli li hanno fatti senza ascensore!",
+ "ultima_frase": "E tu, quanti piani fai a piedi, per tornare a casa?",
+ "parole_al_minuto": 136,
+ "pausa_media_s": 0.62,
+ "segui": [
+  29.6,
+  0.44
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.1,
+  0.43
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "«Grattacieli senza ascensore» si capisce al volo, e la corsa su per le scale fin dal primo secondo ferma chi scorre. La panchetta al quarto piano e' la sorpresa che nessuno conosce. La domanda finale vale per tutti, non solo per chi abita li'. Il movimento e' un po' alto, ma ogni scritta resta ferma il tempo di leggerla."
+}

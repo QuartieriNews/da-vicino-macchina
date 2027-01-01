@@ -1,0 +1,31 @@
+A Monteverde, i grattacieli li hanno fatti senza ascensore!
+Sono le case popolari di Donna Olimpia, degli anni Trenta: otto, nove piani, tutti a piedi.
+Ci vanno ad abitare le famiglie del centro e di Borgo, dove il fascismo butta giù le loro case.
+Intorno non c'è quasi niente: un mercatino, la campagna, e tanta salita!
+E chi arrivava a metà scala senza fiato, come faceva?
+Ma prima, segui la nostra pagina!
+Si sedeva! Al quarto o al quinto piano c'era una panchetta, per riposarsi.
+Gli ascensori arrivano solo dopo la guerra.
+Ma perché grattacieli? Perché, vicino alle casette di Monteverde Vecchio, sembravano altissimi!
+Un giorno qualcuno ci mette una targa: Borgata Monteverde. Gli abitanti si ribellano, e la targa sparisce!
+Poi arriva Pasolini: va ad abitare a due passi, e mette i Grattacieli nel romanzo «Ragazzi di vita».
+E tu, quanti piani fai a piedi, per tornare a casa?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Monteverde, i grattacieli li hanno fatti senza ascensore!» (prima schermata: «Grattacieli senza ascensore?», il palazzo in sezione con un uomo che regge un materasso davanti alle scale; la telecamera sale di colpo fino al tetto, poi la X rossa sull'ascensore che non c'e')
+
+FONTI (trovate con WebSearch e aperte l'1/1/2027; scheda della ricerca monteverde--perche--perche-a-donna-olimpia-chiamano-grattacieli-dei-palazzi-di-o)
+- Cronache Letterarie, 6/10/2014, intervista a Nina Quarenghi, autrice del libro su Monteverde https://www.cronacheletterarie.com/2014/10/06/un-salotto-popolare-a-roma/ : «palazzi di nove piani senza ascensore», al quarto o quinto piano «una panchetta per riposarsi»; isolati, «c'era solo un mercatino», tutta salita fino al San Camillo; famiglie portate con i camion negli anni Trenta
+- Nina Quarenghi, «Un salotto popolare a Roma», FrancoAngeli 2014, estratto https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1792.209_demo.pdf : famiglie sfollate dal centro per gli sventramenti; marrane, canneti, campagna; il primo capitolo di Ragazzi di vita tra i palazzoni
+- Rome the Second Time, 10/10/2009 https://www.romethesecondtime.com/2009/10/monteverde-stories-1-skyscrapers-devil.html : «grattacieli» dagli abitanti, colpiti dalla grandezza; primi inquilini dal centro e da Borgo per le demolizioni; niente ascensori fino a dopo la guerra; prima parte 1932; fosso di Tiradiavoli riempito prima del 1914
+- Rome the Second Time, 22/4/2010 https://romethesecond-time.blogspot.com/2010/04/rst-top-40-18-case-popolarimussolini.html : otto piani, 1938, circa 300 famiglie
+- Rome the Second Time, 16/10/2009 https://romethesecondtime.com/2009/10/monteverde-stories-2-pier-paolo.html?m=1 : Pasolini in via Fonteiana 86 dal 1954, a meno di mezzo miglio; Ragazzi di vita, aprile 1955
+- Scuola Popolare di Musica Donna Olimpia, che sta in quei palazzi https://www.donnaolimpia.it/la-scuola/ : la targa «Borgata Monteverde» che «ebbe vita breve» per la ribellione degli abitanti; famiglie dalla demolizione del borgo davanti a San Pietro; il soprannome «i grattacieli»
+- Gianfranco Franchi, 2010 https://www.gianfrancofranchi.com/pasolini-e-monteverde-da-via-fonteiana-a-via-carini/ : si chiamano grattacieli perche' molto piu' alti delle case di Monteverde Vecchio
+
+DETTO CON PRUDENZA: «otto, nove piani» (otto per Rome the Second Time, nove per Quarenghi); nel disegno piano terra piu' otto
+NON DETTO: l'architetto (le fonti non concordano: Sabbatini, oppure Costantini e Sforza); le multe per i panni stesi (una fonte sola); il crollo della scuola del 1951 (cronaca dolorosa)
+ZONA: Donna Olimpia, Monteverde, Municipio XII (ricerca.py dove)
+DISEGNO: palazzo in sezione e palazzo gemello sono disegni nostri, non una copia della facciata; sotto la strada il fosso riempito; Pasolini e' un burattino, senza somiglianza cercata; il libro e' un libro aperto nostro, nessuna copertina vera; lancio di pomodori, scala a pioli e fila sulla panchetta sono messi in scena
+VOCE: una lettura Umbriel (Gemini), 1862 token, calma. Tolto «Te lo diciamo subito.» prima dell'invito, per stare nei 68 secondi: audio della stessa lettura, silenziato in quel punto
+MONTAGGIO: CODA=1.0 PIU=-0.05; musica perche-tema-03; crea_viaggio; suoni del kit (effetti.fx). Whisper small aveva saltato mezza riga (8 e 9): tempi rimessi a mano con il modello medium
+PEZZI RIUSABILI nella scena: palazzo in sezione con scale e otto stanze abitate (palazzo, camera, scala, rampa), persona che sale le scale (posto, sullaScala), ascensore (ascensore, cabina), panchetta (fiatone), camion del trasloco (camion), case demolite con polvere (borgo), bancarella, pecore e salita (intorno, pecora), casette sulla collina (villini), targa che cade e protesta alle finestre (gemello), scrittore alla macchina da scrivere (palazzina), libro aperto con i palazzi che si alzano (romanzo), gatto (gatto), panni stesi (panno)
