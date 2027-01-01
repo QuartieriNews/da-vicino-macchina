@@ -1,0 +1,28 @@
+Scavano per i treni veloci, e sotto Casal Bertone spuntano 97 vasche romane!
+È il 2007: siamo vicino a Pietralata, sulla linea tra Roma e Napoli.
+Hanno circa 1800 anni, e alcune sono larghe più di un metro.
+A che cosa servivano?
+Per il vino, per le pelli o per il pesce?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+Per le pelli!
+Era una conceria enorme: più di mille metri quadrati. La più grande mai trovata a Roma!
+Non una bottega: una zona industriale, con tanti operai.
+E in periferia, perché la concia puzza. Parecchio!
+Ma il treno deve passare proprio lì. L'idea? Smontare tutto, e rimontarlo in un parco.
+Raddoppi?
+Per togliere il pelo alle pelli, gli antichi usavano un liquido che facciamo tutti, ogni giorno. Quale?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Scavano per i treni veloci, e sotto Casal Bertone spuntano 97 vasche romane!» (il treno passa, il contatore sale da 34 a 97 mentre le vasche spuntano)
+
+FONTI (trovate con WebSearch e aperte l'1/1/2027; scheda della ricerca pietralata--quizzone--la-scoperta-sotto-casal-bertone, domanda girata sulle vasche)
+- Associated Press, 31/7/2007, su China Daily https://www.chinadaily.com.cn/world/2007-08/01/content_5447206.htm , Daily Herald https://www.dailyherald.com/?p=1118184 e ArchaeoBlog https://archaeoblog.blogspot.com/2007/07/archaeologists-in-rome-dig-up-ancient.html : almeno 97 vasche, alcune larghe piu' di 3 piedi, 1.255 yard quadrate (circa 1.050 m2), secondo-terzo secolo, «the largest ever found in Rome», S. Musco «ancient industrial area», linea Roma-Napoli, proposta di smontare e ricostruire in un parco, tombe e strada romana
+- Leatherbiz, 2/8/2007 https://leatherbiz.com/News/89618 : conceria, 97 vasche di piu' di un metro
+- K. Killgrove, 1/8/2007 https://www.poweredbyosteons.org/2007/08/my-site-in-news.html : Casal Bertone, «It's actually a tannery, not a fullery»
+- Urina per il pelo e per ammorbidire: UNRV https://unrv.com/economy/leather-in-ancient-rome.php , Wikipedia Tanning (leather), Grunge. Concerie fuori citta' per l'odore: English Heritage (Lullingstone), Wikipedia
+- Zona: Casal Bertone e' della pagina Pietralata (ricerca.py dove)
+NON DETTO: che fine hanno fatto le vasche (nessuna fonte aperta lo dice), la profondita' (solo Wikipedia, non aperta), che tutte le 97 vasche fossero larghe uguali
+VOCE: una lettura Umbriel (Gemini), 1569 token, calma 1,019
+Montaggio: cut.py calma ; PAUSE="6:4.0" CODA=1.5 ; musica chi-era-racconto-caffe-romano-02 ; crea_quizzone ; effetti_quiz_auto.py con le righe in più che sono in mix.json (suoni del kit)
+RIUSO: nella scena ci sono «vasca» rotonda con il liquido, «treno» veloce, «ruspa», «pelle» con il pelo che viene via, «anfora», «capanno» romano con il camino, «puzza», mappa Roma-Napoli con il treno sulla linea, gru che smonta e rimonta le vasche numerate

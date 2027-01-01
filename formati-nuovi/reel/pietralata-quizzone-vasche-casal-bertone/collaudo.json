@@ -1,0 +1,40 @@
+{
+ "nome": "pq-vasche",
+ "rubrica": "il-quizzone",
+ "durata": 66.0,
+ "quando": "2027-01-01T22:37",
+ "movimento": 3.28,
+ "cambi": 18,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 2.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.07,
+ "prima_frase": "Scavano per i treni veloci, e sotto Casal Bertone spuntano 97 vasche romane!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 123,
+ "pausa_media_s": 0.86,
+ "segui": [
+  27.7,
+  0.42
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  27.4,
+  0.42
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Il contatore che sale fino a 97 con il treno che passa ferma lo sguardo; il raddoppio sulla pipi' fa commentare. Fatti da AP, Leatherbiz e Killgrove: che fine hanno fatto le vasche non si dice"
+}
