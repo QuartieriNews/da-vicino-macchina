@@ -1,0 +1,28 @@
+A Vigne Nuove, vicino a Montesacro, un ponte finisce nel vuoto!
+È una passerella: scavalca via Antonio De Curtis, la via di Totò!
+Torniamo agli anni Settanta: qui nascono 524 case popolari.
+L'idea è un quartiere a due piani: le macchine sotto, le persone sopra!
+In alto, una lunga strada solo per chi va a piedi.
+E in fondo, quel ponte. Dove doveva portare?
+Ma prima di scoprirlo, segui la nostra pagina!
+A un centro commerciale! Che però non è mai stato finito.
+Nel 1990, lì accanto, arrivano cinque torri di case. Alte quindici piani!
+E il ponte? È ancora lì, spezzato, da più di quarant'anni!
+E tu, ci sei mai passato?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Vigne Nuove, vicino a Montesacro, un ponte finisce nel vuoto!» (dal primo fotogramma il ponte spezzato con i ferri che escono e un signore che ci cammina sopra, scritta «dove va questo ponte?»; a 4,5 s arriva sull'orlo e barcolla)
+
+FONTI (trovate con WebSearch e aperte l'1/1/2027; scheda della ricerca montesacro--perche, passerella di Vigne Nuove)
+- Ministero della Cultura, Censimento delle architetture italiane dal 1945 ad oggi, scheda 1174 (modificata il 27/2/2025) https://censimentoarchitetturecontemporanee.cultura.gov.it/scheda-opera?id=1174 : la passerella «che scavalca via Antonio De Curtis» oggi «rimane spezzata al di sopra della strada»; doveva arrivare al lotto «dove doveva sorgere un centro commerciale», mai completato; 524 alloggi; macchine, garage e parcheggi a quota zero, percorso pedonale in alto; corpi cilindrici con scale e ascensori; lavori 1973-1979; cinque torri Ater completate nel 1990
+- Vedi Roma in bici, Piero Tucci, 18/3/2012 https://www.vediromainbici.it/Storico/2012%20Schede/2012.03.18%20Vigne%20Nuove.pdf : passerella spezzata, doveva condurre a un centro commerciale; «invece il comune ha preferito farvi sorgere altre case Ater nel 1990»; cinque torri alte 15 piani, 364 alloggi; via dedicata all'attore Antonio De Curtis
+- D. Cervero Sánchez, En Blanco 30 (2021) https://core.ac.uk/download/478826389.pdf : asse pedonale in alto, «street in the air», auto sotto
+- Terzogiornale, P. Andruccioli, 4/2/2025 https://www.terzogiornale.it/2025/02/04/roma-ripartire-dalle-periferie-difficili/ : «Il ponte e' rimasto sospeso nel vuoto»
+- corviale.com (I. Barberio, 2016): quota sopraelevata «totalmente pedonale», lotto confinante non completato
+LE FONTI NON SONO D'ACCORDO su: dove portava il ponte (centro commerciale per il Ministero e Vedi Roma in bici; parco pubblico per Terzogiornale: in didascalia); date del cantiere (1972-79, 1973-79, 1971-79: a voce «anni Settanta»)
+«DA PIU' DI QUARANT'ANNI»: conto nostro, il cantiere finisce nel 1979. Nessuna fonte dopo febbraio 2025 dice se e' cambiato
+NON DETTO: il soprannome «Stammheim», le aree abbandonate, le accuse al Comune
+DISEGNO: forma del palazzo, torri tonde, garage, signore sul ponte, centro commerciale e macchine sono messi in scena; di Toto' c'e' solo una bombetta che cade sulla targa (nessun ritratto)
+ZONA: Vigne Nuove -> Montesacro
+VOCE: Vindemiatrix (Gemini), una lettura, 1587 token; tolte con il taglio «Ma sopra la strada si ferma. A metà!» e «Sotto ci sono i garage.», doppioni, per avere l'invito a meta'. La prima riga riallineata a mano (Whisper l'aveva letta due volte). cut.py calma
+MONTAGGIO: PAUSE="8:0.85,9:0.9" CODA=1.7; musica vip-basso-giocoso-01; crea_viaggio con S.vista, un mondo solo: strada sopra, foglio del progetto sotto; eventi.mjs con effetti.fx
+PEZZI RIUSABILI nella scena: foglio blu del progetto con linee bianche che prendono colore (stesse funzioni a scala K con VXs/VXo), matita gigante, palazzo anni Settanta con torre tonda, garage con saracinesche, ponte di cemento spezzato con i ferri, torre di quindici piani che cresce, centro commerciale che cade e resta tratteggiato, timbro, bombetta, sole e luna che corrono

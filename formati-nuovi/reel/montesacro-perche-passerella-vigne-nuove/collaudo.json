@@ -1,0 +1,40 @@
+{
+ "nome": "ms-passerella",
+ "rubrica": "perche",
+ "durata": 56.2,
+ "quando": "2027-01-01T07:24",
+ "movimento": 10.85,
+ "cambi": 69,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -1.8,
+ "inizio_movimento": 5.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.04,
+ "prima_frase": "A Vigne Nuove, vicino a Montesacro, un ponte finisce nel vuoto!",
+ "ultima_frase": "E tu, ci sei mai passato?",
+ "parole_al_minuto": 123,
+ "pausa_media_s": 0.75,
+ "segui": [
+  31.7,
+  0.56
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  31.3,
+  0.56
+ ],
+ "parole_capite": 0.89,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "ponte spezzato dal primo fotogramma e signore che barcolla sul vuoto; il progetto blu che prende colore fa capire il quartiere a due piani; il perche' arriva dopo l'invito; domanda facile"
+}
