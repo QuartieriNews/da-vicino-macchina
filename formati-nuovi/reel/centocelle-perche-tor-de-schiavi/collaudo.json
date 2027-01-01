@@ -1,0 +1,40 @@
+{
+ "nome": "cc-schiavi",
+ "rubrica": "perche",
+ "durata": 63.9,
+ "quando": "2027-01-01T07:02",
+ "movimento": 8.28,
+ "cambi": 53,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.0,
+ "inizio_movimento": 4.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.38,
+ "prima_frase": "Tor de' Schiavi, a Centocelle. E gli schiavi non c'entrano niente!",
+ "ultima_frase": "E tu, che ricordo hai di via Tor de' Schiavi?",
+ "parole_al_minuto": 136,
+ "pausa_media_s": 0.74,
+ "segui": [
+  33.3,
+  0.52
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  32.8,
+  0.51
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "targa incatenata che si libera entro 5 secondi; cinque strati del tempo con la stessa torre; tre quadri veri dell'Ottocento; domanda su una via che tutti conoscono"
+}

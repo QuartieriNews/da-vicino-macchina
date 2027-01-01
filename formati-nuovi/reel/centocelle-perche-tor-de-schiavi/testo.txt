@@ -1,0 +1,29 @@
+Tor de' Schiavi, a Centocelle. E gli schiavi non c'entrano niente!
+La torre c'è davvero: è un rudere sulla Prenestina, a Villa Gordiani.
+Nell'Ottocento i pittori arrivano perfino dall'America, per dipingerla.
+Il primo maggio, gli artisti tedeschi ci fanno festa: marescialli in groppa agli asini, buoi con le corna dorate!
+E su quel nome, c'è chi fantastica: gli schiavi di Roma, le rivolte!
+Ma allora, lo schiavo chi era?
+Ma prima di scoprirlo, segui la nostra pagina!
+Era un cognome! Vincenzo Rossi dello Schiavo.
+Nel 1571 si compra le rovine, e i terreni intorno.
+Così il nome passa alla torre, e dalla torre alla via.
+E prima di lui? Nel Medioevo, da lassù si faceva la guardia.
+E sotto la torre c'è una sala romana a otto lati, con la cupola!
+E tu, che ricordo hai di via Tor de' Schiavi?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Tor de' Schiavi, a Centocelle. E gli schiavi non c'entrano niente!» (dal primo fotogramma la targa della via legata con una catena e un lucchetto, scritta «perché si chiama così?»; a 4,8 s la catena si spezza)
+
+FONTI (trovate con WebSearch e aperte l'1/1/2027; scheda della ricerca centocelle--perche, Tor de' Schiavi)
+- Rome Art Lover https://romeartlover.it/Preneste.html : Vincenzo Rossi dello Schiavo compra edifici e terreni nel 1571; «it has nothing to do with slavery»; torre medievale sopra una sala a otto lati con la cupola, inizio del IV secolo
+- EZ Rome, 21/9/2011 https://www.ezrome.it/roma-da-vedere/parchi-di-roma-e-ville-di-roma/2956-villa-dei-gordiani-una-suggestiva-passeggiata-tra-i-ruderi-dellimpero-romano : la famiglia Rossi dello Schiavo compra la torre, da allora «Tor de Schiavi» (1571); torre di avvistamento
+- Wikipedia (inglese), Villa Gordiani; FAI, Parco di Villa Gordiani https://fondoambiente.it/luoghi/villa-gordiani : stesso anno, nome dal proprietario della tenuta
+- Turismo Roma, Villa dei Gordiani https://turismoroma.it/it/node/77111 : aula ottagonale con cupola, inizio del IV secolo; nel Medioevo «sopra il monumento fu innalzata una torre di guardia»
+- Charles C. Eldredge, «Torre dei Schiavi: Monument and Metaphor», Smithsonian Studies in American Art, 1987 https://core.ac.uk/download/213411874.pdf : ritrovo del primo maggio degli artisti tedeschi; marescialli burleschi su asini (Walter Crane), carro con quattro buoi dalle corna dorate (Francis Wey); «Tower of Slaves» e le fantasie sulle rivolte; i pittori americani (Cole 1842, Cropsey, Haseltine, Gifford, Hotchkiss, Vedder)
+- The Met, Cropsey, Torre dei Schiavi, 1847 https://www.metmuseum.org/art/collection/search/923354 e disegno del 1853 https://metmuseum.org/art/collection/search/10585 : feste del primo maggio degli artisti, in gran parte tedeschi; altri americani che disegnarono la torre
+LE FONTI NON SONO D'ACCORDO su: l'origine del nome (per Eldredge «uncertain», ma riporta a Schrader, 1910, e a un Vincenzo dello Schiavo ricordato nel 1562: in didascalia); quale edificio e' la torre (per il FAI il mausoleo rotondo; per gli altri il rudere a punta; i quadri dell'Ottocento chiamano «Torre dei Schiavi» il mausoleo: nel reel ci sono tutti e due); se la torre medievale sta sopra la sala (Turismo Roma e Rome Art Lover: si')
+DISEGNO: forma della torre dalle foto del magazzino; torre intera, sala romana, Vincenzo, cartelli «MIO!» e cartello di legno sulla torre sono messi in scena
+IMMAGINI VERE: Hotchkiss 1865 e Gifford (pubblico dominio), Caffi 1844 circa (foto Francesco Bini, CC BY-SA 4.0), nel magazzino come perche-centocelle-…
+VOCE: Umbriel (Gemini), seconda lettura, 1840 token; la prima (1938 token) diceva «1575»: per la lettura l'anno e' scritto in lettere. cut.py calma
+MONTAGGIO: PIU=0.08 CODA=1.6; musica chi-era-rinascimento-seicento-01; crea_viaggio con S.vista, un mondo solo a cinque strati (strato(G,...)); eventi.mjs con effetti.fx; font Cinzel con FontFace; VIAGGIO.reperto vuole prima una chiamata a VIAGGIO.fai
+PEZZI RIUSABILI nella scena: targa di marmo, catena con lucchetto che si spezza, torre in rovina / di guardia / sala romana in sezione, mausoleo rotondo, strato a tutta larghezza, cavalletto e cornice con quadro vero, asino con cavaliere, bue con ghirlanda e corna d'oro, carro, nuvola dei pensieri, pergamena nome/cognome, cartelli MIO, pianta a otto lati che si conta
