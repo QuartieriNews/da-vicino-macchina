@@ -51,7 +51,7 @@ Solo piste, niente è ancora verificato. Le fonti nominate sono state viste nei 
 - **Il chiosco di Ponte Tazio** (corso Sempione): nato negli anni Venti, all'ombra di un platano secolare, per rinfrescare gli operai che costruivano la Città Giardino. Possibile domanda: «Perché il chiosco di Ponte Tazio è più vecchio del quartiere?». Fonte vista: Zero. Serve una seconda fonte sull'anno.
 
 ## Cinecittà · Perché…?
-- **Il barbiere che canta al Quadraro** (Gino Scarano, via dei Quintili, dal 1947). Fonte vista: Rolling Stone Italia, «Il TuttoRoma». Da controllare: se lavora ancora, una seconda fonte. Tono affettuoso, mai da macchietta.
+- **Il barbiere che canta al Quadraro** (Gino Scarano, via dei Quintili, dal 1947). Fonte vista: Rolling Stone Italia, «Il TuttoRoma». Da controllare: se lavora ancora, una seconda fonte, e **sulla mappa se via dei Quintili è nel Quadraro Vecchio** (in quel caso la pagina è Pigneto Torpignattara, non Cinecittà). Tono affettuoso, mai da macchietta.
 
 ## Garbatella · Perché…? (Ostiense)
 - **Andreotti** (via Ostiense 54, dal 1931): chiuso a forza per i danni delle bombe del 1943-45, poi riaperto; i suoi dolci sono nei film di Özpetek. Fonti viste: Turismo Roma, flawless.life. Il racconto è della famiglia: dirlo.
