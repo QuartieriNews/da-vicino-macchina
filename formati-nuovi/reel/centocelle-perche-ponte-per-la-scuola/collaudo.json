@@ -1,0 +1,40 @@
+{
+ "nome": "centocelle-perche-ponte-per-la-scuola",
+ "rubrica": "perche",
+ "durata": 61.9,
+ "quando": "2027-01-01T10:09",
+ "movimento": 10.04,
+ "cambi": 60,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.3,
+ "inizio_movimento": 10.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.34,
+ "prima_frase": "Al Quarticciolo, vicino a Centocelle, per andare a scuola serviva un ponte!",
+ "ultima_frase": "E a te, i nonni hanno mai raccontato della marrana?",
+ "parole_al_minuto": 135,
+ "pausa_media_s": 0.66,
+ "segui": [
+  6.4,
+  0.1
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  33.9,
+  0.55
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La cartella che vola in acqua nel primo secondo e mezzo ferma chi scorre; il ponte, il fosso e la strada sono sempre nello stesso posto, si capisce anche senza audio. Il gancio a voce e' piu' calmo del disegno."
+}

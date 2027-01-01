@@ -1,0 +1,29 @@
+Al Quarticciolo, vicino a Centocelle, per andare a scuola serviva un ponte!
+È il 1951. Il Comune inaugura la scuola nuova.
+Ma le case stanno di qua. E la scuola sta di là!
+In mezzo c'è un fosso pieno d'acqua. A Roma si chiama marrana.
+I bambini ci fanno il bagno, lontano dagli occhi dei grandi!
+Ma quando piove l'acqua esce, e allaga.
+E un giornale scrive: la marrana va coperta!
+E oggi? Dov'è finito quel fosso?
+Ma prima di scoprirlo, segui la nostra pagina!
+Ci passi sopra in macchina! È viale Palmiro Togliatti.
+Nel 1958 il primo pezzo è già coperto. E dove correva l'acqua, arriva la strada.
+E non è l'unica! Anche viale della Primavera e via dell'Acqua Bullicante seguono due vecchi fossi.
+E a te, i nonni hanno mai raccontato della marrana?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Al Quarticciolo, vicino a Centocelle, per andare a scuola serviva un ponte!» (a 0,6 s la cartella arancione vola dal ponte, a 1,4 s cade in acqua)
+
+FONTI (trovate con WebSearch e aperte l'1/1/2027; scheda della ricerca centocelle--perche, ponte del Quarticciolo)
+- Sapienza, Pannello 1 «La nascita e lo sviluppo della borgata» https://dsdra.web.uniroma1.it/sites/default/files/Pannello%201_La%20nascita%20e%20lo%20sviluppo%20della%20borgata_0.pdf : 1951, scuola Andrea Doria e Delegazione «ai quali si accede attraverso il ponte che supera il fosso di Centocelle»; 1958 «il primo tratto del fosso di Centocelle appare tombato»; via Lucera poi Palmiro Togliatti (1976)
+- M. L. Accorsi, «Le piazze alberate del Quarticciolo», 2023 https://iris.uniroma1.it/retrieve/97366066-ad31-40ea-b4ba-c099d2a0e21f/Accorsi_LePiazzeAlberateDelQuarticciolo_2023.pdf : scuola inaugurata il 12/10/1951; «Alla scuola si accedeva attraverso il ponte che superava la marrana di Centocelle, coperta dopo il 1955»; il fosso del Quarticciolo e' un altro (via Manduria)
+- M. L. Accorsi, 2022 https://iris.uniroma1.it/retrieve/233504a2-0e63-4408-b5ba-280c7918d497/Accorsi_Paesaggio%20e%20territorio_2022.pdf : titolo di giornale del 18/10/1951 «E' necessario coprire la marrana del Quarticciolo»; borgata divisa in due parti; tuffi e nuotate dei bambini «fuori dal controllo degli adulti»; allagamenti nei periodi di pioggia
+- G. Strappa (a cura di), FrancoAngeli 2012 https://static.francoangeli.it/fa-contenuti/area_pdfdemo/1098.2.8_demo.pdf : tre fossi (Marranella, Gottifredi, Centocelle) e le tre strade che li segnano oggi (Acqua Bullicante, Primavera, Togliatti)
+- Ispra 2021 https://development.isprambiente.gov.it/resolveuid/a2791efb60fb4a62a22556248278aefd : «Fosso di Centocelle (ora viale P. Togliatti)»
+- Abitare a Roma, G. Verardi, 13/3/2006 https://abitarearoma.it/la-metamorfosi-della-borgata/ : un abitante del Quarticciolo, «c'era la marrana con i ponti di legno», «nella marrana ci facevamo il bagno»
+LE FONTI NON SONO D'ACCORDO su: il nome del fosso del ponte (di Centocelle per il Pannello e Accorsi 2023; «del Quarticciolo» nel giornale del 1951: a voce «un fosso», «la marrana»); l'anno della copertura (1958 il primo tratto, «dopo il 1955» in Accorsi 2023)
+NON DETTO: che l'acqua scorra ancora sotto la strada (nessuna fonte lo dice: nel disegno solo una linea tratteggiata)
+DISEGNO: forma del ponte, della scuola, sindaco col nastro, rullo, lastre e operai sono messi in scena; l'acquedotto in fondo e' l'Alessandrino; mappa schematica
+VOCE: Umbriel (Gemini), una lettura, 1720 token; cut.py calma
+MONTAGGIO: CODA=1.6; musica vip-pop-caldo-01; crea_viaggio con S.vista, un posto solo in prospettiva; eventi.mjs con effetti.fx
+PEZZI RIUSABILI nella scena: terreno in prospettiva (px, py, banda), fosso in sezione con acqua che sale e scende, ponte di legno, bambini col grembiule, tuffi e spruzzi, temporale, giornale che si posa come un coperchio, lastre che cadono, strada con traffico visto davanti, rullo, mappa con fossi che diventano strade
