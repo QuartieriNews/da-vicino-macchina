@@ -1,0 +1,40 @@
+{
+ "nome": "ce-metro",
+ "rubrica": "perche",
+ "durata": 67.7,
+ "quando": "2027-01-01T04:24",
+ "movimento": 9.6,
+ "cambi": 59,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.2,
+ "inizio_movimento": 6.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.98,
+ "prima_frase": "Sotto il parco di Centocelle c'è una metropolitana. E non ci è mai passato un treno!",
+ "ultima_frase": "E tu, prima della metro, come ci andavi in centro?",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.65,
+ "segui": [
+  27.7,
+  0.41
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  27.4,
+  0.4
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il signore che aspetta dal 1941 sotto il tabellone MAI ferma chi scorre e torna alla fine sul treno («Era ora!»). Funghi a meta' come risposta vera. Fatti in due studi Ispra; la catacomba e' detta sotto le gallerie, non trovata dallo scavo. Domanda finale di memoria, facile."
+}
