@@ -1,0 +1,28 @@
+Una poesia d'amore di quasi duemila anni fa, a Villa Gordiani, vicino a Centocelle!
+È il 1958. Stanno aprendo via Olevano Romano.
+E da sotto terra esce una stanza romana!
+È piccola, e le pareti sono piene di nicchie.
+È un colombario. In ogni nicchia, le ceneri di qualcuno.
+E sopra una nicchia, dei versi. Dipinti sul muro.
+Li fa scrivere Gemello, uno schiavo liberato. E per chi?
+Ma prima di scoprirlo, segui la nostra pagina!
+Per sua moglie. Si chiamava Giunia, liberata anche lei.
+La terra sia leggera, le scrive, e non pesi sulle tue ossa.
+Eri tra le ragazze più belle. Ora sei cenere, in una tomba di cicala.
+L'opera di un povero, dice lui.
+Oggi la stanza è chiusa, dentro una casetta di tufo. Dalla strada non si vede.
+E tu, a chi la dedicheresti, una poesia sul muro?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Una poesia d'amore di quasi duemila anni fa, a Villa Gordiani, vicino a Centocelle!» (dal primo fotogramma una mano dipinge i versi sul muro, parola per parola)
+
+FONTI (trovate con WebSearch e aperte l'1/1/2027; scheda della ricerca centocelle--perche, via Olevano Romano)
+- Sovrintendenza Capitolina https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/colombario_di_via_olevano_romano e Turismo Roma https://turismoroma.it/it/luoghi/colombario-di-olevano-romano : scoperto nel 1958 allargando la Prenestina e aprendo via Olevano Romano; 3,75 x 4,65 m, volta a botte, cinque ordini di nicchie con uno o due posti per le urne; iscrizione in versi «dipinta sopra una nicchia», dedicata dal marito alla moglie; chiuso e protetto da un piccolo edificio moderno in tufo
+- Mappola, iscrizione 517 https://db.mappola.eu/r/Inscriptions/show/517 : testo latino (CIL VI 14404 = CLE 1038, EDR183468), colombario all'angolo tra via Prenestina e via Olevano Romano, dipinta su intonaco, 1-100 d.C.; L. Carisius L. l. Gemellus (liberto) a Iunia Q. l. Mela[nia] (liberta)
+- P. Kruschwitz, The Petrified Muse, 15/2/2015 https://thepetrifiedmuse.blog/2015/02/15/the-faint-voices-of-the-poor-of-ancient-rome/ : stesso testo e traduzione inglese di E. Courtney, Musa Lapidaria n. 181, nell'elenco delle iscrizioni di chi si dice povero («pauperis... arte»)
+TRADUZIONE NOSTRA, in breve, dal latino: «Terra levi tumulo levior, ne degravet ossa / pauperis inpositum sustinet arte super. / Iunia formosas inter memoranda puellas... / In cineres versa es tumuloque inclusa cicadae: / diceris coniunx una fuisse viri»
+LE FONTI NON SONO D'ACCORDO su: il nome di lei (Iunia Formosa per Sovrintendenza e guide, Iunia Mela[nia] per gli studiosi: a voce solo «Giunia», in didascalia le due versioni); «cicadae», cicala o nome proprio, e la parola dopo «castarum» (nel disegno tre puntini); dove stanno oggi i versi (nel colombario per la Sovrintendenza, Antiquarium comunale per Mappola: a voce si dice solo che la stanza e' chiusa)
+NON DETTO: quando i versi furono letti la prima volta (il CIL e' piu' vecchio del 1958)
+DISEGNO: la mano che dipinge, le catene che si spezzano, il pileo (il berretto dei liberati), le ragazze, le radici in fiore, l'escavatore e l'archeologo sono messi in scena; numero di nicchie e decorazioni semplificati
+VOCE: Umbriel (Gemini), seconda lettura, 1865 token; la prima (Vindemiatrix, 1911 token) diceva «cinere» e «dedicheristi». Dall'ultima riga e' stata tolta una frase che la voce aveva aggiunto da sola («Segui la nostra pagina»). cut.py calma. Stile piu' intimo: produzione/stili/racconto.stile con la riga Style cambiata
+MONTAGGIO: PIU=0.05 CODA=1.7; musica vip-arpa-misterioso-01; crea_viaggio con S.vista, un mondo solo: strada sopra, terra, stanza sotto; eventi.mjs con effetti.fx
+PEZZI RIUSABILI nella scena: stanza romana a volta con nicchie e urne, riquadro dipinto che si scrive lettera per lettera, mano con pennello, catena che si spezza, pileo, fregio di ragazze che danzano, figura che diventa cenere, cicala che canta, radici che fioriscono, petali, escavatore, lanterna che scende in un buco, casetta di tufo
