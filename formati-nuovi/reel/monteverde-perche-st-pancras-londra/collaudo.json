@@ -1,0 +1,40 @@
+{
+ "nome": "mv-pancras",
+ "rubrica": "perche",
+ "durata": 63.0,
+ "quando": "2027-01-01T16:50",
+ "movimento": 7.84,
+ "cambi": 50,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -2.0,
+ "inizio_movimento": 9.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.14,
+ "prima_frase": "Una stazione di Londra porta il nome di un ragazzo sepolto a Monteverde!",
+ "ultima_frase": "E tu, che ricordo hai di San Pancrazio, qui a Monteverde?",
+ "parole_al_minuto": 140,
+ "pausa_media_s": 0.67,
+ "segui": [
+  15.2,
+  0.24
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  31.3,
+  0.5
+ ],
+ "parole_capite": 0.92,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "Londra e Monteverde nella stessa frase fermano chi scorre; il tabellone che gira da PANCRAS a PANCRAZIO fa capire tutto anche senza audio. La domanda finale chiama i ricordi di chi a San Pancrazio si e' sposato o ci ha giocato."
+}
