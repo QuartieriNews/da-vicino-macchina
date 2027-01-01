@@ -11,6 +11,23 @@ Storie trovate ma non ancora diventate schede. Chi fa il giro della pagina le gu
 ## Ottavia Palmarola · Perché…? (non Cassia: la Casaccia è Santa Maria di Galeria)
 - **Il grano Creso** (Casaccia, via Anguillarese): un campo rotondo con una sorgente di cobalto al centro, dal 1960; ne nasce una varietà di grano duro bassa e robusta, registrata nel 1974, che negli anni Ottanta e Novanta copre più di metà del grano duro italiano. Fonti viste: Il Post 25/3/2017, Rivista di Agraria. Va detto con una fonte che il grano non è radioattivo.
 
+# Seconde puntate nate dai commenti (approvate da Riccardo, 1/1/2027)
+Le hanno chieste o suggerite i lettori sotto reel andati bene. Prima di farne una scheda servono due fonti, come sempre; il commento non è una fonte. Nel testo si può dire «ce l'avete scritto voi», mai il nome di chi ha commentato.
+
+## Ostia · Perché…?
+- **I Cancelli erano sette e oggi sono otto: perché?** (il reel del 23/12 ha fatto 22.337 visualizzazioni; almeno sei commenti dicono «sono otto»). Nel 1965 i cancelli nella recinzione erano sette (castelporziano.com, già usata); Turismo Roma ha una scheda «VIII Cancello - ultimo varco». Manca: quando e perché è nato l'ottavo.
+
+## Prati · Perché…?
+- **La strada di Prati da cui la Cupola si vede** (il reel «le strade non guardano il Cupolone» ha fatto 39.126). Un lettore indica via Ennio Quirino Visconti, tracciata prima del piano del 1883, e cita Insolera, «Roma moderna»; un altro via Ruggero di Lauria, che però è fuori dal rione (controllare con `dove`). La regola generale ha due fonti (Rome Art Lover; Roma Tre, urbanisticatre). Manca: una fonte sull'eccezione. Senza, non si fa.
+- **I nomi dell'antica Roma** (Ottaviano, Giulio Cesare, Germanico, Scipioni): sono un dispetto al Papa? Lo scrive un lettore; da verificare, è un tema conteso: due versioni.
+
+## Centocelle · Perché…?
+- **La parte vecchia di Centocelle ha i nomi dei paesi** (il reel sui nomi di fiori e alberi ha fatto 86.380; tre commenti lo chiedono). Il Touring Club racconta la borgata del 1921 e «Centocelle vecchia». Manca: la delibera (Rerum Romanarum) e quali strade sono davvero a Centocelle e non nel Prenestino-Labicano.
+- **L'Alessandrino: via delle Spighe, dei Limoni, delle Susine, del Grano** e le vie dei botanici. Perché un orto intero nelle targhe?
+
+## Cassia · Perché…?
+- **Nerone ha la tomba sulla Cassia, ma è morto dall'altra parte di Roma: perché?** Turismo Roma ha due schede: «Tomba di Nerone» (è di Publio Vibio Mariano; il nome nasce nel Medioevo, quando fu abbattuta la sepoltura dove oggi c'è Santa Maria del Popolo) e «Villa di Faonte» (tra via delle Vigne Nuove e via Passo del Turchino, attribuzione non certa). Già raccontate separatamente: chi-era-cassia-1 e chi-era-montesacro-7. Serve l'angolo nuovo: come fa un fantasma a cambiare strada.
+
 # Negozi storici per i Perché…? (Riccardo, 1/1/2027; regole in METODO.md)
 Solo piste, niente è ancora verificato. Le fonti nominate sono state viste nei risultati di ricerca: si ritrovano con WebSearch. L'elenco del Comune è «Botteghe storiche» su Turismo Roma (5 pagine).
 
@@ -25,7 +42,6 @@ Solo piste, niente è ancora verificato. Le fonti nominate sono state viste nei 
 
 ## Centocelle · Perché…?
 - **«Lo Zozzone»**: locale storico per colazioni e pizza da portare via. Perché si chiama così? Fonte vista: Turismo Roma (scheda). Attenzione: a Roma il soprannome ce l'hanno in più d'uno; niente battute sulla pulizia.
-- Dai commenti dei lettori: **le strade di Centocelle vecchia con i nomi di paesi** (Ceprano, Valmontone, Fiuggi…) accanto a quelle con i nomi di piante. Perché due famiglie di nomi? Da verificare con le delibere (Rerum Romanarum) e con la zona esatta.
 
 ## Garbatella · Perché…? (Ostiense)
 - **Andreotti** (via Ostiense 54, dal 1931): chiuso a forza per i danni delle bombe del 1943-45, poi riaperto; i suoi dolci sono nei film di Özpetek. Fonti viste: Turismo Roma, flawless.life. Il racconto è della famiglia: dirlo.
