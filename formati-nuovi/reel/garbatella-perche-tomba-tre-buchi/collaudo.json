@@ -1,0 +1,40 @@
+{
+ "nome": "perche-garbatella-tomba",
+ "rubrica": "perche",
+ "durata": 61.7,
+ "quando": "2027-01-01T01:46",
+ "movimento": 7.44,
+ "cambi": 47,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 10.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 6.04,
+ "prima_frase": "Sulla tomba di san Paolo c'è una pietra con tre buchi. È qui, vicino alla Garbatella!",
+ "ultima_frase": "E tu, ci sei mai stato?",
+ "parole_al_minuto": 142,
+ "pausa_media_s": 0.87,
+ "segui": [
+  26.4,
+  0.43
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  26.0,
+  0.42
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La torcia che cerca i tre buchi nel buio ferma chi scorre; la domanda arriva a meta' e la risposta dei pellegrini e' una sorpresa vera; tono rispettoso, la frase del papa e' citata e la prudenza dell'esperto sta in didascalia. La domanda finale e' semplice"
+}

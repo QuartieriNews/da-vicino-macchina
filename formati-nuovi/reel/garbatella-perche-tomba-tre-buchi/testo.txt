@@ -1,0 +1,29 @@
+Sulla tomba di san Paolo c'è una pietra con tre buchi. È qui, vicino alla Garbatella!
+La pietra sta sotto l'altare della basilica, e ha più di millecinquecento anni.
+Poi la tomba finisce sotto il cemento, fino agli scavi del 2006.
+È un sarcofago lungo due metri e mezzo. E in tanti secoli non è mai stato aperto!
+E i buchi? A che cosa servivano?
+Ma prima di scoprirlo, segui la nostra pagina!
+I pellegrini ci calavano dentro dei pezzi di stoffa. Toccavano la tomba, e diventavano reliquie!
+Ci è entrata solo una sonda, da un forellino. Dentro c'erano stoffa color porpora, oro e incenso.
+E minuscoli frammenti di ossa, del primo o del secondo secolo.
+Papa Benedetto XVI disse: sembra confermare che è proprio san Paolo.
+Oggi il sarcofago si vede, da una finestra sotto l'altare.
+E tu, ci sei mai stato?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Sulla tomba di san Paolo c'è una pietra con tre buchi» (dal primo fotogramma una torcia cerca nel buio i tre buchi; su «tre buchi» si accendono uno dopo l'altro)
+
+FONTI (trovate con WebSearch e aperte l'1/1/2027; le voci di Wikipedia lette con l'API ufficiale e la firma del progetto; scheda della ricerca garbatella--perche--perche-la-pietra-sulla-tomba-di-san-paolo-ha-tre-buchi)
+- Vatican.va, Basilica di San Paolo, La tomba https://www.vatican.va/various/basiliche/san_paolo/it/basilica/tomba.htm : lastra a 1,37 m sotto l'altare papale, scritta PAULO APOSTOLO MART, IV-V secolo, tre orifizi (uno rotondo e due quadrati), quello rotondo collegato alla tomba da una piccola conduttura, sarcofago di 2,55 m, finestra sotto l'altare
+- Avvenire, 16/8/2024 https://www.avvenire.it/idee-e-commenti/il-trofeo-di-paolo-sulla-via-ostiense-dal-luogo-del-martirio-alla-tomba_79923 : i pellegrini «usavano calare attraverso questi fori pezzetti di stoffa per metterle a contatto diretto con il sepolcro», reliquie «per contatto»; le parole di Benedetto XVI: mai aperto in tanti secoli, «piccolissima perforazione» per la sonda, lino porpora con oro, tessuto azzurro, grani d'incenso rosso, piccolissimi frammenti ossei del I-II secolo, «Ciò sembra confermare l'unanime e incontrastata tradizione»
+- National Geographic, 31/12/2006 https://www.nationalgeographic.com/science/article/news-st-paul-tomb-found-rome : Giorgio Filippi (Musei Vaticani): sarcofago e lastra coperti da cemento e macerie; anche dal foro nel coperchio «si calavano pezzi di stoffa, perche' diventassero reliquie»; non aperto
+- Sala Stampa della Santa Sede, Bollettino 0641 dell'11/12/2006 https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2006/12/11/0641.pdf : scavi dal 2002 al 22 settembre 2006, misure del sarcofago
+- Wikipedia (inglese), Basilica of Saint Paul Outside the Walls: stessi fori e misure; prudenza di Ulderico Santamaria sulla data delle ossa (in didascalia)
+LE FONTI NON SONO D'ACCORDO su: a che cosa serviva il foro rotondo (per il Vaticano «ricorda l'uso romano di versare dei profumi nelle tombe», per Avvenire e Filippi i pellegrini ci calavano le stoffe: a voce l'uso delle stoffe, che sta in due fonti)
+DETTO CON CAUTELA: «sembra confermare» e' la frase del papa; la prudenza dell'esperto sta in didascalia
+ORDINE: le righe 5 e 6 della lettura («Poi la tomba finisce…», «È un sarcofago…») sono montate prima della domanda sui buchi, cosi' l'invito a seguire cade a meta' e la risposta arriva subito dopo
+DISEGNO: basilica tagliata a meta', posizione dei fori e delle parole sulla lastra, stanza dei pellegrini, quantita' e forma di stoffa, oro e incenso sono messe in scena; la tomba vera e' appena sotto l'altare, qui e' piu' in basso per il viaggio «Sotto». Tono rispettoso, niente scherzi
+ZONA: San Paolo -> Garbatella
+VOCE: Vindemiatrix (Gemini), seconda lettura, 1572 token; nella prima (Umbriel, 1688 token) «pezzetti» suonava «pizzetti». cut.py calma; inizio delle ultime due righe anticipato di 7 centesimi
+MONTAGGIO: PIU=0.2 CODA=1.35; musica vip-arpa-misterioso-01; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx; font Cinzel caricato con FontFace
+PEZZI RIUSABILI nella scena: basilica in sezione con ciborio, tondi e soffitto d'oro (basilica), finestra sotto l'altare (confessione), lastra con scritta e fori (pietra), torcia nel buio, sarcofago, pellegrini con la conchiglia, pezzo di stoffa, cemento che cola e si rompe (tomba), metro, archeologi con elmetto, sonda con schermo, cono di luce, stoffa porpora, incenso, lente, pulpito
