@@ -1,0 +1,32 @@
+Ai Monti Tiburtini, Franco Franchi salta al volo sul 61!
+Siamo vicino a Pietralata, negli anni Settanta: lui scappa, e i curiosi guardano.
+Niente paura: è la scena di un film.
+Il regista la gira proprio sotto casa sua.
+Ma chi è, quel regista?
+Ma prima, segui la nostra pagina!
+Ciccio Ingrassia! Il Ciccio di Franco e Ciccio.
+Abita in via dei Monti Tiburtini, al 509, e conosce tutti: i negozianti, i bar, l'edicola.
+Lo racconta il figlio, Giampiero.
+Eppure all'inizio, a Napoli, lui e Franco hanno i soldi per un solo piatto di tagliatelle.
+Franco mangia, Ciccio fa: «No, grazie». Poi, a metà piatto: «Va bene, l'assaggio!»
+Dopo arrivano più di cento film insieme. Fellini, in Amarcord, lo fa salire su un albero.
+Dal 2023, sul suo palazzo c'è una targa.
+Tu l'hai mai incontrato, al bar o in edicola?
+
+CHE COSA SENTE CHI SCORRE nei primi 3 secondi: «Franco Franchi che insegue un autobus? E dove?»
+
+FONTI (aperte l'1/1/2027)
+- Agenzia Dire, M. G. Narducci, 28/4/2023 https://www.dire.it/28-04-2023/900808-roma-ciccio-monti-tburtini/ : casa in via dei Monti Tiburtini 509 («ha abitato per anni»), targa scoperta dal figlio; Giampiero racconta la scena girata sul viale, Franco inseguito che prende al volo il 61, e che il padre «conosceva tutti quanti, i negozianti, le attività, i bar, l'edicola»; i curiosi alle riprese
+- RomaToday, «Il Tiburtino ricorda Ciccio Ingrassia» https://www.romatoday.it/zone/tiburtino/pietralata/ciccio-ingrassia-targa-via-monti-tiburtini.html e Affaritaliani (2023) https://www.affaritaliani.it/roma/ciccio-ingrassia-20-anni-dopo-la-scomparsa-roma-lo-ricorda-con-una-targa-851940.html : la casa, il testo della targa, 28 aprile 2023
+- Comingsoon, biografia https://www.comingsoon.it/personaggi/ciccio-ingrassia/47787/biografia/ : regista di «Paolo il freddo» (1974) con Franchi, Fellini lo sceglie per «Amarcord» (1973), 150 film in coppia
+- Fanpage, C. Pellegrino, 10/12/2025 https://www.fanpage.it/napoli/franco-e-ciccio-il-racconto-del-piatto-di-tagliatelle-in-due-in-una-trattoria-di-napoli/ : una tagliatella al giorno, «No grazie», a metà piatto «Va bene, l'assaggio» (racconto di Franco Franchi alla Rai)
+- Balarm, 5/10/2022: oltre 130 film. TCM https://www.tcm.com/articles/359312/amarcord : in «Amarcord» è lo zio Teo, che sale su un albero e non scende
+- ZONA: Monti Tiburtini = pagina Pietralata (ricerca.py dove)
+DUBBI: la scena sul 61 la racconta solo il figlio, e il titolo del film nell'articolo non c'è (il film diretto da Ingrassia con Franchi è «Paolo il freddo»): per questo voce e didascalia dicono «la scena di un film» e «lo racconta il figlio». Chi insegue Franco non si sa: non disegnato. Numero dei film: 100, 130 o 150 secondo le fonti, qui «più di cento».
+NON DETTO: la malattia, le liti e la pace in televisione, la data della casa.
+La riga 36 (Fernando Orsi) resta libera: questa è la scheda n. 2 della ricerca VIP di Pietralata.
+VOCE: Umbriel, seconda lettura (nella prima «E Fellini» suonava «I Fellini»); tolte le «E» a inizio frase
+FOTO (magazzino, nuove): immagini/vip-franco-franchi-e-ciccio-ingrassia-01.jpg (pubblico dominio), immagini/vip-targa-ciccio-ingrassia-monti-tiburtini-01.jpg (Ciclone27, CC BY-SA 4.0); ritagli in ritaglio.py
+SUONI (magazzino): esperimento-ciak-01, chi-era-applausi-all-opera-01 (primi 1,9 s), chi-era-moneta-nel-sacco-01, esperimento-pellicola-01, copiati in sfx/ come ciak-01, applausi-01, moneta-01, pellicola-01
+MONTAGGIO: cut.py 0.94 0.46 ; PAUSE="1:.8,2:.85,3:.85,4:.95,5:1.1" ; CODA=1.1 ; musica vip-swing-giocoso-02 ; crea_carta con C.teatro ; eventi.mjs con effetti.fx
+RIUSO: bus 61 con la porta aperta e i passeggeri, ciak, riflettori, sedia della regia vista da dietro, bottega con la tenda, edicola, album, trattoria con il Vesuvio, piatto di tagliatelle che cala, pellicola con i costumi, albero con la scala, telo che scopre la targa, bancone del bar. Per abbassare il movimento senza rifare tutto: un solo fattore dentro cam()
