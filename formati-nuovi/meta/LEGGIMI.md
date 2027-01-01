@@ -27,3 +27,6 @@ Pagine (asset_id): Prati 1537526532766844, Ostia 1513398131854110, Monteverde 15
 - **31/12**: `prepara_pubblica.py` prende anche i reel di oggi, se escono fra almeno 40 minuti. Nome della pagina in `cap.json`: «Cinecittà» con l'accento, «Angela», «Salario» (l'ultima parola del nome), se no il caricamento si ferma con «STOP pagina».
 - **Se il testo nuovo è diverso dal vecchio** (es. «rione» al posto di «quartiere»): prima si programma il nuovo, poi si mettono in bozze i due vecchi trovandoli per testo. Così non resta mai un buco.
 - `find` «qn chunk» dopo ogni pagina nuova: il riferimento del campo è sempre lo stesso (`ref_170` il 31/12). Tre caricamenti e un gruppo di azioni per reel, circa 40 secondi con i video sotto i 10 MB (`correzioni/leggeri.py`).
+
+## Didascalie di post gia' usciti da mettere a posto (sì di Riccardo, 1/1/2027)
+Testi in `didascalie-da-correggere.json` (14). Per ognuna: aprire il post, guardare su Facebook se il testo c'e' gia', incollare `testo`, salvare, ricontrollare, poi segnare `fatto_instagram` e `fatto_facebook` e fare push. Il video non si tocca.

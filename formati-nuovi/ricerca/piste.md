@@ -32,16 +32,26 @@ Le hanno chieste o suggerite i lettori sotto reel andati bene. Prima di farne un
 Solo piste, niente è ancora verificato. Le fonti nominate sono state viste nei risultati di ricerca: si ritrovano con WebSearch. L'elenco del Comune è «Botteghe storiche» su Turismo Roma (5 pagine). **È quasi tutto centro: per le pagine fuori dal centro si cerca nella stampa locale** (regola in METODO.md).
 
 ## Prati · Perché…?
+- **Il cornettaro di notte di via Barletta** (Dolce Maniera): per quarant'anni cornetti a tutte le ore vicino alla metro Ottaviano, poi la chiusura per fine affitto. Possibile domanda: «Perché di notte mezza Roma finiva in via Barletta?». Fonti viste: Fanpage, Dissapore. Da controllare: data della chiusura, se ha riaperto altrove. Niente prezzi.
 - **La rosticceria Franchi, oggi Gabrini** (via Cola di Rienzo): chiude nel 2021 dopo quasi un secolo, riapre con il cognome vero di Cola di Rienzo (Nicola di Lorenzo Gabrini). Possibile domanda: «Perché la rosticceria più conosciuta di Prati ha preso il cognome di Cola di Rienzo?». Fonte vista: Gambero Rosso, nuove aperture. Da controllare: data di riapertura, se è ancora aperta, se il collegamento con il nome lo dicono i proprietari.
-- **Castroni** (via Cola di Rienzo 196-198): bottega di spezie e coloniali aperta nel 1932, poi cibi da tutto il mondo; nell'albo del Comune dal 2012. Fonti viste: Il Foglio 25/7/2022 (intervista a Roberto Castroni), Turismo Roma. Da trovare: il fatto che non si sa.
+- **Castroni** (dopo le prime due; via Cola di Rienzo 196-198): bottega di spezie e coloniali aperta nel 1932, poi cibi da tutto il mondo; nell'albo del Comune dal 2012. Fonti viste: Il Foglio 25/7/2022 (intervista a Roberto Castroni), Turismo Roma. Da trovare: il fatto che non si sa.
 - **Colapicchioni** (via Tacito 76/78, forno) e **Bertozzini** (via Cola di Rienzo 192-194, profumeria dal 1913): solo i nomi, da Turismo Roma.
 
 ## Ostia · Perché…?
+- **Il Bar Sisto di piazza Anco Marzio** (circa settant'anni di storia): dai suoi tavolini, si racconta, sono passati Muhammad Ali, Ray Sugar Robinson, Fellini, Sordi, Troisi, Nanni Moretti, Renato Zero. Possibile domanda: «Perché Muhammad Ali si è seduto in un bar di Ostia?». Fonti viste: Dissapore (che riprende RomaToday), articolo sulla messa in vendita. Da controllare: che cosa è successo dopo la vendita, se è aperto, e una seconda fonte su almeno uno dei nomi.
+- **Peppino a Mare** (lungomare Amerigo Vespucci 102, dal 1959): solo la scheda di Turismo Roma.
 - **Krapfen Paglia** (piazza Anco Marzio 18): a Ostia si dice «il krapfen» e si intende quello. Perché un dolce austriaco è diventato il dolce di Ostia, e da quando? Fonte vista: Turismo Roma (solo la scheda). Serve un giornale.
 - **Le frappe di Ostia** (Gambero Rosso, «Le frappe più buone di Roma si mangiano a Ostia»; Scatti di Gusto 2017, una pasticceria che apre solo a Carnevale): buona per fine gennaio, Carnevale 2027 è il 9 febbraio. Senza classifiche.
 
 ## Centocelle · Perché…?
+- **Il forno Costantini di via delle Betulle** (dal 1950, rimasto uguale: bancone, insegna, modo di fare il pane) e **il Bar Orazio di via dei Faggi**, che una guida chiama il bar più vecchio di Centocelle. Fonti viste: Zero, Romeing. Possibile domanda: «Perché in via delle Betulle c'è un forno fermo al 1950?». Manca una seconda fonte sulla storia della famiglia.
 - **«Lo Zozzone»**: locale storico per colazioni e pizza da portare via. Perché si chiama così? Fonte vista: Turismo Roma (scheda). Attenzione: a Roma il soprannome ce l'hanno in più d'uno; niente battute sulla pulizia.
+
+## Montesacro · Perché…?
+- **Il chiosco di Ponte Tazio** (corso Sempione): nato negli anni Venti, all'ombra di un platano secolare, per rinfrescare gli operai che costruivano la Città Giardino. Possibile domanda: «Perché il chiosco di Ponte Tazio è più vecchio del quartiere?». Fonte vista: Zero. Serve una seconda fonte sull'anno.
+
+## Cinecittà · Perché…?
+- **Il barbiere che canta al Quadraro** (Gino Scarano, via dei Quintili, dal 1947). Fonte vista: Rolling Stone Italia, «Il TuttoRoma». Da controllare: se lavora ancora, una seconda fonte. Tono affettuoso, mai da macchietta.
 
 ## Garbatella · Perché…? (Ostiense)
 - **Andreotti** (via Ostiense 54, dal 1931): chiuso a forza per i danni delle bombe del 1943-45, poi riaperto; i suoi dolci sono nei film di Özpetek. Fonti viste: Turismo Roma, flawless.life. Il racconto è della famiglia: dirlo.
