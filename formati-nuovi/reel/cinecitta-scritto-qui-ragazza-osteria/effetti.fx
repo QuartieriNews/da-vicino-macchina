@@ -1,0 +1,14 @@
+treno 0.05 -15
+treno 49.85 -16
+scricchio 6.83 -16
+nota4 7.43 -14
+pellicola 8.84 -17
+nota2 18.17 -15
+scricchio 21.41 -15
+ciak 32.76 -13
+blob1 34.20,34.38,34.54 -16
+nota3 39.60 -15
+blob3 41.20,42.43,43.68 -14
+germoglio 53.39 -17
+timbro 60.49 -11
+nota1 63.78 -15

@@ -1,0 +1,40 @@
+{
+ "nome": "filomena",
+ "rubrica": "scritto-qui",
+ "durata": 66.1,
+ "quando": "2027-01-02T00:31",
+ "movimento": 11.88,
+ "cambi": 75,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 15.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.51,
+ "prima_frase": "Hanno svuotato Cinecittà, e l'hanno caricata su 16 vagoni!",
+ "ultima_frase": "E a casa tua, qualcuno ha mai fatto la comparsa a Cinecittà?",
+ "parole_al_minuto": 125,
+ "pausa_media_s": 0.67,
+ "segui": [
+  26.1,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  25.9,
+  0.39
+ ],
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "il treno con le cose del cinema si muove gia' al primo fotogramma e torna due volte; la risposta arriva subito dopo l'invito; ritmo vicino al limite alto ma ogni scritta resta ferma il tempo di leggerla"
+}
