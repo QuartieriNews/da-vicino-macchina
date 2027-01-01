@@ -1,0 +1,40 @@
+{
+ "nome": "mv-talpa",
+ "rubrica": "perche",
+ "durata": 65.2,
+ "quando": "2027-01-01T16:04",
+ "movimento": 11.27,
+ "cambi": 73,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 10.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.81,
+ "prima_frase": "A Monteverde, sotto le case, è passata una talpa d'acciaio!",
+ "ultima_frase": "E tu, da Quattro Venti, dove vai con il treno?",
+ "parole_al_minuto": 144,
+ "pausa_media_s": 0.65,
+ "segui": [
+  16.8,
+  0.26
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  28.9,
+  0.44
+ ],
+ "parole_capite": 0.97,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La talpa che scava sotto le case si vede dal primo fotogramma; i due binari uno sopra l'altro spiegano una cosa che chi prende il treno vede ogni giorno. Ritmo vivo, vicino al limite alto."
+}
