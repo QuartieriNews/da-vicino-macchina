@@ -1,0 +1,40 @@
+{
+ "nome": "gandhi",
+ "rubrica": "il-quizzone",
+ "durata": 62.1,
+ "quando": "2027-01-02T06:38",
+ "movimento": 3.54,
+ "cambi": 18,
+ "fermo": 3,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.7,
+ "picco": -1.8,
+ "inizio_movimento": 3.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.93,
+ "prima_frase": "La Garbatella si aspetta un re, e arriva un uomo in sandali!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 125,
+ "pausa_media_s": 0.82,
+ "segui": [
+  24.0,
+  0.39
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  23.6,
+  0.38
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "il tappeto si srotola dal primo fotogramma e i sandali in primo piano sono la sorpresa; il cartello dell'Albergo Bianco e' un disegno libero; la prima meta' e' piu' forte della seconda"
+}
