@@ -8,29 +8,47 @@
  "date": "23 e 24 gennaio",
  "eventi": [
   {
+   "tipo": "cibo",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24, dalle 8:30 alle 13:30",
+   "ore": "8:30 – 13:30",
+   "titolo": "IL MERCATO DEI CONTADINI",
+   "titolo_didascalia": "IL MERCATO CONTADINO DI CINECITTÀ EST",
+   "luogo": "Cinecittà Est",
+   "indirizzo": "via di Torre Spaccata 107",
+   "frase": "circa 25 aziende agricole",
+   "bollo": [
+    "OGNI",
+    "WEEKEND"
+   ],
+   "voce": "Sabato e domenica, dalle {8:30|otto e mezza} {alle 13:30|all'una e mezza}, a Cinecittà Est: il mercato dei contadini. Circa {25|venticinque} aziende agricole. Dietro al banco c'è chi la roba l'ha coltivata davvero.",
+   "ancora": "il mercato",
+   "luogo_detto": "Cinecittà Est",
+   "intermezzo": "mi-piace",
+   "prezzo": "Tutti i sabati e tutte le domeniche",
+   "_fonte": "https://www.mercatocontadino.org/public/quando-e-dove-mercato-contadino-roma-castelli-romani/mercato-contadino-roma-cinecitta/",
+   "_controllo": "2/1: «SABATO e DOMENICA, 08.30-13.30, via di Torre Spaccata 107» dal sito dell'organizzatore, che a novembre 2026 conferma «tutti i sabati e tutte le domeniche»; le circa 25 aziende da Turismo Roma",
+   "_nota": "",
+   "_altra_fonte": "https://www.mercatocontadino.org/public/aperti-per-ferie-2026/"
+  },
+  {
    "tipo": "musica",
    "quando": "SAB 23 GEN",
-   "quando_didascalia": "sabato 23 gennaio, dalle 19 alle 2",
-   "ore": "19 – 2",
-   "titolo": "DAJE FORTE",
-   "titolo_didascalia": "DAJE FORTE, il festival reggae con Brusco, Inna Cantina, Shakalab e Alborosie",
-   "luogo": "Fusolab",
-   "indirizzo": "viale della Bella Villa 94",
-   "frase": "reggae: Brusco, Alborosie e altri",
-   "bollo": [
-    "CIRCA",
-    "20 €"
-   ],
-   "voce": "Sabato, dalle {19|sette} alle {2|due} di notte, al Fusolab: Daje forte, il festival reggae. Sullo stesso palco Brusco, Inna Cantina, {Shakalab|Sciacalab} e Alborosie.",
-   "ancora": "Daje forte",
-   "luogo_detto": "al Fusolab",
-   "intermezzo": "quanto-costa",
-   "risposta": "Circa {20|venti} euro.",
-   "prezzo": "20,34 € in prevendita su DICE",
-   "_fonte": "https://dice.fm/event/6b167f54edd78600017fb61d",
-   "_controllo": "28/12: giorno, ora, nomi e indirizzo da Turismo Roma e DICE, prezzo da DICE (20,34 €, in vendita)",
-   "_nota": "",
-   "zona": "Alessandrino"
+   "quando_didascalia": "sabato 23 gennaio, 21:00",
+   "ore": "21:00",
+   "titolo": "24 GRANA",
+   "titolo_didascalia": "24 GRANA IN CONCERTO",
+   "luogo": "Largo Venue",
+   "indirizzo": "via Biordo Michelotti 2",
+   "frase": "rock e reggae da Napoli, dal vivo",
+   "zona": "Prenestino Labicano",
+   "voce": "Sabato, alle {21|nove}, al {Largo Venue|Largo Veniu}, vicino a largo Preneste: i {24 Grana|Ventiquattro Grana}. Da Napoli, trent'anni di rock e reggae. Sono tornati insieme, con un disco nuovo.",
+   "ancora": "Ventiquattro",
+   "luogo_detto": "al Largo",
+   "prima": "e-la-sera",
+   "_fonte": "https://www.turismoroma.it/it/eventi/24-grana-0",
+   "_controllo": "28/12: giorno, ora e indirizzo da Turismo Roma; il prezzo non è verificato e non si dice",
+   "_nota": ""
   },
   {
    "tipo": "teatro",
@@ -41,21 +59,13 @@
    "luogo": "Teatro Tor Bella Monaca",
    "indirizzo": "via Bruno Cirino 5",
    "frase": "sabato alle 21, domenica alle 17:30",
-   "bollo": [
-    "13 €",
-    "UNDER 26",
-    "9 €"
-   ],
-   "voce": "Al Teatro Tor Bella Monaca: {10 piccoli indiani|Dieci piccoli indiani}, di Agatha Christie. Domenica alle {17:30|cinque e mezza}, ma pure sabato alle {21|nove}. In scena sono dieci. All'inizio.",
-   "ancora": "Dieci piccoli",
-   "luogo_detto": "Al Teatro",
-   "prima": "e-domenica",
+   "voce": "",
    "prezzo": "Intero 13 €, over 65 11 €, under 26 9 €",
    "_fonte": "https://teatriincomune.roma.it/events/10-piccoli-indiani-e-poi-non-rimase-nessuno/",
    "_controllo": "28/12: giorni e orari dalla pagina dello spettacolo, prezzi da Info e biglietti del teatro",
-   "_nota": ""
+   "_nota": "",
+   "solo_didascalia": true
   }
  ],
- "fonti": "Teatri in Comune, Turismo Roma, DICE",
- "pronta": "2026-12-28 07:01"
+ "fonti": "mercatocontadino.org, Turismo Roma, Teatri in Comune"
 }

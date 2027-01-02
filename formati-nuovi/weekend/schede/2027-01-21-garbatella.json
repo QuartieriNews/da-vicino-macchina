@@ -8,27 +8,56 @@
  "date": "23 e 24 gennaio",
  "eventi": [
   {
-   "tipo": "mostra",
-   "quando": "SAB 23 + DOM 24 GEN",
-   "quando_didascalia": "sabato 23 e domenica 24, dalle 10 alle 16 (ultimo ingresso alle 15)",
-   "ore": "10 – 16",
-   "titolo": "IL MUSEO DELLE MURA",
-   "titolo_didascalia": "IL MUSEO DELLE MURA, con la mostra Correnti sotterranee di Marina Baciocchi",
-   "luogo": "Porta San Sebastiano",
-   "indirizzo": "via di Porta San Sebastiano 18",
-   "frase": "la mostra finisce il 31 gennaio",
+   "tipo": "natura",
+   "quando": "SAB 23 GEN",
+   "quando_didascalia": "sabato 23 gennaio, 10:00",
+   "ore": "10:00",
+   "titolo": "LA PASSEGGIATA DELLE FABBRICHE",
+   "titolo_didascalia": "PASSEGGIATA SULL'ARCHEOLOGIA INDUSTRIALE TRA TESTACCIO E OSTIENSE, con Ottavo Colle",
+   "luogo": "Testaccio e Ostiense",
+   "indirizzo": "il ritrovo arriva via mail",
+   "frase": "tre chilometri, due ore a piedi",
    "bollo": [
+    "19 €",
+    "UNDER 18",
     "GRATIS"
    ],
-   "voce": "Sabato e domenica, dalle {10|dieci} alle {16|quattro}, a Porta San Sebastiano: il Museo delle Mura. Dentro ci sono i quadri di Marina Baciocchi, ancora per pochi giorni.",
-   "ancora": "il Museo",
-   "luogo_detto": "a Porta",
+   "voce": "Sabato, alle {10|dieci}, passeggiata tra le vecchie fabbriche: Testaccio e Ostiense, dal Mattatoio al Ponte della Scienza. Murales, e poesie di Pasolini. Il ritrovo arriva via mail, quindi si prenota.",
+   "ancora": "passeggiata tra",
+   "luogo_detto": "Testaccio e",
    "intermezzo": "quanto-costa",
-   "risposta": "Niente. È gratis.",
-   "prezzo": "Gratis",
-   "_fonte": "https://www.museodellemuraroma.it/mostra-evento/correnti-sotterranee",
-   "_controllo": "28/12: orari, ultimo ingresso e ingresso gratuito dal sito del museo",
+   "risposta": "{19|Diciannove} euro, più {5|cinque} di tessera. Sotto i {18|diciotto} anni, gratis.",
+   "prezzo": "19 € più 5 € di tessera associativa, gratis sotto i 18 anni; si prenota su ottavocolle.com almeno 48 ore prima, si parte con almeno 15 iscritti",
+   "foto": "dipinto-qui-marconi-ponte-dell-industria.jpg",
+   "foto_x": 0.5,
+   "foto_y": 0.5,
+   "_fonte": "https://www.ottavocolle.com/appuntamenti/passeggiata-al-tramonto-sullarcheologia-industriale-tra-testaccio-e-ostiense/",
+   "_controllo": "2/1: data, ora, durata, percorso, prezzo e condizioni dalla pagina dell'associazione («Data: 23 Gennaio 2027, Orario: 10:00, 2 ore, 3 km, 19€ + 5€ tessera, gratis per under 18»). Si parte dal Macro all'ex Mattatoio, il punto esatto arriva via mail; con meno di 15 iscritti non si fa: ricontrollare per prima",
    "_nota": ""
+  },
+  {
+   "tipo": "cibo",
+   "quando": "DOM 24 GEN",
+   "quando_didascalia": "domenica 24 gennaio, dalle 9 alle 14 (e sabato 23, dalle 9 alle 18)",
+   "ore": "9 – 14",
+   "titolo": "IL MERCATO DEI CONTADINI",
+   "titolo_didascalia": "IL FARMER'S MARKET DELLA GARBATELLA, il mercato dei contadini",
+   "luogo": "via Passino",
+   "indirizzo": "via Francesco Passino 22",
+   "frase": "anche sabato, dalle 9 alle 18",
+   "bollo": [
+    "OGNI",
+    "WEEKEND"
+   ],
+   "voce": "Domenica, dalle {9|nove} alle {14|due}, in via Passino: il mercato dei contadini. Quaranta banchi: frutta, pane, formaggi, miele. C'è pure sabato, fino alle {18|sei}. Quindi, niente scuse.",
+   "ancora": "il mercato",
+   "luogo_detto": "via Passino",
+   "prima": "e-domenica",
+   "prezzo": "Tutti i sabati e tutte le domeniche. Domenica 24 è domenica ecologica: nella Fascia Verde auto ferme dalle 7:30 alle 12:30 e dalle 16:30 alle 20:30",
+   "_fonte": "https://mercaticontadini.regione.lazio.it/farmers-market-di-roma-capitale-garbatella/",
+   "_controllo": "2/1: giorni, orari («sabato 09:00-18:00, domenica 09:00-14:00»), 40 postazioni e prodotti dalla Regione Lazio e da romalike.it (giugno 2026: stessi orari); il civico 22 da Dissapore, che nel 2019 dava 8.30-18 e 8.30-14.30",
+   "_nota": "",
+   "_altra_fonte": "https://romalike.it/2026/mercati-contadini-farmers-market-roma/"
   },
   {
    "tipo": "teatro",
@@ -39,21 +68,13 @@
    "luogo": "Teatro India",
    "indirizzo": "lungotevere Vittorio Gassman 1",
    "frase": "un Pinocchio di marmo, dai 7 anni",
-   "bollo": [
-    "10 €",
-    "BAMBINI",
-    "7 €"
-   ],
-   "voce": "Sabato e domenica, alle {17|cinque}, al Teatro India: Marmocchio. È un Pinocchio, però di marmo: più duro, e molto più cattivo. Dai sette anni.",
-   "ancora": "Marmocchio",
-   "luogo_detto": "al Teatro",
-   "prima": "e-coi-bambini",
+   "voce": "",
    "prezzo": "Intero 10 €, bambini 7 €, dai 7 anni",
    "_fonte": "https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/marmocchio/",
    "_controllo": "28/12: giorni, ora e prezzi dal sito del Teatro di Roma. 31/12: è uno spettacolo, quindi «teatro» e non «bambini»: così varieta.py vede che la scheda è da variare",
-   "_nota": ""
+   "_nota": "",
+   "solo_didascalia": true
   }
  ],
- "fonti": "Museo delle Mura, teatrodiroma.net, Turismo Roma",
- "pronta": "2026-12-28 07:01"
+ "fonti": "Ottavo Colle, Regione Lazio (mercati contadini), teatrodiroma.net"
 }

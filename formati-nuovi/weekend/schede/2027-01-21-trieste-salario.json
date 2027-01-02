@@ -8,6 +8,29 @@
  "date": "23 e 24 gennaio",
  "eventi": [
   {
+   "tipo": "mercatino",
+   "quando": "SAB 23 + DOM 24 GEN",
+   "quando_didascalia": "sabato 23 e domenica 24, dalle 9 alle 19",
+   "ore": "9 – 19",
+   "titolo": "IL MERCATINO DI COPPEDÈ",
+   "titolo_didascalia": "IL MERCATINO CORTE COPPEDÈ",
+   "luogo": "Corte Coppedè",
+   "indirizzo": "via Tagliamento 6",
+   "frase": "artigiani e antiquari, ogni weekend",
+   "bollo": [
+    "OGNI",
+    "WEEKEND"
+   ],
+   "voce": "Sabato e domenica, dalle {9|nove} alle {19|sette}, in via Tagliamento: il mercatino di Coppedè. Piccolo antiquariato, vintage, gioielli fatti a mano. I palazzi intorno, invece, si guardano e basta.",
+   "ancora": "il mercatino",
+   "luogo_detto": "via Tagliamento",
+   "prezzo": "Ogni sabato e domenica, tranne luglio e agosto. Domenica 24 è domenica ecologica: nella Fascia Verde auto ferme dalle 7:30 alle 12:30 e dalle 16:30 alle 20:30",
+   "_fonte": "https://www.cosedicasa.com/mercatini/roma-quartiere-parioli",
+   "_controllo": "2/1: «ogni sabato e domenica», «dalle ore 9 alle 19» da Cose di Casa, che nell'elenco di gennaio 2027 segna anche il 23 e il 24; stessi giorni e orari su Vintagery («data confermata»); indirizzo e merce da Turismo Roma",
+   "_nota": "",
+   "_altra_fonte": "https://vintagery.it/mercatini/citta/roma"
+  },
+  {
    "tipo": "mostra",
    "quando": "SAB 23 + DOM 24 GEN",
    "quando_didascalia": "visite guidate sabato 23 alle 10, 15, 16 e 17, domenica 24 alle 10, 11, 12, 14 e 17",
@@ -22,7 +45,7 @@
     "RAGAZZI",
     "6 €"
    ],
-   "voce": "Sabato e domenica, a Villa Torlonia, si scende nel bunker: visite guidate sotto il Casino Nobile. La prima è alle {10|dieci}, l'ultima alle {17|cinque}.",
+   "voce": "A Villa Torlonia si scende nel bunker, sabato e domenica: visite guidate sotto il Casino Nobile. La prima è alle {10|dieci}, l'ultima alle {17|cinque}.",
    "ancora": "si scende",
    "luogo_detto": "a Villa",
    "intermezzo": "quanto-costa",
@@ -33,7 +56,8 @@
    "foto_y": 0.55,
    "_fonte": "https://www.museivillatorlonia.it/mostra-evento/visite-singoli-gennaio-2027-al-bunker-e-ai-rifugi-antiaerei",
    "_controllo": "28/12: orari e prezzi dal sito dei Musei di Villa Torlonia e da Turismo Roma",
-   "_nota": ""
+   "_nota": "",
+   "prima": "e-coi-bambini"
   },
   {
    "tipo": "teatro",
@@ -44,16 +68,13 @@
    "luogo": "Teatro Parioli",
    "indirizzo": "via Giosuè Borsi 20",
    "frase": "sabato alle 19, domenica alle 17",
-   "voce": "Al Teatro Parioli: Teresa la notte, con Lucia Mascino. Una vita normale, un incontro, e il lato oscuro di internet. Sabato alle {19|sette}, domenica alle {17|cinque}.",
-   "ancora": "Teresa",
-   "luogo_detto": "Al Teatro",
-   "prima": "e-la-sera",
+   "voce": "",
    "prezzo": "Biglietti su vivaticket.com",
    "_fonte": "https://www.turismoroma.it/it/eventi/lucia-mascino-teresa-la-notte",
    "_controllo": "28/12: giorni e orari da Turismo Roma; il prezzo non è verificato e non si dice",
-   "_nota": ""
+   "_nota": "",
+   "solo_didascalia": true
   }
  ],
- "fonti": "Musei di Villa Torlonia, Turismo Roma",
- "pronta": "2026-12-28 07:01"
+ "fonti": "Cose di Casa, Vintagery, Musei di Villa Torlonia, Turismo Roma"
 }
