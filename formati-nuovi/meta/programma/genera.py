@@ -1,10 +1,14 @@
-"""genera.py <file con il risultato di Outstand list_posts> [giorni=10] : scrive programma.json per la pagina «Cosa esce nei prossimi 7 giorni».
+"""genera.py <uno o piu' file con il risultato di Outstand list_posts> [giorni=10] : scrive programma.json per la pagina «Cosa esce nei prossimi 7 giorni».
 Quartieri: uscite.json e programmazioni.json del ramo `uscite` (clone in /home/claude/uscite o variabile USCITE). Altre pagine: Outstand.
 Una frase per post sta in frasi.json (chiave: id del reel, oppure «o:<id del post di Outstand>»). Se ne manca una, il programma la elenca e si ferma: aggiungerla e rilanciare."""
 import json,os,sys,re,datetime as D
 from zoneinfo import ZoneInfo
 Q=os.path.dirname(os.path.abspath(__file__)); U=os.environ.get("USCITE","/home/claude/uscite"); Z=ZoneInfo("Europe/Rome")
-t=open(sys.argv[1],encoding="utf8").read(); O=json.loads(t[t.index("{"):])["posts"]; N=int(sys.argv[2]) if len(sys.argv)>2 else 10
+O=[]; N=10
+for a in sys.argv[1:]:
+    if a.isdigit(): N=int(a); continue
+    t=open(a,encoding="utf8").read(); O+=json.loads(t[t.index("{"):])["posts"]
+assert O,"serve almeno un file di Outstand: senza, le altre pagine sembrerebbero vuote"
 ora=D.datetime.now(Z); A=ora.date().isoformat(); B=(ora.date()+D.timedelta(days=N-1)).isoformat()
 P=json.load(open(Q+"/pagine.json",encoding="utf8")); F=json.load(open(Q+"/frasi.json",encoding="utf8")); M={}; R=[]
 def frase(k,testo):
