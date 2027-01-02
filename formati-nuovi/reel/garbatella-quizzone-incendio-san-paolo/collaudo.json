@@ -1,0 +1,40 @@
+{
+ "nome": "sanpaolo",
+ "rubrica": "il-quizzone",
+ "durata": 67.6,
+ "quando": "2027-01-02T01:07",
+ "movimento": 4.22,
+ "cambi": 19,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.8,
+ "picco": -1.4,
+ "inizio_movimento": 4.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.38,
+ "prima_frase": "La basilica di San Paolo brucia, e al Papa non lo dice nessuno!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 130,
+ "pausa_media_s": 0.86,
+ "segui": [
+  26.9,
+  0.4
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  26.4,
+  0.39
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "la basilica in fiamme si muove dal primo fotogramma e il Papa che dorme fa capire la stranezza anche senza audio; il pubblico che esulta mentre brucia e' quello del motore, un po' fuori tono"
+}
