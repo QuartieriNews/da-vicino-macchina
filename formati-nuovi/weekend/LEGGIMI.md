@@ -10,6 +10,8 @@ Tutti i passi stanno in `tools/kit_scheda.py` (dal lab, `cd /home/claude/lab`):
 4. `kit_scheda.py pronta <scheda>`: la manda su `main`, pronta per la voce. **La voce la registra il laboratorio.**
 5. Quando la voce c'è: `kit_scheda.py video <scheda>` (voci, montaggio, foglio, render, controllo di qualità).
    - Se `video` scrive solo «volume -15,…, deve essere -14,5» (31/12, Prati: il render esce 0,7 dB più basso del mix, non sempre), il video va bene: si alza l'audio di `out/<nome>-grezzo.mp4` della differenza (`ffmpeg -c:v copy -af volume=0.7dB`), poi `tools/finisci.sh <nome> <secondo copertina>`. Non serve un altro render.
+   - Se `video` scrive «cambi di scena 25%» (2/1, Garbatella): le voci degli eventi sono troppo lunghe. Meglio restare sulle 24-28 parole per evento, con il reel sotto i 46 secondi. Se la voce è già registrata non se ne paga un'altra: si toglie una frase dalla scheda, poi `python3 tools/togli.py <voce> "<la frase, parola per parola>"`, `fai.py testo`, `align.py`, `cut.py <voce> 1.0 0.28`, `verifica_voce.py`, `kit_scheda.py carica <voce>` e di nuovo `video`.
+   - Con due giorni e un orario lungo («8:30 – 13:30») si scrive `SAB 23 + DOM 24` senza GEN: se no le due etichette si toccano.
 6. `python3 fai.py didascalia <scheda> > didascalia.txt`, poi `tools/consegna.py <nome> <quartiere> <id> didascalia.txt nuovo-boh attesa`. **Se il reel non è come la prova, `consegna.py` lo rifiuta** e dice perché.
 
 

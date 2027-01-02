@@ -16,24 +16,25 @@
    "titolo_didascalia": "PASSEGGIATA SULL'ARCHEOLOGIA INDUSTRIALE TRA TESTACCIO E OSTIENSE, con Ottavo Colle",
    "luogo": "Testaccio e Ostiense",
    "indirizzo": "il ritrovo arriva via mail",
-   "frase": "tre chilometri, due ore a piedi",
+   "frase": "murales e poesie di Pasolini, 3 km",
    "bollo": [
     "19 €",
     "UNDER 18",
     "GRATIS"
    ],
-   "voce": "Sabato, alle {10|dieci}, passeggiata tra le vecchie fabbriche: Testaccio e Ostiense, dal Mattatoio al Ponte della Scienza. Murales, e poesie di Pasolini. Il ritrovo arriva via mail, quindi si prenota.",
+   "voce": "Sabato, alle {10|dieci}, passeggiata tra le vecchie fabbriche: Testaccio e Ostiense, dal Mattatoio al Ponte della Scienza. Il ritrovo arriva via mail, quindi si prenota.",
    "ancora": "passeggiata tra",
    "luogo_detto": "Testaccio e",
    "intermezzo": "quanto-costa",
-   "risposta": "{19|Diciannove} euro, più {5|cinque} di tessera. Sotto i {18|diciotto} anni, gratis.",
+   "risposta": "{19|Diciannove} euro, più {5|cinque} di tessera.",
    "prezzo": "19 € più 5 € di tessera associativa, gratis sotto i 18 anni; si prenota su ottavocolle.com almeno 48 ore prima, si parte con almeno 15 iscritti",
-   "foto": "dipinto-qui-marconi-ponte-dell-industria.jpg",
-   "foto_x": 0.5,
-   "foto_y": 0.5,
+   "foto": "scritto-qui-marconi-lungotevere-gassman-ponte-della-scienza.jpg",
+   "foto_x": 0.72,
+   "foto_y": 0.25,
    "_fonte": "https://www.ottavocolle.com/appuntamenti/passeggiata-al-tramonto-sullarcheologia-industriale-tra-testaccio-e-ostiense/",
    "_controllo": "2/1: data, ora, durata, percorso, prezzo e condizioni dalla pagina dell'associazione («Data: 23 Gennaio 2027, Orario: 10:00, 2 ore, 3 km, 19€ + 5€ tessera, gratis per under 18»). Si parte dal Macro all'ex Mattatoio, il punto esatto arriva via mail; con meno di 15 iscritti non si fa: ricontrollare per prima",
-   "_nota": ""
+   "_nota": "",
+   "foto_z": 1.25
   },
   {
    "tipo": "cibo",
