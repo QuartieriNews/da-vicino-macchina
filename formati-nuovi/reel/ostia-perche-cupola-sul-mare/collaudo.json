@@ -1,0 +1,40 @@
+{
+ "nome": "perche-ostia-cupola",
+ "rubrica": "perche",
+ "durata": 64.9,
+ "quando": "2027-01-02T04:31",
+ "movimento": 9.52,
+ "cambi": 57,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 8.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.3,
+ "prima_frase": "A Ostia c'era una cupola in mezzo al mare!",
+ "ultima_frase": "E tu, li hai mai visti?",
+ "parole_al_minuto": 132,
+ "pausa_media_s": 0.65,
+ "segui": [
+  28.3,
+  0.44
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  28.0,
+  0.43
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Il palazzo sul mare esplode entro il sesto secondo e si ricompone; il panettone fa sorridere; la rivelazione e' che i pali si vedono ancora oggi dall'alto; la domanda finale chiede un ricordo vero"
+}
