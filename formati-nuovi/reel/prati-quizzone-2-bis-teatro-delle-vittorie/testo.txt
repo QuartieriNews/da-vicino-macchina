@@ -1,0 +1,39 @@
+I pacchi di Affari tuoi li aprivano in via Col di Lana!
+È il Teatro delle Vittorie: quartiere Della Vittoria, vicino al rione Prati.
+E sta dentro un condominio!
+Su quel palco Mina e la Carrà hanno cantato insieme.
+Ma la storia comincia in tempo di guerra, con il varietà.
+Un attore famosissimo dirà: «Questo teatro fu inaugurato da me!»
+E chi era?
+Aldo Fabrizi, Totò o Alberto Sordi?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+Totò!
+Lo racconta in TV, nel 1965. Proprio su quel palco!
+E con lui, diceva, c'era Anna Magnani.
+Poi arriva la Rai, e il sabato sera degli italiani esce da qui.
+E i pacchi? L'ultima puntata da lì è del luglio 2026.
+Raddoppi?
+Nel 1961 la Rai porta lì il primo grande show. Quale?
+Scrivilo nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 4 secondi: «I pacchi di Affari tuoi li aprivano in via Col di Lana!» (un pacco gigante trema, si apre, e dentro c'è la targa della via)
+
+RIFACIMENTO voluto da Riccardo (2/1/2027) di quiz-quizzone-prati-2, uscito il 12/12. Domanda girata: prima chiedeva con quale programma debutta in TV (adesso è il raddoppio), adesso chi diceva di averlo inaugurato (prima era il raddoppio). Fatti nuovi: i pacchi fino a luglio 2026, il condominio, Mina e la Carrà insieme, la frase di Totò in TV nel 1965.
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027)
+- Wikipedia, Teatro delle Vittorie https://it.wikipedia.org/wiki/Teatro_delle_Vittorie : via Col di Lana 20, quartiere Della Vittoria; Totò a Studio Uno il 27/2/1965 «Questo teatro fu inaugurato da me, durante la guerra, con la Compagnia Totò-Anna Magnani»; 5/1/1944 data incerta; prima trasmissione Canzonissima, 10/10/1961; Milleluci 1974; Fantastico 1984-1992 e 1997-98
+- 9Colonne, 28/4/2026 https://www.9colonne.it/607749/historic-teatro-delle-vittorie-up-for-sale-as-rai-plans-digital-transformation : stessa frase di Totò; 5/1/1944 «some sources»; Affari tuoi dal 2012; in un palazzo di abitazioni
+- Il Post, 30/4/2026 https://www.ilpost.it/2026/04/30/teatro-vittorie-roma-rai-vendita/ : Affari tuoi ultimo programma, poi a Milano; vincoli del condominio
+- TV Sorrisi e Canzoni, 28/7/2026 https://www.sorrisi.com/tv/news-e-anticipazioni/stefano-de-martino-saluta-il-teatro-delle-vittorie-e-va-a-milano/ : ultima puntata dal Delle Vittorie il 18/7/2026; lì dal 2012, tranne una parentesi a Milano nel 2023
+- Sky TG24, 17/8/2025 https://tg24.sky.it/spettacolo/2025/08/17/pippo-baudo-orari-camera-ardente-roma : «Canzonissima fu il primo grande show» del teatro, 1961
+- greenMe, 27/4/2026 https://www.greenme.it/lifestyle/arte-e-cultura/teatro-delle-vittorie-in-vendita-fiorello/ : Milleluci con Mina e la Carrà, Fantastico; «posizione in un condominio»
+- attualita.it, 28/4/2026 https://www.attualita.it/notizie/rai-in-vendita-il-teatro-delle-vittorie-i-motivi-e-le-reazioni-81634/ : inaugurato nel 1944 con il varietà e la compagnia di Totò e Anna Magnani
+LE FONTI NON SONO D'ACCORDO sull'inizio (1944, oppure cinema già nel 1940, oppure 1950): a voce lo dice Totò, non noi
+NON DETTO: la vendita decisa dalla Rai nel 2026 (tema conteso, non si sa come è finita)
+ZONA: Della Vittoria, Prati (NOMI-E-ZONE.md)
+VOCE: Vindemiatrix (Gemini), una lettura, 1952 token
+NEL DISEGNO niente marchi, sigle o scenografie vere: pacchi, palco e insegna inventati; i personaggi sono burattini
+SUONI (magazzino): applausi-01 = effetti/chi-era-applausi-all-opera-01 (2,6 s), accensione-01 = quiz-tv-accensione-01 (1 s), spegnimento-01 = calcio-tv-spegnimento-01 (1,2 s), rullo-01 = chi-era-rullo-di-tamburo-01 (1,3 s), proiettore-01 = perche-proiettore (3 s)
+MONTAGGIO: cut.py calma ; PAUSE="9:3.7" CODA=1.3 ; musica vip-funk-retro-01 ; crea_quizzone ; effetti_quiz_auto.py con effetti.fx
+RIUSO: «pacco» che si apre con la luce, «targa» della via, «palazzo» con il teatro al piano terra e le finestre che si accendono, «palco» con il sipario che si apre (ap), «tele» degli anni Sessanta con immagini in bianco e nero, «insegna» con le lampadine, ballerine con le piume

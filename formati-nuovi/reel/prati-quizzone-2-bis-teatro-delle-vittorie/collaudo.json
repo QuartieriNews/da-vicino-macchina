@@ -1,0 +1,40 @@
+{
+ "nome": "prati-vittorie",
+ "rubrica": "il-quizzone",
+ "durata": 64.0,
+ "quando": "2027-01-02T16:54",
+ "movimento": 4.55,
+ "cambi": 23,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 5.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.68,
+ "prima_frase": "I pacchi di Affari tuoi li aprivano in via Col di Lana!",
+ "ultima_frase": "Scrivilo nei commenti!",
+ "parole_al_minuto": 128,
+ "pausa_media_s": 0.77,
+ "segui": [
+  33.3,
+  0.52
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  32.9,
+  0.51
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "il pacco gigante che si apre sulla targa della via; il condominio che balla sopra il teatro; domanda girata rispetto al quiz di dicembre"
+}
