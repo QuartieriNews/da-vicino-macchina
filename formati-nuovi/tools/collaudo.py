@@ -40,7 +40,8 @@ def misura(n,rub,pronta=False):
         if ok: c0.append(cv2.GaussianBlur(cv2.cvtColor(cv2.resize(q,(135,240)),cv2.COLOR_BGR2GRAY),(5,5),0))
     a=[float(np.mean(cv2.absdiff(x,y))) for x,y in zip(c0,c0[1:])]; r["inizio_movimento"]=round(float(np.mean(a[:15])),1)
     if r["inizio_movimento"]<(1.5 if S["mov"]<3 else 3.5): E.append(f"i primi 3 secondi si muovono poco ({r['inizio_movimento']}): serve un colpo d'occhio subito")
-    m=json.load(open(f"{L}/{n}/mix.json")); R=json.load(open(f"{L}/voci/{m['voce'][0]['n']}/righe.json")); v=m["voce"][0]; w=R[v["r"]]["parole"]; r["voce_da"]=round(w[0][1]+v["t"],2); r["prima_frase_fino_a"]=round(w[-1][2]+v["t"],2); r["prima_frase"]=R[v["r"]]["testo"]; r["ultima_frase"]=R[m["voce"][-1]["r"]]["testo"]
+    # 2/1/2027: il fatto d'apertura finisce ai due punti, se prima ci sono almeno 9 parole (Di Veroli: «…danza classica: è cresciuto…»)
+    m=json.load(open(f"{L}/{n}/mix.json")); R=json.load(open(f"{L}/voci/{m['voce'][0]['n']}/righe.json")); v=m["voce"][0]; w=R[v["r"]]["parole"]; r["voce_da"]=round(w[0][1]+v["t"],2); _k=next((k for k,x in enumerate(w) if k>=8 and x[0][-1:] in ":;"),len(w)-1); r["prima_frase_fino_a"]=round(w[_k][2]+v["t"],2); r["prima_frase"]=R[v["r"]]["testo"]; r["ultima_frase"]=R[m["voce"][-1]["r"]]["testo"]
     if r["voce_da"]>.6: E.append("la voce parte tardi: entro mezzo secondo")
     if r["prima_frase_fino_a"]>(6.8 if pronta else 6.2): E.append(f"la prima frase finisce a {r['prima_frase_fino_a']} s: il fatto che ferma chi scorre va detto entro 5")
     if "?" not in r["ultima_frase"]+R[m["voce"][-2]["r"]]["testo"]: E.append("manca la domanda finale")
