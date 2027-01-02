@@ -1,28 +1,29 @@
 {
- "nome": "et-diveroli",
+ "nome": "rc-diveroli",
  "rubrica": "vip-del-quartiere",
- "durata": 51.7,
- "quando": "2026-12-28T16:00",
- "movimento": 10.33,
- "cambi": 66,
+ "durata": 59.0,
+ "quando": "2027-01-02T17:16",
+ "movimento": 9.27,
+ "cambi": 61,
  "fermo": 0,
  "fermo_piu_lungo_s": 0.0,
  "lufs": -14.6,
- "picco": -2.4,
- "inizio_movimento": 10.3,
+ "picco": -2.7,
+ "inizio_movimento": 7.3,
  "voce_da": 0.12,
- "prima_frase_fino_a": 6.41,
+ "prima_frase_fino_a": 4.59,
  "prima_frase": "Un campione di spada che per anni ha studiato danza classica: è cresciuto nei quartieri Eur e Torrino.",
  "ultima_frase": "E tu, che sport facevi da bambino?",
+ "parole_al_minuto": 136,
+ "pausa_media_s": 0.62,
  "segui": [
-  26.7,
-  0.52
+  8.0,
+  0.14
  ],
- "parole_capite": 0.9,
- "difetti": [
-  "la prima frase finisce a 6.41 s: il fatto che ferma chi scorre va detto entro 5"
- ],
- "passa": false,
+ "segui_a_voce": null,
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
  "voti": {
   "gancio": 5,
   "chiarezza": 4,
@@ -31,5 +32,5 @@
   "fatti": 4,
   "finale": 4
  },
- "nota": "Il difetto segnato e' solo formale: la prima frase finisce a 6,4 s perche' il luogo e' in coda, ma il fatto che ferma (campione di spada che ha studiato danza classica) e' detto entro 4,1 s. Voce gia' registrata, non rifatta. Riletti il 28/12: CONI, Italpress, Zeta Luiss."
+ "nota": "2/1/2027: ritmo calmo (136 parole al minuto, prima 155), pillola col nome della pagina; il fatto d'apertura e' detto entro 4,6 s"
 }
