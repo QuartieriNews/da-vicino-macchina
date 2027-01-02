@@ -1,0 +1,38 @@
+A Monteverde le Olimpiadi hanno tagliato in due un parco!
+È Villa Pamphilj. Nel 1960, in mezzo al verde, passa una strada nuova: la via Olimpica.
+Di qua restano le fontane e i giardini, di là la parte più selvaggia.
+E in mezzo, le macchine.
+Ma quanti anni passano, prima che un ponte riunisca le due metà?
+4 anni, 14 anni o 40 anni?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+40 anni!
+Il ponte per i pedoni arriva nel 2000, l'anno del Giubileo.
+E il primo disegno era per un altro posto: piazza San Giovanni!
+Anche la Fontana della Lumaca nasce per un'altra piazza.
+Bernini la pensa per piazza Navona. Ma non piace, e finisce qui.
+Raddoppi?
+Quanti campi da calcio entrano, dentro Villa Pamphilj?
+Rispondi nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Monteverde le Olimpiadi hanno tagliato in due un parco!» (il corridore con la fiaccola attraversa il parco visto dall'alto e dietro di lui la carta si strappa: sotto c'è la strada)
+
+RIFACIMENTO voluto da Riccardo (2/1/2027) di quiz-quizzone-monteverde-1, uscito il 7/12. Domanda girata: prima chiedeva che cosa taglia in due la villa, adesso quanti anni passano prima del ponte. Raddoppio nuovo (prima: gli ettari).
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027)
+- APGI, scheda Villa Doria Pamphilj https://www.apgi.it/giardino/villa-doria-pamphilj-2/ e il suo PDF https://apgi.it/wp-content/plugins/custom_garden/ajax/get_pdf_client.php?id=1474 : via Leone XIII, la «Via Olimpica», per le Olimpiadi del 1960, divide la villa; a est più monumenti, a ovest più «selvaggio»; il ponte pedonale ha collegato le due aree «soltanto recentemente»; 184 ettari
+- Ministero della Cultura, Censimento delle architetture italiane dal 1945, Ponte pedonale di Villa Pamphili http://censimentoarchitetturecontemporanee.cultura.gov.it/scheda-opera?id=3587 : progetto 1999, esecuzione 2000, 45 m, larghezza da 3 a 4,5 m, acciaio, parapetto di vetro alto 1,3 m, strallato
+- MdAA Architetti https://www.mdaa.it/en/ponte-doria-pamphilj/ : concorso «I ponti del Giubileo» 1999, fine lavori 2000; «The original project was set in the historical Piazza San Giovanni in Laterano square»; poi il Comune chiede di adattarlo alla villa. Lo stesso testo su Divisare https://divisare.com/projects/63283-mdaa-architetti-associati-doria-pamphilj-bridge
+- Artribune, 6/2020 https://www.artribune.com/arti-visive/arte-moderna/2020/06/stati-generali-villa-doria-pamphilj-storia/ : 1960, villa «tagliata in due da una autentica autostrada urbana»; 184 ettari
+- Vedi Roma in bici, 19/6/2016 https://www.vediromainbici.it/component/content/article?id=86%3A2016-06-19-villa-pamphili : ponte «intorno al 2000», 184 ettari e nove chilometri di perimetro
+- Turismo Roma, Fontana del Moro https://www.turismoroma.it/it/luoghi/fontana-del-moro : il Moro preferito al gruppo «della lumaca», che «non incontrò il favore di Olimpia Maidalchini, cognata di Innocenzo X» e «venne collocato a Villa Pamphilj, dove tuttora si trova»
+- Roma Segreta https://www.romasegreta.it/rubriche/villa-pamphilj.html : la Lumaca di Bernini per piazza Navona, per il papa «troppo modesta per quel luogo», regalata a Olimpia Maidalchini; l'originale sostituito da una copia nell'Ottocento
+RADDOPPIO: 184 ettari diviso 7.140 metri quadrati (campo di 105 x 68 metri) = 257, cioè circa 250
+UNA FONTE SOLA (ma diretta): che il primo disegno del ponte fosse per piazza San Giovanni lo raccontano gli architetti che l'hanno fatto
+LE FONTI NON SONO D'ACCORDO su: a chi non piacque la Lumaca (al papa per Roma Segreta, a donna Olimpia per Turismo Roma): a voce solo «non piace»; l'apertura al pubblico della villa (1971 o 1972): non detta; secondo premio o vittoria al concorso dei ponti: non detto
+NON DETTO: che prima del 2000 non ci fosse nessun altro passaggio tra le due metà (nessuna fonte lo spiega): si dice solo «prima che un ponte riunisca le due metà»
+ZONA: Villa Pamphilj, Monteverde (ricerca.py dove)
+VOCE: Umbriel (Gemini), una lettura, 1541 token; per la registrazione scritto «Panfìli»
+SUONI (magazzino): timbro-01 = effetti/quiz-timbro-01, forbici-01 = formati-nuovi-forbici-carta-01, matita-01 = esperimento-penna-carta-01, acqua-01 = formati-nuovi-spruzzo-piccolo-01, cortile-01 = chi-era-ragazzi-in-cortile-01 (2,6 s), pallonata-01 = esperimento-pallonata-01 (0,6 s)
+MONTAGGIO: cut.py calma ; PAUSE="7:3.7" CODA=1.3 ; musica vip-funk-scherzoso-01 ; crea_quizzone ; effetti_quiz_auto.py con effetti.fx
+RIUSO: parco visto dall'alto che si strappa («dallAlto», «bordoTaglio»), strada in prospettiva («valle», «auto», «macchina»: l'Olimpica vista da chi guida), ponte strallato e la sua versione a matita, «rullo» compressore, «villa» (disegno libero), fontane e statue, «lumaca» con i delfini, «basilica» a linee bianche, «chiesa» barocca, torte con le candeline, campi da calcio
