@@ -1,0 +1,30 @@
+Nel rione Borgo, vicino a Prati, c'è una strada che ti inganna!
+È via della Conciliazione. Sembra dritta dritta… e invece no!
+Una volta, qui, c'erano due stradine strette, con le case in mezzo.
+Camminavi nei vicoli, e all'improvviso… piazza San Pietro!
+Poi, nel 1936, arrivano i picconi. Quasi 5.000 persone devono lasciare la loro casa.
+Si apre una strada enorme. Ma i palazzi rimasti non sono in fila!
+E come si raddrizza una strada, senza toccare i palazzi?
+Ma prima di scoprirlo, segui la nostra pagina!
+Con un trucco: 28 obelischi! Due file dritte, e l'occhio ci casca.
+Sono copie di quello di piazza San Pietro. Ma in cima hanno la luce!
+Arrivano per il Giubileo del 1950. E i romani come li chiamano? Le supposte!
+E tu, del trucco, te n'eri mai accorto?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Nel rione Borgo, vicino a Prati, c'è una strada che ti inganna!» (la telecamera corre tra gli obelischi e a 3,4 secondi la strada si piega come un serpente)
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027; scheda della ricerca prati--perche--perche-in-via-della-conciliazione-ci-sono-due-file-di-obelis)
+- Selva Journal, «The Via della Conciliazione» https://selvajournal.org/article/via-della-conciliazione/ : 28 lampioni-obelisco, copie di quello vaticano, messi perche' la larghezza cambia e per far sembrare paralleli i due lati; lavori dal 29/10/1936, demolizione finita l'8/10/1937; 4.992 persone; Borgo Nuovo e Borgo Vecchio; inaugurazione 1950
+- Wikipedia (inglese), «Via della Conciliazione» https://en.wikipedia.org/wiki/Via_della_Conciliazione : facciate non allineate, le file di obelischi danno l'illusione di una strada perfettamente dritta; messe in tempo per il Giubileo del 1950; l'effetto della piazza che si apriva all'improvviso
+- Passaggi Lenti https://www.passaggilenti.com/obelischi-moderni-di-roma/ : 14 per lato, nascondono l'irregolarita' dovuta ai palazzi che non si potevano abbattere; 1950; copie di quello vaticano
+- Il Messaggero, «Quella via che porta al Papa» https://www.ilmessaggero.it/roma/roma_segreta/quella_via_che_porta_al_papa-2038964.html : 28 obelischi-lampioni, 4.992 persone, il colpo di teatro del colonnato dopo le viuzze, «le supposte»
+- Roma Ieri Oggi https://romaierioggi.it/larte-di-arrangiarsi/ : i romani «li chiamarono subito le supposte» ; L'Asino d'Oro https://lasinodoro.it/via-della-conciliazione-dalla-spina-di-borgo-ad-oggi/ e Roma Sparita: lo stesso soprannome
+- Roma Segreta https://www.romasegreta.it/borgo/via-della-conciliazione.html : 28 in tutto, 1950 ; Coolture https://associazionecoolture.wordpress.com/2018/02/22/obelischi-di-via-della-conciliazione/ : lati non regolari, illusione ottica (ma ne conta 12 per lato)
+LE FONTI NON SONO D'ACCORDO su: il numero (28 per cinque fonti, 24 per Coolture), il giorno d'inizio (28 o 29 ottobre 1936: si dice solo l'anno), dove furono mandate le famiglie (non detto), la lunghezza della via (non detta)
+NON DETTO: Mussolini e il primo colpo di piccone, le borgate, i palazzi smontati e ricostruiti altrove (buona seconda puntata: palazzo dei Convertendi)
+TONO: la riga sulle 5.000 persone e' sobria, luce grigia, nessun effetto comico
+DISEGNO: la via e' schematica, i palazzi sono di fantasia e fuori fila piu' del vero, per far capire il trucco; «28 pezzi» sulla scatola e' una battuta
+ZONA: via della Conciliazione e' nel rione Borgo, che fa parte della pagina Prati
+VOCE: Vindemiatrix (Gemini), una lettura, 1657 token; cut.py calma
+MONTAGGIO: CODA=1.5 ; musica vip-pianoforte-giocoso-01 ; crea_viaggio ; eventi.mjs con effetti.fx
+PEZZI RIUSABILI nella scena: motore di prospettiva (P3, q3, K3, W3: una strada vera in cui la telecamera cammina, sale e ondeggia), lato (palazzi con finestre e sporgenze), terra3, sanPietro, colonnato, fontana, guglia (obelisco vaticano o lampione), spina (case che spuntano e crollano in fila), panni stesi, luci che si accendono in fila, zig (linea rossa che segue i palazzi), rigaGigante, targa stradale, scatola con blister, carretto con materasso

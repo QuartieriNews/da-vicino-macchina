@@ -1,0 +1,40 @@
+{
+ "nome": "pr-obelischi",
+ "rubrica": "perche",
+ "durata": 63.3,
+ "quando": "2027-01-02T12:51",
+ "movimento": 5.67,
+ "cambi": 36,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.0,
+ "inizio_movimento": 5.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.61,
+ "prima_frase": "Nel rione Borgo, vicino a Prati, c'è una strada che ti inganna!",
+ "ultima_frase": "E tu, del trucco, te n'eri mai accorto?",
+ "parole_al_minuto": 131,
+ "pausa_media_s": 0.67,
+ "segui": [
+  36.5,
+  0.58
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  36.1,
+  0.57
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La strada e' in prospettiva vera: si piega a 3,4 secondi, gli obelischi volano via e si vedono i palazzi fuori fila; le case che crollano scoprono San Pietro; i 28 che cadono a coppie con il conto e le luci in fila si capiscono senza audio. Tra 2 e 3 secondi la corsa rallenta un po'"
+}
