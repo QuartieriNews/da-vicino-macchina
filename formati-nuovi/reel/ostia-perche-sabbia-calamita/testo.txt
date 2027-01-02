@@ -1,0 +1,29 @@
+A Ostia c'è sabbia che si attacca alla calamita!
+Provaci: la passi sulla spiaggia asciutta, e si copre di granelli neri.
+Sono loro che fanno scura la nostra sabbia.
+E se la guardi con una lente, è tutta colorata!
+Ci sono granelli verdi, granelli dorati, e pezzetti di conchiglia.
+Quelli neri sono magnetite, un minerale pieno di ferro.
+Ce n'è così tanta, che chi usa il metal detector diventa matto!
+Ma tutto quel ferro, da dove arriva?
+Ma prima di scoprirlo, segui la nostra pagina!
+Da un vulcano! Anzi, dagli antichi vulcani del Lazio, come i Colli Albani.
+Centinaia di migliaia di anni fa, eruttavano lava e cenere.
+Poi la pioggia, il vento e i torrenti hanno consumato la roccia.
+E granello dopo granello, l'hanno portata fino al mare.
+Insomma, a Ostia stendi l'asciugamano sopra un pezzo di vulcano.
+E tu, ti sei mai scottato i piedi, correndo verso il mare?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Ostia c'è sabbia che si attacca alla calamita!» (dal primo fotogramma una calamita gigante scende sulla spiaggia e i granelli neri ci saltano sopra)
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027; Wikipedia con l'API ufficiale e la firma del progetto; scheda della ricerca ostia--perche--perche-la-sabbia-di-ostia-e-scura)
+- LaMiaOstia, 16/11/2018, con il biologo marino Andrea Bonifazi https://www.lamiaostia.com/news/index.asp?TOPIC_ID=790 : spiagge «ricche di minerali ferrosi come la Magnetite»; «basta passare una calamita sulla sabbia asciutta»; magnetite nera, pirosseni verdi, biotite dorata, quarzo e feldspato giallastri, frammenti di conchiglie; Colli Albani, circa 600 mila anni fa, quasi 300 km cubi; rocce «erose da piogge, venti, corsi d'acqua, trasportando verso mare il sedimento vulcanico»
+- WDYCB, 22/11/2022 https://www.whendoyoucomeback.com/la-spiaggia-e-magnetica-lido-di-ostia-roma/ : spiaggia nera, ricca di ferro e magnetite dalle «eruzioni dei vulcani del centro Italia»; «bestia nera» di chi usa il metal detector; la sabbia «diventa rovente»
+- Focus, 15/8/2023, con Enzo Pranzini https://www.focus.it/ambiente/natura/spiagge-italia-che-cosa-si-nasconde-sotto-sabbia : dagli antichi vulcani del Lazio scendono i sedimenti scuri delle spiagge; «Basta una calamita per attrarre la magnetite dalla sabbia»
+- Wikipedia, Vulcano Laziale e Colli Albani: circa 297 km cubi di materiale, prima fase finita intorno a 360.000 anni fa; il vulcano e' «quiescente» (mai dire «spento»)
+LE FONTI NON SONO D'ACCORDO su: quali vulcani (Colli Albani per LaMiaOstia, centro Italia per WDYCB): a voce «gli antichi vulcani del Lazio, come i Colli Albani»; le ultime eruzioni (5.000 o 36.000 anni fa): non si dice
+DISEGNO: calamita gigante, vulcano sotto l'asciugamano, moneta e chiave sotto il metal detector sono messi in scena; nella lente anche il quarzo giallino
+ZONA: Ostia
+VOCE: Umbriel (Gemini), una lettura, 1795 token; cut.py calma; tolta con il taglio la riga «E d'estate, scotta!» per stare sotto i 68 secondi
+MONTAGGIO: musica vip-pop-giocoso-01; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx e, dal magazzino, mare e gabbiani, tuono, incendio, pioggia, gabbiano (in mix.json)
+PEZZI RIUSABILI nella scena: calamita con la mano e il pelo di granelli, granello nero/verde/dorato/conchiglia (granello), lente con i minerali (stanzaLente), castello di sabbia che cambia colore, ombrellone, pontile, metal detector con i bip, punto interrogativo fatto di granelli che esplode (domanda), vulcano in eruzione con lava, cenere e lapilli che poi si spegne, pioggia, vento, torrente con i massi che si consumano, mare in sezione (riva), asciugamano che si srotola

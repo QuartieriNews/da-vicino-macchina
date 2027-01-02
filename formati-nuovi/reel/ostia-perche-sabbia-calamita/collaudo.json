@@ -1,0 +1,40 @@
+{
+ "nome": "perche-ostia-sabbia",
+ "rubrica": "perche",
+ "durata": 66.7,
+ "quando": "2027-01-02T02:43",
+ "movimento": 8.14,
+ "cambi": 51,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -1.9,
+ "inizio_movimento": 3.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.09,
+ "prima_frase": "A Ostia c'è sabbia che si attacca alla calamita!",
+ "ultima_frase": "E tu, ti sei mai scottato i piedi, correndo verso il mare?",
+ "parole_al_minuto": 139,
+ "pausa_media_s": 0.65,
+ "segui": [
+  34.1,
+  0.51
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  33.8,
+  0.51
+ ],
+ "parole_capite": 0.98,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "La calamita gigante che si riempie di granelli neri ferma subito chi scorre; la domanda arriva a meta' con il punto interrogativo fatto di granelli, e la risposta e' un vulcano che esplode; finale facile, un ricordo che hanno tutti"
+}
