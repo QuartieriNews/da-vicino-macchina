@@ -1,0 +1,31 @@
+A Ostia i krapfen arrivavano in dirigibile!
+Un dirigibile piccolo piccolo, dentro un bar.
+Partiva dal laboratorio, carico di krapfen appena fatti.
+Arrivava sul bancone, e li lanciava giù, in un letto di zucchero!
+Per qualcuno, era lo spara-krapfen.
+Ma perché proprio un dirigibile?
+Te lo diciamo subito. Ma prima, segui la nostra pagina!
+Era il 1935, e tutti conoscevano i dirigibili di Umberto Nobile.
+E sorpresa: quello dei krapfen non è nato a Ostia!
+È nato in via Cola di Rienzo, nel rione Prati, nella pasticceria dei fratelli Mazzi.
+Poi, nel 1953, i fratelli si dividono: uno va a Nettuno, e Dino viene a Ostia, sotto i portici.
+E si porta dietro il dirigibile!
+Nel 1978 lo sposta in piazza Anco Marzio.
+Oggi, dicono, non vola più.
+E tu, l'hai mai visto passare?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Ostia i krapfen arrivavano in dirigibile!» (dal primo fotogramma il dirigibile carico di krapfen entra nel bar; poi l'inquadratura si allarga e si scopre che e' piccolo)
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027; scheda della ricerca ostia--perche--perche-a-ostia-i-krapfen-viaggiavano-in-dirigibile)
+- Il Faro Online, 13/10/2018 https://www.ilfaroonline.it/2018/10/13/ne-va-armando-paglia-re-del-krapfen-ostia/242005/ : 1935 in via Cola di Rienzo, «rielaborazione del bombolone toscano», 1953 i due si dividono (Nettuno; Dino in via della Stazione Vecchia, sotto i portici), 1978 «Mazzi con il suo dirigibile "spara-krapfen"» in piazza Anco Marzio
+- Canale Dieci, 9/2/2023 https://canaledieci.it/2023/02/09/ostia-krapfen-di-carnevale-e-san-valentino-ecco-le-novita-golose-dello-storico-bar-pasticceria-paglia-video/ : i fratelli Mazzi, via Cola di Rienzo 1935, Dino a Ostia, il dirigibile che «lancia golosissimi krapfen caldi in un letto di zucchero»
+- Gambero Rosso, 30/8/2024 https://www.gamberorosso.it/rubriche/storie/bomboloni-ostia-roma/ : il dirigibile portava i krapfen appena fatti «direttamente dal laboratorio al bancone»; «non e' piu' in funzione da un po'»
+- Cosa Fare a Roma, 31/10/2024 https://www.cosafarearoma.eu/krapfen-di-ostia-bomboloni/ : Dino Mazzi e il fratello, 1935, 1953, 1978, il binario e il buco nel muro sotto i portici, «nel 1935 era il periodo di Nobile», il dirigibile portato a Ostia da Roma
+LE FONTI NON SONO D'ACCORDO su: se il dirigibile vola ancora (Cosa Fare a Roma: funziona, ma gira voce che non si usi; Gambero Rosso: non piu' in funzione): a voce «Oggi, dicono, non vola piu'»
+DETTO CON CAUTELA: il binario e il buco nel muro li racconta una fonte sola: non si dicono a voce, in didascalia «c'e' chi racconta». Il legame con Nobile e' il clima dell'epoca («tutti conoscevano»), non un «perche'» dichiarato
+NEGOZIO: niente nome, insegne, prezzi, inviti; non si dice che e' aperto
+DISEGNO: il dirigibile, il bar, la pasticceria, la fortezza di Nettuno e i portici sono di fantasia
+ZONA: Ostia (piazza Anco Marzio); via Cola di Rienzo e' nel rione Prati
+VOCE: Vindemiatrix (Gemini), una lettura, 1871 token; cut.py calma; tolta con il taglio la riga «La ricetta? Un bombolone toscano, rifatto a modo loro.» (sta in didascalia) per stare sotto i 68 secondi
+MONTAGGIO: musica vip-swing-giocoso-01; crea_viaggio con S.vista, un mondo solo; eventi.mjs con effetti.fx e, dal magazzino, folla, applausi, mare e gabbiani (in mix.json)
+PEZZI RIUSABILI nella scena: dirigibile con navicella e carico (dirigibile), krapfen, bar in sezione con bancone, vetrinetta e laboratorio con la padella (bar, laboratorio), cantina con il progetto che si disegna (cantina), dirigibile grande con la cabina e Nobile (anni30), cartello di fine localita', via con pasticceria (prati), bivio con cartelli, fortezza e portici (bivio), palma, targa stradale di marmo, piazza con il tramonto (piazza), cornice del tempo (cornice)

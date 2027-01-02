@@ -1,0 +1,40 @@
+{
+ "nome": "perche-ostia-krapfen",
+ "rubrica": "perche",
+ "durata": 67.2,
+ "quando": "2027-01-02T03:14",
+ "movimento": 9.34,
+ "cambi": 57,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 9.8,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.95,
+ "prima_frase": "A Ostia i krapfen arrivavano in dirigibile!",
+ "ultima_frase": "E tu, l'hai mai visto passare?",
+ "parole_al_minuto": 122,
+ "pausa_media_s": 0.65,
+ "segui": [
+  23.7,
+  0.35
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  23.3,
+  0.35
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "Il dirigibile carico di krapfen riempie lo schermo dal primo fotogramma e poi si scopre che e' piccolo; il cartello Ostia sbarrato e' la sorpresa; la domanda finale chiede un ricordo vero. Binario e buco nel muro, da una fonte sola, non sono detti a voce"
+}
