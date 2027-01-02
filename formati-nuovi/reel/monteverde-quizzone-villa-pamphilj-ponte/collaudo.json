@@ -1,0 +1,40 @@
+{
+ "nome": "pamphilj",
+ "rubrica": "il-quizzone",
+ "durata": 63.0,
+ "quando": "2027-01-02T10:35",
+ "movimento": 4.39,
+ "cambi": 18,
+ "fermo": 3,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.5,
+ "picco": -2.2,
+ "inizio_movimento": 4.9,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.81,
+ "prima_frase": "A Monteverde le Olimpiadi hanno tagliato in due un parco!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 127,
+ "pausa_media_s": 0.82,
+ "segui": [
+  33.6,
+  0.53
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  33.3,
+  0.53
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "il corridore con la fiaccola taglia il parco dal primo fotogramma: si capisce senza audio; che il primo disegno fosse per piazza San Giovanni lo raccontano solo gli architetti del ponte; i 14 anni sulla torta hanno 14 candeline"
+}

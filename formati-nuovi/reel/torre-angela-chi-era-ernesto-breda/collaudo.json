@@ -1,0 +1,40 @@
+{
+ "nome": "ta-breda",
+ "rubrica": "chi-era",
+ "durata": 63.5,
+ "quando": "2027-01-02T11:04",
+ "movimento": 7.53,
+ "cambi": 48,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.3,
+ "inizio_movimento": 9.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.91,
+ "prima_frase": "Vicino a Torre Angela c'è il villaggio di un uomo che non l'ha mai visto!",
+ "ultima_frase": "E a casa tua, c'era qualcuno che lavorava alla Breda?",
+ "parole_al_minuto": 139,
+ "pausa_media_s": 0.66,
+ "segui": [
+  22.1,
+  0.35
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  21.8,
+  0.34
+ ],
+ "parole_capite": 0.91,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 5,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Breda bendato davanti al suo villaggio: la curiosita' si capisce senza audio; la prima frase a voce e' lunga (15 parole); foto e locomotiva vere della Breda; 1918 in tono sobrio"
+}
