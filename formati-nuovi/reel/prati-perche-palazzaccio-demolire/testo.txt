@@ -1,0 +1,31 @@
+Nel rione Prati volevano buttare giù il Palazzaccio!
+Al suo posto, un giardino da piazza Cavour fino al Tevere.
+È un bestione di travertino, lungo 170 metri!
+Il guaio è sotto: sta sulla sabbia e sul fango del fiume.
+Calderini, l'architetto, lo sa: e rinuncia a un piano intero!
+E allora perché sta ancora in piedi?
+Ma prima di scoprirlo, segui la nostra pagina!
+Sotto ci mette una zattera gigante, di calcestruzzo.
+Nel 1911 arriva il re, e si inaugura.
+Un critico lo boccia: «travertino in preda al tetano»!
+Dopo la guerra si aprono le crepe, e cade qualche pezzo.
+Negli anni Sessanta gli esperti, a maggioranza, dicono: demoliamolo!
+Demolirlo costava troppo!
+Così, dal 1970, lo rinforzano e se lo tengono.
+Il tribunale trasloca a piazzale Clodio. La Cassazione è ancora lì.
+E tu, che cosa avresti scelto: il Palazzaccio o il giardino?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Nel rione Prati volevano buttare giù il Palazzaccio!» (la palla da demolizione oscilla dal primo fotogramma e al secondo 2,6 il palazzo crolla in pezzi di carta; poi cresce il giardino mai fatto)
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027; scheda della ricerca prati--perche--perche-volevano-demolire-il-palazzaccio)
+- Immobiliare.it, 17/8/2024 https://www.immobiliare.it/news/vivere-a/roma/perche-il-palazzo-di-giustizia-a-roma-si-chiama-palazzaccio-224749/ : terreno alluvionale, cedimenti, terzo piano mai costruito, 170 x 155 m, anni Sessanta «si pensò di demolirlo», «costi proibitivi», restauro degli anni Settanta, la frase di Lionello Venturi
+- Turismo Roma https://www.turismoroma.it/it/luoghi/palazzo-di-giustizia : 1889-1911, Calderini, «sabbie limacciose del fiume» negli scavi, Corte di Cassazione
+- Wikipedia, «Palazzo di Giustizia (Roma)» (API) : platea di calcestruzzo, terzo piano, inaugurazione 11/1/1911 con il re, commissione di specialisti in maggioranza per la demolizione, giardino «come ampliamento di Piazza Cavour sino al Tevere», costi, lavori dal 1970, piazzale Clodio
+- l'Unità, 14/4/1993, p. 24 https://archivio.unita.news/assets/main/1993/04/14/page_024.pdf : sgombero dopo un crollo tra aprile e maggio 1970, «imbragamento delle pencolanti fondamenta», città giudiziaria di piazzale Clodio (1968)
+- Cicerize https://cicerize.me/?p=3466 : proposta di demolizione, piattaforma di calcestruzzo, lavori dal 1970
+LE FONTI NON SONO D'ACCORDO su: prima pietra (1888 o 1889: non detta), origine del soprannome (mole o scandalo: non detta), fine dei lavori (anni Settanta o Ottanta: si dice «dal 1970»)
+SOLO WIKIPEDIA per: il giardino e la maggioranza della commissione (gia' accettato nella verifica della scheda). Le palette 4 a 1 sono un disegno, il numero degli esperti non si sa
+NON DETTO: il suicidio di Calderini (leggenda), il Tribunale speciale, l'occupazione, l'inchiesta del 1912, la bambola di Crepereia (gia' raccontata in Chi era?)
+VOCE: prima lettura Umbriel scartata («sceglivi», «per chi e' ancora»), seconda Vindemiatrix (Gemini), 1816 + 1881 token; cut.py calma. Le righe sono state rimesse in ordine dopo la lettura con tools/riordina.py (domanda e invito spostati prima della zattera, tolto il «Perche'» davanti a «demolirlo»): l'invito era al 69%, adesso e' al 38%
+MONTAGGIO: PIU=-0.05 CODA=1.0 ; musica vip-archi-giocoso-02 ; crea_viaggio con S.vista, un mondo solo ; eventi.mjs con effetti.fx
+PEZZI RIUSABILI nella scena: palazzo a strati (facciata, pianoTre, coronamento, quadriga), crollo in pezzi che torna indietro (B.pz, tempoCrollo), palazzo che trema a fette (tremante), palla da demolizione (palla), giardino che cresce (giardino, cespuglio, palma), sabbia e fango che ballano (strato), zattera, conto che si srotola (conto), esperti con le palette, cerotti e crepe, cinghie, camion del trasloco, strappo tra due mondi (finale), luce che cambia con l'epoca (TAV)

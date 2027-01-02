@@ -1,0 +1,40 @@
+{
+ "nome": "pr-palazzaccio",
+ "rubrica": "perche",
+ "durata": 67.9,
+ "quando": "2027-01-02T09:00",
+ "movimento": 9.41,
+ "cambi": 61,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.5,
+ "picco": -2.6,
+ "inizio_movimento": 6.7,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.09,
+ "prima_frase": "Nel rione Prati volevano buttare giù il Palazzaccio!",
+ "ultima_frase": "E tu, che cosa avresti scelto: il Palazzaccio o il giardino?",
+ "parole_al_minuto": 128,
+ "pausa_media_s": 0.59,
+ "segui": [
+  11.5,
+  0.17
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  25.5,
+  0.38
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "La palla colpisce il Palazzaccio al secondo 2,6 e al suo posto cresce il giardino; il piano tolto, la zattera col salvagente e il conto che scende sottoterra si capiscono anche senza audio; la domanda finale divide. Righe riordinate per avere l'invito al 38%"
+}
