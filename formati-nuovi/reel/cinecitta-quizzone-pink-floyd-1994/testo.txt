@@ -1,0 +1,35 @@
+A Cinecittà, nel 1994, tremava pure il lampadario!
+C'è chi ricorda ancora una signora, in TV: «Me tremava tutto, pure er lampadaro!»
+E non era il terremoto!
+Per tre sere, negli studi del cinema, suona un gruppo famosissimo.
+Chi sono?
+I Pink Floyd, i Rolling Stones o gli U2?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+I Pink Floyd!
+Un biglietto costa 55mila lire. E ne vendono 72mila!
+Due sere su tre suonano tutto «The Dark Side of the Moon», dall'inizio alla fine.
+E nei palazzi accanto agli studi, il concerto entra dalle finestre!
+Raddoppi?
+All'inizio, però, il concerto era da un'altra parte. Dove correvano i cavalli!
+Che posto era?
+Scrivilo nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Cinecittà, nel 1994, tremava pure il lampadario!» (il lampadario di una nonna che dondola, le tazze che saltano, fuori dalla finestra le luci di un palco)
+FILTRO «chi abita lì lo vede o lo nomina ogni giorno?»: gli studi di via Tuscolana, sì
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027)
+- l'Unità, Roma, 23/9/1994, p. 25 https://archivio.unita.news/assets/main/1994/09/23/page_025.pdf : tre concerti a Cinecittà lunedì, martedì e mercoledì; 72mila biglietti venduti, circa tre miliardi e mezzo di lire; prima doveva essere a Tor di Valle, non più disponibile per una gara internazionale; il rumore «tocca solo tre o quattro palazzi a ridosso degli studios»; traffico e disagi
+- Techprincess, 4/3/2022 https://techprincess.it/pink-floyd-the-division-bell-tour-live-in-roma-chi-cera/ : 55.000 lire; biglietti già venduti per l'ippodromo di Tor di Valle; la signora intervistata in TV («me tremava tutto, pure er lampadaro»); il maiale gonfiabile
+- Fase lunare, 17/3/2016 https://faselunare.blogspot.com/2016/03/pink-floyd-roma-1994.html : 19 settembre, «Dark Side Of The Moon in forma completa»
+- Scalette: https://plumdusty.blogspot.com/2024/04/pink-floyd-1994-09-19-21-cinecitta-rome.html (19: disco intero; 21: no) e https://theultimatebootlegexperience7.blogspot.com/2012/09/pink-floyd-1994-09-20-rome-it-audflac.html (20: disco intero)
+- Brain Damage https://www.brain-damage.co.uk/concert-dates/1994-tour-dates-concerts.html : 19, 20 e 21 settembre, Studi di Cinecittà
+- Giampaolo Noto, 5/1/2009 https://www.giampaolonoto.it/biglietto-concerto-pink-floyd-19091994/ : biglietti con la scritta Tor di Valle, poi spostato a Cinecittà
+UNA FONTE SOLA: la frase della signora (ricordo di un fan): a voce «C'è chi ricorda ancora»; il prezzo di 55.000 lire è nella scheda anche con Metallized, non riaperta
+NON DETTO: i nomi dei musicisti; i 30.000 a sera di Metallized (l'Unità dice 72mila in tutto); i disagi per i bagni e per i posti dei disabili
+NEL DISEGNO niente marchi, copertine o simboli del gruppo: palco, musicisti, biglietto e maiali gonfiabili sono inventati
+ZONA: Cinecittà, SI PRODUCE (ricerca.py dove)
+VOCE: Vindemiatrix (Gemini), una lettura, 1431 token
+SUONI (magazzino): cristalli-01 = effetti/chi-era-tessere-di-mosaico-01 (3 s), accensione-01 = quiz-tv-accensione-01 (1 s), folla-01 = chi-era-folla-che-mormora-01 (3 s), rullo-01 = esperimento-rullo-01 (2,4 s), galoppo-01 = chi-era-cavallo-al-galoppo-01 (3 s), applausi-01 = chi-era-applausi-all-opera-01 (2,6 s), timbro-01 = quiz-timbro-01, campanella-01 = vip-ding-01
+MONTAGGIO: cut.py calma ; PAUSE="7:3.7,9:1.1" CODA=1.3 ; musica vip-blues-cool-01 ; crea_quizzone ; effetti_quiz_auto.py con effetti.fx ; copertina 4,6 s
+RIUSO: «lampadario» che dondola, «salotto» della nonna, «tele» anni Novanta con l'intervista, sismografo, «arco» (palco ad arco di luci), «banda» con chitarre, tamburi e tastiera, «maiale» gonfiabile, «biglietto», contatore dei biglietti, «luna» con il lato scuro che avanza, palazzo con la musica che entra dalle finestre, ippodromo con i calessini del trotto («sulky»)

@@ -1,0 +1,40 @@
+{
+ "nome": "cc-quiz-floyd",
+ "rubrica": "il-quizzone",
+ "durata": 59.7,
+ "quando": "2027-01-02T21:02",
+ "movimento": 5.1,
+ "cambi": 22,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.6,
+ "picco": -2.4,
+ "inizio_movimento": 4.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.29,
+ "prima_frase": "A Cinecittà, nel 1994, tremava pure il lampadario!",
+ "ultima_frase": "Scrivilo nei commenti!",
+ "parole_al_minuto": 117,
+ "pausa_media_s": 0.88,
+ "segui": [
+  28.0,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  27.7,
+  0.46
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 4,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "la nonna, il lampadario e le tazze che saltano si capiscono anche senza audio; la frase in romanesco fa sorridere ma viene dal ricordo di un solo fan (detto a voce: «c'e' chi ricorda»); raddoppio facile da commentare"
+}
