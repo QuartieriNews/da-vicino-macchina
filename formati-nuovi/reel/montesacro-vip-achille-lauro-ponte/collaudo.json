@@ -1,0 +1,40 @@
+{
+ "nome": "lauro",
+ "rubrica": "vip-del-quartiere",
+ "durata": 65.8,
+ "quando": "2027-01-02T15:03",
+ "movimento": 10.02,
+ "cambi": 65,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 9.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.89,
+ "prima_frase": "A Conca d'Oro, tra Achille Lauro e la ricchezza c'era solo un ponte!",
+ "ultima_frase": "E tu, da che parte stai, di quel ponte?",
+ "parole_al_minuto": 142,
+ "pausa_media_s": 0.66,
+ "segui": [
+  30.4,
+  0.46
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.9,
+  0.45
+ ],
+ "parole_capite": 0.94,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 5
+ },
+ "nota": "il volto vero e le monete di la' dal ponte fermano subito; la domanda finale la capisce chiunque attraversa l'Aniene; il ponte che divide lo racconta solo lui, in un'intervista, e la voce lo dice"
+}
