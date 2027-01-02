@@ -1,0 +1,40 @@
+{
+ "nome": "adriano",
+ "rubrica": "il-quizzone",
+ "durata": 60.3,
+ "quando": "2027-01-02T06:46",
+ "movimento": 3.94,
+ "cambi": 19,
+ "fermo": 1,
+ "fermo_piu_lungo_s": 0.25,
+ "lufs": -14.6,
+ "picco": -2.5,
+ "inizio_movimento": 4.5,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.47,
+ "prima_frase": "Nel rione Prati suonano i Beatles, e il teatro è mezzo vuoto!",
+ "ultima_frase": "Rispondi nei commenti!",
+ "parole_al_minuto": 125,
+ "pausa_media_s": 0.82,
+ "segui": [
+  29.9,
+  0.5
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.4,
+  0.49
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 4,
+  "finale": 4
+ },
+ "nota": "i Beatles suonano dal primo fotogramma e la telecamera arretra sulle poltrone vuote: si capisce senza audio; Ursula Andress in sala viene da un solo articolo dell'epoca; ogni tanto le note passano davanti ai visi"
+}
