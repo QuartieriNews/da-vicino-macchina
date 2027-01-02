@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Cosa esce nei prossimi 7 giorni</title>
+<meta name="claude:search" content="Tabella con tutte le pagine social in riga e i prossimi sette giorni in colonna: in ogni casella l'ora e una frase brevissima su ogni post programmato; dove non c'è niente la casella è rossa e dice «Niente». Si legge e basta, le colonne avanzano da sole ogni giorno. Calendario editoriale, piano dei post, content calendar settimanale.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14161b);--ink:light-dark(#17181c,#f2f0ea);--soft:light-dark(#5c5f68,#a9acb6);--line:light-dark(#d5d7dc,#33363f);--oggi:light-dark(#f0f2f6,#1f232c);--top:#17181c;--no:#c9281c;--si:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.3 "Instrument Sans",system-ui,sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden}
+h1,.nome,thead th{font-family:"Bebas Neue","Arial Narrow",Impact,sans-serif;font-weight:400}
+p{margin:0}
+:focus-visible{outline:3px solid var(--si);outline-offset:-3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--top);color:#fff;padding:14px max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;gap:4px 28px;align-items:end;justify-content:space-between}
+h1{margin:0;font-size:clamp(30px,5vw,46px);line-height:1}
+#conto{font-size:17px;font-weight:600}
+#agg{color:#c9ccd4;font-size:14px;width:100%}
+#agg.fermo{color:var(--si);font-weight:600}
+</style>
+<header><h1>Cosa esce nei prossimi 7 giorni</h1><p id="conto"></p><p id="agg">Carico i dati…</p></header>
+<style>
+#giro{overflow:auto;overscroll-behavior:contain;scroll-padding-left:170px}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:1200px;table-layout:fixed}
+col.n{width:170px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);vertical-align:top;text-align:left;padding:9px 10px}
+thead th{position:sticky;top:0;z-index:2;background:var(--bg);font-size:22px;line-height:1;border-bottom:3px solid var(--ink);padding-block:10px 8px}
+thead th.oggi{background:var(--ink);color:var(--bg)}
+td.oggi{background:var(--oggi)}
+.nome{position:sticky;left:0;z-index:1;color:#fff;font-size:21px;line-height:1.02;border-bottom-color:#fff5;border-right:0}
+.nome small{display:block;font:13px/1.25 "Instrument Sans",system-ui,sans-serif;margin-top:5px}
+thead .nome{z-index:3;color:var(--ink);background:var(--bg)}
+.gruppo th{background:var(--bg);border-right:0;padding:16px 0 6px;font-size:17px;font-weight:600}
+.gruppo span{position:sticky;left:12px;display:inline-block}
+.u{padding-bottom:8px}.u:last-child{padding-bottom:0}
+.u b{display:block;font-size:13px;font-weight:600;color:var(--soft)}
+.u i{display:inline-block;font-style:normal;font-size:13px;font-weight:600;background:var(--si);color:#17181c;padding:2px 7px;margin-top:4px}
+.u i.male{background:var(--no);color:#fff}
+.u.via{opacity:.55}
+td.no{background:var(--no);color:#fff;font-weight:600;font-size:17px}
+td.boh{color:var(--soft)}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){body{font-size:14px}table{min-width:1120px}col.n{width:112px}.nome{font-size:17px;padding:8px}.nome small{display:none}thead th{font-size:20px}#giro{scroll-padding-left:112px}}
+</style>
+<div id="giro" tabindex="0" role="region" aria-label="Tabella delle pagine e dei giorni"></div>
+<script>
+{
+const $=i=>document.getElementById(i), E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const roma=d=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',dateStyle:'short',timeStyle:'short'}).format(d).replace(' ','T');
+const TAG={pronto:'pronto, da caricare',bozza:'bozza, aspetta il sì',errore:'non è uscito'};
+const piu=(g,n)=>{const [a,m,d]=g.split('-').map(Number);return new Date(Date.UTC(a,m-1,d+n)).toISOString().slice(0,10)};
+const dì=(g,o)=>new Intl.DateTimeFormat('it-IT',{timeZone:'UTC',...o}).format(new Date(g+'T12:00Z'));
+let D=null, ultimo='';
+function voce(r,ora){
+  const via=r.g+'T'+r.o<ora&&r.s==='ok';
+  return `<div class="u${via?' via':''}"><b>${E(r.o)}${r.r?' · '+E(r.r):''}</b>${E(r.f)}${TAG[r.s]?`<br><i${r.s==='errore'?' class="male"':''}>${TAG[r.s]}</i>`:''}</div>`}
+function disegna(){
+  const ora=roma(new Date()), oggi=ora.slice(0,10), G=Array.from({length:7},(_,i)=>piu(oggi,i));
+  if(ultimo===ora.slice(0,15))return; ultimo=ora.slice(0,15);
+  let vuote=0, attesa=0, gruppo='', h='<table><colgroup><col class="n"></colgroup><thead><tr><th class="nome">Pagina</th>'+G.map((g,i)=>`<th scope="col"${i?'':' class="oggi"'}>${i?E(dì(g,{weekday:'short',day:'numeric',month:'short'})):'Oggi '+E(dì(g,{weekday:'short',day:'numeric'}))}</th>`).join('')+'</tr></thead><tbody>';
+  for(const p of D.pagine){
+    if(p.gruppo!==gruppo){gruppo=p.gruppo;h+=`<tr class="gruppo"><th colspan="8"><span>${E(gruppo)}</span></th></tr>`}
+    h+=`<tr><th class="nome" scope="row" style="background:${/^#[0-9a-f]{6}$/i.test(p.colore)?p.colore:'#444'}">${E(p.nome)}<small>${E(p.dove)}</small></th>`;
+    if(p.cieca){h+=`<td class="boh" colspan="7">${E(p.cieca)}</td></tr>`;continue}
+    G.forEach((g,i)=>{
+      const R=D.uscite.filter(r=>r.p===p.id&&r.g===g), c=i?'':'oggi';
+      attesa+=R.filter(r=>r.s==='pronto'||r.s==='bozza').length;
+      if(R.length){const V=R.map(r=>voce(r,ora)), n=V.length>4?3:4; h+=`<td class="${c}">${V.slice(0,n).join('')}${V.length>n?`<details><summary>altri ${V.length-n}</summary>${V.slice(n).join('')}</details>`:''}</td>`}
+      else if(g>D.fino)h+=`<td class="boh ${c}">Non ancora letto</td>`;
+      else if(p.vuoto)h+=`<td class="boh ${c}">${E(p.vuoto)}</td>`;
+      else{vuote++;h+='<td class="no">Niente</td>'}
+    });
+    h+='</tr>'}
+  const el=$('giro'),x=el.scrollLeft,y=el.scrollTop; el.innerHTML=h+'</tbody></table>'; el.scrollLeft=x; el.scrollTop=y;
+  $('conto').textContent=(vuote===1?'1 casella vuota':vuote?vuote+' caselle vuote':'Nessuna casella vuota')+(attesa?', '+attesa+' post pronti ma non ancora programmati':'');
+  const [a,o]=D.aggiornato.split('T'), vecchio=(new Date(ora+'Z')-new Date(D.aggiornato+'Z'))/36e5>30;
+  $('agg').textContent=vecchio?'Attenzione: i dati sono fermi a '+dì(a,{weekday:'long',day:'numeric',month:'long'})+', ore '+o:'Dati letti '+(a===oggi?'oggi':a===piu(oggi,-1)?'ieri':dì(a,{weekday:'long',day:'numeric',month:'long'}))+' alle '+o; $('agg').className=vecchio?'fermo':''}
+fetch('programma.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;disegna();setInterval(disegna,60000);document.addEventListener('visibilitychange',()=>document.hidden||disegna())}).catch(()=>{$('agg').textContent='Non riesco a leggere i dati: ricarica la pagina.';$('agg').className='fermo'});
+}
+</script>
+</body></html>
