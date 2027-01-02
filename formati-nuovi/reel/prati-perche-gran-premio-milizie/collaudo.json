@@ -1,0 +1,40 @@
+{
+ "nome": "pr-granpremio",
+ "rubrica": "perche",
+ "durata": 66.2,
+ "quando": "2027-01-02T09:34",
+ "movimento": 10.81,
+ "cambi": 67,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.7,
+ "inizio_movimento": 8.6,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.24,
+ "prima_frase": "Nel rione Prati, da viale delle Milizie, partiva un Gran Premio!",
+ "ultima_frase": "E tu, oggi, quanto ci metti ad arrivare a Ponte Milvio?",
+ "parole_al_minuto": 134,
+ "pausa_media_s": 0.65,
+ "segui": [
+  13.3,
+  0.2
+ ],
+ "segui_a_voce": [
+  "La risposta arriva: ma prima, segui la nostra pagina!",
+  37.7,
+  0.57
+ ],
+ "parole_capite": 0.95,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Una macchina del 1925 sfreccia nella fila di oggi dal primo fotogramma; sotto l'asfalto c'e' la corsa; salita, mappa con i 40 giri, tachimetro al rallentatore durante l'invito e poi 97; domanda finale da chi fa quella strada. Primo giro troppo agitato (12,7 e 79%), calmato"
+}
