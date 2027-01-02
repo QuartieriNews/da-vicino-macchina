@@ -1,0 +1,40 @@
+{
+ "nome": "ma-metro",
+ "rubrica": "perche",
+ "durata": 65.9,
+ "quando": "2027-01-02T18:55",
+ "movimento": 8.74,
+ "cambi": 56,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 11.4,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.9,
+ "prima_frase": "Scendi alla fermata Marconi, e nel quartiere Marconi non ci sei!",
+ "ultima_frase": "E tu, da Marconi alla metro ci vai a piedi, o aspetti l'autobus?",
+ "parole_al_minuto": 135,
+ "pausa_media_s": 0.67,
+ "segui": [
+  30.9,
+  0.47
+ ],
+ "segui_a_voce": [
+  "Ma prima di scoprirlo, segui la nostra pagina!",
+  30.5,
+  0.46
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "il treno riparte e dietro c'e' il fiume con il quartiere dall'altra parte; la scritta MARCONI che vola da una fermata all'altra; le due rive con lo stesso cartello"
+}

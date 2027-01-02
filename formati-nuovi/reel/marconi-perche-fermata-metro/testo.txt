@@ -1,0 +1,29 @@
+Scendi alla fermata Marconi, e nel quartiere Marconi non ci sei!
+Per arrivarci devi passare il Tevere, su un ponte di più di duecento metri.
+E perché la metro sta di là?
+Perché negli anni Trenta la disegnano per portare la gente a una grande esposizione, all'Eur.
+Così corre accanto al trenino di Ostia, tutta sull'altra riva.
+Ma per anni la fermata Marconi era ancora più lontana. E dov'era?
+Ma prima di scoprirlo, segui la nostra pagina!
+All'Eur, davanti al laghetto! Si chiamava Eur Marconi.
+Nel 1994 ne aprono una nuova, proprio su viale Marconi.
+Ma il viale passa il fiume, e la fermata sta di là, vicino a San Paolo.
+La nuova si prende il nome. E quella dell'Eur diventa Palasport.
+Stesso nome, due rive. E in mezzo, il Tevere.
+E tu, da Marconi alla metro ci vai a piedi, o aspetti l'autobus?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Scendi alla fermata Marconi, e nel quartiere Marconi non ci sei!» (il treno arriva, Nina scende, il treno riparte e dietro appare il Tevere con il quartiere sull'altra riva)
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027; scheda della ricerca marconi--perche--perche-la-fermata-marconi-della-metro-non-e-a-marconi)
+- Il Post, 9/2/2025 https://www.ilpost.it/2025/02/09/metropolitana-roma-9-febbraio-1955/ : opere avviate nel 1938 per l'esposizione del 1942 nel quartiere E42, poi Eur; inaugurata il 9/2/1955; «Ferrovia dell'E42»
+- Geopop, 9/2/2026 https://www.geopop.it/71-anni-fa-la-prima-metropolitana-ditalia-collegava-termini-alleur-la-storia-della-metro-b-di-roma/ : progettata negli anni Trenta, aperta nel febbraio 1955, 10 fermate
+- UrbanRail.Net https://www.urbanrail.net/eu/it/rom/roma.htm : «26 Apr 1994: Marconi station added, the old EUR Marconi is renamed EUR Palasport»
+- Wikipedia (API ufficiali), voci «Marconi (metropolitana di Roma)» (26/4/1994, tra viale Marconi e via Ostiense; EUR Marconi «prospiciente il parco Centrale del Lago»), «EUR Palasport», «Linea B» (parallela alla Roma-Lido), «Ponte Guglielmo Marconi» (unisce i due rami del viale, Portuense e Ostiense; circa 235 m; 1955)
+- Turismo Roma https://turismoroma.it/it/luoghi/ponte-guglielmo-marconi : 236 m; Laboratorio Roma https://www.laboratorioroma.it/files/ponti-sul-Tevere.pdf : 236 m, finito nel 1955
+LE FONTI NON SONO D'ACCORDO: 235 o 236 metri (a voce «piu' di duecento»); «il ponte piu' lungo di Roma» e' contestato, non detto; la voce EUR Palasport mette la fermata nuova nel 1990, tutte le altre nel 1994
+NON DETTO: nessuna previsione su metro nuove per Marconi; che il nome venga dal viale non e' scritto da nessuna parte, si dice solo che la fermata sta sul viale
+ZONA: la fermata cade a San Paolo (pagina Garbatella); il reel parla del quartiere Marconi e del suo nome
+VOCE: Vindemiatrix (Gemini), una lettura, 1852 token
+NEL DISEGNO nessun marchio: cartelli blu e rossi inventati; stazioni, palazzo dello sport e basilica di fantasia
+MONTAGGIO: cut.py calma ; CODA=1.5 ; musica vip-swing-giocoso-01 ; crea_viaggio ; eventi.mjs con suoni.fx (qui salvato) piu' gabbiano e applausi del magazzino (in mix.json) ; copertina 3,9 s
+RIUSO: «vagone» della metro con porta che si apre e passeggeri ai finestrini, «cart» (cartello di stazione), «targa» della via, ponte con il metro da sarta, tavolo degli ingegneri con la linea che si disegna, galleria con la torcia, «barca», «staz» con il nastro, mappa dall'alto con il viale e le auto, fiume in prospettiva tra due rive, autobus
