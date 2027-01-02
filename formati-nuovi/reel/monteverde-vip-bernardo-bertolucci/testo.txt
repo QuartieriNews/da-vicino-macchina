@@ -1,0 +1,33 @@
+A Monteverde Vecchio, Bernardo Bertolucci scambiò Pasolini per un ladro!
+Bernardo ha 14 anni, e abita in via Carini 45.
+Va ad aprire. C'è un giovane elegante, con gli occhiali scuri.
+«Mi chiamo Pasolini.» E lui lo lascia fuori, sul pianerottolo!
+Poi va dal padre, il poeta Attilio: «Secondo me è un ladro!»
+E il padre, che cosa risponde?
+Ma prima, segui la nostra pagina!
+Scoppia a ridere: «Pasolini è un poeta meraviglioso. Vai ad aprire!»
+Nel 1959 Pasolini va a vivere nel loro palazzo. E Bernardo si butta giù per le scale, a fargli leggere le sue poesie.
+Nel 1961, al portone, Pasolini gli dice: «Giro un film. Tu sarai il mio aiuto regista!»
+«Ma io non ho mai fatto un film!» «Neanch'io!»
+Quel film è «Accattone». E per Bernardo è la scuola di cinema.
+Nel 1988 vince due Oscar, con «L'ultimo imperatore».
+E tu, chi hai incontrato di famoso a Monteverde?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Monteverde Vecchio, Bernardo Bertolucci scambiò Pasolini per un ladro!» (i due volti veri: Pasolini nel vano della porta, Bertolucci che lo guarda; su «ladro» la porta si chiude di colpo)
+FILTRO «chi abita lì lo vede o lo nomina ogni giorno?»: via Carini è la via del mercato e dei negozi di Monteverde Vecchio, sì
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027)
+- Bernardo Bertolucci, «Lone Rider» https://bernardobertolucci.org/resource/lone-rider/?lang=en : la porta di via Carini 45 una domenica dopo pranzo; il giovane con occhiali scuri, abito scuro, camicia bianca e cravatta; «my name is Pasolini»; lo lascia sul pianerottolo; «I think he's a thief»; il padre ride, «Pasolini is a wonderful poet, go open the door»; 14 anni; nel 1959 Pasolini al primo piano, loro al quinto; giù per le scale con la poesia in mano; primavera 1961, al portone: «you'll be my assistant director», «I've never made a film either»
+- Linkiesta, 26/11/2018 https://www.linkiesta.it/2018/11/bernardo-bertolucci-biografia/ : Monteverde Vecchio, quinto piano in via Carini; Pasolini si presenta alla porta quando lui ha 14 anni; la proposta sul portone; «L'ultimo imperatore» nove Oscar, 1988; nato a Parma il 16/3/1941
+- il Nord Est, intervista a Fabien Gérard https://www.ilnordest.it/vivere-il-nord-est/cultura/pasolini-bertolucci-fabien-gerard-intervista-udine-d4i1swmt : quinto piano e primo piano; «non aveva mai fatto un film», «Neanch'io!»
+- Il Foglio, 2/3/2022 https://www.ilfoglio.it/terrazzo/2022/03/02/news/la-vita-di-pasolini-e-anche-un-grand-tour-immobiliare-romano--146838 : stessa palazzina, la scena di Pasolini che Bernardo bambino non fa accomodare
+- BFI, Sight and Sound https://www.bfi.org.uk/sight-and-sound/features/director-outgrowing-influence-bernardo-bertolucci-1960s : «Accattone» come scuola di cinema
+- Coming Soon https://www.comingsoon.it/personaggi/bernardo-bertolucci/11607/biografia/ : due Oscar nel 1988, regia e sceneggiatura non originale
+LE FONTI NON SONO D'ACCORDO su: l'età alla proposta di «Accattone» (17 per Linkiesta, 20-21 per le altre): non detta; l'anno della porta (i Bertolucci a Roma dai primi anni Cinquanta): non detto
+NON DETTO: perché Pasolini cercava il padre; i sogni di Pasolini raccontati sul set
+ZONA: Monteverde Vecchio, SI PRODUCE per monteverde (ricerca.py dove)
+VOCE: Umbriel (Gemini), prima lettura scartata («quali» per «quale»), seconda tenuta; 2089 + 2092 token. Tolta dalla lettura la frase «È una domenica.» per stare nei 68 secondi
+IMMAGINI: magazzino, immagini/vip-bernardo-bertolucci-02.jpg e quiz-garbatella-pasolini-1962.jpg; ritagli con ritaglio.py
+SUONI (magazzino): portone-01 = effetti/chi-era-portone-di-castello-01, ciak-01 = esperimento-ciak-01, proiettore-01 = perche-proiettore (3 s), applausi-01 = chi-era-applausi-all-opera-01 (2,6 s), pagine-01 = esperimento-pagine-01, campanella-01 = vip-ding-01, colpo-01 = perche-colpo
+MONTAGGIO: cut.py calma con CALMA=14.9 e pause interne 0,45-0,48 (punto) e 0,20-0,28 (virgola) ; CODA=1.3 ; musica vip-noir-misterioso-01 ; crea_carta con C.teatro ; eventi.mjs con effetti.fx ; copertina 4,3 s
+RIUSO: «porta» che si apre e si chiude (ap 0-1, con dentro il pianerottolo o una foto), «stanza» con la carta da parati, «libreria» con i libri che saltano, «poltrona», «casa» a spaccato con le scale e i piani, tromba delle scale con la telecamera che segue chi scende (s11), «facciata» con il portone, «ciak», lavagna, «premio» a stella (non la statuetta vera), «cornice», spioncino

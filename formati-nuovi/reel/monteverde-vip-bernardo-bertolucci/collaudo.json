@@ -1,0 +1,40 @@
+{
+ "nome": "mv-vip-bertolucci",
+ "rubrica": "vip-del-quartiere",
+ "durata": 67.9,
+ "quando": "2027-01-02T20:45",
+ "movimento": 11.73,
+ "cambi": 69,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.3,
+ "inizio_movimento": 8.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 5.67,
+ "prima_frase": "A Monteverde Vecchio, Bernardo Bertolucci scambiò Pasolini per un ladro!",
+ "ultima_frase": "E tu, chi hai incontrato di famoso a Monteverde?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.65,
+ "segui": [
+  26.1,
+  0.38
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  25.8,
+  0.38
+ ],
+ "parole_capite": 0.96,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "due nomi noti e un fatto buffo gia' nella prima schermata, con i volti veri; il passo e' vivace (17 scene); un foglio di poesia passa per un attimo davanti alla fronte di Attilio"
+}
