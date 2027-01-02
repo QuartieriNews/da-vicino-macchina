@@ -1,0 +1,40 @@
+{
+ "nome": "ladribici",
+ "rubrica": "il-quizzone",
+ "durata": 67.7,
+ "quando": "2027-01-02T14:26",
+ "movimento": 3.61,
+ "cambi": 18,
+ "fermo": 2,
+ "fermo_piu_lungo_s": 0.5,
+ "lufs": -14.7,
+ "picco": -2.0,
+ "inizio_movimento": 7.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.36,
+ "prima_frase": "A Val Melaina poteva abitare una stella di Hollywood!",
+ "ultima_frase": "Scrivilo nei commenti!",
+ "parole_al_minuto": 118,
+ "pausa_media_s": 0.82,
+ "segui": [
+  35.7,
+  0.53
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  35.4,
+  0.52
+ ],
+ "parole_capite": 0.9,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 4,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "il divo in smoking arriva davanti alle case popolari dal primo fotogramma e la stella si attacca alla porta; ogni fatto ha due fonti; il pubblico che esulta mentre De Sica dice no e' un po' fuori posto, poi smette quando arriva il licenziamento"
+}
