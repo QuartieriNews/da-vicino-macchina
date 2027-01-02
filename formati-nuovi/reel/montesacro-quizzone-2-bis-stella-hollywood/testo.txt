@@ -1,0 +1,36 @@
+A Val Melaina poteva abitare una stella di Hollywood!
+È il 1948. Qui, vicino a Montesacro, De Sica gira alcune scene di Ladri di biciclette.
+Nel film, Antonio abita proprio in queste case popolari.
+Un produttore americano offre i soldi. A un patto: per fare Antonio ci vuole un divo.
+Ma quale divo voleva?
+Clark Gable, Cary Grant o Humphrey Bogart?
+Cinque secondi!
+Ma prima, segui la nostra pagina!
+Cary Grant!
+De Sica ringrazia, e dice di no. Vuole mani con i calli.
+E trova Lamberto Maggiorani, operaio della Breda. Il provino, però, era per suo figlio!
+Il film vincerà un Oscar. Ma Lamberto torna in fabbrica, e lo licenziano.
+Pensano che ormai sia milionario.
+Raddoppi?
+Nel film, Antonio trova lavoro all'ufficio di collocamento. In quale via?
+Scrivilo nei commenti!
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «A Val Melaina poteva abitare una stella di Hollywood!» (un divo in smoking arriva di notte, con i riflettori e il tappeto rosso, davanti alle case popolari; sulla porta si attacca una stella)
+
+RIFACIMENTO voluto da Riccardo (2/1/2027) di quiz-quizzone-montesacro-2, uscito il 14/12. Domanda girata: prima chiedeva quale film (Ladri di biciclette), adesso quale divo voleva il produttore americano. Raddoppio nuovo (prima: di quale re è il nome di Ponte Tazio).
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027)
+- Il Post, Piero Trellini, «Caccia al ladro», 23/11/2018 https://www.ilpost.it/pierotrellini/2018/11/23/caccia-al-ladro/ : riprese da giugno a fine estate 1948; la casa di Antonio a Val Melaina, «lungo Via delle Isole Curzolane»; ufficio di collocamento in via Gran Paradiso angolo via Scarpanto; Selznick, «ponendo però come condizione che il protagonista fosse Cary Grant», De Sica «ringraziò e rifiutò garbatamente»; Maggiorani operaio della Breda, «mani callose», «sei tu che mi interessi, non il bambino»
+- Italy for Movies https://italyformovies.com/film-serie-tv-games/detail/6709/ladri-di-biciclette : la famiglia abita a Val Melaina; targa all'ex ufficio di collocamento, via Scarpanto angolo via del Gran Paradiso; ritorno a casa su Ponte Tazio
+- Turner Classic Movies https://www.tcm.com/articles/12767/the-bicycle-thief e https://www.tcm.com/articles/373181/the-big-idea-the-bicycle-thief : Selznick pagava il film se il protagonista era Cary Grant; Maggiorani operaio, accompagna il figlio ai provini
+- Mental Floss https://www.mentalfloss.com/entertainment/movies/11-heart-stealing-facts-about-bicycle-thieves : Cary Grant, «his hands have no blisters on them»; il provino cercava un bambino, la moglie portò la foto del figlio Enrico; licenziato perché ritenuto milionario
+- Time, 16/1/1950 https://time.com/archive/6614105/cinema-the-stolen-bicycle : 16 anni da tornitore alla Breda; la fabbrica licenzia 350 persone e poi lui: «They claim you made millions from the movie»
+- Wikipedia https://en.wikipedia.org/wiki/Bicycle_Thieves e https://en.wikipedia.org/wiki/Lamberto_Maggiorani : Oscar onorario nel 1950; licenziamento
+LE FONTI NON SONO D'ACCORDO su: come arriva al provino Maggiorani (accompagna il figlio, oppure la moglie porta una foto): a voce solo «era per suo figlio»
+ATTENZIONE ALL'ORDINE: il licenziamento (raccontato da Time il 16/1/1950) è prima dell'Oscar (marzo 1950): a voce «vincerà un Oscar. Ma Lamberto torna in fabbrica»
+ZONA: Val Melaina, Montesacro (NOMI-E-ZONE.md)
+VOCE: Umbriel (Gemini), una lettura, 1972 token
+NEL DISEGNO niente personaggi, locandine o scene del film, niente statuetta dell'Oscar: un trofeo con una stella, inventato. I divi sono burattini
+SUONI (magazzino): scatto-01 = effetti/esperimento-scatto-01 (0,6 s), ciak-01 = esperimento-ciak-01 (0,9 s), timbro-01 = quiz-timbro-01 (0,9 s), moneta-01 = chi-era-moneta-nel-sacco-01 (1 s), applausi-01 = chi-era-applausi-all-opera-01 (2,6 s), proiettore-01 = perche-proiettore (3 s)
+MONTAGGIO: cut.py calma ; PAUSE="7:3.7" CODA=1.3 ; musica vip-swing-giocoso-02 ; crea_quizzone ; effetti_quiz_auto.py con effetti.fx
+RIUSO: facciata di case popolari di giorno e di notte («faccia»), «panni» stesi, «ciak», «megafono», «dollaro», «palma», mani grandi con e senza calli («mano»), tornio con le scintille, «ingranaggio», cancello della fabbrica che si chiude, trofeo con la stella, «tTriste» nel kit (il pubblico smette di esultare)
