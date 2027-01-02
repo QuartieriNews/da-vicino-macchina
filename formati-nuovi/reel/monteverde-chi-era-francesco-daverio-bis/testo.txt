@@ -1,0 +1,31 @@
+Garibaldi aspetta i rinforzi, e arriva un uomo solo!
+A Monteverde quell'uomo ha una via: Francesco Daverio. Ma chi era?
+È un ingegnere di Varese. Nel 1848 Garibaldi combatte gli austriaci sui laghi.
+Mazzini gli promette aiuto, e manda lui, che quei monti li conosce bene.
+Dopo due settimane, però, bisogna scappare in Svizzera. E da dove si passa, con gli austriaci attorno?
+La risposta arriva. Ma prima, segui la nostra pagina!
+Da casa sua! Daverio li guida per il suo paese, tra i monti, e poi di notte, in barca.
+L'anno dopo è a Roma, accanto a Garibaldi, a difendere la Repubblica.
+La mattina del 3 giugno 1849 è lui che avvisa Garibaldi: i francesi attaccano!
+Si combatte a Villa Corsini, sul Gianicolo. Daverio cade lì, a 34 anni.
+Oggi al Gianicolo c'è due volte: con il busto, e con il nome nell'ossario dei garibaldini.
+E la tua via, chi era?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Garibaldi aspetta i rinforzi, e arriva un uomo solo!» (Garibaldi, quello vero, con il cannocchiale di carta; dalla collina scende un omino con la piuma rossa)
+
+RIFACIMENTO di chi-era-monteverde-4 (uscito il 14/12, 217 visualizzazioni): altro inizio, altra prima schermata, altra didascalia, voce e scene nuove. Fatti che nel vecchio non c'erano: l'aiuto promesso da Mazzini che si riduce a un uomo solo; la fuga che passa dal suo paese; l'avviso a Garibaldi la mattina del 3 giugno; le due presenze al Gianicolo
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027; Wikipedia e Wikisource con le API ufficiali)
+- Museo della Difesa, General Giuseppe Garibaldi, versione inglese, p. 68 https://musei.difesa.it/allegati/General%20Giuseppe%20GARIBALDI%20-%20english%20version/files/basic-html/page68.html : gli aiuti promessi da Mazzini non arrivano o sono poca cosa; «the only real precious aid sent by Mazzini was Daverio, who reached Garibaldi at Castelletto»; «native of that country»; p. 97: «Major Daverio burst into his room and informed him that Rome was being attacked by surprise»; «Daverio had died» (Villa Corsini)
+- Wikipedia, Francesco Daverio (API): Varese, 3/4/1815 - Roma, 3/6/1849; ingegnere; 13/8/1848 l'incontro; Mazzini aveva promesso fucili e 180 uomini; «una quindicina di giorni»; il giro per Calcinate del Pesce; i barconi di notte; muore al Gianicolo
+- Antonio Picozzi, Garibaldi e Medici, 1888, cap. IV (Wikisource, API): «l'Ingegnere Daverio raggiunse poi subito Garibaldi a Roma… eletto suo aiutante… Il 3 giugno, ferito nell'assalto dato al Casino dei Quattro Venti, stramazzo' da cavallo, rimanendo cadavere all'istante»
+- VareseNews, aprile 2024 https://www.varesenews.it/2024/04/gianicolo-una-raccolta-fondi-per-una-stele-in-sua-memoria-anche-a-varese/1916304/ : nato a Calcinate del Pesce, laurea a Pavia, guida segnalata da Mazzini, la fuga da Calcinate verso la riva ticinese, capo di stato maggiore nel 1849, «due volte al Gianicolo» (ossario ed erma)
+- VareseNews, febbraio 2024 https://www.varesenews.it/2024/02/allistituto-daverio-di-varese-la-celebrazione-del-175esimo-anniversario-di-fondazione-della-repubblica-romana/1843347/ : a Varese la copia del busto del Gianicolo
+- Sovrintendenza Capitolina, Mausoleo Ossario Garibaldino (pdf) https://www.sovraintendenzaroma.it/sites/default/files/storage/original/application/a1368b7ae8d7349614ac05c6c14ab56b.pdf : Francesco Daverio tra i nomi incisi
+LE FONTI NON SONO D'ACCORDO: nato a Varese (Wikipedia) o a Calcinate del Pesce, oggi frazione di Varese (fonti locali): a voce «un ingegnere di Varese» e «il suo paese»; aiutante, maggiore o capo di stato maggiore: a voce «accanto a Garibaldi»; morto sul colpo cadendo da cavallo (Picozzi) o in un assalto all'arma bianca (VareseNews): a voce solo «cade li'»
+NON DETTO: 180 uomini (solo Wikipedia); la sepoltura a Trastevere e la fossa comune (solo VareseNews); i resti (nell'ossario quasi tutti anonimi): si dice solo che c'e' il nome
+ZONA: via Francesco Daverio, Monteverde Vecchio (mappa OpenStreetMap del reel vecchio: tra viale dei Quattro Venti e viale delle Mura Gianicolensi)
+VOCE: Vindemiatrix (Gemini), 1881 token; prima lettura con Umbriel scartata («corre» suonava «curre»)
+IMMAGINI dal magazzino: chi-era-monteverde-22-francesco-daverio, chi-era-monteverde-villa-corsini-a-roma-nel-1849, chi-era-monteverde-giacomo-medici-difende-dal-vascello-la-repubblica-romana, quiz-ov-p4-garibaldi; ritagli in ritaglio.py
+MONTAGGIO: cut.py calma con CALMA=15.0 (voce rallentata a 0,97, per stare nei 68 secondi) ; CODA=1.3 ; musica vip-folk-caldo-01 ; crea_carta con C.teatro ; eventi.mjs con suoni.fx (qui salvato) piu' cannone lontano e campana del magazzino (in mix.json) ; copertina 4,5 s
+RIUSO: «monti» di carta con la neve, «lago», «vapore» (battello a ruota), «casaD» con la porta che si apre, fila che sale il sentiero e barca di notte, cassa «AIUTO», nuvola con l'esercito promesso, austriaci che girano in tondo, finestra con i francesi, «cappello» con la piuma, lapide con l'alloro, «carto» (stampa incollata)

@@ -1,0 +1,40 @@
+{
+ "nome": "mv-daverio",
+ "rubrica": "chi-era",
+ "durata": 66.3,
+ "quando": "2027-01-02T19:29",
+ "movimento": 11.32,
+ "cambi": 72,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -1.5,
+ "inizio_movimento": 6.1,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.63,
+ "prima_frase": "Garibaldi aspetta i rinforzi, e arriva un uomo solo!",
+ "ultima_frase": "E la tua via, chi era?",
+ "parole_al_minuto": 141,
+ "pausa_media_s": 0.69,
+ "segui": [
+  29.1,
+  0.44
+ ],
+ "segui_a_voce": [
+  "La risposta arriva. Ma prima, segui la nostra pagina!",
+  28.7,
+  0.43
+ ],
+ "parole_capite": 0.99,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Garibaldi vero con il cannocchiale di carta e l'omino che scende dalla collina; l'esercito promesso che svanisce nella nuvola; il busto vero; movimento un po' sopra il solito (11,3)"
+}
