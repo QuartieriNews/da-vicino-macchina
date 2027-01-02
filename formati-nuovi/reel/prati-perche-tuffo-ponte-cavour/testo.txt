@@ -1,0 +1,29 @@
+Nel rione Prati, ogni Capodanno, qualcuno si butta nel Tevere!
+Da ponte Cavour: circa 17 metri di volo, nell'acqua gelata!
+È il 1946. Sul ponte arriva un artista belga: Rick De Sonay.
+In costume da bagno e cappello a cilindro!
+A mezzogiorno spara il cannone del Gianicolo. E lui… giù!
+Ma perché proprio il primo gennaio, con tutto quel freddo?
+Ma prima, segui la nostra pagina!
+Perché è il suo compleanno! Rick è nato il primo gennaio.
+Poi torna a galla e alza il pollice: tutto OK! Per i romani è Mister OK.
+Ma c'è chi racconta che in italiano sapeva rispondere solo così: OK!
+Dopo di lui tocca a un bagnino di Ostia, Maurizio Palmulli: più di 30 anni di tuffi!
+E nel 2027 ci si tuffa ancora, con i sommozzatori dei Vigili del Fuoco pronti: è roba da esperti!
+E tu, il tuffo di Capodanno, l'hai mai visto dal vivo?
+
+CHE COSA SENTE CHI SCORRE nei primi 5 secondi: «Nel rione Prati, ogni Capodanno, qualcuno si butta nel Tevere!» (tre tuffi, il primo schizzo a 0,6 secondi)
+
+FONTI (trovate con WebSearch e aperte il 2/1/2027; scheda della ricerca prati--perche--perche-ogni-capodanno-qualcuno-si-tuffa-da-ponte-cavour)
+- La Voce di New York, 26/12/2014, Marco Di Tillo https://lavocedinewyork.com/zibaldone/2014/12/26/il-tuffo-nella-storia-di-mr-ok/ : De Sonay di origine belga, «era nato proprio il primo gennaio», dal 1946, costume e cilindro, mezzogiorno con il cannone del Gianicolo, il pollice alzato, Palmulli bagnino
+- Sky TG24, 1/1/2018 https://tg24.sky.it/cronaca/2018/01/01/tuffo-mister-ok-tevere-roma : 1946, costume e cilindro, segno di OK, Palmulli al trentesimo tuffo
+- Euronews, 1/1/2022 https://it.euronews.com/2022/01/01/un-tuffo-nel-2022-mister-ok-si-lancia-nel-tevere-per-la-34-volta : il segno OK «da qui il soprannome», Palmulli alla 34esima volta
+- WLTV, 1/1/2027 https://www.wltv.it/capodanno-2027-a-roma-ed-il-rito-del-tuffo-nel-tevere/ : «artista belga», il giorno del suo compleanno; il nome viene dal fatto che rispondeva sempre «Ok»; Marco Fois a mezzogiorno
+- Canale Dieci, 1/1/2027 https://canaledieci.it/2027/01/01/il-tradizionale-tuffo-di-capodanno-da-ponte-cavour-palmulli-e-ora-che-il-testimone-passi-a-una-miss-ok/ : 1946, 17 metri, sommozzatori dei Vigili del Fuoco, Palmulli ultimo tuffo nel 2024
+- Wanted in Rome, 29/12/2014 https://www.wantedinrome.com/news/divers-take-new-year-plunge-in-rome-2.html : 17 metri, il cannone del Gianicolo, Palmulli dal 1989
+LE FONTI NON SONO D'ACCORDO su: l'altezza (17 o 18 metri: si dice «circa 17»), l'origine del soprannome (il gesto o la risposta: si dicono tutte e due), italo-belga o belga
+NON DETTO: le voci sul passato di De Sonay, la malattia, gli incidenti di altri tuffatori; nessun invito a imitarlo («e' roba da esperti!»)
+ZONA: ponte Cavour unisce il rione Prati e Campo Marzio (pagina Prati)
+VOCE: Umbriel (Gemini), una lettura, 2125 token; cut.py calma; tolto «Te lo diciamo subito.» dall'invito e accorciate tre pause con riordina.py
+MONTAGGIO: CODA=1.0 ; musica vip-swing-giocoso-02 ; crea_viaggio con S.vista ; eventi.mjs con effetti.fx ; video tagliato a 2036 fotogrammi
+PEZZI RIUSABILI nella scena: ponte Cavour con parapetto e piloni (ponteDis, parapetto, piloni), acqua in spaccato (acquaDietro, acquaDavanti, raggiSotto, fondo con alghe), volo e tuffatore, spruzzo con bolle, pesce (sciarpa, cappellino, tremante), cilindro, cappotto, valigia con bandierina, sole-orologio, cannone del Gianicolo, calendario, torta di compleanno, pollice, striscione, fumetto, salvagente, ombrellone, sommozzatore, gommone

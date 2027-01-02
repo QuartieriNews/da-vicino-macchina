@@ -1,0 +1,40 @@
+{
+ "nome": "pr-tuffo",
+ "rubrica": "perche",
+ "durata": 67.9,
+ "quando": "2027-01-02T12:31",
+ "movimento": 8.57,
+ "cambi": 55,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.7,
+ "picco": -2.1,
+ "inizio_movimento": 13.3,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.55,
+ "prima_frase": "Nel rione Prati, ogni Capodanno, qualcuno si butta nel Tevere!",
+ "ultima_frase": "E tu, il tuffo di Capodanno, l'hai mai visto dal vivo?",
+ "parole_al_minuto": 136,
+ "pausa_media_s": 0.66,
+ "segui": [
+  29.9,
+  0.44
+ ],
+ "segui_a_voce": [
+  "Ma prima, segui la nostra pagina!",
+  29.4,
+  0.43
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "Tre tuffi nei primi quattro secondi, il primo schizzo a 0,6; il 1946 con cappotto, costume e cilindro si capisce anche senza audio; la risposta e' la torta sul fondo del Tevere. Durante la panoramica verso il Gianicolo passa per tre fotogrammi una riga chiara: da togliere se si rimonta"
+}
