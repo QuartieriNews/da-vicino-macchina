@@ -1,0 +1,40 @@
+{
+ "nome": "perche-ostia-grassi",
+ "rubrica": "perche",
+ "durata": 66.4,
+ "quando": "2027-01-02T05:00",
+ "movimento": 8.68,
+ "cambi": 56,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.1,
+ "inizio_movimento": 8.2,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 4.97,
+ "prima_frase": "Perché l'ospedale di Ostia si chiama Grassi? C'entra una zanzara!",
+ "ultima_frase": "E tu, sei nato al Grassi?",
+ "parole_al_minuto": 131,
+ "pausa_media_s": 0.66,
+ "segui": [
+  17.1,
+  0.26
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  28.4,
+  0.43
+ ],
+ "parole_capite": 0.93,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 4,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 5
+ },
+ "nota": "Un nome che a Ostia si dice ogni giorno e una zanzara gigante sull'insegna dal primo secondo; la casetta con le reti e' la sorpresa vera; il Nobel che scappa dalle mani di Grassi si capisce senza audio; la domanda finale chiede un ricordo di famiglia"
+}
