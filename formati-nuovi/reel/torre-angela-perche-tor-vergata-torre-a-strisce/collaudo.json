@@ -1,0 +1,40 @@
+{
+ "nome": "ta-strisce",
+ "rubrica": "perche",
+ "durata": 63.7,
+ "quando": "2027-01-02T16:35",
+ "movimento": 7.29,
+ "cambi": 45,
+ "fermo": 0,
+ "fermo_piu_lungo_s": 0.0,
+ "lufs": -14.6,
+ "picco": -2.2,
+ "inizio_movimento": 5.0,
+ "voce_da": 0.12,
+ "prima_frase_fino_a": 3.39,
+ "prima_frase": "Tor Vergata vuol dire «torre a strisce».",
+ "ultima_frase": "E tu, a Tor Vergata ci vai per studiare, o per i concerti?",
+ "parole_al_minuto": 138,
+ "pausa_media_s": 0.67,
+ "segui": [
+  32.8,
+  0.51
+ ],
+ "segui_a_voce": [
+  "Te lo diciamo subito. Ma prima, segui la nostra pagina!",
+  33.0,
+  0.52
+ ],
+ "parole_capite": 0.89,
+ "difetti": [],
+ "passa": true,
+ "voti": {
+  "gancio": 5,
+  "chiarezza": 5,
+  "disegno": 5,
+  "ritmo": 4,
+  "fatti": 5,
+  "finale": 4
+ },
+ "nota": "la torre cade dal cielo a fasce nei primi 3 secondi e poi sparisce; la maglia stesa, il casale che si apre, la torre in salotto"
+}
